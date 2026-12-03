@@ -1,13 +1,13 @@
 # CS1 · Mellanox: the best deal
 
-<sub>Case study · ~14 min read · Last verified: 2026-11-05</sub>
+<sub>Case study · ~14 min read · Last verified: 2026-12-03</sub>
 
 ## ⚡ The Executive Take
 
 - **NVIDIA bought the bottleneck next door.** Mellanox, an Israeli maker of [InfiniBand](../glossary.md#infiniband) and Ethernet chips, earned $1.33B in 2019 at a 65.1% gross margin [[S21000]](../sources/bibliography.md#s21000). NVIDIA paid $6.9B in cash, $125 a share, announced 2019-03-11 [[S464]](../sources/bibliography.md#s464).
 - **It won a contested auction.** An [activist investor](../glossary.md#activist-investor), Starboard, had forced the board's hand in 2018 [[S21006]](../sources/bibliography.md#s21006). Seven bidders followed, and Intel reportedly offered about $6B [[S6508]](../sources/bibliography.md#s6508)[[S6509]](../sources/bibliography.md#s6509).
 - **China nearly held it up.** The deal closed on 2020-04-27, 413 days after announcement, once China's [SAMR](../glossary.md#samr) approved it with conditions on 2020-04-16 [[S21002]](../sources/bibliography.md#s21002)[[S21003]](../sources/bibliography.md#s21003)[[S21005]](../sources/bibliography.md#s21005).
-- **The payoff dwarfs the price.** NVIDIA's networking line reached ~$31.4B in FY2026, ~24× Mellanox's 2019 revenue, and ~$17.5B in Q2 FY2027 alone [[S402]](../sources/bibliography.md#s402)[[S21008]](../sources/bibliography.md#s21008)[[S408]](../sources/bibliography.md#s408). The line now includes NVLink switches, which Mellanox never sold.
+- **The payoff dwarfs the price.** NVIDIA's networking line reached ~$31.4B in FY2026, ~24× Mellanox's 2019 revenue, and more than $21B in Q3 FY2027 alone [[S402]](../sources/bibliography.md#s402)[[S21008]](../sources/bibliography.md#s21008)[[S91004]](../sources/bibliography.md#s91004). The line now includes NVLink switches, which Mellanox never sold.
 - **Even on harsh assumptions it paid back fast.** If only half of networking is credited to Mellanox at its own 65% margin, cumulative gross profit passed the price in FY2025 and reached ~$30B by mid-2026 (🔴 repo model) [[S21014]](../sources/bibliography.md#s21014).
 - **The risks were real, and some remain.** The market moved from InfiniBand to Ethernet (~two-thirds of AI back-end switch sales in 1Q 2026) [[S90054]](../sources/bibliography.md#s90054). Over 5,000 staff in Israel are NVIDIA's largest R&D base outside the US [[S21011]](../sources/bibliography.md#s21011). SAMR found preliminary breaches of its 2020 conditions in September 2025 [[S9505]](../sources/bibliography.md#s9505).
 
@@ -35,7 +35,7 @@ timeline
     2020 : SAMR conditional approval (Apr 16) : Deal closes (Apr 27)
     2023 : Spectrum-X Ethernet launched
     2025 : SAMR preliminary breach finding (Sep)
-    2026 : Networking ~$17.5B in Q2 FY2027
+    2026 : Networking above $21B in Q3 FY2027
 ```
 
 > [!TIP]
@@ -77,7 +77,7 @@ SAMR's conditions were behavioural, not structural. NVIDIA kept every asset but 
 
 ## 3. The outcome (with numbers)
 
-NVIDIA does not publish a "Mellanox" line. It said Mellanox was ~10% of FY2021 revenue, about $1.7B for nine months of ownership [[S418]](../sources/bibliography.md#s418)[[S2]](../sources/bibliography.md#s2). NVIDIA did not disclose networking revenue for FY2022–FY2023. From FY2024 the data center networking line is visible: ~$8.6B (Est.), $13.0B and then ~$31.4B in FY2026 [[S416]](../sources/bibliography.md#s416)[[S402]](../sources/bibliography.md#s402). The first half of FY2027 alone brought ~$32.3B [[S21009]](../sources/bibliography.md#s21009).
+NVIDIA does not publish a "Mellanox" line. It said Mellanox was ~10% of FY2021 revenue, about $1.7B for nine months of ownership [[S418]](../sources/bibliography.md#s418)[[S2]](../sources/bibliography.md#s2). NVIDIA did not disclose networking revenue for FY2022–FY2023. From FY2024 the data center networking line is visible: ~$8.6B (Est.), $13.0B and then ~$31.4B in FY2026 [[S416]](../sources/bibliography.md#s416)[[S402]](../sources/bibliography.md#s402). The first half of FY2027 alone brought ~$32.3B [[S21009]](../sources/bibliography.md#s21009), and Q3 FY2027 more than $21B [[S91004]](../sources/bibliography.md#s91004).
 
 ![Bar chart of networking revenue. Mellanox alone earned $1.09B in 2018 and $1.33B in 2019. After the April 2020 close NVIDIA's networking line was about $1.67B in FY2021 (estimate: ~10% of revenue for ~9 months), was not disclosed for FY2022-FY2023, then reached about $8.6B in FY2024 (estimate), $13.0B in FY2025 and about $31.4B in FY2026, roughly 24 times Mellanox's 2019 revenue; the first half of FY2027 alone brought about $32.3B. The line now also includes NVLink switches, which Mellanox never sold.](../assets/charts/CS1-networking-before-after.svg)
 
@@ -99,7 +99,7 @@ One caveat matters most for any payback claim. The networking line includes NVLi
 | Price ÷ Mellanox 2019 gross profit | ~8.0× | [[S21000]](../sources/bibliography.md#s21000) |
 | Networking revenue, FY2026 vs Mellanox 2019 | ~$31.4B vs $1.33B, ~24× | [[S402]](../sources/bibliography.md#s402)[[S21000]](../sources/bibliography.md#s21000) |
 | [Payback period](../glossary.md#payback-period), bear case (undiscounted / at 9%) | FY2025 / FY2026 | 🔴 [[S21014]](../sources/bibliography.md#s21014) |
-| Price as share of one quarter's networking (Q2 FY2027) | ~39% of ~$17.5B | [[S408]](../sources/bibliography.md#s408) |
+| Price as share of one quarter's networking (Q3 FY2027) | ~33% of ~$21B | [[S91004]](../sources/bibliography.md#s91004) |
 
 The product line shows how far the franchise moved in six years.
 
@@ -111,7 +111,7 @@ The product line shows how far the franchise moved in six years.
 | Main buyers | Supercomputers, cloud NIC sockets | Hyperscalers, AI labs, neoclouds (xAI, Meta, Oracle) [[S6000]](../sources/bibliography.md#s6000)[[S6009]](../sources/bibliography.md#s6009) |
 | Annual revenue | $1.33B [[S21000]](../sources/bibliography.md#s21000) | ~$31.4B (FY2026), incl. NVLink switches [[S402]](../sources/bibliography.md#s402) |
 
-The deal also changed what NVIDIA sells. Networking rides along with compute: about $0.24 of networking per $1 of compute in Q2 FY2027 (Est.) [[S408]](../sources/bibliography.md#s408)[[S405]](../sources/bibliography.md#s405).
+The deal also changed what NVIDIA sells. Networking rides along with compute: about $0.24 of networking per $1 of compute in Q3 FY2027 (Est.: ~$21.0B vs ~$86.6B) [[S91004]](../sources/bibliography.md#s91004)[[S91002]](../sources/bibliography.md#s91002).
 
 ![Bar chart of NVIDIA networking revenue per dollar of compute revenue by quarter: about $0.28 in Q1FY24 (estimate), falling to $0.09 in Q4FY25 as Blackwell compute ramped ahead of its networking, then recovering to $0.24 in Q2FY27 (estimate: $17.5B networking vs $71.5B compute) as NVLink switch trays, Spectrum-X Ethernet and 800G InfiniBand shipped with GB200/GB300 racks. Networking includes NVLink scale-up switches, so this is not a pure scale-out attach rate.](../assets/charts/06-networking-attach-per-compute.svg)
 
@@ -204,7 +204,6 @@ quadrantChart
 - [**S280**](../sources/bibliography.md#s280) Broadcom, *Broadcom introduces Thor Ultra, the industry's first 800G AI Ethernet NIC*, 2025-10-14. [Link](https://investors.broadcom.com/news-releases/news-release-details/broadcom-introduces-industrys-first-800g-ai-ethernet-nic)
 - [**S401**](../sources/bibliography.md#s401) NVIDIA Corporation via SEC EDGAR, *NVIDIA Corporation Form 10-K for fiscal year ended January 25, 2026*, 2026-02-25. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm)
 - [**S402**](../sources/bibliography.md#s402) NVIDIA Corporation via SEC EDGAR (Colette Kress), *CFO Commentary on Fourth Quarter and Fiscal 2026 Results (Form 8-K exhibit 99.2)*, 2026-02-25. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000019/q4fy26cfocommentary.htm)
-- [**S405**](../sources/bibliography.md#s405) NVIDIA Corporation via SEC EDGAR, *NVIDIA Announces Financial Results for Second Quarter Fiscal 2027 (Form 8-K exhibit 99.1)*, 2026-08-26. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000073/q2fy27pr.htm)
 - [**S408**](../sources/bibliography.md#s408) NVIDIA Corporation, *NVIDIA Corp. (NVDA) Q2 Fiscal 2027 earnings call transcript (26 August 2026)*, 2026-08-26. [Link](https://s201.q4cdn.com/141608511/files/content_files/TRANSCRIPT_-NVIDIA-Corp-NVDA-US-Q2-2027-Earnings-Call-26-August-2026-5_00-PM-ET.pdf)
 - [**S416**](../sources/bibliography.md#s416) NVIDIA Corporation via SEC EDGAR, *NVIDIA Corporation Form 10-K for fiscal year ended January 26, 2025*, 2025-02-26. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm)
 - [**S418**](../sources/bibliography.md#s418) NVIDIA Corporation via SEC EDGAR, *NVIDIA Corporation Form 10-K for fiscal year ended January 29, 2023*, 2023-02-24. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581023000017/nvda-20230129.htm)
@@ -243,3 +242,5 @@ quadrantChart
 - [**S90052**](../sources/bibliography.md#s90052) Synopsys, *Ethernet standards for scale-up AI: an overview of ESUN, SUE, and UALink*, 2025-11. [Link](https://www.synopsys.com/articles/ethernet-standards-scale-up-ai.html)
 - [**S90053**](../sources/bibliography.md#s90053) Dell'Oro Group, *Ethernet more than doubles size of InfiniBand as the leading fabric for AI scale-out networks in 2025*, 2026. [Link](https://www.delloro.com/news/ethernet-more-than-doubles-size-of-infiniband-as-the-leading-fabric-for-ai-scale-out-networks-in-2025/)
 - [**S90054**](../sources/bibliography.md#s90054) Dell'Oro Group, *Ethernet extends lead in AI scale-out networks despite strong InfiniBand rebound*, 2026. [Link](https://www.delloro.com/news/ethernet-extends-lead-in-ai-scale-out-networks-despite-strong-infiniband-rebound/)
+- [**S91002**](../sources/bibliography.md#s91002) U.S. SEC (EDGAR), *NVIDIA Form 8-K exhibit: Q3 FY2027 press release*, 2026-11-17. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000088/q3fy27pr.htm)
+- [**S91004**](../sources/bibliography.md#s91004) Yahoo Finance, *NVIDIA (NVDA) Q3 2027 Earnings Call Transcript*, 2026-11-18. [Link](https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-q3-2027-earnings-152811353.html)

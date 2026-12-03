@@ -67,19 +67,19 @@ no feature branch). **As-of date for data and charts:** 2026-11-05 (`AS_OF` in `
 | 12 | Orchestration and cloud services | 6 | complete | 10,370 | 48 | 22 (22) | 0 | 13 | 13 | 46% | 126 | passed |
 | 13 | Ecosystem, go-to-market and capital | 6 | complete | 10,051 | 52 | 25 (25) | 0 | 12 | 15 | 48% | 182 | passed |
 | 14 | Training vs. inference economics | 7 | complete | 6,322 | 31 | 20 (20) | 0 | 4 | 7 | 65% | 79 | passed |
-| 15 | Competitive landscape | 7 | complete | 21,798 | 120 | 68 (68) | 0 | 15 | 37 | 57% | 372 | passed |
+| 15 | Competitive landscape | 7 | complete | 22,046 | 120 | 68 (68) | 0 | 15 | 37 | 57% | 386 | passed |
 | 16 | How NVIDIA built it (timeline) | 7 | complete | 4,613 | 24 | 12 (12) | 0 | 7 | 5 | 50% | 108 | passed |
 | 17 | Roadmap 2025–2028 | 7 | complete | 4,719 | 25 | 14 (14) | 0 | 5 | 6 | 56% | 112 | passed |
 | 18 | Vulnerabilities and bear case | 7 | complete | 7,335 | 29 | 21 (21) | 0 | 4 | 4 | 72% | 180 | passed |
 | 19 | Implications for Qualcomm | 8 | complete | 5,793 | 29 | 19 (19) | 0 | 4 | 6 | 66% | 138 | passed |
-| CS1 | Mellanox: the best deal | 7 | complete | 2,135 | 12 | 5 (5) | 0 | 3 | 4 | 42% | 48 | passed |
-| CS2 | CUDA: the 15-year bet | 7 | complete | 2,182 | 12 | 7 (7) | 0 | 2 | 3 | 58% | 53 | passed |
+| CS1 | Mellanox: the best deal | 7 | complete | 2,146 | 12 | 5 (5) | 0 | 3 | 4 | 42% | 49 | passed |
+| CS2 | CUDA: the 15-year bet | 7 | complete | 2,191 | 12 | 7 (7) | 0 | 2 | 3 | 58% | 54 | passed |
 | CS3 | Google TPU: the credible alternative | 7 | complete | 2,204 | 10 | 6 (6) | 0 | 2 | 2 | 60% | 49 | passed |
 | CS4 | AMD, OpenAI and the second source | 7 | complete | 2,626 | 10 | 4 (4) | 0 | 3 | 3 | 40% | 67 | passed |
-| CS5 | The DeepSeek moment and the efficiency shock | 7 | complete | 2,364 | 9 | 5 (5) | 0 | 2 | 2 | 56% | 52 | passed |
-| CS6 | China export controls: H20 and beyond | 7 | complete | 2,251 | 10 | 5 (5) | 0 | 3 | 2 | 50% | 48 | passed |
-| CS7 | Gigawatt AI factories: xAI, Stargate and others | 7 | complete | 2,373 | 10 | 6 (6) | 0 | 3 | 1 | 60% | 59 | passed |
-| **Total** | | | | **221,436** | **1082** | | | | | | **1572** unique | |
+| CS5 | The DeepSeek moment and the efficiency shock | 7 | complete | 2,452 | 9 | 5 (5) | 0 | 2 | 2 | 56% | 56 | passed |
+| CS6 | China export controls: H20 and beyond | 7 | complete | 2,951 | 10 | 5 (5) | 0 | 3 | 2 | 50% | 71 | passed |
+| CS7 | Gigawatt AI factories: xAI, Stargate and others | 7 | complete | 2,562 | 10 | 6 (6) | 0 | 3 | 1 | 60% | 67 | passed |
+| **Total** | | | | **222,681** | **1082** | | | | | | **1608** unique | |
 
 Charts in library (`assets/charts/catalog.json`): **357**. Visual = chart/diagram image, Mermaid block, or table with ≥ 2 rows (unique per unit).
 <!-- STATS:END -->

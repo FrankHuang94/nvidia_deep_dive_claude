@@ -1,6 +1,6 @@
 # CS2 · CUDA: the 15-year bet
 
-<sub>Case study · ~15 min read · Last verified: 2026-11-05</sub>
+<sub>Case study · ~15 min read · Last verified: 2026-12-03</sub>
 
 ## ⚡ The Executive Take
 
@@ -119,7 +119,7 @@ Breadth is the clearest outcome. In the repo's support matrix, CUDA is native in
 | torch.compile + Triton | Kernel generation | 🟨 Portable to AMD; best tuning still NVIDIA-first | [[S9021]](../sources/bibliography.md#s9021)[[S578]](../sources/bibliography.md#s578) |
 | JAX/XLA, TorchTPU | Whole-graph compilation for TPUs | 🟦 Separate stack at Google and Anthropic scale | [[S595]](../sources/bibliography.md#s595)[[S553]](../sources/bibliography.md#s553) |
 | Mojo/MAX (Modular) | Portable kernels and serving | 🟦 Early; vendor benchmarks only | [[S9022]](../sources/bibliography.md#s9022)[[S9023]](../sources/bibliography.md#s9023) |
-| ROCm/HIP | CUDA-like API on AMD | 🟨 on top models (26-day lag); 🟥 on breadth (26/36) | [[S633]](../sources/bibliography.md#s633)[[S586]](../sources/bibliography.md#s586) |
+| ROCm/HIP | CUDA-like API on AMD | 🟨 on top models (26-day lag); 🟥 on breadth (26/36); ROCm 10.2 (Nov 2026) on a ~six-week release cadence | [[S633]](../sources/bibliography.md#s633)[[S586]](../sources/bibliography.md#s586)[[S91033]](../sources/bibliography.md#s91033) |
 | vLLM, SGLang plugins | Serving engine per vendor | 🟨 TPU, Ascend, Gaudi supported | [[S580]](../sources/bibliography.md#s580)[[S582]](../sources/bibliography.md#s582) |
 
 ![Horizontal log-scale bar chart of how far AMD ROCm trailed NVIDIA CUDA: platform 1.0 came 3,227 days (about 8.8 years) later (June 2007 vs April 2016); FP4 support came 236 days (about 8 months) later (CUDA 12.8 in January 2025 vs ROCm 7.0 in September 2025); usable serving of DeepSeek-V4-Pro came 26 days after CUDA's day-0 recipes (April to May 2026). Each gap is roughly ten times shorter than the last, but a gap still recurs with every new model.](../assets/charts/09-rocm-lag-behind-cuda.svg)
@@ -220,3 +220,4 @@ Breadth is the clearest outcome. In the repo's support matrix, CUDA is native in
 - [**S22009**](../sources/bibliography.md#s22009) nvidia_deep_dive_claude repository, *Repo analysis: CS2 CUDA payback (gross-margin trough, R&D intensity, Data Center revenue per registered CUDA developer)*, 2026-11-05. [Link](https://github.com/FrankHuang94/nvidia_deep_dive_claude/blob/main/case-studies/CS2-cuda-the-15-year-bet.md)
 - [**S90057**](../sources/bibliography.md#s90057) StorageReview, *Qualcomm unveils Dragonfly data center roadmap: C1000 CPU, AI300 accelerator and Modular acquisition*, 2026-06-24. [Link](https://www.storagereview.com/es/news/qualcomm-unveils-dragonfly-data-center-roadmap-c1000-cpu-ai300-accelerator-and-modular-acquisition)
 - [**S90065**](../sources/bibliography.md#s90065) Spheron, *CUDA news today: NVIDIA toolkit, AMD ROCm and AI frameworks 2026*, 2026. [Link](https://www.spheron.network/blog/cuda-news-today-nvidia-toolkit-amd-rocm-ai-frameworks-2026/)
+- [**S91033**](../sources/bibliography.md#s91033) AMD (ROCm documentation), *ROCm release history*, 2026-11-18. [Link](https://rocm.docs.amd.com/en/latest/release/versions.html)

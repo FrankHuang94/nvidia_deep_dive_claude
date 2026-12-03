@@ -1,14 +1,21 @@
 # China: Huawei Ascend, Cambricon and a protected domestic market
 
-<sub>Cross-cutting 15 · Competitive landscape · ~16 min read · Last verified: 2026-11-05</sub>
+<sub>Cross-cutting 15 · Competitive landscape · ~16 min read · Last verified: 2026-12-03</sub>
 
 ## ⚡ The Executive Take
 
 - **China is now a separate market for NVIDIA.** China fell from 26.4% of NVIDIA's revenue in FY2022 to 9.1% in FY2026
-  and 5.6–8.2% in FY2027 quarters; guidance excludes China data-center compute, and H200 sales under the 25%-levy licence
-  were reported below 1% of Q2 FY2027 data-center revenue 🟡 [[S2]](../../sources/bibliography.md#s2)[[S401]](../../sources/bibliography.md#s401)[[S90070]](../../sources/bibliography.md#s90070)[[S90069]](../../sources/bibliography.md#s90069)[[S90032]](../../sources/bibliography.md#s90032)[[S26009]](../../sources/bibliography.md#s26009).
+  and 5.6–8.2% in Q1–Q2 FY2027; H200 sales under the 25%-levy licence were reported below 1% of Q2 FY2027
+  data-center revenue 🟡 [[S2]](../../sources/bibliography.md#s2)[[S401]](../../sources/bibliography.md#s401)[[S90070]](../../sources/bibliography.md#s90070)[[S90069]](../../sources/bibliography.md#s90069)[[S90032]](../../sources/bibliography.md#s90032)[[S26009]](../../sources/bibliography.md#s26009). In Q3 FY2027 NVIDIA booked $2.4B of
+  licensed Hopper data-center sales to China (~2.2% of data-center revenue), then stopped shipping; the Q4 guide assumes no
+  China data-center compute [[S91002]](../../sources/bibliography.md#s91002)[[S91043]](../../sources/bibliography.md#s91043)[[S91001]](../../sources/bibliography.md#s91001).
+- **Washington tightened again in November 2026.** A BIS rule now covers remote access to large compute by China-headquartered
+  firms and makes foundries presume chips are controlled, and Reuters reports TSMC told Chinese designers to halt orders at
+  16 nm and below without licences 🟡 [[S91041]](../../sources/bibliography.md#s91041)[[S91044]](../../sources/bibliography.md#s91044). Blackwell remains unlicensed; the President said sales
+  might be allowed in two or three years 🟡 [[S91048]](../../sources/bibliography.md#s91048).
 - **Huawei is the main beneficiary.** It expects ~$12B of AI-chip revenue in 2026, up ~60% from ~$7.5B in 2025, and
-  targets ~750k Ascend 950PR chips this year 🟡 [[S15527]](../../sources/bibliography.md#s15527).
+  targets ~750k Ascend 950PR chips this year 🟡 [[S15527]](../../sources/bibliography.md#s15527). UBS forecasts domestic suppliers at 83% of China's AI-chip
+  market in 2027 and 88% in 2028, and China Mobile's first supernode tender (20,480 cards) went to Huawei partners 🟡 [[S91051]](../../sources/bibliography.md#s91051)[[S91052]](../../sources/bibliography.md#s91052).
 - **Per chip, Huawei still trails.** Ascend 950 lists 1 [PFLOPS](../../glossary.md#flops) [FP8](../../glossary.md#fp8), ~3.4× the H20 that China could buy, but about half a
   licensed H200; even the 2028 Ascend 970 (4 PFLOPS) trails 2026's Rubin (17.5) ~4.4× [[S163]](../../sources/bibliography.md#s163)[[S26003]](../../sources/bibliography.md#s26003)[[S90006]](../../sources/bibliography.md#s90006).
 - **It answers with scale and power.** CloudMatrix 384 delivers ~300 PF of dense [BF16](../../glossary.md#bf16) vs ~180 PF for a GB200 [NVL72](../../glossary.md#nvl72), at
@@ -30,6 +37,12 @@
 Two governments built the wall. Washington set [TPP](../../glossary.md#tpp) thresholds that capped what NVIDIA may sell, and
 Beijing steered buyers to domestic chips once the capped parts arrived. The full history, with NVIDIA's revenue
 consequences, is in [CS6 · China export controls](../../case-studies/CS6-china-export-controls-h20-and-beyond.md).
+In November 2026 Washington extended the wall. A BIS interim final rule requires licences when overseas data centres serve
+China-headquartered firms above 12M aggregate TPP, adds licence requirements for Indonesia, Malaysia, Singapore, Thailand
+and Brazil, and makes foundries presume chips are controlled unless the designer is approved, which China-headquartered
+designers cannot be [[S91041]](../../sources/bibliography.md#s91041); China's commerce ministry threatened countermeasures [[S91042]](../../sources/bibliography.md#s91042). Commerce then added a Singapore-based cloud firm US officials suspect of diversion to the
+[Entity List](../../glossary.md#entity-list) [[S91046]](../../sources/bibliography.md#s91046), and NVIDIA reportedly paused AI-server shipments to four Southeast Asian
+countries 🟡 [[S91047]](../../sources/bibliography.md#s91047). Commerce records show 21 licences covering >879,000 NVIDIA and AMD AI chips for China [[S91016]](../../sources/bibliography.md#s91016).
 
 ```mermaid
 timeline
@@ -41,7 +54,7 @@ timeline
     Sep 2025 : China regulators tell buyers to avoid NVIDIA parts
     Nov 2025 : State-funded data centers must use domestic chips
     Dec 2025 : H200 allowed with 25% to the US government
-    2026 : Small H200 licences, POs received : H200 below 1% of Q2 FY2027 DC revenue
+    2026 : Small H200 licences, POs received : H200 below 1% of Q2 FY2027 DC revenue : $2.4B Hopper in Q3 FY2027 then halted : Nov remote-access rule
 ```
 
 ![Horizontal bar chart of TPP, the US export-control metric, per accelerator with a dashed line at the 4,800 licence threshold. NVIDIA B200 36,000; H200 15,832; H800 15,832 (NVLink cut to 400 GB/s); H100 15,832; A800 4,992 (NVLink 400 GB/s); A100 4,992; H20 2,368 with 96 GB and 4.0 TB/s of HBM; Huawei Ascend 910C about 12,800 on paper (FP16) and Ascend 950PR about 8,000 (FP8). The H20 sits far below the line on compute while keeping more memory bandwidth than an H100.](../../assets/charts/CS6-china-parts-tpp.svg)
@@ -114,7 +127,7 @@ October 2023 rule also added Chinese GPU developers [[S26001]](../../sources/bib
 
 | Company | What it sells | 2026 data point | Capital markets | Sources |
 |---|---|---|---|---|
-| Cambricon | Siyuan (MLU) training and inference accelerators | H1 revenue 6.0B yuan (+108%), net profit 2.3B yuan; inventory 8.25B yuan | STAR-listed | [[S15522]](../../sources/bibliography.md#s15522)[[S15521]](../../sources/bibliography.md#s15521)[[S165]](../../sources/bibliography.md#s165) |
+| Cambricon | Siyuan (MLU) training and inference accelerators | H1 revenue 6.0B yuan (+108%), net profit 2.3B yuan; inventory 8.25B yuan; Q3 revenue 3.53B yuan (+104%), held back by HBM and SMIC supply 🟡 | STAR-listed | [[S15522]](../../sources/bibliography.md#s15522)[[S15521]](../../sources/bibliography.md#s15521)[[S165]](../../sources/bibliography.md#s165)[[S91054]](../../sources/bibliography.md#s91054) |
 | Hygon | x86-licensed CPUs and DCU accelerators | H1 revenue 9.1B yuan (+67%) | STAR-listed; Sugon merger dropped Dec 2025 | [[S15525]](../../sources/bibliography.md#s15525)[[S15526]](../../sources/bibliography.md#s15526) |
 | Moore Threads | GPUs (graphics + AI) | H1 revenue 1.7B yuan (+147%) | STAR IPO Dec 2025 (~$1.1B raised) | [[S15523]](../../sources/bibliography.md#s15523)[[S15539]](../../sources/bibliography.md#s15539) |
 | MetaX | GPUs for AI and HPC | H1 profit; revenue reports conflict | STAR IPO Dec 2025 (~4.2B yuan raised) | [[S15524]](../../sources/bibliography.md#s15524)[[S15540]](../../sources/bibliography.md#s15540) |
@@ -135,7 +148,8 @@ DeepSeek's V4 preview (2026-04-24) shipped as V4-Pro (~1.6T parameters) and V4-F
 Ascend was used for part of V4-Flash training and Ascend SuperNodes were adapted for inference [[S90079]](../../sources/bibliography.md#s90079). V4-Pro was
 priced at ~$3.48 per million output tokens, and DeepSeek said throughput would stay limited until 950PR SuperNodes ship at
 scale in H2 2026 [[S90080]](../../sources/bibliography.md#s90080). SemiAnalysis tracked V4 serving on Huawei hardware against GB300 NVL72 from day 0 [[S633]](../../sources/bibliography.md#s633)
-([CS5 · the DeepSeek moment](../../case-studies/CS5-deepseek-moment-and-efficiency-shock.md)).
+([CS5 · the DeepSeek moment](../../case-studies/CS5-deepseek-moment-and-efficiency-shock.md)). A tipster report that DeepSeek will
+pre-train V5 on ~160,000 Ascend 950DT chips is unconfirmed by DeepSeek or Huawei 🔴 [[S91053]](../../sources/bibliography.md#s91053).
 
 The software stack is thinner but open: CANN was open-sourced in August 2025 [[S10537]](../../sources/bibliography.md#s10537); Huawei says external developers
 are 61% of the CANN community (company claim) [[S13523]](../../sources/bibliography.md#s13523); [PyTorch](../../glossary.md#pytorch) (torch_npu), [vLLM](../../glossary.md#vllm) (vllm-ascend) and llama.cpp support
@@ -164,8 +178,8 @@ Ascend [[S592]](../../sources/bibliography.md#s592)[[S581]](../../sources/biblio
 ## Their best argument, and how much the gap has closed
 
 **Best argument:** in China, Huawei does not need to beat Rubin. It needs to be available, supported by policy and good
-enough at system level, and on all three it is ahead of NVIDIA, whose best permitted part carries a 25% levy and whose
-buyers are told to avoid it [[S90032]](../../sources/bibliography.md#s90032)[[S26006]](../../sources/bibliography.md#s26006)[[S26007]](../../sources/bibliography.md#s26007).
+enough at system level, and on all three it is ahead of NVIDIA, whose best permitted part carried a 25% levy, whose
+buyers were told to avoid it and whose licensed shipments stopped in November 2026 [[S90032]](../../sources/bibliography.md#s90032)[[S26006]](../../sources/bibliography.md#s26006)[[S26007]](../../sources/bibliography.md#s26007)[[S91043]](../../sources/bibliography.md#s91043).
 
 **How much the gap has closed:** in China's market, most of the way (Huawei's 2026 expectation is about half NVIDIA's
 FY2025 China peak) [[S15527]](../../sources/bibliography.md#s15527)[[S401]](../../sources/bibliography.md#s401). Outside China, hardly at all: Huawei's chips are not sold in volume abroad, and the
@@ -255,3 +269,17 @@ per-chip gap to Rubin is ~17× on FP8 [[S163]](../../sources/bibliography.md#s16
 - [**S90070**](../../sources/bibliography.md#s90070) NVIDIA Corporation via SEC EDGAR, *NVIDIA Form 10-Q for the quarter ended April 26, 2026 (Q1 FY2027)*, 2026-05. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000052/nvda-20260426.htm)
 - [**S90079**](../../sources/bibliography.md#s90079) TechRepublic, *DeepSeek V4 AI model backed by Huawei*, 2026-04-24. [Link](https://www.techrepublic.com/article/news-apac-deepseek-v4-ai-model-huawei-ascend-chips-support/)
 - [**S90080**](../../sources/bibliography.md#s90080) Asia Financial, *China's DeepSeek says new V4 AI model can run on Huawei chips*, 2026-04. [Link](https://www.asiafinancial.com/chinas-deepseek-says-new-v4-ai-model-can-run-on-huawei-chips)
+- [**S91001**](../../sources/bibliography.md#s91001) NVIDIA Newsroom, *NVIDIA Announces Financial Results for Third Quarter Fiscal 2027*, 2026-11-17. [Link](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027)
+- [**S91002**](../../sources/bibliography.md#s91002) U.S. SEC (EDGAR), *NVIDIA Form 8-K exhibit: Q3 FY2027 press release*, 2026-11-17. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000088/q3fy27pr.htm)
+- [**S91016**](../../sources/bibliography.md#s91016) CNBC, *Commerce approved sales of more than 879000 AI chips to China: Mast*, 2026-11-19. [Link](https://www.cnbc.com/2026/11/19/nvidia-amd-china-chip-sales-congress.html)
+- [**S91041**](../../sources/bibliography.md#s91041) Kirkland & Ellis, *BIS Closes the "Remote Access" Gap (client alert on the BIS remote-access interim final rule)*, 2026-11-16. [Link](https://www.kirkland.com/publications/kirkland-alert/2026/11/bis-closes-the-remote-access-gap)
+- [**S91042**](../../sources/bibliography.md#s91042) Global Times, *China strongly opposes US restrictions on remote access to advanced semiconductors*, 2026-11-17. [Link](https://www.globaltimes.cn/page/202611/1374476.shtml)
+- [**S91043**](../../sources/bibliography.md#s91043) The Motley Fool, *NVIDIA (NVDA) Q3 2027 Earnings Call Transcript*, 2026-11-17. [Link](https://www.fool.com/earnings/call-transcripts/2026/11/18/nvidia-nvda-q3-2027-earnings-call-transcript/)
+- [**S91044**](../../sources/bibliography.md#s91044) Taiwan News, *TSMC suspends some advanced chip orders from China*, 2026-11-19. [Link](https://www.taiwannews.com.tw/news/6478978)
+- [**S91046**](../../sources/bibliography.md#s91046) W.Media, *US moves to cut off advanced chip supply to seven Southeast Asian firms*, 2026-11-24. [Link](https://w.media/?p=45644)
+- [**S91047**](../../sources/bibliography.md#s91047) TechCrunch, *Nvidia hits pause on chip shipments to Southeast Asia*, 2026-11-26. [Link](https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia)
+- [**S91048**](../../sources/bibliography.md#s91048) Quartz, *Trump says U.S. might let Nvidia sell AI chips to China in 2-3 years*, 2026-11-19. [Link](https://qz.com/trump-nvidia-blackwell-china-chip-sales-years-111926)
+- [**S91051**](../../sources/bibliography.md#s91051) SCMP, *Chinese AI chips to capture 88% of home market by 2028, UBS says*, 2026-11. [Link](https://www.scmp.com/tech/tech-war/article/3375758/chinese-ai-chips-capture-88-home-market-2028-ubs-says-nvidia-woes-mount)
+- [**S91052**](../../sources/bibliography.md#s91052) Hello China Tech, *China's Domestic AI Chips: Who Gets the Orders After Huawei*, 2026-11-24. [Link](https://hellochinatech.com/p/china-domestic-ai-chip-orders)
+- [**S91053**](../../sources/bibliography.md#s91053) Dataconomy, *DeepSeek Plans To Train V5 Using 160,000 Huawei Chips*, 2026-11-04. [Link](https://dataconomy.com/2026/11/04/deepseek-plans-to-train-v5-using-160000-huawei-chips/)
+- [**S91054**](../../sources/bibliography.md#s91054) Jon Peddie Research, *Cambricon doubles revenue on domestic AI demand*, 2026-10-23. [Link](https://www.jonpeddie.com/news/cambricon-doubles-revenue-on-domestic-ai-demand/)

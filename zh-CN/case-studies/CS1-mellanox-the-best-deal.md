@@ -3,18 +3,18 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../case-studies/CS1-mellanox-the-best-deal.md "English original")为准。
 
-<sub>案例研究 · 阅读约 14 分钟 · 最后核实：2026-11-05</sub>
+<sub>案例研究 · 阅读约 14 分钟 · 最后核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
 - **英伟达（NVIDIA）买下了紧邻自己的瓶颈。** Mellanox 是一家以色列 [InfiniBand](../glossary.md#infiniband) 与以太网芯片厂商，2019 年收入 $1.33B，毛利率 65.1% [[S21000]](../../sources/bibliography.md#s21000)。英伟达于 2019-03-11 宣布以全现金 $6.9B（每股 $125）收购 [[S464]](../../sources/bibliography.md#s464)。
 - **这是一场激烈竞购的胜出。** [激进投资者](../glossary.md#activist-investor) Starboard 在 2018 年迫使董事会就范 [[S21006]](../../sources/bibliography.md#s21006)。随后共有七家竞购方参与，据报道英特尔（Intel）出价约 $6B [[S6508]](../../sources/bibliography.md#s6508)[[S6509]](../../sources/bibliography.md#s6509)。
 - **中国险些让交易搁浅。** 中国[国家市场监督管理总局（SAMR）](../glossary.md#samr)于 2020-04-16 附条件批准后，交易于 2020-04-27 完成交割，距宣布已过去 413 天 [[S21002]](../../sources/bibliography.md#s21002)[[S21003]](../../sources/bibliography.md#s21003)[[S21005]](../../sources/bibliography.md#s21005)。
-- **回报远超收购价。** 英伟达网络业务 FY2026 收入约 $31.4B，约为 Mellanox 2019 年收入的 24 倍；仅 Q2 FY2027 一个季度就达约 $17.5B [[S402]](../../sources/bibliography.md#s402)[[S21008]](../../sources/bibliography.md#s21008)[[S408]](../../sources/bibliography.md#s408)。该业务线目前还包括 Mellanox 从未销售过的 NVLink 交换机。
+- **回报远超收购价。** 英伟达网络业务 FY2026 收入约 $31.4B，约为 Mellanox 2019 年收入的 24 倍；仅 Q3 FY2027 一个季度就超过 $21B [[S402]](../../sources/bibliography.md#s402)[[S21008]](../../sources/bibliography.md#s21008)[[S91004]](../../sources/bibliography.md#s91004)。该业务线目前还包括 Mellanox 从未销售过的 NVLink 交换机。
 - **即便采用严苛假设，回本也很快。** 若只把一半网络业务归功于 Mellanox，并按其自身 65% 的毛利率计算，累计毛利在 FY2025 即超过收购价，到 2026 年年中达到约 $30B（🔴 本资料库模型）[[S21014]](../../sources/bibliography.md#s21014)。
 - **风险真实存在，部分至今仍在。** 市场已从 InfiniBand 转向以太网（2026 年第一季度以太网约占 AI 后端交换机销售额的三分之二）[[S90054]](../../sources/bibliography.md#s90054)。英伟达在以色列有 5,000 余名员工，是其美国以外最大的研发基地 [[S21011]](../../sources/bibliography.md#s21011)。SAMR 于 2025 年 9 月初步认定英伟达违反了 2020 年的附加条件 [[S9505]](../../sources/bibliography.md#s9505)。
 
-![双面板图表。左：英伟达季度网络收入从 Q1FY24 的 $0.9B（估计）增至 Q2FY27 的约 $17.5B，为 Q1FY25 的 5.5 倍。右：网络收入占数据中心收入的比重在 Blackwell 计算产品放量期间降至 8%，随后随 NVLink、Spectrum-X 与 InfiniBand 规模扩大回升至约 20%。](../../assets/charts/06-networking-revenue-and-share.svg)
+![双面板图。左：英伟达季度网络收入从 Q1FY24 的 $0.9B（估计）增至 Q3FY27 的约 $21.0B，为 Q1FY25 的 6.6 倍。右：网络业务占数据中心收入的比例在 Blackwell 算力产品爬坡期间降至 8%，随后随 NVLink、Spectrum-X 与 InfiniBand 放量升至约 20%。](../../assets/charts/06-networking-revenue-and-share.svg)
 
 ## 1. 背景
 
@@ -38,7 +38,7 @@ timeline
     2020 : SAMR 附条件批准（4 月 16 日） : 交易交割（4 月 27 日）
     2023 : 推出 Spectrum-X 以太网
     2025 : SAMR 初步认定违规（9 月）
-    2026 : Q2 FY2027 网络收入约 $17.5B
+    2026 : Q3 FY2027 网络收入超过 $21B
 ```
 
 > [!TIP]
@@ -80,7 +80,7 @@ SAMR 的条件属于行为性而非结构性救济。英伟达保留了全部资
 
 ## 3. 结果（用数据说话）
 
-英伟达并不单独披露“Mellanox”业务线。公司表示，Mellanox 约占 FY2021 收入的 10%，即在被收购后的九个月内贡献约 $1.7B [[S418]](../../sources/bibliography.md#s418)[[S2]](../../sources/bibliography.md#s2)。英伟达未披露 FY2022–FY2023 的网络收入。从 FY2024 起，数据中心网络业务线开始可见：约 $8.6B（估计）、$13.0B，然后是 FY2026 的约 $31.4B [[S416]](../../sources/bibliography.md#s416)[[S402]](../../sources/bibliography.md#s402)。仅 FY2027 上半年就带来约 $32.3B [[S21009]](../../sources/bibliography.md#s21009)。
+英伟达并不单独披露“Mellanox”业务线。公司表示，Mellanox 约占 FY2021 收入的 10%，即在被收购后的九个月内贡献约 $1.7B [[S418]](../../sources/bibliography.md#s418)[[S2]](../../sources/bibliography.md#s2)。英伟达未披露 FY2022–FY2023 的网络收入。从 FY2024 起，数据中心网络业务线开始可见：约 $8.6B（估计）、$13.0B，然后是 FY2026 的约 $31.4B [[S416]](../../sources/bibliography.md#s416)[[S402]](../../sources/bibliography.md#s402)。仅 FY2027 上半年就带来约 $32.3B [[S21009]](../../sources/bibliography.md#s21009)，Q3 FY2027 又超过 $21B [[S91004]](../../sources/bibliography.md#s91004)。
 
 ![网络收入柱状图。Mellanox 独立运营时 2018 年收入 $1.09B，2019 年 $1.33B。2020 年 4 月交割后，英伟达网络业务 FY2021 约 $1.67B（估计：约 9 个月、约占收入 10%），FY2022-FY2023 未披露，随后 FY2024 约 $8.6B（估计）、FY2025 $13.0B、FY2026 约 $31.4B，约为 Mellanox 2019 年收入的 24 倍；仅 FY2027 上半年就带来约 $32.3B。该业务线目前还包括 Mellanox 从未销售过的 NVLink 交换机。](../../assets/charts/CS1-networking-before-after.svg)
 
@@ -102,7 +102,7 @@ SAMR 的条件属于行为性而非结构性救济。英伟达保留了全部资
 | 收购价 ÷ Mellanox 2019 年毛利 | 约 8.0 倍 | [[S21000]](../../sources/bibliography.md#s21000) |
 | FY2026 网络收入 vs Mellanox 2019 年收入 | 约 $31.4B vs $1.33B，约 24 倍 | [[S402]](../../sources/bibliography.md#s402)[[S21000]](../../sources/bibliography.md#s21000) |
 | [回收期](../glossary.md#payback-period)，看空情景（不折现 / 按 9% 折现） | FY2025 / FY2026 | 🔴 [[S21014]](../../sources/bibliography.md#s21014) |
-| 收购价占单季网络收入（Q2 FY2027）的比例 | 约 $17.5B 的约 39% | [[S408]](../../sources/bibliography.md#s408) |
+| 收购价占单季网络收入（Q3 FY2027）的比例 | 约 $21B 的约 33% | [[S91004]](../../sources/bibliography.md#s91004) |
 
 产品线的演变显示了这一业务在六年间走了多远。
 
@@ -114,9 +114,9 @@ SAMR 的条件属于行为性而非结构性救济。英伟达保留了全部资
 | 主要客户 | 超级计算机、云服务器网卡插槽 | 超大规模云厂商、AI 实验室、新兴云服务商（xAI、Meta、甲骨文（Oracle））[[S6000]](../../sources/bibliography.md#s6000)[[S6009]](../../sources/bibliography.md#s6009) |
 | 年收入 | $1.33B [[S21000]](../../sources/bibliography.md#s21000) | 约 $31.4B（FY2026），含 NVLink 交换机 [[S402]](../../sources/bibliography.md#s402) |
 
-这笔交易还改变了英伟达的销售内容。网络与计算捆绑出货：Q2 FY2027 每 $1 计算收入约带动 $0.24 网络收入（估计）[[S408]](../../sources/bibliography.md#s408)[[S405]](../../sources/bibliography.md#s405)。
+这笔交易还改变了英伟达的销售内容。网络与计算捆绑出货：Q3 FY2027 每 $1 计算收入约带动 $0.24 网络收入（估计：约 $21.0B 对约 $86.6B）[[S91004]](../../sources/bibliography.md#s91004)[[S91002]](../../sources/bibliography.md#s91002)。
 
-![英伟达每美元计算收入对应的网络收入（按季度）柱状图：Q1FY24 约 $0.28（估计），随着 Blackwell 计算产品先于其网络产品放量，Q4FY25 降至 $0.09，随后随 NVLink 交换托盘、Spectrum-X 以太网和 800G InfiniBand 与 GB200/GB300 机架一同出货，Q2FY27 回升至 $0.24（估计：网络 $17.5B 对计算 $71.5B）。网络收入包含 NVLink 纵向扩展交换机，因此这并非纯粹的横向扩展配套率。](../../assets/charts/06-networking-attach-per-compute.svg)
+![英伟达每美元计算收入对应的网络收入（按季度）柱状图：Q1FY24 约 $0.28（估计），随着 Blackwell 计算产品先于其网络产品放量，Q4FY25 降至 $0.09，随后随 NVLink 交换托盘、Spectrum-X 以太网和 800G InfiniBand 与 GB200/GB300 机架一同出货，Q3FY27 回升至 $0.24（估计：网络 $21.0B 对计算 $86.6B）。网络收入包含 NVLink 纵向扩展交换机，因此这并非纯粹的横向扩展配套率。](../../assets/charts/06-networking-attach-per-compute.svg)
 
 ## 4. 为何奏效（或为何未能奏效）
 

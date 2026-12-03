@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../case-studies/CS2-cuda-the-15-year-bet.md "English original")为准。
 
-<sub>案例研究 · 阅读约 15 分钟 · 最后核实：2026-11-05</sub>
+<sub>案例研究 · 阅读约 15 分钟 · 最后核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
@@ -122,7 +122,7 @@ CUDA 代码被编译为 [PTX](../glossary.md#ptx)，一种虚拟指令集。驱�
 | torch.compile + Triton | 内核生成 | 🟨 可移植到 AMD；最佳调优仍以英伟达优先 | [[S9021]](../../sources/bibliography.md#s9021)[[S578]](../../sources/bibliography.md#s578) |
 | JAX/XLA、TorchTPU | 面向 TPU 的全图编译 | 🟦 谷歌与 Anthropic 规模下的独立技术栈 | [[S595]](../../sources/bibliography.md#s595)[[S553]](../../sources/bibliography.md#s553) |
 | Mojo/MAX（Modular） | 可移植内核与推理服务 | 🟦 早期阶段；仅有厂商自测基准 | [[S9022]](../../sources/bibliography.md#s9022)[[S9023]](../../sources/bibliography.md#s9023) |
-| ROCm/HIP | AMD 上的类 CUDA API | 头部模型 🟨（滞后 26 天）；覆盖广度 🟥（26/36） | [[S633]](../../sources/bibliography.md#s633)[[S586]](../../sources/bibliography.md#s586) |
+| ROCm/HIP | AMD 上的类 CUDA API | 头部模型 🟨（滞后 26 天）；覆盖广度 🟥（26/36）；ROCm 10.2（2026 年 11 月），约每六周发布一版 | [[S633]](../../sources/bibliography.md#s633)[[S586]](../../sources/bibliography.md#s586)[[S91033]](../../sources/bibliography.md#s91033) |
 | vLLM、SGLang 插件 | 按厂商适配的推理服务引擎 | 🟨 已支持 TPU、昇腾、Gaudi | [[S580]](../../sources/bibliography.md#s580)[[S582]](../../sources/bibliography.md#s582) |
 
 ![对数坐标水平条形图，显示 AMD ROCm 落后英伟达 CUDA 的程度：平台 1.0 晚了 3,227 天（约 8.8 年）（2007 年 6 月对 2016 年 4 月）；FP4 支持晚了 236 天（约 8 个月）（2025 年 1 月的 CUDA 12.8 对 2025 年 9 月的 ROCm 7.0）；DeepSeek-V4-Pro 的可用推理服务比 CUDA 的首日方案晚 26 天（2026 年 4 月至 5 月）。每次差距大约缩短为上一次的十分之一，但每出现一个新模型，差距仍会重现。](../../assets/charts/09-rocm-lag-behind-cuda.svg)

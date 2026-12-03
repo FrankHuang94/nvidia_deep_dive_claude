@@ -3,15 +3,22 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../cross-cutting/15-competitive-landscape/china.md "English original")为准。
 
-<sub>跨层专题 15 · 竞争格局 · 阅读约 16 分钟 · 最后核实：2026-11-05</sub>
+<sub>跨层专题 15 · 竞争格局 · 阅读约 16 分钟 · 最后核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
 - **对英伟达（NVIDIA）而言，中国如今已是一个独立的市场。** 中国占英伟达收入的比重从 FY2022 的 26.4% 降至 FY2026 的 9.1%，
-  FY2027 各季度为 5.6–8.2%；公司指引已剔除中国数据中心计算业务，而据报道，在缴纳 25% 分成的许可证下销售的 H200
-  不到 Q2 FY2027 数据中心收入的 1% 🟡 [[S2]](../../../sources/bibliography.md#s2)[[S401]](../../../sources/bibliography.md#s401)[[S90070]](../../../sources/bibliography.md#s90070)[[S90069]](../../../sources/bibliography.md#s90069)[[S90032]](../../../sources/bibliography.md#s90032)[[S26009]](../../../sources/bibliography.md#s26009)。
+  Q1–Q2 FY2027 为 5.6–8.2%；据报道，在缴纳 25% 分成的许可证下销售的 H200 不到 Q2 FY2027
+  数据中心收入的 1% 🟡 [[S2]](../../../sources/bibliography.md#s2)[[S401]](../../../sources/bibliography.md#s401)[[S90070]](../../../sources/bibliography.md#s90070)[[S90069]](../../../sources/bibliography.md#s90069)[[S90032]](../../../sources/bibliography.md#s90032)[[S26009]](../../../sources/bibliography.md#s26009)。Q3 FY2027，英伟达确认了 $2.4B
+  获许可的 Hopper 数据中心产品对华销售（约占数据中心收入的 2.2%），随后停止出货；Q4 指引假设中国数据中心
+  计算收入为零 [[S91002]](../../../sources/bibliography.md#s91002)[[S91043]](../../../sources/bibliography.md#s91043)[[S91001]](../../../sources/bibliography.md#s91001)。
+- **2026 年 11 月，华盛顿再度收紧。** BIS 的一项规则如今覆盖总部位于中国的企业对大规模算力的远程访问，并要求晶圆代工厂
+  推定芯片受管制；路透社报道称，台积电已要求中国设计公司在未获许可的情况下停止 16 nm 及以下制程的订单
+  🟡 [[S91041]](../../../sources/bibliography.md#s91041)[[S91044]](../../../sources/bibliography.md#s91044)。Blackwell 仍未获许可；美国总统表示，或许会在两三年内允许对华销售
+  🟡 [[S91048]](../../../sources/bibliography.md#s91048)。
 - **华为是主要受益者。** 华为预计 2026 年 AI 芯片收入 ~$12B，较 2025 年的 ~$7.5B 增长 ~60%，
-  并计划今年出货 ~750k 颗昇腾（Ascend）950PR 芯片 🟡 [[S15527]](../../../sources/bibliography.md#s15527)。
+  并计划今年出货 ~750k 颗昇腾（Ascend）950PR 芯片 🟡 [[S15527]](../../../sources/bibliography.md#s15527)。瑞银（UBS）预测国内供应商在中国 AI 芯片市场的
+  份额将在 2027 年达到 83%、2028 年达到 88%，而中国移动首次超节点招标（20,480 张卡）由华为合作伙伴中标 🟡 [[S91051]](../../../sources/bibliography.md#s91051)[[S91052]](../../../sources/bibliography.md#s91052)。
 - **按单芯片计，华为仍然落后。** 昇腾 950 标称 1 [PFLOPS](../../glossary.md#flops) [FP8](../../glossary.md#fp8)，是中国此前可采购的 H20 的 ~3.4 倍，但只有
   获许可的 H200 的一半左右；即便是 2028 年的昇腾 970（4 PFLOPS），也仍落后于 2026 年的 Rubin（17.5）~4.4 倍 [[S163]](../../../sources/bibliography.md#s163)[[S26003]](../../../sources/bibliography.md#s26003)[[S90006]](../../../sources/bibliography.md#s90006)。
 - **华为以规模和电力作为应对。** CloudMatrix 384 提供 ~300 PF 稠密 [BF16](../../glossary.md#bf16) 算力，而 GB200 [NVL72](../../glossary.md#nvl72) 为 ~180 PF，但功耗为
@@ -33,6 +40,11 @@
 这堵墙是两国政府共同筑起的。华盛顿设定了 [TPP](../../glossary.md#tpp) 门槛，限制了英伟达可销售的产品；而当这些受限产品
 进入市场后，北京又引导买家转向国产芯片。完整的历史以及对英伟达收入的
 影响，见 [CS6 · 中国出口管制：H20 及之后](../../case-studies/CS6-china-export-controls-h20-and-beyond.md)。
+2026 年 11 月，华盛顿把这堵墙进一步加高。BIS 的一项临时最终规则规定：海外数据中心向总部位于中国的企业提供超过 12M 聚合 TPP
+的算力须获得许可；对印度尼西亚、马来西亚、新加坡、泰国和巴西新增许可要求；晶圆代工厂须推定芯片受管制，除非设计方已获批准，
+而总部位于中国的设计公司无法获批 [[S91041]](../../../sources/bibliography.md#s91041)；中国商务部威胁将采取反制措施 [[S91042]](../../../sources/bibliography.md#s91042)。随后，商务部将一家美国官员
+怀疑涉及芯片转运的新加坡云服务公司列入[实体清单](../../glossary.md#entity-list) [[S91046]](../../../sources/bibliography.md#s91046)，英伟达据报道暂停了向四个东南亚国家
+出货 AI 服务器 🟡 [[S91047]](../../../sources/bibliography.md#s91047)。商务部记录显示，共 21 份许可涵盖 >879,000 颗英伟达和 AMD AI 芯片对华出口 [[S91016]](../../../sources/bibliography.md#s91016)。
 
 ```mermaid
 timeline
@@ -44,7 +56,7 @@ timeline
     2025 年 9 月 : 中国监管机构要求买家避免采购英伟达产品
     2025 年 11 月 : 国资数据中心必须使用国产芯片
     2025 年 12 月 : H200 获准出口，25% 归美国政府
-    2026 : 少量 H200 许可证，已收到采购订单 : H200 不到 Q2 FY2027 数据中心收入的 1%
+    2026 : 少量 H200 许可证，已收到采购订单 : H200 不到 Q2 FY2027 数据中心收入的 1% : Q3 FY2027 Hopper 收入 $2.4B 后停止出货 : 11 月远程访问规则
 ```
 
 ![各加速器 TPP（美国出口管制指标）的水平柱状图，虚线标出 4,800 的许可证门槛。英伟达 B200 36,000；H200 15,832；H800 15,832（NVLink 降至 400 GB/s）；H100 15,832；A800 4,992（NVLink 400 GB/s）；A100 4,992；H20 2,368，配备 96 GB、4.0 TB/s 的 HBM；华为昇腾 910C 纸面约 12,800（FP16），昇腾 950PR 约 8,000（FP8）。H20 的算力远低于门槛线，但保留了比 H100 更高的内存带宽。](../../../assets/charts/CS6-china-parts-tpp.svg)
@@ -117,7 +129,7 @@ timeline
 
 | 公司 | 产品 | 2026 年数据点 | 资本市场 | 来源 |
 |---|---|---|---|---|
-| 寒武纪 | 思元（MLU）训练与推理加速器 | 上半年收入 6.0B 元（+108%），净利润 2.3B 元；存货 8.25B 元 | 科创板上市 | [[S15522]](../../../sources/bibliography.md#s15522)[[S15521]](../../../sources/bibliography.md#s15521)[[S165]](../../../sources/bibliography.md#s165) |
+| 寒武纪 | 思元（MLU）训练与推理加速器 | 上半年收入 6.0B 元（+108%），净利润 2.3B 元；存货 8.25B 元；第三季度收入 3.53B 元（+104%），受 HBM 与中芯国际产能制约 🟡 | 科创板上市 | [[S15522]](../../../sources/bibliography.md#s15522)[[S15521]](../../../sources/bibliography.md#s15521)[[S165]](../../../sources/bibliography.md#s165)[[S91054]](../../../sources/bibliography.md#s91054) |
 | 海光 | x86 授权 CPU 和 DCU 加速器 | 上半年收入 9.1B 元（+67%） | 科创板上市；与中科曙光（Sugon）的合并于 2025 年 12 月终止 | [[S15525]](../../../sources/bibliography.md#s15525)[[S15526]](../../../sources/bibliography.md#s15526) |
 | 摩尔线程 | GPU（图形 + AI） | 上半年收入 1.7B 元（+147%） | 2025 年 12 月科创板 IPO（募资 ~$1.1B） | [[S15523]](../../../sources/bibliography.md#s15523)[[S15539]](../../../sources/bibliography.md#s15539) |
 | 沐曦 | 面向 AI 和 HPC 的 GPU | 上半年盈利；收入报道不一 | 2025 年 12 月科创板 IPO（募资 ~4.2B 元） | [[S15524]](../../../sources/bibliography.md#s15524)[[S15540]](../../../sources/bibliography.md#s15540) |
@@ -138,7 +150,8 @@ DeepSeek 的 V4 预览版（2026-04-24）以开放权重形式发布了 V4-Pro�
 使用了华为昇腾，并针对推理适配了昇腾超节点 [[S90079]](../../../sources/bibliography.md#s90079)。V4-Pro 的
 定价为每百万输出 token ~$3.48，DeepSeek 表示，在 950PR 超节点于 2026 年下半年大规模出货之前，吞吐量
 仍将受限 [[S90080]](../../../sources/bibliography.md#s90080)。SemiAnalysis 从第 0 天起就跟踪了 V4 在华为硬件上与 GB300 NVL72 上的服务表现 [[S633]](../../../sources/bibliography.md#s633)
-（[CS5 · DeepSeek 时刻与效率冲击](../../case-studies/CS5-deepseek-moment-and-efficiency-shock.md)）。
+（[CS5 · DeepSeek 时刻与效率冲击](../../case-studies/CS5-deepseek-moment-and-efficiency-shock.md)）。另有爆料称 DeepSeek 将在
+约 160,000 颗昇腾 950DT 芯片上预训练 V5，但 DeepSeek 和华为均未证实 🔴 [[S91053]](../../../sources/bibliography.md#s91053)。
 
 软件栈虽较单薄，但是开放的：CANN 已于 2025 年 8 月开源 [[S10537]](../../../sources/bibliography.md#s10537)；华为称外部开发者
 占 CANN 社区的 61%（公司口径）[[S13523]](../../../sources/bibliography.md#s13523)；[PyTorch](../../glossary.md#pytorch)（torch_npu）、[vLLM](../../glossary.md#vllm)（vllm-ascend）和 llama.cpp 均支持
@@ -167,8 +180,8 @@ DeepSeek 的 V4 预览版（2026-04-24）以开放权重形式发布了 V4-Pro�
 ## 它们最有力的论据，以及差距缩小了多少
 
 **最有力的论据：** 在中国，华为无需击败 Rubin。它只需要做到可获得、有政策支持、在系统层面
-够用——而在这三点上它都领先于英伟达：英伟达获准销售的最佳产品需缴纳 25% 的分成，且其
-买家被要求避免采购 [[S90032]](../../../sources/bibliography.md#s90032)[[S26006]](../../../sources/bibliography.md#s26006)[[S26007]](../../../sources/bibliography.md#s26007)。
+够用——而在这三点上它都领先于英伟达：英伟达获准销售的最佳产品曾需缴纳 25% 的分成，其
+买家曾被要求避免采购，而其获许可的出货已于 2026 年 11 月停止 [[S90032]](../../../sources/bibliography.md#s90032)[[S26006]](../../../sources/bibliography.md#s26006)[[S26007]](../../../sources/bibliography.md#s26007)[[S91043]](../../../sources/bibliography.md#s91043)。
 
 **差距缩小了多少：** 在中国市场，已缩小了大半（华为 2026 年的预期约为英伟达
 FY2025 中国收入峰值的一半）[[S15527]](../../../sources/bibliography.md#s15527)[[S401]](../../../sources/bibliography.md#s401)。在中国以外，几乎没有缩小：华为芯片并未在海外大规模销售，且

@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../case-studies/CS6-china-export-controls-h20-and-beyond.md "English original")为准。
 
-<sub>案例研究 · 阅读约 14 分钟 · 最后核实：2026-11-05</sub>
+<sub>案例研究 · 阅读约 14 分钟 · 最后核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
@@ -11,8 +11,9 @@
 - **英伟达一次次按规则重新设计产品。** 2022 年 10 月的规则要求，[TPP](../glossary.md#tpp) 超过 4,800 且芯片间带宽超过 600 GB/s 的芯片须获得许可；英伟达以 A800/H800 应对（NVLink 降至 400 GB/s）。2023 年 10 月的规则堵上了这一缺口，英伟达随即推出 TPP 约 2,400 的 H20，约为 H200 的 1/7 [[S26002]](../../sources/bibliography.md#s26002)[[S26001]](../../sources/bibliography.md#s26001)[[S26003]](../../sources/bibliography.md#s26003)。
 - **合规芯片曾在一段时间内守住了收入金额。** 按客户总部口径，中国收入在 FY2025 达到 $25.0B 的峰值，尽管其占比已在下降 [[S401]](../../sources/bibliography.md#s401)。
 - **2025 年 4 月的许可要求造成 $4.5B 损失。** 该要求“在可预见的未来”适用于 H20，迫使英伟达在 Q1 FY2026 计提 $4.5B 的存货及采购义务费用。GAAP 毛利率降至 60.5 % [[S90081]](../../sources/bibliography.md#s90081)[[S90082]](../../sources/bibliography.md#s90082)[[S444]](../../sources/bibliography.md#s444)。
-- **许可附带分成恢复，北京却说不。** H20 许可于 2025 年 8 月恢复，条件是将收入的 15 % 上缴美国政府；H200 于 2025 年 12 月获准销售，分成比例为 25 % [[S26004]](../../sources/bibliography.md#s26004)[[S90032]](../../sources/bibliography.md#s90032)。北京随后要求买家避免采购英伟达产品，并引导国家资助的数据中心转用国产芯片 [[S26006]](../../sources/bibliography.md#s26006)[[S26007]](../../sources/bibliography.md#s26007)。英伟达的文件显示尚未确认任何 H200 收入；媒体报道称 Q2 FY2027 对华 H200 销售额不到数据中心收入的 1 %（🟡）。业绩指引仍将中国数据中心计算业务排除在外 [[S90081]](../../sources/bibliography.md#s90081)[[S26009]](../../sources/bibliography.md#s26009)[[S405]](../../sources/bibliography.md#s405)。
-- **份额崩塌，但英伟达仍在增长。** 中国在 FY2026 收入中的占比降至 9.1 %，在 FY2027 各季度为 5.6–8.2 %，而总收入增长了 65 % [[S401]](../../sources/bibliography.md#s401)[[S90070]](../../sources/bibliography.md#s90070)[[S90069]](../../sources/bibliography.md#s90069)[[S1]](../../sources/bibliography.md#s1)。长期代价在于，一个本土竞争对手如今拥有了受保护的市场。华为昇腾路线图以及 DeepSeek V4 对昇腾的支持就是证据 [[S90042]](../../sources/bibliography.md#s90042)[[S90079]](../../sources/bibliography.md#s90079)。
+- **许可附带分成恢复，北京却说不。** H20 许可于 2025 年 8 月恢复，条件是将收入的 15 % 上缴美国政府；H200 于 2025 年 12 月获准销售，分成比例为 25 % [[S26004]](../../sources/bibliography.md#s26004)[[S90032]](../../sources/bibliography.md#s90032)。北京随后要求买家避免采购英伟达产品，并引导国家资助的数据中心转用国产芯片 [[S26006]](../../sources/bibliography.md#s26006)[[S26007]](../../sources/bibliography.md#s26007)。截至 Q2 FY2027，英伟达的文件显示尚未确认任何 H200 收入，而媒体报道称对华 H200 销售额不到数据中心收入的 1 %（🟡）[[S90081]](../../sources/bibliography.md#s90081)[[S26009]](../../sources/bibliography.md#s26009)。Q3 FY2027，英伟达确认了 $2.4B 获许可的 Hopper 数据中心产品对华销售（约占数据中心收入的 2.2 %），随后停止出货；Q4 指引假设中国数据中心计算收入为零 [[S91002]](../../sources/bibliography.md#s91002)[[S91043]](../../sources/bibliography.md#s91043)[[S91001]](../../sources/bibliography.md#s91001)。
+- **随后华盛顿再度收紧。** 2026 年 11 月，BIS 的一项规则把管制扩展到海外数据中心的远程访问以及晶圆代工环节的核查，商务部将一家美国官员怀疑涉及芯片转运的新加坡云服务公司列入[实体清单](../glossary.md#entity-list)，英伟达据报道暂停了向四个东南亚国家出货 AI 服务器（🟡）[[S91041]](../../sources/bibliography.md#s91041)[[S91046]](../../sources/bibliography.md#s91046)[[S91047]](../../sources/bibliography.md#s91047)。针对芯片转运的国会调查仍在进行（🟡）[[S91014]](../../sources/bibliography.md#s91014)。
+- **份额崩塌，但英伟达仍在增长。** 中国在 FY2026 收入中的占比降至 9.1 %，在 Q1–Q2 FY2027 为 5.6–8.2 %，而总收入增长了 65 % [[S401]](../../sources/bibliography.md#s401)[[S90070]](../../sources/bibliography.md#s90070)[[S90069]](../../sources/bibliography.md#s90069)[[S1]](../../sources/bibliography.md#s1)。长期代价在于，一个本土竞争对手如今拥有了受保护的市场。华为昇腾路线图以及 DeepSeek V4 对昇腾的支持就是证据 [[S90042]](../../sources/bibliography.md#s90042)[[S90079]](../../sources/bibliography.md#s90079)。
 
 ![中国占英伟达收入比重的双面板图。左，按财年、旧账单地口径：FY2019 23.9%，FY2020 25.0%，FY2021 23.3%，FY2022 26.4%，FY2023 21.4%，FY2024 16.9%，FY2025 13.1%；按新的客户总部口径：FY2024 20.2%，FY2025 19.2%（$25.0B，金额峰值），FY2026 9.1%（$19.7B）。右，按季度、总部口径：Q1 FY2026 为 21.9%，H20 许可要求出台后的 Q2 FY2026 为 8.6%，Q1 FY2027 为 5.6%，Q2 FY2027 为 8.2%（全平台，含游戏）。](../../assets/charts/CS6-china-revenue-share.svg)
 
@@ -28,6 +29,7 @@
 | 2023 年 10 月 17 日 | 取消带宽测试；TPP ≥ 4,800，或 TPP ≥ 1,600 且[性能密度](../glossary.md#performance-density) ≥ 5.92 | H20：算力削减约 85 %，保留内存和 NVLink | [[S26000]](../../sources/bibliography.md#s26000)[[S26003]](../../sources/bibliography.md#s26003) |
 | 2025 年 4 月 | H20 及内存或互连带宽相当的产品：“在可预见的未来”需要许可 | 计提 $4.5B 费用；已无合规的数据中心产品 | [[S90081]](../../sources/bibliography.md#s90081) |
 | 2025 年 12 月 – 2026 年 1 月 | H200 可向获批买家发放许可，收入的 25 % 上缴美国政府 | H200 恢复生产（2026 年 3 月） | [[S90032]](../../sources/bibliography.md#s90032)[[S90033]](../../sources/bibliography.md#s90033) |
+| 2026 年 11 月（临时最终规则） | 远程访问：海外数据中心向总部位于中国的企业提供 > 12M 聚合 TPP 的算力；对印度尼西亚、马来西亚、新加坡、泰国和巴西新增许可要求；晶圆代工厂和[封测厂（OSAT）](../glossary.md#osat)须推定芯片受管制，除非设计方已获批准 | 对华获许可 Hopper 出货停止；据报道暂停向四个东南亚国家出货 AI 服务器（🟡） | [[S91041]](../../sources/bibliography.md#s91041)[[S91043]](../../sources/bibliography.md#s91043)[[S91047]](../../sources/bibliography.md#s91047) |
 
 机制至关重要。每条规则都针对一项物理属性，而每款[合规型号（compliant SKU）](../glossary.md#compliant-sku)恰好削减这一项属性，其余全部保留。2022 年的规则衡量互连，所以 A800 和 H800 保留了完整算力。2023 年的规则衡量算力，所以 H20 保留了 96 GB、约 4.0 TB/s 的[高带宽内存（HBM）](../glossary.md#hbm)以及 900 GB/s 的 [NVLink](../glossary.md#nvlink)。其内存带宽甚至高于 H100 [[S26003]](../../sources/bibliography.md#s26003)。对于以[解码（decode）](../glossary.md#decode)为主、受内存带宽而非算力限制的推理工作负载，H20 是一款比其 TPP 所显示的更好的产品。这正是中国云厂商大量采购它的原因。
 
@@ -54,7 +56,7 @@ timeline
     2023 : 10 月规则新增性能密度 : A800 与 H800 被纳入管制 : 设计 H20
     2024 : H20 大批量出货 : 中国收入攀升
     2025 : 4 月 H20 需许可并计提 $4.5B : 8 月 H20 获许可但须分成 15% : 9 月 SAMR 认定与网信办指令 : 11 月国家资助数据中心转向国产 : 12 月 H200 获准但须分成 25%
-    2026 : 1 月 BIS 框架 : 2 月小批量 H200 许可 : 3 月 H200 订单与恢复生产 : 8 月 H200 不足数据中心收入 1%
+    2026 : 1 月 BIS 框架 : 2 月小批量 H200 许可 : 3 月 H200 订单与恢复生产 : 8 月 H200 不足数据中心收入 1% : 11 月确认 $2.4B Hopper 收入后停止出货 : 11 月远程访问规则与实体清单行动
 ```
 
 ## 2. 决策
@@ -65,11 +67,13 @@ timeline
 
 **华盛顿的决策（2025 年 4 月）：堵上带宽漏洞。** H20 许可要求在季度中途出台。英伟达为 H20 存货和采购义务计提了 $4.5B 费用。Q1 FY2026 有 $2.5B 的订单无法发货，Q2 展望中约有 $8.0B 的 H20 收入被剔除 [[S444]](../../sources/bibliography.md#s444)[[S90082]](../../sources/bibliography.md#s90082)。GAAP 毛利率降至 60.5 %，剔除该费用后为 71.3 % [[S444]](../../sources/bibliography.md#s444)。
 
-![英伟达季度毛利率折线图：GAAP 毛利率在 Q2FY23 触底至 43.5%（游戏业务存货费用），在 Hopper 放量期间升至 75% 以上，Q1 FY2026 因 $4.5B 的 H20 出口管制费用降至 60.5%（剔除该费用的非 GAAP 毛利率为 71.3%），Q2FY27 约为 75%。](../../assets/charts/13-gross-margin-trend.svg)
+![英伟达季度毛利率折线图：GAAP 毛利率在 Q2FY23 触底于 43.5%（游戏库存费用），在 Hopper 爬坡期间升至 75% 以上，Q1 FY2026 因 $4.5B 的 H20 出口管制费用降至 60.5%（剔除该项的非 GAAP 毛利率为 71.3%），Q3FY27 约为 75%。](../../assets/charts/13-gross-margin-trend.svg)
 
 **华盛顿的第二项决策（2025 年 8–12 月）：可以卖，但要分成。** 部分 H20 出货的许可附带了一项不同寻常的[出口收入分成](../glossary.md#export-revenue-share)。美国总统表示，英伟达将把 H20 对华收入的 15 % 支付给美国政府（AMD 的 MI308 适用相同条款）[[S26004]](../../sources/bibliography.md#s26004)。2025 年 12 月，H200 获准向获批买家销售，收入的 25 % 上缴政府。BIS 于 2026 年 1 月发布许可框架，英伟达于 2 月获得一份小批量许可 [[S90032]](../../sources/bibliography.md#s90032)[[S90083]](../../sources/bibliography.md#s90083)。
 
 **北京的决策：不买。** 2025 年 8 月，中国当局劝阻采购 H20，尤其是用于政府相关工作 [[S26005]](../../sources/bibliography.md#s26005)。2025-09-15，反垄断监管机构[国家市场监督管理总局（SAMR）](../glossary.md#samr)发布初步认定，称英伟达在其 Mellanox 承诺方面违反了反垄断法 [[S9505]](../../sources/bibliography.md#s9505)[[S90081]](../../sources/bibliography.md#s90081)。两天后，国家互联网信息办公室（CAC）要求字节跳动和阿里巴巴取消 RTX Pro 6000D 订单 [[S26006]](../../sources/bibliography.md#s26006)。11 月，新的国家资助数据中心被要求只使用国产芯片，完工不足 30 % 的项目被要求拆除外国芯片 [[S26007]](../../sources/bibliography.md#s26007)。
+
+**华盛顿的第三项决策（2026 年 11 月）：堵上侧门。** BIS 的一项临时最终规则（2026-11-16 发布，11-19 正式刊发）规定：海外数据中心向总部位于中国的企业提供大规模算力（> 12M 聚合 TPP）须获得许可；对印度尼西亚、马来西亚、新加坡、泰国和巴西新增许可要求；晶圆代工厂和封测厂须推定芯片受管制，除非设计方已获批准，而总部位于中国的设计公司不具备资格。各来源对生效日期的说法不一 [[S91041]](../../sources/bibliography.md#s91041)。中国商务部表示“坚决反对”该规则，并威胁采取未具体说明的反制措施 [[S91042]](../../sources/bibliography.md#s91042)。路透社报道称，台积电（TSMC）已要求中国设计公司在未获美国许可的情况下停止 16 nm 及以下制程的订单；台积电未予证实（🟡）[[S91044]](../../sources/bibliography.md#s91044)。2026-11-23，商务部将一家美国官员怀疑涉及芯片转运的新加坡云服务公司及其六家关联公司列入实体清单；由司法部牵头的刑事调查仍在进行，尚未提起指控，而英伟达早在 2025 年 6 月就已将该公司列入禁售名单 [[S91046]](../../sources/bibliography.md#s91046)。据报道，英伟达随后要求戴尔（Dell）、超微（Supermicro）等公司在核查合作伙伴合规情况期间，暂停向马来西亚、新加坡、泰国和印度尼西亚出货 AI 服务器（🟡）[[S91047]](../../sources/bibliography.md#s91047)。Blackwell 仍未获许可：美国财政部长表示无需对英伟达施加进一步限制，美国总统称或许会在两三年内允许 Blackwell 对华销售，且未见关于 B30A 的决定（🟡）[[S91045]](../../sources/bibliography.md#s91045)[[S91048]](../../sources/bibliography.md#s91048)。
 
 ```mermaid
 stateDiagram-v2
@@ -94,17 +98,19 @@ stateDiagram-v2
 | H800 | 2023 | NVLink 900 → 400 GB/s；DeepSeek-V3 在 2,048 张该卡上训练 | 被 2023 年 10 月规则纳入管制 [[S26001]](../../sources/bibliography.md#s26001)[[S34007]](../../sources/bibliography.md#s34007) |
 | H20 | 2024 | 算力约为 H100 的 15 %；保留 96 GB HBM3 | 需许可（2025 年 4 月）、15 % 分成（2025 年 8 月）、遭北京抵制 [[S90081]](../../sources/bibliography.md#s90081)[[S26004]](../../sources/bibliography.md#s26004)[[S26005]](../../sources/bibliography.md#s26005) |
 | RTX Pro 6000D | 2025 | 工作站级产品 | 网信办要求买家取消订单（2025 年 9 月）[[S26006]](../../sources/bibliography.md#s26006) |
-| H200 | 2025–26 | 完整 Hopper；141 GB HBM3E | 25 % 分成；据报道不到 Q2 FY2027 数据中心收入的 1 % [[S90032]](../../sources/bibliography.md#s90032)[[S26009]](../../sources/bibliography.md#s26009) |
+| H200 | 2025–26 | 完整 Hopper；141 GB HBM3E | 25 % 分成；据报道不到 Q2 FY2027 数据中心收入的 1 %；Q3 FY2027 获许可 Hopper 销售 $2.4B，随后停止出货 [[S90032]](../../sources/bibliography.md#s90032)[[S26009]](../../sources/bibliography.md#s26009)[[S91043]](../../sources/bibliography.md#s91043) |
 
 ## 3. 结果（用数据说话）
 
-**收入。** 按总部口径，中国收入从 FY2025 的 $25.0B（19.2 %）降至 FY2026 的 $19.7B（9.1 %）[[S401]](../../sources/bibliography.md#s401)。Q1 FY2027 为 $4.55B（5.6 %）[[S90070]](../../sources/bibliography.md#s90070)，Q2 FY2027 约为 $7.9B（8.2 %）[[S90069]](../../sources/bibliography.md#s90069)[[S26014]](../../sources/bibliography.md#s26014)。该数据涵盖所有平台，包括游戏和汽车。数据中心部分接近于零：自 FY2026 起，英伟达的业绩指引已将中国数据中心计算业务排除在外 [[S405]](../../sources/bibliography.md#s405)。
+**收入。** 按总部口径，中国收入从 FY2025 的 $25.0B（19.2 %）降至 FY2026 的 $19.7B（9.1 %）[[S401]](../../sources/bibliography.md#s401)。Q1 FY2027 为 $4.55B（5.6 %）[[S90070]](../../sources/bibliography.md#s90070)，Q2 FY2027 约为 $7.9B（8.2 %）[[S90069]](../../sources/bibliography.md#s90069)[[S26014]](../../sources/bibliography.md#s26014)。该数据涵盖所有平台，包括游戏和汽车。截至 Q2 FY2027，数据中心部分接近于零：自 FY2026 起，英伟达的业绩指引已将中国数据中心计算业务排除在外 [[S405]](../../sources/bibliography.md#s405)。
 
-**H200 迄今的情况。** 据报道，北京在黄仁勋 2026 年 1 月访华期间批准了第一批 H200 进口，但同时据报道海关人员被告知这些芯片不予放行（🟡）[[S26011]](../../sources/bibliography.md#s26011)。英伟达的文件称迄今尚未确认任何 H200 收入 [[S90081]](../../sources/bibliography.md#s90081)。而媒体对 Q2 FY2027 业绩的报道则称，对中国买家的 H200（Hopper）销售额不到数据中心收入的 1 %，并因中方反对而受阻（🟡）[[S90011]](../../sources/bibliography.md#s90011)[[S26009]](../../sources/bibliography.md#s26009)。另有报道称计提了约 $400M 的 H200 过剩存货准备（🟡）[[S26010]](../../sources/bibliography.md#s26010)，且英伟达据报道已将原本面向中国的 H200 产能转给 Vera Rubin（🟡）[[S26012]](../../sources/bibliography.md#s26012)。关于是否确认了任何 H200 收入，公司文件与媒体报道存在矛盾。无论如何，Q2 FY2027 只是涓滴出货，而非市场重新开放。
+**H200 迄今的情况。** 据报道，北京在黄仁勋 2026 年 1 月访华期间批准了第一批 H200 进口，但同时据报道海关人员被告知这些芯片不予放行（🟡）[[S26011]](../../sources/bibliography.md#s26011)。英伟达截至 Q2 FY2027 的文件称尚未确认任何 H200 收入 [[S90081]](../../sources/bibliography.md#s90081)。而媒体对 Q2 FY2027 业绩的报道则称，对中国买家的 H200（Hopper）销售额不到数据中心收入的 1 %，并因中方反对而受阻（🟡）[[S90011]](../../sources/bibliography.md#s90011)[[S26009]](../../sources/bibliography.md#s26009)。另有报道称计提了约 $400M 的 H200 过剩存货准备（🟡）[[S26010]](../../sources/bibliography.md#s26010)，且英伟达据报道已将原本面向中国的 H200 产能转给 Vera Rubin（🟡）[[S26012]](../../sources/bibliography.md#s26012)。关于是否确认了任何 H200 收入，公司文件与媒体报道存在矛盾。无论如何，Q2 FY2027 只是涓滴出货，而非市场重新开放。Q3 FY2027 短暂出现变化：英伟达确认了 $2.4B 获许可的 Hopper 数据中心产品对华销售（约占 $107.6B 的 2.2 %），随后表示已不再出货，Q4 指引也假设为零 [[S91002]](../../sources/bibliography.md#s91002)[[S91043]](../../sources/bibliography.md#s91043)。众议院外交事务委员会主席公布的商务部记录显示，共 21 份许可（2025 年 12 月和 2026 年 5 月）涵盖 > 879,000 颗英伟达和 AMD AI 芯片对华出口，而申请总量 > 3.4M 颗 [[S91016]](../../sources/bibliography.md#s91016)。
 
-**英伟达整体。** 这一损失在总数中几乎看不出来。FY2026 收入为 $215.9B（+65 %），Q2 FY2027 为 $96.2B（同比 +106 %）[[S1]](../../sources/bibliography.md#s1)[[S405]](../../sources/bibliography.md#s405)。总部不在美国的客户在 Q1 FY2027 收入中的占比降至 22 %，一年前为 42 % [[S90070]](../../sources/bibliography.md#s90070)。毛利率恢复至约 75 % [[S90011]](../../sources/bibliography.md#s90011)。
+**英伟达整体。** 这一损失在总数中几乎看不出来。FY2026 收入为 $215.9B（+65 %），Q2 FY2027 为 $96.2B（同比 +106 %），Q3 FY2027 为 $115.8B（同比 +103 %）[[S1]](../../sources/bibliography.md#s1)[[S405]](../../sources/bibliography.md#s405)[[S91001]](../../sources/bibliography.md#s91001)。总部不在美国的客户在 Q1 FY2027 收入中的占比降至 22 %，一年前为 42 % [[S90070]](../../sources/bibliography.md#s90070)。毛利率恢复至约 75 %（Q3 FY2027 GAAP 毛利率为 74.8 %）[[S90011]](../../sources/bibliography.md#s90011)[[S91001]](../../sources/bibliography.md#s91001)。
 
-**中国的 AI 技术栈。** 黄仁勋表示，英伟达在中国的市场份额“从 95 % 降到了 0 %”。同时引用的伯恩斯坦（Bernstein）估计显示，英伟达在中国 AI 芯片市场的份额从 2024 年的 66 % 降至约 8 % [[S26008]](../../sources/bibliography.md#s26008)。华为发布了[华为昇腾（Ascend）](../glossary.md#huawei-ascend) 950PR（2026 年第一季度）和 950DT（2026 年第四季度），以及 Atlas 950 [SuperPoD](../glossary.md#superpod)：8,192 颗芯片，8 EF FP8 [[S90042]](../../sources/bibliography.md#s90042)[[S341]](../../sources/bibliography.md#s341)。在华为全联接大会 2026 上，华为将昇腾 960DT 提前至 2027 年第一季度，并称 Atlas 950 SuperPoD 已大规模商用（公司宣称）[[S567]](../../sources/bibliography.md#s567)。DeepSeek 2026 年 4 月发布的 V4 预览版在 V4-Flash 的部分训练中使用了昇腾，并为推理适配了昇腾超节点，同时提及高端算力受限 [[S90079]](../../sources/bibliography.md#s90079)[[S90080]](../../sources/bibliography.md#s90080)。华为还开源了其 [CANN](../glossary.md#cann) 软件栈 [[S13521]](../../sources/bibliography.md#s13521)。
+**芯片转运调查。** 2026-11-12，黄仁勋在媒体报道其私人关系后辞去 CEO 职务，报道将其中一段关系与一名据报道被美国官员怀疑参与将英伟达芯片转运至中国的人士联系起来（🟡）；董事会于 2026-11-23 恢复其职务，并成立了国家安全与出口管制委员会 [[S91007]](../../sources/bibliography.md#s91007)[[S91009]](../../sources/bibliography.md#s91009)[[S91008]](../../sources/bibliography.md#s91008)[[S91050]](../../sources/bibliography.md#s91050)。2026-12-01 和 12-02 的众议院闭门听证会上，各方对证词的描述相互矛盾，一名司法部官员表示英伟达本身并未受到调查（🟡）[[S91014]](../../sources/bibliography.md#s91014)[[S91015]](../../sources/bibliography.md#s91015)。黄仁勋为 2026-12-03 参议院银行委员会听证会准备的书面声明称，英伟达从未向任何其认为正在把受限芯片转运至中国的客户出售此类芯片，并承诺就可能经由一家东南亚客户发生的转运展开内部调查；众议院民主党人对其闭门发言的描述与此不符（🟡）[[S91028]](../../sources/bibliography.md#s91028)[[S91049]](../../sources/bibliography.md#s91049)[[S91029]](../../sources/bibliography.md#s91029)。该公开听证会在本页资料截止日期之后举行。
+
+**中国的 AI 技术栈。** 黄仁勋表示，英伟达在中国的市场份额“从 95 % 降到了 0 %”。同时引用的伯恩斯坦（Bernstein）估计显示，英伟达在中国 AI 芯片市场的份额从 2024 年的 66 % 降至约 8 % [[S26008]](../../sources/bibliography.md#s26008)。华为发布了[华为昇腾（Ascend）](../glossary.md#huawei-ascend) 950PR（2026 年第一季度）和 950DT（2026 年第四季度），以及 Atlas 950 [SuperPoD](../glossary.md#superpod)：8,192 颗芯片，8 EF FP8 [[S90042]](../../sources/bibliography.md#s90042)[[S341]](../../sources/bibliography.md#s341)。在华为全联接大会 2026 上，华为将昇腾 960DT 提前至 2027 年第一季度，并称 Atlas 950 SuperPoD 已大规模商用（公司宣称）[[S567]](../../sources/bibliography.md#s567)。DeepSeek 2026 年 4 月发布的 V4 预览版在 V4-Flash 的部分训练中使用了昇腾，并为推理适配了昇腾超节点，同时提及高端算力受限 [[S90079]](../../sources/bibliography.md#s90079)[[S90080]](../../sources/bibliography.md#s90080)。华为还开源了其 [CANN](../glossary.md#cann) 软件栈 [[S13521]](../../sources/bibliography.md#s13521)。中国移动首次超节点招标（20,480 张卡）由华为合作伙伴中标（🟡）[[S91052]](../../sources/bibliography.md#s91052)；另有报道称 DeepSeek 将在约 160,000 颗昇腾 950DT 芯片上预训练 V5，但未经证实（🔴）[[S91053]](../../sources/bibliography.md#s91053)。
 
 完成同样的工作，国产技术栈仍需消耗更多电力。华为通过使用更多芯片和更多瓦数来追平英伟达的机架吞吐量：
 
@@ -130,7 +136,7 @@ stateDiagram-v2
 **未奏效之处。**
 - **每款合规型号只能撑约一年。** A800/H800 撑了约 12 个月，H20 约 15 个月，随后便被新规则纳入管制。每一次重新设计都重新积累了存货风险敞口。结果就是 $4.5B 的 H20 费用，以及据报道约 $400M 的 H200 准备 [[S90082]](../../sources/bibliography.md#s90082)[[S26010]](../../sources/bibliography.md#s26010)。
 - **分成让中国成为英伟达毛利率最低的市场。** 按 25 % 计算，中国每美元收入的价值比任何其他买家低三分之一（见算例）。
-- **北京决定了结果。** 美国一旦允许销售，中国自己的监管机构（SAMR、网信办、国家资金规则）就加以阻止 [[S9505]](../../sources/bibliography.md#s9505)[[S26006]](../../sources/bibliography.md#s26006)[[S26007]](../../sources/bibliography.md#s26007)。政策风险如今来自双方。
+- **两国首都共同决定了结果。** 美国一旦允许销售，中国自己的监管机构（SAMR、网信办、国家资金规则）就把销售压到了涓滴水平 [[S9505]](../../sources/bibliography.md#s9505)[[S26006]](../../sources/bibliography.md#s26006)[[S26007]](../../sources/bibliography.md#s26007)。获许可的 Hopper 销售在 Q3 FY2027 确实达到了 $2.4B，但 2026 年 11 月的停售来自美方：远程访问与晶圆代工规则、英伟达自身的停售、实体清单行动以及东南亚服务器暂停出货 [[S91043]](../../sources/bibliography.md#s91043)[[S91041]](../../sources/bibliography.md#s91041)[[S91046]](../../sources/bibliography.md#s91046)[[S91047]](../../sources/bibliography.md#s91047)。政策风险如今来自双方。
 - **生态锁定被侵蚀。** DeepSeek 的内核和框架现已有昇腾路径，CANN 也已开源 [[S90079]](../../sources/bibliography.md#s90079)[[S13521]](../../sources/bibliography.md#s13521)。在英伟达缺席的这些年里，中国市场脱离 CUDA 的转换成本下降了。
 
 > [!WARNING]
@@ -156,15 +162,15 @@ flowchart TD
 ```
 
 > [!NOTE]
-> **🐂 看多观点。** 中国是一份看涨期权，而非基准情景中的窟窿。业绩指引已假设中国数据中心计算业务为零 [[S405]](../../sources/bibliography.md#s405)。任何 H200 出货量，即使实际毛利率只有 50 %，也是上行空间，而且其所占用的产能本来也可以卖给别人。华为芯片的每瓦性能落后，且受供应限制（中芯国际 7 nm 级工艺、自研 HBM）[[S164]](../../sources/bibliography.md#s164)[[S163]](../../sources/bibliography.md#s163)[[S340]](../../sources/bibliography.md#s340)。
+> **🐂 看多观点。** 中国是一份看涨期权，而非基准情景中的窟窿。业绩指引已假设中国数据中心计算业务为零，Q4 FY2027 指引亦然 [[S405]](../../sources/bibliography.md#s405)[[S91001]](../../sources/bibliography.md#s91001)。任何 H200 出货量，即使实际毛利率只有 50 %，也是上行空间，而且其所占用的产能本来也可以卖给别人。华为芯片的每瓦性能落后，且受供应限制（中芯国际 7 nm 级工艺、自研 HBM）[[S164]](../../sources/bibliography.md#s164)[[S163]](../../sources/bibliography.md#s163)[[S340]](../../sources/bibliography.md#s340)。
 
 > [!WARNING]
-> **🐻 看空观点。** 管制催生了英伟达资金最雄厚的竞争对手，并把全球第二大 AI 市场拱手相让。即使华盛顿松口，国产采购规则也会让这一损失难以逆转 [[S26007]](../../sources/bibliography.md#s26007)。华为每年迭代的昇腾节奏以及 DeepSeek 的支持表明，替代技术栈正在走向成熟 [[S567]](../../sources/bibliography.md#s567)[[S90079]](../../sources/bibliography.md#s90079)。一项能对一个市场征收 25 % 分成的政策，也可以推广到其他市场。投资者应将这一风险永久性地计入定价。
+> **🐻 看空观点。** 管制催生了英伟达资金最雄厚的竞争对手，并把全球第二大 AI 市场拱手相让。即使华盛顿松口，国产采购规则也会让这一损失难以逆转 [[S26007]](../../sources/bibliography.md#s26007)；瑞银（UBS）预测国内供应商在中国 AI 芯片市场的份额将在 2027 年达到 83 %、2028 年达到 88 %（🟡）[[S91051]](../../sources/bibliography.md#s91051)。华为每年迭代的昇腾节奏以及 DeepSeek 的支持表明，替代技术栈正在走向成熟 [[S567]](../../sources/bibliography.md#s567)[[S90079]](../../sources/bibliography.md#s90079)。一项能对一个市场征收 25 % 分成的政策，也可以推广到其他市场。投资者应将这一风险永久性地计入定价。
 
 ## 5. 对企业发展（corp dev）的启示
 
 1. **把地缘政治敞口视为投资组合因子，而非脚注。** 相关的敞口衡量标准是按客户总部而非账单地址划分的收入。英伟达自身的口径重述使 FY2025 中国占比从 13 % 变为 19 % [[S26013]](../../sources/bibliography.md#s26013)。任何尽职调查都应同时索取两种口径的数据。
-2. **规则针对指标，因此产品设计应预留管制余量。** 恰好低于 TPP 或带宽阈值的产品，会被下一条规则纳入管制。关键在于，当新增下一个指标时，还能保留多少性能。
+2. **规则针对指标，因此产品设计应预留管制余量。** 恰好低于 TPP 或带宽阈值的产品，会被下一条规则纳入管制。关键在于，当新增下一个指标时，还能保留多少性能。2026 年 11 月的规则把管制对象从芯片本身转向芯片在何处制造和使用：晶圆代工核查与远程访问 [[S91041]](../../sources/bibliography.md#s91041)。
 3. **将政策风险作为永久性折价来定价。** H200 协议表明，政府可以把收入的 25 % 作为许可条件拿走 [[S90032]](../../sources/bibliography.md#s90032)。对中国收入进行概率加权估值（见算例），比使用标题上的可服务市场总额（TAM）更站得住脚。
 4. **预期另一方会报复。** SAMR 利用的正是英伟达自己的 Mellanox 并购附加条件 [[S9505]](../../sources/bibliography.md#s9505)。过去在中国获得的并购批准，日后会成为北京手中的筹码。
 5. **与高通相关的背景（仅限公开信息）。** 高通（Qualcomm）FY2026 10-K 显示，按客户总部口径，中国（含香港）占收入的 42 %（$18.1B），FY2025 为 46 % [[S13503]](../../sources/bibliography.md#s13503)。其数据中心业务的推进依赖主权 AI 买家，而这些买家的订单取决于美国的出口审批，HUMAIN 采购英伟达产品的情况就是如此 [[S13515]](../../sources/bibliography.md#s13515)[[S90030]](../../sources/bibliography.md#s90030)。这些事实用于界定问题，而非得出结论（参见下文的企业发展视角及[第 19 章](../cross-cutting/19-implications-for-qualcomm.md)）。

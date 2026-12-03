@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../case-studies/CS7-gigawatt-ai-factories-xai-stargate-etc.md "English original")为准。
 
-<sub>案例研究 · 阅读约 15 分钟 · 最后核实：2026-11-05</sub>
+<sub>案例研究 · 阅读约 15 分钟 · 最后核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
@@ -12,7 +12,7 @@
 - **一个吉瓦的成本约为 $30–60B。** 英伟达（NVIDIA）CEO 估计为 $50–60B，其中英伟达价值量约 $35B [[S398]](../../sources/bibliography.md#s398)。伯恩斯坦（Bernstein）估计约 $35B，巴克莱（Barclays）估计为 $32.5–42B [[S6025]](../../sources/bibliography.md#s6025)[[S27012]](../../sources/bibliography.md#s27012)。本资料库自下而上测算的 Vera Rubin 站点约为 **$46B（估计）**，其中英伟达价值量约 $22B。
 - **决定时间表的是电力，而非 GPU。** 一个站点可以在 4–24 个月内建成，但新的电网供电需要 4–7 年 [[S8009]](../../sources/bibliography.md#s8009)[[S8010]](../../sources/bibliography.md#s8010)。仅 ERCOT 就追踪着约 410 GW 寻求并网的大型负荷 [[S8011]](../../sources/bibliography.md#s8011)。建设方的应对措施包括现场燃气发电、800 VDC 供电和液冷 [[S8015]](../../sources/bibliography.md#s8015)[[S90061]](../../sources/bibliography.md#s90061)。
 - **利用率决定经济性。** 在 89 % 的利用率下（Meta 将 Prometheus 超过 11 % 的 GPU 作为备件），一个 Vera Rubin 吉瓦的盈亏平衡价格约为每 [GPU 小时](../glossary.md#gpu-hour) $4.8–5.4。在 60 % 的利用率下则需要约 $7–8（估计）[[S27010]](../../sources/bibliography.md#s27010)。
-- **风险集中在融资环节。** Meta 将 Hyperion 移入与 Blue Owl 组建的约 $27–30B 合资企业 [[S27008]](../../sources/bibliography.md#s27008)；据报道，Abilene 的扩建因融资失败而告吹 [[S27001]](../../sources/bibliography.md#s27001)；而英伟达对自身客户的投资则加剧了关于循环融资的争论 [[S90015]](../../sources/bibliography.md#s90015)[[S12528]](../../sources/bibliography.md#s12528)。
+- **风险集中在融资环节。** Meta 将 Hyperion 移入与 Blue Owl 组建的约 $27–30B 合资企业 [[S27008]](../../sources/bibliography.md#s27008)；据报道，Abilene 的扩建因融资失败而告吹 [[S27001]](../../sources/bibliography.md#s27001)；而英伟达对自身客户的投资则加剧了关于循环融资的争论 [[S90015]](../../sources/bibliography.md#s90015)[[S12528]](../../sources/bibliography.md#s12528)。2026 年 11 月，阿波罗（Apollo）与高盛为 SpaceX 采购 Vera Rubin GPU 完成了约 $44B 票据定价，是迄今规模最大的 GPU 融资 [[S91099]](../../sources/bibliography.md#s91099)；甲骨文表示，其与 OpenAI 约 $300B 的合同在完成约 $20B 融资后已全额到位 [[S91097]](../../sources/bibliography.md#s91097)。
 
 ![AI 站点电力规模水平条形图。xAI Colossus 1 约 150 MW（本资料库对 2024 年 100,000 张 H100 的估计，规划 200,000 个 GPU 时约 300 MW）；Stargate Abilene 2025 年 9 月 200+ MW 投入运行，园区规划 1.2 GW；微软 Fairwater Wisconsin 约 737 MW IT 功率（Epoch 估计，2026）；xAI Colossus 2 在 2026 年 1 月的卫星图像中显示约 350 MW 冷却能力，而其宣称 1 GW、规划约 2 GW；Meta Prometheus 规划 1 GW，第一期于 2026 年 10 月完工；Meta Hyperion 最高 5 GW；Stargate UAE 1 GW（首批 200 MW 于 2026 年）；HUMAIN 的英伟达项目最高 500 MW。](../../assets/charts/CS7-site-scale-mw.svg)
 
@@ -27,7 +27,7 @@ timeline
     title 从 100 MW 集群到多吉瓦园区
     2024 : Colossus 1 —— 122 天部署 10 万张 H100 : 扩容一倍至 20 万张 Hopper
     2025 : 1 月 Stargate $500B / 10 GW 计划 : 9 月 Abilene 200+ MW 投入运行 : 10 月 Rainier 约 50 万颗 Trainium2 : 10 月 Fairwater Atlanta 上线
-    2026 : 1 月 Colossus 2“1 GW”说法遭质疑 : 3 月 Abilene 扩建计划放弃 : 6 月 Fairwater Wisconsin 完工 : 10 月 Prometheus 一期完工
+    2026 : 1 月 Colossus 2“1 GW”说法遭质疑 : 3 月 Abilene 扩建计划放弃 : 6 月 Fairwater Wisconsin 完工 : 10 月 Prometheus 一期完工 : 11 月 SpaceX $44B GPU 融资完成定价
     2027 : Hyperion 一期 : Stargate UAE 首批 200 MW 之后的扩建 : Rubin Ultra Kyber 机架
 ```
 
@@ -44,13 +44,13 @@ timeline
 | Anthropic · 多供应商 | Trainium2、TPU、英伟达、AMD | 约 50 万颗 Trainium2（Rainier）；2026 年超过 1 GW TPU；最多 1 GW 英伟达；2 GW AMD | 将风险分散到四家芯片供应商 | [[S27011]](../../sources/bibliography.md#s27011)[[S653]](../../sources/bibliography.md#s653)[[S654]](../../sources/bibliography.md#s654)[[S9538]](../../sources/bibliography.md#s9538) |
 | 主权 AI · HUMAIN、Stargate UAE | 英伟达 GB300 → Vera Rubin（HUMAIN 还采用 AMD、高通） | 84 MW 确定期 → 500 MW；阿联酋 200 MW → 1 GW | 国家支持的需求，与美国出口审批挂钩 | [[S13514]](../../sources/bibliography.md#s13514)[[S13516]](../../sources/bibliography.md#s13516)[[S13008]](../../sources/bibliography.md#s13008)[[S90030]](../../sources/bibliography.md#s90030) |
 
-**xAI：以速度为战略。** Colossus 1 从第一个机架到开始训练仅用 19 天，采用 [Spectrum-X](../glossary.md#spectrum-x) 以太网网络 [[S6000]](../../sources/bibliography.md#s6000)，随后开始扩容一倍至 200,000 个 Hopper GPU [[S6001]](../../sources/bibliography.md#s6001)。Colossus 2 的目标是约 550,000 个 GB200/GB300 GPU，部分电力来自计量表后的现场天然气发电 [[S90076]](../../sources/bibliography.md#s90076)[[S8015]](../../sources/bibliography.md#s8015)。英伟达也是 xAI 的投资方，据报道投资额最高 $2B [[S483]](../../sources/bibliography.md#s483)。
+**xAI：以速度为战略。** Colossus 1 从第一个机架到开始训练仅用 19 天，采用 [Spectrum-X](../glossary.md#spectrum-x) 以太网网络 [[S6000]](../../sources/bibliography.md#s6000)，随后开始扩容一倍至 200,000 个 Hopper GPU [[S6001]](../../sources/bibliography.md#s6001)。Colossus 2 的目标是约 550,000 个 GB200/GB300 GPU，部分电力来自计量表后的现场天然气发电 [[S90076]](../../sources/bibliography.md#s90076)[[S8015]](../../sources/bibliography.md#s8015)。英伟达也是 xAI 的投资方，据报道投资额最高 $2B [[S483]](../../sources/bibliography.md#s483)。此后，阿波罗与高盛为 SpaceX/xAI 采购 Vera Rubin GPU 完成了约 $44B 票据定价，租约自 2027 年上半年交付时起算 [[S91099]](../../sources/bibliography.md#s91099)；Anthropic 租用了 SpaceX 的 Colossus 1（>220,000 个英伟达 GPU）[[S91100]](../../sources/bibliography.md#s91100)。
 
-**OpenAI 及其合作伙伴：站点组合。** 2025 年 1 月的承诺为 $500B 和 10 GW。到 2025 年 9 月，各合作方已在 Abilene、五个新的美国站点和 CoreWeave 产能上规划了约 7 GW，并承诺在三年内投入超过 $400B [[S27000]](../../sources/bibliography.md#s27000)。甲骨文为 Abilene 设计的 Zettascale10 方案目标是最多 800,000 个 GPU [[S6008]](../../sources/bibliography.md#s6008)。Epoch AI 将 Abilene 列为已运营，目前约相当于 50.9 万个 H100，预计将达到约 102 万个 [[S27003]](../../sources/bibliography.md#s27003)。
+**OpenAI 及其合作伙伴：站点组合。** 2025 年 1 月的承诺为 $500B 和 10 GW。到 2025 年 9 月，各合作方已在 Abilene、五个新的美国站点和 CoreWeave 产能上规划了约 7 GW，并承诺在三年内投入超过 $400B [[S27000]](../../sources/bibliography.md#s27000)。甲骨文为 Abilene 设计的 Zettascale10 方案目标是最多 800,000 个 GPU [[S6008]](../../sources/bibliography.md#s6008)。Epoch AI 将 Abilene 列为已运营，目前约相当于 50.9 万个 H100，预计将达到约 102 万个 [[S27003]](../../sources/bibliography.md#s27003)。甲骨文表示，其与 OpenAI 约 $300B、4.5 GW 的合同在完成约 $20B 融资后已全额到位，Vera Rubin 机架将在数周内交付 [[S91097]](../../sources/bibliography.md#s91097)；OpenAI 还在与软银旗下的 SB Energy 洽谈租用约 300 MW 的数据中心，用于其与博通（Broadcom）共同设计的芯片（🟡）[[S91098]](../../sources/bibliography.md#s91098)。
 
 **Meta：自建，但在表外融资。** Prometheus 承诺于 2026 年投用，第一期已于 2026 年 10 月完工。Meta 正将其扩展至约 100 万个 GPU，[平均中断间隔时间（MTBI）](../glossary.md#mtbi)约为 47,000 GPU 小时 [[S27009]](../../sources/bibliography.md#s27009)。Hyperion 约 $27–30B 的融资安排中，Blue Owl 持有多数股权，Meta 约占 20 % [[S27008]](../../sources/bibliography.md#s27008)。
 
-**Anthropic：多供应商对冲。** Anthropic 运行在 Project Rainier（约 500,000 颗 Trainium2）[[S27011]](../../sources/bibliography.md#s27011)、最多 100 万颗谷歌（Google）TPU（2026 年超过 1 GW）[[S653]](../../sources/bibliography.md#s653)、最多 1 GW 的英伟达系统（附带 $30B 的 Azure 承诺）[[S654]](../../sources/bibliography.md#s654)以及 2 GW 的 AMD Helios 上 [[S9538]](../../sources/bibliography.md#s9538)。这是英伟达未能锁定的吉瓦级买家中最清晰的例子。
+**Anthropic：多供应商对冲。** Anthropic 运行在 Project Rainier（约 500,000 颗 Trainium2）[[S27011]](../../sources/bibliography.md#s27011)、最多 100 万颗谷歌（Google）TPU（2026 年超过 1 GW）[[S653]](../../sources/bibliography.md#s653)、最多 1 GW 的英伟达系统（附带 $30B 的 Azure 承诺）[[S654]](../../sources/bibliography.md#s654)以及 2 GW 的 AMD Helios 上 [[S9538]](../../sources/bibliography.md#s9538)。其 S-1/A（2026-11-17）显示，算力采购承诺与租赁合计约 $900.9B，其中包括博通 TPU 设备租赁 $161.2B、谷歌云 ≥ $121.3B、SpaceXAI（英伟达 GPU）最高 $120.5B、亚马逊 ≥ $110.0B 以及微软 ≥ $47.2B [[S91096]](../../sources/bibliography.md#s91096)。这是英伟达未能锁定的吉瓦级买家中最清晰的例子。
 
 ![已宣布算力项目（以吉瓦计）堆叠水平条形图。OpenAI 26 GW：英伟达 10（2025 年 9 月意向书，后已重组）、博通（Broadcom）定制加速器 10、AMD 6。Anthropic 4 GW：AMD Helios 最多 2（附带 AMD 最多 $5B 的投资）、英伟达最多 1、谷歌 TPU 2026 年超过 1 GW（2027 年起的进一步多吉瓦 TPU 扩展未量化）。HUMAIN：英伟达最多 0.5 GW、AMD 0.5 GW、高通（Qualcomm）0.2 GW。xAI：英伟达约 1 GW（公司宣称，存在争议）。在这些项目中，英伟达的占比约为 39%。](../../assets/charts/13-gw-pipeline-by-supplier.svg)
 
@@ -110,12 +110,12 @@ flowchart LR
 **奏效之处。**
 - **速度会复利。** xAI 证明，改造既有厂房、现场发电和单一供应商技术栈可以把数年缩短到数月 [[S6000]](../../sources/bibliography.md#s6000)。其他所有人都采纳了这套打法的部分内容。
 - **英伟达的全栈方案适合吉瓦级建设。** 购买机架、[NVLink](../glossary.md#nvlink)、Spectrum-X 或 [InfiniBand](../glossary.md#infiniband) 以及参考设计（Omniverse DSX、800 VDC）的建设方，面临的集成风险更少。这就是吉瓦级项目储备大部分属于英伟达的原因（见上图）。
-- **融资创新。** 合资企业（Hyperion）、开发商-出租方模式（Abilene 的 Crusoe/甲骨文）以及英伟达 2026 年 8 月推出的、旨在调动超过 $500B 第三方资本的平台，分摊了资本开支 [[S27008]](../../sources/bibliography.md#s27008)[[S12528]](../../sources/bibliography.md#s12528)。
+- **融资创新。** 合资企业（Hyperion）、开发商-出租方模式（Abilene 的 Crusoe/甲骨文）以及英伟达 2026 年 8 月推出的、旨在调动超过 $500B 第三方资本的平台，分摊了资本开支 [[S27008]](../../sources/bibliography.md#s27008)[[S12528]](../../sources/bibliography.md#s12528)。谷歌与黑石（Blackstone）合组的 Crux AI 获得 $22B 银行贷款（正寻求增至 $29B），用于 2027 年上线 500 MW 的 TPU 算力，据报道 Meta 即将从其租用约 375 MW（🟡）[[S91090]](../../sources/bibliography.md#s91090)[[S91089]](../../sources/bibliography.md#s91089)。
 
 **未奏效或尚未证实之处。**
 - **融资可能在建设中途失败。** 据报道，Abilene 超出 1.2 GW 的扩建在融资谈判失败后搁浅（甲骨文对这一说法有异议）[[S27001]](../../sources/bibliography.md#s27001)[[S27002]](../../sources/bibliography.md#s27002)。截至 2026 年年中，CoreWeave 背负约 $35B 债务，季度净利息支出 $640M [[S12501]](../../sources/bibliography.md#s12501)。
 - **利用率低于铭牌值。** Meta 将 Prometheus 超过 11 % 的 GPU 作为备件或故障单元，在中断次数降低 99 % 之前，早期每 8,000 个 GPU 每天约发生 1,000 次中断 [[S27010]](../../sources/bibliography.md#s27010)。[热备件](../glossary.md#hot-spare)本身不产生收入，但能保证训练作业持续运行。
-- **循环性。** 英伟达已向多个吉瓦级买家（OpenAI、Anthropic、xAI、CoreWeave）承诺股权投资。它还以最多 $6.3B 为 CoreWeave 未售出的产能提供兜底 [[S90015]](../../sources/bibliography.md#s90015)[[S654]](../../sources/bibliography.md#s654)[[S483]](../../sources/bibliography.md#s483)[[S90067]](../../sources/bibliography.md#s90067)。
+- **循环性。** 英伟达已向多个吉瓦级买家（OpenAI、Anthropic、xAI、CoreWeave）承诺股权投资。它还以最多 $6.3B 为 CoreWeave 未售出的产能提供兜底 [[S90015]](../../sources/bibliography.md#s90015)[[S654]](../../sources/bibliography.md#s654)[[S483]](../../sources/bibliography.md#s483)[[S90067]](../../sources/bibliography.md#s90067)。在 Anthropic 2026 年 11 月 IPO 时，据报道英伟达认购了同步进行的无投票权股份定向配售中约 $10B（🟡）[[S91024]](../../sources/bibliography.md#s91024)。
 
 ![英伟达对客户投资的气泡图：OpenAI（2026 年约 $30B，此前为与 10 GW 挂钩、最多 $100B 的意向书）、Anthropic（最多 $10B，最多 1 GW）、CoreWeave（$2.35B 股权，规划超过 5 GW）、xAI（最多 $2B，约 1 GW）和 Poolside（最多 $1B，2 GW）。合计约 $45B，对应约 19 GW，这是循环融资争论的核心。](../../assets/charts/12-investments-in-customers-bubble.svg)
 
@@ -125,7 +125,7 @@ flowchart LR
 ![折线图：一个约 24.6 万个 GPU、资本开支约 $46B 的 1 GW Vera Rubin NVL72 站点的每 GPU 小时盈亏平衡价格估计，仅计入资本费用（IT 寿命 6 年，设施寿命 20 年）和按 $0.081/kWh 计算的电费。资本成本为 8% 时，盈亏平衡价格从 40% 利用率时的约 $10.3 降至 100% 时的 $4.3；12% 时从 $11.8 降至 $4.9。在 89% 利用率（Meta 式 11% 热备件）下为 $4.8-5.4。利用率对结果的影响远大于资本成本。](../../assets/charts/CS7-breakeven-vs-utilization.svg)
 
 > [!NOTE]
-> **🐂 看多观点。** 是需求在追赶站点，而不是相反。CFO 称 FY2028 受供应约束 [[S90012]](../../sources/bibliography.md#s90012)，每个吉瓦包含约 $22B 的英伟达价值量（估计），而电力稀缺保护了已经握有站点的现有玩家。像 Abilene 这样的延误只是推迟收入，而非取消收入；甲骨文也表示其与 OpenAI 的 4.5 GW 租约已经落实 [[S27002]](../../sources/bibliography.md#s27002)。
+> **🐂 看多观点。** 是需求在追赶站点，而不是相反。CFO 称 FY2028 受供应约束 [[S90012]](../../sources/bibliography.md#s90012)，每个吉瓦包含约 $22B 的英伟达价值量（估计），而电力稀缺保护了已经握有站点的现有玩家。像 Abilene 这样的延误只是推迟收入，而非取消收入；甲骨文也表示其与 OpenAI 的 4.5 GW 租约已经落实，且资金已全额到位 [[S27002]](../../sources/bibliography.md#s27002)[[S91097]](../../sources/bibliography.md#s91097)。
 
 > [!WARNING]
 > **🐻 看空观点。** 吉瓦级公告是期权，而非订单。OpenAI 与英伟达的 10 GW 意向书最终变成了一笔不附部署里程碑的 $30B 股权投资 [[S90015]](../../sources/bibliography.md#s90015)。卫星数据与一项旗舰级说法相矛盾 [[S90077]](../../sources/bibliography.md#s90077)。决定最终能建成多少吉瓦的，将是利用率和融资，而非芯片供应。如果 token 价格的下降速度快于成本，2026–2027 年建成的 $45B 级站点可能在 6 年折旧期内就面临减值，英伟达在客户中的股权投资也会随之缩水。
