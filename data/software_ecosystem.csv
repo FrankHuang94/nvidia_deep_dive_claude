@@ -66,6 +66,8 @@ time_series,2025-10-30,AMD ROCm,rocm_release,7.1,version,confirmed,S586,minor. D
 time_series,2026-01-21,AMD ROCm,rocm_release,7.2,version,confirmed,S586,minor. Date from ROCm release-history table (docs/release/versions.rst).
 time_series,2026-07-15,AMD ROCm,rocm_release,7.14,version,confirmed,S586,minor; First ROCm Core SDK release stream. Date from ROCm release-history table (docs/release/versions.rst).
 time_series,2026-08-26,AMD ROCm,rocm_release,10.0,version,confirmed,S586,major; Core SDK major; version jump from 7.x. Date from ROCm release-history table (docs/release/versions.rst).
+time_series,2026-10-05,AMD ROCm,rocm_release,10.1,version,confirmed,S91033,minor. ROCm release history (refresh 2026-12).
+time_series,2026-11-18,AMD ROCm,rocm_release,10.2,version,confirmed,S91033,minor; stability-focused; AMD now on a ~6-week cadence. ROCm release history (refresh 2026-12).
 time_series,2023,vLLM,pypi_stable_releases,17,releases,confirmed,S522,PyPI package 'vllm': stable releases (incl. .postN; excl. rc/alpha/beta/dev) first uploaded in 2023.
 time_series,2023,vLLM,pypi_prereleases,0,releases,confirmed,S522,PyPI package 'vllm': release candidates/alpha/beta first uploaded in 2023; dev/nightly uploads excluded (0 that year).
 time_series,2024,vLLM,pypi_stable_releases,30,releases,confirmed,S522,PyPI package 'vllm': stable releases (incl. .postN; excl. rc/alpha/beta/dev) first uploaded in 2024.

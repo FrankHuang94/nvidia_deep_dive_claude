@@ -2,7 +2,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/07-dpu-supernic-storage-security/roadmap.md "English original")为准。
 
-<sub>第 07 层 · DPU、SuperNIC、存储与安全 · 阅读约 10 分钟 · 最后核实：2026-11-05</sub>
+<sub>第 07 层 · DPU、SuperNIC、存储与安全 · 阅读约 10 分钟 · 最后核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
@@ -10,7 +10,7 @@
 - **DPU 正被改作存储之用：**BlueField-4 STX 是一套面向[上下文内存存储](../../glossary.md#context-memory-storage)（将 KV 缓存存放在闪存上）的参考设计，将于 H2 2026 进入合作伙伴的平台；英伟达宣称 token 吞吐量最高提升 5×，但未说明对比基线 🟢 [[S7511]](../../../sources/bibliography.md#s7511)[[S3012]](../../../sources/bibliography.md#s3012)。
 - **2028 年只有名字、没有细节：**Feynman 将搭配 ConnectX-10 和 BlueField-5，但尚无公开规格 🟡 [[S109]](../../../sources/bibliography.md#s109)[[S502]](../../../sources/bibliography.md#s502)[[S90004]](../../../sources/bibliography.md#s90004)；二手资料对其速率的说法相互矛盾 🔴 [[S213]](../../../sources/bibliography.md#s213)。
 - **只有 AMD 的命名时间跨度与英伟达相当：**Vulcano（2026）、Como/Monza（2027）和 Palma/Levanzo（2028）均已命名，但没有规格 🟢 [[S538]](../../../sources/bibliography.md#s538)[[S7500]](../../../sources/bibliography.md#s7500)。
-- **尚无竞争对手发布 1.6T [网卡（NIC）](../../glossary.md#nic)：**博通（Broadcom）的 Thor Ultra（800G）自 2025 年 10 月起送样，AWS 的 Nitro v6 每卡最高 400 Gb/s [[S7529]](../../../sources/bibliography.md#s7529)[[S7503]](../../../sources/bibliography.md#s7503)。
+- **尚无商用竞争对手发布 1.6T [网卡（NIC）](../../glossary.md#nic)：**博通（Broadcom）的 Thor Ultra（800G）自 2025 年 10 月起送样；AWS 自用的 Nitro v7（2026-12-01）每卡最高 1.6 Tb/s，是 Nitro v6 400 Gb/s 的 4× 🟢 [[S7529]](../../../sources/bibliography.md#s7529)[[S7503]](../../../sources/bibliography.md#s7503)[[S91077]](../../../sources/bibliography.md#s91077)。
 - **[Q7 · 路线图与变数]** 路线图在速度上稳妥；可能改变格局的是商业因素：[超以太网（Ultra Ethernet）](../../glossary.md#ultra-ethernet)网卡在大规模部署中得到验证、网卡被吸收进加速器或光学器件，以及[超大规模云厂商](../../glossary.md#hyperscaler)将[自用芯片（captive silicon）](../../glossary.md#captive-silicon)扩展到[后端网络](../../glossary.md#back-end-network)。
 
 ## 2024–2028 路线图
@@ -59,6 +59,7 @@ gantt
 | AMD Como / Monza；Palma / Levanzo | 2027；2028 | 仅有名称 | 🟢 名称 / 🔴 规格 | [[S538]](../../../sources/bibliography.md#s538) |
 | Broadcom Thor Ultra，800G UEC | 自 2025-10 起送样 | 送样中 | 🟢 | [[S7529]](../../../sources/bibliography.md#s7529) |
 | AWS Nitro v6，每卡最高 400G | 2025 | 已出货（自用） | 🟢 | [[S7503]](../../../sources/bibliography.md#s7503) |
+| AWS Nitro v7，每卡最高 1.6T（v6 的 4×） | 2026-12-01 发布 | 已发布（自用） | 🟢 | [[S91077]](../../../sources/bibliography.md#s91077) |
 | Xsight Labs E1，800G DPU | 2026 | 获得早期运营商订单 | 🟡 | [[S7517]](../../../sources/bibliography.md#s7517) |
 
 > [!TIP]
@@ -87,7 +88,7 @@ gantt
 英伟达的网卡与 DPU 路线图是截至 2028 年命名最完整的，其速度领先是真实的，但只领先一步。可能改变格局的因素大多不在其芯片本身：
 
 - **超以太网在大规模部署中得到验证。**若一个采用 Thor Ultra 或 Vulcano 网卡的 10 万加速器集群达到 [Spectrum-X](../../glossary.md#spectrum-x) 的效果，AI 网卡就会变成标准部件 [[S7528]](../../../sources/bibliography.md#s7528)[[S7529]](../../../sources/bibliography.md#s7529)[[S7500]](../../../sources/bibliography.md#s7500)。
-- **超大规模云厂商将自用网卡扩展到后端。**AWS 已在 GPU 实例上使用 EFA；若微软和谷歌跟进，1:1 的 SuperNIC 配套将萎缩到只剩[新兴云服务商（neocloud）](../../glossary.md#neocloud)、主权客户和企业客户 [[S292]](../../../sources/bibliography.md#s292)[[S7504]](../../../sources/bibliography.md#s7504)[[S7520]](../../../sources/bibliography.md#s7520)。
+- **超大规模云厂商将自用网卡扩展到后端。**AWS 已在 GPU 实例上使用 EFA，Nitro v7 也已达到 ConnectX-9 的 1.6 Tb/s 档位 [[S91077]](../../../sources/bibliography.md#s91077)；若微软和谷歌跟进，1:1 的 SuperNIC 配套将萎缩到只剩[新兴云服务商（neocloud）](../../glossary.md#neocloud)、主权客户和企业客户 [[S292]](../../../sources/bibliography.md#s292)[[S7504]](../../../sources/bibliography.md#s7504)[[S7520]](../../../sources/bibliography.md#s7520)。
 - **网卡消融于其他器件之中。**英特尔的 Gaudi 3 已在裸片上集成 24 × 200 GbE；共封装光学或裸片间网卡连接可能以更高速率实现同样的效果 [[S296]](../../../sources/bibliography.md#s296)。
 - **上下文内存成为标准存储层级。**届时 BlueField-4 将在存储服务器中获得配套，除非存储厂商能用商用芯片实现同样的效果 [[S7511]](../../../sources/bibliography.md#s7511)[[S3012]](../../../sources/bibliography.md#s3012)。
 - 🔴 **ConnectX-10 的速率。**3.2 Tb/s 将重新拉开差距；1.6 Tb/s 则会让竞争对手追上来。
@@ -97,7 +98,7 @@ gantt
 
 ## 🎯 企业发展视角
 
-1. 在尚无竞争对手发布 1.6T 网卡的情况下，2027–2028 年的商用空白是新进入者的机会窗口，还是恰恰证明了 200G 通道 SerDes 加 RDMA 传输协议难以快速构建？
+1. 在尚无商用竞争对手发布 1.6T 网卡（AWS 的 Nitro v7 为自用）的情况下，2027–2028 年的商用空白是新进入者的机会窗口，还是恰恰证明了 200G 通道 SerDes 加 RDMA 传输协议难以快速构建？
 2. 如果网卡迁移进加速器封装或光学器件，哪种 IP（SerDes、传输引擎、PCIe/CXL 交换芯片）会成为值得拥有的稀缺资产？
 3. BlueField-4 STX 把存储服务器变成了英伟达的配套点：存储厂商会将其作为合作伙伴计划来拥抱，还是会绕开它？
 4. AMD 已为 2027 年和 2028 年命名了后继网卡：对任何销售机架级 AI 系统的厂商而言，一条与之匹配的网卡路线图是否会成为入场门槛？
@@ -136,3 +137,4 @@ gantt
 - [**S90004**](../../../sources/bibliography.md#s90004) TrendForce, *Key GTC takeaways: how Samsung, Micron, Intel and more power NVIDIA's Vera Rubin and Feynman*, 2026-03-17. [Link](https://www.trendforce.com/news/2026/03/17/news-key-gtc-takeaways-how-samsung-micron-intel-more-power-nvidias-vera-rubin-and-feynman/)
 - [**S90006**](../../../sources/bibliography.md#s90006) TweakTown, *Nvidia cuts Vera Rubin's memory bandwidth by up to 26% and AMD's Helios now leads in memory bandwidth*, 2026-10. [Link](https://www.tweaktown.com/news/114304/nvidia-cuts-vera-rubins-memory-bandwidth-by-up-to-26-percent-and-amds-helios-now-leads-in-memory-bandwidth/index.html)
 - [**S90020**](../../../sources/bibliography.md#s90020) Shacknews, *AMD Helios AI rack system on track for initial shipments in Q3 2026*, 2026. [Link](https://www.shacknews.com/article/150249/amd-helios-ai-system-shipping-q3-2026)
+- [**S91077**](../../../sources/bibliography.md#s91077) Amazon, *AWS Trainium3SR AI inference chip (re:Invent 2026 explainer)*, 2026-12-01. [Link](https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip)

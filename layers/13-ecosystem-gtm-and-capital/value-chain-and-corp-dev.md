@@ -1,27 +1,27 @@
 # Ecosystem, go-to-market and capital: Value chain and corp dev angles
 
-<sub>Layer 13 · Ecosystem, go-to-market and capital · ~13 min read · Last verified: 2026-11-05</sub>
+<sub>Layer 13 · Ecosystem, go-to-market and capital · ~13 min read · Last verified: 2026-12-03</sub>
 
 ## ⚡ The Executive Take
 
-- **NVIDIA keeps the fattest margin it controls.** Its gross margin was 75.0% in Q2 FY2027, against 66.4% at TSMC and an estimated ~2–3% for the [ODMs](../../glossary.md#odm) that assemble its racks; only memory makers now earn more (Micron 86.8%) [[S405]](../../sources/bibliography.md#s405)[[S3538]](../../sources/bibliography.md#s3538)[[S332]](../../sources/bibliography.md#s332)[[S3533]](../../sources/bibliography.md#s3533).
+- **NVIDIA keeps the fattest margin it controls.** Its gross margin was 74.8% in Q3 FY2027 (75.0% in Q2, as charted), against 66.4% at TSMC and an estimated ~2–3% for the [ODMs](../../glossary.md#odm) that assemble its racks; only memory makers now earn more (Micron 86.8%), and NVIDIA guides 71–72% for Q4 on the initial Rubin ramp and memory costs [[S91001]](../../sources/bibliography.md#s91001)[[S405]](../../sources/bibliography.md#s405)[[S3538]](../../sources/bibliography.md#s3538)[[S332]](../../sources/bibliography.md#s332)[[S3533]](../../sources/bibliography.md#s3533).
 - **Its capital returns as demand.** NVIDIA's content per gigawatt is ~$35B (CEO, Aug 2025), so a $10B-per-GW stake pre-funds under a third of its sales [[S398]](../../sources/bibliography.md#s398)[[S469]](../../sources/bibliography.md#s469).
 - **Three M&A structures.** Platform buys (Mellanox, $6.9B), software tuck-ins (Run:ai ~$700M) and [licence plus acquihire](../../glossary.md#licence-plus-acquihire) (Enfabrica >$900M, Groq ~$20B reported) [[S464]](../../sources/bibliography.md#s464)[[S476]](../../sources/bibliography.md#s476)[[S475]](../../sources/bibliography.md#s475)[[S90019]](../../sources/bibliography.md#s90019).
 - **Equity now reserves supply as well as demand.** Stakes in Intel ($5B), Lumentum and Coherent ($2B each) and, reportedly, Marvell ($2B) come with capacity or product commitments [[S4009]](../../sources/bibliography.md#s4009)[[S13529]](../../sources/bibliography.md#s13529)[[S90037]](../../sources/bibliography.md#s90037).
 - **[Q8 · Value pools & M&A angles]** The scarce assets are allocation, developers and teams, not factories. NVIDIA buys teams through licences, demand through stakes and supply through prepaid equity; the open angles for others lie in portable software, sovereign financing and supplier capacity.
 
-![Horizontal bar chart of margins: Micron 86.8% GAAP gross margin (fiscal Q4 2026), SK hynix about 80% operating margin (Q3 2026), NVIDIA 75.0% gross (Q2 FY2027), Astera Labs about 72% gross (guidance), TSMC 66.4% gross (Q3 2026), Advantest 51.9% operating (FY2026 forecast), Foxconn about 6.3% gross (Q2 2025) and rack ODMs an estimated 2.7% (GB300 NVL72) and 1.9% (Vera Rubin NVL72) gross margin on the rack.](../../assets/charts/03-value-chain-margins.svg)
+![Horizontal bar chart of margins: Micron 86.8% GAAP gross margin (fiscal Q4 2026), SK hynix about 80% operating margin (Q3 2026), NVIDIA 74.8% gross (Q3 FY2027), Astera Labs about 72% gross (guidance), TSMC 66.4% gross (Q3 2026), Advantest 51.9% operating (FY2026 forecast), Foxconn about 6.3% gross (Q2 2025) and rack ODMs an estimated 2.7% (GB300 NVL72) and 1.9% (Vera Rubin NVL72) gross margin on the rack.](../../assets/charts/03-value-chain-margins.svg)
 
 ## Who captures the dollars
 
 | Participant | Economics | How NVIDIA's capital touches it |
 |---|---|---|
-| NVIDIA | 75.0% gross, ~60% operating margin (FY2026) [[S405]](../../sources/bibliography.md#s405)[[S1]](../../sources/bibliography.md#s1) | Source of the cash |
-| Memory and foundry (SK hynix, Micron, TSMC) | 66–87% margins [[S3533]](../../sources/bibliography.md#s3533)[[S3538]](../../sources/bibliography.md#s3538) | Prepayments and $279B of supply commitments [[S407]](../../sources/bibliography.md#s407) |
+| NVIDIA | 74.8% gross (Q3 FY2027), ~60% operating margin (FY2026) [[S91001]](../../sources/bibliography.md#s91001)[[S1]](../../sources/bibliography.md#s1) | Source of the cash |
+| Memory and foundry (SK hynix, Micron, TSMC) | 66–87% margins [[S3533]](../../sources/bibliography.md#s3533)[[S3538]](../../sources/bibliography.md#s3538) | Prepayments and ~$390B of supply commitments (Q3 FY2027, up from $279B; 🟡 until the 10-Q is checked) [[S407]](../../sources/bibliography.md#s407)[[S91005]](../../sources/bibliography.md#s91005)[[S91006]](../../sources/bibliography.md#s91006) |
 | Optics and components (Lumentum, Coherent) | Capacity-constrained | $2B stakes plus purchase commitments [[S13529]](../../sources/bibliography.md#s13529) |
 | Rack ODMs (Foxconn and others) | ~6% company gross; ~2–3% on a rack (Est.) [[S3522]](../../sources/bibliography.md#s3522)[[S332]](../../sources/bibliography.md#s332) | None needed |
 | Neoclouds (CoreWeave, Lambda, Nscale) | Levered: CoreWeave carried ~$35B of debt in mid-2026 [[S12501]](../../sources/bibliography.md#s12501) | Equity, backstops, GPU lease-backs [[S472]](../../sources/bibliography.md#s472)[[S90067]](../../sources/bibliography.md#s90067)[[S483]](../../sources/bibliography.md#s483) |
-| Frontier labs (OpenAI, Anthropic, xAI) | Funded by very large equity rounds | ~$30B, up to $10B, Series E stakes [[S13526]](../../sources/bibliography.md#s13526)[[S469]](../../sources/bibliography.md#s469)[[S13039]](../../sources/bibliography.md#s13039) |
+| Frontier labs (OpenAI, Anthropic, xAI) | Funded by very large equity rounds; Anthropic's IPO raised ~$81.3B (Nov 2026) [[S91023]](../../sources/bibliography.md#s91023) | ~$30B, up to $10B, Series E stakes; ~$10B of Anthropic Class N shares reported, which may fund the up-to-$10B pledge rather than add to it 🟡 [[S13526]](../../sources/bibliography.md#s13526)[[S469]](../../sources/bibliography.md#s469)[[S13039]](../../sources/bibliography.md#s13039)[[S91024]](../../sources/bibliography.md#s91024) |
 
 > [!TIP]
 > **Worked example — who earns what on a Vera Rubin [NVL72](../../glossary.md#nvl72) rack.** Morgan Stanley puts the rack at ~$7.8M, of which the 72 Rubin GPUs are ~$3.96M [[S332]](../../sources/bibliography.md#s332). NVIDIA's 75% gross margin on the GPU line alone is ~$3.0M of gross profit (illustrative; it also sells the rack's CPUs, switches and NICs). The ODM's ~1.9% rack margin is ~$0.15M (Est.) [[S332]](../../sources/bibliography.md#s332). NVIDIA earns roughly 20× the assembler on the same box.
@@ -32,7 +32,7 @@
 
 ```mermaid
 flowchart LR
-    FCF["NVIDIA free cash flow<br/>$48.6B in Q1 FY2027"]:::nvidia
+    FCF["NVIDIA free cash flow<br/>$43.8B in Q3 FY2027"]:::nvidia
     FCF --> LABS["Stakes in labs<br/>OpenAI, Anthropic, xAI"]
     FCF --> NEO["Neocloud equity<br/>and backstops"]
     FCF --> SUP["Supplier stakes<br/>Intel, Lumentum, Coherent"]
@@ -59,7 +59,7 @@ This loop is the [circular-financing](../../glossary.md#circular-financing) deba
 | Platform acquisition | Mellanox $6.9B; Arm $40B (failed) [[S464]](../../sources/bibliography.md#s464)[[S465]](../../sources/bibliography.md#s465) | 13 months; 17 months, then terminated [[S466]](../../sources/bibliography.md#s466) | Full multi-country review | A new layer (networking) |
 | Software tuck-in | Run:ai ~$700M; Deci, OctoAI, CentML, Lepton; SchedMD [[S476]](../../sources/bibliography.md#s476)[[S479]](../../sources/bibliography.md#s479)[[S13041]](../../sources/bibliography.md#s13041) | Weeks to 8 months | EU review for Run:ai | Orchestration and inference teams |
 | Licence plus acquihire | Enfabrica >$900M; Groq ~$20B 🟡 [[S475]](../../sources/bibliography.md#s475)[[S90019]](../../sources/bibliography.md#s90019) | Days | Political scrutiny, no filing found [[S13511]](../../sources/bibliography.md#s13511) | Founders, engineers, non-exclusive IP |
-| Stake in customer | OpenAI ~$30B, Anthropic up to $10B, CoreWeave $2B [[S13526]](../../sources/bibliography.md#s13526)[[S469]](../../sources/bibliography.md#s469)[[S472]](../../sources/bibliography.md#s472) | At round close | Antitrust concern about allocation [[S9503]](../../sources/bibliography.md#s9503) | Demand and design input |
+| Stake in customer | OpenAI ~$30B, Anthropic up to $10B, CoreWeave $2B, Naver ~$1B [[S13526]](../../sources/bibliography.md#s13526)[[S469]](../../sources/bibliography.md#s469)[[S472]](../../sources/bibliography.md#s472)[[S91022]](../../sources/bibliography.md#s91022) | At round close | Antitrust concern about allocation [[S9503]](../../sources/bibliography.md#s9503) | Demand and design input |
 | Stake in supplier or partner | Intel $5B, Synopsys $2B, Nokia $1B, Lumentum and Coherent $2B each [[S4009]](../../sources/bibliography.md#s4009)[[S471]](../../sources/bibliography.md#s471)[[S470]](../../sources/bibliography.md#s470)[[S13529]](../../sources/bibliography.md#s13529) | Weeks to 3 months | Standard clearance (Intel cleared Dec 2025) | Capacity, co-design, new markets |
 
 ```mermaid
@@ -95,12 +95,12 @@ US merger notification covers acquisitions of voting shares or assets above size
 | Poolside | Coding models; 2 GW Project Horizon | Up to $1B from NVIDIA in ~$2B round [[S483]](../../sources/bibliography.md#s483) | Investor | Capital-for-capacity in miniature |
 | Crusoe | Energy-first AI data-centre developer | $3.9B Series F at $30.9B (Sep 2026, tracker) [[S12522]](../../sources/bibliography.md#s12522) | Investor [[S481]](../../sources/bibliography.md#s481) | Builds GW sites for labs |
 | Lambda | GPU cloud | ~$4B pre-IPO raise (Oct 2026) [[S12521]](../../sources/bibliography.md#s12521) | Investor; ~$1.5B GPU lease-back [[S483]](../../sources/bibliography.md#s483) | A neocloud NVIDIA both funds and rents from |
-| Groq | GroqCloud inference service after the licence | NVIDIA licence ~$20B reported (Dec 2025) [[S474]](../../sources/bibliography.md#s474)[[S90019]](../../sources/bibliography.md#s90019) | Licensee and team hire | Test case for the licence structure |
+| Groq | GroqCloud inference service after the licence | NVIDIA licence ~$20B reported (Dec 2025) [[S474]](../../sources/bibliography.md#s474)[[S90019]](../../sources/bibliography.md#s90019); seeking a round at $8B pre-money after an Aug 2026 reset to ~$3.5B (Nov 2026) 🟡 [[S91056]](../../sources/bibliography.md#s91056) | Licensee and team hire | Test case for the licence structure |
 | Ayar Labs | Optical I/O chiplets | $155M Series D (Dec 2024) [[S482]](../../sources/bibliography.md#s482) | Investor (AMD, Intel too) | Optics for scale-up fabrics |
 
 <sub>Funding rows marked [[S481]](../../sources/bibliography.md#s481)–[[S483]](../../sources/bibliography.md#s483) were logged partly from memory (see the verification queue); treat as indicative. Neoclouds are covered in depth in [layer 12](../12-orchestration-and-cloud-services/value-chain-and-corp-dev.md).</sub>
 
-![Horizontal bar chart of AI-chip start-up values: Cerebras about $40B at its May 2026 IPO (reports up to ~$56B fully diluted); Groq ~$20B NVIDIA licence and team deal (Dec 2025); Etched $10.3B (Series C, Jul 2026, reported); Lightmatter $4.4B (Oct 2024); Celestial AI $3.25B upfront from Marvell (Feb 2026); Tenstorrent ~$2.7B post-money (Dec 2024); d-Matrix $2.0B (Nov 2025); SambaNova ~$1.6B in stalled Intel talks versus $5B in 2021.](../../assets/charts/02-chip-startup-valuations.svg)
+![Horizontal bar chart of AI-chip start-up values: Cerebras about $40B at its May 2026 IPO (reports up to ~$56B fully diluted); Etched $21B (Series D, Aug 2026, reported); Groq ~$20B NVIDIA licence and team deal (Dec 2025); Lightmatter $4.4B (Oct 2024); Celestial AI $3.25B upfront from Marvell (Feb 2026); Tenstorrent ~$2.7B post-money (Dec 2024); d-Matrix $2.0B (Nov 2025); SambaNova ~$1.6B in stalled Intel talks versus $5B in 2021.](../../assets/charts/02-chip-startup-valuations.svg)
 
 **[Q8 · Value pools & M&A angles]** Everything here protects NVIDIA's ~75% margin, with one tool per scarce asset: platform M&A for missing layers, tuck-ins and licences for teams, customer stakes for allocation, supplier stakes for capacity. The open angles are those NVIDIA cannot occupy without conflict: portable software (Qualcomm–Modular [[S9511]](../../sources/bibliography.md#s9511)), multi-vendor sovereign programmes (HUMAIN buys from NVIDIA, AMD and Qualcomm [[S13005]](../../sources/bibliography.md#s13005)[[S13517]](../../sources/bibliography.md#s13517)[[S90030]](../../sources/bibliography.md#s90030)) and financing structures that do not depend on one vendor's balance sheet.
 
@@ -158,3 +158,10 @@ US merger notification covers acquisitions of voting shares or assets above size
 - [**S90030**](../../sources/bibliography.md#s90030) Morningstar, *Qualcomm: Humain deal provides some AI upside*, 2025-10. [Link](https://www.morningstar.com/stocks/qualcomm-humain-deal-provides-some-ai-upside)
 - [**S90037**](../../sources/bibliography.md#s90037) Converge Digest, *NVIDIA invests $2B in Marvell to extend NVLink Fusion AI ecosystem*, 2026-03. [Link](https://convergedigest.com/nvidia-invests-2b-in-marvell-to-extend-nvlink-fusion-ai-ecosystem/)
 - [**S90067**](../../sources/bibliography.md#s90067) DatacenterDynamics, *Nvidia to purchase unsold compute capacity from CoreWeave for $6.3bn*, 2025-09-16. [Link](https://www.datacenterdynamics.com/en/news/nvidia-to-purchase-unsold-compute-capacity-from-coreweave-for-63bn/)
+- [**S91001**](../../sources/bibliography.md#s91001) NVIDIA Newsroom, *NVIDIA Announces Financial Results for Third Quarter Fiscal 2027*, 2026-11-17. [Link](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027)
+- [**S91005**](../../sources/bibliography.md#s91005) Carrying Value (Substack), *Nvidia's Quarter: A First Read, While We Wait for the 10-Q*, 2026-11-18. [Link](https://carryingvalue.substack.com/p/nvidias-quarter-a-first-read-while)
+- [**S91006**](../../sources/bibliography.md#s91006) BigGo Finance, *NVIDIA Q3 FY2027 Earnings: $115.8B Revenue and Guidance (summary of call)*, 2026-11-17. [Link](https://finance.biggo.com/news/US_NVDA_2026-11-17)
+- [**S91022**](../../sources/bibliography.md#s91022) Korea JoongAng Daily, *Nvidia completes $1 billion investment for 4.13% stake in Naver*, 2026-11-06. [Link](https://www.koreajoongangdaily.com/business/nvidia-finalizes-payment-of-1-billion-acquires-over-4-stake-in-naver/12960143)
+- [**S91023**](../../sources/bibliography.md#s91023) CNBC, *Anthropic IPO raises over $81 billion in largest offering on record*, 2026-11-18. [Link](https://www.cnbc.com/2026/11/18/anthropic-ipo-ai-offering-price.html)
+- [**S91024**](../../sources/bibliography.md#s91024) Futurum Group, *Anthropic IPO makes its biggest suppliers shareholders*, 2026-11-19. [Link](https://futurumgroup.com/insights/anthropic-ipo-makes-its-biggest-suppliers-shareholders/)
+- [**S91056**](../../sources/bibliography.md#s91056) Bloomberg, *Neocloud Groq Aims to Double Value to $8 Billion Amid AI Selloff*, 2026-11-06. [Link](https://www.bloomberg.com/news/articles/2026-11-06/neocloud-groq-aims-to-double-value-to-8-billion-amid-ai-selloff)

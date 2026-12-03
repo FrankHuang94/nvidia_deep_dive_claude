@@ -1,13 +1,13 @@
 # Meta MTIA — the in-house hedge of NVIDIA's biggest self-builder
 
-<sub>Cross-cutting 15 · Competitive landscape · MTIA v1 to MTIA 500, Rivos, Meta's AMD, TPU and NVIDIA deals · ~13 min read · Last verified: 2026-11-05</sub>
+<sub>Cross-cutting 15 · Competitive landscape · MTIA v1 to MTIA 500, Rivos, Meta's AMD, TPU and NVIDIA deals · ~13 min read · Last verified: 2026-12-03</sub>
 
 ## ⚡ The Executive Take
 
 - **MTIA began as a recommendation chip.** [MTIA](../../glossary.md#mtia) v1 (2023) and v2 (2024) were small, low-power chips with LPDDR5 memory, built to rank ads and feeds: v2 delivered 177 TFLOPS [BF16](../../glossary.md#bf16) at 90 W with 128 GB at ~0.2 TB/s [[S159]](../../sources/bibliography.md#s159)[[S160]](../../sources/bibliography.md#s160).
-- **2026 turned it into an HBM-class inference line.** Meta announced four generations on a ~six-month cadence: MTIA 300 (in production), 400, 450 and 500 (2027). MTIA 500 lists up to 27.6 TB/s of [HBM](../../glossary.md#hbm) and 10 [PFLOPS](../../glossary.md#flops) [FP8](../../glossary.md#fp8) (🟢 announced; 🟡 press spec tables) [[S15003]](../../sources/bibliography.md#s15003)[[S15002]](../../sources/bibliography.md#s15002)[[S561]](../../sources/bibliography.md#s561).
+- **2026 turned it into an HBM-class inference line.** Meta announced four generations on a ~six-month cadence: MTIA 300 (in production), 400, 450 and 500 (2027). MTIA 500 lists up to 27.6 TB/s of [HBM](../../glossary.md#hbm) and 10 [PFLOPS](../../glossary.md#flops) [FP8](../../glossary.md#fp8) (🟢 announced; 🟡 press spec tables) [[S15003]](../../sources/bibliography.md#s15003)[[S15002]](../../sources/bibliography.md#s15002)[[S561]](../../sources/bibliography.md#s561). Broadcom's MTIA partnership was extended through 2029, starting at more than 1 GW [[S91095]](../../sources/bibliography.md#s91095).
 - **Meta is buying silicon talent.** It acquired RISC-V start-up Rivos (October 2025, terms undisclosed, ~$2B value reported) to speed up MTIA (🟡) [[S15004]](../../sources/bibliography.md#s15004)[[S4518]](../../sources/bibliography.md#s4518).
-- **Meta is also a top buyer of everyone else.** In 2026 it committed to "millions" of NVIDIA Blackwell and Rubin GPUs plus Grace CPUs [[S4006]](../../sources/bibliography.md#s4006), up to 6 GW of AMD Instinct with a 160M-share warrant [[S24004]](../../sources/bibliography.md#s24004), and a multibillion-dollar rental of Google TPUs (🟡) [[S90025]](../../sources/bibliography.md#s90025). Its 2026 capex guide is $130–145B [[S12518]](../../sources/bibliography.md#s12518).
+- **Meta is also a top buyer of everyone else.** In 2026 it committed to "millions" of NVIDIA Blackwell and Rubin GPUs plus Grace CPUs [[S4006]](../../sources/bibliography.md#s4006), up to 6 GW of AMD Instinct with a 160M-share warrant [[S24004]](../../sources/bibliography.md#s24004), and a multibillion-dollar rental of Google TPUs (🟡) [[S90025]](../../sources/bibliography.md#s90025); it is now reported near a five-year ~375 MW TPU lease from Crux AI plus a similar Google Cloud deal, unsigned (🟡) [[S91089]](../../sources/bibliography.md#s91089). Its 2026 capex guide, narrowed in October, is $135–145B [[S12518]](../../sources/bibliography.md#s12518)[[S91094]](../../sources/bibliography.md#s91094).
 - **It owns the software layer others lack.** Meta created [PyTorch](../../glossary.md#pytorch); MTIA's compiler is built on TorchInductor, [Triton](../../glossary.md#triton) and MLIR, and Meta co-developed TorchTPU with Google [[S9028]](../../sources/bibliography.md#s9028)[[S553]](../../sources/bibliography.md#s553).
 - **Weakness:** MTIA is internal only and still small next to Meta's GPU fleet; MTIA 300 has ~32% of Rubin's memory bandwidth and ~7% of its dense FP8 (repo calculation) [[S15014]](../../sources/bibliography.md#s15014).
 
@@ -50,14 +50,14 @@ Meta says MTIA 400, 450 and 500 share one chassis and rack design, so each new c
 
 ## Meta's silicon strategy: build some, buy most
 
-Meta runs the largest AI fleet outside the public clouds. Its 2026 capex is guided at $130–145B, including finance leases [[S12518]](../../sources/bibliography.md#s12518). It is building Prometheus (Ohio, 1 GW+ in 2026, heading toward ~1M GPUs) and Hyperion (Louisiana, scaling to 5 GW) [[S27007]](../../sources/bibliography.md#s27007)[[S27009]](../../sources/bibliography.md#s27009). MTIA is a hedge inside that build-out, not a replacement for it.
+Meta runs the largest AI fleet outside the public clouds. Its 2026 capex is guided at $135–145B, including finance leases [[S12518]](../../sources/bibliography.md#s12518)[[S91094]](../../sources/bibliography.md#s91094). It is building Prometheus (Ohio, 1 GW+ in 2026, heading toward ~1M GPUs) and Hyperion (Louisiana, scaling to 5 GW) [[S27007]](../../sources/bibliography.md#s27007)[[S27009]](../../sources/bibliography.md#s27009). MTIA is a hedge inside that build-out, not a replacement for it.
 
 ```mermaid
 flowchart LR
-    META["Meta AI fleet<br/>2026 capex $130-145B"]
+    META["Meta AI fleet<br/>2026 capex $135-145B"]
     NV["NVIDIA<br/>millions of Blackwell and Rubin GPUs,<br/>Grace then Vera CPUs, Spectrum-X"]
     AMD["AMD<br/>up to 6 GW, custom MI450 first,<br/>160M-share warrant"]
-    TPU["Google TPU<br/>Ironwood rental, purchase talks"]
+    TPU["Google TPU<br/>Ironwood rental, Crux lease talks"]
     MTIA["MTIA 300 to 500<br/>in-house, ranking and GenAI inference"]
     CPU["CPUs: Arm AGI CPU,<br/>Qualcomm C1000 from 2028"]
     NV --> META
@@ -75,23 +75,23 @@ flowchart LR
     class MTIA meta
 ```
 
-<sub>Sources: [[S4006]](../../sources/bibliography.md#s4006)[[S6009]](../../sources/bibliography.md#s6009)[[S24004]](../../sources/bibliography.md#s24004)[[S90025]](../../sources/bibliography.md#s90025)[[S15003]](../../sources/bibliography.md#s15003)[[S4510]](../../sources/bibliography.md#s4510)[[S90058]](../../sources/bibliography.md#s90058)[[S12518]](../../sources/bibliography.md#s12518).</sub>
+<sub>Sources: [[S4006]](../../sources/bibliography.md#s4006)[[S6009]](../../sources/bibliography.md#s6009)[[S24004]](../../sources/bibliography.md#s24004)[[S90025]](../../sources/bibliography.md#s90025)[[S15003]](../../sources/bibliography.md#s15003)[[S4510]](../../sources/bibliography.md#s4510)[[S90058]](../../sources/bibliography.md#s90058)[[S12518]](../../sources/bibliography.md#s12518)[[S91094]](../../sources/bibliography.md#s91094)[[S91089]](../../sources/bibliography.md#s91089).</sub>
 
 | Supplier | What Meta committed | Status | Source |
 |---|---|---|---|
 | NVIDIA | Multiyear: millions of Blackwell and Rubin GPUs; standalone Grace CPUs at scale, Vera to follow; Spectrum-X Ethernet | 🟢 | [[S4006]](../../sources/bibliography.md#s4006)[[S4519]](../../sources/bibliography.md#s4519)[[S6009]](../../sources/bibliography.md#s6009) |
 | AMD | Up to 6 GW of Instinct, custom MI450-based part first; warrant for up to 160M shares | 🟢 | [[S24004]](../../sources/bibliography.md#s24004) |
-| Google | Multibillion-dollar Ironwood rental; talks to buy TPUs for its own sites | 🟡 | [[S90025]](../../sources/bibliography.md#s90025) |
+| Google | Multibillion-dollar Ironwood rental; talks to buy TPUs for its own sites; near a five-year ~375 MW lease from Crux AI (Google–Blackstone) plus a similar Google Cloud deal, unsigned | 🟡 | [[S90025]](../../sources/bibliography.md#s90025)[[S91089]](../../sources/bibliography.md#s91089) |
 | CoreWeave | $14.2B of capacity through 2031 | 🟢 | [[S12527]](../../sources/bibliography.md#s12527) |
 | Arm | First customer for Arm's own AGI CPU | 🟢 | [[S4510]](../../sources/bibliography.md#s4510) |
 | Qualcomm (public information) | First named customer for the Dragonfly C1000 server CPU, production from H2 2028 | 🟢 | [[S90058]](../../sources/bibliography.md#s90058) |
 
-![Line chart of hyperscaler capital expenditure 2022–2026: Alphabet, Amazon and Meta together rise from $127B in 2022 to about $505B in their first 2026 guides (Amazon ~$200B, Alphabet ~$180B midpoint, Meta ~$125B midpoint), since raised to about $558B by October 2026; Microsoft reached $65B in FY2025 and Oracle guided about $50B for FY2026.](../../assets/charts/18-hyperscaler-capex-trend.svg)
+![Line chart of hyperscaler capital expenditure 2022–2026: Alphabet, Amazon and Meta together rise from $127B in 2022 to about $505B in their first 2026 guides (Amazon ~$200B, Alphabet ~$180B midpoint, Meta ~$125B midpoint), since raised to about $560B by October 2026; Microsoft reached $65B in FY2025 and Oracle guided about $50B for FY2026.](../../assets/charts/18-hyperscaler-capex-trend.svg)
 
-![Line chart of 2026 capex guidance midpoints: Alphabet rose from $180B (Feb 2026) to $185B (Apr) and $200B (Jul); Amazon from about $200B to about $220B; Meta from $125B (Jan) to about $137.5B (Jul); Microsoft's calendar-2026 figure was about $175B in July and about $170B in October. Combined, the big three rose from about $505B to $558B and the big four total about $728B; other tallies on different bases reach $803-828B.](../../assets/charts/12-hyperscaler-capex-guidance-drift.svg)
+![Line chart of 2026 capex guidance midpoints: Alphabet rose from $180B (Feb 2026) to $185B (Apr) and $200B (Jul); Amazon from about $200B to about $220B; Meta from $125B (Jan) to about $137.5B (Jul); Microsoft's calendar-2026 figure was about $175B in July and about $170B in October. Combined, the big three rose from about $505B to $560B and the big four total about $730B; other tallies on different bases reach $803-828B.](../../assets/charts/12-hyperscaler-capex-guidance-drift.svg)
 
 > [!TIP]
-> **Worked example — the scale of Meta's NVIDIA commitment.** Morgan Stanley estimates a Vera Rubin NVL72 rack at ~$7.8M, ~$108K per GPU (Est.) [[S330]](../../sources/bibliography.md#s330). One million Rubin-class GPUs, the low end of "millions" [[S4006]](../../sources/bibliography.md#s4006), would be ~$108B of systems, about 80% of Meta's 2026 capex midpoint ($137.5B) [[S12518]](../../sources/bibliography.md#s12518). AMD's 6 GW at $10–15B per GW adds ~$60–90B over several years (Est.) [[S24004]](../../sources/bibliography.md#s24004). **Conclusion:** MTIA's output is small next to these merchant commitments. Its main jobs are to cut the cost of Meta's own ranking and inference traffic and to give Meta a credible fallback when it negotiates with NVIDIA and AMD.
+> **Worked example — the scale of Meta's NVIDIA commitment.** Morgan Stanley estimates a Vera Rubin NVL72 rack at ~$7.8M, ~$108K per GPU (Est.) [[S330]](../../sources/bibliography.md#s330). One million Rubin-class GPUs, the low end of "millions" [[S4006]](../../sources/bibliography.md#s4006), would be ~$108B of systems, about 77% of Meta's 2026 capex midpoint ($140B) [[S12518]](../../sources/bibliography.md#s12518)[[S91094]](../../sources/bibliography.md#s91094). AMD's 6 GW at $10–15B per GW adds ~$60–90B over several years (Est.) [[S24004]](../../sources/bibliography.md#s24004). **Conclusion:** MTIA's output is small next to these merchant commitments. Its main jobs are to cut the cost of Meta's own ranking and inference traffic and to give Meta a credible fallback when it negotiates with NVIDIA and AMD.
 
 ## Verdict by layer
 
@@ -121,7 +121,7 @@ flowchart LR
 
 **How much the gap has closed.**
 
-| Measure | Then | Now (Nov 2026) | Source |
+| Measure | Then | Now (Dec 2026) | Source |
 |---|---|---|---|
 | Memory bandwidth vs NVIDIA flagship | 4% (MTIA v2 vs H200, 2024) | 32% (MTIA 300 vs Rubin); MTIA 500 claims 27.6 TB/s for 2027 | [[S15014]](../../sources/bibliography.md#s15014)[[S15002]](../../sources/bibliography.md#s15002) |
 | Dense 8-bit compute vs NVIDIA flagship | ~18% (v2 INT8 vs H200 FP8) | ~7% (MTIA 300); 57% on paper for MTIA 500 vs Rubin | [[S15014]](../../sources/bibliography.md#s15014) |
@@ -133,7 +133,7 @@ flowchart LR
 > **🐂 Bull view (for Meta).** MTIA 500's paper specs approach Rubin on bandwidth and capacity within two years of MTIA v2. A PyTorch-native stack, a fixed rack and the Rivos team could make Meta self-sufficient for inference, its largest AI workload [[S15002]](../../sources/bibliography.md#s15002)[[S9028]](../../sources/bibliography.md#s9028)[[S15004]](../../sources/bibliography.md#s15004).
 
 > [!WARNING]
-> **🐻 Bear view (for Meta).** Meta keeps signing record deals with NVIDIA and AMD and renting TPUs: the clearest sign MTIA cannot yet carry frontier work [[S4006]](../../sources/bibliography.md#s4006)[[S24004]](../../sources/bibliography.md#s24004)[[S90025]](../../sources/bibliography.md#s90025). Its newest chips are paper specs, Rivos integration is unconfirmed, and a six-month cadence multiplies execution risk.
+> **🐻 Bear view (for Meta).** Meta keeps signing record deals with NVIDIA and AMD and renting TPUs, now reportedly including a ~375 MW Crux AI lease (🟡): the clearest sign MTIA cannot yet carry frontier work [[S4006]](../../sources/bibliography.md#s4006)[[S24004]](../../sources/bibliography.md#s24004)[[S90025]](../../sources/bibliography.md#s90025)[[S91089]](../../sources/bibliography.md#s91089). Its newest chips are paper specs, Rivos integration is unconfirmed, and a six-month cadence multiplies execution risk.
 
 ## 🎯 Corp Dev Lens
 
@@ -175,3 +175,6 @@ flowchart LR
 - [**S90006**](../../sources/bibliography.md#s90006) TweakTown, *Nvidia cuts Vera Rubin's memory bandwidth by up to 26% and AMD's Helios now leads in memory bandwidth*, 2026-10. [Link](https://www.tweaktown.com/news/114304/nvidia-cuts-vera-rubins-memory-bandwidth-by-up-to-26-percent-and-amds-helios-now-leads-in-memory-bandwidth/index.html)
 - [**S90025**](../../sources/bibliography.md#s90025) SiliconANGLE, *Google and Meta reportedly strike new multibillion-dollar AI chip deal*, 2026-02-26. [Link](https://siliconangle.com/2026/02/26/google-meta-reportedly-strike-new-multibillion-dollar-ai-chip-deal/)
 - [**S90058**](../../sources/bibliography.md#s90058) Constellation Research, *Qualcomm outlines new CPU, AI accelerator roadmap, inks deal with Meta*, 2026-06-24. [Link](https://www.constellationr.com/insights/news/qualcomm-outlines-new-cpu-ai-accelerator-roadmap-inks-deal-meta)
+- [**S91089**](../../sources/bibliography.md#s91089) The Next Web, *Meta nears deals worth tens of billions to rent Google's AI chips*, 2026-12-02. [Link](https://thenextweb.com/news/meta-google-tpu-crux-ai-blackstone-lease-bloomberg)
+- [**S91094**](../../sources/bibliography.md#s91094) U.S. SEC (EDGAR), *Meta Q3 2026 results (8-K Ex. 99.1)*, 2026-10-29. [Link](https://www.sec.gov/Archives/edgar/data/0001326801/000162828026066700/meta-09302026xexhibit991.htm)
+- [**S91095**](../../sources/bibliography.md#s91095) Broadcom IR, *Broadcom Announces Extended Partnership with Meta…*, 2026-04-14. [Link](https://investors.broadcom.com/node/64236/pdf)

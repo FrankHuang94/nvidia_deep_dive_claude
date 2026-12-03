@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/13-ecosystem-gtm-and-capital/sovereign-ai.md "English original")为准。
 
-<sub>第 13 层 · 生态、市场进入与资本 · 约 9 分钟阅读 · 最近核实：2026-11-05</sub>
+<sub>第 13 层 · 生态、市场进入与资本 · 约 9 分钟阅读 · 最近核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
@@ -11,7 +11,7 @@
 - **已公布的国家级交易合计涉及 ~1.03M 颗英伟达 GPU。** HUMAIN（沙特阿拉伯）计划在三年内于沙特和美国站点部署最多 600,000 颗 [[S13003]](../../../sources/bibliography.md#s13003)。韩国为 260,000 颗 [[S13000]](../../../sources/bibliography.md#s13000)，英国到 2026 年底最多 120,000 颗 [[S13009]](../../../sources/bibliography.md#s13009)，印度 Yotta 20,736 颗 [[S13017]](../../../sources/bibliography.md#s13017)，法国 Mistral 18,000 颗 [[S13011]](../../../sources/bibliography.md#s13011)，德国电信（Deutsche Telekom）10,000 颗 [[S13014]](../../../sources/bibliography.md#s13014)。
 - **规划远远跑在确定订单之前。** HUMAIN 迄今的确定分期为 18,000 颗 GB300（2025 年 5 月）和 ~27,000 颗 GPU / 84 MW（2026 年 10 月）[[S13514]](../../../sources/bibliography.md#s13514)[[S13516]](../../../sources/bibliography.md#s13516)。美国许可证最初将 HUMAIN 和 G42 各自限制在 35,000 颗 Blackwell 等效芯片 🟡 [[S13515]](../../../sources/bibliography.md#s13515)。
 - **一座 100,000 颗 GPU 的国家级 [AI 工厂](../../glossary.md#ai-factory)前期成本约 ~$8.5B（估计）。** 其中英伟达开票约 ~$5.3–6.1B，因此主权收入约相当于每年五座这样的工厂 🔴。
-- **出口管制决定谁能购买。** 美国允许向获批的中国买方出售 H200，但需将 25% 的收入上缴美国政府 [[S90032]](../../../sources/bibliography.md#s90032)。英伟达尚未确认任何 H200 收入，且业绩指引不含中国数据中心计算业务 [[S90081]](../../../sources/bibliography.md#s90081)[[S3]](../../../sources/bibliography.md#s3)。
+- **出口管制决定谁能购买。** 美国允许向获批的中国买方出售 H200，但需将 25% 的收入上缴美国政府 [[S90032]](../../../sources/bibliography.md#s90032)。英伟达在 Q3 FY2027 向中国发运了 $2.4B 获得许可的 Hopper 数据中心产品，随后停止发运；Q4 指引假设无中国数据中心计算收入 [[S91002]](../../../sources/bibliography.md#s91002)[[S91004]](../../../sources/bibliography.md#s91004)[[S91001]](../../../sources/bibliography.md#s91001)。
 - **看空情景：**主权买方会对冲。HUMAIN 还与 AMD 签订最多 500 MW 的协议 [[S13517]](../../../sources/bibliography.md#s13517)，与高通签订 200 MW 的协议 [[S90030]](../../../sources/bibliography.md#s90030)。韩国的交易既未披露金额，也没有时间表 [[S13001]](../../../sources/bibliography.md#s13001)。
 
 ![主权 AI 公告中涉及的英伟达 GPU 数量横向柱状图：沙特 HUMAIN 三年内最多 600,000 颗（分布于沙特和美国，2025 年 11 月），韩国 260,000 颗（2025 年 10 月：政府 50,000 颗，三星、SK 和现代各 50,000 颗，Naver 60,000 颗），英国到 2026 年底 120,000 颗，印度 Yotta 20,736 颗 B300，法国 Mistral Compute 18,000 颗 Grace Blackwell，德国电信 10,000 颗。合计约 1.03M 颗 GPU，其中 84% 来自沙特和韩国的交易。Stargate UAE（1 GW）和日本受补贴的云项目（>$740M）未披露 GPU 数量。](../../../assets/charts/13-sovereign-gpu-commitments.svg)
@@ -36,7 +36,7 @@
 | 英国 | 2025-09-16 | Nscale、CoreWeave、微软（Microsoft）、OpenAI（Stargate UK） | 到 2026 年底最多 120,000 颗 Blackwell Ultra；最多 £11B [[S13009]](../../../sources/bibliography.md#s13009) | Nscale 60,000 颗，其中 8,000 颗用于 Stargate UK [[S13010]](../../../sources/bibliography.md#s13010) |
 | 法国 | 2025-06-11 | Mistral AI（Mistral Compute） | 18,000 颗 Grace Blackwell；40 MW 站点，可扩展至 100 MW [[S13011]](../../../sources/bibliography.md#s13011)[[S13012]](../../../sources/bibliography.md#s13012) | 2026 年全面部署 |
 | 德国 | 2025-11-04 | 德国电信 / T-Systems、SAP、西门子（Siemens） | 10,000 颗 Blackwell（DGX B200、RTX PRO）；~€1B [[S13014]](../../../sources/bibliography.md#s13014)[[S13015]](../../../sources/bibliography.md#s13015) | 2026 年在慕尼黑投运 [[S13013]](../../../sources/bibliography.md#s13013) |
-| 韩国 | 2025-10-31 | 政府、三星、SK、现代、Naver Cloud | 260,000 颗 Blackwell 系列 [[S13000]](../../../sources/bibliography.md#s13000) | 未披露金额与时间表 [[S13001]](../../../sources/bibliography.md#s13001)；Naver 目标为吉瓦级规模（2026 年 6 月）[[S13002]](../../../sources/bibliography.md#s13002) |
+| 韩国 | 2025-10-31 | 政府、三星、SK、现代、Naver Cloud | 260,000 颗 Blackwell 系列 [[S13000]](../../../sources/bibliography.md#s13000) | 未披露金额与时间表 [[S13001]](../../../sources/bibliography.md#s13001)；Naver 目标为吉瓦级规模（2026 年 6 月）[[S13002]](../../../sources/bibliography.md#s13002)；英伟达以约 $1B 收购 Naver 4.13% 的股份，与双方合资建设 AI 工厂挂钩（2026 年 11 月）🟡 [[S91022]](../../../sources/bibliography.md#s91022) |
 | 印度 | 2026-02 | Yotta，服务于 IndiaAI Mission 和 NVIDIA DGX Cloud | 20,736 颗 B300；~$2B 🟡 [[S13017]](../../../sources/bibliography.md#s13017)[[S13019]](../../../sources/bibliography.md#s13019) | 据报道英伟达租用约一半；IndiaAI 总计运行 >38,000 颗 GPU [[S13018]](../../../sources/bibliography.md#s13018) |
 | 日本 | 2024-05 | KDDI、软银、Sakura Internet、GMO 等 | > $740M 国家补贴 [[S13016]](../../../sources/bibliography.md#s13016) | 未披露 GPU 数量；2026 年项目的相关报道仅有单一来源 🔴 |
 
@@ -75,12 +75,12 @@ flowchart LR
 
 催生主权 AI 的逻辑，同样催生了[出口管制](../../glossary.md#export-controls)：由美国决定哪些国家和买方能获得顶级 GPU，以及能获得多少。
 
-- **中国。** 2025 年 4 月，美国要求 H20 级芯片须获得许可证，英伟达因此计提约 ~$4.5B 的费用 [[S90081]](../../../sources/bibliography.md#s90081)[[S90082]](../../../sources/bibliography.md#s90082)。2025 年 12 月，美国允许向获批的中国买方出售 H200，但需将 25% 的收入上缴美国政府 [[S90032]](../../../sources/bibliography.md#s90032)。英伟达于 2026 年 3 月收到采购订单 [[S90033]](../../../sources/bibliography.md#s90033)，但尚未确认任何 H200 收入，其业绩指引仍不含中国数据中心计算业务 [[S90081]](../../../sources/bibliography.md#s90081)[[S3]](../../../sources/bibliography.md#s3)。
+- **中国。** 2025 年 4 月，美国要求 H20 级芯片须获得许可证，英伟达因此计提约 ~$4.5B 的费用 [[S90081]](../../../sources/bibliography.md#s90081)[[S90082]](../../../sources/bibliography.md#s90082)。2025 年 12 月，美国允许向获批的中国买方出售 H200，但需将 25% 的收入上缴美国政府 [[S90032]](../../../sources/bibliography.md#s90032)。英伟达于 2026 年 3 月收到采购订单 [[S90033]](../../../sources/bibliography.md#s90033)，并在 Q3 FY2027 向中国发运了 $2.4B 获得许可的 Hopper 数据中心产品（约占数据中心收入的 2%），随后表示已停止发运；Q4 指引假设此类收入为零 [[S91002]](../../../sources/bibliography.md#s91002)[[S91004]](../../../sources/bibliography.md#s91004)[[S91001]](../../../sources/bibliography.md#s91001)。2026 年 11 月，美国商务部工业与安全局（BIS）还规定，海外数据中心向中国总部企业提供大规模远程算力须获许可，并对印度尼西亚、马来西亚、新加坡、泰国和巴西新增许可要求 [[S91041]](../../../sources/bibliography.md#s91041)。
 - **海湾地区。** 交易在获得美国批准后签署，但许可证是分批计量发放的：首批批准将 HUMAIN 和 G42 各自限制在 35,000 颗 Blackwell 等效芯片 🟡 [[S13515]](../../../sources/bibliography.md#s13515)。
 - **收入结构。** 总部不在美国的客户占 Q1 FY2027 收入的比重降至 22%，一年前为 42% [[S90070]](../../../sources/bibliography.md#s90070)。
 
 > [!TIP]
-> **算例 —— 25% 安排对利润率的影响。** 假设对华 H200 销售额 $10B，毛利率 ~75%（英伟达 Q2 FY2027 的 GAAP 水平 [[S3]](../../../sources/bibliography.md#s3)）：毛利为 $7.5B。上缴 25% 的收入（$2.5B）后剩余 $5.0B，**有效利润率约 ~50%**，仍然盈利，但每颗芯片的利润比其他市场少三分之一。该上缴款项如何入账尚未披露 🔴。
+> **算例 —— 25% 安排对利润率的影响。** 假设对华 H200 销售额 $10B，毛利率 ~75%（英伟达 Q3 FY2027 的 GAAP 水平为 74.8% [[S91001]](../../../sources/bibliography.md#s91001)）：毛利为 $7.5B。上缴 25% 的收入（$2.5B）后剩余 $5.0B，**有效利润率约 ~50%**，仍然盈利，但每颗芯片的利润比其他市场少三分之一。该上缴款项如何入账尚未披露 🔴。
 
 > [!WARNING]
 > **误区与事实：**“主权 AI 是非周期性的政府支出。”许多交易由国家关联基金、电信运营商和新兴云服务商以租户合同为依托进行融资，并依赖可被撤销的美国出口许可证。韩国的公告既未披露价格，也未披露时间表 [[S13001]](../../../sources/bibliography.md#s13001)。
@@ -97,7 +97,6 @@ flowchart LR
 <!-- Auto-generated from the [S…] citations on this page by `make build`. Edit sources/registry/*.csv, not this list. -->
 
 - [**S1**](../../../sources/bibliography.md#s1) NVIDIA Corporation via SEC EDGAR, *NVIDIA Announces Financial Results for Fourth Quarter and Fiscal 2026 (Form 8-K exhibit 99.1)*, 2026-02-25. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000019/q4fy26pr.htm)
-- [**S3**](../../../sources/bibliography.md#s3) StorageNewsletter, *NVIDIA Q2 Fiscal 2027 results coverage: revenue $96.2B*, 2026-08-27. [Link](https://www.storagenewsletter.com/2026/08/27/nvidia-fiscal-2q27-financial-results/)
 - [**S324**](../../../sources/bibliography.md#s324) fal.ai, *NVIDIA GB200 price in 2026: what a GPU, a tray and an NVL72 rack cost*, 2026. [Link](https://fal.ai/learn/serverless/nvidia-gb200-price)
 - [**S330**](../../../sources/bibliography.md#s330) PC Gamer, *A single Nvidia Vera Rubin rack is estimated to cost $7,803,148 with over $2 million of that figure spent on memory alone*, 2026-05. [Link](https://pcgamer.com/hardware/a-single-nvidia-vera-rubin-rack-is-estimated-to-cost-usd7-803-148-with-over-usd2-million-of-that-figure-spent-on-memory-alone)
 - [**S331**](../../../sources/bibliography.md#s331) Wccftech, *NVIDIA's Vera Rubin rack hit with 435% memory price surge, pushing HBM4 & LPDDR5X bill to $2M of $7.8M total*, 2026-05. [Link](https://wccftech.com/nvidia-vera-rubin-rack-hit-with-memory-price-surge-pushing-hbm4-lpddr5x-bill-to-2m-of-7-8m-total/)
@@ -139,3 +138,8 @@ flowchart LR
 - [**S90071**](../../../sources/bibliography.md#s90071) Crypto Briefing, *Nvidia CFO emphasizes neutral partnership with AI customers as company diversifies beyond hyperscalers*, 2026. [Link](https://cryptobriefing.com/nvidia-cfo-neutral-ai-partnership/)
 - [**S90081**](../../../sources/bibliography.md#s90081) NVIDIA Corporation via SEC EDGAR, *NVIDIA Form 10-K for fiscal year 2026 (ended January 25, 2026)*, 2026-02. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm)
 - [**S90082**](../../../sources/bibliography.md#s90082) Verdict, *Nvidia writedown on H20 chip*, 2025-04. [Link](https://www.verdict.co.uk/nvidia-writedown-h20-chip/)
+- [**S91001**](../../../sources/bibliography.md#s91001) NVIDIA Newsroom, *NVIDIA Announces Financial Results for Third Quarter Fiscal 2027*, 2026-11-17. [Link](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027)
+- [**S91002**](../../../sources/bibliography.md#s91002) U.S. SEC (EDGAR), *NVIDIA Form 8-K exhibit: Q3 FY2027 press release*, 2026-11-17. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000088/q3fy27pr.htm)
+- [**S91004**](../../../sources/bibliography.md#s91004) Yahoo Finance, *NVIDIA (NVDA) Q3 2027 Earnings Call Transcript*, 2026-11-18. [Link](https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-q3-2027-earnings-152811353.html)
+- [**S91022**](../../../sources/bibliography.md#s91022) Korea JoongAng Daily, *Nvidia completes $1 billion investment for 4.13% stake in Naver*, 2026-11-06. [Link](https://www.koreajoongangdaily.com/business/nvidia-finalizes-payment-of-1-billion-acquires-over-4-stake-in-naver/12960143)
+- [**S91041**](../../../sources/bibliography.md#s91041) Kirkland & Ellis, *BIS Closes the "Remote Access" Gap (client alert on the BIS remote-access interim final rule)*, 2026-11-16. [Link](https://www.kirkland.com/publications/kirkland-alert/2026/11/bis-closes-the-remote-access-gap)

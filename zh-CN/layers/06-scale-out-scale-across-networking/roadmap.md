@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/06-scale-out-scale-across-networking/roadmap.md "English original")为准。
 
-<sub>第 06 层 · 横向扩展与跨数据中心网络 · 约 9 分钟阅读 · 最后核实：2026-11-05</sub>
+<sub>第 06 层 · 横向扩展与跨数据中心网络 · 约 9 分钟阅读 · 最后核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
@@ -12,7 +12,7 @@
 - **2027–28（🟡 有报道）：** Feynman 将搭配 ConnectX-10（据报道每端口 1.6 Tb/s）、BlueField-5 以及采用 CPO 的第七代 [Spectrum-X](../../glossary.md#spectrum-x) [[S90004]](../../../sources/bibliography.md#s90004)[[S6524]](../../../sources/bibliography.md#s6524)[[S502]](../../../sources/bibliography.md#s502)。英伟达表示铜缆将与 CPO 并存 [[S6527]](../../../sources/bibliography.md#s6527)。
 - **博通（Broadcom）主导交换机迭代节奏。** Tomahawk 6（102.4 Tb/s）于 2025 年 6 月出货 [[S274]](../../../sources/bibliography.md#s274)。若其约 2 年翻一番的节奏延续，约 204.8 Tb/s 的产品将在 2027 年前后推出 🔴 [[S283]](../../../sources/bibliography.md#s283)。
 - **AMD 目前在每 GPU [横向扩展（scale-out）](../../glossary.md#scale-out)带宽上领先。** 自约 2026 年第三季度末起，Helios 通过三块 [UEC](../../glossary.md#ultra-ethernet) 网卡为每颗 MI455X 提供 2.4 Tb/s [[S228]](../../../sources/bibliography.md#s228)[[S90020]](../../../sources/bibliography.md#s90020)。AMD 已公布用于 2027 和 2028 年机架的网络芯片 [[S538]](../../../sources/bibliography.md#s538)。
-- **各类标准全面向以太网收敛。** UEC 1.1（2026 年 10 月）延伸至[纵向扩展（scale-up）](../../glossary.md#scale-up)；[ESUN](../../glossary.md#esun) 1.0 于 2026 年 3 月发布，[UALink](../../glossary.md#ualink) 2.0 于 2026 年 4 月发布 [[S575]](../../../sources/bibliography.md#s575)[[S576]](../../../sources/bibliography.md#s576)[[S90050]](../../../sources/bibliography.md#s90050)。
+- **各类标准全面向以太网收敛。** UEC 1.1（2026 年 10 月）延伸至[纵向扩展（scale-up）](../../glossary.md#scale-up)；[ESUN](../../glossary.md#esun) 1.0 于 2026 年 3 月发布，[UALink](../../glossary.md#ualink) 2.0 于 2026 年 4 月发布 [[S575]](../../../sources/bibliography.md#s575)[[S576]](../../../sources/bibliography.md#s576)[[S90050]](../../../sources/bibliography.md#s90050)；美满电子（Marvell）现称专用 UALink 交换机已无市场，正把客户转向基于以太网的 UALink 🟡 [[S91074]](../../../sources/bibliography.md#s91074)。
 - **光学器件供应是下一个瓶颈。** 1.6T 交换机端口在 2H 2026 放量 [[S6523]](../../../sources/bibliography.md#s6523)。矽品（SPIL）的 CPO 光引擎产能计划到 2027 年年中扩大约 15 倍 [[S6525]](../../../sources/bibliography.md#s6525)。
 
 ![每颗加速器横向扩展网卡带宽的条形图：英伟达 HGX H100 为 400 Gb/s（2022），GB200 NVL72 为 400（2024），GB300 NVL72 为 800（2025），Vera Rubin NVL72 为 1,600（2026），Feynman 每个 ConnectX-10 端口约 1,600（2028，有报道）；AMD Helios 通过三块 800G UEC 网卡为每颗 MI455X 提供 2,400 Gb/s（2026）；AWS Trn2 约 200，P6-B200 经 EFA 为每颗芯片 400 Gb/s。英伟达每代翻倍；AMD 则靠为每颗 GPU 配更多网卡实现反超。](../../../assets/charts/06-scale-out-bandwidth-per-accelerator.svg)
@@ -87,7 +87,7 @@ gantt
 
 - **UEC 网卡的规模化。** 如果 Helios 级集群（基于博通或 AMD 网卡的 UEC 1.0 与 1.1）在 2027 年于 50–100k GPU 规模下展现出与 NCCL 相当的性能，英伟达的网卡优势将收窄至每端口速率 [[S575]](../../../sources/bibliography.md#s575)[[S228]](../../../sources/bibliography.md#s228)。**关注：** Helios 部署公开的作业完成时间。
 - **CPO 的可靠性与供应。** CPO 去掉了大部分可插拔模块，却把激光器放进了交换机内部。英伟达宣称可靠性提升 10 倍、激光器数量减少 4 倍 [[S6020]](../../../sources/bibliography.md#s6020)；持怀疑态度的观点认为现场数据仍然有限 [[S6021]](../../../sources/bibliography.md#s6021)。**关注：** CoreWeave 和 Lambda 首批集群的故障率 [[S6022]](../../../sources/bibliography.md#s6022)。
-- **[超大规模云厂商](../../glossary.md#hyperscaler)的自研网卡与网络。** 谷歌在自有的 Virgo 网络上运行 Vera Rubin GPU [[S554]](../../../sources/bibliography.md#s554)，AWS 则使用 EFA [[S292]](../../../sources/bibliography.md#s292)。如果更多买家效仿，即便英伟达卖出了 GPU，其网络搭售率也会下降。
+- **[超大规模云厂商](../../glossary.md#hyperscaler)的自研网卡与网络。** 谷歌在自有的 Virgo 网络上运行 Vera Rubin GPU [[S554]](../../../sources/bibliography.md#s554)，AWS 则使用 EFA [[S292]](../../../sources/bibliography.md#s292)，其 Nitro v7 网卡现已达到每卡最高 1.6 Tb/s，与 ConnectX-9 同级 [[S91077]](../../../sources/bibliography.md#s91077)。如果更多买家效仿，即便英伟达卖出了 GPU，其网络搭售率也会下降。
 
 > [!TIP]
 > **算例 —— 为何 CPO 改变了故障算术。** 本资料库估计，一个 100k GPU 的三层集群约需 350k 个可插拔模块（估计）[[S294]](../../../sources/bibliography.md#s294)。仅作示意 🔴，假设年故障率为 0.5%：即每年约 1,750 次模块更换，每次都是在前面板热插拔。CPO 交换机只保留每颗 GPU 约 1 个模块（共 100k 个，位于网卡侧），因此更换次数下降约 70%。而每次交换机侧故障如今都涉及一个密封封装，外加一个可更换的外置激光器。这场押注是用更困难的故障换取更少的故障。
@@ -96,7 +96,7 @@ gantt
 
 1. 博通率先出货交换机；英伟达凭网卡和系统捆绑取胜。对 2027–28 年的超大规模云厂商买家而言，哪种迭代节奏更重要：交换机端口数，还是每颗加速器的网卡带宽？
 2. AMD 每 GPU 三块网卡的设计表明，在非英伟达机架中，横向扩展的席位是开放的。对于高通的机架路线图 [[S90028]](../../../sources/bibliography.md#s90028)[[S90060]](../../../sources/bibliography.md#s90060)，网卡应该自建（借助 Alphawave 的 SerDes [[S4513]](../../../sources/bibliography.md#s4513)）、收购还是合作？
-3. CPO 把激光器供应集中到少数厂商（Lumentum、Coherent）和台积电（TSMC）封装上 [[S6511]](../../../sources/bibliography.md#s6511)[[S6507]](../../../sources/bibliography.md#s6507)。如果 2027 年的放量推迟，供应风险由谁承担？
+3. CPO 把激光器供应集中到少数厂商（Lumentum、Coherent）和台积电（TSMC）封装上 [[S6511]](../../../sources/bibliography.md#s6511)[[S6507]](../../../sources/bibliography.md#s6507)，而美满电子尚待完成的 Lumentum 收购会把其中一家并入交换芯片厂商。如果 2027 年的放量推迟，供应风险由谁承担 [[S91076]](../../../sources/bibliography.md#s91076)？
 4. UEC 1.1 与 ESUN 模糊了纵向扩展与横向扩展的界限 [[S575]](../../../sources/bibliography.md#s575)[[S576]](../../../sources/bibliography.md#s576)。统一的以太网是否会让商用芯片阵营的合作伙伴胜过类 NVLink 的专有链路？
 
 ## 📚 来源（Sources）
@@ -142,3 +142,6 @@ gantt
 - [**S90028**](../../../sources/bibliography.md#s90028) TechRepublic, *Qualcomm unveils AI chips to rival Nvidia, AMD*, 2025-10-27. [Link](https://techrepublic.com/article/news-qualcomm-unveils-ai-chips-to-rival-nvidia-amd)
 - [**S90050**](../../../sources/bibliography.md#s90050) HPCwire, *UALink Consortium publishes 4 specifications defining in-network compute, chiplets, manageability and 200G performance*, 2026-04-07. [Link](https://www.hpcwire.com/off-the-wire/ualink-consortium-publishes-4-specifications-defining-in-network-compute-chiplets-manageability-and-200g-performance/)
 - [**S90060**](../../../sources/bibliography.md#s90060) Qualcomm, *Qualcomm Dragonfly AI300 (product page)*, 2026-06. [Link](https://www.qualcomm.com/data-center/products/qualcomm-dragonfly-ai300)
+- [**S91074**](../../../sources/bibliography.md#s91074) 24/7 Wall St., *Astera Labs Stock Sinks After Marvell's CEO Says There's "No Longer a Market" for UALink Switches*, 2026-12-01. [Link](https://247wallst.com/investing/2026/12/02/astera-labs-stock-sinks-after-marvells-ceo-says-theres-no-longer-a-market-for-ualink-switches/)
+- [**S91076**](../../../sources/bibliography.md#s91076) U.S. SEC (EDGAR), *Lumentum Form 8-K exhibit 99.1: Marvell to acquire Lumentum (joint press release)*, 2026-11-02. [Link](https://www.sec.gov/Archives/edgar/data/0001633978/000119312526442758/d163169dex991.htm)
+- [**S91077**](../../../sources/bibliography.md#s91077) Amazon, *AWS Trainium3SR AI inference chip (re:Invent 2026 explainer)*, 2026-12-01. [Link](https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip)

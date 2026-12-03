@@ -3,19 +3,19 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/03-memory-packaging-supply-chain/history-and-how-built.md "English original")为准。
 
-<sub>第 03 层 · 内存、封装与供应链 · 约 12 分钟阅读 · 最近核实：2026-11-05</sub>
+<sub>第 03 层 · 内存、封装与供应链 · 约 12 分钟阅读 · 最近核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
 - **堆叠内存并非英伟达（NVIDIA）发明；首款[高带宽内存（HBM）](../../glossary.md#hbm)产品由 AMD 于 2015 年推出** [[S370]](../../../sources/bibliography.md#s370)。英伟达的第一款是 2016 年的 P100：基于台积电（TSMC）[CoWoS](../../glossary.md#cowos) 的四个 HBM2 堆栈，16 GB、732 GB/s [[S125]](../../../sources/bibliography.md#s125)。
-- **这一优势是靠资产负债表建立的。** 英伟达的[采购义务](../../glossary.md#purchase-obligations)从 2023 年 1 月的 $4.9B 增至 2026 年 7 月的 $279B，主要为内存与制造产能 [[S419]](../../../sources/bibliography.md#s419)[[S407]](../../../sources/bibliography.md#s407)；该披露科目在 2026 年扩大了口径，因此倍数仅供参考 [[S90092]](../../../sources/bibliography.md#s90092)。
+- **这一优势是靠资产负债表建立的。** 英伟达的[采购义务](../../glossary.md#purchase-obligations)从 2023 年 1 月的 $4.9B 增至 2026 年 7 月的 $279B [[S419]](../../../sources/bibliography.md#s419)[[S407]](../../../sources/bibliography.md#s407)，据报道 2026 年 10 月又增至 $390B 🟡 [[S91005]](../../../sources/bibliography.md#s91005)，主要为内存与制造产能；该披露科目在 2026 年扩大了口径，因此倍数仅供参考 [[S90092]](../../../sources/bibliography.md#s90092)。
 - **这并非没有代价。** FY2023 的下行周期带来约 $2.17B 的存货减值准备 [[S418]](../../../sources/bibliography.md#s418)，以及约 $348M 因承诺超出需求而计提的费用 [[S421]](../../../sources/bibliography.md#s421)，此前英伟达已向供应商支付了 $3.45B 的[预付款](../../glossary.md#prepayment) [[S419]](../../../sources/bibliography.md#s419)。
-- **承诺额如今已超过实际产能的增长。** 自 2023 年底以来，承诺额增长了 17 倍，而季度营收增长 4.4 倍，估计的 CoWoS 产能增长约 8 倍 [[S407]](../../../sources/bibliography.md#s407)[[S379]](../../../sources/bibliography.md#s379)，原因在于承诺额现已包含按超级周期价格签订的多年期内存合同。
+- **承诺额如今已超过实际产能的增长。** 自 2023 年底以来，承诺额增长了 24 倍，而季度营收增长 5.2 倍，估计的 CoWoS 产能增长约 8 倍 [[S91005]](../../../sources/bibliography.md#s91005)[[S91001]](../../../sources/bibliography.md#s91001)[[S379]](../../../sources/bibliography.md#s379)，原因在于承诺额现已包含按超级周期价格签订的多年期内存合同。
 - **供应商认证既是武器也是风险。** 三星花了约 19 个月才通过英伟达的 [HBM3E](../../glossary.md#hbm3e) 测试（2025 年 9 月）[[S3514]](../../../sources/bibliography.md#s3514)；一旦通过，其 HBM 份额在一年内从 17% 升至 33% [[S3500]](../../../sources/bibliography.md#s3500)。
 - **[Q4 · 优势来源]** 主要是规模、采购能力与时机，而非内存工程能力：AMD 在容量和带宽规格上都超过 Rubin [[S144]](../../../sources/bibliography.md#s144)[[S90093]](../../../sources/bibliography.md#s90093)，而英伟达估计拿下了约 60% 的 CoWoS 产能 [[S379]](../../../sources/bibliography.md#s379)。
 - **[Q6 · 复制成本]** 估计需要 3–5 年和 $100–300B 的多年期承诺才能追平英伟达的供应地位，但只需几百名专业工程师（🔴 本资料库估计）。
 
-![对数坐标指数图（2023 年底 = 1）。英伟达的采购与供应承诺从 $16.1B（2024 年 1 月）增至 $279B（2026 年 7 月），增长 17 倍；季度营收从 $22.1B 增至 $96.2B，增长 4.4 倍；估计的台积电 CoWoS 产能到 2026 年底从每月约 15k 片晶圆增至 115k 片，增长约 8 倍。承诺额的增速超过实际封装产能，因为其中现已包含按大幅上涨的内存价格签订的多年期内存与产能合同。](../../../assets/charts/03-commitments-vs-cowos-and-revenue.svg)
+![对数坐标指数图（2023 年底 = 1）。英伟达的采购与供应承诺从 $16.1B（2024 年 1 月）增至 $390B（2026 年 10 月），增长 24 倍；季度营收从 $22.1B 增至 $115.8B，增长 5.2 倍；估计的台积电 CoWoS 产能到 2026 年底从每月约 15k 片晶圆增至 115k 片，增长约 8 倍。承诺额的增速超过实际封装产能，因为其中现已包含按大幅上涨的内存价格签订的多年期内存与产能合同。](../../../assets/charts/03-commitments-vs-cowos-and-revenue.svg)
 
 ## 从 GDDR 板卡到供应链武器
 
@@ -29,7 +29,7 @@ timeline
   2023 : CoWoS 短缺 : 承诺额 3 个季度增长 3.5 倍
   2024 : H200 HBM3E : B200 采用 CoWoS-L
   2025 : 三星 12 层 HBM3E 通过认证 : 推动提升 HBM4 引脚速率
-  2026 : Rubin HBM4 : 承诺额达 $279B : 带宽规格下调
+  2026 : Rubin HBM4 : 承诺额达 $390B : 带宽规格下调
 ```
 
 在 P100 之前，英伟达的数据中心板卡使用的是 [GDDR](../../glossary.md#gddr)，即焊接在芯片周围的显存 [[S125]](../../../sources/bibliography.md#s125)。HBM 改变了物理形态：DRAM 裸片堆栈通过硅[中介层](../../glossary.md#interposer)放置在距 GPU 仅数毫米之处，带宽因此大幅跃升，但 GPU、内存与封装必须一并组装。这使内存从板级采购变成了对台积电和 HBM 厂商的三方制造依赖。
@@ -42,10 +42,11 @@ timeline
 | 2024 | B200 采用 CoWoS-L（双裸片） | 英伟达首款采用台积电桥接式 [CoWoS-L](../../glossary.md#cowos-l) 的封装；两颗光罩尺寸的裸片 | [[S358]](../../../sources/bibliography.md#s358) |
 | 2024–25 | HBM 多元化采购（H200 引入美光；随后引入三星） | 扩大供应并增强议价能力 | [[S371]](../../../sources/bibliography.md#s371)[[S3514]](../../../sources/bibliography.md#s3514) |
 | 2025 | 推动 HBM4 超越 JEDEC 速率 | 意在带宽上击败 AMD；2026 年被下调，Rubin 如今落后于 MI455X（19.2 对 23.3 TB/s） | [[S90041]](../../../sources/bibliography.md#s90041)[[S103]](../../../sources/bibliography.md#s103)[[S90093]](../../../sources/bibliography.md#s90093) |
-| 2026 | 承诺额增至 $279B | 以高内存价格锁定 2027 年及以后的供应 | [[S407]](../../../sources/bibliography.md#s407) |
+| 2026 | 承诺额增至 $279B（Q2），再到 $390B（Q3，🟡） | 以高内存价格锁定 2027 年及以后的供应 | [[S407]](../../../sources/bibliography.md#s407)[[S91005]](../../../sources/bibliography.md#s91005) |
+| 2026-11 | 出资支持矽品（SPIL）封装与景硕（Kinsus）基板扩产 | 把配额优势从 CoWoS 与 HBM 延伸到 OSAT 与 ABF 产能（景硕 3.5 倍以上；矽品至 2029 年年中约 3 倍） | [[S91062]](../../../sources/bibliography.md#s91062) |
 
 > [!TIP]
-> **算例 —— 下行风险有多大？** 在 FY2023 的峰值时，承诺额为 $9.6B，约为季度营收的 1.2–1.4 倍 [[S420]](../../../sources/bibliography.md#s420)；周期下行导致约 $2.17B 的减值准备 [[S418]](../../../sources/bibliography.md#s418)，约为该峰值的 23%。如今的 $279B 是 $96.2B 季度营收的 2.9 倍 [[S407]](../../../sources/bibliography.md#s407)[[S405]](../../../sources/bibliography.md#s405)。同样 23% 的冲击将约为 $63B（🔴 仅作示意）。在短缺环境下，内存与产能可以找到其他买家，因此实际敞口可能更低，但已不再无足轻重。
+> **算例 —— 下行风险有多大？** 在 FY2023 的峰值时，承诺额为 $9.6B，约为季度营收的 1.2–1.4 倍 [[S420]](../../../sources/bibliography.md#s420)；周期下行导致约 $2.17B 的减值准备 [[S418]](../../../sources/bibliography.md#s418)，约为该峰值的 23%。如今的 $390B（🟡）是 $115.8B 季度营收的 3.4 倍 [[S91005]](../../../sources/bibliography.md#s91005)[[S91001]](../../../sources/bibliography.md#s91001)。同样 23% 的冲击将约为 $90B（🔴 仅作示意）。在短缺环境下，内存与产能可以找到其他买家，因此实际敞口可能更低，但已不再无足轻重。
 
 ## 认证之战：为什么供应商数量很重要
 
@@ -67,7 +68,7 @@ HBM 厂商无法直接向英伟达供货。每一代堆栈都要经过 [HBM 认�
 | 要素 | 估计 | 推理依据 |
 |---|---|---|
 | 时间 | 3–5 年 | 据报道 CoWoS 产能已售罄至 2027 年 [[S3507]](../../../sources/bibliography.md#s3507)；SK 海力士称已签订 14 份[长期协议（LTA）](../../glossary.md#long-term-agreement)，供应已预订至 2029 年 [[S3503]](../../../sources/bibliography.md#s3503)；美光 2027 年的大部分 HBM 已签约 [[S3534]](../../../sources/bibliography.md#s3534)；新供应商的认证可能需要约 19 个月 [[S3514]](../../../sources/bibliography.md#s3514) |
-| 资金 | $100–300B 的多年期承诺 | 英伟达背负 $279B [[S407]](../../../sources/bibliography.md#s407)，约为 AMD 季度数据中心营收 $6.7B 的 42 倍 [[S543]](../../../sources/bibliography.md#s543)；挑战者还需要足够的股权资本来承受约 20% 的减值 |
+| 资金 | $100–300B 的多年期承诺 | 英伟达背负约 $390B 🟡 [[S91005]](../../../sources/bibliography.md#s91005)，约为 AMD 2026 年 Q3 数据中心营收 $8.5B 的 46 倍 [[S91030]](../../../sources/bibliography.md#s91030)；挑战者还需要足够的股权资本来承受约 20% 的减值 |
 | 人才 | 几百名专业人才 | 封装、信号与电源完整性、散热以及供应商质量工程师；稀缺但可以招到，并非关键约束 |
 | 需求证明 | 锚定客户 | AMD 借助了 OpenAI、甲骨文（Oracle）与 Anthropic 的承诺 [[S546]](../../../sources/bibliography.md#s546)[[S90022]](../../../sources/bibliography.md#s90022)[[S538]](../../../sources/bibliography.md#s538)；OpenAI 签署了最高约每月 900k 片 DRAM 晶圆的意向书（报道中的单位口径不一）[[S3535]](../../../sources/bibliography.md#s3535)[[S3536]](../../../sources/bibliography.md#s3536)，接近三星与 SK 海力士合计约 1.1M 片的产能 [[S3537]](../../../sources/bibliography.md#s3537) |
 
@@ -77,7 +78,7 @@ HBM 厂商无法直接向英伟达供货。每一代堆栈都要经过 [HBM 认�
 <details>
 <summary>🔧 技术细节：为什么承诺额的增速快于 CoWoS 产能</summary>
 
-CoWoS 晶圆数衡量的是封装产能，承诺额衡量的则是金额。2023 年底至 2026 年中，每个产能单位对应的金额上升，原因在于：每个 Rubin 封装搭载更昂贵的 HBM4，内存价格大涨（2026 年 Q1 DRAM 行业营收环比增长 81%）[[S3518]](../../../sources/bibliography.md#s3518)，且合同期限延长为多年期。
+CoWoS 晶圆数衡量的是封装产能，承诺额衡量的则是金额。2023 年底至 2026 年底，每个产能单位对应的金额上升，原因在于：每个 Rubin 封装搭载更昂贵的 HBM4，内存价格大涨（2026 年 Q1 DRAM 行业营收环比增长 81% [[S3518]](../../../sources/bibliography.md#s3518)；2026 年 Q4 常规 DRAM 合约价又环比上涨 10–15% 🟡 [[S91066]](../../../sources/bibliography.md#s91066)），且合同期限延长为多年期。
 
 </details>
 
@@ -92,7 +93,7 @@ CoWoS 晶圆数衡量的是封装产能，承诺额衡量的则是金额。2023 
 ## 🎯 企业发展视角
 
 1. 新进入者需要在产品发布前签下哪些供应合同？对内存厂商的股权投资或预付款能否替代英伟达级别的采购量？
-2. 如果 2027 年需求放缓，$279B 的承诺中蕴含多少减值风险？披露信息对可撤销性是如何说明的？
+2. 如果 2027 年需求放缓，$390B 的承诺中蕴含多少减值风险？披露信息对可撤销性是如何说明的？
 3. 三星较晚通过认证，是否使其成为寻求优先供应的挑战者的天然合作伙伴？
 4. 买家联合体（AI 实验室、[超大规模云厂商](../../glossary.md#hyperscaler)）能否像 OpenAI 的意向书所暗示的那样直接签约采购内存，从而绕开芯片厂商的配额权力？
 
@@ -113,7 +114,6 @@ CoWoS 晶圆数衡量的是封装产能，承诺额衡量的则是金额。2023 
 - [**S377**](../../../sources/bibliography.md#s377) Counterpoint Research, *Counterpoint Research DRAM/HBM market trackers (Q1-Q3 2025 HBM shares)*, 2025. [Link](https://www.counterpointresearch.com/insights)
 - [**S379**](../../../sources/bibliography.md#s379) TrendForce News, *TSMC CoWoS capacity and customer allocation estimates (TrendForce / Morgan Stanley, as reported)*, 2025. [Link](https://www.trendforce.com/news/)
 - [**S399**](../../../sources/bibliography.md#s399) Micron Technology, *Micron fiscal Q1 2026 earnings (HBM total addressable market outlook)*, 2025-12-17. [Link](https://investors.micron.com/)
-- [**S405**](../../../sources/bibliography.md#s405) NVIDIA Corporation via SEC EDGAR, *NVIDIA Announces Financial Results for Second Quarter Fiscal 2027 (Form 8-K exhibit 99.1)*, 2026-08-26. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000073/q2fy27pr.htm)
 - [**S407**](../../../sources/bibliography.md#s407) NVIDIA Corporation via SEC EDGAR, *NVIDIA Corporation Form 10-Q for quarter ended July 26, 2026*, 2026-08-28. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm)
 - [**S418**](../../../sources/bibliography.md#s418) NVIDIA Corporation via SEC EDGAR, *NVIDIA Corporation Form 10-K for fiscal year ended January 29, 2023*, 2023-02-24. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581023000017/nvda-20230129.htm)
 - [**S419**](../../../sources/bibliography.md#s419) NVIDIA Corporation via SEC EDGAR (Colette Kress), *CFO Commentary on Fourth Quarter and Fiscal 2023 Results (Form 8-K exhibit 99.2)*, 2023-02-22. [Link](https://sec.gov/Archives/edgar/data/1045810/000104581023000014/q4fy23cfocommentary.htm)
@@ -121,7 +121,6 @@ CoWoS 晶圆数衡量的是封装产能，承诺额衡量的则是金额。2023 
 - [**S421**](../../../sources/bibliography.md#s421) NVIDIA Corporation (via CapEdge mirror of Form 8-K) (Colette Kress), *CFO Commentary on Third Quarter Fiscal 2023 Results*, 2022-11-16. [Link](https://capedge.com/filing/1045810/0001045810-22-000163/NVDA-8K/file/3)
 - [**S424**](../../../sources/bibliography.md#s424) NVIDIA Corporation via SEC EDGAR, *NVIDIA Corporation Form 10-Q for quarter ended October 29, 2023*, 2023-11-21. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581023000227/nvda-20231029.htm)
 - [**S538**](../../../sources/bibliography.md#s538) AMD Investor Relations, *AAI 2026: AMD Delivers Full-Stack Compute for the Agentic AI Era*, 2026-07-23. [Link](https://ir.amd.com/news-events/press-releases/detail/1294/aai-2026-amd-delivers-full-stack-compute-for-the-agentic-ai-era)
-- [**S543**](../../../sources/bibliography.md#s543) AMD via SEC EDGAR, *AMD Q2 2026 earnings slides (Form 8-K)*, 2026-08-04. [Link](https://www.sec.gov/Archives/edgar/data/0000002488/000000248826000121/amdq22026earningsslidesf.htm)
 - [**S546**](../../../sources/bibliography.md#s546) TechWire Asia, *AMD Advancing AI 2026: Helios, OpenAI, Meta, Anthropic*, 2026-07. [Link](https://techwireasia.com/2026/07/amd-advancing-ai-2026-helios-openai-meta-anthropic/)
 - [**S3000**](../../../sources/bibliography.md#s3000) nvidia_deep_dive_claude repository, *Repo analysis: layer 03 memory, packaging and supply-chain models (decode ceilings, HBM sizing, CoWoS packages per wafer)*, 2026-11-05. [Link](https://github.com/FrankHuang94/nvidia_deep_dive_claude/blob/main/layers/03-memory-packaging-supply-chain/index.md)
 - [**S3002**](../../../sources/bibliography.md#s3002) TrendForce, *TSMC reportedly targets 22% 2nm, 16% 3nm capacity boost by mid-2027; CoWoS to double by 2028*, 2026-09-14. [Link](https://www.trendforce.com/news/2026/09/14/news-tsmc-reportedly-targets-22-2nm-16-3nm-capacity-boost-by-mid-2027-cowos-to-double-by-2028/)
@@ -143,3 +142,8 @@ CoWoS 晶圆数衡量的是封装产能，承诺额衡量的则是金额。2023 
 - [**S90092**](../../../sources/bibliography.md#s90092) Nasdaq (Motley Fool), *Nvidia's supply commitments more than doubled to $279 billion: here's what it does to the stock*, 2026-09. [Link](https://www.nasdaq.com/articles/nvidias-supply-commitments-more-doubled-279-billion-heres-what-it-does-stock)
 - [**S90093**](../../../sources/bibliography.md#s90093) Tom's Hardware, *AMD takes the wraps off its Instinct MI455X AI accelerator: CDNA 5 and Helios rack-scale architecture*, 2026. [Link](https://www.tomshardware.com/pc-components/gpus/amd-takes-the-wraps-off-its-instinct-mi455x-ai-accelerator-cdna-5-and-helios-rack-scale-architecture-combine-to-take-the-fight-to-nvidia-in-the-data-center)
 - [**S90094**](../../../sources/bibliography.md#s90094) ServeTheHome, *AMD Instinct MI455X deep dive: CDNA 5 marks the next era of Instinct*, 2026. [Link](https://www.servethehome.com/amd-instinct-mi455x-deep-dive-cdna-5-marks-the-next-era-of-instinct/5/)
+- [**S91001**](../../../sources/bibliography.md#s91001) NVIDIA Newsroom, *NVIDIA Announces Financial Results for Third Quarter Fiscal 2027*, 2026-11-17. [Link](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027)
+- [**S91005**](../../../sources/bibliography.md#s91005) Carrying Value (Substack), *Nvidia's Quarter: A First Read, While We Wait for the 10-Q*, 2026-11-18. [Link](https://carryingvalue.substack.com/p/nvidias-quarter-a-first-read-while)
+- [**S91030**](../../../sources/bibliography.md#s91030) AMD Newsroom, *AMD Reports Third Quarter 2026 Financial Results*, 2026-11-03. [Link](https://newsroom.amd.com/news/amd-reports-third-quarter-2026-earnings/)
+- [**S91062**](../../../sources/bibliography.md#s91062) NVIDIA Newsroom, *NVIDIA Expands Commitments With Supply Chain Partners to Support AI Infrastructure Buildout*, 2026-11-17. [Link](https://nvidianews.nvidia.com/news/nvidia-expands-commitments-with-supply-chain-partners-to-support-ai-infrastructure-buildout)
+- [**S91066**](../../../sources/bibliography.md#s91066) TechRadar, *Memory price skyrockets as demand for AI data centers drives 369% year-over-year surge*, 2026-11. [Link](https://www.techradar.com/pro/memory-price-skyrockets-as-demand-for-ai-data-centers-drives-369-percent-year-over-year-surge)

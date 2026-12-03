@@ -1,6 +1,6 @@
 # NVLink and NVSwitch generations: from an 8-GPU mesh to a 144-GPU rack
 
-<sub>Layer 05 · Scale-up (NVLink, NVSwitch) · ~10 min read · Last verified: 2026-11-05</sub>
+<sub>Layer 05 · Scale-up (NVLink, NVSwitch) · ~10 min read · Last verified: 2026-12-03</sub>
 
 ## ⚡ The Executive Take
 
@@ -8,7 +8,7 @@
 - **Faster wires, not more wires.** Since Hopper every GPU has used 72 wire pairs; each pair went from 100 to 200 Gb/s and, on Rubin, ~200 Gb/s both ways at once (repo calc from [[S205]](../../sources/bibliography.md#s205)[[S263]](../../sources/bibliography.md#s263)[[S203]](../../sources/bibliography.md#s203)).
 - **[NVSwitch](../../glossary.md#nvswitch) turned a board-level mesh into a rack fabric:** 12 chips joined 16 V100s in DGX-2 (2018) [[S206]](../../sources/bibliography.md#s206); 18 NVLink 5 Switch chips join 72 GPUs in GB200 [NVL72](../../glossary.md#nvl72) (130 TB/s) [[S262]](../../sources/bibliography.md#s262)[[S207]](../../sources/bibliography.md#s207); Vera Rubin NVL72 uses 36 [[S203]](../../sources/bibliography.md#s203).
 - **The 2026 revision:** NVLink 6 was cut from 3.6 to 3.0 TB/s per GPU (260 → 216 TB/s per rack); NVIDIA calls the launch figures preliminary targets [[S200]](../../sources/bibliography.md#s200)[[S201]](../../sources/bibliography.md#s201)[[S202]](../../sources/bibliography.md#s202). On paper AMD's Helios (260 TB/s) now leads [[S226]](../../sources/bibliography.md#s226).
-- **Naming moved twice:** Vera Rubin NVL72 was first announced as "NVL144" (counting dies) [[S90009]](../../sources/bibliography.md#s90009); Kyber NVL144 means 144 Rubin Ultra *packages* 🟢 H2 2027, with a disputed slip to 2028 🟡 [[S510]](../../sources/bibliography.md#s510)[[S507]](../../sources/bibliography.md#s507)[[S508]](../../sources/bibliography.md#s508); "NVL576" now often means eight 72-GPU racks 🟡 [[S214]](../../sources/bibliography.md#s214)[[S120]](../../sources/bibliography.md#s120).
+- **Naming moved twice:** Vera Rubin NVL72 was first announced as "NVL144" (counting dies) [[S90009]](../../sources/bibliography.md#s90009); Kyber NVL144 means 144 Rubin Ultra *packages* 🟢 H2 2027, with a disputed slip to 2028 🟡 [[S510]](../../sources/bibliography.md#s510)[[S507]](../../sources/bibliography.md#s507)[[S508]](../../sources/bibliography.md#s508); "NVL576" now often means eight 72-GPU racks 🟡 [[S214]](../../sources/bibliography.md#s214)[[S120]](../../sources/bibliography.md#s120); and "Kyber Galaxy" (GTC DC, Dec 2026) is a smaller Vera Rubin NVL72-class rack for orbital data centers, not Kyber NVL144 [[S91017]](../../sources/bibliography.md#s91017)[[S91018]](../../sources/bibliography.md#s91018).
 
 ![Two-panel bar chart of NVLink generations 1 to 7: per-GPU bandwidth 160, 300, 600, 900, 1,800, 3,000, 3,600 GB/s; links per GPU 4, 6, 12, 18, 18 and 36 (NVLink 6 doubles links, with Rubin's production spec cut from 3.6 to 3.0 TB/s); NVLink 7 (Rubin Ultra, 2027) is a reported 3.6 TB/s roadmap figure.](../../assets/charts/05-nvlink-generations.svg)
 
@@ -121,3 +121,5 @@ The DGX GH200 tried 256 GPUs over optical NVLink in 2023 but saw limited deploym
 - [**S5010**](../../sources/bibliography.md#s5010) IEEE 802.3, *IEEE P802.3dj adopted objectives (200 Gb/s per lane electrical and optical signaling)*, 2024-03-14. [Link](https://grouper.ieee.org/groups/802/3/dj/projdoc/objectives_P802d3dj_240314.pdf)
 - [**S33004**](../../sources/bibliography.md#s33004) NVIDIA Newsroom, *NVIDIA Kicks Off the Next Generation of AI With Rubin — Six New Chips; One Incredible AI Supercomputer*, 2026-01-05. [Link](https://nvidianews.nvidia.com/news/rubin-platform-ai-supercomputer)
 - [**S90009**](../../sources/bibliography.md#s90009) GamesBeat, *Nvidia Vera Rubin ramps into full production for fall launch*, 2026. [Link](https://gamesbeat.com/nvidia-vera-rubin-ramps-into-full-production-for-fall-launch-again/)
+- [**S91017**](../../sources/bibliography.md#s91017) NVIDIA Blog, *NVIDIA's Ian Buck: America's AI Factories Are Being Built at Home and Headed to Orbit*, 2026-12-01. [Link](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/)
+- [**S91018**](../../sources/bibliography.md#s91018) Yahoo Finance, *Nvidia debuts space-based AI server for orbital data centers designed with SpaceX*, 2026-12-01. [Link](https://finance.yahoo.com/technology/article/nvidia-debuts-space-based-ai-server-for-orbital-data-centers-at-gtc-dc-event-100000888.html)

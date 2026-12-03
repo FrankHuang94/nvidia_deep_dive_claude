@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/06-scale-out-scale-across-networking/cluster-topologies-100k-gpus.md "English original")为准。
 
-<sub>第 06 层 · 横向扩展与跨数据中心网络 · 约 8 分钟阅读 · 最后核实：2026-11-05</sub>
+<sub>第 06 层 · 横向扩展与跨数据中心网络 · 约 8 分钟阅读 · 最后核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
@@ -66,7 +66,7 @@
 > [!TIP]
 > **算例 —— 100,000 颗 GB300 级 GPU 的网络账单。** 摩根士丹利估计一台 GB300 NVL72 约 $3.99M，即每颗 GPU 约 $55,400 [[S332]](../../../sources/bibliography.md#s332)：机架合计约 **$5.5B**。若网络占总额的 17–21% [[S6026]](../../../sources/bibliography.md#s6026)[[S324]](../../../sources/bibliography.md#s324)，则集群成本约 $6.6–7.0B，网络约 **$1.1–1.5B**，即每颗 GPU 约 $11,000–15,000，其中黄仁勋所说的约 $6,000 光学器件 [[S6016]](../../../sources/bibliography.md#s6016) 大约占一半（估计）。
 >
-> **结论：** 每 100k 颗 GPU 的网络是一笔超过约 $1B 的支出项。英伟达网络收入约占其数据中心收入的 20% [[S408]](../../../sources/bibliography.md#s408)[[S3]](../../../sources/bibliography.md#s3)，表明它获取了其中很大一部分，不过该数字包含 NVLink [纵向扩展（scale-up）](../../glossary.md#scale-up)交换机。
+> **结论：** 每 100k 颗 GPU 的网络是一笔超过约 $1B 的支出项。英伟达网络收入约占其数据中心收入的 20% [[S408]](../../../sources/bibliography.md#s408)[[S3]](../../../sources/bibliography.md#s3)（Q3 FY2027 为 $107.6B 中的 $21B 以上 [[S91004]](../../../sources/bibliography.md#s91004)[[S91001]](../../../sources/bibliography.md#s91001)），表明它获取了其中很大一部分，不过该数字包含 NVLink [纵向扩展（scale-up）](../../glossary.md#scale-up)交换机。
 
 ## 4. 真实集群的选择
 
@@ -113,3 +113,5 @@
 - [**S34006**](../../../sources/bibliography.md#s34006) arXiv:2407.21783 (Llama Team (AI @ Meta)), *The Llama 3 Herd of Models*, 2024-07-31. [Link](https://arxiv.org/abs/2407.21783)
 - [**S34022**](../../../sources/bibliography.md#s34022) ACM SIGCOMM 2024 (Adithya Gangidi, Rui Miao, Shengbao Zheng et al. (Meta)), *RDMA over Ethernet for Distributed AI Training at Meta Scale*, 2024-08. [Link](https://doi.org/10.1145/3651890.3672233)
 - [**S90056**](../../../sources/bibliography.md#s90056) HPCwire (Qualcomm press release), *Qualcomm unveils data center roadmap for the agentic AI era with new Dragonfly portfolio*, 2026-06-24. [Link](https://www.hpcwire.com/off-the-wire/qualcomm-unveils-data-center-roadmap-for-the-agentic-ai-era-with-new-dragonfly-portfolio/)
+- [**S91001**](../../../sources/bibliography.md#s91001) NVIDIA Newsroom, *NVIDIA Announces Financial Results for Third Quarter Fiscal 2027*, 2026-11-17. [Link](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027)
+- [**S91004**](../../../sources/bibliography.md#s91004) Yahoo Finance, *NVIDIA (NVDA) Q3 2027 Earnings Call Transcript*, 2026-11-18. [Link](https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-q3-2027-earnings-152811353.html)

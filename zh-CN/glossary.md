@@ -533,7 +533,7 @@
 - <a id="programmable-shader"></a>**programmable shader（可编程着色器）** — GPU 对每个顶点或每个像素运行一次的小程序；着色器变得可编程后（GeForce 3，2001 年），GPU 就成为通用并行处理器，这是 CUDA 的前身。*另见：* [GPGPU](#gpgpu)。
 - <a id="ptx"></a>**PTX (Parallel Thread Execution)** — 英伟达的虚拟指令集。CUDA 代码先编译为 PTX，再由驱动将 PTX 翻译为每一代 GPU 的原生代码，这就是旧 CUDA 程序能在新 GPU 上运行的原因。*另见：* [CUDA](#cuda)、[GPU 内核](#gpu-kernel)。
 - <a id="pue"></a>**PUE (power usage effectiveness)（电能使用效率）** — 设施总电力除以 IT 设备所用电力；1.0 意味着散热和电能转换的开销为零。*另见：* [液冷](#liquid-cooling)。
-- <a id="purchase-obligations"></a>**Purchase obligations（采购义务）** — 在公司财报中披露的、未来购买存货、元器件或制造产能的约束性承诺。英伟达的供应与产能承诺在 Q2 FY2027 达到 $279B；它们锁定了稀缺供应，但即使需求下降也必须支付。*另见：* [飞轮](#flywheel)。
+- <a id="purchase-obligations"></a>**Purchase obligations（采购义务）** — 在公司财报中披露的、未来购买存货、元器件或制造产能的约束性承诺。英伟达的供应与产能承诺在 Q2 FY2027 达到 $279B，据报道在 Q3 FY2027 达到 ~$390B；它们锁定了稀缺供应，但即使需求下降也必须支付。*另见：* [飞轮](#flywheel)。
 - <a id="purchase-vested-warrant"></a>**Purchase-vested warrant（采购挂钩归属认股权证）** — 仅在持有人购买发行人一定金额的产品后才按批次归属的认股权证；供应商借此与大客户分享上行收益。*另见：* [认股权证](#warrant)、[股权换产能](#equity-for-capacity)。
 - <a id="pytorch"></a>**PyTorch** — 由 Meta 创建（2016-17 年）的开源深度学习框架，现为 AI 研究的默认框架。模型用 Python 编写一次，再由各厂商后端（首先是 CUDA，其后是 ROCm、TPU 等）运行。*另见：* [Triton (OpenAI)](#triton)、[XLA](#xla)。
 ## Q

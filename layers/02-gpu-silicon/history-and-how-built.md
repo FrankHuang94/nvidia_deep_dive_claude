@@ -1,6 +1,6 @@
 # GPU silicon: History and how NVIDIA built it
 
-<sub>Layer 02 · GPU silicon · ~11 min read · Last verified: 2026-11-05</sub>
+<sub>Layer 02 · GPU silicon · ~11 min read · Last verified: 2026-12-03</sub>
 
 ## ⚡ The Executive Take
 
@@ -104,8 +104,8 @@ high [[S2501]](../../sources/bibliography.md#s2501)[[S2500]](../../sources/bibli
 
 > [!TIP]
 > **Worked example — the same program, two balance sheets.** Blackwell cost ~$10B to develop [[S35028]](../../sources/bibliography.md#s35028). At a ~75%
-> gross margin, NVIDIA recoups it with ~$13.3B of revenue, about **4.5 weeks** of its $89.0B quarterly Data
-> Center revenue [[S405]](../../sources/bibliography.md#s405). AMD's data-center GPU revenue "exceeded $5 billion" in 2024 [[S663]](../../sources/bibliography.md#s663): the same $13.3B is
+> gross margin, NVIDIA recoups it with ~$13.3B of revenue, about **1.6 weeks** of its $107.6B quarterly Data
+> Center revenue in Q3 FY2027 ($107.6B ÷ 13 weeks ≈ $8.3B a week) [[S405]](../../sources/bibliography.md#s405)[[S91001]](../../sources/bibliography.md#s91001). AMD's data-center GPU revenue "exceeded $5 billion" in 2024 [[S663]](../../sources/bibliography.md#s663): the same $13.3B is
 > **over 2.5 years** of it. Scale turns the entry ticket into a rounding error for the incumbent.
 
 <details>
@@ -193,3 +193,4 @@ All analysis below is the repo's (🔴 Speculative).
 - [**S90019**](../../sources/bibliography.md#s90019) TechSpot, *Nvidia's $20 billion Groq deal looks a lot like an acquisition*, 2025-12. [Link](https://www.techspot.com/news/110723-nvidia-20-billion-groq-deal-looks-lot-like.html)
 - [**S90046**](../../sources/bibliography.md#s90046) IT Brief UK, *Microsoft unveils Maia 300 for 2027 AI deployments*, 2026-10. [Link](https://itbrief.co.uk/story/microsoft-unveils-maia-300-for-2027-ai-deployments)
 - [**S90093**](../../sources/bibliography.md#s90093) Tom's Hardware, *AMD takes the wraps off its Instinct MI455X AI accelerator: CDNA 5 and Helios rack-scale architecture*, 2026. [Link](https://www.tomshardware.com/pc-components/gpus/amd-takes-the-wraps-off-its-instinct-mi455x-ai-accelerator-cdna-5-and-helios-rack-scale-architecture-combine-to-take-the-fight-to-nvidia-in-the-data-center)
+- [**S91001**](../../sources/bibliography.md#s91001) NVIDIA Newsroom, *NVIDIA Announces Financial Results for Third Quarter Fiscal 2027*, 2026-11-17. [Link](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027)

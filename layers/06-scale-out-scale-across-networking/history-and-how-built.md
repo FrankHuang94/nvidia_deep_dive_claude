@@ -1,18 +1,18 @@
 # Scale-out and scale-across networking: History and how NVIDIA built it
 
-<sub>Layer 06 · Scale-out and scale-across networking · ~10 min read · Last verified: 2026-11-05</sub>
+<sub>Layer 06 · Scale-out and scale-across networking · ~10 min read · Last verified: 2026-12-03</sub>
 
 ## ⚡ The Executive Take
 
 - **NVIDIA bought its network.** Mellanox was founded in Yokneam, Israel, in 1999 to build [InfiniBand](../../glossary.md#infiniband) chips and had ~$1.33B of revenue in 2019 [[S6510]](../../sources/bibliography.md#s6510). NVIDIA paid $6.9B in cash (announced 2019-03-11, closed 2020-04-27) [[S464]](../../sources/bibliography.md#s464)[[S6510]](../../sources/bibliography.md#s6510).
 - **It was a contested auction.** Seven bidders pushed the price up; Intel reportedly offered ~$6B [[S6508]](../../sources/bibliography.md#s6508)[[S6509]](../../sources/bibliography.md#s6509).
-- **The payback is extreme.** Networking revenue went from $13.0B in FY2025 to ~$31.4B in FY2026 [[S416]](../../sources/bibliography.md#s416)[[S402]](../../sources/bibliography.md#s402), then ~$17.5B in Q2 FY2027 alone [[S408]](../../sources/bibliography.md#s408). The purchase price now equals about five weeks of networking sales.
+- **The payback is extreme.** Networking revenue went from $13.0B in FY2025 to ~$31.4B in FY2026 [[S416]](../../sources/bibliography.md#s416)[[S402]](../../sources/bibliography.md#s402), then ~$17.5B in Q2 FY2027 [[S408]](../../sources/bibliography.md#s408) and above $21B in Q3 alone [[S91004]](../../sources/bibliography.md#s91004). The purchase price now equals about four weeks of networking sales.
 - **The pivot that mattered was Ethernet.** [Spectrum-X](../../glossary.md#spectrum-x) (May 2023) paired a switch with a [SuperNIC](../../glossary.md#supernic) for [hyperscalers](../../glossary.md#hyperscaler) that would not buy InfiniBand [[S271]](../../sources/bibliography.md#s271). By Q2 FY2027 it was growing 2.6× y/y [[S408]](../../sources/bibliography.md#s408).
-- **[Q4 · Source of advantage]** End-to-end co-design (GPU, [NIC](../../glossary.md#nic), switch, [NCCL](../../glossary.md#nccl)) plus attach to GPU sales: ~$0.24 of networking per $1 of compute in Q2 FY2027 (Est.) [[S408]](../../sources/bibliography.md#s408).
+- **[Q4 · Source of advantage]** End-to-end co-design (GPU, [NIC](../../glossary.md#nic), switch, [NCCL](../../glossary.md#nccl)) plus attach to GPU sales: ~$0.24 of networking per $1 of compute in Q3 FY2027 (Est.: ~$21.0B vs ~$86.6B) [[S91004]](../../sources/bibliography.md#s91004)[[S91001]](../../sources/bibliography.md#s91001).
 - **[Q6 · Replication cost]** Repo estimate 🔴: 5–7 years, $5–10B and ~1,500–3,000 engineers to rebuild the full stack. Broadcom needs far less because it already owns the switch.
 - **2025–26 extended the stack into light and distance:** co-packaged optics [[S265]](../../sources/bibliography.md#s265), Spectrum-XGS scale-across [[S268]](../../sources/bibliography.md#s268), the ~$900M Enfabrica team [[S475]](../../sources/bibliography.md#s475) and $4B of laser stakes [[S6511]](../../sources/bibliography.md#s6511).
 
-![Two-panel chart. Left: NVIDIA quarterly networking revenue from $0.9B (est.) in Q1FY24 to about $17.5B in Q2FY27, 5.5 times Q1FY25. Right: networking share of Data Center fell to 8% during the Blackwell compute ramp then rose to about 20% as NVLink, Spectrum-X and InfiniBand scaled.](../../assets/charts/06-networking-revenue-and-share.svg)
+![Two-panel chart. Left: NVIDIA quarterly networking revenue from $0.9B (est.) in Q1FY24 to about $21.0B in Q3FY27, 6.6 times Q1FY25. Right: networking share of Data Center fell to 8% during the Blackwell compute ramp then rose to about 20% as NVLink, Spectrum-X and InfiniBand scaled.](../../assets/charts/06-networking-revenue-and-share.svg)
 
 ## From HPC niche to AI backbone
 
@@ -39,10 +39,10 @@ timeline
 | 2024-10 | xAI Colossus, 100k GPUs | Proof that Spectrum-X scales | [[S6000]](../../sources/bibliography.md#s6000) |
 | 2025-03 | Announce CPO switches | Attacks optics power and supply | [[S265]](../../sources/bibliography.md#s265) |
 | 2025-09 | Enfabrica team + licence (~$900M) | SuperNIC and memory-fabric talent | [[S475]](../../sources/bibliography.md#s475) |
-| 2026-03 | $2B each in Lumentum and Coherent | Secures lasers for [co-packaged optics](../../glossary.md#co-packaged-optics) | [[S6511]](../../sources/bibliography.md#s6511) |
+| 2026-03 | $2B each in Lumentum and Coherent | Secures lasers for [co-packaged optics](../../glossary.md#co-packaged-optics); the Lumentum stake would convert into Marvell shares if Marvell's pending bid closes | [[S6511]](../../sources/bibliography.md#s6511)[[S91076]](../../sources/bibliography.md#s91076) |
 
 > [!TIP]
-> **Worked example — the Mellanox payback.** NVIDIA paid $6.9B for a company with ~$1.33B of revenue, about 5.2× sales [[S464]](../../sources/bibliography.md#s464)[[S6510]](../../sources/bibliography.md#s6510). In Q2 FY2027 networking brought in ~$17.5B in 13 weeks [[S408]](../../sources/bibliography.md#s408): ~$1.35B a week. So the purchase price equals ~5 weeks of today's networking revenue. (Networking includes [NVLink](../../glossary.md#nvlink) switches, which Mellanox did not sell.)
+> **Worked example — the Mellanox payback.** NVIDIA paid $6.9B for a company with ~$1.33B of revenue, about 5.2× sales [[S464]](../../sources/bibliography.md#s464)[[S6510]](../../sources/bibliography.md#s6510). In Q3 FY2027 networking brought in above $21B in 13 weeks [[S91004]](../../sources/bibliography.md#s91004): ~$1.6B a week. So the purchase price equals ~4 weeks of today's networking revenue. (Networking includes [NVLink](../../glossary.md#nvlink) switches, which Mellanox did not sell.)
 
 **[Q4 · Source of advantage]** Three sources, in order of weight:
 
@@ -52,10 +52,10 @@ timeline
 
 Technology alone is not the source: Broadcom shipped 102.4 Tb/s first ([competition](competition.md)).
 
-![Bar chart of NVIDIA networking revenue per dollar of compute revenue by quarter: about $0.28 in Q1FY24 (estimate), falling to $0.09 in Q4FY25 as Blackwell compute ramped ahead of its networking, then recovering to $0.24 in Q2FY27 (estimate: $17.5B networking vs $71.5B compute) as NVLink switch trays, Spectrum-X Ethernet and 800G InfiniBand shipped with GB200/GB300 racks. Networking includes NVLink scale-up switches, so this is not a pure scale-out attach rate.](../../assets/charts/06-networking-attach-per-compute.svg)
+![Bar chart of NVIDIA networking revenue per dollar of compute revenue by quarter: about $0.28 in Q1FY24 (estimate), falling to $0.09 in Q4FY25 as Blackwell compute ramped ahead of its networking, then recovering to $0.24 in Q3FY27 (estimate: $21.0B networking vs $86.6B compute) as NVLink switch trays, Spectrum-X Ethernet and 800G InfiniBand shipped with GB200/GB300 racks. Networking includes NVLink scale-up switches, so this is not a pure scale-out attach rate.](../../assets/charts/06-networking-attach-per-compute.svg)
 
 > [!TIP]
-> **Worked example — what attach is worth on a $1B order.** At Q2 FY2027's ratio ($17.5B networking ÷ $71.5B compute ≈ 0.245) [[S408]](../../sources/bibliography.md#s408)[[S405]](../../sources/bibliography.md#s405), a customer buying $1B of compute also buys ~$245M of NVIDIA networking. At Q4 FY2025's low (0.093) the figure was ~$93M [[S443]](../../sources/bibliography.md#s443). NVLink switch trays and Spectrum-X recovered ~$150M per $1B of compute in 18 months.
+> **Worked example — what attach is worth on a $1B order.** At Q3 FY2027's estimated ratio (~$21.0B networking ÷ ~$86.6B compute ≈ 0.24) [[S91004]](../../sources/bibliography.md#s91004)[[S91001]](../../sources/bibliography.md#s91001), a customer buying $1B of compute also buys ~$240M of NVIDIA networking. At Q4 FY2025's low (0.093) the figure was ~$93M [[S443]](../../sources/bibliography.md#s443). NVLink switch trays and Spectrum-X recovered ~$150M per $1B of compute in under two years.
 
 ## How hard is this to copy?
 
@@ -93,7 +93,7 @@ A switch sees only its own queues; the NIC sees the whole message. Spectrum-X an
 ## 🎯 Corp Dev Lens
 
 1. Mellanox shows the value of buying the *adjacent* bottleneck before it is obvious. Which adjacent bottleneck (optics, [SerDes](../../glossary.md#serdes), NIC firmware) is under-priced today?
-2. Price discovery: Mellanox went for ~5× sales in 2019 [[S464]](../../sources/bibliography.md#s464)[[S6510]](../../sources/bibliography.md#s6510). Start-ups now raise at $2–4B before volume revenue [[S6518]](../../sources/bibliography.md#s6518)[[S6517]](../../sources/bibliography.md#s6517). Is the scarce asset the team, not the revenue?
+2. Price discovery: Mellanox went for ~5× sales in 2019 [[S464]](../../sources/bibliography.md#s464)[[S6510]](../../sources/bibliography.md#s6510). Start-ups now raise at $2–4B before volume revenue [[S6518]](../../sources/bibliography.md#s6518)[[S6517]](../../sources/bibliography.md#s6517), and Marvell's pending all-stock bid values Lumentum at ~$115B EV [[S91076]](../../sources/bibliography.md#s91076). Is the scarce asset the team, not the revenue?
 3. NVIDIA needed ~3–4 years to turn Mellanox into Spectrum-X. What integration time should an acquirer of a NIC or switch team assume?
 4. Qualcomm closed Alphawave (SerDes and connectivity) in December 2025 [[S4513]](../../sources/bibliography.md#s4513). What would it take to turn SerDes IP into a UEC NIC, and how does that compare with partnering?
 
@@ -113,7 +113,6 @@ A switch sees only its own queues; the NIC sees the whole message. Spectrum-X an
 - [**S283**](../../sources/bibliography.md#s283) Broadcom, *Broadcom StrataXGS Tomahawk switch family (product pages)*, 2025. [Link](https://www.broadcom.com/products/ethernet-connectivity/switching/strataxgs)
 - [**S290**](../../sources/bibliography.md#s290) AMD, *AMD Advancing AI 2025: Helios rack, MI400 preview and Pensando Vulcano 800G NIC*, 2025-06-12. [Link](https://www.amd.com/en/newsroom.html)
 - [**S402**](../../sources/bibliography.md#s402) NVIDIA Corporation via SEC EDGAR (Colette Kress), *CFO Commentary on Fourth Quarter and Fiscal 2026 Results (Form 8-K exhibit 99.2)*, 2026-02-25. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000019/q4fy26cfocommentary.htm)
-- [**S405**](../../sources/bibliography.md#s405) NVIDIA Corporation via SEC EDGAR, *NVIDIA Announces Financial Results for Second Quarter Fiscal 2027 (Form 8-K exhibit 99.1)*, 2026-08-26. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000073/q2fy27pr.htm)
 - [**S408**](../../sources/bibliography.md#s408) NVIDIA Corporation, *NVIDIA Corp. (NVDA) Q2 Fiscal 2027 earnings call transcript (26 August 2026)*, 2026-08-26. [Link](https://s201.q4cdn.com/141608511/files/content_files/TRANSCRIPT_-NVIDIA-Corp-NVDA-US-Q2-2027-Earnings-Call-26-August-2026-5_00-PM-ET.pdf)
 - [**S416**](../../sources/bibliography.md#s416) NVIDIA Corporation via SEC EDGAR, *NVIDIA Corporation Form 10-K for fiscal year ended January 26, 2025*, 2025-02-26. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm)
 - [**S443**](../../sources/bibliography.md#s443) NVIDIA Corporation, *NVIDIA Announces Financial Results for Fourth Quarter and Fiscal 2025 (press release with CFO commentary)*, 2025-02-26. [Link](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-fourth-quarter-and-fiscal-2025)
@@ -136,3 +135,6 @@ A switch sees only its own queues; the NIC sees the whole message. Spectrum-X an
 - [**S33004**](../../sources/bibliography.md#s33004) NVIDIA Newsroom, *NVIDIA Kicks Off the Next Generation of AI With Rubin — Six New Chips; One Incredible AI Supercomputer*, 2026-01-05. [Link](https://nvidianews.nvidia.com/news/rubin-platform-ai-supercomputer)
 - [**S90053**](../../sources/bibliography.md#s90053) Dell'Oro Group, *Ethernet more than doubles size of InfiniBand as the leading fabric for AI scale-out networks in 2025*, 2026. [Link](https://www.delloro.com/news/ethernet-more-than-doubles-size-of-infiniband-as-the-leading-fabric-for-ai-scale-out-networks-in-2025/)
 - [**S90054**](../../sources/bibliography.md#s90054) Dell'Oro Group, *Ethernet extends lead in AI scale-out networks despite strong InfiniBand rebound*, 2026. [Link](https://www.delloro.com/news/ethernet-extends-lead-in-ai-scale-out-networks-despite-strong-infiniband-rebound/)
+- [**S91001**](../../sources/bibliography.md#s91001) NVIDIA Newsroom, *NVIDIA Announces Financial Results for Third Quarter Fiscal 2027*, 2026-11-17. [Link](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027)
+- [**S91004**](../../sources/bibliography.md#s91004) Yahoo Finance, *NVIDIA (NVDA) Q3 2027 Earnings Call Transcript*, 2026-11-18. [Link](https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-q3-2027-earnings-152811353.html)
+- [**S91076**](../../sources/bibliography.md#s91076) U.S. SEC (EDGAR), *Lumentum Form 8-K exhibit 99.1: Marvell to acquire Lumentum (joint press release)*, 2026-11-02. [Link](https://www.sec.gov/Archives/edgar/data/0001633978/000119312526442758/d163169dex991.htm)

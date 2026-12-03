@@ -1,14 +1,14 @@
 # Scale-up (NVLink, NVSwitch): Competition
 
-<sub>Layer 05 · Scale-up (NVLink, NVSwitch) · ~13 min read · Last verified: 2026-11-05</sub>
+<sub>Layer 05 · Scale-up (NVLink, NVSwitch) · ~13 min read · Last verified: 2026-12-03</sub>
 
 ## ⚡ The Executive Take
 
 - **Three things decide a [scale-up](../../glossary.md#scale-up) contest:** bandwidth per accelerator, domain size, and memory-style loads and stores. NVIDIA's Vera Rubin [NVL72](../../glossary.md#nvl72) offers 72 GPUs at 3.0 TB/s each, cut from the 3.6 TB/s announced at launch [[S200]](../../sources/bibliography.md#s200)[[S201]](../../sources/bibliography.md#s201).
 - **[Q5 · Strongest challenger]** AMD's Helios joins 72 MI455X at 260 TB/s (3.6 TB/s per GPU) using UALink carried over Broadcom Tomahawk 6 Ethernet switches [[S226]](../../sources/bibliography.md#s226)[[S5523]](../../sources/bibliography.md#s5523); first racks shipped around end-Q3 2026, versus late 2024 for NVL72 [[S90020]](../../sources/bibliography.md#s90020)[[S121]](../../sources/bibliography.md#s121).
 - **On domain size NVIDIA trails:** a Google Ironwood pod holds 9,216 TPUs (128× an NVL72) and Huawei targets 8,192 NPUs, via multi-hop torus or optical fabrics at 1.2–2.4 TB/s per chip 🟡 [[S232]](../../sources/bibliography.md#s232)[[S249]](../../sources/bibliography.md#s249).
-- **The open standards are late:** [UALink](../../glossary.md#ualink) 1.0 (April 2025) and 2.0 (April 2026) exist on paper; products follow in 2027 🟡 [[S573]](../../sources/bibliography.md#s573)[[S574]](../../sources/bibliography.md#s574)[[S90051]](../../sources/bibliography.md#s90051). Ethernet scale-up silicon already ships: Tomahawk Ultra since July 2025 [[S275]](../../sources/bibliography.md#s275).
-- **Customers split their bets.** AWS Trainium4 will use [NVLink Fusion](../../glossary.md#nvlink-fusion), while Qualcomm's Dragonfly AI300 (2028) picks UALink and [ESUN](../../glossary.md#esun) even though its server CPUs use [NVLink](../../glossary.md#nvlink) Fusion 🟢 [[S518]](../../sources/bibliography.md#s518)[[S90060]](../../sources/bibliography.md#s90060)[[S90031]](../../sources/bibliography.md#s90031).
+- **The open standards are late:** [UALink](../../glossary.md#ualink) 1.0 (April 2025) and 2.0 (April 2026) exist on paper; products follow in 2027 🟡 [[S573]](../../sources/bibliography.md#s573)[[S574]](../../sources/bibliography.md#s574)[[S90051]](../../sources/bibliography.md#s90051). Ethernet scale-up silicon already ships: Tomahawk Ultra since July 2025 [[S275]](../../sources/bibliography.md#s275). Marvell now says dedicated UALink switches are "no longer a market" and is moving customers to UALink-over-Ethernet 🟡 [[S91074]](../../sources/bibliography.md#s91074).
+- **Customers split their bets.** AWS Trainium4 (now targeted for H2 2027 [[S91077]](../../sources/bibliography.md#s91077)) will use [NVLink Fusion](../../glossary.md#nvlink-fusion), though one secondary summary says it mixes UALink and Fusion 🔴 [[S91078]](../../sources/bibliography.md#s91078), while Qualcomm's Dragonfly AI300 (2028) picks UALink and [ESUN](../../glossary.md#esun) even though its server CPUs use [NVLink](../../glossary.md#nvlink) Fusion 🟢 [[S518]](../../sources/bibliography.md#s518)[[S90060]](../../sources/bibliography.md#s90060)[[S90031]](../../sources/bibliography.md#s90031).
 - **NVIDIA's weakness:** a copper domain is limited to one rack. The 144-GPU Kyber rack is due in H2 2027, but reports say it may slip to 2028, which NVIDIA denies 🟡 [[S5517]](../../sources/bibliography.md#s5517)[[S507]](../../sources/bibliography.md#s507)[[S508]](../../sources/bibliography.md#s508).
 
 ![Horizontal log-scale bar chart of scale-up domain sizes: NVIDIA NVL72 72 GPUs today, Kyber NVL144 and NVL576 in 2027 and NVL1152 in 2028 (roadmap); AMD Helios 72; AWS Trn3 UltraServer 144; Huawei CloudMatrix 384 and Atlas 950 8,192 (Q4 2026); Google Ironwood 9,216 and TPU 8t 9,600 chips, though TPU pods are multi-hop tori rather than switched all-to-all; UALink 1.0 allows 1,024.](../../assets/charts/05-scale-up-domain-size-by-vendor.svg)
@@ -56,7 +56,7 @@ Google's TPUs use [ICI](../../glossary.md#ici) links in a 3D torus whose cube fa
 
 ### AWS: NeuronLink, then NVLink Fusion
 
-The Trn3 UltraServer joins 144 Trainium3 chips through NeuronSwitch-v1 at 2 TB/s per chip, up from 64 Trainium2 chips on a torus [[S242]](../../sources/bibliography.md#s242)[[S244]](../../sources/bibliography.md#s244). **Best argument:** a 144-chip switched domain built in-house. **Twist:** Trainium4 adopts NVLink Fusion and NVIDIA MGX racks, buying NVIDIA's fabric instead of scaling its own [[S518]](../../sources/bibliography.md#s518)[[S519]](../../sources/bibliography.md#s519).
+The Trn3 UltraServer joins 144 Trainium3 chips through NeuronSwitch-v1 at 2 TB/s per chip, up from 64 Trainium2 chips on a torus [[S242]](../../sources/bibliography.md#s242)[[S244]](../../sources/bibliography.md#s244). **Best argument:** a 144-chip switched domain built in-house. **Twist:** Trainium4 adopts NVLink Fusion and NVIDIA MGX racks, buying NVIDIA's fabric instead of scaling its own [[S518]](../../sources/bibliography.md#s518)[[S519]](../../sources/bibliography.md#s519). AWS now targets H2 2027 and 10× Trainium3's compute with 5× its memory bandwidth, without saying whether per chip or per rack [[S91077]](../../sources/bibliography.md#s91077).
 
 ### Huawei: UnifiedBus
 
@@ -99,7 +99,7 @@ quadrantChart
 ## 🎯 Corp Dev Lens
 
 1. If UALink products arrive in 2027 as reported, how fast can merchant switch vendors (Broadcom, Marvell, Upscale AI) undercut NVIDIA's switch-tray pricing, and who supplies the [SerDes](../../glossary.md#serdes)?
-2. Helios shows UALink can run over Ethernet switches today. Does that make native UALink switch silicon a stranded investment, or a later cost-down step?
+2. Helios shows UALink can run over Ethernet switches today, and Marvell has already exited dedicated UALink switches 🟡 [[S91074]](../../sources/bibliography.md#s91074). Does that make native UALink switch silicon a stranded investment, or a later cost-down step?
 3. Qualcomm (public information only) uses NVLink Fusion for CPUs and UALink/ESUN for its 2028 accelerator [[S90031]](../../sources/bibliography.md#s90031)[[S90060]](../../sources/bibliography.md#s90060). What does keeping a foot in both fabrics cost in engineering, and what optionality does it buy?
 4. Torus and optical pods win on domain size: is there a partnership angle with optics suppliers that serve both camps?
 
@@ -150,3 +150,6 @@ quadrantChart
 - [**S90031**](../../sources/bibliography.md#s90031) ServeTheHome, *NVIDIA announces NVLink Fusion bringing NVLink to third-party CPUs and accelerators*, 2025-05-19. [Link](https://www.servethehome.com/nvidia-announces-nvlink-fusion-bringing-nvlink-to-third-party-cpus-and-accelerators/nvlink-fusion-partners/)
 - [**S90051**](../../sources/bibliography.md#s90051) SDxCentral, *UALink Consortium takes another swing at Nvidia's NVLink supremacy with specification 2.0*, 2026-04. [Link](https://www.sdxcentral.com/news/ualink-consortium-takes-another-swing-at-nvidias-nvlink-supremacy-with-specification-20/)
 - [**S90060**](../../sources/bibliography.md#s90060) Qualcomm, *Qualcomm Dragonfly AI300 (product page)*, 2026-06. [Link](https://www.qualcomm.com/data-center/products/qualcomm-dragonfly-ai300)
+- [**S91074**](../../sources/bibliography.md#s91074) 24/7 Wall St., *Astera Labs Stock Sinks After Marvell's CEO Says There's "No Longer a Market" for UALink Switches*, 2026-12-01. [Link](https://247wallst.com/investing/2026/12/02/astera-labs-stock-sinks-after-marvells-ceo-says-theres-no-longer-a-market-for-ualink-switches/)
+- [**S91077**](../../sources/bibliography.md#s91077) Amazon, *AWS Trainium3SR AI inference chip (re:Invent 2026 explainer)*, 2026-12-01. [Link](https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip)
+- [**S91078**](../../sources/bibliography.md#s91078) TechTimes, *Amazon Unveils Trainium3SR Inference Chip: 512 GB SRAM Per System…*, 2026-12-02. [Link](https://www.techtimes.com/articles/331998/20261202/amazon-unveils-trainium3sr-inference-chip-512-gb-sram-per-system-falls-short-ergo-model-weights.htm)

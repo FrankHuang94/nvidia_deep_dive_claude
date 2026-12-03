@@ -3,14 +3,14 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/03-memory-packaging-supply-chain/cowos-and-advanced-packaging.md "English original")为准。
 
-<sub>第 03 层 · 内存、封装与供应链 · 约 9 分钟阅读 · 最近核实：2026-11-05</sub>
+<sub>第 03 层 · 内存、封装与供应链 · 约 9 分钟阅读 · 最近核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
 - **AI GPU 是一个封装，而不是一颗芯片。** 任何裸片（die）都无法超过约 858 mm² 的[光罩尺寸极限（reticle limit）](../../glossary.md#reticle-limit)，而[高带宽内存（HBM）](../../glossary.md#hbm)必须放置在距 GPU 仅数毫米之处 [[S380]](../../../sources/bibliography.md#s380)。台积电（TSMC）的 [CoWoS](../../glossary.md#cowos) 将裸片与 HBM 并排放置在硅[中介层（interposer）](../../glossary.md#interposer)或桥接之上，即 [2.5D 封装](../../glossary.md#advanced-packaging)。
 - **三种类型。** [CoWoS-S](../../glossary.md#cowos-s) 采用单片硅中介层，最大约为光罩尺寸的 3.3 倍（H100）。[CoWoS-L](../../glossary.md#cowos-l) 在有机层中嵌入小型硅桥，目标为 2026 年约 5.5 倍、2027 年约 9.5 倍（B200 起采用）。[CoWoS-R](../../glossary.md#cowos-r) 不用硅，以更便宜的布线替代 [[S380]](../../../sources/bibliography.md#s380)[[S358]](../../../sources/bibliography.md#s358)。
 - **封装尺寸的增长快于产能。** 一片 300 mm 晶圆在 2 倍光罩尺寸时可容纳约 28 个中介层，而在 9.5 倍时仅约 4 个（估计）[[S3000]](../../../sources/bibliography.md#s3000)。从 H100 级到 Rubin 级，每片晶圆的 GPU 数大致减半。
-- 🟡 **产能在增长，但仍然短缺。** 各方估计从每月约 15k 片（2023 年底）增至约 115–130k 片（2026 年底）、约 260k 片（2028 年底）[[S379]](../../../sources/bibliography.md#s379)[[S3002]](../../../sources/bibliography.md#s3002)，另有报道称 2026 年缺口约 20% [[S3003]](../../../sources/bibliography.md#s3003)。
+- 🟡 **产能在增长，但仍然短缺。** 各方估计从每月约 15k 片（2023 年底）增至约 115–130k 片（2026 年底）、约 260k 片（2028 年底）[[S379]](../../../sources/bibliography.md#s379)[[S3002]](../../../sources/bibliography.md#s3002)，另有报道称 2026 年缺口约 20% [[S3003]](../../../sources/bibliography.md#s3003)；对 2027 年的估计已升至约 190–230k 片 [[S91067]](../../../sources/bibliography.md#s91067)。
 - 🟡 **英伟达（NVIDIA）拥有最大份额的产能配额：** 约占 2026 年预订量的 60%（约 1.0M 片晶圆中的约 595k 片，摩根士丹利数据，经媒体转述）[[S379]](../../../sources/bibliography.md#s379)，后续报道则称约 800–850k 片 [[S3003]](../../../sources/bibliography.md#s3003)。
 
 ![两联图，均为估计。左：台积电 CoWoS 产能在 2023 年底约为每月 15k 片晶圆，2024 年 35k，2025 年 75k，2026 年约 115k，增长约 8 倍。右：2026 年约 1,000k 片的 CoWoS 需求中，英伟达约 595k（60%），博通 150k，AMD 105k，其他约 150k。](../../../assets/charts/03-cowos-capacity-and-nvidia-share.svg)
@@ -42,7 +42,7 @@ flowchart LR
 | **CoWoS-L** | 嵌入[局部硅互连桥（local silicon bridge）](../../glossary.md#local-silicon-interconnect)的有机层 | 约 5.5 倍（2026 年）、约 9.5 倍（2027 年）[[S380]](../../../sources/bibliography.md#s380) | 可做得更大；组装难度与翘曲问题更突出 | B200、B300、Rubin [[S358]](../../../sources/bibliography.md#s358)[[S35014]](../../../sources/bibliography.md#s35014) |
 | **CoWoS-R** | 仅有机[重布线层（RDL）](../../glossary.md#redistribution-layer) | — | 更便宜；布线更粗 | 未用于英伟达旗舰产品 |
 
-🟡 分析师估计 CoWoS-S 封装成本约为每颗 H100 $750，CoWoS-L 约为每颗 B200 $1,100–1,500（估计）[[S35040]](../../../sources/bibliography.md#s35040)[[S35020]](../../../sources/bibliography.md#s35020)，与约 $2,900 的 HBM 成本相比很小 [[S35020]](../../../sources/bibliography.md#s35020)。约束在于能否拿到产能，而非价格。
+🟡 分析师估计 CoWoS-S 封装成本约为每颗 H100 $750，CoWoS-L 约为每颗 B200 $1,100–1,500（估计）[[S35040]](../../../sources/bibliography.md#s35040)[[S35020]](../../../sources/bibliography.md#s35020)，与约 $2,900 的 HBM 成本相比很小 [[S35020]](../../../sources/bibliography.md#s35020)。约束在于能否拿到产能，而非价格，不过据报道台积电正考虑把 CoWoS 价格最多上调 20% 🟡 [[S91067]](../../../sources/bibliography.md#s91067)。
 
 <details>
 <summary>🔧 技术细节：为什么用 CoWoS-L，以及为什么翘曲很关键</summary>
@@ -62,7 +62,7 @@ flowchart LR
 >
 > - **每月 10k 片**B300 级晶圆 ≈ 10,000 × 12 × 16 × 0.9 ≈ **每年 1.7M 颗 GPU**。
 > - **英伟达 2026 年约 595k 片晶圆** [[S379]](../../../sources/bibliography.md#s379) ≈ 6.4–8.6M 个封装；若按约 800–850k 片 [[S3003]](../../../sources/bibliography.md#s3003)，则 ≈ 8.6–12.2M 个。
-> - **交叉验证：** Q2 FY2027 约 $71.5B 的数据中心计算营收（估计）[[S405]](../../../sources/bibliography.md#s405)[[S408]](../../../sources/bibliography.md#s408)，按每颗 GPU $30–40k 计 [[S35026]](../../../sources/bibliography.md#s35026)，相当于每年约 7–10M 颗 GPU。
+> - **交叉验证：** Q3 FY2027 约 $86.6B 的数据中心计算营收（估计：$107.6B 数据中心营收减去约 $21B 网络营收）[[S91001]](../../../sources/bibliography.md#s91001)[[S91004]](../../../sources/bibliography.md#s91004)，按每颗 GPU $30–40k 计 [[S35026]](../../../sources/bibliography.md#s35026)，相当于每年约 9–12M 颗 GPU。
 >
 > **商业解读：** 一片晶圆决定了约 $0.5–0.6M 的 GPU 营收，而其 CoWoS-L 封装成本仅约 $18–24k [[S35040]](../../../sources/bibliography.md#s35040)[[S35020]](../../../sources/bibliography.md#s35020)，约 3–4%。台积电对其掌控的瓶颈收费甚低，因此真正的“硬通货”是产能配额，而非价格。
 
@@ -76,10 +76,10 @@ flowchart LR
 | 2024 | ~32–40；台积电称产能翻倍以上 | [[S379]](../../../sources/bibliography.md#s379)[[S378]](../../../sources/bibliography.md#s378) |
 | 2025 | ~65–80 | [[S90039]](../../../sources/bibliography.md#s90039) |
 | 2026 | ~105–130 | [[S90039]](../../../sources/bibliography.md#s90039)[[S3002]](../../../sources/bibliography.md#s3002) |
-| 2027 | 🟡 ~170（凯基证券） | [[S3001]](../../../sources/bibliography.md#s3001) |
+| 2027 | 🟡 ~170（凯基证券）；较新估计约 190–230（瑞穗、高盛） | [[S3001]](../../../sources/bibliography.md#s3001)[[S91067]](../../../sources/bibliography.md#s91067) |
 | 2028 | 🟡 ~260（《经济日报》） | [[S3002]](../../../sources/bibliography.md#s3002) |
 
-🟡 摩根士丹利（经媒体转述）将 2026 年约 1.0M 片晶圆拆分为：英伟达约 595k、博通（Broadcom）约 150k、AMD 约 105k、其他约 150k [[S379]](../../../sources/bibliography.md#s379)；后续报道称英伟达预订了约 800–850k 片 [[S3003]](../../../sources/bibliography.md#s3003)，凯基证券（KGI）则预计 2027 年英伟达与博通各增加约 100k 片 [[S3001]](../../../sources/bibliography.md#s3001)。
+🟡 摩根士丹利（经媒体转述）将 2026 年约 1.0M 片晶圆拆分为：英伟达约 595k、博通（Broadcom）约 150k、AMD 约 105k、其他约 150k [[S379]](../../../sources/bibliography.md#s379)；后续报道称英伟达预订了约 800–850k 片 [[S3003]](../../../sources/bibliography.md#s3003)，凯基证券（KGI）则预计 2027 年英伟达与博通各增加约 100k 片 [[S3001]](../../../sources/bibliography.md#s3001)。较新报道称英伟达约占 2027 年配额的 50–60%；上述数字均未获台积电证实 🔴 [[S91067]](../../../sources/bibliography.md#s91067)。
 
 > [!WARNING]
 > **误区与事实：** “CoWoS 产能翻倍，GPU 供应就翻倍。”但封装也在变大：每片晶圆从约 16 个（B300 级）降至约 12 个（Rubin），再到约 4–6 个（四裸片 Rubin Ultra）（估计）[[S3000]](../../../sources/bibliography.md#s3000)。
@@ -112,8 +112,6 @@ flowchart LR
 - [**S378**](../../../sources/bibliography.md#s378) TSMC Investor Relations, *TSMC quarterly earnings conference calls (CoWoS capacity commentary)*, 2025. [Link](https://investor.tsmc.com/english/quarterly-results)
 - [**S379**](../../../sources/bibliography.md#s379) TrendForce News, *TSMC CoWoS capacity and customer allocation estimates (TrendForce / Morgan Stanley, as reported)*, 2025. [Link](https://www.trendforce.com/news/)
 - [**S380**](../../../sources/bibliography.md#s380) TSMC, *TSMC 3DFabric: CoWoS-S, CoWoS-R and CoWoS-L technology overview and roadmap*, 2025. [Link](https://3dfabric.tsmc.com/english/dedicatedFoundry/technology/cowos.htm)
-- [**S405**](../../../sources/bibliography.md#s405) NVIDIA Corporation via SEC EDGAR, *NVIDIA Announces Financial Results for Second Quarter Fiscal 2027 (Form 8-K exhibit 99.1)*, 2026-08-26. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000073/q2fy27pr.htm)
-- [**S408**](../../../sources/bibliography.md#s408) NVIDIA Corporation, *NVIDIA Corp. (NVDA) Q2 Fiscal 2027 earnings call transcript (26 August 2026)*, 2026-08-26. [Link](https://s201.q4cdn.com/141608511/files/content_files/TRANSCRIPT_-NVIDIA-Corp-NVDA-US-Q2-2027-Earnings-Call-26-August-2026-5_00-PM-ET.pdf)
 - [**S509**](../../../sources/bibliography.md#s509) TrendForce, *NVIDIA Rubin Ultra four-die single-package design not adopted amid advanced-packaging constraints*, 2026-04-01. [Link](https://www.trendforce.com/news/?p=55442)
 - [**S3000**](../../../sources/bibliography.md#s3000) nvidia_deep_dive_claude repository, *Repo analysis: layer 03 memory, packaging and supply-chain models (decode ceilings, HBM sizing, CoWoS packages per wafer)*, 2026-11-05. [Link](https://github.com/FrankHuang94/nvidia_deep_dive_claude/blob/main/layers/03-memory-packaging-supply-chain/index.md)
 - [**S3001**](../../../sources/bibliography.md#s3001) KGI Securities, *TSMC (2330 TT) research note: CoWoS expansion forecast raised*, 2026-03-09. [Link](https://www.kgi.com.hk/en/-/media/files/kgishk/research-reports/tw-reports/tsmc_2330-tt_09032026e.pdf)
@@ -126,3 +124,6 @@ flowchart LR
 - [**S35026**](../../../sources/bibliography.md#s35026) Tom's Hardware, *Nvidia's Jensen Huang says Blackwell GPU to cost $30,000-$40,000, later clarifies that pricing will vary as they won't sell just the chip*, 2024-03-19. [Link](https://www.tomshardware.com/pc-components/gpus/nvidias-jensen-huang-says-blackwell-gpu-to-cost-dollar30000-dollar40000-later-clarifies-that-pricing-will-vary-as-they-wont-sell-just-the-chip)
 - [**S35040**](../../../sources/bibliography.md#s35040) Silicon Analysts, *CoWoS packaging cost: chiplet vs monolithic (2026)*, 2026. [Link](https://siliconanalysts.com/analysis/cowos-packaging-cost-chiplet-vs-monolithic-2026)
 - [**S90039**](../../../sources/bibliography.md#s90039) TrendForce, *Samsung, SK hynix reportedly tapped as NVIDIA Rubin HBM4 suppliers; shipments could start in March*, 2026-03-09. [Link](https://www.trendforce.com/news/2026/03/09/news-samsung-sk%E2%80%AFhynix-reportedly-tapped-as-nvidia-rubin-hbm4-suppliers-shipments-could-start-in-march/)
+- [**S91001**](../../../sources/bibliography.md#s91001) NVIDIA Newsroom, *NVIDIA Announces Financial Results for Third Quarter Fiscal 2027*, 2026-11-17. [Link](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027)
+- [**S91004**](../../../sources/bibliography.md#s91004) Yahoo Finance, *NVIDIA (NVDA) Q3 2027 Earnings Call Transcript*, 2026-11-18. [Link](https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-q3-2027-earnings-152811353.html)
+- [**S91067**](../../../sources/bibliography.md#s91067) TrendForce, *TSMC Reportedly Eyes 20% CoWoS Price Hike…*, 2026-10-27. [Link](https://www.trendforce.com/news/2026/10/27/news-tsmc-reportedly-eyes-20-cowos-price-hike-skips-equipment-price-renegotiations-amid-ai-demand-surge/)

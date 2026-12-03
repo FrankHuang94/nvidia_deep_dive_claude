@@ -1,6 +1,6 @@
 # Memory, packaging and supply chain: Competition
 
-<sub>Layer 03 · Memory, packaging and supply chain · ~12 min read · Last verified: 2026-11-05</sub>
+<sub>Layer 03 · Memory, packaging and supply chain · ~12 min read · Last verified: 2026-12-03</sub>
 
 ## ⚡ The Executive Take
 
@@ -62,7 +62,7 @@ AMD has led on memory per GPU since MI300X (192 GB in 2023) [[S141]](../../sourc
 
 ### Google TPU and Broadcom — memory at pod scale
 
-A single Ironwood chip trails Rubin, but a 9,216-chip superpod shares 1.77 PB of HBM over Google's interconnect [[S151]](../../sources/bibliography.md#s151), and TPU 8t pods reach ~2 PB [[S239]](../../sources/bibliography.md#s239). Anthropic's commitment of up to 1M TPUs [[S90026]](../../sources/bibliography.md#s90026) gives Broadcom a strong claim on CoWoS slots.
+A single Ironwood chip trails Rubin, but a 9,216-chip superpod shares 1.77 PB of HBM over Google's interconnect [[S151]](../../sources/bibliography.md#s151), and TPU 8t pods reach ~2 PB [[S239]](../../sources/bibliography.md#s239). TPU 8i Max (Nov 2026) puts two 8i dies in one package for 2× the HBM bandwidth; press puts it at ~17.2 TB/s, ~90% of Rubin, while capacity reports conflict (384 GB vs "doubled") 🟡 [[S91085]](../../sources/bibliography.md#s91085)[[S91086]](../../sources/bibliography.md#s91086). Anthropic's commitment of up to 1M TPUs [[S90026]](../../sources/bibliography.md#s90026) gives Broadcom a strong claim on CoWoS slots.
 
 ### AWS Trainium — catching up on bandwidth
 
@@ -95,7 +95,7 @@ NVIDIA lists 1,400 TB/s for Vera Rubin NVL72 but 72 × 19.2 TB/s is 1,382 TB/s, 
 </details>
 
 > [!NOTE]
-> **🐂 Bull view.** Memory specs are table stakes that any HBM buyer can match; what cannot be matched quickly is ~60% of CoWoS, first claim on all three HBM makers (SK hynix alone is expected to supply >50% of NVIDIA's 2026 HBM) [[S90039]](../../sources/bibliography.md#s90039) and $279B of commitments [[S407]](../../sources/bibliography.md#s407). Rubin Ultra's 1 TB [HBM4E](../../glossary.md#hbm4e) retakes the capacity lead in 2027 [[S110]](../../sources/bibliography.md#s110).
+> **🐂 Bull view.** Memory specs are table stakes that any HBM buyer can match; what cannot be matched quickly is ~60% of CoWoS, first claim on all three HBM makers (SK hynix alone is expected to supply >50% of NVIDIA's 2026 HBM) [[S90039]](../../sources/bibliography.md#s90039) and $390B of commitments at Q3 FY2027 🟡 [[S407]](../../sources/bibliography.md#s407)[[S91005]](../../sources/bibliography.md#s91005). Rubin Ultra's 1 TB [HBM4E](../../glossary.md#hbm4e) retakes the capacity lead in 2027 [[S110]](../../sources/bibliography.md#s110).
 
 > [!WARNING]
 > **🐻 Bear view.** NVIDIA had to cut a launched spec while AMD did not [[S90006]](../../sources/bibliography.md#s90006); Samsung, the fastest-growing HBM supplier, is prioritising AMD [[S3512]](../../sources/bibliography.md#s3512); and CoWoS capacity may double by 2028 [[S3002]](../../sources/bibliography.md#s3002), eroding allocation as a moat just as Rubin Ultra reportedly shrinks to two dies [[S509]](../../sources/bibliography.md#s509).
@@ -153,3 +153,6 @@ NVIDIA lists 1,400 TB/s for Vera Rubin NVL72 but 72 × 19.2 TB/s is 1,382 TB/s, 
 - [**S90039**](../../sources/bibliography.md#s90039) TrendForce, *Samsung, SK hynix reportedly tapped as NVIDIA Rubin HBM4 suppliers; shipments could start in March*, 2026-03-09. [Link](https://www.trendforce.com/news/2026/03/09/news-samsung-sk%E2%80%AFhynix-reportedly-tapped-as-nvidia-rubin-hbm4-suppliers-shipments-could-start-in-march/)
 - [**S90042**](../../sources/bibliography.md#s90042) TrendForce, *Huawei unveils Ascend 950 with in-house HBM in 2026, touts SuperPoD to rival NVIDIA*, 2025-09-18. [Link](https://www.trendforce.com/news/2025/09/18/news-huawei-unveils-ascend-950-with-in-house-hbm-in-2026-touts-superpod-to-rival-nvidia/)
 - [**S90093**](../../sources/bibliography.md#s90093) Tom's Hardware, *AMD takes the wraps off its Instinct MI455X AI accelerator: CDNA 5 and Helios rack-scale architecture*, 2026. [Link](https://www.tomshardware.com/pc-components/gpus/amd-takes-the-wraps-off-its-instinct-mi455x-ai-accelerator-cdna-5-and-helios-rack-scale-architecture-combine-to-take-the-fight-to-nvidia-in-the-data-center)
+- [**S91005**](../../sources/bibliography.md#s91005) Carrying Value (Substack), *Nvidia's Quarter: A First Read, While We Wait for the 10-Q*, 2026-11-18. [Link](https://carryingvalue.substack.com/p/nvidias-quarter-a-first-read-while)
+- [**S91085**](../../sources/bibliography.md#s91085) Google, *Introducing TPU 8tx and TPU 8i Max*, 2026-11-09. [Link](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/tpu-8i-max-and-8tx/)
+- [**S91086**](../../sources/bibliography.md#s91086) TrendForce, *Google Marks First 4-TPU Year with 8tx and 8i Max…*, 2026-11-10. [Link](https://www.trendforce.com/news/2026/11/10/news-google-marks-first-ever-4-tpu-year-with-8tx-and-8i-max-as-8i-max-doubles-hbm-bandwidth-to-tackle-memory-wall/)

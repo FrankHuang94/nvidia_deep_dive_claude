@@ -5,7 +5,7 @@ notes say it was entered from memory or needs re-verification. Phase 1–2 resea
 whose network policy blocked direct page fetches (sec.gov, nvidia.com, vendor and analyst sites) and capped
 web searches, so these items should be re-checked first in any session with full network access.
 
-**811 data rows** and **160 sources** flagged.
+**809 data rows** and **161 sources** flagged.
 
 ## Flagged rows by file
 
@@ -16,8 +16,8 @@ web searches, so these items should be re-checked first in any session with full
 | `data/acquisitions_investments.csv` | 64 |
 | `data/peer_financials.csv` | 60 |
 | `data/l10_library_timeline.csv` | 18 |
-| `data/market_share.csv` | 17 |
 | `data/tco_model_inputs.csv` | 16 |
+| `data/market_share.csv` | 15 |
 | `data/depreciation_useful_lives.csv` | 13 |
 | `data/l09_software_deals.csv` | 11 |
 | `data/gpu_rental_prices.csv` | 9 |
@@ -207,6 +207,7 @@ web searches, so these items should be re-checked first in any session with full
 | S32021 | Microsoft FY2025 Q3 earnings call (Satya Nadella remarks) | Microsoft Investor Relations | Over 100 trillion tokens processed in the quarter, up 5x year over year, including a record 50 trill |
 | S32022 | OpenAI DevDay 2025 keynote | OpenAI | API processing ~6 billion tokens per minute. Not re-fetched in session - re-verify in QA. |
 | S32024 | Reasoning models guide (OpenAI API documentation) | OpenAI | Reasoning tokens are billed as output but not shown; advises reserving at least 25,000 tokens for re |
+| S91005 | Nvidia's Quarter: A First Read, While We Wait for the 10-Q | Carrying Value (Substack) | Reports supply commitments rose to $390B from $279B, mainly multiyear memory procurement; ~$203B due |
 
 ## Flagged data rows
 
@@ -923,8 +924,6 @@ web searches, so these items should be re-checked first in any session with full
 | `market_share.csv` | 28 | 2025-Q2 · custom_asic_partner_revenue · Broadcom | S660;S661;S451 | Broadcom fiscal Q2 FY2025 (quarter ends ~Feb/May/Aug/Nov); as recalled from earnings releases (deep pages not fetched) |
 | `market_share.csv` | 29 | 2025-Q3 · custom_asic_partner_revenue · Broadcom | S660;S661;S451 | Broadcom fiscal Q3 FY2025 (quarter ends ~Feb/May/Aug/Nov); as recalled from earnings releases (deep pages not fetched) |
 | `market_share.csv` | 30 | 2025-Q4 · custom_asic_partner_revenue · Broadcom | S660;S661;S451 | Broadcom fiscal Q4 FY2025 (quarter ends ~Feb/May/Aug/Nov); as recalled from earnings releases (deep pages not fetched) |
-| `market_share.csv` | 64 | 2026E · merchant_vs_custom · Merchant GPU/accelerator | S666 | TrendForce: GPU-based AI servers share of 2026 AI server shipments (units) — as recalled; verify |
-| `market_share.csv` | 65 | 2026E · merchant_vs_custom · Custom ASIC | S666 | TrendForce: ASIC-based AI servers share of 2026 AI server shipments (units), highest since 2023 — as recalled; verify |
 | `market_share.csv` | 66 | 2022 · datacenter_gpu_shipments · NVIDIA | S664 | TechInsights estimate via HPCwire — as recalled |
 | `market_share.csv` | 67 | 2023 · datacenter_gpu_shipments · NVIDIA | S664 | TechInsights estimate via HPCwire — as recalled |
 | `market_share.csv` | 68 | 2022 · datacenter_gpu_shipments · NVIDIA | S664 | Share of data-center GPU units (excludes custom ASICs such as TPU) — as recalled |
@@ -1001,7 +1000,7 @@ web searches, so these items should be re-checked first in any session with full
 | `software_ecosystem.csv` | 48 | time_series · 2018-12 · AMD ROCm | S586 | major. Date from prior knowledge of ROCm GitHub releases (re-verify). |
 | `software_ecosystem.csv` | 49 | time_series · 2019-12 · AMD ROCm | S586 | major. Date from prior knowledge of ROCm GitHub releases (re-verify). |
 | `system_specs.csv` | 3 | NVIDIA · DGX-1 (V100) · server-8gpu | S312;S126 | 960 TFLOPS FP16 tensor. Price $149,000 (AnandTech). Power 3.5 kW and weight (same 3U chassis as the P100 version) from the NVIDIA DGX-1 data |
-| `system_specs.csv` | 21 | AMD · Helios (72x MI455X) · rack | S344;S345;S361;S144;S145;S346 | As announced (Advancing AI, Jun 2025; CES, Jan 2026): 72 MI455X x 432 GB HBM4 = 31.1 TB at ~1.4 PB/s; 2.9 EF FP4 / 1.4 EF FP8 (AMD peak, tre |
+| `system_specs.csv` | 21 | AMD · Helios (72x MI455X) · rack | S344;S345;S361;S144;S145;S346;S90093 | As announced (Advancing AI, Jun 2025; CES, Jan 2026): 72 MI455X x 432 GB HBM4 = 31.1 TB at ~1.7 PB/s (72 x 23.3 TB/s = 1,678 TB/s; corrected |
 | `system_specs.csv` | 28 | Huawei · CloudMatrix 384 · multi-rack | S340;S163 | 16 racks (12 compute + 4 network, reported) with all-optical scale-up. 300 PF dense BF16 (910C lacks FP8, so fp8 is blank; BF16 is recorded  |
 | `system_specs.csv` | 29 | Huawei · Atlas 950 SuperPoD · pod | S341;S343;S163 | As announced at Huawei Connect (2025-09-18) for Q4 2026: 8 EF FP8 / 16 EF FP4 (8,192 x 1 / 2 PF); 1,152 TB memory per Huawei (8,192 x 144 GB |
 | `system_specs.csv` | 31 | Cerebras · CS-3 · wafer-scale | S166 | One wafer-scale engine: 4T transistors, 900k cores, 44 GB on-chip SRAM (no HBM), 125 PF peak 'AI' (FP16 with sparsity; dense not published); |

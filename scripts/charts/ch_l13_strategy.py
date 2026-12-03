@@ -51,6 +51,7 @@ def deployable_capital_vs_peers():
     cash = {c: val(c, m) for c, m in cash_metric.items()}
     nv_eq = val("NVIDIA", "marketable_equity_securities")
     fcf = {c: val(c, "free_cash_flow_quarter") for c in ORDER}
+    nvp = df[(df.company == "NVIDIA") & (df.metric == "free_cash_flow_quarter")].period.iloc[0].replace("FY", " FY")
     fcf_est = {c: (df[(df.company == c) & (df.metric == "free_cash_flow_quarter")].confidence.iloc[0] == "estimate")
                for c in ORDER}
     debt = {c: val(c, "total_debt") for c in ["AMD", "Qualcomm"]}
@@ -68,7 +69,7 @@ def deployable_capital_vs_peers():
              f"Broadcom ${cash['Broadcom']:.1f}B (August 2026), AMD ${cash['AMD']:.1f}B (September 2026, debt "
              f"${debt['AMD']:.1f}B) and Qualcomm ${cash['Qualcomm']:.1f}B (September 2026, debt ${debt['Qualcomm']:.1f}B), "
              f"so the three peers together hold about ${others:.0f}B. Right: latest quarterly free cash flow: NVIDIA "
-             f"${fcf['NVIDIA']:.1f}B (Q1 FY2027), Broadcom ${fcf['Broadcom']:.1f}B, AMD about ${fcf['AMD']:.1f}B and "
+             f"${fcf['NVIDIA']:.1f}B ({nvp}), Broadcom ${fcf['Broadcom']:.1f}B, AMD about ${fcf['AMD']:.1f}B and "
              f"Qualcomm about ${fcf['Qualcomm']:.1f}B (aggregator estimates)."),
         data=[PEER], chapters=["13", "15", "19"],
         source="company filings and releases",

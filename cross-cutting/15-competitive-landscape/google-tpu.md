@@ -1,21 +1,21 @@
 # Google TPU — the credible alternative, now for sale
 
-<sub>Cross-cutting 15 · Competitive landscape · TPU v1 to TPU 8t/8i, ICI and optical switches, JAX/XLA, external sales · ~15 min read · Last verified: 2026-11-05</sub>
+<sub>Cross-cutting 15 · Competitive landscape · TPU v1 to TPU 8t/8i, ICI and optical switches, JAX/XLA, external sales · ~15 min read · Last verified: 2026-12-03</sub>
 
 ## ⚡ The Executive Take
 
 - **Ten years, eight generations.** The first [TPU](../../glossary.md#tpu) ran Google's inference in 2015 at 15–30× the speed of contemporary CPUs and GPUs [[S23001]](../../sources/bibliography.md#s23001). [Ironwood](../../glossary.md#ironwood) (v7, GA November 2025) offers 4,614 TFLOPS of dense [FP8](../../glossary.md#fp8) and 192 GB of [HBM3E](../../glossary.md#hbm3e) per chip in pods of 9,216 chips [[S151]](../../sources/bibliography.md#s151)[[S547]](../../sources/bibliography.md#s547).
-- **2026 split the line in two.** TPU 8t (training) claims 12.6 [PFLOPS](../../glossary.md#flops) of [FP4](../../glossary.md#fp4) in 9,600-chip pods; TPU 8i (inference) pairs 10.1 PFLOPS with 288 GB of [HBM](../../glossary.md#hbm) and 384 MB of on-chip [SRAM](../../glossary.md#sram) (🟢 announced; memory figures 🟡 press) [[S552]](../../sources/bibliography.md#s552)[[S239]](../../sources/bibliography.md#s239)[[S15010]](../../sources/bibliography.md#s15010).
+- **2026 split the line in two, then four.** TPU 8t (training) claims 12.6 [PFLOPS](../../glossary.md#flops) of [FP4](../../glossary.md#fp4) in 9,600-chip pods; TPU 8i (inference) pairs 10.1 PFLOPS with 288 GB of [HBM](../../glossary.md#hbm) and 384 MB of on-chip [SRAM](../../glossary.md#sram) (🟢 announced; memory figures 🟡 press) [[S552]](../../sources/bibliography.md#s552)[[S239]](../../sources/bibliography.md#s239)[[S15010]](../../sources/bibliography.md#s15010). On 2026-11-09 Google added TPU 8tx (8t silicon with confidential computing, on AMD EPYC hosts) and TPU 8i Max (two 8i dies: 2× the compute, SRAM and HBM bandwidth of 8i), and said "nearly 100 customers" use TPUs [[S91085]](../../sources/bibliography.md#s91085).
 - **[Scale-up](../../glossary.md#scale-up) is Google's signature.** [ICI](../../glossary.md#ici) links in a 3D [torus](../../glossary.md#torus-topology), re-wired by [optical circuit switches](../../glossary.md#optical-circuit-switch), make a pod 128× larger than an [NVL72](../../glossary.md#nvl72) rack, though with less bandwidth per chip [[S232]](../../sources/bibliography.md#s232)[[S237]](../../sources/bibliography.md#s237).
-- **TPUs are now sold outside Google.** Anthropic has access to up to 1M TPUs (>1 GW in 2026) [[S653]](../../sources/bibliography.md#s653); Meta rents Ironwood and has discussed buying TPUs for its own sites (🟡) [[S90025]](../../sources/bibliography.md#s90025); Oracle will host TPUs from 2027 [[S552]](../../sources/bibliography.md#s552).
+- **TPUs are now sold outside Google.** Anthropic has access to up to 1M TPUs (>1 GW in 2026), and its S-1 lists ≥$121.3B of Google cloud commitments plus $161.2B of Broadcom TPU equipment leases [[S653]](../../sources/bibliography.md#s653)[[S91096]](../../sources/bibliography.md#s91096); Meta rents Ironwood and is reported near a five-year ~375 MW TPU lease from Crux AI, a Google–Blackstone venture, plus a similar Google Cloud deal, neither signed (🟡) [[S90025]](../../sources/bibliography.md#s90025)[[S91089]](../../sources/bibliography.md#s91089); Oracle will host TPUs from 2027 [[S552]](../../sources/bibliography.md#s552).
 - **The economics are the threat.** SemiAnalysis estimates an owned Ironwood chip-hour at ~$1.21 against ~$1.73 for a B200 and ~$2.31 for a GB300, and ~18% lower cost per token than B200 on one FP8 workload (Est.) [[S622]](../../sources/bibliography.md#s622)[[S625]](../../sources/bibliography.md#s625).
-- **Weakness:** outside Google the software is young (14 of 36 on this repo's framework index vs [CUDA](../../glossary.md#cuda)'s 36) and TPUs are absent from MLPerf since v5.0 [[S580]](../../sources/bibliography.md#s580)[[S613]](../../sources/bibliography.md#s613). Rubin's [HBM4](../../glossary.md#hbm4) also reopened the hardware gap: TPU 8i has ~45% of Rubin's memory bandwidth [[S15014]](../../sources/bibliography.md#s15014).
+- **Weakness:** outside Google the software is young (14 of 36 on this repo's framework index vs [CUDA](../../glossary.md#cuda)'s 36) and TPUs were absent from MLPerf from v5.0 until Ironwood's first Training v6.1 results in November 2026 [[S580]](../../sources/bibliography.md#s580)[[S613]](../../sources/bibliography.md#s613)[[S91068]](../../sources/bibliography.md#s91068). Rubin's [HBM4](../../glossary.md#hbm4) also reopened the hardware gap: TPU 8i has ~45% of Rubin's memory bandwidth [[S15014]](../../sources/bibliography.md#s15014); press reports put the dual-die 8i Max at ~17.2 TB/s, ~90% of Rubin (🟡; its capacity figures conflict) [[S91086]](../../sources/bibliography.md#s91086).
 
 ![Two bar panels of Google TPU memory per chip with NVIDIA's same-year flagship as green dots. Bandwidth: v4 1.2 TB/s (2021, A100 2.0), v5p 2.77 (2023, H100 3.35), Trillium 1.64 (2024, H200 4.8), Ironwood 7.37 (2025, GB300 8.0, 92%), TPU 8t 6.5 and TPU 8i 8.6 (2026, Rubin 19.2). Capacity: 32, 95, 32, 192, 216 and 288 GB vs 80, 80, 141, 288 and 288 GB. Ironwood nearly closed the bandwidth gap in 2025; Rubin's HBM4 reopened it to about 2.2 times, while TPU 8i matches Rubin's 288 GB.](../../assets/charts/15-tpu-memory-vs-nvidia.svg)
 
 ## Generations: from inference card to two-chip family
 
-Google designs the architecture, compiler and system; Broadcom has been the long-standing [ASIC design partner](../../glossary.md#asic-design-partner), and MediaTek has been added for some variants (🟡) [[S23007]](../../sources/bibliography.md#s23007)[[S23008]](../../sources/bibliography.md#s23008). Press deep dives report Broadcom designed the 8t die and MediaTek the 8i [[S15010]](../../sources/bibliography.md#s15010).
+Google designs the architecture, compiler and system; Broadcom has been the long-standing [ASIC design partner](../../glossary.md#asic-design-partner), and MediaTek has been added for some variants (🟡) [[S23007]](../../sources/bibliography.md#s23007)[[S23008]](../../sources/bibliography.md#s23008). Press deep dives had reported Broadcom designed the 8t die and MediaTek the 8i [[S15010]](../../sources/bibliography.md#s15010), but newer evidence points the other way: Broadcom's CEO said it began production shipments of TPU 8i, and Kuo and press reports name MediaTek as the 8t designer [[S91088]](../../sources/bibliography.md#s91088)[[S91087]](../../sources/bibliography.md#s91087).
 
 | Generation | Year | Role | Peak per chip | HBM per chip | Max pod | Source |
 |---|---|---|---|---|---|---|
@@ -26,6 +26,8 @@ Google designs the architecture, compiler and system; Broadcom has been the long
 | v7 Ironwood | 2025 | Inference-first | 4,614 TFLOPS FP8 | 192 GB, 7.37 TB/s | 9,216 | [[S151]](../../sources/bibliography.md#s151)[[S650]](../../sources/bibliography.md#s650) |
 | 8t | 2026 (🟢 announced) | Training | 12.6 PFLOPS FP4 | 216 GB, ~6.5 TB/s (🟡) | 9,600 | [[S552]](../../sources/bibliography.md#s552)[[S15010]](../../sources/bibliography.md#s15010) |
 | 8i | 2026 (🟢 preview) | Inference | 10.1 PFLOPS FP4 | 288 GB, ~8.6 TB/s (🟡) | 1,152 (🟡) | [[S15011]](../../sources/bibliography.md#s15011)[[S239]](../../sources/bibliography.md#s239) |
+| 8tx | 2026 (🟢 announced Nov) | Training, confidential computing | As 8t (same silicon) | As 8t | n/d | [[S91085]](../../sources/bibliography.md#s91085) |
+| 8i Max | 2026 (🟢 announced Nov) | Inference | 2× 8i (two dies, ~20.2 PFLOPS FP4, repo calc) | 384 GB per one report, "doubled" per another (🟡 conflict); ~17.2 TB/s (🟡) | n/d | [[S91085]](../../sources/bibliography.md#s91085)[[S91086]](../../sources/bibliography.md#s91086) |
 
 ![Two-panel chart of Google TPU generations. Left, log scale: dense BF16 TFLOPS per chip rose from 45 (TPU v2, 2017) to 123 (v3, 2018), 275 (v4, 2021), 459 (v5p, 2023), 918 (v6e Trillium, 2024) and about 2,307 (v7 Ironwood, 2025; BF16 reported as half its 4,614 FP8), about 51 times in eight years; the cost-optimised v5e has 197. Right: maximum chips per pod grew from 256 (v2) to 1,024 (v3), 4,096 (v4), 8,960 (v5p) and 9,216 (Ironwood), with 9,600 announced for TPU 8t in 2026; the v5e and Trillium efficiency parts stay at 256-chip pods. TPU v1 (2015) was an INT8 inference card with 92 TOPS and no pod.](../../assets/charts/CS3-tpu-generations.svg)
 
@@ -41,7 +43,7 @@ A TPU's matrix units are [systolic arrays](../../glossary.md#systolic-array): gr
 
 </details>
 
-The design partner shares in the upside: Broadcom's AI revenue, which includes TPUs and AI Ethernet, reached $16.7B in its Q3 FY2026 [[S2516]](../../sources/bibliography.md#s2516), and Anthropic's next multi-gigawatt TPU tranche from 2027 was announced jointly with Broadcom [[S655]](../../sources/bibliography.md#s655). The full history and economics are in [CS3 · Google TPU: the credible alternative](../../case-studies/CS3-google-tpu-the-credible-alternative.md); the design houses are covered in [custom-ASIC houses](custom-asic-houses.md).
+The design partner shares in the upside: Broadcom's AI revenue, which includes TPUs and AI Ethernet, reached $16.7B in its Q3 FY2026 [[S2516]](../../sources/bibliography.md#s2516), and Anthropic's next multi-gigawatt TPU tranche from 2027 was announced jointly with Broadcom [[S655]](../../sources/bibliography.md#s655). Kuo reported on 2026-11-20 that Google cut ~1M units of 2027 Broadcom-designed TPU volume in favour of MediaTek's 8t, and Broadcom shares fell ~9–11% (🔴 single analyst) [[S91087]](../../sources/bibliography.md#s91087)[[S91088]](../../sources/bibliography.md#s91088). The full history and economics are in [CS3 · Google TPU: the credible alternative](../../case-studies/CS3-google-tpu-the-credible-alternative.md); the design houses are covered in [custom-ASIC houses](custom-asic-houses.md).
 
 ## ICI and optical switches: why pods hold 9,216 chips
 
@@ -94,9 +96,10 @@ flowchart LR
 
 | Customer | What | Status | Source |
 |---|---|---|---|
-| Anthropic | Up to 1M TPUs, >1 GW in 2026, "tens of billions of dollars"; ~400k bought and ~600k rented (Est.) | 🟢 / 🟡 split | [[S653]](../../sources/bibliography.md#s653)[[S625]](../../sources/bibliography.md#s625) |
-| Anthropic | Multiple GW of next-generation TPU capacity from 2027, with Broadcom | 🟢 | [[S655]](../../sources/bibliography.md#s655) |
-| Meta | Multibillion-dollar Ironwood rental; talks to buy TPUs for its own datacenters | 🟡 | [[S90025]](../../sources/bibliography.md#s90025) |
+| Anthropic | Up to 1M TPUs, >1 GW in 2026, "tens of billions of dollars"; ~400k bought and ~600k rented (Est.); S-1: Google cloud ≥$121.3B (Apr 2026–Jul 2033) plus an estimated $125–150B more TPU compute in 2028–2031 | 🟢 / 🟡 split | [[S653]](../../sources/bibliography.md#s653)[[S625]](../../sources/bibliography.md#s625)[[S91096]](../../sources/bibliography.md#s91096) |
+| Anthropic | Multiple GW of next-generation TPU capacity from 2027, with Broadcom; S-1: $161.2B of Broadcom TPU equipment leases | 🟢 | [[S655]](../../sources/bibliography.md#s655)[[S91096]](../../sources/bibliography.md#s91096) |
+| Meta | Multibillion-dollar Ironwood rental; near a five-year ~375 MW lease from Crux AI plus a similar-size Google Cloud deal, tens of billions each, unsigned | 🟡 | [[S90025]](../../sources/bibliography.md#s90025)[[S91089]](../../sources/bibliography.md#s91089) |
+| Crux AI (Google–Blackstone, formed May 2026) | TPU compute as a service; $22B bank loan (seeking $29B) for 500 MW online in 2027 | 🟡 | [[S91090]](../../sources/bibliography.md#s91090) |
 | Oracle (OCI) | Hosts TPU capacity from 2027 | 🟢 | [[S552]](../../sources/bibliography.md#s552) |
 | OpenAI | Renting since 2025; plans to buy reported | 🔴 single source | [[S24008]](../../sources/bibliography.md#s24008) |
 
@@ -137,23 +140,23 @@ The market noticed. A November 2025 report that Meta was in talks to use TPUs cu
 
 **How much the gap has closed.**
 
-| Measure | Then | Now (Nov 2026) | Source |
+| Measure | Then | Now (Dec 2026) | Source |
 |---|---|---|---|
-| Memory bandwidth vs NVIDIA flagship | 59% (v4 vs A100, 2021) | 92% (Ironwood vs GB300, 2025) → ~45% (8i vs Rubin, 2026) | [[S15014]](../../sources/bibliography.md#s15014) |
+| Memory bandwidth vs NVIDIA flagship | 59% (v4 vs A100, 2021) | 92% (Ironwood vs GB300, 2025) → ~45% (8i vs Rubin, 2026); ~90% for 8i Max (🟡 press) | [[S15014]](../../sources/bibliography.md#s15014)[[S91086]](../../sources/bibliography.md#s91086) |
 | HBM capacity vs NVIDIA flagship | 40% (v4 vs A100) | 100% (8i 288 GB vs Rubin 288 GB) | [[S15010]](../../sources/bibliography.md#s15010)[[S33005]](../../sources/bibliography.md#s33005) |
 | Owner cost per chip-hour vs GB300 | n/a | ~52% ($1.21 vs $2.31, Est.) | [[S622]](../../sources/bibliography.md#s622) |
-| External customers | Google Cloud renters only | Anthropic, Meta, Oracle, OpenAI (reported) | [[S653]](../../sources/bibliography.md#s653)[[S90025]](../../sources/bibliography.md#s90025)[[S552]](../../sources/bibliography.md#s552)[[S24008]](../../sources/bibliography.md#s24008) |
+| External customers | Google Cloud renters only | Anthropic, Meta, Oracle, OpenAI (reported); Google says nearly 100 customers use TPUs | [[S653]](../../sources/bibliography.md#s653)[[S90025]](../../sources/bibliography.md#s90025)[[S552]](../../sources/bibliography.md#s552)[[S24008]](../../sources/bibliography.md#s24008)[[S91085]](../../sources/bibliography.md#s91085) |
 | Framework support index | n/a | 14 of 36 vs CUDA's 36 | [[S580]](../../sources/bibliography.md#s580) |
 
 > [!NOTE]
 > **🐂 Bull view (for Google).** The TPU combines the lowest measured cost per token, the largest scale-up domain and two of the most demanding customers in AI. Google sells it through its own cloud, customer sites and now Oracle, so a single gigawatt deal no longer needs a Google Cloud contract [[S552]](../../sources/bibliography.md#s552)[[S90027]](../../sources/bibliography.md#s90027).
 
 > [!WARNING]
-> **🐻 Bear view (for Google).** Per chip, Ironwood has about a quarter of Rubin's dense FP8 and TPU 8i ~45% of its memory bandwidth [[S151]](../../sources/bibliography.md#s151)[[S15014]](../../sources/bibliography.md#s15014). The PyTorch path is months old, MLPerf results stopped after v5.0, and Broadcom's margin sits inside every chip. Selling TPUs to rivals such as Meta also arms Google's competitors in AI.
+> **🐻 Bear view (for Google).** Per chip, Ironwood has about a quarter of Rubin's dense FP8 and TPU 8i ~45% of its memory bandwidth (8i Max ~90% per press reports, 🟡) [[S151]](../../sources/bibliography.md#s151)[[S15014]](../../sources/bibliography.md#s15014)[[S91086]](../../sources/bibliography.md#s91086). The PyTorch path is months old, MLPerf results stopped after v5.0 until Ironwood's Training v6.1 entries [[S91068]](../../sources/bibliography.md#s91068), a reported shift of 2027 volume from Broadcom to MediaTek (🔴) shows the supply chain is still moving [[S91087]](../../sources/bibliography.md#s91087), and Broadcom's margin sits inside every chip. Selling TPUs to rivals such as Meta also arms Google's competitors in AI.
 
 ## 🎯 Corp Dev Lens
 
-1. **Merchant TPU economics.** If Google sells TPUs into customer sites [[S90027]](../../sources/bibliography.md#s90027), it becomes a merchant vendor with Broadcom and MediaTek as contract designers. How does that change the bargaining power of the design houses and of HBM and [CoWoS](../../glossary.md#cowos) suppliers?
+1. **Merchant TPU economics.** If Google sells TPUs into customer sites [[S90027]](../../sources/bibliography.md#s90027), it becomes a merchant vendor with Broadcom and MediaTek as contract designers, and Crux AI adds a debt-financed leasing channel [[S91090]](../../sources/bibliography.md#s91090). How does that change the bargaining power of the design houses and of HBM and [CoWoS](../../glossary.md#cowos) suppliers?
 2. **Price, not share.** The per-token saving is ~18% on one workload [[S625]](../../sources/bibliography.md#s625). How many points of NVIDIA price concession does a credible TPU quote earn a gigawatt-scale buyer, and who captures it?
 3. **The PyTorch bridge.** TorchTPU (with Meta) and vLLM's JAX backend are the on-ramps for outsiders [[S553]](../../sources/bibliography.md#s553)[[S581]](../../sources/bibliography.md#s581). Are portable-compiler and serving-runtime assets (open source or acquirable) the key enablers for any non-NVIDIA accelerator?
 4. **Inference-specific silicon.** TPU 8i's 384 MB SRAM and 288 GB HBM target KV-cache-heavy serving [[S15011]](../../sources/bibliography.md#s15011). Does the 8t/8i split validate a market for inference-only accelerators, and at what memory-to-compute ratio?
@@ -204,3 +207,11 @@ The market noticed. A November 2025 report that Meta was in talks to use TPUs cu
 - [**S90003**](../../sources/bibliography.md#s90003) eWeek, *Everything Nvidia Just Announced at GTC 2026: 7 Chips, 5 Racks, 1 Giant Bet on Agentic AI*, 2026-03-17. [Link](https://www.eweek.com/news/nvidia-gtc-2026-ai-inference-vera-rubin-neuron/)
 - [**S90025**](../../sources/bibliography.md#s90025) SiliconANGLE, *Google and Meta reportedly strike new multibillion-dollar AI chip deal*, 2026-02-26. [Link](https://siliconangle.com/2026/02/26/google-meta-reportedly-strike-new-multibillion-dollar-ai-chip-deal/)
 - [**S90027**](../../sources/bibliography.md#s90027) The Next Web, *Google is building a four-partner chip supply chain to challenge Nvidia in AI inference*, 2026. [Link](https://thenextweb.com/news/google-inference-chips-nvidia-challenge-supply-chain)
+- [**S91068**](../../sources/bibliography.md#s91068) MLCommons, *MLPerf Training v6.1 Results: Record Participation*, 2026-11-16. [Link](https://mlcommons.org/2026/11/mlperf-training-v6-1-results/)
+- [**S91085**](../../sources/bibliography.md#s91085) Google, *Introducing TPU 8tx and TPU 8i Max*, 2026-11-09. [Link](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/tpu-8i-max-and-8tx/)
+- [**S91086**](../../sources/bibliography.md#s91086) TrendForce, *Google Marks First 4-TPU Year with 8tx and 8i Max…*, 2026-11-10. [Link](https://www.trendforce.com/news/2026/11/10/news-google-marks-first-ever-4-tpu-year-with-8tx-and-8i-max-as-8i-max-doubles-hbm-bandwidth-to-tackle-memory-wall/)
+- [**S91087**](../../sources/bibliography.md#s91087) Investing.com (via Yahoo Finance), *Google reportedly cuts Broadcom-designed TPU plans, eyes more MediaTek chips*, 2026-11-20. [Link](https://finance.yahoo.com/technology/ai/articles/google-reportedly-cuts-broadcom-designed-165518878.html)
+- [**S91088**](../../sources/bibliography.md#s91088) StockAnalysis, *Broadcom falls 11% after an analyst says Google cut 2027 orders for its TPU 8i chips*, 2026-11-20. [Link](https://stockanalysis.com/news/broadcom-falls-google-tpu-cut-mediatek/)
+- [**S91089**](../../sources/bibliography.md#s91089) The Next Web, *Meta nears deals worth tens of billions to rent Google's AI chips*, 2026-12-02. [Link](https://thenextweb.com/news/meta-google-tpu-crux-ai-blackstone-lease-bloomberg)
+- [**S91090**](../../sources/bibliography.md#s91090) TipRanks, *Alphabet and Blackstone secure $22B for Crux AI Google TPU buildout*, 2026-12-02. [Link](https://www.tipranks.com/news/alphabet-googl-and-blackstone-bx-secure-22b-for-crux-ai-google-tpu-buildout)
+- [**S91096**](../../sources/bibliography.md#s91096) U.S. SEC (EDGAR), *Anthropic, PBC Form S-1/A (Amendment No. 3)*, 2026-11-17. [Link](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm)

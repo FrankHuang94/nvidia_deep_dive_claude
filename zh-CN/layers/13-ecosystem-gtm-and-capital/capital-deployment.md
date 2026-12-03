@@ -3,20 +3,20 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/13-ecosystem-gtm-and-capital/capital-deployment.md "English original")为准。
 
-<sub>第 13 层 · 生态、市场进入与资本 · 约 9 分钟阅读 · 最近核实：2026-11-05</sub>
+<sub>第 13 层 · 生态、市场进入与资本 · 约 9 分钟阅读 · 最近核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
 - **交易金额跃升五倍。** 2025 年之前英伟达所有已记录交易合计约 ~$10B。仅 2025 年一年就达到 ~$51B，以约 ~$20B 的 Groq 授权、对 Anthropic 最多 $10B、$6.3B 的 CoreWeave 兜底承诺和对英特尔（Intel）$5B 为首 [[S474]](../../../sources/bibliography.md#s474)[[S90075]](../../../sources/bibliography.md#s90075)[[S90067]](../../../sources/bibliography.md#s90067)[[S468]](../../../sources/bibliography.md#s468)。
-- **股权投资组合在 18 个月内增长 15×。** 私有公司股权从 $3.4B（2025 年 1 月）增至 $51.2B（2026 年 7 月）[[S13043]](../../../sources/bibliography.md#s13043)[[S90072]](../../../sources/bibliography.md#s90072)。加上上市公司股权，英伟达共持有 ~$99B [[S90073]](../../../sources/bibliography.md#s90073)。H1 FY2027 的股权购买额为 $42.4B，上年同期为 $1.2B [[S90072]](../../../sources/bibliography.md#s90072)。
+- **股权投资组合在 21 个月内增长约 19×。** 私有公司股权从 $3.4B（2025 年 1 月）增至 $51.2B（2026 年 7 月）和 ~$65.5B（2026 年 10 月）🟡 [[S13043]](../../../sources/bibliography.md#s13043)[[S90072]](../../../sources/bibliography.md#s90072)[[S91021]](../../../sources/bibliography.md#s91021)。加上上市公司股权，英伟达在 2026 年 7 月共持有 ~$99B [[S90073]](../../../sources/bibliography.md#s90073)。H1 FY2027 的股权购买额为 $42.4B，上年同期为 $1.2B [[S90072]](../../../sources/bibliography.md#s90072)，Q3 又投入约 $16B 🟡 [[S91021]](../../../sources/bibliography.md#s91021)。
 - **OpenAI 是最大的单笔押注。** 2025 年 9 月签署的最多 $100B 意向书，按每吉瓦部署量分期出资 [[S467]](../../../sources/bibliography.md#s467)，于 2026 年 2 月被搁置，改为约 ~$30B 的直接股权投资，且不设部署里程碑 🟡 [[S90015]](../../../sources/bibliography.md#s90015)[[S90016]](../../../sources/bibliography.md#s90016)[[S90017]](../../../sources/bibliography.md#s90017)。
 - **并购转向授权和收购式招聘（acquihire）。** Mellanox（$6.9B）造就了网络业务 [[S464]](../../../sources/bibliography.md#s464)。Enfabrica（>$900M）和 Groq（据报道 ~$20B）属于“团队加授权”交易，被投公司本身得以保留 🟡 [[S475]](../../../sources/bibliography.md#s475)[[S90018]](../../../sources/bibliography.md#s90018)[[S90019]](../../../sources/bibliography.md#s90019)。$40B 的 Arm 收购要约于 2022 年失败，导致 $1.36B 的费用 [[S465]](../../../sources/bibliography.md#s465)[[S466]](../../../sources/bibliography.md#s466)。
 - **[客户集中度](../../glossary.md#customer-concentration)很高。** 三家直接客户分别占 H1 FY2027 收入的 16%、15% 和 13%，其中一家占 Q2 FY2027 收入的 16% [[S90069]](../../../sources/bibliography.md#s90069)。
 - **看空情景：**英伟达为买方提供资金，买方再用这些资金购买其 GPU。H1 FY2027 $23.7B 的股权投资净收益计入了利润 [[S90072]](../../../sources/bibliography.md#s90072)，尚有 ~$25B 的后续股权投资承诺 [[S90069]](../../../sources/bibliography.md#s90069)，英伟达还在为客户组织 >$500B 的第三方融资 [[S12528]](../../../sources/bibliography.md#s12528)。
 
-![英伟达 2019–2026 年按年份划分的交易金额堆叠柱状图：2019 年以 Mellanox（$6.9B）为主，之后是小规模软件补强收购，2025 年约 $51B（Groq 授权约 $20B、Anthropic 最多 $10B、CoreWeave $6.3B 兜底承诺、英特尔 $5B、Synopsys $2B、xAI 最多 $2B、诺基亚 $1B），2026 年约 $51B（OpenAI 约 $30B、CoreWeave $2B）；2025 年之前的交易合计约 $10B。](../../../assets/charts/13-investment-dollars-by-year.svg)
+![2019–2026 年英伟达各年交易金额堆叠柱状图：2019 年以 Mellanox（$6.9B）为主，随后是小规模软件补强收购，2025 年约 $51B（Groq 授权约 $20B、Anthropic 最多 $10B、CoreWeave $6.3B 兜底承诺、英特尔 $5B、Synopsys $2B、xAI 最多 $2B、诺基亚 $1B），2026 年约 $52B（OpenAI 约 $30B、CoreWeave $2B）；2025 年之前的全部交易合计约 $10B。](../../../assets/charts/13-investment-dollars-by-year.svg)
 
-**[Q3 · 代际进步]** 图中 2026 年的柱子未包含 2026 年 3 月约 ~$6B 的供应链股权投资：对 Lumentum 和 Coherent 各 $2B [[S6511]](../../../sources/bibliography.md#s6511)[[S13529]](../../../sources/bibliography.md#s13529)，以及据报道对美满电子（Marvell）的 $2B [[S90037]](../../../sources/bibliography.md#s90037)。图中也未包含 xAI 2026 年 1 月的融资轮，其中英伟达的出资额未披露 [[S13039]](../../../sources/bibliography.md#s13039)。媒体统计显示英伟达 2026 年的投资已超过 $40B 🟡 [[S13528]](../../../sources/bibliography.md#s13528)。
+**[Q3 · 代际进步]** 图中 2026 年的柱子（约 $52B）已计入 2026 年 3 月约 ~$6B 的供应链股权投资：对 Lumentum 和 Coherent 各 $2B [[S6511]](../../../sources/bibliography.md#s6511)[[S13529]](../../../sources/bibliography.md#s13529)，以及据报道对美满电子（Marvell）的 $2B [[S90037]](../../../sources/bibliography.md#s90037)，另加约 $1B 的 Naver 股权（2026 年 11 月）[[S91022]](../../../sources/bibliography.md#s91022)。图中未包含 xAI 2026 年 1 月的融资轮，其中英伟达的出资额未披露 [[S13039]](../../../sources/bibliography.md#s13039)；也未包含据报道英伟达认购的约 $10B Anthropic N 类股，这笔资金可能是在履行 2025 年的承诺而非新增投资 🟡 [[S91024]](../../../sources/bibliography.md#s91024)。媒体统计显示英伟达 2026 年的投资已超过 $40B 🟡 [[S13528]](../../../sources/bibliography.md#s13528)。
 
 ## 资本循环的运作机制
 
@@ -24,7 +24,7 @@
 
 ```mermaid
 flowchart LR
-  FCF["英伟达自由现金流<br/>Q1 FY2027 为 $48.6B"] --> INV["股权投资、兜底承诺、授权"]
+  FCF["英伟达自由现金流<br/>Q3 FY2027 为 $43.8B"] --> INV["股权投资、兜底承诺、授权"]
   INV --> BUY["实验室、新兴云服务商、主权运营方<br/>募集更多股权与债务"]
   BUY --> ORD["GPU 与网络订单"]
   ORD --> REV["英伟达收入"]
@@ -37,14 +37,14 @@ flowchart LR
 > [!TIP]
 > **算例 —— OpenAI 股权换来了什么。** OpenAI 与英伟达的计划规模为 ≥10 GW [[S467]](../../../sources/bibliography.md#s467)。按每 100,000 颗 GB300 GPU 约 ~232 MW、英伟达价值量约 ~$5.7B 计算（估计，见[主权 AI](sovereign-ai.md)），10 GW 即 **~4.3M 颗 GPU，以及 ~$246B 的潜在英伟达收入**。约 ~$30B 的股权投资 [[S90015]](../../../sources/bibliography.md#s90015) 约占其中的 **~12%**，尚未计入股权本身的回报。OpenAI 还以一份股票认股权证为对价与 AMD 签订了 6 GW 协议 [[S13506]](../../../sources/bibliography.md#s13506)，因此这笔股权换来的是钱包份额，而非排他性。🔴 本资料库测算。
 
-![英伟达非流通（私有）股权证券柱状图：2025 年 1 月末 $3.4B，2026 年 1 月末 $22.3B，2026 年 4 月 $42.3B，2026 年 7 月 $51.2B，18 个月内增长约 15 倍。最后一根堆叠柱加上 $42.8B 的流通股权和 $5.0B 处于锁定期的上市公司股权，2026 年 7 月合计约 $99B。H1 FY2027 的股权购买额为 $42.4B，上年同期为 $1.2B；其余增量大多来自按市值计价收益。](../../../assets/charts/13-equity-holdings-growth.svg)
+![英伟达无公开市场（私募）股权证券柱状图：2025 年 1 月底 $3.4B，2026 年 1 月 $22.3B，2026 年 4 月 $42.3B，2026 年 7 月 $51.2B，2026 年 10 月 $65.5B，21 个月内增长约 19 倍。最后一根堆叠柱再加上 $42.8B 有公开市场的股权和 $5.0B 处于锁定期的公开股权，2026 年 7 月（最近一个有此拆分的季度）合计约 $99B。H1 FY2027 股权投资为 $42.4B，而上年同期为 $1.2B；其余增长大多来自按市值计价的收益。](../../../assets/charts/13-equity-holdings-growth.svg)
 
 ## 战略投资：投了谁，为什么投
 
 | 交易对手 | 日期 | 英伟达出资额 | 战略逻辑 | 状态 |
 |---|---|---|---|---|
 | OpenAI | 2025-09 意向书 → 2026-02 | 最多 $100B 意向书 → ~$30B 股权 [[S467]](../../../sources/bibliography.md#s467)[[S90015]](../../../sources/bibliography.md#s90015) | 最大的 GPU 买方；首个吉瓦基于 Vera Rubin | 意向书已被取代；据报道股权投资已敲定 🟡 [[S13526]](../../../sources/bibliography.md#s13526) |
-| Anthropic | 2025-11-18 | 最多 $10B [[S90075]](../../../sources/bibliography.md#s90075) | 争取一家重度使用 TPU 和 Trainium 的实验室；在英伟达平台上最多 1 GW | 已宣布 🟢 |
+| Anthropic | 2025-11-18；2026-11-18 | 最多 $10B [[S90075]](../../../sources/bibliography.md#s90075)；据报道按 IPO 价格认购约 $10B 无投票权 N 类股 🟡 [[S91024]](../../../sources/bibliography.md#s91024) | 争取一家重度使用 TPU 和 Trainium 的实验室；在英伟达平台上最多 1 GW | 已宣布 🟢；IPO 募资约 $81.3B [[S91023]](../../../sources/bibliography.md#s91023) |
 | xAI | 2025-10；2026-01 | 最多 $2B 🟡 [[S483]](../../../sources/bibliography.md#s483)；E 轮战略投资者 [[S13039]](../../../sources/bibliography.md#s13039) | Colossus 扩建 | 已完成；2026 年金额未披露 |
 | Mistral AI | 2024-06；2025-09 | 未披露 [[S481]](../../../sources/bibliography.md#s481) | 欧洲主权锚点；Mistral Compute | 已完成 |
 | CoreWeave | 2023 → 2026-01 | ~$2.35B 股权 + $6.3B 兜底承诺 [[S472]](../../../sources/bibliography.md#s472)[[S90067]](../../../sources/bibliography.md#s90067) | 新兴云服务商需求与优先配货 | 进行中 |
@@ -53,6 +53,7 @@ flowchart LR
 | Synopsys | 2025-12-01 | $2B，每股 $414.79 [[S471]](../../../sources/bibliography.md#s471) | GPU 加速的 EDA | 已完成 |
 | 美满电子 | 2026-03 | ~$2B 🟡 [[S90037]](../../../sources/bibliography.md#s90037) | NVLink Fusion 定制 XPU | 有报道 |
 | Lumentum、Coherent | 2026-03-02 | 各 $2B [[S6511]](../../../sources/bibliography.md#s6511) | 用于共封装光学的激光器与产能 | 已宣布 |
+| Naver | 2026-11-06 | 约 $1B，持股 4.13% [[S91022]](../../../sources/bibliography.md#s91022) | 与在韩国合资建设 AI 工厂挂钩 🟡 | 已完成 🟢 |
 
 > [!TIP]
 > **算例 —— 作为利润来源的英特尔股权。** 以每股 $23.28 投入 $5B，买入 **~215M 股英特尔股票** [[S468]](../../../sources/bibliography.md#s468)。上市公司股权每季度[按市值计价（mark-to-market）](../../glossary.md#mark-to-market)，因此股价波动会直接计入“其他收益”。在 Q1 FY2027，英伟达 $58.3B 的净利润中包含约 ~$15.9B 的其他收益，主要来自英特尔等股权的未实现收益 [[S403]](../../../sources/bibliography.md#s403)：**约 ~27% 的净利润**来自投资组合，而非芯片销售。
@@ -86,9 +87,9 @@ timeline
 > [!TIP]
 > **算例 —— Groq vs Mellanox vs Arm。** Groq 最近一轮融资估值约 ~$6.9B（2025 年 9 月）。据报道，英伟达为一份非独占授权加上创始团队支付了 ~$20B [[S90019]](../../../sources/bibliography.md#s90019)：**约为最近一次私募估值的 ~2.9×**，且并未拥有该公司。Mellanox 花费 $6.9B [[S464]](../../../sources/bibliography.md#s464)，由其孕育的网络业务在 FY2026 收入超过 $31B [[S5514]](../../../sources/bibliography.md#s5514)：**一年收入约为收购价的 ~4.5×**。而 $40B 的 Arm 交易只换来了 $1.36B 的减记 [[S466]](../../../sources/bibliography.md#s466)。监管机构决定了英伟达采用何种交易结构。
 
-![2000 年至 2026 年英伟达 81 笔收购、收购式招聘授权交易和战略投资的时间散点图，按各交易所强化的技术栈层级排布。早期交易是 GPU 和移动芯片的补强收购；Mellanox（$6.9B，2019 年）构建了网络层；2023 年以来 65 笔交易中有 50 笔为股权投资，以 OpenAI、Anthropic、英特尔和 CoreWeave 为首，外加约 $20B 的 Groq 授权。](../../../assets/charts/13-deals-timeline-by-layer.svg)
+![时间线散点图：2000 至 2026 年英伟达的 83 笔收购、收购式招聘加授权交易以及战略投资，按各自强化的技术栈层级排列。早期交易是 GPU 和移动芯片领域的补强型收购；Mellanox（$6.9B，2019）构建了网络层；自 2023 年以来，67 笔交易中有 52 笔为股权投资，以 OpenAI、Anthropic、英特尔和 CoreWeave 为首，外加 ~$20B 的 Groq 授权交易。](../../../assets/charts/13-deals-timeline-by-layer.svg)
 
-![英伟达 81 笔交易按层级划分的横向堆叠柱状图：第 13 层（实验室与生态）24 笔，几乎全部为股权投资；第 12 层（编排与云）18 笔，混合了 Run:ai 等补强收购与新兴云服务商股权；第 11 层（推理软件）11 笔，大多为收购；芯片、CPU 和网络层交易数量少但金额大（Mellanox、Arm、英特尔）。](../../../assets/charts/13-deals-count-by-layer.svg)
+![英伟达 83 笔交易按层级划分的横向堆叠柱状图：第 13 层（实验室与生态）25 笔，几乎全部为股权投资；第 12 层（编排与云）18 笔，混合了 Run:ai 等补强收购与新兴云服务商股权；第 11 层（推理软件）11 笔，大多为收购；芯片、CPU 和网络层交易数量少但金额大（Mellanox、Arm、英特尔）。](../../../assets/charts/13-deals-count-by-layer.svg)
 
 ## 客户集中度
 
@@ -100,14 +101,14 @@ timeline
 > **算例 —— 以美元衡量集中度。** 在 Q2 FY2027，一家直接客户占 $96.2B 收入的 16% [[S90069]](../../../sources/bibliography.md#s90069)[[S405]](../../../sources/bibliography.md#s405)，即**单季度约 ~$15.4B**。在 H1 FY2027，三家直接客户的占比分别为 16%、15% 和 13%，合计占 $177.8B 的 **44%** [[S90069]](../../../sources/bibliography.md#s90069)[[S403]](../../../sources/bibliography.md#s403)[[S405]](../../../sources/bibliography.md#s405)，即约 **~$78B** 流经三家组装商。如果其背后某家[超大规模云厂商](../../glossary.md#hyperscaler)将五分之一的加速器预算转向自研芯片，英伟达在一个季度内就会感受到影响。
 
 > [!NOTE]
-> **🐂 看多观点：**约 ~$30B 的 OpenAI 股权投资还不到一个季度的自由现金流（Q1 FY2027 为 $48.6B）[[S403]](../../../sources/bibliography.md#s403)。股权投资换来了信息和设计导入，并已产生大额收益，而客户购买 GPU 仍要支付现金。
+> **🐂 看多观点：**约 ~$30B 的 OpenAI 股权投资还不到一个季度的自由现金流（Q1 FY2027 为 $48.6B，Q3 为 $43.8B）[[S403]](../../../sources/bibliography.md#s403)[[S91027]](../../../sources/bibliography.md#s91027)。股权投资换来了信息和设计导入，并已产生大额收益，而客户购买 GPU 仍要支付现金。
 
 > [!WARNING]
 > **🐻 看空观点：**供应商融资会同时虚增需求和利润。股权投资收益（H1 FY2027 为 $23.7B）[[S90072]](../../../sources/bibliography.md#s90072)、兜底承诺以及 >$500B 的有组织第三方融资 [[S12528]](../../../sources/bibliography.md#s12528)，把英伟达的业绩与客户的融资能力捆绑在一起。批评者将其与 2001 年之前电信设备商的供应商融资相提并论 [[S90074]](../../../sources/bibliography.md#s90074)。
 
 ## 🎯 企业发展视角
 
-1. **资本如今是一种竞争武器。** 英伟达约 ~$56.6B 的现金和债务证券 [[S13500]](../../../sources/bibliography.md#s13500)，加上 ~$99B 的股权持仓 [[S90073]](../../../sources/bibliography.md#s90073)，令同业相形见绌（见[价值链与企业发展视角](value-chain-and-corp-dev.md)）。认股权证、与收入挂钩的信用额度或与基础设施基金联合投资等交易结构，哪些能让资产负债表较小的公司参与竞争？
+1. **资本如今是一种竞争武器。** 英伟达约 ~$56.6B 的现金和债务证券 [[S13500]](../../../sources/bibliography.md#s13500)，加上 ~$99B 的股权持仓（2026 年 7 月）[[S90073]](../../../sources/bibliography.md#s90073)，令同业相形见绌（见[价值链与企业发展视角](value-chain-and-corp-dev.md)）。认股权证、与收入挂钩的信用额度或与基础设施基金联合投资等交易结构，哪些能让资产负债表较小的公司参与竞争？
 2. **“授权加团队”是新的并购模板。** Enfabrica 和 Groq 表明，无需收购公司即可绕开监管 [[S90018]](../../../sources/bibliography.md#s90018)。哪些私有推理和互连团队同样适用这种结构？
 3. **对供应商的股权投资可以锁定产能。** 对光器件厂商的股权投资附带了采购承诺和产能权利 [[S6511]](../../../sources/bibliography.md#s6511)。在挑战者供应链的哪些环节（激光器、[HBM](../../glossary.md#hbm)、[CoWoS](../../glossary.md#cowos)、电力），类似的股权投资能够锁定稀缺产能？
 4. **集中度是双向的。** 三家直接客户占 H1 FY2027 收入的 44% [[S90069]](../../../sources/bibliography.md#s90069)。其背后的间接客户中，哪些对第二供应商最为开放？
@@ -157,3 +158,8 @@ timeline
 - [**S90073**](../../../sources/bibliography.md#s90073) FourWeekMBA, *NVIDIA's $99 billion investment portfolio and the circular financing loop at the center of AI*, 2026-08. [Link](https://fourweekmba.com/ai-nvidia-99-billion-investment-portfolio-circular-financing-ai/)
 - [**S90074**](../../../sources/bibliography.md#s90074) Kavout, *Nvidia's AI dominance meets circular financing: a systemic risk underpriced?*, 2026. [Link](https://www.kavout.com/market-lens/nvidia-s-ai-dominance-meets-circular-financing-a-systemic-risk-underpriced)
 - [**S90075**](../../../sources/bibliography.md#s90075) Windows Central, *NVIDIA joins Microsoft's push on Claude — piling billions into Anthropic's future*, 2025-11-18. [Link](https://www.windowscentral.com/microsoft/nvidia-joins-microsofts-push-on-claude-piling-billions-into-anthropics-future)
+- [**S91021**](../../../sources/bibliography.md#s91021) TechCrunch, *Nvidia's startup stakes ballooned to $65B but Huang's exit puts future deals in doubt*, 2026-11-17. [Link](https://techcrunch.com/2026/11/17/nvidias-startup-stakes-ballooned-to-65b-but-huangs-exit-puts-future-deals-in-doubt/)
+- [**S91022**](../../../sources/bibliography.md#s91022) Korea JoongAng Daily, *Nvidia completes $1 billion investment for 4.13% stake in Naver*, 2026-11-06. [Link](https://www.koreajoongangdaily.com/business/nvidia-finalizes-payment-of-1-billion-acquires-over-4-stake-in-naver/12960143)
+- [**S91023**](../../../sources/bibliography.md#s91023) CNBC, *Anthropic IPO raises over $81 billion in largest offering on record*, 2026-11-18. [Link](https://www.cnbc.com/2026/11/18/anthropic-ipo-ai-offering-price.html)
+- [**S91024**](../../../sources/bibliography.md#s91024) Futurum Group, *Anthropic IPO makes its biggest suppliers shareholders*, 2026-11-19. [Link](https://futurumgroup.com/insights/anthropic-ipo-makes-its-biggest-suppliers-shareholders/)
+- [**S91027**](../../../sources/bibliography.md#s91027) MarketScreener (copy of NVIDIA CFO commentary) (Colette Kress), *NVIDIA: Third Quarter 2027 CFO Commentary*, 2026-11-17. [Link](https://www.marketscreener.com/news/nvidia-third-quarter-2027-cfo-commentary-ce785edcdc81f420)

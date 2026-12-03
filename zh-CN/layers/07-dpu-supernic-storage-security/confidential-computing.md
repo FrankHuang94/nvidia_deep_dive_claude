@@ -2,7 +2,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/07-dpu-supernic-storage-security/confidential-computing.md "English original")为准。
 
-<sub>第 07 层 · DPU、SuperNIC、存储与安全 · 阅读约 8 分钟 · 最后核实：2026-11-05</sub>
+<sub>第 07 层 · DPU、SuperNIC、存储与安全 · 阅读约 8 分钟 · 最后核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
@@ -73,13 +73,13 @@ sequenceDiagram
 | 纵向扩展链路加密 | 🟩 在线 NVLink 保护，Rubin 上达到机架级 [[S7012]](../../../sources/bibliography.md#s7012)[[S301]](../../../sources/bibliography.md#s301) | 🟥 未发现 Infinity Fabric 或 UALink 的相关方案 🔴 | 不适用 | 不适用 |
 
 > [!TIP]
-> **算例 —— 为什么 NVLink 加密才是真正的突破口。**[FP8](../../glossary.md#fp8) 格式的 Llama 3.1 405B 仅权重就需要约 405 GB [[S32008]](../../../sources/bibliography.md#s32008)：至少需要 **6 颗 H100**（每颗 80 GB）或 **2 颗 Rubin GPU**（每颗 288 GB）[[S100]](../../../sources/bibliography.md#s100)，这还未计入任何 [KV 缓存](../../glossary.md#kv-cache)；一个万亿参数的 FP8 模型至少需要 **4 颗 Rubin GPU**。前沿规模的机密推理必然是多 GPU 的，而这些 GPU 之间通过 NVLink 通信，英伟达从 Blackwell 起对其进行在线保护 [[S7012]](../../../sources/bibliography.md#s7012)。**结论：**让前沿模型的机密推理服务变得可行的，是受保护的[纵向扩展（scale-up）](../../glossary.md#scale-up)链路，而非单 GPU TEE，且目前尚无竞争对手公开达到同等水平（🔴 本资料库截至 2026-11-05 的判断）。
+> **算例 —— 为什么 NVLink 加密才是真正的突破口。**[FP8](../../glossary.md#fp8) 格式的 Llama 3.1 405B 仅权重就需要约 405 GB [[S32008]](../../../sources/bibliography.md#s32008)：至少需要 **6 颗 H100**（每颗 80 GB）或 **2 颗 Rubin GPU**（每颗 288 GB）[[S100]](../../../sources/bibliography.md#s100)，这还未计入任何 [KV 缓存](../../glossary.md#kv-cache)；一个万亿参数的 FP8 模型至少需要 **4 颗 Rubin GPU**。前沿规模的机密推理必然是多 GPU 的，而这些 GPU 之间通过 NVLink 通信，英伟达从 Blackwell 起对其进行在线保护 [[S7012]](../../../sources/bibliography.md#s7012)。**结论：**让前沿模型的机密推理服务变得可行的，是受保护的[纵向扩展（scale-up）](../../glossary.md#scale-up)链路，而非单 GPU TEE，且目前尚无竞争对手公开达到同等水平（🔴 本资料库截至 2026-12-03 的判断；此处引用的 TPU 8tx 资料并未说明其芯片间链路是否加密 [[S91085]](../../../sources/bibliography.md#s91085)）。
 
 > [!NOTE]
 > **🐂 看多观点。**英伟达拥有唯一已出货、且具备受保护纵向扩展链路的 GPU TEE [[S7012]](../../../sources/bibliography.md#s7012)；要求远程证明的主权客户和受监管客户最终会选择英伟达机架，而且该功能对大模型的成本很低 [[S7011]](../../../sources/bibliography.md#s7011)。
 
 > [!WARNING]
-> **🐻 看空观点。**客户最看重的信任锚是 CPU TEE 和远程证明服务，而它们由英特尔、AMD 或云厂商掌控。随着 TDISP 设备信任机制落地 EPYC 和 Xeon 平台 [[S7014]](../../../sources/bibliography.md#s7014)[[S7015]](../../../sources/bibliography.md#s7015)，加速器厂商可以直接接入标准的机密虚拟机，英伟达的领先优势将缩小为单纯的工程先发优势。
+> **🐻 看空观点。**客户最看重的信任锚是 CPU TEE 和远程证明服务，而它们由英特尔、AMD 或云厂商掌控。随着 TDISP 设备信任机制落地 EPYC 和 Xeon 平台 [[S7014]](../../../sources/bibliography.md#s7014)[[S7015]](../../../sources/bibliography.md#s7015)，加速器厂商可以直接接入标准的机密虚拟机，英伟达的领先优势将缩小为单纯的工程先发优势。谷歌的 TPU 8tx（2026-11-09）已在 TPU 8t 芯片上提供机密计算，并以 AMD EPYC 作为主机 [[S91085]](../../../sources/bibliography.md#s91085)。
 
 ## 🎯 企业发展视角
 
@@ -106,3 +106,4 @@ sequenceDiagram
 - [**S31002**](../../../sources/bibliography.md#s31002) Meta (GitHub meta-llama/llama-models), *Llama 3.1 model card (MODEL_CARD.md)*, 2024-07-23. [Link](https://github.com/meta-llama/llama-models/blob/main/models/llama3_1/MODEL_CARD.md)
 - [**S32008**](../../../sources/bibliography.md#s32008) Meta via Hugging Face, *Llama 3.1 405B configuration (config.json)*, 2024-07-23. [Link](https://huggingface.co/meta-llama/Llama-3.1-405B/blob/main/config.json)
 - [**S90030**](../../../sources/bibliography.md#s90030) Morningstar, *Qualcomm: Humain deal provides some AI upside*, 2025-10. [Link](https://www.morningstar.com/stocks/qualcomm-humain-deal-provides-some-ai-upside)
+- [**S91085**](../../../sources/bibliography.md#s91085) Google, *Introducing TPU 8tx and TPU 8i Max*, 2026-11-09. [Link](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/tpu-8i-max-and-8tx/)

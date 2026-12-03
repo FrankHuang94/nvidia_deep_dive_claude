@@ -1,13 +1,13 @@
 # Scale-up (NVLink, NVSwitch): Roadmap
 
-<sub>Layer 05 · Scale-up (NVLink, NVSwitch) · ~10 min read · Last verified: 2026-11-05</sub>
+<sub>Layer 05 · Scale-up (NVLink, NVSwitch) · ~10 min read · Last verified: 2026-12-03</sub>
 
 ## ⚡ The Executive Take
 
 - **Now:** [NVLink](../../glossary.md#nvlink) 6 has shipped in Vera Rubin [NVL72](../../glossary.md#nvl72) since August 2026: 72 GPUs, 36 switch chips and 3.0 TB/s per GPU, after a quiet cut from the 3.6 TB/s launch figure 🟢 [[S500]](../../sources/bibliography.md#s500)[[S332]](../../sources/bibliography.md#s332)[[S200]](../../sources/bibliography.md#s200)[[S201]](../../sources/bibliography.md#s201).
-- **2027:** Rubin Ultra moves to NVLink 7 and the 144-GPU Kyber rack, reported at ~3.6 TB/s per GPU. SemiAnalysis reports a slip of more than 12 months to 2028, which NVIDIA denies 🟡 [[S108]](../../sources/bibliography.md#s108)[[S210]](../../sources/bibliography.md#s210)[[S507]](../../sources/bibliography.md#s507)[[S508]](../../sources/bibliography.md#s508).
+- **2027:** Rubin Ultra moves to NVLink 7 and the 144-GPU Kyber rack, reported at ~3.6 TB/s per GPU. SemiAnalysis reports a slip of more than 12 months to 2028, which NVIDIA denies 🟡 [[S108]](../../sources/bibliography.md#s108)[[S210]](../../sources/bibliography.md#s210)[[S507]](../../sources/bibliography.md#s507)[[S508]](../../sources/bibliography.md#s508); the Q3 FY2027 call restated Vera Rubin Ultra for 2027 and Feynman for 2028 [[S91004]](../../sources/bibliography.md#s91004). The "Kyber Galaxy" rack shown at GTC DC is a smaller Vera Rubin NVL72-class design for orbital data centers (launches planned from 2027 🔴), not the 144-GPU Kyber [[S91017]](../../sources/bibliography.md#s91017)[[S91018]](../../sources/bibliography.md#s91018).
 - **2028:** Feynman's Kyber NVL1152 joins eight racks into one NVLink domain using copper plus [co-packaged optics](../../glossary.md#co-packaged-optics); no bandwidth is published 🟡 [[S108]](../../sources/bibliography.md#s108)[[S109]](../../sources/bibliography.md#s109).
-- **Open standards:** [UALink](../../glossary.md#ualink) 2.0 was ratified on 2026-04-07. Silicon is reaching labs in H2 2026 and products follow in 2027 🟡 [[S574]](../../sources/bibliography.md#s574)[[S90051]](../../sources/bibliography.md#s90051). [ESUN](../../glossary.md#esun) 1.0 (March 2026) and UE 1.1 (October 2026) put Ethernet on a [scale-up](../../glossary.md#scale-up) track 🟢 [[S576]](../../sources/bibliography.md#s576)[[S575]](../../sources/bibliography.md#s575).
+- **Open standards:** [UALink](../../glossary.md#ualink) 2.0 was ratified on 2026-04-07. Silicon is reaching labs in H2 2026 and products follow in 2027 🟡 [[S574]](../../sources/bibliography.md#s574)[[S90051]](../../sources/bibliography.md#s90051), but Marvell now says dedicated UALink switches have no market and is moving customers to UALink-over-Ethernet 🟡 [[S91074]](../../sources/bibliography.md#s91074). [ESUN](../../glossary.md#esun) 1.0 (March 2026) and UE 1.1 (October 2026) put Ethernet on a [scale-up](../../glossary.md#scale-up) track 🟢 [[S576]](../../sources/bibliography.md#s576)[[S575]](../../sources/bibliography.md#s575).
 - **Rivals' calendars:** AMD plans Helios (2026), Helios 500 (2027) and Helios 600 (2028) 🟢 [[S538]](../../sources/bibliography.md#s538). Google's TPU 8t brings 9,600-chip pods in late 2026 🟢 [[S238]](../../sources/bibliography.md#s238). Huawei's Atlas 960 targets 15,488 NPUs in Q4 2027 🟡 [[S249]](../../sources/bibliography.md#s249). Qualcomm's AI300 (2028) adopts UALink and ESUN 🟢 [[S90060]](../../sources/bibliography.md#s90060).
 - **[Q7 · Roadmap & what changes the picture]** Watch UALink silicon timing, co-packaged optics inside the rack and Kyber's date (last section).
 
@@ -27,7 +27,7 @@ gantt
     NVLink 7 · Kyber NVL144 plan 🟢       :2027-07, 2027-12
     Kyber NVL144 if slip holds 🟡         :2028-07, 2028-12
     Feynman NVL1152 copper and CPO 🟡     :2028-01, 2028-12
-    Trainium4 on NVLink Fusion 🟡         :2027-01, 2027-12
+    Trainium4 on NVLink Fusion 🟡         :2027-07, 2027-12
     section Open standards
     UALink 1.0 spec 🟢                    :milestone, 2025-04, 0d
     ESUN 1.0 spec 🟢                      :milestone, 2026-03, 0d
@@ -53,7 +53,7 @@ gantt
     Dragonfly AI300 UALink and ESUN 🟢    :2028-01, 2028-12
 ```
 
-<sub>Bars are availability windows; milestones are spec releases. The Kyber slip bar shows the SemiAnalysis-reported window against NVIDIA's official H2 2027. Trainium4 and UALink product windows are analyst or trade-press estimates. Sources per row are in the table below; bars not in it: MI355X 8-GPU mesh [[S229]](../../sources/bibliography.md#s229), Ironwood 9,216-chip pods [[S151]](../../sources/bibliography.md#s151), CloudMatrix 384 [[S248]](../../sources/bibliography.md#s248)[[S340]](../../sources/bibliography.md#s340).</sub>
+<sub>Bars are availability windows; milestones are spec releases. The Kyber slip bar shows the SemiAnalysis-reported window against NVIDIA's official H2 2027. UALink product windows are analyst or trade-press estimates; Trainium4's H2 2027 is AWS's target [[S91077]](../../sources/bibliography.md#s91077). Sources per row are in the table below; bars not in it: MI355X 8-GPU mesh [[S229]](../../sources/bibliography.md#s229), Ironwood 9,216-chip pods [[S151]](../../sources/bibliography.md#s151), CloudMatrix 384 [[S248]](../../sources/bibliography.md#s248)[[S340]](../../sources/bibliography.md#s340).</sub>
 
 | Item | Window | Status | Confidence | Source |
 |---|---|---|---|---|
@@ -63,7 +63,7 @@ gantt
 | Kyber NVL144 reported slip | 2028-Q3/Q4 | delayed (reported) | 🟡 | [[S507]](../../sources/bibliography.md#s507)[[S508]](../../sources/bibliography.md#s508)[[S309]](../../sources/bibliography.md#s309) |
 | Feynman-era NVLink, NVL1152 (copper + CPO) | 2028 | roadmap | 🟡 | [[S109]](../../sources/bibliography.md#s109)[[S108]](../../sources/bibliography.md#s108) |
 | NVLink Fusion; Intel x86 on NVLink | 2025 →; undated | shipping / announced | 🟢 | [[S131]](../../sources/bibliography.md#s131)[[S517]](../../sources/bibliography.md#s517)[[S130]](../../sources/bibliography.md#s130) |
-| Trainium4 on NVLink Fusion | 2027 (est.) | roadmap | 🟡 | [[S518]](../../sources/bibliography.md#s518)[[S519]](../../sources/bibliography.md#s519)[[S156]](../../sources/bibliography.md#s156) |
+| Trainium4 on NVLink Fusion | H2 2027 (AWS target) | roadmap | 🟢 date / 🟡 Fusion | [[S518]](../../sources/bibliography.md#s518)[[S519]](../../sources/bibliography.md#s519)[[S156]](../../sources/bibliography.md#s156)[[S91077]](../../sources/bibliography.md#s91077) |
 | UALink 1.0 / 2.0 specs | 2025-04 / 2026-04 | published | 🟢 | [[S573]](../../sources/bibliography.md#s573)[[S574]](../../sources/bibliography.md#s574) |
 | ESUN 1.0; Ultra Ethernet 1.1 scale-up | 2026-03; 2026-10 | published | 🟢 | [[S576]](../../sources/bibliography.md#s576)[[S575]](../../sources/bibliography.md#s575) |
 | Broadcom Tomahawk Ultra | 2025-Q3 → | shipping | 🟡 | [[S572]](../../sources/bibliography.md#s572) |
@@ -88,7 +88,7 @@ NVLink 5, NVLink 6, UALink 1.0/2.0 and Tomahawk 6 all use 200G-class lanes [[S20
 
 **[Q7 · Roadmap & what changes the picture]**
 
-- **UALink silicon on time.** If Upscale AI's switch ships in Q4 2026 and UALink products land in 2027, custom accelerators get a merchant alternative to [NVLink Fusion](../../glossary.md#nvlink-fusion) 🟡 [[S5506]](../../sources/bibliography.md#s5506)[[S90051]](../../sources/bibliography.md#s90051). A slip into 2028 would leave UALink-over-Ethernet (Helios-style) as the only open path [[S5523]](../../sources/bibliography.md#s5523).
+- **UALink silicon on time.** If Upscale AI's switch ships in Q4 2026 and UALink products land in 2027, custom accelerators get a merchant alternative to [NVLink Fusion](../../glossary.md#nvlink-fusion) 🟡 [[S5506]](../../sources/bibliography.md#s5506)[[S90051]](../../sources/bibliography.md#s90051). A slip into 2028 would leave UALink-over-Ethernet (Helios-style) as the only open path [[S5523]](../../sources/bibliography.md#s5523); Marvell already steers its UALink customers there 🟡 [[S91074]](../../sources/bibliography.md#s91074).
 - **Co-packaged optics inside the rack.** Feynman's optical NVLink is the first NVIDIA step past one rack [[S108]](../../sources/bibliography.md#s108). Optical I/O start-ups (Ayar Labs, Lightmatter) and Broadcom's CPO switches give rivals the same tools [[S5511]](../../sources/bibliography.md#s5511)[[S2510]](../../sources/bibliography.md#s2510)[[S571]](../../sources/bibliography.md#s571).
 - **Kyber timing.** If the 2028 slip is real, NVIDIA's domain stays at 72 GPUs through 2027 while AWS ships 144 and Google 9,600 🟡 [[S507]](../../sources/bibliography.md#s507)[[S508]](../../sources/bibliography.md#s508)[[S242]](../../sources/bibliography.md#s242)[[S238]](../../sources/bibliography.md#s238).
 - **Spec revisions.** Rubin's bandwidth cut (3.6 → 3.0 TB/s) shows launch numbers can move. Treat 2027–28 bandwidth figures as targets 🔴 [[S201]](../../sources/bibliography.md#s201)[[S202]](../../sources/bibliography.md#s202).
@@ -172,3 +172,8 @@ NVLink 5, NVLink 6, UALink 1.0/2.0 and Tomahawk 6 all use 200G-class lanes [[S20
 - [**S90048**](../../sources/bibliography.md#s90048) Converge Digest, *NVIDIA debuts Spectrum-X and Quantum-X Photonics switches*, 2025-03-18. [Link](https://convergedigest.com/nvidia-debuts-spectrum-x-and-quantum-x-photonics-switches/)
 - [**S90051**](../../sources/bibliography.md#s90051) SDxCentral, *UALink Consortium takes another swing at Nvidia's NVLink supremacy with specification 2.0*, 2026-04. [Link](https://www.sdxcentral.com/news/ualink-consortium-takes-another-swing-at-nvidias-nvlink-supremacy-with-specification-20/)
 - [**S90060**](../../sources/bibliography.md#s90060) Qualcomm, *Qualcomm Dragonfly AI300 (product page)*, 2026-06. [Link](https://www.qualcomm.com/data-center/products/qualcomm-dragonfly-ai300)
+- [**S91004**](../../sources/bibliography.md#s91004) Yahoo Finance, *NVIDIA (NVDA) Q3 2027 Earnings Call Transcript*, 2026-11-18. [Link](https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-q3-2027-earnings-152811353.html)
+- [**S91017**](../../sources/bibliography.md#s91017) NVIDIA Blog, *NVIDIA's Ian Buck: America's AI Factories Are Being Built at Home and Headed to Orbit*, 2026-12-01. [Link](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/)
+- [**S91018**](../../sources/bibliography.md#s91018) Yahoo Finance, *Nvidia debuts space-based AI server for orbital data centers designed with SpaceX*, 2026-12-01. [Link](https://finance.yahoo.com/technology/article/nvidia-debuts-space-based-ai-server-for-orbital-data-centers-at-gtc-dc-event-100000888.html)
+- [**S91074**](../../sources/bibliography.md#s91074) 24/7 Wall St., *Astera Labs Stock Sinks After Marvell's CEO Says There's "No Longer a Market" for UALink Switches*, 2026-12-01. [Link](https://247wallst.com/investing/2026/12/02/astera-labs-stock-sinks-after-marvells-ceo-says-theres-no-longer-a-market-for-ualink-switches/)
+- [**S91077**](../../sources/bibliography.md#s91077) Amazon, *AWS Trainium3SR AI inference chip (re:Invent 2026 explainer)*, 2026-12-01. [Link](https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip)

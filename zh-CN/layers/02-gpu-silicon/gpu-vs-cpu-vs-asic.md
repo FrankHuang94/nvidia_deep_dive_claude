@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/02-gpu-silicon/gpu-vs-cpu-vs-asic.md "English original")为准。
 
-<sub>第 02 层 · GPU 芯片 · 为什么并行矩阵运算偏爱 GPU，以及 ASIC 舍弃了什么 · 约 7 分钟阅读 · 最后核实：2026-11-05</sub>
+<sub>第 02 层 · GPU 芯片 · 为什么并行矩阵运算偏爱 GPU，以及 ASIC 舍弃了什么 · 约 7 分钟阅读 · 最后核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
@@ -12,7 +12,7 @@
 - **CPU 把芯片面积花在让单个线程跑得快上；[GPU](../../glossary.md#gpu) 把它花在数千个线程上；[ASIC](../../glossary.md#asic) 则把它花在一种运算上。** 谷歌（Google）Ironwood 的矩阵单元是一个 256×256 的单一阵列，每个时钟周期完成 65,536 次乘累加 [[S2016]](../../../sources/bibliography.md#s2016)[[S2017]](../../../sources/bibliography.md#s2017)。
 - **取舍在于以灵活性换效率。** 大型[脉动阵列](../../glossary.md#systolic-array)遇到不规整的矩阵形状就会闲置 [[S2017]](../../../sources/bibliography.md#s2017)；GPU 保留了调度器、缓存和 [CUDA 核心](../../glossary.md#cuda-core)，这些虽然占用面积，却能在第一天就运行任何新模型。
 - **ASIC 的差距更多在成本而非物理：** Ironwood 单芯片提供 4.6 [PFLOPS](../../glossary.md#flops) [FP8](../../glossary.md#fp8) 算力 [[S151]](../../../sources/bibliography.md#s151)，而 Rubin 单封装为 17.5 [[S33005]](../../../sources/bibliography.md#s33005)；但[超大规模云厂商](../../glossary.md#hyperscaler)采购 ASIC 无需支付英伟达（NVIDIA）约 80% 的芯片毛利（估计）[[S35020]](../../../sources/bibliography.md#s35020)。
-- **英伟达也为自己的押注做了对冲：** 据报道，它于 2025 年 12 月以约 $20B 授权引入 Groq 基于 SRAM 的 [LPU](../../glossary.md#lpu) 🟡 [[S90018]](../../../sources/bibliography.md#s90018)[[S90019]](../../../sources/bibliography.md#s90019)，并将其与 Vera Rubin 搭配出货，专门用于[解码（decode）](../../glossary.md#decode) [[S114]](../../../sources/bibliography.md#s114)。
+- **英伟达也为自己的押注做了对冲：** 据报道，它于 2025 年 12 月以约 $20B 授权引入 Groq 基于 SRAM 的 [LPU](../../glossary.md#lpu) 🟡 [[S90018]](../../../sources/bibliography.md#s90018)[[S90019]](../../../sources/bibliography.md#s90019)，并将其与 Vera Rubin 搭配出货，专门用于[解码（decode）](../../glossary.md#decode) [[S114]](../../../sources/bibliography.md#s114)；在 GTC DC（2026 年 12 月）上，它又宣布与 Cerebras 合作开展解耦推理 [[S91017]](../../../sources/bibliography.md#s91017)[[S91019]](../../../sources/bibliography.md#s91019)，AWS 也已将基于 SRAM 的 Trainium3SR 解码芯片与 Trainium3 搭配使用 [[S91077]](../../../sources/bibliography.md#s91077)。
 
 ![对数坐标水平条形图：每时钟周期的 16 位矩阵峰值 FLOPs。不带 AMX 的单个 CPU 核心为 64，带 AMX 为 1,024；英伟达 V100 单个 SM 为 1,024，A100 单个 SM 为 2,048，H100 单个 SM 为 4,096；谷歌 TPU v4 的 128x128 脉动阵列为 32,768，Ironwood 的 256x256 阵列为 131,072。整颗芯片层面：带 AMX 的 128 核 Xeon 约 131,072，TPU v4 芯片为 262,144，H100 为 540,672，约为 Xeon 的 4 倍。GPU 靠复制大量中等规模的矩阵引擎取胜，ASIC 则靠构建少数超大引擎取胜。](../../../assets/charts/02-flops-per-clock-cpu-gpu-asic.svg)
 
@@ -58,7 +58,7 @@ GPU 的 SM 带有 ASIC 可以省去的硬件：调度数十个 warp 以掩盖内
 | 内存带宽 | 🟥 <1 TB/s [[S179]](../../../sources/bibliography.md#s179) | 参照基准：19.2 TB/s HBM4 [[S33007]](../../../sources/bibliography.md#s33007) | 🟨 Ironwood 7.4 TB/s [[S151]](../../../sources/bibliography.md#s151) | 🟩 SRAM 约 150 TB/s，但容量仅约 0.5 GB [[S114]](../../../sources/bibliography.md#s114) |
 | 可运行任何新模型 | 🟩 | 参照基准 | 🟥 依赖编译器 | 🟥 模型须分布在多颗芯片的 SRAM 中才能放下 |
 | 规模化后的每 token 成本 | 🟥 | 参照基准（需支付英伟达毛利） | 🟩 拥有者无需支付商用芯片毛利 | 🟦 延迟低，但所需芯片数量多 |
-| 任何人都能买到 | 🟩 | 🟩 | 🟥 多为自用或仅通过云提供 | 🟨 |
+| 任何人都能买到 | 🟩 | 🟩 | 🟥 多为自用或仅通过云提供；亚马逊计划自 2027 年底起在 AWS 之外销售 Trainium [[S91082]](../../../sources/bibliography.md#s91082) | 🟨 |
 
 ```mermaid
 quadrantChart
@@ -117,3 +117,7 @@ quadrantChart
 - [**S35020**](../../../sources/bibliography.md#s35020) Epoch AI, *NVIDIA's B200 costs around $6,400 to produce, with memory accounting for half*, 2025-12. [Link](https://epoch.ai/data-insights/b200-cost-breakdown)
 - [**S90018**](../../../sources/bibliography.md#s90018) Constellation Research, *Nvidia's Groq deal: acquisition, acquihire or creative licensing deal?*, 2025-12. [Link](https://www.constellationr.com/insights/news/nvidias-groq-deal-acquisition-acquihire-or-creative-licensing-deal)
 - [**S90019**](../../../sources/bibliography.md#s90019) TechSpot, *Nvidia's $20 billion Groq deal looks a lot like an acquisition*, 2025-12. [Link](https://www.techspot.com/news/110723-nvidia-20-billion-groq-deal-looks-lot-like.html)
+- [**S91017**](../../../sources/bibliography.md#s91017) NVIDIA Blog, *NVIDIA's Ian Buck: America's AI Factories Are Being Built at Home and Headed to Orbit*, 2026-12-01. [Link](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/)
+- [**S91019**](../../../sources/bibliography.md#s91019) AI Magazine, *NVIDIA GTC DC: Open Models, Cerebras and Agent Skills*, 2026-12-02. [Link](https://aimagazine.com/news/nvidia-gtc-dc-open-models-cerebras-and-agent-skills)
+- [**S91077**](../../../sources/bibliography.md#s91077) Amazon, *AWS Trainium3SR AI inference chip (re:Invent 2026 explainer)*, 2026-12-01. [Link](https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip)
+- [**S91082**](../../../sources/bibliography.md#s91082) TechTimes, *Amazon Commits to Selling Trainium Chips Outside AWS*, 2026-10-30. [Link](https://www.techtimes.com/articles/329735/20261030/amazon-commits-selling-trainium-chips-outside-aws-late-2027-target-set.htm)

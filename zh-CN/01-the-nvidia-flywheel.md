@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../01-the-nvidia-flywheel.md "English original")为准。
 
-<sub>第 01 章 · 四个相互强化的循环：各自有多强，又可能在哪里断裂 · 阅读约 ~28 分钟 · 最后核实：2026-11-05</sub>
+<sub>第 01 章 · 四个相互强化的循环：各自有多强，又可能在哪里断裂 · 阅读约 ~28 分钟 · 最后核实：2026-12-03</sub>
 
 > [!NOTE]
 > **如何阅读本章。** [飞轮](glossary.md#flywheel)是一组相互强化的循环：每转一圈，下一圈就更容易。
@@ -14,28 +14,28 @@
 ## ⚡ 要点速览
 
 - **一个枢纽，四个循环。** FY2026 收入达 $215.9B，约为 FY2016 $5.0B 的 ~43× [[S1]](../sources/bibliography.md#s1)[[S400]](../sources/bibliography.md#s400)，
-  其中数据中心占 90% [[S402]](../sources/bibliography.md#s402)；Q2 FY2027 收入 $96.2B，同比 +106%，Q3 指引为
-  $108B [[S405]](../sources/bibliography.md#s405)。下面的每个循环都在向这个枢纽注入资金，或从中汲取资金。
+  其中数据中心占 90% [[S402]](../sources/bibliography.md#s402)；Q3 FY2027 收入 $115.8B，同比 +103%，Q4 指引为
+  $130B ± 3% [[S91001]](../sources/bibliography.md#s91001)。下面的每个循环都在向这个枢纽注入资金，或从中汲取资金。
 - **① 开发者循环——规模大，但已不再加速。** 英伟达统计的 CUDA 开发者数量从 2M（2020）增至三倍，
   达 ~6M（2025）[[S529]](../sources/bibliography.md#s529)[[S536]](../sources/bibliography.md#s536)，2026 年 3 月仍为 ~6M [[S528]](../sources/bibliography.md#s528)；如今承载大部分推理的
   开源推理服务栈（[vLLM](glossary.md#vllm)、[SGLang](glossary.md#sglang)）同样能在 AMD、TPU 和
   昇腾（Ascend）上运行 [[S580]](../sources/bibliography.md#s580)[[S582]](../sources/bibliography.md#s582)。
 - **② 规模 / 研发循环——当下最强。** FY2026 研发支出增长约 ~14× 至 $18.5B，同时占收入比重降至
-  ~9% [[S401]](../sources/bibliography.md#s401)[[S400]](../sources/bibliography.md#s400)；Q2 FY2027 的供应与产能承诺达 **$279B**
-  [[S407]](../sources/bibliography.md#s407)——约为台积电（TSMC）2026 年全部资本开支预算的 5× [[S35029]](../sources/bibliography.md#s35029)——支撑着年度迭代节奏
-  （2025 年 Blackwell Ultra、2026 年 Rubin、2027 年 Rubin Ultra、2028 年 Feynman）[[S33020]](../sources/bibliography.md#s33020)[[S502]](../sources/bibliography.md#s502)。
+  ~9% [[S401]](../sources/bibliography.md#s401)[[S400]](../sources/bibliography.md#s400)；据报道，Q3 FY2027 的供应与产能承诺达 **~$390B**（🟡；Q2 为 $279B）
+  [[S91005]](../sources/bibliography.md#s91005)[[S407]](../sources/bibliography.md#s407)——约为台积电（TSMC）2026 年全部资本开支预算的 7× [[S35029]](../sources/bibliography.md#s35029)——支撑着年度迭代节奏
+  （2025 年 Blackwell Ultra、2026 年 Rubin、2027 年 Rubin Ultra、2028 年 Feynman）[[S33020]](../sources/bibliography.md#s33020)[[S502]](../sources/bibliography.md#s502)[[S91004]](../sources/bibliography.md#s91004)。
 - **③ 全栈循环——钱包份额在上升。** 网络收入从 $8.6B（FY2024）增至
-  $31.4B（FY2026）[[S416]](../sources/bibliography.md#s416)[[S402]](../sources/bibliography.md#s402)，英伟达称其在一座 $50–60B 的吉瓦级 AI 工厂中可拿下 ~$35B
-  [[S398]](../sources/bibliography.md#s398)。
+  $31.4B（FY2026）[[S416]](../sources/bibliography.md#s416)[[S402]](../sources/bibliography.md#s402)，仅 Q3 FY2027 一个季度就超过 $21B [[S91004]](../sources/bibliography.md#s91004)；英伟达称其在一座 $50–60B 的
+  吉瓦级 AI 工厂中可拿下 ~$35B [[S398]](../sources/bibliography.md#s398)。
 - **④ 资本循环——最新、争议最大。** 自 2025 年 9 月以来，英伟达已承诺约 ~$82B 的股权投资、
   授权费与兜底承诺（据报道 OpenAI ~$30B、Groq ~$20B，Anthropic 最多
   $10B，CoreWeave $8.3B，英特尔（Intel）$5B）[[S480]](../sources/bibliography.md#s480)[[S474]](../sources/bibliography.md#s474)[[S469]](../sources/bibliography.md#s469)[[S473]](../sources/bibliography.md#s473)[[S472]](../sources/bibliography.md#s472)[[S468]](../sources/bibliography.md#s468)——这正是
   [循环融资](glossary.md#circular-financing)批评的核心 [[S431]](../sources/bibliography.md#s431)[[S449]](../sources/bibliography.md#s449)。
-- **定价权是为一切提供资金的产出：** Q2 FY2027 GAAP 毛利率约 ~75%
-  [[S405]](../sources/bibliography.md#s405)，而 FY2016 为 56% [[S400]](../sources/bibliography.md#s400)；GPU 的估计制造成本约为售价的 ~20%
+- **定价权是为一切提供资金的产出：** Q3 FY2027 GAAP 毛利率为 74.8%
+  [[S91001]](../sources/bibliography.md#s91001)，而 FY2016 为 56% [[S400]](../sources/bibliography.md#s400)；GPU 的估计制造成本约为售价的 ~20%
   [[S35020]](../sources/bibliography.md#s35020)。
 - **最大的风险在于耦合。** 各循环共享同一枢纽，因此需求一旦停顿，四个循环会同时受到
-  冲击：$279B 的承诺 [[S407]](../sources/bibliography.md#s407)、$36B 的 AI 云产能担保 [[S407]](../sources/bibliography.md#s407)，以及占收入 61% 的四家
+  冲击：~$390B 的承诺（🟡）[[S91005]](../sources/bibliography.md#s91005)、$36B 的 AI 云产能担保 [[S407]](../sources/bibliography.md#s407)，以及占收入 61% 的四家
   直接客户（Q3 FY2026）[[S412]](../sources/bibliography.md#s412)，会让飞轮变成刹车。上一次
   下行周期曾让毛利率在一个季度内跌至 43.5% [[S433]](../sources/bibliography.md#s433)。
 
@@ -59,7 +59,7 @@ flowchart LR
     A3 --> A4["每美元交付性能<br/>最佳"]
   end
   subgraph B["② 规模 / 研发循环"]
-    B1["研发 $18.5B<br/>承诺 $279B"] --> B2["年度迭代节奏<br/>B300 · Rubin · Rubin Ultra"]
+    B1["研发 $18.5B<br/>承诺 ~$390B"] --> B2["年度迭代节奏<br/>B300 · Rubin · Rubin Ultra"]
     B2 --> B3["每次发布时<br/>性能领先"]
     B3 --> B4["定价权<br/>毛利率 ~75%"]
   end
@@ -95,7 +95,7 @@ flowchart LR
 > 即**每美元 $0.09** [[S401]](../sources/bibliography.md#s401)；营业利润 $130.4B，**每美元 $0.60**；净利润
 > $120.1B，**每美元 $0.56** [[S1]](../sources/bibliography.md#s1)[[S402]](../sources/bibliography.md#s402)。在随后六个月里，英伟达向客户、合作伙伴和供应商承诺了约 ~$82B
 > （§5）——相当于把**约三分之二的年度净利润**回流到生态中，此外还在 Q1–Q2 FY2027 向股东返还了
-> 约 ~$46B [[S403]](../sources/bibliography.md#s403)[[S405]](../sources/bibliography.md#s405)。
+> 约 ~$46B，Q3 又返还 $28.1B [[S403]](../sources/bibliography.md#s403)[[S405]](../sources/bibliography.md#s405)[[S91001]](../sources/bibliography.md#s91001)。
 > 这种资金分配正是飞轮的可见形态：研发为循环 ② 供能，承诺为循环 ② 和 ④ 供能，
 > 股权投资为循环 ④ 供能。
 
@@ -108,7 +108,7 @@ flowchart LR
 |---|---|---|---|---|
 | ① 开发者 | 注册 CUDA 开发者 | 2M（2020）[[S529]](../sources/bibliography.md#s529) | ~6M（2026 年 3 月）[[S528]](../sources/bibliography.md#s528) | 规模大，增长趋平 |
 | ② 规模 / 研发 | 研发支出 | $1.33B（FY2016）[[S400]](../sources/bibliography.md#s400) | $18.5B（FY2026）[[S401]](../sources/bibliography.md#s401) | ~14×，强度下降 |
-| ② 规模 / 研发 | 供应与产能承诺 | $4.79B（Q2 FY2022）[[S420]](../sources/bibliography.md#s420) | $279B（Q2 FY2027）[[S407]](../sources/bibliography.md#s407) | ~58×（各年科目定义不同 [[S90092]](../sources/bibliography.md#s90092)），现已超过一年的收入 |
+| ② 规模 / 研发 | 供应与产能承诺 | $4.79B（Q2 FY2022）[[S420]](../sources/bibliography.md#s420) | ~$390B（Q3 FY2027，🟡）[[S91005]](../sources/bibliography.md#s91005) | ~81×（各年科目定义不同 [[S90092]](../sources/bibliography.md#s90092)），现约为 FY2026 收入的 ~1.8× |
 | ③ 全栈 | 网络收入 | $8.6B（FY2024）[[S416]](../sources/bibliography.md#s416) | $31.4B（FY2026）[[S402]](../sources/bibliography.md#s402) | ~3.7×，约占数据中心的 ~20% |
 | ④ 资本 | 已承诺的股权投资与兜底 | 已披露约 ~$0.15B（2023）[[S481]](../sources/bibliography.md#s481)[[S482]](../sources/bibliography.md#s482) | ~$82B（2025 年 9 月–2026 年 2 月）[[S480]](../sources/bibliography.md#s480)[[S474]](../sources/bibliography.md#s474)[[S469]](../sources/bibliography.md#s469) | 新出现，争议最大 |
 
@@ -222,7 +222,7 @@ flowchart TB
 ```mermaid
 flowchart LR
   R["收入 + 毛利"] --> RD["研发 $18.5B（FY2026）<br/>每代架构 ~$10B"]
-  R --> PO["供应与产能承诺<br/>$279B（Q2 FY2027）"]
+  R --> PO["供应与产能承诺<br/>~$390B（Q3 FY2027）"]
   RD --> CAD["年度迭代节奏<br/>2024 · 2025 · 2026 · 2027 · 2028"]
   PO --> VOL["最早、最大的配额<br/>2026 年 ~60% 的 CoWoS"]
   CAD --> LEAD["发布时性能领先"]
@@ -266,15 +266,17 @@ timeline
 **供应预先承诺：最不显眼、却最有力的杠杆。** 英伟达的
 [采购义务](glossary.md#purchase-obligations)——对晶圆、内存、封装与产能的有约束力
 订单——从 Q2 FY2022 的 $4.79B [[S420]](../sources/bibliography.md#s420) 增至 FY2026 年末的 $95.2B [[S401]](../sources/bibliography.md#s401)、
-Q1 FY2027 的 $119B [[S404]](../sources/bibliography.md#s404)，以及 Q2 FY2027 的 **$279B**，主要用于当前及未来架构所需的内存与
-制造产能 [[S407]](../sources/bibliography.md#s407)。10-K 中的 $95.2B 与 10-Q 中的供应与产能承诺
-是不同的科目，因此长期序列仅供参考；口径一致的跃升是单季从 $119B → $279B [[S90092]](../sources/bibliography.md#s90092)。
+Q1 FY2027 的 $119B [[S404]](../sources/bibliography.md#s404)、Q2 的 $279B（主要用于当前及未来架构所需的内存与
+制造产能）[[S407]](../sources/bibliography.md#s407)，以及据报道 Q3 FY2027 的 **~$390B**——主要为多年期内存采购，据报道其中约 ~$203B
+于 FY2028 到期（🟡 在核对 Q3 10-Q 之前）[[S91005]](../sources/bibliography.md#s91005)[[S91006]](../sources/bibliography.md#s91006)。库存因 Rubin 爬坡增至 $39.7B
+[[S91027]](../sources/bibliography.md#s91027)。10-K 中的 $95.2B 与 10-Q 中的供应与产能承诺是不同的科目，因此长期序列仅供参考；
+口径一致的跃升是两个季度内从 $119B → $279B → ~$390B [[S90092]](../sources/bibliography.md#s90092)。
 
-![双面板图。左：英伟达采购义务从 Q2FY22 的 $4.8B 增至 Q2FY27 的 $279B，同期库存达 $31.6B。右：在 FY2023 库存减记之前，承诺额约为季度收入的 1.4 倍，如今为 2.9 倍，主要是用于 Rubin 的内存与产能。](../assets/charts/03-purchase-obligations-over-time.svg)
+![双面板图。左：英伟达采购义务从 Q2FY22 的 $4.8B 增至 Q3FY27 的 $390B，同期库存达 $39.7B。右：在 FY2023 库存减记之前，承诺额约为季度收入的 1.4 倍，如今为 3.4 倍，主要是用于 Rubin 的内存与产能。](../assets/charts/03-purchase-obligations-over-time.svg)
 
 > [!TIP]
-> **算例 —— 作为护城河的承诺。** $279B 的承诺 [[S407]](../sources/bibliography.md#s407) 约为台积电
-> 2026 年全部资本开支预算 $52–56B 的 **5×** [[S35029]](../sources/bibliography.md#s35029)，媒体估计英伟达拿下了
+> **算例 —— 作为护城河的承诺。** ~$390B 的承诺（🟡）[[S91005]](../sources/bibliography.md#s91005) 约为台积电
+> 2026 年全部资本开支预算 $52–56B 的 **7×** [[S35029]](../sources/bibliography.md#s35029)，媒体估计英伟达拿下了
 > 台积电 2026 年 [CoWoS](glossary.md#cowos) 配额的 ~60%（~595K 片晶圆，博通约 ~150K，AMD 约 ~105K）（🟡）[[S379]](../sources/bibliography.md#s379)。
 > 这些承诺跨越多年且包含内存，因此这一比较关乎规模，而非
 > 同口径对比。关键在于机制：在供应受限的市场中，**谁为稀缺投入品预先付款，
@@ -283,17 +285,18 @@ Q1 FY2027 的 $119B [[S404]](../sources/bibliography.md#s404)，以及 Q2 FY2027
 > 与[第 03 层](layers/03-memory-packaging-supply-chain/index.md)。
 
 **定价权是该循环的产出。** 毛利率从 FY2016 的 56.1% 升至
-FY2025 的 75.0% [[S400]](../sources/bibliography.md#s400)[[S416]](../sources/bibliography.md#s416)，在 Blackwell 爬坡期间维持在 ~73–78%，Q2 FY2027 约为 ~75% [[S405]](../sources/bibliography.md#s405)。
+FY2025 的 75.0% [[S400]](../sources/bibliography.md#s400)[[S416]](../sources/bibliography.md#s416)，在 Blackwell 爬坡期间维持在 ~73–78%，Q3 FY2027 为 74.8%，
+并指引 Q4 随 Rubin 爬坡触底于 71–72% [[S91001]](../sources/bibliography.md#s91001)。
 分析师估计 B200 的制造成本约 ~$6,400，而售价为 $30–40K [[S35020]](../sources/bibliography.md#s35020)[[S35026]](../sources/bibliography.md#s35026)。
 
-![英伟达季度毛利率折线图：GAAP 毛利率在 Q2FY23 触底于 43.5%（游戏库存费用），在 Hopper 爬坡期间升至 75% 以上，Q1 FY2026 因 $4.5B 的 H20 出口管制费用降至 60.5%（剔除该项的非 GAAP 毛利率为 71.3%），Q2FY27 约为 75%。](../assets/charts/13-gross-margin-trend.svg)
+![英伟达季度毛利率折线图：GAAP 毛利率在 Q2FY23 触底于 43.5%（游戏库存费用），在 Hopper 爬坡期间升至 75% 以上，Q1 FY2026 因 $4.5B 的 H20 出口管制费用降至 60.5%（剔除该项的非 GAAP 毛利率为 71.3%），Q3FY27 约为 75%。](../assets/charts/13-gross-margin-trend.svg)
 
 > [!WARNING]
 > **循环 ② 可能在哪里断裂。** 把对手挡在门外的承诺，同样也把英伟达锁在门内。2022 年需求
 > 停顿时，英伟达为库存以及超出需求的采购义务计提了费用
 > （仅 Q3 FY2023 就约 ~$348M）[[S421]](../sources/bibliography.md#s421)，毛利率跌至 43.5% [[S433]](../sources/bibliography.md#s433)；Q1 FY2026 的 $4.5B H20 费用
 > 表明，出口政策也会触发同样的机制 [[S444]](../sources/bibliography.md#s444)。如今的承诺约为
-> Q2 FY2023 未履行承诺 $9.2B 的 ~30× [[S420]](../sources/bibliography.md#s420)[[S407]](../sources/bibliography.md#s407)。其他断裂点：某一代产品延期（有报道称的 Kyber 推迟 [[S507]](../sources/bibliography.md#s507)、Rubin 下调的
+> Q2 FY2023 未履行承诺 $9.2B 的 ~42×（🟡）[[S420]](../sources/bibliography.md#s420)[[S91005]](../sources/bibliography.md#s91005)。其他断裂点：某一代产品延期（有报道称的 Kyber 推迟 [[S507]](../sources/bibliography.md#s507)、Rubin 下调的
 > [HBM4](glossary.md#hbm4) 带宽规格 [[S103]](../sources/bibliography.md#s103)[[S104]](../sources/bibliography.md#s104)），或对手追平迭代节奏——AMD 已承诺 Instinct 系列采用
 > 年度节奏（2026 年 MI400、2027 年 MI500）[[S545]](../sources/bibliography.md#s545)。深入阅读：[第 02 层](layers/02-gpu-silicon/roadmap.md)、
 > [17 —— 路线图](cross-cutting/17-roadmap-2025-2028.md)。
@@ -322,10 +325,11 @@ flowchart LR
 
 最好的单一衡量指标是网络。网络收入从 FY2024 的 $8.6B 增至 FY2026 的 $31.4B [[S416]](../sources/bibliography.md#s416)[[S402]](../sources/bibliography.md#s402)，
 仅 Q1 FY2027 一个季度就达 $14.8B（同比 +199%）[[S409]](../sources/bibliography.md#s409)；Q2 FY2027 又环比增长 18%，
-其中 [Spectrum-X](glossary.md#spectrum-x) 以太网收入同比增长 2.6× [[S408]](../sources/bibliography.md#s408)。这项业务主要来自 2019 年宣布的 $6.9B Mellanox 收购
+其中 [Spectrum-X](glossary.md#spectrum-x) 以太网收入同比增长 2.6× [[S408]](../sources/bibliography.md#s408)；Q3 网络收入超过 $21B，约占数据中心的 ~20%
+[[S91004]](../sources/bibliography.md#s91004)。这项业务主要来自 2019 年宣布的 $6.9B Mellanox 收购
 [[S464]](../sources/bibliography.md#s464)（见 [CS1](case-studies/CS1-mellanox-the-best-deal.md)）。
 
-![双面板图。左：英伟达季度网络收入从 Q1FY24 的 $0.9B（估计）增至 Q2FY27 的约 $17.5B，为 Q1FY25 的 5.5 倍。右：网络业务占数据中心收入的比例在 Blackwell 算力产品爬坡期间降至 8%，随后随 NVLink、Spectrum-X 与 InfiniBand 放量升至约 20%。](../assets/charts/06-networking-revenue-and-share.svg)
+![双面板图。左：英伟达季度网络收入从 Q1FY24 的 $0.9B（估计）增至 Q3FY27 的约 $21.0B，为 Q1FY25 的 6.6 倍。右：网络业务占数据中心收入的比例在 Blackwell 算力产品爬坡期间降至 8%，随后随 NVLink、Spectrum-X 与 InfiniBand 放量升至约 20%。](../assets/charts/06-networking-revenue-and-share.svg)
 
 > [!TIP]
 > **算例 —— 一吉瓦中的钱包份额。** 英伟达 CEO 估计一座 1 GW AI 工厂的成本
@@ -403,7 +407,9 @@ flowchart LR
 - **AI 实验室：** 一份意向书，计划随着 10 GW 英伟达系统的部署向 OpenAI 投资最多 $100B
   [[S467]](../sources/bibliography.md#s467)，据报道后被对 OpenAI 2026 年融资轮约 ~$30B 的投资取代（🟡）[[S480]](../sources/bibliography.md#s480)；
   与微软最多 $5B 的投资一起，向 Anthropic 投资最多 $10B，Anthropic 则承诺采购最多 1 GW
-  的英伟达系统 [[S469]](../sources/bibliography.md#s469)；向 xAI 投资最多 $2B，向 Poolside 投资最多 $1B（🟡）[[S483]](../sources/bibliography.md#s483)。
+  的英伟达系统 [[S469]](../sources/bibliography.md#s469)；向 xAI 投资最多 $2B，向 Poolside 投资最多 $1B（🟡）[[S483]](../sources/bibliography.md#s483)。此后，在 Anthropic
+  于 2026-11-18 IPO 时，据报道英伟达认购了约 ~$10B 的无投票权 Class N 股份（🟡）[[S91024]](../sources/bibliography.md#s91024)；截至 2026 年 10 月，
+  据报道其非流通股权已达约 ~$65.5B（🟡）[[S91021]](../sources/bibliography.md#s91021)。
 - **新兴云服务商与产能：** 一份 $6.3B 的协议，使英伟达有义务在 2032 年 4 月前购买 CoreWeave
   未售出的产能 [[S473]](../sources/bibliography.md#s473)，以及对 CoreWeave 追加 $2B 的投资 [[S472]](../sources/bibliography.md#s472)；与 Lambda 约 ~$1.5B 的
   GPU 售后回租（🟡）[[S483]](../sources/bibliography.md#s483)；以及截至 Q2 FY2027，**$36B 的 AI 云协议**——据此英伟达购买
@@ -428,7 +434,7 @@ flowchart LR
 **以最强形式陈述“循环融资”批评。** (1) *需求质量：* 部分收入来自其支付能力依赖
 英伟达资金或担保的公司，因此报告的增长高估了独立需求。(2) *隐性杠杆：* 兜底与产能担保
 （CoreWeave $6.3B；$36B AI 云协议）属于或有负债，恰恰会在需求走弱时兑现 [[S473]](../sources/bibliography.md#s473)[[S407]](../sources/bibliography.md#s407)；
-在 10-Q 中范围更广的承诺科目达到 $279B（另一个科目 [[S90092]](../sources/bibliography.md#s90092)）之前，迈克尔·伯里（Michael Burry）就称 $95B 的采购义务“令人不安” [[S431]](../sources/bibliography.md#s431)，
+在 10-Q 中范围更广的承诺科目于 Q2 达到 $279B、据报道 Q3 达到 ~$390B（另一个科目 [[S90092]](../sources/bibliography.md#s90092)[[S91005]](../sources/bibliography.md#s91005)）之前，迈克尔·伯里（Michael Burry）就称 $95B 的采购义务“令人不安” [[S431]](../sources/bibliography.md#s431)，
 而对 Q2 FY2027 10-Q 的二手统计显示，未来承诺总额达 $366B [[S430]](../sources/bibliography.md#s430)[[S449]](../sources/bibliography.md#s449)。
 (3) *盈利质量：* Q1 FY2027 净利润中包含约 ~$15.9B 的其他收益，主要是对英特尔等公司持股的
 未实现收益 [[S403]](../sources/bibliography.md#s403)——英伟达生态消息向好时这些持股升值，
@@ -441,18 +447,18 @@ flowchart LR
 > **🐂 看多观点。** 各项承诺合计约 ~$82B，而 FY2026 净利润为 $120B [[S1]](../sources/bibliography.md#s1)，且分散
 > 在整个生态中；大部分是对高速增长公司的股权投资，而非贷款。英伟达正在
 > 培育客户、新兴云服务商与合作伙伴，使其*摆脱*对四家超大规模云厂商的依赖——而
-> 与此同时，这些超大规模云厂商自身计划在 2026 年投入约 ~$558B 资本开支（高于其最初指引的 ~$505B）[[S12518]](../sources/bibliography.md#s12518)[[S12519]](../sources/bibliography.md#s12519) [[S460]](../sources/bibliography.md#s460)[[S461]](../sources/bibliography.md#s461)[[S462]](../sources/bibliography.md#s462)。一家
+> 与此同时，Alphabet、亚马逊与 Meta 计划在 2026 年投入约 ~$560B 资本开支（高于其最初指引的 ~$505B）[[S12518]](../sources/bibliography.md#s12518)[[S12519]](../sources/bibliography.md#s12519)[[S91094]](../sources/bibliography.md#s91094) [[S460]](../sources/bibliography.md#s460)[[S461]](../sources/bibliography.md#s461)[[S462]](../sources/bibliography.md#s462)。一家
 > 毛利率 ~75% 的供应商，完全负担得起像平台型公司历来所做的那样去补贴用户采用。
 
 > [!WARNING]
 > **🐻 看空观点。** 循环 ④ 是唯一一个把英伟达的*周期性*风险转化为*资产负债表*
 > 风险的循环。在下行周期中，被投资的实验室和新兴云服务商会削减订单，产能担保会被触发，
-> 股权投资会被减记，$279B 的供应承诺也会到期——一切同时发生。
+> 股权投资会被减记，~$390B 的供应承诺也会到期——一切同时发生。
 > 2022 年的下行周期，风险敞口只有今天的一小部分，却让毛利率在一个季度内下降约 ~22 个百分点，从
 > 65.5% 降至 43.5% [[S432]](../sources/bibliography.md#s432)[[S433]](../sources/bibliography.md#s433)。参见 [18 —— 弱点与看空情景](cross-cutting/18-vulnerabilities-and-bear-case.md)
 > 与[第 13 层 —— 生态、市场进入与资本](layers/13-ecosystem-gtm-and-capital/index.md)。
 
-![折线图：2022–2026 年超大规模云厂商资本开支：Alphabet、亚马逊和 Meta 合计从 2022 年的 $127B 增至其 2026 年最初指引的约 $505B（亚马逊约 $200B、Alphabet 中值约 $180B、Meta 中值约 $125B），到 2026 年 10 月已上调至约 $558B；微软 FY2025 达 $65B，甲骨文（Oracle）FY2026 指引约 $50B。](../assets/charts/18-hyperscaler-capex-trend.svg)
+![2022–2026 年超大规模云厂商资本开支折线图：Alphabet、亚马逊和 Meta 合计从 2022 年的 $127B 升至 2026 年首次指引中的约 $505B（亚马逊约 $200B，Alphabet 中值约 $180B，Meta 中值约 $125B），到 2026 年 10 月已上调至约 $560B；微软 FY2025 达到 $65B，甲骨文 FY2026 指引约 $50B。](../assets/charts/18-hyperscaler-capex-trend.svg)
 
 <details>
 <summary>🔧 技术细节：股权投资与兜底如何体现在英伟达的财务报表中</summary>
@@ -483,7 +489,7 @@ flowchart LR
 | 循环 | 当前强度 | 主要威胁 | 威胁程度 | 需关注的领先指标 |
 |---|---|---|---|---|
 | ① 开发者 / 软件 | 🟩 ~6M 开发者、1B+ 颗 GPU、研究以 CUDA 为先 [[S528]](../sources/bibliography.md#s528)[[S529]](../sources/bibliography.md#s529) | 框架抽象（PyTorch、Triton、vLLM、TorchTPU）[[S580]](../sources/bibliography.md#s580)[[S553]](../sources/bibliography.md#s553) | 🟨 上升 | 开发者数量；vLLM/SGLang 流量中运行在非英伟达硬件上的比例 |
-| ② 规模 / 研发 | 🟩 $18.5B 研发、$279B 承诺、年度迭代节奏 [[S401]](../sources/bibliography.md#s401)[[S407]](../sources/bibliography.md#s407) | 需求停顿 → 资产减记；迭代延期；AMD 追平节奏 [[S421]](../sources/bibliography.md#s421)[[S507]](../sources/bibliography.md#s507)[[S545]](../sources/bibliography.md#s545) | 🟨 中等，影响大 | 采购义务 ÷ 收入；库存；毛利率 |
+| ② 规模 / 研发 | 🟩 $18.5B 研发、~$390B 承诺（🟡）、年度迭代节奏 [[S401]](../sources/bibliography.md#s401)[[S91005]](../sources/bibliography.md#s91005) | 需求停顿 → 资产减记；迭代延期；AMD 追平节奏 [[S421]](../sources/bibliography.md#s421)[[S507]](../sources/bibliography.md#s507)[[S545]](../sources/bibliography.md#s545) | 🟨 中等，影响大 | 采购义务 ÷ 收入；库存；毛利率 |
 | ③ 全栈 / 系统 | 🟩 网络收入 $31.4B；每 GW ~$35B [[S402]](../sources/bibliography.md#s402)[[S398]](../sources/bibliography.md#s398) | 定制 ASIC 机架；UALink、UEC、ESUN [[S550]](../sources/bibliography.md#s550)[[S556]](../sources/bibliography.md#s556)[[S573]](../sources/bibliography.md#s573)[[S576]](../sources/bibliography.md#s576) | 🟨 上升 | 网络占数据中心收入的比重；NVLink Fusion 采用者 |
 | ④ 资本 / 生态 | 🟨 已承诺约 ~$82B；$36B 产能担保 [[S407]](../sources/bibliography.md#s407) | 循环融资退潮；客户集中度 61% [[S412]](../sources/bibliography.md#s412)[[S431]](../sources/bibliography.md#s431) | 🟥 高 | 兜底被触发；股权估值变动；被投公司的订单增长 |
 
@@ -508,7 +514,7 @@ quadrantChart
 > **最需要记住的一点。** 英伟达的优势不在于任何单一循环——每个循环都可能遭到攻击——
 > 而在于四个循环都流经同一个收入与 ~75% 毛利率的枢纽。这使
 > 系统在繁荣期能够自我供血，而在萧条期则**高度相关**：看起来最新的循环（资本）
-> 和看起来最强的循环（规模，借助 $279B 的承诺），恰恰是会放大
+> 和看起来最强的循环（规模，借助 ~$390B 的承诺），恰恰是会放大
 > 下行的两个。
 
 <details>
@@ -519,7 +525,7 @@ quadrantChart
   TPU 或 Trainium 上开发和调优），或者推理转向内核调优已自动化的、经过编译且与硬件无关的
   计算图。指标：框架发布说明将非英伟达目标列为一级支持。
 - **循环 ② 停滞的条件**：超大规模云厂商的资本开支趋平（三家公司对 2026 年的指引约为 ~$505B
-  [[S460]](../sources/bibliography.md#s460)[[S461]](../sources/bibliography.md#s461)[[S462]](../sources/bibliography.md#s462)，此后上调至 ~$558B [[S12518]](../sources/bibliography.md#s12518)），而承诺是固定的；或者某一代产品延期一年——
+  [[S460]](../sources/bibliography.md#s460)[[S461]](../sources/bibliography.md#s461)[[S462]](../sources/bibliography.md#s462)，此后上调至 ~$560B [[S12518]](../sources/bibliography.md#s12518)[[S91094]](../sources/bibliography.md#s91094)），而承诺是固定的；或者某一代产品延期一年——
   客户会因此选择等待，而不是购买当前产品。
 - **循环 ③ 停滞的条件**：基于以太网的纵向扩展（[UEC](glossary.md#ultra-ethernet) 1.1、ESUN）以更低成本
   达到 NVLink 级别的延迟，使买家能在同一网络中混用 GPU 与 ASIC；英伟达的反制是开放
@@ -538,7 +544,7 @@ quadrantChart
 | 循环 | 对手必须建立什么 | 英伟达的基准 | 复制所需的估计时间 / 成本（🔴 本资料库判断） | 当前最接近的挑战者 |
 |---|---|---|---|---|
 | ① 开发者 | 编译器、调优过的软件库、工具，以及成为研究界的默认选择 | ~19 年的 CUDA 积累（2007 年 6 月至今）与 ~6M 开发者 [[S525]](../sources/bibliography.md#s525)[[S528]](../sources/bibliography.md#s528) | 5–10 年，除非框架将其抽象掉；每年数十亿美元的软件工程投入 | 谷歌（TPU 原生支持 JAX/XLA）[[S577]](../sources/bibliography.md#s577)；AMD ROCm [[S586]](../sources/bibliography.md#s586) |
-| ② 规模 / 研发 | 年度架构迭代节奏加多年期供应预订 | 研发每年 $18.5B；每代架构 ~$10B；$279B 承诺 [[S401]](../sources/bibliography.md#s401)[[S35028]](../sources/bibliography.md#s35028)[[S407]](../sources/bibliography.md#s407) | 只有每年 $20B+ 的 AI 收入才能支撑 | AMD（年度节奏，2026 年 MI400、2027 年 MI500）[[S545]](../sources/bibliography.md#s545)；谷歌 TPU 8 [[S550]](../sources/bibliography.md#s550) |
+| ② 规模 / 研发 | 年度架构迭代节奏加多年期供应预订 | 研发每年 $18.5B；每代架构 ~$10B；~$390B 承诺（🟡）[[S401]](../sources/bibliography.md#s401)[[S35028]](../sources/bibliography.md#s35028)[[S91005]](../sources/bibliography.md#s91005) | 只有每年 $20B+ 的 AI 收入才能支撑 | AMD（年度节奏，2026 年 MI400、2027 年 MI500）[[S545]](../sources/bibliography.md#s545)；谷歌 TPU 8 [[S550]](../sources/bibliography.md#s550) |
 | ③ 全栈 | 纵向扩展网络、网卡与交换机、机架设计、推理服务软件 | FY2026 网络收入 $31.4B；以 $6.9B 收购 Mellanox [[S402]](../sources/bibliography.md#s402)[[S464]](../sources/bibliography.md#s464) | 3–5 年；网络能力需通过收购或合作获得 | 搭配 Pensando 的 AMD Helios [[S538]](../sources/bibliography.md#s538)；博通 Tomahawk 6 加定制 XPU [[S570]](../sources/bibliography.md#s570)[[S174]](../sources/bibliography.md#s174) |
 | ④ 资本 | 能够培育客户并担保产能的资产负债表 | 六个月内承诺约 ~$82B（§5） | 只有超大规模云厂商级别的资产负债表才能做到 | 微软与亚马逊（持股 Anthropic 和 OpenAI）[[S469]](../sources/bibliography.md#s469)[[S480]](../sources/bibliography.md#s480)；谷歌（为 Anthropic 提供 TPU）[[S547]](../sources/bibliography.md#s547) |
 
@@ -577,7 +583,7 @@ quadrantChart
    大型 AI 买家*没有*与英伟达存在资金关联？与它们建立可信的第二供应商
    关系会是什么样子（参照 AMD–OpenAI，最多 6 GW [[S546]](../sources/bibliography.md#s546)）？
 4. **供应是一种竞争武器。** 据报道 2026 年 ~60% 的 CoWoS 已分配给英伟达 [[S379]](../sources/bibliography.md#s379)，
-   再加上 $279B 的承诺 [[S407]](../sources/bibliography.md#s407)，新进入者在 2027–2028 年实际能获得多少内存与封装
+   再加上据报道 ~$390B 的承诺 [[S91005]](../sources/bibliography.md#s91005)，新进入者在 2027–2028 年实际能获得多少内存与封装
    产能？供应合作（HBM 厂商、OSAT、晶圆代工厂）是否比设计类
    收购更有价值？
 5. **关注耦合指标，而不是新闻标题：** 采购义务 ÷ 收入、库存、
@@ -704,3 +710,11 @@ quadrantChart
 - [**S35028**](../sources/bibliography.md#s35028) TweakTown, *NVIDIA spent $10 billion on developing its next-generation Blackwell GPU*, 2024-03. [Link](https://www.tweaktown.com/news/96987/nvidia-spent-10-billion-on-developing-its-next-generation-blackwell-gpu/index.html)
 - [**S35029**](../sources/bibliography.md#s35029) Star Tribune (Associated Press), *Taiwan computer chip maker TSMC to expand investment as profit jumps 35%*, 2026-01-15. [Link](https://www.startribune.com/taiwan-computer-chip-maker-tsmcs-to-expand-investment-as-profit-jumps-35/601564518)
 - [**S90092**](../sources/bibliography.md#s90092) Nasdaq (Motley Fool), *Nvidia's supply commitments more than doubled to $279 billion: here's what it does to the stock*, 2026-09. [Link](https://www.nasdaq.com/articles/nvidias-supply-commitments-more-doubled-279-billion-heres-what-it-does-stock)
+- [**S91001**](../sources/bibliography.md#s91001) NVIDIA Newsroom, *NVIDIA Announces Financial Results for Third Quarter Fiscal 2027*, 2026-11-17. [Link](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027)
+- [**S91004**](../sources/bibliography.md#s91004) Yahoo Finance, *NVIDIA (NVDA) Q3 2027 Earnings Call Transcript*, 2026-11-18. [Link](https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-q3-2027-earnings-152811353.html)
+- [**S91005**](../sources/bibliography.md#s91005) Carrying Value (Substack), *Nvidia's Quarter: A First Read, While We Wait for the 10-Q*, 2026-11-18. [Link](https://carryingvalue.substack.com/p/nvidias-quarter-a-first-read-while)
+- [**S91006**](../sources/bibliography.md#s91006) BigGo Finance, *NVIDIA Q3 FY2027 Earnings: $115.8B Revenue and Guidance (summary of call)*, 2026-11-17. [Link](https://finance.biggo.com/news/US_NVDA_2026-11-17)
+- [**S91021**](../sources/bibliography.md#s91021) TechCrunch, *Nvidia's startup stakes ballooned to $65B but Huang's exit puts future deals in doubt*, 2026-11-17. [Link](https://techcrunch.com/2026/11/17/nvidias-startup-stakes-ballooned-to-65b-but-huangs-exit-puts-future-deals-in-doubt/)
+- [**S91024**](../sources/bibliography.md#s91024) Futurum Group, *Anthropic IPO makes its biggest suppliers shareholders*, 2026-11-19. [Link](https://futurumgroup.com/insights/anthropic-ipo-makes-its-biggest-suppliers-shareholders/)
+- [**S91027**](../sources/bibliography.md#s91027) MarketScreener (copy of NVIDIA CFO commentary) (Colette Kress), *NVIDIA: Third Quarter 2027 CFO Commentary*, 2026-11-17. [Link](https://www.marketscreener.com/news/nvidia-third-quarter-2027-cfo-commentary-ce785edcdc81f420)
+- [**S91094**](../sources/bibliography.md#s91094) U.S. SEC (EDGAR), *Meta Q3 2026 results (8-K Ex. 99.1)*, 2026-10-29. [Link](https://www.sec.gov/Archives/edgar/data/0001326801/000162828026066700/meta-09302026xexhibit991.htm)

@@ -3,16 +3,16 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/05-scale-up-nvlink-nvswitch/value-chain-and-corp-dev.md "English original")为准。
 
-<sub>第 05 层 · 纵向扩展（NVLink、NVSwitch）· 约 12 分钟阅读 · 最后核实：2026-11-05</sub>
+<sub>第 05 层 · 纵向扩展（NVLink、NVSwitch）· 约 12 分钟阅读 · 最后核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
-- **英伟达保留了[纵向扩展（scale-up）](../../glossary.md#scale-up)的大部分价值：** 网络业务在 Q4 FY2026 达到约 $11B，增长主要由 [NVLink](../../glossary.md#nvlink) 交换芯片驱动；在 Q2 FY2027 约为 $17.5B（估计），占数据中心收入的五分之一 [[S402]](../../../sources/bibliography.md#s402)[[S5514]](../../../sources/bibliography.md#s5514)[[S408]](../../../sources/bibliography.md#s408)[[S90013]](../../../sources/bibliography.md#s90013)。
+- **英伟达保留了[纵向扩展（scale-up）](../../glossary.md#scale-up)的大部分价值：** 网络业务在 Q4 FY2026 达到约 $11B，增长主要由 [NVLink](../../glossary.md#nvlink) 交换芯片驱动；在 Q2 FY2027 约为 $17.5B（估计），占数据中心收入的五分之一 [[S402]](../../../sources/bibliography.md#s402)[[S5514]](../../../sources/bibliography.md#s5514)[[S408]](../../../sources/bibliography.md#s408)[[S90013]](../../../sources/bibliography.md#s90013)；Q3 电话会称其已超过 $21B [[S91004]](../../../sources/bibliography.md#s91004)。
 - **Rubin 让每机架的交换芯片含量翻倍：** 每台 [NVL72](../../glossary.md#nvl72) 有 36 颗 NVLink 交换芯片，GB300 为 18 颗。在一台 $7.8M 的 Vera Rubin 机架中，除 GPU、内存、CPU、散热和 ODM 利润之外约 19% 的部分包含了这些芯片（估计，摩根士丹利（Morgan Stanley）；本资料库推算余项）[[S332]](../../../sources/bibliography.md#s332)[[S330]](../../../sources/bibliography.md#s330)。
 - **铜缆供应商同样增长迅猛。** 安费诺（Amphenol）2026 年第三季度销售额增长 65% 至 $10.2B，AI 约占 IT 数据通信业务的四分之三 [[S5503]](../../../sources/bibliography.md#s5503)。Credo 凭借[有源电缆（AEC）](../../glossary.md#active-electrical-cable)，FY2026 收入增长两倍至 $1.335B [[S5504]](../../../sources/bibliography.md#s5504)。Astera Labs 季度收入翻倍至 $392M [[S3524]](../../../sources/bibliography.md#s3524)。
 - **[SerDes](../../glossary.md#serdes) IP 正在整合：** 高通（Qualcomm）于 2025-12-18 完成对 Alphawave Semi 约 $2.4B 的收购。新思科技（Synopsys）与楷登电子（Cadence）向 [NVLink Fusion](../../glossary.md#nvlink-fusion) 授权 IP [[S4514]](../../../sources/bibliography.md#s4514)[[S4513]](../../../sources/bibliography.md#s4513)[[S217]](../../../sources/bibliography.md#s217)。
 - **光学与交换芯片初创公司正被收购：** 美满电子（Marvell）于 2026 年 2 月完成对 Celestial AI（首付 $3.25B）和 XConn 的收购，英伟达则以超过 $900M 招揽了 Enfabrica 的团队 [[S2513]](../../../sources/bibliography.md#s2513)[[S5508]](../../../sources/bibliography.md#s5508)[[S475]](../../../sources/bibliography.md#s475)。
-- **[Q8 · 价值池与并购机会]** 共有四个价值池：交换芯片、SerDes IP、铜缆互连与[光 I/O](../../glossary.md#optical-io)。英伟达在其机架中独占第一个；[UALink](../../glossary.md#ualink) 与以太网纵向扩展将于 2027 年向商用芯片厂商开放这一价值池 🟡 [[S90051]](../../../sources/bibliography.md#s90051)[[S275]](../../../sources/bibliography.md#s275)。
+- **[Q8 · 价值池与并购机会]** 共有四个价值池：交换芯片、SerDes IP、铜缆互连与[光 I/O](../../glossary.md#optical-io)。英伟达在其机架中独占第一个；[UALink](../../glossary.md#ualink) 与以太网纵向扩展将于 2027 年向商用芯片厂商开放这一价值池 🟡 [[S90051]](../../../sources/bibliography.md#s90051)[[S275]](../../../sources/bibliography.md#s275)，不过美满电子称专用 UALink 交换机已不再有市场 🟡 [[S91074]](../../../sources/bibliography.md#s91074)。
 
 ![季度收入横向柱状图：英伟达网络业务在 Q2 FY2027 约 $17.5B（根据 CFO 所称在 $14.8B 基础上环比增长 18% 估算；Q4 FY2026 的增长主要由 NVLink 纵向扩展交换芯片驱动），安费诺 2026 年第三季度 AI 相关 IT 数据通信约 $3.7B（推算：$10.2B 销售额的 48%，其中四分之三为 AI），Credo $0.48B（截至 2026 年 8 月的季度），Astera Labs $0.39B（2026 年第二季度，第三季度指引约 $0.55B）。三家供应商合计约 $4.6B，约为英伟达网络业务的四分之一。](../../../assets/charts/05-scale-up-supplier-revenue.svg)
 
@@ -24,7 +24,7 @@
 
 | 价值池 | 由谁获取 | 经济性依据 | 来源 |
 |---|---|---|---|
-| 交换芯片与托盘 | 英伟达；博通（Helios）；2027 年起的 UALink 新进入者 | 英伟达 GAAP 毛利率 75%（全公司，Q2 FY2027）；每 GPU 交换芯片数 0.25 → 0.5 | [[S3]](../../../sources/bibliography.md#s3)[[S332]](../../../sources/bibliography.md#s332) |
+| 交换芯片与托盘 | 英伟达；博通（Helios）；2027 年起的 UALink 新进入者 | 英伟达 GAAP 毛利率 74.8%（全公司，Q3 FY2027）；每 GPU 交换芯片数 0.25 → 0.5 | [[S3]](../../../sources/bibliography.md#s3)[[S332]](../../../sources/bibliography.md#s332)[[S91001]](../../../sources/bibliography.md#s91001) |
 | SerDes IP | 自研（英伟达、博通）；新思科技、楷登电子；Alphawave（高通） | Alphawave 约 $2.4B | [[S217]](../../../sources/bibliography.md#s217)[[S4514]](../../../sources/bibliography.md#s4514) |
 | 铜缆背板、线缆、连接器 | 安费诺及其他连接器厂商 | 安费诺 2026 年第三季度销售额 $10.2B，同比 +65%；每台 GB200 NVL72 约 5,184 根线缆 | [[S5503]](../../../sources/bibliography.md#s5503)[[S5517]](../../../sources/bibliography.md#s5517) |
 | 重定时器、AEC、互连交换芯片 | Astera Labs、Credo、美满电子 | Astera GAAP 毛利率约 72%（第三季度指引） | [[S3525]](../../../sources/bibliography.md#s3525)[[S5504]](../../../sources/bibliography.md#s5504) |
@@ -33,7 +33,7 @@
 > [!TIP]
 > **算例 —— 铜缆背板对买家价值几何。** 英伟达称，以铜缆替代光学可使每台 NVL72 节省约 20 kW [[S5515]](../../../sources/bibliography.md#s5515)，约为 GB200 机架峰值功耗（约 132 kW）的 15% [[S33021]](../../../sources/bibliography.md#s33021)。在电力受限的机房中，这意味着同样的电网接入可多部署约 15% 的机架。仅电费一项，按假设的 $0.08/kWh 计算，20 kW × 8,760 h × 5 年 ≈ 876 MWh ≈ 每机架 $70,000。每台 GB200 机架约 5,184 根铜缆对买家的价值，远超其在物料清单中所占的份额 [[S5517]](../../../sources/bibliography.md#s5517)，这正是安费诺等连接器厂商能够分享 NVLink 增长的原因。
 
-![双面板图。左：英伟达季度网络收入从 Q1FY24 的 $0.9B（估计）增至 Q2FY27 的约 $17.5B，为 Q1FY25 的 5.5 倍。右：网络业务占数据中心收入的比例在 Blackwell 计算产品爬坡期间降至 8%，随后随着 NVLink、Spectrum-X 和 InfiniBand 规模扩大而回升至约 20%。](../../../assets/charts/06-networking-revenue-and-share.svg)
+![双面板图。左：英伟达季度网络收入从 Q1FY24 的 $0.9B（估计）增至 Q3FY27 的约 $21.0B，为 Q1FY25 的 6.6 倍。右：网络业务占数据中心收入的比例在 Blackwell 算力产品爬坡期间降至 8%，随后随 NVLink、Spectrum-X 与 InfiniBand 放量升至约 20%。](../../../assets/charts/06-networking-revenue-and-share.svg)
 
 <details>
 <summary>🔧 技术细节：重定时器与 AEC 的适用与不适用场景</summary>
@@ -44,7 +44,7 @@
 
 ## 供应商、合作伙伴与私营公司
 
-**NVLink Fusion 首发合作伙伴**包括联发科（MediaTek）、美满电子、世芯（Alchip）和 Astera Labs（定制芯片与互连），新思科技和楷登电子（IP），以及高通和富士通（Fujitsu）（CPU）[[S217]](../../../sources/bibliography.md#s217)[[S90031]](../../../sources/bibliography.md#s90031)。随后又有 Arm Neoverse 支持（2025 年 11 月）、AWS Trainium4（2025 年 12 月）以及英伟达对美满电子 $2B 的入股（2026 年 3 月）[[S219]](../../../sources/bibliography.md#s219)[[S518]](../../../sources/bibliography.md#s518)[[S218]](../../../sources/bibliography.md#s218)。其中多家同时支持开放阵营：Astera Labs 是 UALink 董事会成员 [[S5520]](../../../sources/bibliography.md#s5520)，美满电子则收购了 XConn 的 [PCIe](../../glossary.md#pcie)/CXL 交换芯片团队，为 UALink 时代的交换业务布局 [[S5508]](../../../sources/bibliography.md#s5508)[[S5510]](../../../sources/bibliography.md#s5510)。
+**NVLink Fusion 首发合作伙伴**包括联发科（MediaTek）、美满电子、世芯（Alchip）和 Astera Labs（定制芯片与互连），新思科技和楷登电子（IP），以及高通和富士通（Fujitsu）（CPU）[[S217]](../../../sources/bibliography.md#s217)[[S90031]](../../../sources/bibliography.md#s90031)。随后又有 Arm Neoverse 支持（2025 年 11 月）、AWS Trainium4（2025 年 12 月）以及英伟达对美满电子 $2B 的入股（2026 年 3 月）[[S219]](../../../sources/bibliography.md#s219)[[S518]](../../../sources/bibliography.md#s518)[[S218]](../../../sources/bibliography.md#s218)；d-Matrix 也称其 Raptor 芯片通过 Fusion 挂接 🟡 [[S91059]](../../../sources/bibliography.md#s91059)。其中多家同时支持开放阵营：Astera Labs 是 UALink 董事会成员 [[S5520]](../../../sources/bibliography.md#s5520)，美满电子则收购了 XConn 的 [PCIe](../../glossary.md#pcie)/CXL 交换芯片团队，为 UALink 时代的交换业务布局 [[S5508]](../../../sources/bibliography.md#s5508)[[S5510]](../../../sources/bibliography.md#s5510)；此后美满电子已把 UALink 团队转向以太网，称专用 UALink 交换机已不再有市场 🟡 [[S91074]](../../../sources/bibliography.md#s91074)。
 
 | 私营公司 | 业务 | 最近一次公开融资 | 为何重要 |
 |---|---|---|---|
@@ -83,7 +83,7 @@ flowchart LR
 - **交换芯片：** 规模最大、争夺最激烈的价值池；随每 GPU 交换芯片数（Rubin 中由 0.25 → 0.5）增长，由 Fusion 与年度迭代节奏守护 [[S332]](../../../sources/bibliography.md#s332)。
 - **SerDes IP：** 收入规模小，但能力具有决定性；Alphawave、Celestial AI 和 Enfabrica 均已被收编。
 - **铜缆互连：** 在两大阵营中都随出货量增长。
-- **光学：** 押注 2028 年多机架域的期权；Ayar Labs、Lightmatter 和美满电子正受到两大阵营的争相拉拢 🔴。
+- **光学：** 押注 2028 年多机架域的期权；Ayar Labs、Lightmatter 和美满电子正受到两大阵营的争相拉拢 🔴；美满电子尚待完成的约 $115B Lumentum 收购将为其补上激光器 [[S91076]](../../../sources/bibliography.md#s91076)。
 
 ## 🎯 企业发展视角
 
@@ -139,3 +139,8 @@ flowchart LR
 - [**S90048**](../../../sources/bibliography.md#s90048) Converge Digest, *NVIDIA debuts Spectrum-X and Quantum-X Photonics switches*, 2025-03-18. [Link](https://convergedigest.com/nvidia-debuts-spectrum-x-and-quantum-x-photonics-switches/)
 - [**S90051**](../../../sources/bibliography.md#s90051) SDxCentral, *UALink Consortium takes another swing at Nvidia's NVLink supremacy with specification 2.0*, 2026-04. [Link](https://www.sdxcentral.com/news/ualink-consortium-takes-another-swing-at-nvidias-nvlink-supremacy-with-specification-20/)
 - [**S90060**](../../../sources/bibliography.md#s90060) Qualcomm, *Qualcomm Dragonfly AI300 (product page)*, 2026-06. [Link](https://www.qualcomm.com/data-center/products/qualcomm-dragonfly-ai300)
+- [**S91001**](../../../sources/bibliography.md#s91001) NVIDIA Newsroom, *NVIDIA Announces Financial Results for Third Quarter Fiscal 2027*, 2026-11-17. [Link](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027)
+- [**S91004**](../../../sources/bibliography.md#s91004) Yahoo Finance, *NVIDIA (NVDA) Q3 2027 Earnings Call Transcript*, 2026-11-18. [Link](https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-q3-2027-earnings-152811353.html)
+- [**S91059**](../../../sources/bibliography.md#s91059) SiliconANGLE, *Raptor chip stacks 3D DRAM to tackle inference memory limits*, 2026-11-19. [Link](https://siliconangle.com/2026/11/19/raptor-chip-stacks-3d-dram-tackle-inference-memory-limits-sc26/)
+- [**S91074**](../../../sources/bibliography.md#s91074) 24/7 Wall St., *Astera Labs Stock Sinks After Marvell's CEO Says There's "No Longer a Market" for UALink Switches*, 2026-12-01. [Link](https://247wallst.com/investing/2026/12/02/astera-labs-stock-sinks-after-marvells-ceo-says-theres-no-longer-a-market-for-ualink-switches/)
+- [**S91076**](../../../sources/bibliography.md#s91076) U.S. SEC (EDGAR), *Lumentum Form 8-K exhibit 99.1: Marvell to acquire Lumentum (joint press release)*, 2026-11-02. [Link](https://www.sec.gov/Archives/edgar/data/0001633978/000119312526442758/d163169dex991.htm)

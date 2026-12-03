@@ -1,6 +1,6 @@
 # P5 · Chip economics 101
 
-<sub>Primer P5 · Wafers, yields, the reticle limit, chiplets, packaging, HBM and cost per FLOP · ~22 min read · Last verified: 2026-11-05</sub>
+<sub>Primer P5 · Wafers, yields, the reticle limit, chiplets, packaging, HBM and cost per FLOP · ~22 min read · Last verified: 2026-12-03</sub>
 
 > [!NOTE]
 > **Start here if you know spreadsheets and finance, not chips.** This primer turns a GPU into a
@@ -344,7 +344,7 @@ analyst estimates bracket it.
 > that NVIDIA earns ~1,000% on an H100 is just $25–30K ÷ ~$3,320 [[S35025]](../sources/bibliography.md#s35025). In gross-margin terms
 > that is (27,500 − 3,320) / 27,500 ≈ **88%** at the chip level; for the B200 it is
 > (35,000 − 6,400) / 35,000 ≈ **82%** (Est.) [[S35020]](../sources/bibliography.md#s35020)[[S35026]](../sources/bibliography.md#s35026). NVIDIA's *reported* company gross
-> margin is lower — 75.0% in FY2025, 71.1% in FY2026 after a $4.5B H20 export charge, ~75% in Q2 FY2027 [[S416]](../sources/bibliography.md#s416)[[S402]](../sources/bibliography.md#s402)[[S444]](../sources/bibliography.md#s444)[[S405]](../sources/bibliography.md#s405) — for four reasons: (1) much of revenue is whole boards, [NVLink](../glossary.md#nvlink)
+> margin is lower — 75.0% in FY2025, 71.1% in FY2026 after a $4.5B H20 export charge, ~75% in Q2 FY2027 and 74.8% in Q3 FY2027, with 71–72% guided for Q4 on the initial Rubin ramp and memory costs [[S416]](../sources/bibliography.md#s416)[[S402]](../sources/bibliography.md#s402)[[S444]](../sources/bibliography.md#s444)[[S405]](../sources/bibliography.md#s405)[[S91001]](../sources/bibliography.md#s91001) — for four reasons: (1) much of revenue is whole boards, [NVLink](../glossary.md#nvlink)
 > switch trays, Grace/Vera CPUs, networking and rack components carrying lower margins than a bare
 > GPU; (2) inventory and purchase-commitment charges land in cost of revenue; (3) warranty, freight
 > and depreciation of test equipment; (4) new products ramp at lower yields. R&D is *not* in gross
@@ -559,3 +559,4 @@ Why does that spending translate into a near-monopoly on AI accelerators?
 - [**S35040**](../sources/bibliography.md#s35040) Silicon Analysts, *CoWoS packaging cost: chiplet vs monolithic (2026)*, 2026. [Link](https://siliconanalysts.com/analysis/cowos-packaging-cost-chiplet-vs-monolithic-2026)
 - [**S35042**](../sources/bibliography.md#s35042) HWCooling, *Nvidia Hopper GPU architecture revealed. 4nm die & 18432 shaders*, 2022-03. [Link](https://www.hwcooling.net/en/nvidia-hopper-gpu-architecture-revealed-4nm-die-18432-shaders/)
 - [**S90006**](../sources/bibliography.md#s90006) TweakTown, *Nvidia cuts Vera Rubin's memory bandwidth by up to 26% and AMD's Helios now leads in memory bandwidth*, 2026-10. [Link](https://www.tweaktown.com/news/114304/nvidia-cuts-vera-rubins-memory-bandwidth-by-up-to-26-percent-and-amds-helios-now-leads-in-memory-bandwidth/index.html)
+- [**S91001**](../sources/bibliography.md#s91001) NVIDIA Newsroom, *NVIDIA Announces Financial Results for Third Quarter Fiscal 2027*, 2026-11-17. [Link](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027)

@@ -3,14 +3,14 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/10-libraries-cuda-x/roadmap.md "English original")为准。
 
-<sub>第 10 层 · 软件库（CUDA-X） · 约 9 分钟阅读 · 最近核实：2026-11-05</sub>
+<sub>第 10 层 · 软件库（CUDA-X） · 约 9 分钟阅读 · 最近核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
 - **英伟达（NVIDIA）的软件库路线图紧跟芯片。** CUTLASS 4.8.0 和 [NCCL](../../glossary.md#nccl) 2.32.3 均于 2026-09-17 新增对 Rubin 的初步支持，距 Rubin 开始量产出货约六周 🟢 [[S10010]](../../../sources/bibliography.md#s10010)[[S10507]](../../../sources/bibliography.md#s10507)[[S500]](../../../sources/bibliography.md#s500)。
 - **NCCL 正在演变为一个面向推理与 MoE 的软件库：**设备端 API 与复制引擎集合通信（2.28，2025 年 10 月）、[GPU 发起式网络通信](../../glossary.md#gpu-initiated-networking)、专家并行软件包（2026 年 6 月），以及 Compute Fabric Transport（2.31，2026 年 8 月）🟢 [[S10507]](../../../sources/bibliography.md#s10507)。
 - **推理服务软件已经产品化：**[Dynamo](../../glossary.md#dynamo) 在 GTC 2026 上发布 1.0 版，v1.5.1（2026 年 10 月）是其首个提供企业级支持（Enterprise Support）的版本 🟢 [[S90066]](../../../sources/bibliography.md#s90066)[[S521]](../../../sources/bibliography.md#s521)。
-- **AMD 的发布频率与英伟达相当，但仍是追随者：**[ROCm](../../glossary.md#rocm) 从 7.0（2025 年 9 月）发展到 10.0（2026 年 8 月），但当 NCCL 已到 2.29 时，其 RCCL 仍只对应 NCCL 2.27 🟢 [[S586]](../../../sources/bibliography.md#s586)[[S10509]](../../../sources/bibliography.md#s10509)[[S10506]](../../../sources/bibliography.md#s10506)。
+- **AMD 的发布频率与英伟达相当，但仍是追随者：**[ROCm](../../glossary.md#rocm) 从 7.0（2025 年 9 月）发展到 10.2（2026 年 11 月），大约每六周一个版本，但当 NCCL 已到 2.29 时，其 RCCL 仍只对应 NCCL 2.27 🟢 [[S586]](../../../sources/bibliography.md#s586)[[S10509]](../../../sources/bibliography.md#s10509)[[S10506]](../../../sources/bibliography.md#s10506)[[S91033]](../../../sources/bibliography.md#s91033)。
 - **谷歌（Google）正在淘汰 [PyTorch](../../glossary.md#pytorch)/XLA**，代之以原生的 TorchTPU 栈（2026 年 10 月开源；原代码仓库于 2026-11-15 归档），其第八代 TPU 原生支持 [FP4](../../glossary.md#fp4) 🟢 [[S553]](../../../sources/bibliography.md#s553)[[S595]](../../../sources/bibliography.md#s595)[[S552]](../../../sources/bibliography.md#s552)。
 - **[Q7 · 路线图与变数]** 如果移植滞后接近于零，或者编译器让软件库变得可有可无，格局就会改变；如果英伟达能为 Rubin Ultra（2027 年）和 Feynman（2028 年）保持首日支持，格局就会维持 🟡 [[S507]](../../../sources/bibliography.md#s507)[[S90004]](../../../sources/bibliography.md#s90004)。
 
@@ -35,7 +35,7 @@ gantt
     section AMD
     ROCm 7.0 引入 AITER 与 FP4 🟢          :done, a1, 2025-09-16, 2025-10-30
     ROCm-DS 正式发布 hipDF 与 hipVS 🟢     :done, a2, 2025-10-15, 2026-03-31
-    ROCm 7.2 至 ROCm 10.0 🟢               :done, a3, 2026-01-21, 2026-08-26
+    ROCm 7.2 至 ROCm 10.2 🟢               :done, a3, 2026-01-21, 2026-11-18
     RCCL 移植 NCCL 2.28 🟡                 :a4, 2026-09-01, 2026-12-31
     MI500 软件支持 🟡                      :a5, 2027-01-01, 2027-12-31
     section 英特尔与 UXL
@@ -58,15 +58,17 @@ gantt
 | NCCL 设备端 API、GIN、复制引擎集合通信 | 2025 年 10 月 – 2026 年 8 月 | 已发布 | 🟢 | [[S10507]](../../../sources/bibliography.md#s10507)[[S10007]](../../../sources/bibliography.md#s10007) |
 | Dynamo 1.0 至 1.5.1（首个企业级支持版本） | 2026 年 3 月 – 10 月 | 已发布 | 🟢 | [[S90066]](../../../sources/bibliography.md#s90066)[[S521]](../../../sources/bibliography.md#s521) |
 | 搭配 NVQLink 的 CUDA-Q（17 家量子硬件厂商） | 2025 年 10 月起 | 逐步推出 | 🟢 | [[S10519]](../../../sources/bibliography.md#s10519) |
+| 太空计算平台软件库（GeoNeMo、cuGeo、cuRF） | GTC DC，2026-12-01 | 已宣布 | 🟢 | [[S91017]](../../../sources/bibliography.md#s91017)[[S91018]](../../../sources/bibliography.md#s91018) |
 | Rubin Ultra 软件库支持 | 2027 年下半年 | 计划中；有报道称 Kyber 推迟，英伟达否认 | 🟡 | [[S507]](../../../sources/bibliography.md#s507)[[S508]](../../../sources/bibliography.md#s508) |
 | Feynman 时代格式 | 2028 年 | 路线图 | 🔴 | [[S90004]](../../../sources/bibliography.md#s90004) |
 | ROCm 10.0 Core SDK | 2026 年 8 月 | 已发布 | 🟢 | [[S586]](../../../sources/bibliography.md#s586) |
+| ROCm 10.1.0 与 10.2.0 | 2026 年 10–11 月 | 已发布 | 🟢 | [[S91033]](../../../sources/bibliography.md#s91033) |
 | RCCL 对应 NCCL 2.28.3 | 列入 ROCm 7.11 计划；截至 2026-11-05 尚未出现在更新日志中 | 待定 | 🟡 | [[S10509]](../../../sources/bibliography.md#s10509) |
 | AMD MI500（2027 年）与 MI600（2028 年）软件 | 2027 – 2028 年 | 芯片已列入路线图 | 🟢 芯片 / 🔴 软件 | [[S538]](../../../sources/bibliography.md#s538)[[S541]](../../../sources/bibliography.md#s541) |
 | AMD 加入 UXL；oneDNN 成为 PyTorch x86 默认后端 | 2026 年 10 月 | 有报道 | 🟡 | [[S10542]](../../../sources/bibliography.md#s10542) |
 | TorchTPU 取代 PyTorch/XLA | 2026 年 10 月 – 11 月 | 已完成 | 🟢 | [[S553]](../../../sources/bibliography.md#s553)[[S595]](../../../sources/bibliography.md#s595) |
 | 华为 CANN 开源 | 2025 年 8 月起 | 进行中 | 🟡 | [[S10537]](../../../sources/bibliography.md#s10537) |
-| 搭配 NVLink Fusion 的 Trainium4 | 未定 | 已宣布 | 🔴 时间 | [[S90034]](../../../sources/bibliography.md#s90034) |
+| 搭配 NVLink Fusion 的 Trainium4 | 芯片目标为 2027 年下半年（AWS，2026-12-01） | 已宣布 | 🟢 芯片时间 / 🔴 软件时间 | [[S90034]](../../../sources/bibliography.md#s90034)[[S91077]](../../../sources/bibliography.md#s91077) |
 
 > [!TIP]
 > **算例 —— “首日支持”到底有多快。** Rubin 于 2026 年 8 月初开始量产出货 [[S500]](../../../sources/bibliography.md#s500)。以 8 月中旬为参考日期，CUTLASS 和 NCCL 对 Rubin 的支持约在 33 天后（2026-09-17）到来 [[S10010]](../../../sources/bibliography.md#s10010)[[S10507]](../../../sources/bibliography.md#s10507)。如果 Rubin Ultra 按计划于 2027 年下半年出货，同样约 1 个月的间隔意味着其软件库将在 2027 年底到位；若如报道所称 Kyber 推迟到 2028 年，两者将一同顺延 [[S507]](../../../sources/bibliography.md#s507)。
@@ -75,7 +77,7 @@ gantt
 
 NCCL 从 2.13（2022-07-11）发展到 2.32（2026-09-17）：约 50 个月内发布 19 个次版本，约每 2.6 个月一个 [[S10506]](../../../sources/bibliography.md#s10506)。近期版本瞄准推理与[混合专家模型（MoE）](../../glossary.md#mixture-of-experts)流量：能自行发起网络传输的 GPU 内核、释放计算单元的复制引擎集合通信、弹性通信器，以及专家并行软件包 [[S10507]](../../../sources/bibliography.md#s10507)（机制详见 [NCCL：隐形黏合剂](nccl-the-hidden-glue.md)）。AMD 如今发布 ROCm 功能版本的频率与英伟达发布 [CUDA](../../glossary.md#cuda) 版本相当，每年 3–4 个，但其中很多内容是对英伟达数月前已发布功能的移植 [[S586]](../../../sources/bibliography.md#s586)[[S10509]](../../../sources/bibliography.md#s10509)。
 
-![双面板图。左：CUDA 主版本从 1.0（2007 年）到 13.0（2025 年），ROCm 主版本从 1.0（2016 年）到 10.0（2026 年），CUDA 领先起步 9 年。右：2023–2026 年每年功能版本数——CUDA 分别为 3、3、4、4，ROCm 分别为 4、3、3、3——节奏大致相当。](../../../assets/charts/09-cuda-vs-rocm-release-cadence.svg)
+![两个面板。左：CUDA 大版本从 1.0（2007 年）到 13.0（2025 年），ROCm 大版本从 1.0（2016 年）到 10.0（2026 年），CUDA 领先 9 年起步。右：2023–2026 年每年的功能版本数——CUDA 分别为 3、3、4、4，ROCm 分别为 4、3、3、5——发布节奏大致相当。](../../../assets/charts/09-cuda-vs-rocm-release-cadence.svg)
 
 > [!TIP]
 > **算例 —— 以日历时间衡量的追随者差距。** ROCm 7.2.0（2026-01-21）随附的 RCCL 仍只对应 NCCL 2.27.7，而后者的标签日期为 2025-07-24：早了 181 天，此时 NCCL 已发布 2.28 和 2.29 [[S10509]](../../../sources/bibliography.md#s10509)[[S10506]](../../../sources/bibliography.md#s10506)[[S586]](../../../sources/bibliography.md#s586)。在 12 个月的 GPU 周期下，98 天的滞后（ROCm 7.1）意味着 AMD 客户在每个周期中约有 27% 的时间用不上新的集合通信功能；若滞后缩短至 30 天，这一比例将降至约 8%。
@@ -143,3 +145,7 @@ CUTLASS 4.8.0 以 SM107 作为 Rubin 的目标架构，新增 [FP8](../../glossa
 - [**S90034**](../../../sources/bibliography.md#s90034) NAND Research, *AWS releases Trainium3, teases Trainium4*, 2025-12. [Link](https://nand-research.com/research-note-aws-releases-trainium3-teases-trainium4/4/)
 - [**S90057**](../../../sources/bibliography.md#s90057) StorageReview, *Qualcomm unveils Dragonfly data center roadmap: C1000 CPU, AI300 accelerator and Modular acquisition*, 2026-06-24. [Link](https://www.storagereview.com/es/news/qualcomm-unveils-dragonfly-data-center-roadmap-c1000-cpu-ai300-accelerator-and-modular-acquisition)
 - [**S90066**](../../../sources/bibliography.md#s90066) HPCwire (NVIDIA press release), *NVIDIA enters production with Dynamo, the broadly adopted inference operating system for AI factories*, 2026-03-17. [Link](https://www.hpcwire.com/aiwire/tag/dynamo-1-0/)
+- [**S91017**](../../../sources/bibliography.md#s91017) NVIDIA Blog, *NVIDIA's Ian Buck: America's AI Factories Are Being Built at Home and Headed to Orbit*, 2026-12-01. [Link](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/)
+- [**S91018**](../../../sources/bibliography.md#s91018) Yahoo Finance, *Nvidia debuts space-based AI server for orbital data centers designed with SpaceX*, 2026-12-01. [Link](https://finance.yahoo.com/technology/article/nvidia-debuts-space-based-ai-server-for-orbital-data-centers-at-gtc-dc-event-100000888.html)
+- [**S91033**](../../../sources/bibliography.md#s91033) AMD (ROCm documentation), *ROCm release history*, 2026-11-18. [Link](https://rocm.docs.amd.com/en/latest/release/versions.html)
+- [**S91077**](../../../sources/bibliography.md#s91077) Amazon, *AWS Trainium3SR AI inference chip (re:Invent 2026 explainer)*, 2026-12-01. [Link](https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip)

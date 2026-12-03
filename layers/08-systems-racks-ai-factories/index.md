@@ -1,6 +1,6 @@
 # Layer 08 — Systems, racks and AI factories
 
-<sub>Layer 08 of 12 · how chips become racks, racks become AI factories, and why power now sets the pace · ~8 min read · Last verified: 2026-11-05</sub>
+<sub>Layer 08 of 12 · how chips become racks, racks become AI factories, and why power now sets the pace · ~8 min read · Last verified: 2026-12-03</sub>
 
 ## ⚡ The Executive Take
 
@@ -86,7 +86,7 @@ mindmap
 | Q4 | Source of advantage? | Integration of silicon, NVLink, power and cooling into one annual rack design, plus an ODM ecosystem building to it [[S3014]](../../sources/bibliography.md#s3014) | [History and how built](history-and-how-built.md) |
 | Q5 | Strongest challenger? | AMD Helios rack (72 MI455X, 31 TB HBM4) from H2 2026; Google TPU pods at 9,216 chips [[S90021]](../../sources/bibliography.md#s90021)[[S350]](../../sources/bibliography.md#s350) | [Competition](competition.md) |
 | Q6 | Replication cost? | Years and billions: AMD paid $4.9B for ZT Systems' rack-design team [[S8527]](../../sources/bibliography.md#s8527) | [History and how built](history-and-how-built.md) |
-| Q7 | Roadmap? | Vera Rubin ramp Q4 2026; Kyber NVL144 ~600 kW in H2 2027 (slip reported); 800 V DC rows in 2027 [[S90009]](../../sources/bibliography.md#s90009)[[S305]](../../sources/bibliography.md#s305)[[S309]](../../sources/bibliography.md#s309)[[S90063]](../../sources/bibliography.md#s90063) | [Roadmap](roadmap.md) |
+| Q7 | Roadmap? | Vera Rubin shipping (~$20B in Q3 FY2027), volume Q4 2026; Kyber NVL144 ~600 kW in H2 2027 (slip reported); 800 V DC rows in 2027; orbital Kyber Galaxy from 2027 🔴 [[S90009]](../../sources/bibliography.md#s90009)[[S305]](../../sources/bibliography.md#s305)[[S309]](../../sources/bibliography.md#s309)[[S90063]](../../sources/bibliography.md#s90063)[[S91001]](../../sources/bibliography.md#s91001)[[S91017]](../../sources/bibliography.md#s91017) | [Roadmap](roadmap.md) |
 | Q8 | Value pools and M&A? | NVIDIA ~$35B of a $50–60B gigawatt; ODMs ~2–3% margins; power, cooling and facility vendors take the rest [[S398]](../../sources/bibliography.md#s398)[[S332]](../../sources/bibliography.md#s332) | [Value chain and corp dev](value-chain-and-corp-dev.md) |
 
 ## Pages in this layer
@@ -151,3 +151,5 @@ The rack packages [layer 05](../05-scale-up-nvlink-nvswitch/index.md)'s NVLink s
 - [**S90021**](../../sources/bibliography.md#s90021) Igor's Lab, *AMD Helios in production: MI455X, EPYC Venice and OpenAI challenge Nvidia AI racks*, 2026. [Link](https://www.igorslab.de/en/amd-helios-in-production-mi455x-epyc-venice-openai-challenge-nvidia-ai-racks/)
 - [**S90061**](../../sources/bibliography.md#s90061) DatacenterDynamics, *NVIDIA prepares data center industry for 1MW racks and 800 volt DC power architectures*, 2025-10. [Link](https://www.datacenterdynamics.com/en/news/nvidia-prepares-data-center-industry-for-1mw-racks-and-800-volt-dc-power-architectures/)
 - [**S90063**](../../sources/bibliography.md#s90063) Converge Digest, *The megawatt shift: NVIDIA's 800 VDC strategy*, 2026. [Link](https://convergedigest.com/the-megawatt-shift-nvidias-800-vdc-strategy/)
+- [**S91001**](../../sources/bibliography.md#s91001) NVIDIA Newsroom, *NVIDIA Announces Financial Results for Third Quarter Fiscal 2027*, 2026-11-17. [Link](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027)
+- [**S91017**](../../sources/bibliography.md#s91017) NVIDIA Blog, *NVIDIA's Ian Buck: America's AI Factories Are Being Built at Home and Headed to Orbit*, 2026-12-01. [Link](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/)

@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/04-cpu-grace-vera/value-chain-and-corp-dev.md "English original")为准。
 
-<sub>第 04 层 · CPU（Grace、Vera）· 阅读约 10 分钟 · 最近核实：2026-11-05</sub>
+<sub>第 04 层 · CPU（Grace、Vera）· 阅读约 10 分钟 · 最近核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
@@ -75,6 +75,7 @@ Arm 通过推动授权客户从 Armv8 升级到 Armv9 再到计算子系统（�
 | Akeana | 最高可达数据中心级的 RISC-V 核心 IP | 成立时融资 $100M+（2024 年）[[S4533]](../../../sources/bibliography.md#s4533) | 一个可授权的非 Arm 核心选项 |
 | Ventana（现属高通） | RISC-V 服务器 CPU 芯粒 | 2025 年 12 月被收购，条款未披露 [[S4512]](../../../sources/bibliography.md#s4512) | RISC-V 服务器团队正被陆续吸收 |
 | Rivos（现属 Meta） | RISC-V CPU 与加速器团队 | 2025 年被收购，金额未披露；此前曾寻求以约 $2B 估值融资 $500M [[S4518]](../../../sources/bibliography.md#s4518) | 超大规模云厂商直接收购 CPU 人才 |
+| Nuvacore | AI 数据中心 CPU（前 NUVIA 创始人创立；Arm 计划投资） | 正以 >$2.2B 估值融资 >$200M（2026 年 11 月）🟡 [[S91060]](../../../sources/bibliography.md#s91060) | 投资者仍在资助新的服务器 CPU 团队 |
 
 > [!TIP]
 > **算例 —— CPU 项目的成本与初创公司的融资额对比。** Tenstorrent 的 $693M D 轮加上据报道的 $1.5B 融资，合计约 $2.2B [[S4534]](../../../sources/bibliography.md#s4534)[[S4535]](../../../sources/bibliography.md#s4535)，处于本资料库估计的打造一颗有竞争力定制核心所需的约 $1.5–3B 区间之内（[发展历程页面](history-and-how-built.md)）。SiPearl 的 €130M A 轮小了一个数量级，这与其采用授权 Neoverse V1 核心、2026 年才首次上电的情况相符 [[S4531]](../../../sources/bibliography.md#s4531)[[S4532]](../../../sources/bibliography.md#s4532)。
@@ -147,3 +148,4 @@ Arm 通过推动授权客户从 Armv8 升级到 Armv9 再到计算子系统（�
 - [**S35003**](../../../sources/bibliography.md#s35003) TechNode, *TSMC sets 2nm wafer price at $30,000, far below earlier 50% increase speculation*, 2025-10-09. [Link](https://technode.com/2025/10/09/tsmc-sets-2nm-wafer-price-at-30000-far-below-earlier-50-increase-speculation/)
 - [**S35006**](../../../sources/bibliography.md#s35006) Silicon Analysts, *Semiconductor Wafer Pricing by Process Node (2026)*, 2026. [Link](https://siliconanalysts.com/data/wafer-pricing)
 - [**S90011**](../../../sources/bibliography.md#s90011) Nasdaq (Zacks), *NVIDIA Q2 earnings beat on Blackwell Ultra and Data Center strength*, 2026-08-27. [Link](https://www.nasdaq.com/articles/nvidia-q2-earnings-beat-blackwell-ultra-data-center-strength)
+- [**S91060**](../../../sources/bibliography.md#s91060) Bloomberg, *Nuvacore Raises $200 Million, Reaches $2.2 Billion Valuation*, 2026-11-30. [Link](https://www.bloomberg.com/news/articles/2026-11-30/chip-startup-nuvacore-valued-at-2-2-billion-in-fundraising-push)

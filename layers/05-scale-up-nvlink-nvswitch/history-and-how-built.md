@@ -1,6 +1,6 @@
 # Scale-up (NVLink, NVSwitch): History and how NVIDIA built it
 
-<sub>Layer 05 · Scale-up (NVLink, NVSwitch) · ~11 min read · Last verified: 2026-11-05</sub>
+<sub>Layer 05 · Scale-up (NVLink, NVSwitch) · ~11 min read · Last verified: 2026-12-03</sub>
 
 ## ⚡ The Executive Take
 
@@ -77,7 +77,7 @@ NVLink 5 switches had 72 ports [[S207]](../../sources/bibliography.md#s207). The
 
 ## Replication cost
 
-**[Q6 · Replication cost]** [UALink](../../glossary.md#ualink) is the best natural experiment: AMD, Broadcom, Cisco, Google, HPE, Intel, Meta and Microsoft formed it in May 2024 [[S5519]](../../sources/bibliography.md#s5519), published specs in April 2025 and April 2026 and expects products in 2027 🟡 [[S573]](../../sources/bibliography.md#s573)[[S574]](../../sources/bibliography.md#s574)[[S90051]](../../sources/bibliography.md#s90051), with more than 65 members [[S5521]](../../sources/bibliography.md#s5521). Deals price the parts: Upscale AI raised $200M for one UALink switch [[S5506]](../../sources/bibliography.md#s5506), Qualcomm paid ~$2.4B for Alphawave's SerDes IP [[S4514]](../../sources/bibliography.md#s4514) and AMD paid $4.9B for ZT Systems (August 2024), keeping its rack design team and reselling manufacturing to Sanmina for up to ~$3B [[S5527]](../../sources/bibliography.md#s5527); Helios shipped about two years later [[S90020]](../../sources/bibliography.md#s90020).
+**[Q6 · Replication cost]** [UALink](../../glossary.md#ualink) is the best natural experiment: AMD, Broadcom, Cisco, Google, HPE, Intel, Meta and Microsoft formed it in May 2024 [[S5519]](../../sources/bibliography.md#s5519), published specs in April 2025 and April 2026 and expects products in 2027 🟡 [[S573]](../../sources/bibliography.md#s573)[[S574]](../../sources/bibliography.md#s574)[[S90051]](../../sources/bibliography.md#s90051), with more than 65 members [[S5521]](../../sources/bibliography.md#s5521); yet Marvell now says dedicated UALink switches have no market and is moving customers to UALink-over-Ethernet 🟡 [[S91074]](../../sources/bibliography.md#s91074). Deals price the parts: Upscale AI raised $200M for one UALink switch [[S5506]](../../sources/bibliography.md#s5506), Qualcomm paid ~$2.4B for Alphawave's SerDes IP [[S4514]](../../sources/bibliography.md#s4514) and AMD paid $4.9B for ZT Systems (August 2024), keeping its rack design team and reselling manufacturing to Sanmina for up to ~$3B [[S5527]](../../sources/bibliography.md#s5527); Helios shipped about two years later [[S90020]](../../sources/bibliography.md#s90020).
 
 | Building block | Fastest path for a rival | Time | Dollars (evidence) | Talent |
 |---|---|---|---|---|
@@ -146,3 +146,4 @@ NVLink 5 switches had 72 ports [[S207]](../../sources/bibliography.md#s207). The
 - [**S5527**](../../sources/bibliography.md#s5527) Evertiq, *AMD completes sale of ZT Systems manufacturing unit to Sanmina*, 2025-10-27. [Link](https://evertiq.com/design/2025-10-27-amd-completes-sale-of-zt-systems-manufacturing-unit-to-sanmina)
 - [**S90020**](../../sources/bibliography.md#s90020) Shacknews, *AMD Helios AI rack system on track for initial shipments in Q3 2026*, 2026. [Link](https://www.shacknews.com/article/150249/amd-helios-ai-system-shipping-q3-2026)
 - [**S90051**](../../sources/bibliography.md#s90051) SDxCentral, *UALink Consortium takes another swing at Nvidia's NVLink supremacy with specification 2.0*, 2026-04. [Link](https://www.sdxcentral.com/news/ualink-consortium-takes-another-swing-at-nvidias-nvlink-supremacy-with-specification-20/)
+- [**S91074**](../../sources/bibliography.md#s91074) 24/7 Wall St., *Astera Labs Stock Sinks After Marvell's CEO Says There's "No Longer a Market" for UALink Switches*, 2026-12-01. [Link](https://247wallst.com/investing/2026/12/02/astera-labs-stock-sinks-after-marvells-ceo-says-theres-no-longer-a-market-for-ualink-switches/)

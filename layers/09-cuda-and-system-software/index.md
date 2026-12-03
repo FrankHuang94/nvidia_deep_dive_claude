@@ -1,6 +1,6 @@
 # Layer 09 — CUDA and system software
 
-<sub>Layer 09 of 12 · programming model, compiler, runtime, driver and tools between AI frameworks and NVIDIA GPUs · ~6 min read · Last verified: 2026-11-05</sub>
+<sub>Layer 09 of 12 · programming model, compiler, runtime, driver and tools between AI frameworks and NVIDIA GPUs · ~6 min read · Last verified: 2026-12-03</sub>
 
 ## ⚡ The Executive Take
 
@@ -8,7 +8,7 @@
 - **The moat is the long tail.** CUDA is native in all 12 major frameworks and engines tracked here (36/36); [ROCm](../../glossary.md#rocm) scores 26 and Qualcomm Cloud AI 4 [[S587]](../../sources/bibliography.md#s587)[[S580]](../../sources/bibliography.md#s580)[[S586]](../../sources/bibliography.md#s586)[[S596]](../../sources/bibliography.md#s596).
 - **Day 0 shows it.** DeepSeek-V4-Pro ran natively on CUDA at release. AMD MI355X took 8 days for [FP4](../../glossary.md#fp4) and 27 to serve at 50 tokens/s per user, and still trailed B200 ~5× [[S633]](../../sources/bibliography.md#s633)[[S631]](../../sources/bibliography.md#s631).
 - **Kernels need rewriting for every GPU, even NVIDIA's.** FlashAttention-2 fell from up to 73% of A100 peak to 35% on H100 until FA3 hit 75% [[S9002]](../../sources/bibliography.md#s9002)[[S9003]](../../sources/bibliography.md#s9003). FA4 reaches 71% on B200 [[S9004]](../../sources/bibliography.md#s9004).
-- **Erosion is real.** torch.compile and [Triton](../../glossary.md#triton) run on NVIDIA and AMD [[S9021]](../../sources/bibliography.md#s9021)[[S578]](../../sources/bibliography.md#s578), ROCm reached 10.0 [[S586]](../../sources/bibliography.md#s586), and Qualcomm closed its ~$3.9B Modular (Mojo/MAX) purchase on 2026-07-29 [[S90057]](../../sources/bibliography.md#s90057)[[S9511]](../../sources/bibliography.md#s9511).
+- **Erosion is real.** torch.compile and [Triton](../../glossary.md#triton) run on NVIDIA and AMD [[S9021]](../../sources/bibliography.md#s9021)[[S578]](../../sources/bibliography.md#s578), ROCm reached 10.2 in November 2026 [[S586]](../../sources/bibliography.md#s586)[[S91033]](../../sources/bibliography.md#s91033), and Qualcomm closed its ~$3.9B Modular (Mojo/MAX) purchase on 2026-07-29 [[S90057]](../../sources/bibliography.md#s90057)[[S9511]](../../sources/bibliography.md#s9511).
 - **Weakness and strongest challenger:** the biggest buyers can afford to leave. Anthropic committed to up to 1M TPUs [[S653]](../../sources/bibliography.md#s653) and OpenAI to 6 GW of AMD GPUs [[S546]](../../sources/bibliography.md#s546). 🔴 We score lock-in at 2.75/5 for frontier labs vs 4.5 for enterprises.
 - **NVIDIA's counter is Python:** cuTile and CuTe DSL meet developers where Triton and Mojo compete [[S9007]](../../sources/bibliography.md#s9007)[[S9030]](../../sources/bibliography.md#s9030).
 
@@ -139,3 +139,4 @@ mindmap
 - [**S9517**](../../sources/bibliography.md#s9517) TechSpot, *Nvidia's AI chips already make billions; now Jensen Huang wants $2,000 per GPU in annual software fees*, 2026-10. [Link](https://www.techspot.com/news/114333-nvidia-ai-chips-already-make-billions-now-jensen.html)
 - [**S90028**](../../sources/bibliography.md#s90028) TechRepublic, *Qualcomm unveils AI chips to rival Nvidia, AMD*, 2025-10-27. [Link](https://techrepublic.com/article/news-qualcomm-unveils-ai-chips-to-rival-nvidia-amd)
 - [**S90057**](../../sources/bibliography.md#s90057) StorageReview, *Qualcomm unveils Dragonfly data center roadmap: C1000 CPU, AI300 accelerator and Modular acquisition*, 2026-06-24. [Link](https://www.storagereview.com/es/news/qualcomm-unveils-dragonfly-data-center-roadmap-c1000-cpu-ai300-accelerator-and-modular-acquisition)
+- [**S91033**](../../sources/bibliography.md#s91033) AMD (ROCm documentation), *ROCm release history*, 2026-11-18. [Link](https://rocm.docs.amd.com/en/latest/release/versions.html)

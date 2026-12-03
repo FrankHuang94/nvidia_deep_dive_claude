@@ -3,15 +3,15 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/05-scale-up-nvlink-nvswitch/competition.md "English original")为准。
 
-<sub>第 05 层 · 纵向扩展（NVLink、NVSwitch）· 约 13 分钟阅读 · 最后核实：2026-11-05</sub>
+<sub>第 05 层 · 纵向扩展（NVLink、NVSwitch）· 约 13 分钟阅读 · 最后核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
 - **决定[纵向扩展（scale-up）](../../glossary.md#scale-up)竞争胜负的三要素：** 每个加速器的带宽、域规模，以及内存式的加载与存储。英伟达的 Vera Rubin [NVL72](../../glossary.md#nvl72) 提供 72 颗 GPU、每颗 3.0 TB/s，低于发布时宣布的 3.6 TB/s [[S200]](../../../sources/bibliography.md#s200)[[S201]](../../../sources/bibliography.md#s201)。
 - **[Q5 · 最强挑战者]** AMD 的 Helios 借助博通（Broadcom）Tomahawk 6 以太网交换机承载 UALink，以 260 TB/s（每 GPU 3.6 TB/s）连接 72 颗 MI455X [[S226]](../../../sources/bibliography.md#s226)[[S5523]](../../../sources/bibliography.md#s5523)；首批机架约在 2026 年第三季度末出货，而 NVL72 早在 2024 年底即已出货 [[S90020]](../../../sources/bibliography.md#s90020)[[S121]](../../../sources/bibliography.md#s121)。
 - **在域规模上英伟达落后：** 一个谷歌 Ironwood pod 容纳 9,216 颗 TPU（为 NVL72 的 128 倍），华为目标为 8,192 颗 NPU，二者均采用多跳环面或光互连网络，每芯片带宽为 1.2–2.4 TB/s 🟡 [[S232]](../../../sources/bibliography.md#s232)[[S249]](../../../sources/bibliography.md#s249)。
-- **开放标准姗姗来迟：** [UALink](../../glossary.md#ualink) 1.0（2025 年 4 月）和 2.0（2026 年 4 月）仅停留在纸面上；产品将于 2027 年跟进 🟡 [[S573]](../../../sources/bibliography.md#s573)[[S574]](../../../sources/bibliography.md#s574)[[S90051]](../../../sources/bibliography.md#s90051)。以太网纵向扩展芯片则已出货：Tomahawk Ultra 自 2025 年 7 月起供货 [[S275]](../../../sources/bibliography.md#s275)。
-- **客户在分散押注。** AWS Trainium4 将采用 [NVLink Fusion](../../glossary.md#nvlink-fusion)，而高通的 Dragonfly AI300（2028 年）选择了 UALink 与 [ESUN](../../glossary.md#esun)，尽管其服务器 CPU 采用 [NVLink](../../glossary.md#nvlink) Fusion 🟢 [[S518]](../../../sources/bibliography.md#s518)[[S90060]](../../../sources/bibliography.md#s90060)[[S90031]](../../../sources/bibliography.md#s90031)。
+- **开放标准姗姗来迟：** [UALink](../../glossary.md#ualink) 1.0（2025 年 4 月）和 2.0（2026 年 4 月）仅停留在纸面上；产品将于 2027 年跟进 🟡 [[S573]](../../../sources/bibliography.md#s573)[[S574]](../../../sources/bibliography.md#s574)[[S90051]](../../../sources/bibliography.md#s90051)。以太网纵向扩展芯片则已出货：Tomahawk Ultra 自 2025 年 7 月起供货 [[S275]](../../../sources/bibliography.md#s275)。美满电子（Marvell）现称专用 UALink 交换机“已不再有市场”，正把客户转向基于以太网的 UALink 🟡 [[S91074]](../../../sources/bibliography.md#s91074)。
+- **客户在分散押注。** AWS Trainium4（目标现为 2027 年下半年 [[S91077]](../../../sources/bibliography.md#s91077)）将采用 [NVLink Fusion](../../glossary.md#nvlink-fusion)，不过有一份二手摘要称其混用 UALink 与 Fusion 🔴 [[S91078]](../../../sources/bibliography.md#s91078)；而高通的 Dragonfly AI300（2028 年）选择了 UALink 与 [ESUN](../../glossary.md#esun)，尽管其服务器 CPU 采用 [NVLink](../../glossary.md#nvlink) Fusion 🟢 [[S518]](../../../sources/bibliography.md#s518)[[S90060]](../../../sources/bibliography.md#s90060)[[S90031]](../../../sources/bibliography.md#s90031)。
 - **英伟达的弱点：** 铜缆域局限于单个机架。144 GPU 的 Kyber 机架计划于 2027 年下半年推出，但有报道称可能推迟至 2028 年，英伟达对此予以否认 🟡 [[S5517]](../../../sources/bibliography.md#s5517)[[S507]](../../../sources/bibliography.md#s507)[[S508]](../../../sources/bibliography.md#s508)。
 
 ![对数刻度横向柱状图，展示各厂商纵向扩展域规模：英伟达 NVL72 目前为 72 颗 GPU，Kyber NVL144 与 NVL576 于 2027 年、NVL1152 于 2028 年（路线图）；AMD Helios 为 72；AWS Trn3 UltraServer 为 144；华为 CloudMatrix 384 与 Atlas 950 为 8,192（2026 年第四季度）；谷歌 Ironwood 为 9,216、TPU 8t 为 9,600 颗芯片，但 TPU pod 是多跳环面，而非交换式全互连；UALink 1.0 允许 1,024。](../../../assets/charts/05-scale-up-domain-size-by-vendor.svg)
@@ -59,7 +59,7 @@ AMD 以 72 GPU 的交换式机架，取代了 MI355X 无交换芯片的 8 GPU [I
 
 ### AWS：先 NeuronLink，后 NVLink Fusion
 
-Trn3 UltraServer 通过 NeuronSwitch-v1 以每芯片 2 TB/s 连接 144 颗 Trainium3 芯片，而上一代是以环面连接的 64 颗 Trainium2 芯片 [[S242]](../../../sources/bibliography.md#s242)[[S244]](../../../sources/bibliography.md#s244)。**最有力的论据：** 自研的 144 芯片交换式域。**转折：** Trainium4 采用 NVLink Fusion 和英伟达 MGX 机架，选择购买英伟达的互连网络，而非继续扩展自家方案 [[S518]](../../../sources/bibliography.md#s518)[[S519]](../../../sources/bibliography.md#s519)。
+Trn3 UltraServer 通过 NeuronSwitch-v1 以每芯片 2 TB/s 连接 144 颗 Trainium3 芯片，而上一代是以环面连接的 64 颗 Trainium2 芯片 [[S242]](../../../sources/bibliography.md#s242)[[S244]](../../../sources/bibliography.md#s244)。**最有力的论据：** 自研的 144 芯片交换式域。**转折：** Trainium4 采用 NVLink Fusion 和英伟达 MGX 机架，选择购买英伟达的互连网络，而非继续扩展自家方案 [[S518]](../../../sources/bibliography.md#s518)[[S519]](../../../sources/bibliography.md#s519)。AWS 现将 Trainium4 的目标定为 2027 年下半年推出，算力为 Trainium3 的 10 倍、内存带宽为 5 倍，但未说明是按单芯片还是按机架计 [[S91077]](../../../sources/bibliography.md#s91077)。
 
 ### 华为：UnifiedBus（灵衢）
 
@@ -102,7 +102,7 @@ quadrantChart
 ## 🎯 企业发展视角
 
 1. 如果 UALink 产品如报道所言于 2027 年推出，商用交换芯片厂商（博通、美满电子、Upscale AI）能以多快的速度在价格上压低英伟达的交换托盘？[SerDes](../../glossary.md#serdes) 又由谁供应？
-2. Helios 表明 UALink 如今就能在以太网交换机上运行。这会让原生 UALink 交换芯片沦为搁浅投资，还是成为日后的降本步骤？
+2. Helios 表明 UALink 如今就能在以太网交换机上运行，而美满电子已退出专用 UALink 交换机 🟡 [[S91074]](../../../sources/bibliography.md#s91074)。这会让原生 UALink 交换芯片沦为搁浅投资，还是成为日后的降本步骤？
 3. 高通（仅基于公开信息）在 CPU 上采用 NVLink Fusion，在 2028 年的加速器上采用 UALink/ESUN [[S90031]](../../../sources/bibliography.md#s90031)[[S90060]](../../../sources/bibliography.md#s90060)。同时押注两种互连网络，在工程上要付出多少代价，又能换来哪些选择权？
 4. 环面与光互连 pod 在域规模上胜出：与同时服务两大阵营的光学供应商之间，是否存在合作机会？
 
@@ -153,3 +153,6 @@ quadrantChart
 - [**S90031**](../../../sources/bibliography.md#s90031) ServeTheHome, *NVIDIA announces NVLink Fusion bringing NVLink to third-party CPUs and accelerators*, 2025-05-19. [Link](https://www.servethehome.com/nvidia-announces-nvlink-fusion-bringing-nvlink-to-third-party-cpus-and-accelerators/nvlink-fusion-partners/)
 - [**S90051**](../../../sources/bibliography.md#s90051) SDxCentral, *UALink Consortium takes another swing at Nvidia's NVLink supremacy with specification 2.0*, 2026-04. [Link](https://www.sdxcentral.com/news/ualink-consortium-takes-another-swing-at-nvidias-nvlink-supremacy-with-specification-20/)
 - [**S90060**](../../../sources/bibliography.md#s90060) Qualcomm, *Qualcomm Dragonfly AI300 (product page)*, 2026-06. [Link](https://www.qualcomm.com/data-center/products/qualcomm-dragonfly-ai300)
+- [**S91074**](../../../sources/bibliography.md#s91074) 24/7 Wall St., *Astera Labs Stock Sinks After Marvell's CEO Says There's "No Longer a Market" for UALink Switches*, 2026-12-01. [Link](https://247wallst.com/investing/2026/12/02/astera-labs-stock-sinks-after-marvells-ceo-says-theres-no-longer-a-market-for-ualink-switches/)
+- [**S91077**](../../../sources/bibliography.md#s91077) Amazon, *AWS Trainium3SR AI inference chip (re:Invent 2026 explainer)*, 2026-12-01. [Link](https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip)
+- [**S91078**](../../../sources/bibliography.md#s91078) TechTimes, *Amazon Unveils Trainium3SR Inference Chip: 512 GB SRAM Per System…*, 2026-12-02. [Link](https://www.techtimes.com/articles/331998/20261202/amazon-unveils-trainium3sr-inference-chip-512-gb-sram-per-system-falls-short-ergo-model-weights.htm)

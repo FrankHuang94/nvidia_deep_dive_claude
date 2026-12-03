@@ -1,6 +1,6 @@
 # GPU vs CPU vs ASIC
 
-<sub>Layer 02 · GPU silicon · Why parallel matrix math favors GPUs, and what ASICs trade away · ~7 min read · Last verified: 2026-11-05</sub>
+<sub>Layer 02 · GPU silicon · Why parallel matrix math favors GPUs, and what ASICs trade away · ~7 min read · Last verified: 2026-12-03</sub>
 
 ## ⚡ The Executive Take
 
@@ -9,7 +9,7 @@
 - **A CPU spends its silicon on doing one thread fast; a [GPU](../../glossary.md#gpu) spends it on thousands of threads; an [ASIC](../../glossary.md#asic) spends it on one kind of math.** Google's Ironwood matrix unit is a single 256×256 array doing 65,536 multiply-accumulates per clock [[S2016]](../../sources/bibliography.md#s2016)[[S2017]](../../sources/bibliography.md#s2017).
 - **The trade-off is flexibility for efficiency.** A big [systolic array](../../glossary.md#systolic-array) idles on awkward matrix shapes [[S2017]](../../sources/bibliography.md#s2017); a GPU keeps schedulers, caches and [CUDA cores](../../glossary.md#cuda-core) that cost area but run any new model on day one.
 - **The ASIC gap is about cost more than physics:** Ironwood delivers 4.6 [PFLOPS](../../glossary.md#flops) [FP8](../../glossary.md#fp8) per chip [[S151]](../../sources/bibliography.md#s151) against Rubin's 17.5 per package [[S33005]](../../sources/bibliography.md#s33005), but [hyperscalers](../../glossary.md#hyperscaler) buy ASICs without paying NVIDIA's ~80% chip margin (Est.) [[S35020]](../../sources/bibliography.md#s35020).
-- **NVIDIA hedged its own bet** by licensing Groq's SRAM-based [LPU](../../glossary.md#lpu) for a reported ~$20B in December 2025 🟡 [[S90018]](../../sources/bibliography.md#s90018)[[S90019]](../../sources/bibliography.md#s90019) and shipping it beside Vera Rubin for [decode](../../glossary.md#decode) [[S114]](../../sources/bibliography.md#s114).
+- **NVIDIA hedged its own bet** by licensing Groq's SRAM-based [LPU](../../glossary.md#lpu) for a reported ~$20B in December 2025 🟡 [[S90018]](../../sources/bibliography.md#s90018)[[S90019]](../../sources/bibliography.md#s90019) and shipping it beside Vera Rubin for [decode](../../glossary.md#decode) [[S114]](../../sources/bibliography.md#s114); at GTC DC (Dec 2026) it added a Cerebras partnership on disaggregated inference [[S91017]](../../sources/bibliography.md#s91017)[[S91019]](../../sources/bibliography.md#s91019), and AWS now pairs an SRAM-based Trainium3SR decode chip with Trainium3 [[S91077]](../../sources/bibliography.md#s91077).
 
 ![Log-scale horizontal bar chart of peak 16-bit matrix FLOPs per clock. One CPU core without AMX does 64, with AMX 1,024; an NVIDIA V100 SM 1,024, A100 SM 2,048 and H100 SM 4,096; a Google TPU v4 128x128 systolic array 32,768 and an Ironwood 256x256 array 131,072. Whole chips: a 128-core Xeon with AMX about 131,072, a TPU v4 chip 262,144 and an H100 540,672, about 4 times the Xeon. GPUs win by replicating many mid-sized matrix engines, ASICs by building a few very large ones.](../../assets/charts/02-flops-per-clock-cpu-gpu-asic.svg)
 
@@ -56,7 +56,7 @@ fixed-function design can spend the same area and power on more matrix math.
 | Memory bandwidth | 🟥 <1 TB/s [[S179]](../../sources/bibliography.md#s179) | Reference: 19.2 TB/s HBM4 [[S33007]](../../sources/bibliography.md#s33007) | 🟨 Ironwood 7.4 TB/s [[S151]](../../sources/bibliography.md#s151) | 🟩 ~150 TB/s SRAM, but only ~0.5 GB [[S114]](../../sources/bibliography.md#s114) |
 | Runs any new model | 🟩 | Reference | 🟥 compiler-dependent | 🟥 model must fit SRAM across many chips |
 | Cost per token at scale | 🟥 | Reference (pays NVIDIA margin) | 🟩 no merchant margin for the owner | 🟦 low latency, high chip count |
-| Buyable by anyone | 🟩 | 🟩 | 🟥 mostly in-house or cloud-only | 🟨 |
+| Buyable by anyone | 🟩 | 🟩 | 🟥 mostly in-house or cloud-only; Amazon plans Trainium sales outside AWS from late 2027 [[S91082]](../../sources/bibliography.md#s91082) | 🟨 |
 
 ```mermaid
 quadrantChart
@@ -115,3 +115,7 @@ quadrantChart
 - [**S35020**](../../sources/bibliography.md#s35020) Epoch AI, *NVIDIA's B200 costs around $6,400 to produce, with memory accounting for half*, 2025-12. [Link](https://epoch.ai/data-insights/b200-cost-breakdown)
 - [**S90018**](../../sources/bibliography.md#s90018) Constellation Research, *Nvidia's Groq deal: acquisition, acquihire or creative licensing deal?*, 2025-12. [Link](https://www.constellationr.com/insights/news/nvidias-groq-deal-acquisition-acquihire-or-creative-licensing-deal)
 - [**S90019**](../../sources/bibliography.md#s90019) TechSpot, *Nvidia's $20 billion Groq deal looks a lot like an acquisition*, 2025-12. [Link](https://www.techspot.com/news/110723-nvidia-20-billion-groq-deal-looks-lot-like.html)
+- [**S91017**](../../sources/bibliography.md#s91017) NVIDIA Blog, *NVIDIA's Ian Buck: America's AI Factories Are Being Built at Home and Headed to Orbit*, 2026-12-01. [Link](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/)
+- [**S91019**](../../sources/bibliography.md#s91019) AI Magazine, *NVIDIA GTC DC: Open Models, Cerebras and Agent Skills*, 2026-12-02. [Link](https://aimagazine.com/news/nvidia-gtc-dc-open-models-cerebras-and-agent-skills)
+- [**S91077**](../../sources/bibliography.md#s91077) Amazon, *AWS Trainium3SR AI inference chip (re:Invent 2026 explainer)*, 2026-12-01. [Link](https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip)
+- [**S91082**](../../sources/bibliography.md#s91082) TechTimes, *Amazon Commits to Selling Trainium Chips Outside AWS*, 2026-10-30. [Link](https://www.techtimes.com/articles/329735/20261030/amazon-commits-selling-trainium-chips-outside-aws-late-2027-target-set.htm)

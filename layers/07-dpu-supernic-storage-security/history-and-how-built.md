@@ -1,6 +1,6 @@
 # DPU, SuperNIC, storage, security: History and how NVIDIA built it
 
-<sub>Layer 07 · DPU, SuperNIC, storage, security · ~9 min read · Last verified: 2026-11-05</sub>
+<sub>Layer 07 · DPU, SuperNIC, storage, security · ~9 min read · Last verified: 2026-12-03</sub>
 
 ## ⚡ The Executive Take
 
@@ -8,7 +8,7 @@
 - **The [DPU](../../glossary.md#dpu) was bought too:** EZchip bought Tilera (2014, up to $130M), Mellanox bought EZchip ($811M, 2016) and unveiled [BlueField](../../glossary.md#bluefield) months later [[S7510]](../../sources/bibliography.md#s7510)[[S7507]](../../sources/bibliography.md#s7507)[[S7509]](../../sources/bibliography.md#s7509).
 - **Within six months of closing, NVIDIA launched BlueField-2 and the [DOCA](../../glossary.md#doca) software kit** (2020-10-05) [[S270]](../../sources/bibliography.md#s270).
 - **2023 recast the [NIC](../../glossary.md#nic) as a GPU part:** [Spectrum-X](../../glossary.md#spectrum-x) paired the Spectrum-4 switch with a BlueField-3 [SuperNIC](../../glossary.md#supernic) [[S271]](../../sources/bibliography.md#s271); BlueField-4 (October 2025) fuses a 64-core Grace with ConnectX-9 and points the DPU at storage [[S272]](../../sources/bibliography.md#s272)[[S512]](../../sources/bibliography.md#s512)[[S7511]](../../sources/bibliography.md#s7511).
-- **The payoff:** networking hit a record ~$17.5B in Q2 FY2027, ~2.5× the Mellanox price in one quarter [[S90012]](../../sources/bibliography.md#s90012)[[S464]](../../sources/bibliography.md#s464).
+- **The payoff:** networking topped a record $21B in Q3 FY2027 (call), ~3× the Mellanox price in one quarter [[S91004]](../../sources/bibliography.md#s91004)[[S464]](../../sources/bibliography.md#s464).
 - **[Q4]** The edge is attach and co-design (one NIC per GPU in NVIDIA's racks, tuned with its switches and libraries) more than NIC silicon, which rivals now copy within a year.
 - **[Q6]** Est. 🔴: ~3–4 years and ~$0.5–1B for a merchant 800G AI NIC; 5–7 years and ~$1.5–3B for a DPU franchise; a Mellanox-style franchise cannot be bought again.
 
@@ -47,7 +47,7 @@ Mellanox sold [RDMA](../../glossary.md#rdma) adapters: servers write straight in
 > [!TIP]
 > **Worked example — the speed-up after the purchase.** Under Mellanox, ConnectX went from 56G (2011) to 200G (ConnectX-6, 2017): ~3.6× in six years [[S273]](../../sources/bibliography.md#s273). Under NVIDIA it went from 400G (ConnectX-7, 2022) to 1.6T (ConnectX-9, 2026): 4× in four years [[S266]](../../sources/bibliography.md#s266)[[S33004]](../../sources/bibliography.md#s33004). Doubling time fell from ~3.3 to ~2 years once the NIC rode the GPU's annual roadmap.
 
-![Two-panel chart. Left: NVIDIA quarterly networking revenue from $0.9B (est.) in Q1FY24 to about $17.5B in Q2FY27, 5.5 times Q1FY25. Right: networking share of Data Center fell to 8% during the Blackwell compute ramp then rose to about 20% as NVLink, Spectrum-X and InfiniBand scaled.](../../assets/charts/06-networking-revenue-and-share.svg)
+![Two-panel chart. Left: NVIDIA quarterly networking revenue from $0.9B (est.) in Q1FY24 to about $21.0B in Q3FY27, 6.6 times Q1FY25. Right: networking share of Data Center fell to 8% during the Blackwell compute ramp then rose to about 20% as NVLink, Spectrum-X and InfiniBand scaled.](../../assets/charts/06-networking-revenue-and-share.svg)
 
 <sub>Networking includes NVLink, InfiniBand and Spectrum-X switches as well as ConnectX and BlueField; NVIDIA does not report NIC or DPU revenue. See [layer 06 history](../06-scale-out-scale-across-networking/history-and-how-built.md).</sub>
 
@@ -73,7 +73,7 @@ flowchart LR
 
 ![Log-scale horizontal bar chart of NIC and DPU deals: NVIDIA's $6,900M Mellanox acquisition (closed 2020), AMD's $1,900M Pensando purchase (2022), NVIDIA's reported >$900M Enfabrica team-and-licence deal (2025), Mellanox's $811M EZchip purchase (2016), Amazon's reported ~$370M Annapurna Labs deal (2015) that became Nitro, Microsoft's reported ~$190M Fungible purchase (2023) and EZchip's up-to-$130M Tilera deal (2014); NVIDIA's Excelero storage software buy (2022) was undisclosed.](../../assets/charts/07-dpu-nic-deal-values.svg)
 
-Amazon's Annapurna deal (January 2015) led to the Nitro System ~3 years later and to 400G Nitro cards ~10 years later [[S4540]](../../sources/bibliography.md#s4540)[[S7533]](../../sources/bibliography.md#s7533)[[S7503]](../../sources/bibliography.md#s7503). Microsoft's Fungible deal (January 2023) became the Azure Boost DPU ~22 months later [[S7506]](../../sources/bibliography.md#s7506)[[S7504]](../../sources/bibliography.md#s7504). AMD's Pensando deal (May 2022) produced an 800G AI NIC in 2026, still a step behind ConnectX-9 [[S7527]](../../sources/bibliography.md#s7527)[[S7500]](../../sources/bibliography.md#s7500).
+Amazon's Annapurna deal (January 2015) led to the Nitro System ~3 years later, to 400G Nitro cards ~10 years later and to 1.6T Nitro v7 cards, announced in December 2026 [[S4540]](../../sources/bibliography.md#s4540)[[S7533]](../../sources/bibliography.md#s7533)[[S7503]](../../sources/bibliography.md#s7503)[[S91077]](../../sources/bibliography.md#s91077). Microsoft's Fungible deal (January 2023) became the Azure Boost DPU ~22 months later [[S7506]](../../sources/bibliography.md#s7506)[[S7504]](../../sources/bibliography.md#s7504). AMD's Pensando deal (May 2022) produced an 800G AI NIC in 2026, still a step behind ConnectX-9 [[S7527]](../../sources/bibliography.md#s7527)[[S7500]](../../sources/bibliography.md#s7500).
 
 | Path | Time to competitive part | Dollars (Est., repo 🔴) | Talent (Est., repo 🔴) |
 |---|---|---|---|
@@ -94,7 +94,7 @@ A DPU, unlike a NIC, runs software: a virtual switch, storage protocols, encrypt
 
 ## Counterfactuals — what if NVIDIA hadn't…
 
-- 🔴 **…bought Mellanox?** NVIDIA would attach third-party NICs, as AMD did before Pensando: no Spectrum-X, no 1:1 SuperNIC attach, no BlueField storage play, and the ~$17.5B-a-quarter networking line split among Mellanox's eventual owner, Broadcom and others [[S90012]](../../sources/bibliography.md#s90012).
+- 🔴 **…bought Mellanox?** NVIDIA would attach third-party NICs, as AMD did before Pensando: no Spectrum-X, no 1:1 SuperNIC attach, no BlueField storage play, and the >$21B-a-quarter networking line split among Mellanox's eventual owner, Broadcom and others [[S91004]](../../sources/bibliography.md#s91004).
 - 🔴 **…lost the [hyperscalers](../../glossary.md#hyperscaler) to in-house DPUs?** It did: AWS (Annapurna), Microsoft (Fungible) and Google (Titanium, with Intel) chose their own cards [[S4540]](../../sources/bibliography.md#s4540)[[S7504]](../../sources/bibliography.md#s7504)[[S7520]](../../sources/bibliography.md#s7520). Standardising on BlueField would have put their cloud security in NVIDIA's firmware, which is why they did not.
 - 🔴 **…moved into Ethernet?** Ethernet went from ~20% of AI back-end switch sales to about two-thirds by 1Q 2026 (Dell'Oro); an InfiniBand-only NVIDIA would have watched most back-end NIC sockets go to Broadcom and AMD [[S90053]](../../sources/bibliography.md#s90053)[[S90054]](../../sources/bibliography.md#s90054).
 
@@ -140,3 +140,5 @@ A DPU, unlike a NIC, runs software: a virtual switch, storage protocols, encrypt
 - [**S90012**](../../sources/bibliography.md#s90012) Tomasz Tunguz (Tomasz Tunguz), *Nvidia Q2 FY27 earnings*, 2026-08. [Link](https://www.tomtunguz.com/nvidia-q2-fy27-earnings/index.md)
 - [**S90053**](../../sources/bibliography.md#s90053) Dell'Oro Group, *Ethernet more than doubles size of InfiniBand as the leading fabric for AI scale-out networks in 2025*, 2026. [Link](https://www.delloro.com/news/ethernet-more-than-doubles-size-of-infiniband-as-the-leading-fabric-for-ai-scale-out-networks-in-2025/)
 - [**S90054**](../../sources/bibliography.md#s90054) Dell'Oro Group, *Ethernet extends lead in AI scale-out networks despite strong InfiniBand rebound*, 2026. [Link](https://www.delloro.com/news/ethernet-extends-lead-in-ai-scale-out-networks-despite-strong-infiniband-rebound/)
+- [**S91004**](../../sources/bibliography.md#s91004) Yahoo Finance, *NVIDIA (NVDA) Q3 2027 Earnings Call Transcript*, 2026-11-18. [Link](https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-q3-2027-earnings-152811353.html)
+- [**S91077**](../../sources/bibliography.md#s91077) Amazon, *AWS Trainium3SR AI inference chip (re:Invent 2026 explainer)*, 2026-12-01. [Link](https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip)

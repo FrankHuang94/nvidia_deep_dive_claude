@@ -1,6 +1,6 @@
 # Layer 11 — Inference and AI software
 
-<sub>Layer 11 of 12 · The software that turns GPUs into served tokens: TensorRT-LLM, Dynamo, NIM, NeMo, Nemotron and AI Enterprise · ~6 min read · Last verified: 2026-11-05</sub>
+<sub>Layer 11 of 12 · The software that turns GPUs into served tokens: TensorRT-LLM, Dynamo, NIM, NeMo, Nemotron and AI Enterprise · ~6 min read · Last verified: 2026-12-03</sub>
 
 ## ⚡ The Executive Take
 
@@ -81,7 +81,7 @@ mindmap
 | Q4 | Source of advantage? | Software co-designed with rack hardware (NVL72, NVFP4), and speed tuning each new model. | [History and how built](history-and-how-built.md) |
 | Q5 | Strongest challenger? | Hardware-neutral open engines (vLLM, SGLang) plus Google's TPU on cost per token [[S625]](../../sources/bibliography.md#s625). | [Competition](competition.md) |
 | Q6 | Replication cost? | Engines are copyable; the per-model tuning treadmill tied to rack-scale hardware is not. | [History and how built](history-and-how-built.md) |
-| Q7 | Roadmap? | 🟢 Dynamo on Vera Rubin; 🟡 Groq LPX decode racks (35× tokens per watt claimed) [[S113]](../../sources/bibliography.md#s113)[[S90003]](../../sources/bibliography.md#s90003); 🟡 Nemotron 4 via a coalition [[S11022]](../../sources/bibliography.md#s11022). | [Roadmap](roadmap.md) |
+| Q7 | Roadmap? | 🟢 Dynamo on Vera Rubin; 🟡 Groq LPX decode racks (35× tokens per watt claimed) [[S113]](../../sources/bibliography.md#s113)[[S90003]](../../sources/bibliography.md#s90003); 🟢 Nemotron 4 announced at GTC DC, Super first in Q1 2027 [[S11022]](../../sources/bibliography.md#s11022)[[S91019]](../../sources/bibliography.md#s91019). | [Roadmap](roadmap.md) |
 | Q8 | Value pools? | Direct software ~$2B a year [[S11011]](../../sources/bibliography.md#s11011); the real pool is hardware pull-through. Deals: Groq licence, 🟡 Hugging Face [[S90019]](../../sources/bibliography.md#s90019)[[S11026]](../../sources/bibliography.md#s11026). | [Value chain and corp dev](value-chain-and-corp-dev.md) |
 
 ## Pages in this layer
@@ -141,3 +141,4 @@ mindmap
 - [**S90003**](../../sources/bibliography.md#s90003) eWeek, *Everything Nvidia Just Announced at GTC 2026: 7 Chips, 5 Racks, 1 Giant Bet on Agentic AI*, 2026-03-17. [Link](https://www.eweek.com/news/nvidia-gtc-2026-ai-inference-vera-rubin-neuron/)
 - [**S90019**](../../sources/bibliography.md#s90019) TechSpot, *Nvidia's $20 billion Groq deal looks a lot like an acquisition*, 2025-12. [Link](https://www.techspot.com/news/110723-nvidia-20-billion-groq-deal-looks-lot-like.html)
 - [**S90066**](../../sources/bibliography.md#s90066) HPCwire (NVIDIA press release), *NVIDIA enters production with Dynamo, the broadly adopted inference operating system for AI factories*, 2026-03-17. [Link](https://www.hpcwire.com/aiwire/tag/dynamo-1-0/)
+- [**S91019**](../../sources/bibliography.md#s91019) AI Magazine, *NVIDIA GTC DC: Open Models, Cerebras and Agent Skills*, 2026-12-02. [Link](https://aimagazine.com/news/nvidia-gtc-dc-open-models-cerebras-and-agent-skills)

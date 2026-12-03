@@ -3,7 +3,7 @@ NVIDIA,Q2FY2027,2026-07-26,cash_and_debt_securities,56.6,USD_B,reported,S13500;S
 NVIDIA,Q2FY2027,2026-07-26,marketable_equity_securities,42.8,USD_B,reported,S90072,"Publicly traded stakes (Intel, Nokia, Synopsys, CoreWeave and others) at fair value; locked-up stakes ~$5.0B are additional"
 NVIDIA,Q2FY2027,2026-07-26,non_marketable_equity_securities,51.2,USD_B,reported,S90072,Private stakes (OpenAI and others); not deployable cash
 NVIDIA,Q2FY2027,2026-07-26,buyback_authorization_remaining,99.0,USD_B,reported,S13500,Remaining repurchase authorization at quarter end; size of the May 2026 addition is disputed in press ($80B vs $150B)
-NVIDIA,Q1FY2027,2026-04-26,free_cash_flow_quarter,48.6,USD_B,confirmed,S403,As reported by NVIDIA; Q2 FY2027 free cash flow not captured in this repo
+NVIDIA,Q3FY2027,2026-10-25,free_cash_flow_quarter,43.8,USD_B,confirmed,S91027,As reported in NVIDIA's Q3 FY2027 CFO commentary (Q1 FY2027: $48.6B; Q2 implied ~$21.3B)
 AMD,Q3 2026,2026-09-26,cash_and_short_term_investments,15.776,USD_B,reported,S13501,Record; up from $13.111B in Q2 2026 (AMD earnings slides via search snippet)
 AMD,Q3 2026,2026-09-26,total_debt,7.079,USD_B,reported,S13501,Includes a $4.75B senior notes offering in Aug 2026
 AMD,Q1 2026,2026-03-28,free_cash_flow_quarter,2.57,USD_B,estimate,S13505,Aggregator figure described as a record; AMD Q3 2026 free cash flow not found; Q2 2026 reported at ~$1.6B by another aggregator

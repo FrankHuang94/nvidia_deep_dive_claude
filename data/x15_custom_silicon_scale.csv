@@ -14,4 +14,4 @@ field_scale,MediaTek,CY2026,ai_asic_revenue_target,2.0,company target (reported)
 field_scale,GUC,CY2025,total_revenue,1.07,repo conversion,estimate,S15508,"NT$34.14B converted at ~32 NT$/US$ (repo assumption); all products, not only AI"
 field_scale,Alchip,CY2025,total_revenue,0.99,reported,reported,S15506,"FY2025 revenue ~$992M vs ~$1.6B in 2024; HPC/AI ~83%"
 field_scale,Qualcomm,FY2027,custom_silicon_revenue_floor,1.0,company target,reported,S15511;S15512,"At least $1B of the FY2027 $5B data-center target from two unnamed hyperscaler custom-silicon customers"
-broadcom_trajectory,NVIDIA,H1 FY2027,data_center_revenue,164.2,repo sum of quarters,reported,S403;S405;S90011,"Q1 FY2027 $75.2B + Q2 FY2027 ~$89.0B (half-year to 2026-07-26)"
+broadcom_trajectory,NVIDIA,9M FY2027,data_center_revenue,271.8,repo sum of quarters,reported,S403;S405;S91001,"Q1 FY2027 $75.2B + Q2 FY2027 ~$89.0B + Q3 FY2027 $107.6B (nine months to 2026-10-25; H1 was $164.2B)"

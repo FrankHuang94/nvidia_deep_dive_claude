@@ -1,6 +1,6 @@
 # Confidential computing on GPUs
 
-<sub>Layer 07 · DPU, SuperNIC, storage, security · ~8 min read · Last verified: 2026-11-05</sub>
+<sub>Layer 07 · DPU, SuperNIC, storage, security · ~8 min read · Last verified: 2026-12-03</sub>
 
 ## ⚡ The Executive Take
 
@@ -71,13 +71,13 @@ Confidential AI needs a CPU TEE, an accelerator TEE and protected links between 
 | Scale-up link encryption | 🟩 Inline NVLink protection, rack-scale on Rubin [[S7012]](../../sources/bibliography.md#s7012)[[S301]](../../sources/bibliography.md#s301) | 🟥 Not found for Infinity Fabric or UALink 🔴 | n/a | n/a |
 
 > [!TIP]
-> **Worked example — why NVLink encryption is the real unlock.** Llama 3.1 405B in [FP8](../../glossary.md#fp8) needs ~405 GB for weights alone [[S32008]](../../sources/bibliography.md#s32008): at least **6 H100s** (80 GB each) or **2 Rubin GPUs** (288 GB each) [[S100]](../../sources/bibliography.md#s100), before any [KV cache](../../glossary.md#kv-cache); a 1-trillion-parameter FP8 model needs at least **4 Rubin GPUs**. Frontier-scale confidential inference is always multi-GPU, and those GPUs talk over NVLink, which NVIDIA protects inline from Blackwell onward [[S7012]](../../sources/bibliography.md#s7012). **Conclusion:** protected [scale-up](../../glossary.md#scale-up) links, not single-GPU TEEs, make confidential serving of frontier models practical, and no rival has publicly matched them yet (🔴 repo judgement as of 2026-11-05).
+> **Worked example — why NVLink encryption is the real unlock.** Llama 3.1 405B in [FP8](../../glossary.md#fp8) needs ~405 GB for weights alone [[S32008]](../../sources/bibliography.md#s32008): at least **6 H100s** (80 GB each) or **2 Rubin GPUs** (288 GB each) [[S100]](../../sources/bibliography.md#s100), before any [KV cache](../../glossary.md#kv-cache); a 1-trillion-parameter FP8 model needs at least **4 Rubin GPUs**. Frontier-scale confidential inference is always multi-GPU, and those GPUs talk over NVLink, which NVIDIA protects inline from Blackwell onward [[S7012]](../../sources/bibliography.md#s7012). **Conclusion:** protected [scale-up](../../glossary.md#scale-up) links, not single-GPU TEEs, make confidential serving of frontier models practical, and no rival has publicly matched them yet (🔴 repo judgement as of 2026-12-03; the TPU 8tx sources here do not say its chip-to-chip links are encrypted [[S91085]](../../sources/bibliography.md#s91085)).
 
 > [!NOTE]
 > **🐂 Bull view.** NVIDIA has the only shipping GPU TEE with protected scale-up links [[S7012]](../../sources/bibliography.md#s7012); sovereign and regulated buyers who demand attestation land on NVIDIA racks, and the feature costs little for large models [[S7011]](../../sources/bibliography.md#s7011).
 
 > [!WARNING]
-> **🐻 Bear view.** The trust anchor customers care most about is the CPU TEE and the attestation service, controlled by Intel, AMD or the cloud. As TDISP device trust lands in EPYC and Xeon platforms [[S7014]](../../sources/bibliography.md#s7014)[[S7015]](../../sources/bibliography.md#s7015), accelerator vendors can plug into a standard confidential VM, and NVIDIA's lead shrinks to an engineering head start.
+> **🐻 Bear view.** The trust anchor customers care most about is the CPU TEE and the attestation service, controlled by Intel, AMD or the cloud. As TDISP device trust lands in EPYC and Xeon platforms [[S7014]](../../sources/bibliography.md#s7014)[[S7015]](../../sources/bibliography.md#s7015), accelerator vendors can plug into a standard confidential VM, and NVIDIA's lead shrinks to an engineering head start. Google's TPU 8tx (2026-11-09) already pairs TPU 8t silicon with confidential computing on AMD EPYC hosts [[S91085]](../../sources/bibliography.md#s91085).
 
 ## 🎯 Corp Dev Lens
 
@@ -104,3 +104,4 @@ Confidential AI needs a CPU TEE, an accelerator TEE and protected links between 
 - [**S31002**](../../sources/bibliography.md#s31002) Meta (GitHub meta-llama/llama-models), *Llama 3.1 model card (MODEL_CARD.md)*, 2024-07-23. [Link](https://github.com/meta-llama/llama-models/blob/main/models/llama3_1/MODEL_CARD.md)
 - [**S32008**](../../sources/bibliography.md#s32008) Meta via Hugging Face, *Llama 3.1 405B configuration (config.json)*, 2024-07-23. [Link](https://huggingface.co/meta-llama/Llama-3.1-405B/blob/main/config.json)
 - [**S90030**](../../sources/bibliography.md#s90030) Morningstar, *Qualcomm: Humain deal provides some AI upside*, 2025-10. [Link](https://www.morningstar.com/stocks/qualcomm-humain-deal-provides-some-ai-upside)
+- [**S91085**](../../sources/bibliography.md#s91085) Google, *Introducing TPU 8tx and TPU 8i Max*, 2026-11-09. [Link](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/tpu-8i-max-and-8tx/)

@@ -1,6 +1,6 @@
 # Vera and custom cores
 
-<sub>Layer 04 · CPU (Grace, Vera) · ~10 min read · Last verified: 2026-11-05</sub>
+<sub>Layer 04 · CPU (Grace, Vera) · ~10 min read · Last verified: 2026-12-03</sub>
 
 ## ⚡ The Executive Take
 
@@ -77,7 +77,7 @@ timeline
 
 Timeline sources: [[S537]](../../sources/bibliography.md#s537)[[S128]](../../sources/bibliography.md#s128)[[S396]](../../sources/bibliography.md#s396)[[S131]](../../sources/bibliography.md#s131)[[S130]](../../sources/bibliography.md#s130)[[S209]](../../sources/bibliography.md#s209)[[S4006]](../../sources/bibliography.md#s4006)[[S4000]](../../sources/bibliography.md#s4000)[[S4002]](../../sources/bibliography.md#s4002)[[S4001]](../../sources/bibliography.md#s4001)[[S90004]](../../sources/bibliography.md#s90004).
 
-NVIDIA positions standalone Vera for [agentic](../../glossary.md#agentic-ai) AI and reinforcement learning, claiming twice the efficiency of traditional rack-scale CPUs (vendor claim) [[S4000]](../../sources/bibliography.md#s4000); Dell, HPE, Lenovo and Supermicro offer Vera servers [[S4032]](../../sources/bibliography.md#s4032)[[S4033]](../../sources/bibliography.md#s4033). Meta is the anchor reference [[S4006]](../../sources/bibliography.md#s4006)[[S4008]](../../sources/bibliography.md#s4008).
+NVIDIA positions standalone Vera for [agentic](../../glossary.md#agentic-ai) AI and reinforcement learning, claiming twice the efficiency of traditional rack-scale CPUs (vendor claim) [[S4000]](../../sources/bibliography.md#s4000); Dell, HPE, Lenovo and Supermicro offer Vera servers [[S4032]](../../sources/bibliography.md#s4032)[[S4033]](../../sources/bibliography.md#s4033), and at GTC DC (Dec 2026) NVIDIA added a Vera RTX PRO Server for agent tools and data [[S91017]](../../sources/bibliography.md#s91017). Meta is the anchor reference [[S4006]](../../sources/bibliography.md#s4006)[[S4008]](../../sources/bibliography.md#s4008).
 
 > [!TIP]
 > **Worked example — what "multi-billion-dollar" implies in units.** Morgan Stanley's estimate puts 36 Vera CPUs at ~$180k, **~$5,000 per CPU** inside a rack (Est.) [[S331]](../../sources/bibliography.md#s331). At that price a $2B standalone business needs **~400,000 CPUs a year**, ~1,560 of the 256-CPU racks [[S4000]](../../sources/bibliography.md#s4000); standalone prices are probably higher, so fewer units (🔴 repo analysis). **Conclusion:** the claim rests on a handful of hyperscale buyers like Meta, so customer concentration is high.
@@ -90,7 +90,7 @@ NVIDIA positions standalone Vera for [agentic](../../glossary.md#agentic-ai) AI 
 ## 🎯 Corp Dev Lens
 
 1. **Core-design talent is scarce.** NVIDIA, Qualcomm (via Nuvia), Ampere and Fujitsu built custom Arm cores; which independent CPU teams or IP houses remain partnerable?
-2. **CPU business or GPU attach strategy?** Watch whether NVIDIA discloses standalone CPU revenue after Vera ships; Meta's 2027 plan is the first test [[S4006]](../../sources/bibliography.md#s4006).
+2. **CPU business or GPU attach strategy?** Watch whether NVIDIA discloses standalone CPU revenue after Vera ships; Meta's 2027 plan is the first test [[S4006]](../../sources/bibliography.md#s4006). Q3 FY2027 disclosure moved the other way: the CFO commentary no longer splits Data Center into compute and networking [[S91004]](../../sources/bibliography.md#s91004).
 3. **Qualcomm question (public information only):** Qualcomm's announced ~250-core Dragonfly C1000 targets AI head nodes for H2 2028 🟡 [[S4030]](../../sources/bibliography.md#s4030), alongside Rosa. What would have to be true for a third-party Arm CPU to win Fusion host sockets that NVIDIA can fill itself?
 
 ## 📚 Sources
@@ -131,3 +131,5 @@ NVIDIA positions standalone Vera for [agentic](../../glossary.md#agentic-ai) AI 
 - [**S90003**](../../sources/bibliography.md#s90003) eWeek, *Everything Nvidia Just Announced at GTC 2026: 7 Chips, 5 Racks, 1 Giant Bet on Agentic AI*, 2026-03-17. [Link](https://www.eweek.com/news/nvidia-gtc-2026-ai-inference-vera-rubin-neuron/)
 - [**S90004**](../../sources/bibliography.md#s90004) TrendForce, *Key GTC takeaways: how Samsung, Micron, Intel and more power NVIDIA's Vera Rubin and Feynman*, 2026-03-17. [Link](https://www.trendforce.com/news/2026/03/17/news-key-gtc-takeaways-how-samsung-micron-intel-more-power-nvidias-vera-rubin-and-feynman/)
 - [**S90036**](../../sources/bibliography.md#s90036) Converge Digest, *Arm extends Neoverse with NVIDIA NVLink Fusion*, 2025-11. [Link](https://convergedigest.com/arm-extends-neoverse-with-nvidia-nvlink-fusion/)
+- [**S91004**](../../sources/bibliography.md#s91004) Yahoo Finance, *NVIDIA (NVDA) Q3 2027 Earnings Call Transcript*, 2026-11-18. [Link](https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-q3-2027-earnings-152811353.html)
+- [**S91017**](../../sources/bibliography.md#s91017) NVIDIA Blog, *NVIDIA's Ian Buck: America's AI Factories Are Being Built at Home and Headed to Orbit*, 2026-12-01. [Link](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/)

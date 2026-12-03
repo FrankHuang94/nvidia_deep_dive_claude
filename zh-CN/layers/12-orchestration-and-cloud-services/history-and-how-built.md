@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/12-orchestration-and-cloud-services/history-and-how-built.md "English original")为准。
 
-<sub>第 12 层 · 编排与云服务 · 约 11 分钟阅读 · 最后核实：2026-11-05</sub>
+<sub>第 12 层 · 编排与云服务 · 约 11 分钟阅读 · 最后核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
@@ -43,13 +43,13 @@ timeline
 | 2026-10 | 完整开源 Run:ai 平台 | 使编排商品化；Crusoe 与 Nebius 已采用 | [[S12510]](../../../sources/bibliography.md#s12510)[[S12512]](../../../sources/bibliography.md#s12512) |
 
 > [!TIP]
-> **算例 —— 英伟达为何不再正面销售 DGX Cloud。** 每 8-GPU 实例每月 $36,999 的发布价约合每 [GPU 小时](../../glossary.md#gpu-hour) $6.33 [[S12007]](../../../sources/bibliography.md#s12007)。英伟达从甲骨文、微软和谷歌租来这些容量，再转售与它们竞争。在英伟达 Q2 FY2027 $89.0B 的数据中心收入中，[超大规模云厂商](../../glossary.md#hyperscaler)购买了约 $48.7B 🟡 [[S406]](../../../sources/bibliography.md#s406)[[S405]](../../../sources/bibliography.md#s405)。与贡献一半以上核心收入的买方竞争是一笔糟糕的交易，于是 DGX Cloud 成了内部资源，Lepton 则成了流量路由器 🟡 [[S90068]](../../../sources/bibliography.md#s90068)。
+> **算例 —— 英伟达为何不再正面销售 DGX Cloud。** 每 8-GPU 实例每月 $36,999 的发布价约合每 [GPU 小时](../../glossary.md#gpu-hour) $6.33 [[S12007]](../../../sources/bibliography.md#s12007)。英伟达从甲骨文、微软和谷歌租来这些容量，再转售与它们竞争。在英伟达 Q3 FY2027 $107.6B 的数据中心收入中，[超大规模云厂商](../../glossary.md#hyperscaler)购买了约 $60.1B [[S91002]](../../../sources/bibliography.md#s91002)。与贡献一半以上核心收入的买方竞争是一笔糟糕的交易，于是 DGX Cloud 成了内部资源，Lepton 则成了流量路由器 🟡 [[S90068]](../../../sources/bibliography.md#s90068)。
 
 ## 与 CoreWeave 的关系（2020 → 2026）
 
 CoreWeave 从加密货币挖矿转型为 GPU 云，并较早获得了英伟达新一代产品。到 2024 年底，它拥有超过 250,000 颗 GPU、超过 360 MW 的在运行功率和约 1.3 GW 的签约功率，微软贡献了其 2024 年收入的 62% [[S12011]](../../../sources/bibliography.md#s12011)[[S386]](../../../sources/bibliography.md#s386)。英伟达支持了它的每一轮融资，到 2026 年 6 月，CoreWeave 的收入积压达到 $104.2B [[S12500]](../../../sources/bibliography.md#s12500)。如今，在英伟达的交易金额中，占大头的是资本承诺而非软件：
 
-![2019–2026 年英伟达各年交易金额堆叠柱状图：2019 年以 Mellanox（$6.9B）为主，随后是小规模软件补强收购，2025 年约 $51B（Groq 授权约 $20B、Anthropic 最多 $10B、CoreWeave $6.3B 兜底承诺、英特尔 $5B、Synopsys $2B、xAI 最多 $2B、诺基亚 $1B），2026 年约 $51B（OpenAI 约 $30B、CoreWeave $2B）；2025 年之前的全部交易合计约 $10B。](../../../assets/charts/13-investment-dollars-by-year.svg)
+![2019–2026 年英伟达各年交易金额堆叠柱状图：2019 年以 Mellanox（$6.9B）为主，随后是小规模软件补强收购，2025 年约 $51B（Groq 授权约 $20B、Anthropic 最多 $10B、CoreWeave $6.3B 兜底承诺、英特尔 $5B、Synopsys $2B、xAI 最多 $2B、诺基亚 $1B），2026 年约 $52B（OpenAI 约 $30B、CoreWeave $2B）；2025 年之前的全部交易合计约 $10B。](../../../assets/charts/13-investment-dollars-by-year.svg)
 
 > [!TIP]
 > **算例 —— 兜底承诺对提供方与接受方的成本对比。** $6.3B 的兜底承诺要求英伟达在 2032-04-13 之前购买 CoreWeave 未售出的容量 [[S90067]](../../../sources/bibliography.md#s90067)。在约 6.5 年间，即每年不超过 $1B，约为单季度营业利润（Q2 FY2027 为 $63.7B）的 10% [[S405]](../../../sources/bibliography.md#s405)。CoreWeave 的贷款方可将这部分容量视为部分预售，从而以更低利率放贷。对提供方而言代价低廉，对接受方而言价值可观：这种不对称性正是护城河。
@@ -95,8 +95,8 @@ flowchart LR
 
 ## 反事实推演 —— 如果英伟达没有……
 
-- 🔴 **……退出 DGX Cloud，而是成为完整的公有云？** 一座 1 GW 的 AI 工厂全口径成本约 $50–60B，其中约 $35B 为英伟达产品 [[S398]](../../../sources/bibliography.md#s398)。英伟达将不得不自行为这笔资本开支融资，稀释其约 75% 的毛利率，并与购买其约 55% 数据中心产出的买方竞争 [[S405]](../../../sources/bibliography.md#s405)[[S406]](../../../sources/bibliography.md#s406)。可能的结果：超大规模云厂商更快采用 [ASIC](../../glossary.md#asic)。
-- 🔴 **……没有扶持新兴云服务商？** 非超大规模的 ACIE 板块（Q2 FY2027 约 $40.3B）将会更小，超大规模云厂商的议价能力则会更强 [[S406]](../../../sources/bibliography.md#s406)。CoreWeave 的债务成本会更高，增长也会更慢。
+- 🔴 **……退出 DGX Cloud，而是成为完整的公有云？** 一座 1 GW 的 AI 工厂全口径成本约 $50–60B，其中约 $35B 为英伟达产品 [[S398]](../../../sources/bibliography.md#s398)。英伟达将不得不自行为这笔资本开支融资，稀释其约 75% 的毛利率，并与购买其约 56% 数据中心产出的买方竞争 [[S405]](../../../sources/bibliography.md#s405)[[S91002]](../../../sources/bibliography.md#s91002)。可能的结果：超大规模云厂商更快采用 [ASIC](../../glossary.md#asic)。
+- 🔴 **……没有扶持新兴云服务商？** 非超大规模的 ACIE 板块（Q3 FY2027 约 $47.5B）将会更小，超大规模云厂商的议价能力则会更强 [[S91002]](../../../sources/bibliography.md#s91002)。CoreWeave 的债务成本会更高，增长也会更慢。
 - 🔴 **……让某家超大规模云厂商买下 SchedMD 或 Run:ai？** 训练作业的默认队列将偏向该所有者的芯片 [[S12000]](../../../sources/bibliography.md#s12000)[[S476]](../../../sources/bibliography.md#s476)。
 
 <details>
@@ -123,7 +123,6 @@ Run:ai 对 GPU 进行池化：通过 GPU 切分、配额和抢占来提升利用
 - [**S398**](../../../sources/bibliography.md#s398) NVIDIA Investor Relations, *NVIDIA Q2 FY2026 earnings call (2025-08-27): AI factory economics commentary*, 2025-08-27. [Link](https://investor.nvidia.com/events-and-presentations/events-and-presentations/default.aspx)
 - [**S403**](../../../sources/bibliography.md#s403) NVIDIA Corporation via SEC EDGAR, *NVIDIA Announces Financial Results for First Quarter Fiscal 2027 (Form 8-K exhibit 99.1)*, 2026-05-20. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000051/q1fy27pr.htm)
 - [**S405**](../../../sources/bibliography.md#s405) NVIDIA Corporation via SEC EDGAR, *NVIDIA Announces Financial Results for Second Quarter Fiscal 2027 (Form 8-K exhibit 99.1)*, 2026-08-26. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000073/q2fy27pr.htm)
-- [**S406**](../../../sources/bibliography.md#s406) NVIDIA Corporation (Colette Kress), *CFO Commentary on Second Quarter Fiscal 2027 Results*, 2026-08-26. [Link](https://s201.q4cdn.com/141608511/files/doc_financials/2027/Q227/Q2FY27-CFO-Commentary.pdf)
 - [**S407**](../../../sources/bibliography.md#s407) NVIDIA Corporation via SEC EDGAR, *NVIDIA Corporation Form 10-Q for quarter ended July 26, 2026*, 2026-08-28. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm)
 - [**S472**](../../../sources/bibliography.md#s472) CoreWeave Newsroom, *CoreWeave and NVIDIA expand partnership; NVIDIA invests $2B in CoreWeave Class A stock*, 2026-01-26. [Link](https://www.coreweave.com/news)
 - [**S473**](../../../sources/bibliography.md#s473) U.S. Securities and Exchange Commission (EDGAR), *CoreWeave Inc. Form 8-K / S-1 filings (EDGAR index): NVIDIA capacity agreement and IPO participation*, 2025-09-15. [Link](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001769628&type=8-K&dateb=&owner=include&count=40)
@@ -156,3 +155,4 @@ Run:ai 对 GPU 进行池化：通过 GPU 切分、配额和抢占来提升利用
 - [**S90066**](../../../sources/bibliography.md#s90066) HPCwire (NVIDIA press release), *NVIDIA enters production with Dynamo, the broadly adopted inference operating system for AI factories*, 2026-03-17. [Link](https://www.hpcwire.com/aiwire/tag/dynamo-1-0/)
 - [**S90067**](../../../sources/bibliography.md#s90067) DatacenterDynamics, *Nvidia to purchase unsold compute capacity from CoreWeave for $6.3bn*, 2025-09-16. [Link](https://www.datacenterdynamics.com/en/news/nvidia-to-purchase-unsold-compute-capacity-from-coreweave-for-63bn/)
 - [**S90068**](../../../sources/bibliography.md#s90068) Tom's Hardware, *Nvidia steps back from DGX Cloud — stops trying to compete with AWS and Azure*, 2025-09. [Link](https://www.tomshardware.com/tech-industry/nvidia-steps-back-from-dgx-cloud)
+- [**S91002**](../../../sources/bibliography.md#s91002) U.S. SEC (EDGAR), *NVIDIA Form 8-K exhibit: Q3 FY2027 press release*, 2026-11-17. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000088/q3fy27pr.htm)

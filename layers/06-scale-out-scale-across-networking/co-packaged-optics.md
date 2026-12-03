@@ -1,6 +1,6 @@
 # Co-packaged optics
 
-<sub>Layer 06 · Scale-out and scale-across networking · ~7 min read · Last verified: 2026-11-05</sub>
+<sub>Layer 06 · Scale-out and scale-across networking · ~7 min read · Last verified: 2026-12-03</sub>
 
 ## ⚡ The Executive Take
 
@@ -80,7 +80,7 @@ Micro-ring modulators are rings a few micrometres across that switch light by sh
 ## 🎯 Corp Dev Lens
 
 1. **Value shifts from module makers to the switch package.** If CPO wins, part of the ~$6,000 of pluggable optics per GPU [[S6016]](../../sources/bibliography.md#s6016) moves to switch vendors and their photonics suppliers [[S90049]](../../sources/bibliography.md#s90049); pluggable-module vendors face mix risk.
-2. **Lasers are the new choke point:** the replaceable, failure-prone, supply-constrained part; who has the indium-phosphide laser capacity?
+2. **Lasers are the new choke point:** the replaceable, failure-prone, supply-constrained part; who has the indium-phosphide laser capacity? Marvell's pending ~$115B all-stock bid for Lumentum (announced November 2026) is one answer [[S91076]](../../sources/bibliography.md#s91076).
 3. **Broadcom ships CPO too** [[S282]](../../sources/bibliography.md#s282)[[S281]](../../sources/bibliography.md#s281), so CPO alone is no NVIDIA moat; the edge is integration with its switch-plus-NIC platform and Vera Rubin timing.
 4. **Qualcomm question (public information only):** with NVIDIA itself backing optical-I/O start-ups such as Ayar Labs [[S482]](../../sources/bibliography.md#s482), is photonics a field where partnerships or minority stakes are the cheaper way for a datacenter entrant to stay current?
 
@@ -106,3 +106,4 @@ Micro-ring modulators are rings a few micrometres across that switch light by sh
 - [**S33020**](../../sources/bibliography.md#s33020) NVIDIA (Jensen Huang), *NVIDIA GTC 2025 keynote (Jensen Huang)*, 2025-03-18. [Link](https://www.nvidia.com/gtc/keynote/)
 - [**S90048**](../../sources/bibliography.md#s90048) Converge Digest, *NVIDIA debuts Spectrum-X and Quantum-X Photonics switches*, 2025-03-18. [Link](https://convergedigest.com/nvidia-debuts-spectrum-x-and-quantum-x-photonics-switches/)
 - [**S90049**](../../sources/bibliography.md#s90049) Tom's Hardware, *Nvidia outlines plans for using light for communication between AI GPUs by 2026*, 2025-03. [Link](https://www.tomshardware.com/networking/nvidia-outlines-plans-for-using-light-for-communication-between-ai-gpus-by-2026-silicon-photonics-and-co-packaged-optics-may-become-mandatory-for-next-gen-ai-data-centers)
+- [**S91076**](../../sources/bibliography.md#s91076) U.S. SEC (EDGAR), *Lumentum Form 8-K exhibit 99.1: Marvell to acquire Lumentum (joint press release)*, 2026-11-02. [Link](https://www.sec.gov/Archives/edgar/data/0001633978/000119312526442758/d163169dex991.htm)

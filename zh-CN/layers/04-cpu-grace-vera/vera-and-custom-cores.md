@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/04-cpu-grace-vera/vera-and-custom-cores.md "English original")为准。
 
-<sub>第 04 层 · CPU（Grace、Vera）· 阅读约 10 分钟 · 最近核实：2026-11-05</sub>
+<sub>第 04 层 · CPU（Grace、Vera）· 阅读约 10 分钟 · 最近核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
@@ -80,7 +80,7 @@ timeline
 
 时间线来源：[[S537]](../../../sources/bibliography.md#s537)[[S128]](../../../sources/bibliography.md#s128)[[S396]](../../../sources/bibliography.md#s396)[[S131]](../../../sources/bibliography.md#s131)[[S130]](../../../sources/bibliography.md#s130)[[S209]](../../../sources/bibliography.md#s209)[[S4006]](../../../sources/bibliography.md#s4006)[[S4000]](../../../sources/bibliography.md#s4000)[[S4002]](../../../sources/bibliography.md#s4002)[[S4001]](../../../sources/bibliography.md#s4001)[[S90004]](../../../sources/bibliography.md#s90004)。
 
-英伟达将独立 Vera 定位于[智能体（agentic）](../../glossary.md#agentic-ai) AI 和强化学习，宣称其能效是传统机架级 CPU 的两倍（厂商宣称）[[S4000]](../../../sources/bibliography.md#s4000)；戴尔、HPE、联想和 Supermicro 均提供 Vera 服务器 [[S4032]](../../../sources/bibliography.md#s4032)[[S4033]](../../../sources/bibliography.md#s4033)。Meta 是标杆客户 [[S4006]](../../../sources/bibliography.md#s4006)[[S4008]](../../../sources/bibliography.md#s4008)。
+英伟达将独立 Vera 定位于[智能体（agentic）](../../glossary.md#agentic-ai) AI 和强化学习，宣称其能效是传统机架级 CPU 的两倍（厂商宣称）[[S4000]](../../../sources/bibliography.md#s4000)；戴尔、HPE、联想和 Supermicro 均提供 Vera 服务器 [[S4032]](../../../sources/bibliography.md#s4032)[[S4033]](../../../sources/bibliography.md#s4033)；英伟达还在 GTC DC（2026 年 12 月）推出面向智能体工具与数据的 Vera RTX PRO Server [[S91017]](../../../sources/bibliography.md#s91017)。Meta 是标杆客户 [[S4006]](../../../sources/bibliography.md#s4006)[[S4008]](../../../sources/bibliography.md#s4008)。
 
 > [!TIP]
 > **算例 —— “数十亿美元”对应多少出货量。** 摩根士丹利估计 36 颗 Vera CPU 约 $180k，即机架内**每颗 CPU 约 $5,000**（估计）[[S331]](../../../sources/bibliography.md#s331)。按此价格，一项 $2B 的独立 CPU 业务**每年需要约 400,000 颗 CPU**，约合 1,560 个 256 颗 CPU 的机架 [[S4000]](../../../sources/bibliography.md#s4000)；独立销售价格很可能更高，因此所需数量更少（🔴 本资料库分析）。**结论：**这一说法依赖少数几家像 Meta 这样的超大规模买家，客户集中度很高。
@@ -93,7 +93,7 @@ timeline
 ## 🎯 企业发展视角
 
 1. **核心设计人才稀缺。** 英伟达、高通（通过 Nuvia）、Ampere 和富士通都打造了定制 Arm 核心；还有哪些独立 CPU 团队或 IP 公司可供合作？
-2. **是 CPU 业务，还是 GPU 挂接策略？** 关注英伟达在 Vera 出货后是否单独披露 CPU 收入；Meta 的 2027 年计划是第一次检验 [[S4006]](../../../sources/bibliography.md#s4006)。
+2. **是 CPU 业务，还是 GPU 挂接策略？** 关注英伟达在 Vera 出货后是否单独披露 CPU 收入；Meta 的 2027 年计划是第一次检验 [[S4006]](../../../sources/bibliography.md#s4006)。Q3 FY2027 的披露反而更少：CFO 评论已不再把数据中心收入拆分为计算与网络 [[S91004]](../../../sources/bibliography.md#s91004)。
 3. **高通问题（仅基于公开信息）：**高通已发布的约 250 核 Dragonfly C1000 瞄准 2028 年下半年的 AI 头节点 🟡 [[S4030]](../../../sources/bibliography.md#s4030)，与 Rosa 同期。第三方 Arm CPU 需要满足什么条件，才能赢得英伟达本可自己填补的 Fusion 主机插槽？
 
 ## 📚 来源（Sources）
@@ -134,3 +134,5 @@ timeline
 - [**S90003**](../../../sources/bibliography.md#s90003) eWeek, *Everything Nvidia Just Announced at GTC 2026: 7 Chips, 5 Racks, 1 Giant Bet on Agentic AI*, 2026-03-17. [Link](https://www.eweek.com/news/nvidia-gtc-2026-ai-inference-vera-rubin-neuron/)
 - [**S90004**](../../../sources/bibliography.md#s90004) TrendForce, *Key GTC takeaways: how Samsung, Micron, Intel and more power NVIDIA's Vera Rubin and Feynman*, 2026-03-17. [Link](https://www.trendforce.com/news/2026/03/17/news-key-gtc-takeaways-how-samsung-micron-intel-more-power-nvidias-vera-rubin-and-feynman/)
 - [**S90036**](../../../sources/bibliography.md#s90036) Converge Digest, *Arm extends Neoverse with NVIDIA NVLink Fusion*, 2025-11. [Link](https://convergedigest.com/arm-extends-neoverse-with-nvidia-nvlink-fusion/)
+- [**S91004**](../../../sources/bibliography.md#s91004) Yahoo Finance, *NVIDIA (NVDA) Q3 2027 Earnings Call Transcript*, 2026-11-18. [Link](https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-q3-2027-earnings-152811353.html)
+- [**S91017**](../../../sources/bibliography.md#s91017) NVIDIA Blog, *NVIDIA's Ian Buck: America's AI Factories Are Being Built at Home and Headed to Orbit*, 2026-12-01. [Link](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/)

@@ -1,6 +1,6 @@
 # Reticle limits and multi-die GPUs
 
-<sub>Layer 02 · GPU silicon · The 858 mm² wall, yield economics, NV-HBI and AMD's chiplet alternative · ~7 min read · Last verified: 2026-11-05</sub>
+<sub>Layer 02 · GPU silicon · The 858 mm² wall, yield economics, NV-HBI and AMD's chiplet alternative · ~7 min read · Last verified: 2026-12-03</sub>
 
 ## ⚡ The Executive Take
 
@@ -68,8 +68,8 @@ Ultra tray at GTC 2026, in Kyber racks of 144 GPU packages for H2 2027 🟢 [[S3
 TrendForce reported in April 2026 that the four-die single-package design was not adopted amid
 packaging constraints, and SemiAnalysis (June 2026) described a two-die replacement at roughly half
 the performance 🟡 [[S509]](../../sources/bibliography.md#s509)[[S2018]](../../sources/bibliography.md#s2018). In July SemiAnalysis also reported Kyber slipping to 2028 on midplane
-manufacturability 🟡 [[S507]](../../sources/bibliography.md#s507); NVIDIA replied that its roadmap is intact [[S508]](../../sources/bibliography.md#s508). GTC DC (Dec 1, 2026) falls
-after this page's as-of date [[S90047]](../../sources/bibliography.md#s90047). See [Roadmap](roadmap.md) for the tracking table.
+manufacturability 🟡 [[S507]](../../sources/bibliography.md#s507); NVIDIA replied that its roadmap is intact [[S508]](../../sources/bibliography.md#s508). At GTC DC (Dec 1, 2026)
+NVIDIA showed Kyber Galaxy, an orbital Vera Rubin rack rather than the 144-package Kyber, and the Q3 call restated Rubin Ultra for 2027; neither settles the die count [[S90047]](../../sources/bibliography.md#s90047)[[S91017]](../../sources/bibliography.md#s91017)[[S91018]](../../sources/bibliography.md#s91018)[[S91004]](../../sources/bibliography.md#s91004). See [Roadmap](roadmap.md) for the tracking table.
 
 </details>
 
@@ -114,3 +114,6 @@ after this page's as-of date [[S90047]](../../sources/bibliography.md#s90047). S
 - [**S35040**](../../sources/bibliography.md#s35040) Silicon Analysts, *CoWoS packaging cost: chiplet vs monolithic (2026)*, 2026. [Link](https://siliconanalysts.com/analysis/cowos-packaging-cost-chiplet-vs-monolithic-2026)
 - [**S90003**](../../sources/bibliography.md#s90003) eWeek, *Everything Nvidia Just Announced at GTC 2026: 7 Chips, 5 Racks, 1 Giant Bet on Agentic AI*, 2026-03-17. [Link](https://www.eweek.com/news/nvidia-gtc-2026-ai-inference-vera-rubin-neuron/)
 - [**S90047**](../../sources/bibliography.md#s90047) NVIDIA, *NVIDIA GTC DC 2026 (November 30 – December 3, 2026)*, 2026. [Link](https://www.nvidia.com/en-us/gtc-dc/topics/ai-policy/)
+- [**S91004**](../../sources/bibliography.md#s91004) Yahoo Finance, *NVIDIA (NVDA) Q3 2027 Earnings Call Transcript*, 2026-11-18. [Link](https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-q3-2027-earnings-152811353.html)
+- [**S91017**](../../sources/bibliography.md#s91017) NVIDIA Blog, *NVIDIA's Ian Buck: America's AI Factories Are Being Built at Home and Headed to Orbit*, 2026-12-01. [Link](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/)
+- [**S91018**](../../sources/bibliography.md#s91018) Yahoo Finance, *Nvidia debuts space-based AI server for orbital data centers designed with SpaceX*, 2026-12-01. [Link](https://finance.yahoo.com/technology/article/nvidia-debuts-space-based-ai-server-for-orbital-data-centers-at-gtc-dc-event-100000888.html)

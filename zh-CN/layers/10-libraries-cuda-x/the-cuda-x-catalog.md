@@ -3,14 +3,14 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/10-libraries-cuda-x/the-cuda-x-catalog.md "English original")为准。
 
-<sub>第 10 层 · 软件库（CUDA-X） · 约 12 分钟阅读 · 最近核实：2026-11-05</sub>
+<sub>第 10 层 · 软件库（CUDA-X） · 约 12 分钟阅读 · 最近核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
 - **[CUDA-X](../../glossary.md#cuda-x) 是一份预调优引擎的目录，**每个引擎都封装了某一领域多年的 GPU 调优成果。英伟达（NVIDIA）称其数量“数以百计” [[S10047]](../../../sources/bibliography.md#s10047)；其中约 20 个承载了大部分商业分量，下文逐一列出。
 - **AI 核心规模不大，且大多闭源。** [cuBLAS](../../glossary.md#cublas)（矩阵运算）和 [cuDNN](../../glossary.md#cudnn)（神经网络层）以专有许可发布 [[S10038]](../../../sources/bibliography.md#s10038)。[CUTLASS](../../glossary.md#cutlass) 是用于编写自定义内核的开源模板工具包，在 4.0 版（2025 年 6 月）中新增了 Python DSL [[S10010]](../../../sources/bibliography.md#s10010)。
 - **软件库质量就是钱。** 将一次 70B 训练任务的峰值 FLOPS 达成率从 41% 提升至 52%（Meta 的 Llama 3 对比英伟达的 Megatron 基准测试）[[S34006]](../../../sources/bibliography.md#s34006)[[S34002]](../../../sources/bibliography.md#s34002)，在一次 15T token（词元）的训练中可节省约 0.4M 个 B200 小时。
-- **较新的软件库服务于 AI 以外的客户。** 台积电（TSMC）已在量产中使用 [cuLitho](../../glossary.md#culitho) [[S10031]](../../../sources/bibliography.md#s10031)。一项同行评审研究测得，[Parabricks](../../glossary.md#parabricks) 的胚系变异检测比 CPU 快最高 65 倍 [[S10033]](../../../sources/bibliography.md#s10033)。
+- **较新的软件库服务于 AI 以外的客户。** 台积电（TSMC）已在量产中使用 [cuLitho](../../glossary.md#culitho) [[S10031]](../../../sources/bibliography.md#s10031)。一项同行评审研究测得，[Parabricks](../../glossary.md#parabricks) 的胚系变异检测比 CPU 快最高 65 倍 [[S10033]](../../../sources/bibliography.md#s10033)。在 GTC DC（2026-12-01）上，英伟达又为其太空计算平台推出了 GeoNeMo、cuGeo 和 cuRF [[S91017]](../../../sources/bibliography.md#s91017)[[S91018]](../../../sources/bibliography.md#s91018)。
 - **加速倍数差异很大，最高的数字来自英伟达自己的测试。** 英伟达的 cudf.pandas 测试显示约 150 倍 [[S10014]](../../../sources/bibliography.md#s10014)；一项独立复测得到的是 50–70 倍 [[S10046]](../../../sources/bibliography.md#s10046)。cuML 的零代码修改模式中位数约为 5.8 倍，而一项低秩 PCA 反而*慢* 2 倍 [[S10015]](../../../sources/bibliography.md#s10015)。
 - **许可策略在外围向开源演进。** cuDF、cuOpt 和 Warp 现已采用 Apache 2.0 [[S10011]](../../../sources/bibliography.md#s10011)[[S10026]](../../../sources/bibliography.md#s10026)[[S10028]](../../../sources/bibliography.md#s10028)，而最来之不易的调优成果仍保持闭源，且只支持英伟达硬件。
 
@@ -170,3 +170,5 @@ mindmap
 - [**S34002**](../../../sources/bibliography.md#s34002) arXiv:2104.04473 (SC21) (Deepak Narayanan, Mohammad Shoeybi, Jared Casper et al. (NVIDIA; Stanford; Microsoft)), *Efficient Large-Scale Language Model Training on GPU Clusters Using Megatron-LM*, 2021-04-09. [Link](https://arxiv.org/abs/2104.04473)
 - [**S34006**](../../../sources/bibliography.md#s34006) arXiv:2407.21783 (Llama Team (AI @ Meta)), *The Llama 3 Herd of Models*, 2024-07-31. [Link](https://arxiv.org/abs/2407.21783)
 - [**S90063**](../../../sources/bibliography.md#s90063) Converge Digest, *The megawatt shift: NVIDIA's 800 VDC strategy*, 2026. [Link](https://convergedigest.com/the-megawatt-shift-nvidias-800-vdc-strategy/)
+- [**S91017**](../../../sources/bibliography.md#s91017) NVIDIA Blog, *NVIDIA's Ian Buck: America's AI Factories Are Being Built at Home and Headed to Orbit*, 2026-12-01. [Link](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/)
+- [**S91018**](../../../sources/bibliography.md#s91018) Yahoo Finance, *Nvidia debuts space-based AI server for orbital data centers designed with SpaceX*, 2026-12-01. [Link](https://finance.yahoo.com/technology/article/nvidia-debuts-space-based-ai-server-for-orbital-data-centers-at-gtc-dc-event-100000888.html)

@@ -3,17 +3,17 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/13-ecosystem-gtm-and-capital/history-and-how-built.md "English original")为准。
 
-<sub>第 13 层 · 生态、市场进入与资本 · 约 12 分钟阅读 · 最近核实：2026-11-05</sub>
+<sub>第 13 层 · 生态、市场进入与资本 · 约 12 分钟阅读 · 最近核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
 - **四个时代。** 开发者平台（2009 年起的 GTC、2016 年起的 Inception、2017 年提出培训 100,000 名开发者的目标）、平台型并购（Mellanox、失败的 Arm 收购要约）、软件补强收购，以及 2023 年起的股权投资、授权和融资交易浪潮 [[S13024]](../../../sources/bibliography.md#s13024)[[S13027]](../../../sources/bibliography.md#s13027)[[S13031]](../../../sources/bibliography.md#s13031)[[S464]](../../../sources/bibliography.md#s464)[[S465]](../../../sources/bibliography.md#s465)。
-- **交易结构发生逆转。** 自 2023 年以来，英伟达已记录的 66 笔交易中只有 18% 是收购；47 笔是对客户、供应商和合作伙伴的股权投资（见下图）。
+- **交易结构发生逆转。** 自 2023 年以来，英伟达已记录的 72 笔交易中只有 18% 是收购；49 笔是对客户、供应商和合作伙伴的股权投资（见下图）。
 - **2026 年 8 月，英伟达转向动用他人的资金：**与六家资产管理公司签署谅解备忘录，为其客户撬动 >$500B 的第三方资本 [[S12528]](../../../sources/bibliography.md#s12528)。
-- **[Q4 · 优势来源]** 现金流加上生态中心地位：Q1 FY2027 $48.6B 的自由现金流 [[S403]](../../../sources/bibliography.md#s403)、~6M [CUDA](../../glossary.md#cuda) 开发者，以及 FY2026 > $30B 的主权 AI 收入（见[竞争格局](competition.md)），使英伟达能够同时扮演开发者平台、融资方和主权合作伙伴三重角色，这一组合目前没有任何竞争对手能够匹敌（🔴 本资料库判断）。
+- **[Q4 · 优势来源]** 现金流加上生态中心地位：Q1 FY2027 $48.6B、Q3 $43.8B 的自由现金流 [[S403]](../../../sources/bibliography.md#s403)[[S91027]](../../../sources/bibliography.md#s91027)、~6M [CUDA](../../glossary.md#cuda) 开发者，以及 FY2026 > $30B 的主权 AI 收入（见[竞争格局](competition.md)），使英伟达能够同时扮演开发者平台、融资方和主权合作伙伴三重角色，这一组合目前没有任何竞争对手能够匹敌（🔴 本资料库判断）。
 - **[Q6 · 复制成本]** 资本层面，[超大规模云厂商](../../glossary.md#hyperscaler)可在数年内复制；开发者与合作伙伴生态则是一个需要 7–10 年、耗资数百亿美元的工程（🔴 本资料库估计）。
 
-![2019 年至 2026 年英伟达按年份和交易结构划分的交易堆叠柱状图。2019-2022 年，7 笔交易全部为收购（Mellanox、Cumulus、Bright、失败的 Arm 收购要约）。2023-2026 年共 70 笔交易，收购占比降至 19%：33 笔是对 OpenAI、Anthropic、xAI、CoreWeave 和 Mistral 等客户的股权投资，15 笔是对英特尔、诺基亚、Synopsys、美满电子、Lumentum 和 Coherent 等供应商和合作伙伴的股权投资，2 笔为“授权加收购式招聘”交易（Enfabrica、Groq），7 笔为算力或融资承诺，包括 CoreWeave 兜底承诺和 2026 年的融资平台。](../../../assets/charts/13-deal-structure-mix.svg)
+![2019 年至 2026 年英伟达按年份和交易结构划分的交易堆叠柱状图。2019-2022 年，7 笔交易全部为收购（Mellanox、Cumulus、Bright、失败的 Arm 收购要约）。2023-2026 年共 72 笔交易，收购占比降至 18%：34 笔是对 OpenAI、Anthropic、xAI、CoreWeave 和 Mistral 等客户的股权投资，15 笔是对英特尔、诺基亚、Synopsys、美满电子、Lumentum 和 Coherent 等供应商和合作伙伴的股权投资，2 笔为“授权加收购式招聘”交易（Enfabrica、Groq），8 笔为算力或融资承诺，包括 CoreWeave 兜底承诺和 2026 年的融资平台。](../../../assets/charts/13-deal-structure-mix.svg)
 
 ## 时间线：从开发者大会到资本配置者
 
@@ -55,13 +55,13 @@ timeline
 </details>
 
 > [!TIP]
-> **算例 —— Mellanox 的收购价只需几周销售额即可收回。** 英伟达在 2019 年支付了 $6.9B [[S464]](../../../sources/bibliography.md#s464)；FY2026 网络业务收入约 ~$31.4B，仅 Q2 FY2027 一个季度估计就达 $17.5B [[S402]](../../../sources/bibliography.md#s402)[[S408]](../../../sources/bibliography.md#s408)。按 Q2 的年化节奏，收购价约相当于五周的网络业务销售额。
+> **算例 —— Mellanox 的收购价只需几周销售额即可收回。** 英伟达在 2019 年支付了 $6.9B [[S464]](../../../sources/bibliography.md#s464)；FY2026 网络业务收入约 ~$31.4B，仅 Q3 FY2027 一个季度就超过 $21B（电话会）[[S402]](../../../sources/bibliography.md#s402)[[S91004]](../../../sources/bibliography.md#s91004)。按 Q3 的节奏，收购价约相当于四周的网络业务销售额。
 
 ## [Q4 · 优势来源] 现金流加上生态中心地位
 
 **其机制**是一个闭环：开发者基于 CUDA 构建，因此买方指定英伟达；买方支付约 ~75% 的[毛利率](../../glossary.md#gross-margin) [[S405]](../../../sources/bibliography.md#s405)；这些现金再用于股权投资、兜底承诺和主权合作，进而创造更多 CUDA 买方。竞争对手可以复制其中某一步，却无法以同等规模复制整个闭环。
 
-![英伟达 Q1FY23–Q2FY27 季度自由现金流与股东回报分组柱状图：在两项数据齐全的 16 个季度中，自由现金流合计 $202B，股东回报 $112B（55%）；自由现金流在 Q1FY27 达到 $48.6B，股东回报在 Q2FY27 达到 $26B。](../../../assets/charts/13-free-cash-flow-and-buybacks.svg)
+![英伟达 Q1FY23–Q3FY27 季度自由现金流与股东回报分组柱状图：在两项数据齐全的 18 个季度中，自由现金流合计 $267B，股东回报 $166B（62%）；自由现金流在 Q1FY27 达到 $48.6B，股东回报在 Q3FY27 达到 $28B。](../../../assets/charts/13-free-cash-flow-and-buybacks.svg)
 
 > [!TIP]
 > **算例 —— 一笔 $30B 的股权投资对各家公司意味着什么。** 英伟达对 OpenAI 约 ~$30B 的股权投资，相当于一个季度自由现金流（Q1 FY2027 为 $48.6B）的 62% [[S90015]](../../../sources/bibliography.md#s90015)[[S403]](../../../sources/bibliography.md#s403)。对 AMD 而言，同样一张支票约为其全部 $15.8B 现金的 ~1.9×；对高通而言约为其 $7.7B 现金的 ~3.9× [[S13501]](../../../sources/bibliography.md#s13501)[[S13503]](../../../sources/bibliography.md#s13503)。这正是 AMD 以认股权证向 OpenAI 支付的原因，也是“比肩英伟达的资本”对同业而言并非现实策略的原因（[竞争格局](competition.md)）。
@@ -73,10 +73,10 @@ timeline
 | 开发者基础 | ~6M CUDA 开发者，CUDA 已有 20 年历史 [[S528]](../../../sources/bibliography.md#s528) | 7–10 年 | 每年 ~$1–2B | 数千名工程师 |
 | 初创企业计划 | Inception，~22,000 家会员（二手估计）[[S13536]](../../../sources/bibliography.md#s13536) | 3–5 年 | 不高；需要云合作伙伴 | 面向风投的团队 |
 | 活动与培训 | GTC 30,000+ 名参会者；DLI 到 2020 年已培训 >200,000 人 [[S13533]](../../../sources/bibliography.md#s13533)[[S13032]](../../../sources/bibliography.md#s13032) | 3–5 年 | <$1B | 内容与讲师 |
-| 资本组合 | ~$99B 股权持仓（2026 年 7 月）[[S90073]](../../../sources/bibliography.md#s90073) | 若有现金则 1–2 年 | $50–100B 资产负债表 | 小型交易团队 |
+| 资本组合 | ~$99B 股权持仓（2026 年 7 月）；私募股权 ~$65.5B（2026 年 10 月）🟡 [[S90073]](../../../sources/bibliography.md#s90073)[[S91021]](../../../sources/bibliography.md#s91021) | 若有现金则 1–2 年 | $50–100B 资产负债表 | 小型交易团队 |
 | 主权关系 | FY2026 主权收入 >$30B [[S90071]](../../../sources/bibliography.md#s90071) | 3–5 年 | 由合作伙伴融资 | 政策团队与本地合作伙伴 |
 
-**结论。** 超大规模云厂商可以在一到两年内匹配资本（Alphabet、亚马逊和 Meta 最初对 2026 年资本开支的指引约为 ~$505B，之后上调至 ~$558B [[S12518]](../../../sources/bibliography.md#s12518)[[S12519]](../../../sources/bibliography.md#s12519) [[S460]](../../../sources/bibliography.md#s460)[[S461]](../../../sources/bibliography.md#s461)[[S462]](../../../sources/bibliography.md#s462)），但无法保持中立，因为其云业务与其所资助的实验室存在竞争。AMD 以股权替代现金。高通持有 $7.7B 现金且处于净负债状态 [[S13503]](../../../sources/bibliography.md#s13503)，需要合作伙伴提供资本，并借助 Modular 这类可移植层来缩小开发者差距 [[S9511]](../../../sources/bibliography.md#s9511)。总体 🔴 估计：**7–10 年、$50–100B 的可部署资本外加 ~$10–20B 的累计生态投入，以及数千名面向开发者的工程师**；真正的约束条件是开发者基础，而非资金。
+**结论。** 超大规模云厂商可以在一到两年内匹配资本（Alphabet、亚马逊和 Meta 最初对 2026 年资本开支的指引约为 ~$505B，之后上调至 ~$560B [[S12518]](../../../sources/bibliography.md#s12518)[[S12519]](../../../sources/bibliography.md#s12519)[[S91094]](../../../sources/bibliography.md#s91094) [[S460]](../../../sources/bibliography.md#s460)[[S461]](../../../sources/bibliography.md#s461)[[S462]](../../../sources/bibliography.md#s462)），但无法保持中立，因为其云业务与其所资助的实验室存在竞争。AMD 以股权替代现金。高通持有 $7.7B 现金且处于净负债状态 [[S13503]](../../../sources/bibliography.md#s13503)，需要合作伙伴提供资本，并借助 Modular 这类可移植层来缩小开发者差距 [[S9511]](../../../sources/bibliography.md#s9511)。总体 🔴 估计：**7–10 年、$50–100B 的可部署资本外加 ~$10–20B 的累计生态投入，以及数千名面向开发者的工程师**；真正的约束条件是开发者基础，而非资金。
 
 > [!TIP]
 > **算例 —— 以年为单位的开发者差距。** CUDA 用了 ~20 年才达到 ~6M 开发者 [[S528]](../../../sources/bibliography.md#s528)，平均每年 ~300,000 人。一家竞争对手若从较小的基数出发、以同样的平均速度增加开发者，需要 ~7 年才能达到 2M（🔴 本资料库测算）；资金可以加快活动和云额度的投放，却无法加速习惯的养成。
@@ -107,7 +107,6 @@ timeline
 - [**S402**](../../../sources/bibliography.md#s402) NVIDIA Corporation via SEC EDGAR (Colette Kress), *CFO Commentary on Fourth Quarter and Fiscal 2026 Results (Form 8-K exhibit 99.2)*, 2026-02-25. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000019/q4fy26cfocommentary.htm)
 - [**S403**](../../../sources/bibliography.md#s403) NVIDIA Corporation via SEC EDGAR, *NVIDIA Announces Financial Results for First Quarter Fiscal 2027 (Form 8-K exhibit 99.1)*, 2026-05-20. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000051/q1fy27pr.htm)
 - [**S405**](../../../sources/bibliography.md#s405) NVIDIA Corporation via SEC EDGAR, *NVIDIA Announces Financial Results for Second Quarter Fiscal 2027 (Form 8-K exhibit 99.1)*, 2026-08-26. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000073/q2fy27pr.htm)
-- [**S408**](../../../sources/bibliography.md#s408) NVIDIA Corporation, *NVIDIA Corp. (NVDA) Q2 Fiscal 2027 earnings call transcript (26 August 2026)*, 2026-08-26. [Link](https://s201.q4cdn.com/141608511/files/content_files/TRANSCRIPT_-NVIDIA-Corp-NVDA-US-Q2-2027-Earnings-Call-26-August-2026-5_00-PM-ET.pdf)
 - [**S418**](../../../sources/bibliography.md#s418) NVIDIA Corporation via SEC EDGAR, *NVIDIA Corporation Form 10-K for fiscal year ended January 29, 2023*, 2023-02-24. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581023000017/nvda-20230129.htm)
 - [**S460**](../../../sources/bibliography.md#s460) Alphabet Investor Relations, *Alphabet Q4 and fiscal year 2025 results and 2026 capex outlook*, 2026-02. [Link](https://abc.xyz/investor/)
 - [**S461**](../../../sources/bibliography.md#s461) Amazon Investor Relations, *Amazon.com Q4 2025 results and 2026 capex commentary*, 2026-02. [Link](https://ir.aboutamazon.com/)
@@ -144,3 +143,7 @@ timeline
 - [**S90067**](../../../sources/bibliography.md#s90067) DatacenterDynamics, *Nvidia to purchase unsold compute capacity from CoreWeave for $6.3bn*, 2025-09-16. [Link](https://www.datacenterdynamics.com/en/news/nvidia-to-purchase-unsold-compute-capacity-from-coreweave-for-63bn/)
 - [**S90071**](../../../sources/bibliography.md#s90071) Crypto Briefing, *Nvidia CFO emphasizes neutral partnership with AI customers as company diversifies beyond hyperscalers*, 2026. [Link](https://cryptobriefing.com/nvidia-cfo-neutral-ai-partnership/)
 - [**S90073**](../../../sources/bibliography.md#s90073) FourWeekMBA, *NVIDIA's $99 billion investment portfolio and the circular financing loop at the center of AI*, 2026-08. [Link](https://fourweekmba.com/ai-nvidia-99-billion-investment-portfolio-circular-financing-ai/)
+- [**S91004**](../../../sources/bibliography.md#s91004) Yahoo Finance, *NVIDIA (NVDA) Q3 2027 Earnings Call Transcript*, 2026-11-18. [Link](https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-q3-2027-earnings-152811353.html)
+- [**S91021**](../../../sources/bibliography.md#s91021) TechCrunch, *Nvidia's startup stakes ballooned to $65B but Huang's exit puts future deals in doubt*, 2026-11-17. [Link](https://techcrunch.com/2026/11/17/nvidias-startup-stakes-ballooned-to-65b-but-huangs-exit-puts-future-deals-in-doubt/)
+- [**S91027**](../../../sources/bibliography.md#s91027) MarketScreener (copy of NVIDIA CFO commentary) (Colette Kress), *NVIDIA: Third Quarter 2027 CFO Commentary*, 2026-11-17. [Link](https://www.marketscreener.com/news/nvidia-third-quarter-2027-cfo-commentary-ce785edcdc81f420)
+- [**S91094**](../../../sources/bibliography.md#s91094) U.S. SEC (EDGAR), *Meta Q3 2026 results (8-K Ex. 99.1)*, 2026-10-29. [Link](https://www.sec.gov/Archives/edgar/data/0001326801/000162828026066700/meta-09302026xexhibit991.htm)

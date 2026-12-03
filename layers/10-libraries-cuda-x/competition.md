@@ -1,6 +1,6 @@
 # Libraries (CUDA-X): Competition
 
-<sub>Layer 10 · Libraries (CUDA-X) · ~12 min read · Last verified: 2026-11-05</sub>
+<sub>Layer 10 · Libraries (CUDA-X) · ~12 min read · Last verified: 2026-12-03</sub>
 
 ## ⚡ The Executive Take
 
@@ -84,7 +84,7 @@ Verdicts are from each rival's point of view against NVIDIA's library (🟩 lead
 
 ### AMD ROCm: the strongest challenger
 
-ROCm 7.0 (September 2025) added AITER operators and [FP4](../../glossary.md#fp4)/FP6 formats; ROCm 10.0 followed in August 2026 [[S90064]](../../sources/bibliography.md#s90064)[[S586]](../../sources/bibliography.md#s586). ROCm-DS, AMD's fork of [RAPIDS](../../glossary.md#rapids), reached general availability in October 2025 with hipDF aligned to cuDF 25.02 APIs; hipGRAPH was still early access in March 2026 [[S10511]](../../sources/bibliography.md#s10511)[[S10512]](../../sources/bibliography.md#s10512). AMD bought software teams to speed this up: Mipsology and Nod.ai (2023), Silo AI ($665M, 2024) and Brium (2025) [[S10529]](../../sources/bibliography.md#s10529)[[S10530]](../../sources/bibliography.md#s10530)[[S10531]](../../sources/bibliography.md#s10531)[[S10532]](../../sources/bibliography.md#s10532). SemiAnalysis, harshly critical in December 2024, saw new urgency by April 2025 but said AMD still underpaid AI software engineers [[S10536]](../../sources/bibliography.md#s10536)[[S10535]](../../sources/bibliography.md#s10535).
+ROCm 7.0 (September 2025) added AITER operators and [FP4](../../glossary.md#fp4)/FP6 formats; ROCm 10.0 followed in August 2026, then 10.1.0 (2026-10-05) and 10.2.0 (2026-11-18) [[S90064]](../../sources/bibliography.md#s90064)[[S586]](../../sources/bibliography.md#s586)[[S91033]](../../sources/bibliography.md#s91033). ROCm-DS, AMD's fork of [RAPIDS](../../glossary.md#rapids), reached general availability in October 2025 with hipDF aligned to cuDF 25.02 APIs; hipGRAPH was still early access in March 2026 [[S10511]](../../sources/bibliography.md#s10511)[[S10512]](../../sources/bibliography.md#s10512). AMD bought software teams to speed this up: Mipsology and Nod.ai (2023), Silo AI ($665M, 2024) and Brium (2025) [[S10529]](../../sources/bibliography.md#s10529)[[S10530]](../../sources/bibliography.md#s10530)[[S10531]](../../sources/bibliography.md#s10531)[[S10532]](../../sources/bibliography.md#s10532). SemiAnalysis, harshly critical in December 2024, saw new urgency by April 2025 but said AMD still underpaid AI software engineers [[S10536]](../../sources/bibliography.md#s10536)[[S10535]](../../sources/bibliography.md#s10535).
 
 **Best argument:** AI spend is concentrated in a handful of operations (GEMM, attention, collectives), and frontier labs write their own kernels anyway; parity in 3 domains plus first-class vLLM and [SGLang](../../glossary.md#sglang) support covers most accelerator dollars [[S580]](../../sources/bibliography.md#s580)[[S582]](../../sources/bibliography.md#s582). **Gap closed:** collectives to ~3 months; dataframes ~8 months; [disaggregated serving](../../glossary.md#disaggregated-serving) and KV tiering lagged in 2025 (analyst view) [[S10570]](../../sources/bibliography.md#s10570); 12 of 15 domains still behind. See [layer 09 competition](../09-cuda-and-system-software/competition.md) for the CUDA-versus-ROCm platform view.
 
@@ -183,3 +183,4 @@ quadrantChart
 - [**S90028**](../../sources/bibliography.md#s90028) TechRepublic, *Qualcomm unveils AI chips to rival Nvidia, AMD*, 2025-10-27. [Link](https://techrepublic.com/article/news-qualcomm-unveils-ai-chips-to-rival-nvidia-amd)
 - [**S90057**](../../sources/bibliography.md#s90057) StorageReview, *Qualcomm unveils Dragonfly data center roadmap: C1000 CPU, AI300 accelerator and Modular acquisition*, 2026-06-24. [Link](https://www.storagereview.com/es/news/qualcomm-unveils-dragonfly-data-center-roadmap-c1000-cpu-ai300-accelerator-and-modular-acquisition)
 - [**S90064**](../../sources/bibliography.md#s90064) The Register, *ROCm 7: AMD tries to catch CUDA with performance-boosting software*, 2025-09-17. [Link](https://www.theregister.com/2025/09/17/amd_rocm_7_chases_nvidia_cuda/)
+- [**S91033**](../../sources/bibliography.md#s91033) AMD (ROCm documentation), *ROCm release history*, 2026-11-18. [Link](https://rocm.docs.amd.com/en/latest/release/versions.html)

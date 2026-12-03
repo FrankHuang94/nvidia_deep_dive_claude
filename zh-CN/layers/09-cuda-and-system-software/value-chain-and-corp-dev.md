@@ -3,14 +3,14 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/09-cuda-and-system-software/value-chain-and-corp-dev.md "English original")为准。
 
-<sub>第 09 层 · CUDA 与系统软件 · 阅读约 11 分钟 · 最后核实：2026-11-05</sub>
+<sub>第 09 层 · CUDA 与系统软件 · 阅读约 11 分钟 · 最后核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
 - **[CUDA](../../glossary.md#cuda) 是免费的，这正是关键所在。** 英伟达通过[硬件带动销售（pull-through）](../../glossary.md#pull-through)间接从中获利：FY2026 数据中心营收达 $193.7B [[S1]](../../../sources/bibliography.md#s1)[[S402]](../../../sources/bibliography.md#s402)。
 - **直接软件收入很小。** 软件与服务在 Q4 FY2024 达到约 $1B 的年化收入水平 [[S9516]](../../../sources/bibliography.md#s9516)。NVIDIA AI Enterprise 的标价为每 GPU 每年 $4,500（云上为每 [GPU 小时](../../glossary.md#gpu-hour) $1），黄仁勋在 2026 年 10 月将软件授权费定在每 GPU 每年约 $2,000 [[S9515]](../../../sources/bibliography.md#s9515)[[S9517]](../../../sources/bibliography.md#s9517)。
 - **软件层已成为一个并购市场。** 2023 至 2026 年间，芯片厂商完成了 15 笔 AI 软件交易，而 2008–2022 年间本资料库跟踪到的仅有 3 笔。仅 AMD 一家就收购了 Nod.ai、Silo AI（$665M）、Brium、MK1 以及 Untether AI 团队 [[S9508]](../../../sources/bibliography.md#s9508)[[S9506]](../../../sources/bibliography.md#s9506)[[S9507]](../../../sources/bibliography.md#s9507)[[S9509]](../../../sources/bibliography.md#s9509)。
-- **价格正在快速上涨。** 高通（Qualcomm）为 Modular 支付的约 $3.9B，约为英伟达最大一笔软件补强收购（Run:ai，据报道约 $700M）的 5.6 倍，约为 Modular 2025 年 9 月估值的 2.4 倍 [[S90057]](../../../sources/bibliography.md#s90057)[[S479]](../../../sources/bibliography.md#s479)[[S9510]](../../../sources/bibliography.md#s9510)。
+- **价格正在快速上涨。** 高通（Qualcomm）为 Modular 支付的约 $3.9B，约为英伟达最大一笔软件补强收购（Run:ai，据报道约 $700M）的 5.6 倍，约为 Modular 2025 年 9 月估值的 2.4 倍 [[S90057]](../../../sources/bibliography.md#s90057)[[S479]](../../../sources/bibliography.md#s479)[[S9510]](../../../sources/bibliography.md#s9510)。亚马逊为改进 Trainium 软件而收购 Decart 的优化软件栈及团队，据报道价格约 $5.5–7.5B，将超过这一金额 🟡 [[S91084]](../../../sources/bibliography.md#s91084)。
 - **独立标的所剩无几。** 英伟达收购了 OctoAI、Deci 和 CentML；红帽（Red Hat）收购了 Neural Magic。剩下的主要是开源维护者（[vLLM](../../glossary.md#vllm) 的 Inferact、[SGLang](../../glossary.md#sglang) 的 RadixArk）和早期编译器初创公司 [[S478]](../../../sources/bibliography.md#s478)[[S9533]](../../../sources/bibliography.md#s9533)[[S633]](../../../sources/bibliography.md#s633)。
 - **[Q8 · 价值池与并购机会]** 价值围绕英伟达硬件聚集，而不是软件本身。对挑战者而言，软件是*入场成本*：值得拥有的资产是那些能缩短[首日（Day 0）](../../glossary.md#day-zero-support)差距的资产（编译器团队、内核库、对上游维护的影响力），而不是能产生授权收入的资产 🔴。
 
@@ -125,3 +125,4 @@ flowchart LR
 - [**S90018**](../../../sources/bibliography.md#s90018) Constellation Research, *Nvidia's Groq deal: acquisition, acquihire or creative licensing deal?*, 2025-12. [Link](https://www.constellationr.com/insights/news/nvidias-groq-deal-acquisition-acquihire-or-creative-licensing-deal)
 - [**S90019**](../../../sources/bibliography.md#s90019) TechSpot, *Nvidia's $20 billion Groq deal looks a lot like an acquisition*, 2025-12. [Link](https://www.techspot.com/news/110723-nvidia-20-billion-groq-deal-looks-lot-like.html)
 - [**S90057**](../../../sources/bibliography.md#s90057) StorageReview, *Qualcomm unveils Dragonfly data center roadmap: C1000 CPU, AI300 accelerator and Modular acquisition*, 2026-06-24. [Link](https://www.storagereview.com/es/news/qualcomm-unveils-dragonfly-data-center-roadmap-c1000-cpu-ai300-accelerator-and-modular-acquisition)
+- [**S91084**](../../../sources/bibliography.md#s91084) TechCrunch, *Amazon's Decart acquisition is a bet on using software to narrow the silicon gap with Nvidia*, 2026-11-24. [Link](https://techcrunch.com/2026/11/24/amazons-decart-acquisition-is-a-bet-on-using-software-to-narrow-the-gap-with-nvidia-in-the-ai-chip-race/)

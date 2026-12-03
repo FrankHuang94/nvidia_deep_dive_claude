@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/10-libraries-cuda-x/value-chain-and-corp-dev.md "English original")为准。
 
-<sub>第 10 层 · 软件库（CUDA-X） · 约 10 分钟阅读 · 最近核实：2026-11-05</sub>
+<sub>第 10 层 · 软件库（CUDA-X） · 约 10 分钟阅读 · 最近核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
@@ -12,14 +12,14 @@
 - **AI 以外的带动效应真实存在，但尚处早期：**Snowflake ML 默认内置 cuML 和 cuDF（2025 年 11 月），Databricks 宣布在 Photon 上开展 GPU 相关工作（2024 年），台积电（TSMC）已在量产中使用 cuLitho [[S10521]](../../../sources/bibliography.md#s10521)[[S10522]](../../../sources/bibliography.md#s10522)[[S10031]](../../../sources/bibliography.md#s10031)。
 - **EDA 与仿真正围绕 GPU 整合：**新思科技（Synopsys）于 2025 年 7 月完成对 Ansys 的 $35B 收购，英伟达则于 2025 年 12 月买入新思科技 $2B 股权 [[S10524]](../../../sources/bibliography.md#s10524)[[S471]](../../../sources/bibliography.md#s471)。
 - **看空证据：**GPU 往往让数据分析变得更便宜，而不是更快。在 AWS 的 1 TB Spark 测试中，GPU 运行快 1.06 倍，但便宜约 80%；英伟达的一个 Databricks 案例发现，RAPIDS 仅比 Photon 便宜约 6% [[S10020]](../../../sources/bibliography.md#s10020)[[S10523]](../../../sources/bibliography.md#s10523)。
-- **并购：**在此处统计的 2022 年以来 12 笔芯片厂商软件收购样本中，有 6 笔公开了价格，其中最大的是高通（Qualcomm）宣布的 $3.9B Modular 交易，约为英伟达收购 Run:ai（约 $0.7B）的 5.6 倍 [[S90057]](../../../sources/bibliography.md#s90057)[[S476]](../../../sources/bibliography.md#s476)[[S10531]](../../../sources/bibliography.md#s10531)。
+- **并购：**在此处统计的 2022 年以来 12 笔芯片厂商软件收购样本中，有 6 笔公开了价格，其中最大的是高通（Qualcomm）宣布的 $3.9B Modular 交易，约为英伟达收购 Run:ai（约 $0.7B）的 5.6 倍 [[S90057]](../../../sources/bibliography.md#s90057)[[S476]](../../../sources/bibliography.md#s476)[[S10531]](../../../sources/bibliography.md#s10531)。亚马逊为改进 Trainium 软件而收购 Decart 的优化软件栈及团队，据报道价格约 $5.5–7.5B，将超过这一金额 🟡 [[S91084]](../../../sources/bibliography.md#s91084)。
 - **[Q8 · 价值池与并购机会]** 价值池在于数据分析、EDA、量子计算和工程仿真领域的硬件带动销售；对这些领域的非上市公司，英伟达选择投资而非收购（PhysicsX、Quantinuum、PsiQuantum）[[S10564]](../../../sources/bibliography.md#s10564)[[S10566]](../../../sources/bibliography.md#s10566)。
 
 ![芯片厂商软件库、AI 软件与工具类交易样本的对数刻度水平条形图：2022 年以来共 13 笔收购，其中 7 笔公开了价格。英伟达待完成的 $12,930M Hugging Face 收购（2026 年 9 月宣布，目标于 2027 年上半年完成交割）规模最大。高通宣布的 $3,900M Modular 收购（2026 年）约为此前最大一笔——英伟达 $700M 收购 Run:ai（2024 年，据报道）——的 5.6 倍；其后依次为 $400M 的 CentML、$300M 的 Deci、$250M 的 OctoAI 和 $88M 的 mental images；AMD 以 $665M 收购 Silo AI（2024 年）；英伟达对新思科技的 $2,000M 股权投资（2025 年，并非收购）。AMD 收购 Mipsology、Nod.ai 和 Brium，英特尔收购 Codeplay，以及英伟达收购 Ageia、PGI、Bright Computing 和 Excelero 的价格均未披露。](../../../assets/charts/10-software-deal-values.svg)
 
 ## 谁攫取了收益
 
-软件库就像一个只适配某一品牌电器的免费电源适配器：它本身不赚钱，却决定了客户买哪个品牌的电器。英伟达的收益以 GPU 和系统收入的形式到来，GAAP 毛利率约 75%（Q2 FY2027），外加薄薄一层订阅收入 [[S3]](../../../sources/bibliography.md#s3)[[S90013]](../../../sources/bibliography.md#s90013)。
+软件库就像一个只适配某一品牌电器的免费电源适配器：它本身不赚钱，却决定了客户买哪个品牌的电器。英伟达的收益以 GPU 和系统收入的形式到来，GAAP 毛利率约 75%（Q3 FY2027 为 74.8%），外加薄薄一层订阅收入 [[S91001]](../../../sources/bibliography.md#s91001)[[S90013]](../../../sources/bibliography.md#s90013)。
 
 ```mermaid
 flowchart LR
@@ -45,7 +45,7 @@ flowchart LR
 | Q2 FY2025 业绩电话会（2024 年 8 月） | 年底前接近约 $2B | [[S10527]](../../../sources/bibliography.md#s10527) |
 
 > [!TIP]
-> **算例 —— 为什么英伟达不需要为软件库收费。** 一台 72 GPU 的机架若按标价计算，每年需为 AI Enterprise 支付 72 × $4,500 = $324,000 [[S10526]](../../../sources/bibliography.md#s10526)。即便 10,000 台机架全部获得许可，每年也只带来约 $3.2B，约为单季度收入（Q2 FY2027 为 $96.2B）的 3.4% [[S3]](../../../sources/bibliography.md#s3)。2024 年底的实际软件收入约为每年 $2B [[S10527]](../../../sources/bibliography.md#s10527)。软件库的价值在于它所带动销售的 GPU。
+> **算例 —— 为什么英伟达不需要为软件库收费。** 一台 72 GPU 的机架若按标价计算，每年需为 AI Enterprise 支付 72 × $4,500 = $324,000 [[S10526]](../../../sources/bibliography.md#s10526)。即便 10,000 台机架全部获得许可，每年也只带来约 $3.2B，约为单季度收入（Q3 FY2027 为 $115.8B）的 2.8% [[S91001]](../../../sources/bibliography.md#s91001)。2024 年底的实际软件收入约为每年 $2B [[S10527]](../../../sources/bibliography.md#s10527)。软件库的价值在于它所带动销售的 GPU。
 
 ## 合作伙伴与带动销售的市场
 
@@ -84,7 +84,7 @@ flowchart LR
 
 英伟达在软件库层的交易都是小型补强收购：mental images（2007 年，约 $88M）、Ageia/PhysX（2008 年）、The Portland Group 编译器（2013 年），以及 Bright Computing 和 Excelero（2022 年）[[S484]](../../../sources/bibliography.md#s484)[[S478]](../../../sources/bibliography.md#s478)[[S10534]](../../../sources/bibliography.md#s10534)。其 2024–25 年的 AI 软件收购，据报道每笔均不超过约 $0.7B [[S479]](../../../sources/bibliography.md#s479)[[S476]](../../../sources/bibliography.md#s476)；例外出现在 2026 年 9 月，英伟达同意以约 $12.9B 收购 Hugging Face（目标于 2027 年上半年完成交割），这是其自 Mellanox 以来最大的一笔交易 [[S11500]](../../../sources/bibliography.md#s11500)[[S90084]](../../../sources/bibliography.md#s90084)。AMD 在 2023–25 年间收购了四个 AI 软件团队，英特尔（Intel）则为获取 SYCL 工具收购了 Codeplay（2022 年）[[S10529]](../../../sources/bibliography.md#s10529)[[S10530]](../../../sources/bibliography.md#s10530)[[S10531]](../../../sources/bibliography.md#s10531)[[S10532]](../../../sources/bibliography.md#s10532)[[S10533]](../../../sources/bibliography.md#s10533)。英伟达在软件库相关领域最大的一笔投入是股权投资（新思科技，$2B），而非收购 [[S471]](../../../sources/bibliography.md#s471)。
 
-![2000 至 2026 年英伟达 81 笔收购、收购式招聘加授权交易及战略投资的时间线散点图，按各笔交易所强化的技术栈层级排布。早期交易是 GPU 与移动芯片领域的补强收购；Mellanox（$6.9B，2019 年）构建了网络层；2023 年以来的 65 笔交易中有 50 笔是股权投资，以 OpenAI、Anthropic、英特尔和 CoreWeave 为首，另有约 $20B 的 Groq 授权交易。](../../../assets/charts/13-deals-timeline-by-layer.svg)
+![时间线散点图：2000 至 2026 年英伟达的 83 笔收购、收购式招聘加授权交易以及战略投资，按各自强化的技术栈层级排列。早期交易是 GPU 和移动芯片领域的补强型收购；Mellanox（$6.9B，2019）构建了网络层；自 2023 年以来，67 笔交易中有 52 笔为股权投资，以 OpenAI、Anthropic、英特尔和 CoreWeave 为首，外加 ~$20B 的 Groq 授权交易。](../../../assets/charts/13-deals-timeline-by-layer.svg)
 
 > [!TIP]
 > **算例 —— 用钱买时间。** 本资料库估计，一个 AI 核心软件库栈需在 5 年内投入约 $3B，即每年约 $0.6B 🔴（[发展历程](history-and-how-built.md)）。高通宣布以 $3.9B 收购 Modular，相当于约 6.5 年的自建预算 [[S90057]](../../../sources/bibliography.md#s90057)。这笔溢价买到的是一个现成可用、可跨硬件移植的技术栈及其团队，而不必花五年时间去招聘和调优。
@@ -111,7 +111,6 @@ flowchart LR
 <!-- Auto-generated from the [S…] citations on this page by `make build`. Edit sources/registry/*.csv, not this list. -->
 
 - [**S2**](../../../sources/bibliography.md#s2) U.S. Securities and Exchange Commission (EDGAR), *NVIDIA Corporation Form 10-K annual reports FY2020–FY2025 (filing index)*, 2025-02-26. [Link](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001045810&type=10-K&dateb=&owner=include&count=40)
-- [**S3**](../../../sources/bibliography.md#s3) StorageNewsletter, *NVIDIA Q2 Fiscal 2027 results coverage: revenue $96.2B*, 2026-08-27. [Link](https://www.storagenewsletter.com/2026/08/27/nvidia-fiscal-2q27-financial-results/)
 - [**S471**](../../../sources/bibliography.md#s471) NVIDIA Newsroom, *NVIDIA and Synopsys strategic partnership; NVIDIA $2B investment in Synopsys common stock*, 2025-12-01. [Link](https://nvidianews.nvidia.com/)
 - [**S476**](../../../sources/bibliography.md#s476) NVIDIA Blog, *NVIDIA to Acquire GPU Orchestration Software Provider Run:ai*, 2024-04-24. [Link](https://blogs.nvidia.com/blog/runai/)
 - [**S478**](../../../sources/bibliography.md#s478) NVIDIA, *NVIDIA Blog and Newsroom acquisition announcements (Cumulus, SwiftStack, DeepMap, Bright Computing, Excelero, Shoreline, Brev.dev, OctoAI, VinBrain, Gretel, Lepton AI, CentML, SchedMD)*, 2025-12. [Link](https://blogs.nvidia.com/)
@@ -156,3 +155,5 @@ flowchart LR
 - [**S90013**](../../../sources/bibliography.md#s90013) Quartr, *NVIDIA (NVDA) Q2 2027 earnings summary*, 2026-08-26. [Link](https://quartr.com/events/nvidia-corporation-nvda-q2-2027_33dRoFp6)
 - [**S90057**](../../../sources/bibliography.md#s90057) StorageReview, *Qualcomm unveils Dragonfly data center roadmap: C1000 CPU, AI300 accelerator and Modular acquisition*, 2026-06-24. [Link](https://www.storagereview.com/es/news/qualcomm-unveils-dragonfly-data-center-roadmap-c1000-cpu-ai300-accelerator-and-modular-acquisition)
 - [**S90084**](../../../sources/bibliography.md#s90084) Advanced Television, *Nvidia acquires Hugging Face for $12.9bn*, 2026-09-04. [Link](https://www.advanced-television.com/2026/09/04/nvidia-acquires-hugging-face-for-12-9bn/)
+- [**S91001**](../../../sources/bibliography.md#s91001) NVIDIA Newsroom, *NVIDIA Announces Financial Results for Third Quarter Fiscal 2027*, 2026-11-17. [Link](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027)
+- [**S91084**](../../../sources/bibliography.md#s91084) TechCrunch, *Amazon's Decart acquisition is a bet on using software to narrow the silicon gap with Nvidia*, 2026-11-24. [Link](https://techcrunch.com/2026/11/24/amazons-decart-acquisition-is-a-bet-on-using-software-to-narrow-the-gap-with-nvidia-in-the-ai-chip-race/)

@@ -3,11 +3,11 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/06-scale-out-scale-across-networking/infiniband-and-sharp.md "English original")为准。
 
-<sub>第 06 层 · 横向扩展与跨数据中心网络 · 约 7 分钟阅读 · 最后核实：2026-11-05</sub>
+<sub>第 06 层 · 横向扩展与跨数据中心网络 · 约 7 分钟阅读 · 最后核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
-- **英伟达的网络是买来的。** 总额 $6.9B 的全现金 Mellanox 交易（2019-03-11 宣布，2020-04-27 完成）把 InfiniBand、Spectrum 以太网与 [ConnectX](../../glossary.md#connectx) 网卡纳入麾下 [[S464]](../../../sources/bibliography.md#s464)；网络业务如今每季度销售额约 $17.5B（估计，Q2 FY2027）[[S408]](../../../sources/bibliography.md#s408)。见 [CS1 · Mellanox](../../case-studies/CS1-mellanox-the-best-deal.md)。
+- **英伟达的网络是买来的。** 总额 $6.9B 的全现金 Mellanox 交易（2019-03-11 宣布，2020-04-27 完成）把 InfiniBand、Spectrum 以太网与 [ConnectX](../../glossary.md#connectx) 网卡纳入麾下 [[S464]](../../../sources/bibliography.md#s464)；网络业务如今每季度销售额超过 $21B（Q3 FY2027，据电话会）[[S91004]](../../../sources/bibliography.md#s91004)。见 [CS1 · Mellanox](../../case-studies/CS1-mellanox-the-best-deal.md)。
 - **[InfiniBand](../../glossary.md#infiniband) 的设计恰好契合 AI 所需：** 无损的[基于信用的流控](../../glossary.md#credit-based-flow-control)、原生 [RDMA](../../glossary.md#rdma)、[自适应路由](../../glossary.md#adaptive-routing)以及集中式[子网管理器](../../glossary.md#subnet-manager) [[S273]](../../../sources/bibliography.md#s273)。
 - **端口速率提升了 80 倍**，从 10 Gb/s（SDR，2001）到 800 Gb/s（XDR，2024）；交换机端口数从 36 个（EDR）增至 Quantum-X800 上的 144 个 800G 端口 [[S273]](../../../sources/bibliography.md#s273)[[S264]](../../../sources/bibliography.md#s264)。
 - **[SHARP](../../glossary.md#sharp) 让交换机来做运算，** 把每次[全规约（all-reduce）](../../glossary.md#all-reduce)中每颗 GPU 发送的数据量从消息大小的约 2 倍降至 1 倍；英伟达报告在 HDR 上全规约带宽提升约 2 倍，在 BERT 训练中带来约 17% 的提速 [[S6013]](../../../sources/bibliography.md#s6013)[[S6014]](../../../sources/bibliography.md#s6014)。
@@ -84,7 +84,7 @@ SHARPv1（EDR）处理小消息；SHARPv2（HDR）加入了面向大消息的流
 
 ## 🎯 企业发展视角
 
-1. **Mellanox 是范本。** $6.9B [[S464]](../../../sources/bibliography.md#s464) 买下的业务，如今每季度的销售额约为该价格的 2.5 倍（估计）[[S408]](../../../sources/bibliography.md#s408)：在市场为系统瓶颈定价之前将其收入囊中。哪些互连资产（光学器件、[网卡（NIC）](../../glossary.md#nic)传输层、交换芯片）是今天的等价物？
+1. **Mellanox 是范本。** $6.9B [[S464]](../../../sources/bibliography.md#s464) 买下的业务，如今每季度的销售额约为该价格的 3 倍 [[S91004]](../../../sources/bibliography.md#s91004)：在市场为系统瓶颈定价之前将其收入囊中。哪些互连资产（光学器件、[网卡（NIC）](../../glossary.md#nic)传输层、交换芯片）是今天的等价物？
 2. **随着以太网补齐自适应路由与网内集合通信，InfiniBand 的护城河正收窄至 SHARP 与系统集成** [[S575]](../../../sources/bibliography.md#s575)；英伟达基于 NCCL 调优的领先优势还能维持多久？
 3. **单一供应商风险是双刃剑。** 锁定效应把买家推向以太网 [[S90054]](../../../sources/bibliography.md#s90054)；英伟达的对冲方式是自己也卖以太网（见 [Spectrum-X 以太网](spectrum-x-ethernet.md)）。
 4. **高通的问题（仅基于公开信息）：** 网内规约或集合通信卸载能否让非英伟达的推理机架形成差异化？还是推理流量对延迟过于敏感，使其意义不大？
@@ -98,7 +98,6 @@ SHARPv1（EDR）处理小消息；SHARPv2（HDR）加入了面向大消息的流
 - [**S266**](../../../sources/bibliography.md#s266) NVIDIA Newsroom, *NVIDIA Quantum-2 Takes Supercomputing to New Heights, Into the Cloud*, 2021-11-09. [Link](https://nvidianews.nvidia.com/news/nvidia-quantum-2-takes-supercomputing-to-new-heights-into-the-cloud)
 - [**S273**](../../../sources/bibliography.md#s273) NVIDIA Docs, *NVIDIA Networking documentation hub (ConnectX adapter, Quantum and Spectrum switch product briefs and user manuals)*, 2025. [Link](https://docs.nvidia.com/networking/)
 - [**S294**](../../../sources/bibliography.md#s294) SemiAnalysis (Dylan Patel et al.), *100,000 H100 Clusters: Power, Network Topology, Ethernet vs InfiniBand, Reliability, Failures, Checkpointing*, 2024-06-17. [Link](https://semianalysis.com/2024/06/17/100000-h100-clusters-power-network/)
-- [**S408**](../../../sources/bibliography.md#s408) NVIDIA Corporation, *NVIDIA Corp. (NVDA) Q2 Fiscal 2027 earnings call transcript (26 August 2026)*, 2026-08-26. [Link](https://s201.q4cdn.com/141608511/files/content_files/TRANSCRIPT_-NVIDIA-Corp-NVDA-US-Q2-2027-Earnings-Call-26-August-2026-5_00-PM-ET.pdf)
 - [**S464**](../../../sources/bibliography.md#s464) NVIDIA Newsroom, *NVIDIA to Acquire Mellanox for $6.9 Billion*, 2019-03-11. [Link](https://nvidianews.nvidia.com/news/nvidia-to-acquire-mellanox-for-6-9-billion)
 - [**S575**](../../../sources/bibliography.md#s575) Network World, *Ultra Ethernet 1.1 extends the specification to scale-up networks and adds programmable congestion control*, 2026-10. [Link](https://www.networkworld.com/article/4235340/ultra-ethernet-1-1-extends-the-specification-to-scale-up-networks-and-adds-programmable-congestion-control.html)
 - [**S6013**](../../../sources/bibliography.md#s6013) HPCwire, *Accelerating HPC and AI workflows with Mellanox's Scalable Hierarchical Aggregation and Reduction Protocol (SHARP)*, 2019-05-06. [Link](https://www.hpcwire.com/2019/05/06/accelerating-hpc-and-ai-workflows-with-mellanoxs-scalable-hierarchical-aggregation-and-reduction-protocol-sharp/)
@@ -109,3 +108,4 @@ SHARPv1（EDR）处理小消息；SHARPv2（HDR）加入了面向大消息的流
 - [**S34024**](../../../sources/bibliography.md#s34024) NVIDIA Docs, *NVIDIA Scalable Hierarchical Aggregation and Reduction Protocol (SHARP) documentation*, 2024. [Link](https://docs.nvidia.com/networking/display/sharpv3)
 - [**S90053**](../../../sources/bibliography.md#s90053) Dell'Oro Group, *Ethernet more than doubles size of InfiniBand as the leading fabric for AI scale-out networks in 2025*, 2026. [Link](https://www.delloro.com/news/ethernet-more-than-doubles-size-of-infiniband-as-the-leading-fabric-for-ai-scale-out-networks-in-2025/)
 - [**S90054**](../../../sources/bibliography.md#s90054) Dell'Oro Group, *Ethernet extends lead in AI scale-out networks despite strong InfiniBand rebound*, 2026. [Link](https://www.delloro.com/news/ethernet-extends-lead-in-ai-scale-out-networks-despite-strong-infiniband-rebound/)
+- [**S91004**](../../../sources/bibliography.md#s91004) Yahoo Finance, *NVIDIA (NVDA) Q3 2027 Earnings Call Transcript*, 2026-11-18. [Link](https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-q3-2027-earnings-152811353.html)

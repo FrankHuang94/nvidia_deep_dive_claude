@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/04-cpu-grace-vera/roadmap.md "English original")为准。
 
-<sub>第 04 层 · CPU（Grace、Vera）· 阅读约 9 分钟 · 最近核实：2026-11-05</sub>
+<sub>第 04 层 · CPU（Grace、Vera）· 阅读约 9 分钟 · 最近核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
@@ -41,7 +41,7 @@ gantt
     section 超大规模云厂商
     Graviton4 🟢                       :2024-07, 2026-06
     Graviton5 🟢                       :2026-06, 2028-06
-    Cobalt 200 🟡                      :2026-01, 2027-12
+    Cobalt 200 🟢                      :2026-11, 2027-12
     section 其他
     Arm AGI CPU 🟢                     :2026-03, 2027-12
     鲲鹏 950 🟡                     :2026-10, 2027-12
@@ -55,7 +55,7 @@ gantt
 | 项目 | 时间窗口 | 状态 | 置信度 | 来源 |
 |---|---|---|---|---|
 | 英伟达 Vera（88 个 Olympus 核心，1.8 TB/s C2C） | 2026-Q3 → | 已出货 | 🟢 | [[S100]](../../../sources/bibliography.md#s100)[[S500]](../../../sources/bibliography.md#s500) |
-| 英伟达独立 Vera | 2026–2027 | 已发布；Meta 目前运行独立 Grace，下一步为 Vera | 🟢 产品 / 🟡 时间 | [[S90003]](../../../sources/bibliography.md#s90003)[[S4519]](../../../sources/bibliography.md#s4519) |
+| 英伟达独立 Vera | 2026–2027 | 已发布；Meta 目前运行独立 Grace，下一步为 Vera；GTC DC（2026 年 12 月）新增面向智能体工具与数据的 Vera RTX PRO Server | 🟢 产品 / 🟡 时间 | [[S90003]](../../../sources/bibliography.md#s90003)[[S4519]](../../../sources/bibliography.md#s4519)[[S91017]](../../../sources/bibliography.md#s91017) |
 | 英伟达 Rosa（Feynman 时代） | 2028 | 路线图，无规格 | 🟡 | [[S90004]](../../../sources/bibliography.md#s90004)[[S109]](../../../sources/bibliography.md#s109) |
 | 英特尔带 NVLink 的定制 x86 | 未披露（交易于 2025-09-18 宣布） | 已宣布 | 🔴 时间 | [[S468]](../../../sources/bibliography.md#s468) |
 | AMD EPYC Venice（256 核，1.6 TB/s） | 2026-Q3 → | 已出货，2026 年第四季度放量 | 🟢 | [[S538]](../../../sources/bibliography.md#s538)[[S542]](../../../sources/bibliography.md#s542) |
@@ -64,7 +64,7 @@ gantt
 | 英特尔 Xeon 7 Diamond Rapids | 2027 年年中（已推迟） | 路线图 | 🟡 | [[S4524]](../../../sources/bibliography.md#s4524)[[S4525]](../../../sources/bibliography.md#s4525) |
 | 英特尔 Coral Rapids | 2028 | 泄露信息 | 🔴 | [[S4524]](../../../sources/bibliography.md#s4524) |
 | AWS Graviton5（192 核） | 2026-06-10 全面上市 | 已出货 | 🟢 | [[S4526]](../../../sources/bibliography.md#s4526) |
-| 微软（Microsoft）Cobalt 200（132 核） | 2026 | 2026 年年中预览 | 🟡 | [[S184]](../../../sources/bibliography.md#s184)[[S4526]](../../../sources/bibliography.md#s4526) |
+| 微软（Microsoft）Cobalt 200（132 核） | 2026 | 虚拟机于 2026-11-17 全面上市 | 🟢 | [[S184]](../../../sources/bibliography.md#s184)[[S4526]](../../../sources/bibliography.md#s4526)[[S91091]](../../../sources/bibliography.md#s91091) |
 | Arm AGI CPU（136 核） | 2026 | 已发布，Meta 为首个客户 | 🟢 | [[S4510]](../../../sources/bibliography.md#s4510) |
 | 华为鲲鹏 950 / 960 | 2026 年第四季度 / 2028 年第一季度 | 路线图 | 🟡 | [[S4528]](../../../sources/bibliography.md#s4528) |
 | 富士通 MONAKA（144 核） | FY2027 | 路线图 | 🟡 | [[S187]](../../../sources/bibliography.md#s187) |
@@ -149,3 +149,5 @@ gantt
 - [**S90036**](../../../sources/bibliography.md#s90036) Converge Digest, *Arm extends Neoverse with NVIDIA NVLink Fusion*, 2025-11. [Link](https://convergedigest.com/arm-extends-neoverse-with-nvidia-nvlink-fusion/)
 - [**S90056**](../../../sources/bibliography.md#s90056) HPCwire (Qualcomm press release), *Qualcomm unveils data center roadmap for the agentic AI era with new Dragonfly portfolio*, 2026-06-24. [Link](https://www.hpcwire.com/off-the-wire/qualcomm-unveils-data-center-roadmap-for-the-agentic-ai-era-with-new-dragonfly-portfolio/)
 - [**S90058**](../../../sources/bibliography.md#s90058) Constellation Research, *Qualcomm outlines new CPU, AI accelerator roadmap, inks deal with Meta*, 2026-06-24. [Link](https://www.constellationr.com/insights/news/qualcomm-outlines-new-cpu-ai-accelerator-roadmap-inks-deal-meta)
+- [**S91017**](../../../sources/bibliography.md#s91017) NVIDIA Blog, *NVIDIA's Ian Buck: America's AI Factories Are Being Built at Home and Headed to Orbit*, 2026-12-01. [Link](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/)
+- [**S91091**](../../../sources/bibliography.md#s91091) Microsoft (Official Blog), *Ignite 2026: Building the frontier ecosystem*, 2026-11-17. [Link](https://blogs.microsoft.com/blog/2026/11/17/ignite-2026-building-the-frontier-ecosystem/)

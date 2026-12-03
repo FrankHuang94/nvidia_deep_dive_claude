@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/09-cuda-and-system-software/index.md "English original")为准。
 
-<sub>共 12 层中的第 09 层 · 位于 AI 框架与英伟达 GPU 之间的编程模型、编译器、运行时、驱动程序与工具 · 阅读约 6 分钟 · 最后核实：2026-11-05</sub>
+<sub>共 12 层中的第 09 层 · 位于 AI 框架与英伟达 GPU 之间的编程模型、编译器、运行时、驱动程序与工具 · 阅读约 6 分钟 · 最后核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
@@ -11,7 +11,7 @@
 - **护城河在于长尾。** 在本资料库跟踪的全部 12 个主流框架与推理引擎中，CUDA 均获原生支持（36/36）；[ROCm](../../glossary.md#rocm) 得分为 26，高通 Cloud AI 为 4 [[S587]](../../../sources/bibliography.md#s587)[[S580]](../../../sources/bibliography.md#s580)[[S586]](../../../sources/bibliography.md#s586)[[S596]](../../../sources/bibliography.md#s596)。
 - **首日（Day 0）表现即是明证。** DeepSeek-V4-Pro 发布当天即可在 CUDA 上原生运行。AMD MI355X 用了 8 天才支持 [FP4](../../glossary.md#fp4)，用了 27 天才达到每用户 50 tokens/s 的服务水平，且仍落后 B200 约 5 倍 [[S633]](../../../sources/bibliography.md#s633)[[S631]](../../../sources/bibliography.md#s631)。
 - **每一代 GPU 都需要重写内核，英伟达自家的也不例外。** FlashAttention-2 在 A100 上最高可达峰值的 73%，到 H100 上降至 35%，直到 FA3 将其提升至 75% [[S9002]](../../../sources/bibliography.md#s9002)[[S9003]](../../../sources/bibliography.md#s9003)。FA4 在 B200 上达到 71% [[S9004]](../../../sources/bibliography.md#s9004)。
-- **侵蚀确实存在。** torch.compile 与 [Triton](../../glossary.md#triton) 可同时运行于英伟达和 AMD 平台 [[S9021]](../../../sources/bibliography.md#s9021)[[S578]](../../../sources/bibliography.md#s578)，ROCm 已发展到 10.0 版 [[S586]](../../../sources/bibliography.md#s586)，高通（Qualcomm）已于 2026-07-29 完成对 Modular（Mojo/MAX）约 $3.9B 的收购 [[S90057]](../../../sources/bibliography.md#s90057)[[S9511]](../../../sources/bibliography.md#s9511)。
+- **侵蚀确实存在。** torch.compile 与 [Triton](../../glossary.md#triton) 可同时运行于英伟达和 AMD 平台 [[S9021]](../../../sources/bibliography.md#s9021)[[S578]](../../../sources/bibliography.md#s578)，ROCm 已于 2026 年 11 月发展到 10.2 版 [[S586]](../../../sources/bibliography.md#s586)[[S91033]](../../../sources/bibliography.md#s91033)，高通（Qualcomm）已于 2026-07-29 完成对 Modular（Mojo/MAX）约 $3.9B 的收购 [[S90057]](../../../sources/bibliography.md#s90057)[[S9511]](../../../sources/bibliography.md#s9511)。
 - **弱点与最强挑战者：** 最大的买家有能力出走。Anthropic 承诺采购最多 100 万颗 TPU [[S653]](../../../sources/bibliography.md#s653)，OpenAI 承诺采购 6 GW 的 AMD GPU [[S546]](../../../sources/bibliography.md#s546)。🔴 我们对前沿实验室的锁定程度评分为 2.75/5，对企业客户则为 4.5。
 - **英伟达的反制手段是 Python：** cuTile 与 CuTe DSL 正面迎战 Triton 和 Mojo 所争夺的开发者群体 [[S9007]](../../../sources/bibliography.md#s9007)[[S9030]](../../../sources/bibliography.md#s9030)。
 
@@ -142,3 +142,4 @@ mindmap
 - [**S9517**](../../../sources/bibliography.md#s9517) TechSpot, *Nvidia's AI chips already make billions; now Jensen Huang wants $2,000 per GPU in annual software fees*, 2026-10. [Link](https://www.techspot.com/news/114333-nvidia-ai-chips-already-make-billions-now-jensen.html)
 - [**S90028**](../../../sources/bibliography.md#s90028) TechRepublic, *Qualcomm unveils AI chips to rival Nvidia, AMD*, 2025-10-27. [Link](https://techrepublic.com/article/news-qualcomm-unveils-ai-chips-to-rival-nvidia-amd)
 - [**S90057**](../../../sources/bibliography.md#s90057) StorageReview, *Qualcomm unveils Dragonfly data center roadmap: C1000 CPU, AI300 accelerator and Modular acquisition*, 2026-06-24. [Link](https://www.storagereview.com/es/news/qualcomm-unveils-dragonfly-data-center-roadmap-c1000-cpu-ai300-accelerator-and-modular-acquisition)
+- [**S91033**](../../../sources/bibliography.md#s91033) AMD (ROCm documentation), *ROCm release history*, 2026-11-18. [Link](https://rocm.docs.amd.com/en/latest/release/versions.html)

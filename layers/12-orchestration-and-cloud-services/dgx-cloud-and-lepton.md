@@ -1,6 +1,6 @@
 # DGX Cloud and DGX Cloud Lepton
 
-<sub>Layer 12 · Orchestration and cloud services · ~8 min read · Last verified: 2026-11-05</sub>
+<sub>Layer 12 · Orchestration and cloud services · ~8 min read · Last verified: 2026-12-03</sub>
 
 ## ⚡ The Executive Take
 
@@ -9,7 +9,7 @@
 - 🟡 **The 2025 pivot:** most DGX Cloud capacity was reportedly redirected to NVIDIA's own research as it stepped back from competing with AWS and Azure [[S90068]](../../sources/bibliography.md#s90068); a reported ~$1.5B deal to rent back ~18,000 GPUs from Lambda points the same way [[S483]](../../sources/bibliography.md#s483).
 - **[DGX Cloud Lepton](../../glossary.md#dgx-cloud-lepton) (May 2025) is a marketplace, not a cloud.** It routes developers to partner capacity (CoreWeave, Crusoe, Lambda, Nebius, Nscale and others) without owning hardware [[S598]](../../sources/bibliography.md#s598)[[S12009]](../../sources/bibliography.md#s12009), built on the Lepton AI acquisition (April 2025; reportedly several hundred million dollars) [[S478]](../../sources/bibliography.md#s478)[[S479]](../../sources/bibliography.md#s479).
 - **NVIDIA is also a buyer of last resort:** up to $6.3B of CoreWeave's unsold capacity through 2032-04-13 [[S90067]](../../sources/bibliography.md#s90067), within $36B of AI-cloud capacity agreements disclosed in July 2026 [[S407]](../../sources/bibliography.md#s407)[[S430]](../../sources/bibliography.md#s430).
-- **Why not a full public cloud:** hyperscale customers were ~$48.7B of NVIDIA's ~$89B Q2 FY2027 Data Center revenue [[S90011]](../../sources/bibliography.md#s90011)[[S90013]](../../sources/bibliography.md#s90013). Competing with them would invite channel conflict and accelerate their own chips.
+- **Why not a full public cloud:** hyperscale customers were ~$60.1B of NVIDIA's $107.6B Q3 FY2027 Data Center revenue [[S91002]](../../sources/bibliography.md#s91002). Competing with them would invite channel conflict and accelerate their own chips.
 - **Weakness:** NVIDIA now carries cloud-style commitments (~$65B combined) on a hardware balance sheet [[S407]](../../sources/bibliography.md#s407); if demand softens, they turn from support into cost.
 
 ![Bar chart of NVIDIA's disclosed multi-year cloud service agreements: $2.23B at the end of FY2023 (January 2023, just before DGX Cloud launched), $10.6B at Q1 FY2026 (April 2025), $27.0B at FY2026 year-end (January 2026), $30B at Q1 FY2027 and $29B at Q2 FY2027 (July 2026). The commitments pay for capacity NVIDIA leases from cloud partners for DGX Cloud and, increasingly, its own research; they are separate from the $36B of AI-cloud capacity agreements disclosed in July 2026.](../../assets/charts/12-nvidia-cloud-service-commitments.svg)
@@ -74,9 +74,9 @@ These are purchase commitments, not revenue. The [circular-financing](../../glos
 
 ## Why NVIDIA avoids competing head-on with hyperscalers
 
-1. **Concentration:** hyperscale was ~55% of Q2 FY2027 Data Center revenue ($48.7B of ~$89B) [[S90011]](../../sources/bibliography.md#s90011)[[S90013]](../../sources/bibliography.md#s90013). A rival cloud would put the largest customers' orders at risk.
+1. **Concentration:** hyperscale was ~56% of Q3 FY2027 Data Center revenue ($60.1B of $107.6B) [[S91002]](../../sources/bibliography.md#s91002). A rival cloud would put the largest customers' orders at risk.
 2. **Their alternative is real:** every hyperscaler has its own accelerator (TPU, Trainium, Maia, MTIA); channel conflict would speed adoption.
-3. **Different economics:** NVIDIA earns ~75% gross margin up front [[S3]](../../sources/bibliography.md#s3); a cloud earns over years and carries utilization and financing risk.
+3. **Different economics:** NVIDIA earns ~75% gross margin up front (74.8% GAAP in Q3 FY2027) [[S91001]](../../sources/bibliography.md#s91001); a cloud earns over years and carries utilization and financing risk.
 
 > [!TIP]
 > **Worked example — selling vs renting one GB300 GPU.** NVIDIA's revenue arrives at shipment (the rack sells for ~$55K per GPU at the ODM level [[S332]](../../sources/bibliography.md#s332)). A cloud renting the same GPU at an assumed $3.00 per hour and 60% utilization collects ~$95K over six years (3.00 × 8,760 × 0.6 × 6), before power, facility, staff and interest (🔴 assumption). **Conclusion:** the cloud's extra revenue is paid for with six years of risk; NVIDIA prefers to supply every cloud rather than become one.
@@ -98,7 +98,6 @@ These are purchase commitments, not revenue. The [circular-financing](../../glos
 
 <!-- Auto-generated from the [S…] citations on this page by `make build`. Edit sources/registry/*.csv, not this list. -->
 
-- [**S3**](../../sources/bibliography.md#s3) StorageNewsletter, *NVIDIA Q2 Fiscal 2027 results coverage: revenue $96.2B*, 2026-08-27. [Link](https://www.storagenewsletter.com/2026/08/27/nvidia-fiscal-2q27-financial-results/)
 - [**S332**](../../sources/bibliography.md#s332) Tiger Brokers (iTiger), *Morgan Stanley's BOM analysis of NVIDIA's Rubin: GPU share declines; PCB, MLCC and ABF substrate values soar*, 2026-05-20. [Link](https://www.itiger.com/news/1188068712)
 - [**S391**](../../sources/bibliography.md#s391) AWS, *Amazon EC2 P5 instances (NVIDIA H100) - product and on-demand pricing*, 2023-07-26. [Link](https://aws.amazon.com/ec2/instance-types/p5/)
 - [**S393**](../../sources/bibliography.md#s393) Latent Space (Eugene Cheah), *$2 H100s: how the GPU bubble burst*, 2024-10. [Link](https://www.latent.space/p/gpu-bubble)
@@ -118,7 +117,7 @@ These are purchase commitments, not revenue. The [circular-financing](../../glos
 - [**S12009**](../../sources/bibliography.md#s12009) DatacenterDynamics, *Nvidia launches Lepton AI platform connecting GPU cloud providers' resources*, 2025-05. [Link](https://www.datacenterdynamics.com/en/news/nvidia-launches-lepton-ai-platform-connecting-gpu-cloud-providers-resources/)
 - [**S12516**](../../sources/bibliography.md#s12516) SemiAnalysis, *The Great GPU Shortage - Rental Capacity - Launching our H100 1 Year Rental Price Index*, 2026-03. [Link](https://newsletter.semianalysis.com/p/the-great-gpu-shortage-rental-capacity)
 - [**S12529**](../../sources/bibliography.md#s12529) NVIDIA Technical Blog, *Introducing NVIDIA DGX Cloud Lepton: a unified AI platform built for developers*, 2025-05. [Link](https://developer.nvidia.com/blog/introducing-nvidia-dgx-cloud-lepton-a-unified-ai-platform-built-for-developers)
-- [**S90011**](../../sources/bibliography.md#s90011) Nasdaq (Zacks), *NVIDIA Q2 earnings beat on Blackwell Ultra and Data Center strength*, 2026-08-27. [Link](https://www.nasdaq.com/articles/nvidia-q2-earnings-beat-blackwell-ultra-data-center-strength)
-- [**S90013**](../../sources/bibliography.md#s90013) Quartr, *NVIDIA (NVDA) Q2 2027 earnings summary*, 2026-08-26. [Link](https://quartr.com/events/nvidia-corporation-nvda-q2-2027_33dRoFp6)
 - [**S90067**](../../sources/bibliography.md#s90067) DatacenterDynamics, *Nvidia to purchase unsold compute capacity from CoreWeave for $6.3bn*, 2025-09-16. [Link](https://www.datacenterdynamics.com/en/news/nvidia-to-purchase-unsold-compute-capacity-from-coreweave-for-63bn/)
 - [**S90068**](../../sources/bibliography.md#s90068) Tom's Hardware, *Nvidia steps back from DGX Cloud — stops trying to compete with AWS and Azure*, 2025-09. [Link](https://www.tomshardware.com/tech-industry/nvidia-steps-back-from-dgx-cloud)
+- [**S91001**](../../sources/bibliography.md#s91001) NVIDIA Newsroom, *NVIDIA Announces Financial Results for Third Quarter Fiscal 2027*, 2026-11-17. [Link](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027)
+- [**S91002**](../../sources/bibliography.md#s91002) U.S. SEC (EDGAR), *NVIDIA Form 8-K exhibit: Q3 FY2027 press release*, 2026-11-17. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000088/q3fy27pr.htm)

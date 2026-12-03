@@ -1,6 +1,6 @@
 # HBM explained
 
-<sub>Layer 03 · Memory, packaging and supply chain · ~9 min read · Last verified: 2026-11-05</sub>
+<sub>Layer 03 · Memory, packaging and supply chain · ~9 min read · Last verified: 2026-12-03</sub>
 
 ## ⚡ The Executive Take
 
@@ -8,7 +8,7 @@
 - **[Q3 · Generational progress]** Per-stack peak bandwidth rose 16×, from 128 GB/s (2013) to 2,048 GB/s (JEDEC HBM4) [[S370]](../../sources/bibliography.md#s370)[[S369]](../../sources/bibliography.md#s369). Per GPU, P100 → Rubin went 0.73 → 19.2 TB/s (26×) and 16 → 288 GB (18×), with 16 stacks planned for Rubin Ultra [[S125]](../../sources/bibliography.md#s125)[[S33007]](../../sources/bibliography.md#s33007)[[S35041]](../../sources/bibliography.md#s35041).
 - **HBM is costly because it is wasteful to make.** HBM3E needs ~3× DDR5's wafer area per GB (Micron) [[S3006]](../../sources/bibliography.md#s3006), and one bad die scraps a whole stack. HBM was ~45% of a B200's build cost (Est.) [[S35020]](../../sources/bibliography.md#s35020).
 - 🟡 **HBM4 moves the base die to a logic process, often at TSMC** [[S3011]](../../sources/bibliography.md#s3011)[[S3007]](../../sources/bibliography.md#s3007), shifting part of the value pool to the foundry and the GPU designer.
-- 🟡 **Three suppliers, one leader.** SK hynix is expected to supply over half of NVIDIA's 2026 HBM; Samsung joined it on the Rubin HBM4 list [[S90039]](../../sources/bibliography.md#s90039)[[S90041]](../../sources/bibliography.md#s90041).
+- 🟡 **Three suppliers, one leader.** SK hynix is expected to supply over half of NVIDIA's 2026 HBM; Samsung joined it on the Rubin HBM4 list [[S90039]](../../sources/bibliography.md#s90039)[[S90041]](../../sources/bibliography.md#s90041). Samsung's HBM4 revenue reportedly rose ≥3× q/q to ~60% of its HBM revenue, and SK hynix is shipping 12-high HBM4 [[S91064]](../../sources/bibliography.md#s91064).
 
 ![Original schematic cross-section comparing an HBM3E and an HBM4 stack: each has a mold cap, 12 DRAM core dies joined by through-silicon vias and micro-bumps, and a base die. HBM3E's base die is made in the DRAM maker's process with 1,024 data wires at about 9.2 to 9.8 Gb/s, about 1.2 TB/s per stack. HBM4's base die moves to a logic process such as TSMC 12 nm, with 2,048 wires at about 9.4 Gb/s in Rubin, about 2.4 TB/s per stack, and an optional custom base die from HBM4E. Stacks connect to the GPU through a silicon interposer or CoWoS-L bridge only 1 to 2 mm away; eight stacks give 8 TB/s on B200 and 19.2 TB/s on Rubin. A footer explains why HBM is expensive: about 3 times DDR5's wafer area per GB, stack-level yield loss and known-good-die testing.](../../assets/diagrams/03-hbm-stack-cross-section.svg)
 
@@ -55,7 +55,7 @@ GPU-level gains multiply pin speed, bus width and stack count: 4 stacks on P100,
 ![Two bar panels: HBM share of unit cost rose from about 14% for the A100 to about 33% for the H100 and about 45% for the B200; across all AI accelerators memory's share of component spend rose from 52% in Q1 2024 to 63% in Q4 2025.](../../assets/charts/P5-hbm-cost-share.svg)
 
 > [!WARNING]
-> **Myth vs. reality:** "HBM gets cheaper every year." In 2025–26 DDR5 profitability competed for wafers [[S3016]](../../sources/bibliography.md#s3016) and memory's share of a Rubin rack roughly tripled (Est.) [[S330]](../../sources/bibliography.md#s330)[[S332]](../../sources/bibliography.md#s332); 🟡 Micron targets ~100k HBM wafers a month by end-2026 [[S3017]](../../sources/bibliography.md#s3017).
+> **Myth vs. reality:** "HBM gets cheaper every year." In 2025–26 DDR5 profitability competed for wafers [[S3016]](../../sources/bibliography.md#s3016) and memory's share of a Rubin rack roughly tripled (Est.) [[S330]](../../sources/bibliography.md#s330)[[S332]](../../sources/bibliography.md#s332); 🟡 Micron targets ~100k HBM wafers a month by end-2026 [[S3017]](../../sources/bibliography.md#s3017), yet TrendForce still expects HBM4 to rise from ≥$2.05/Gb in 2026 to $3.00–5.50/Gb in 2027 [[S91063]](../../sources/bibliography.md#s91063).
 
 ## HBM4's custom base die: logic moves into the memory stack
 
@@ -114,3 +114,5 @@ To drive 2,048 wires, the HBM4 base die moves from a DRAM process to a logic pro
 - [**S90039**](../../sources/bibliography.md#s90039) TrendForce, *Samsung, SK hynix reportedly tapped as NVIDIA Rubin HBM4 suppliers; shipments could start in March*, 2026-03-09. [Link](https://www.trendforce.com/news/2026/03/09/news-samsung-sk%E2%80%AFhynix-reportedly-tapped-as-nvidia-rubin-hbm4-suppliers-shipments-could-start-in-march/)
 - [**S90040**](../../sources/bibliography.md#s90040) Tom's Hardware, *HBM4 mass production delayed as Nvidia pushes memory specs higher*, 2025. [Link](https://www.tomshardware.com/tech-industry/hbm4-mass-production-delayed-as-nvidia-pushes-memory-specs-higher)
 - [**S90041**](../../sources/bibliography.md#s90041) I-Connect007 (TrendForce), *NVIDIA seeks to raise HBM4 specs in response to AMD competition; SK hynix expected to remain largest supplier in 2026*, 2025-09. [Link](https://iconnect007.com/article/146969/nvidia-seeks-to-raise-hbm4-specs-in-response-to-amd-competition-sk-hynix-expected-to-remain-largest-supplier-in-2026/146966/aep)
+- [**S91063**](../../sources/bibliography.md#s91063) Tech Times, *HBM4 Memory Price Forecast: TrendForce Sees $3 to $5.50 Per Gigabit Next Year*, 2026-11-18. [Link](https://www.techtimes.com/articles/331031/20261118/hbm4-memory-price-forecast-trendforce-sees-3-550-per-gigabit-next-year-205-now.htm)
+- [**S91064**](../../sources/bibliography.md#s91064) Financial News (Korea), *NVIDIA Continues to Secure Long-Term Memory Supply… HBM4 Supply From Samsung and SK hynix Gains Momentum*, 2026-11-18. [Link](https://en.fnnews.com/news/202611181452113938)

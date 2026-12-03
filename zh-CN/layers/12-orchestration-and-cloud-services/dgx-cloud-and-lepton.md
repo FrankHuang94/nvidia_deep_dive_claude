@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/12-orchestration-and-cloud-services/dgx-cloud-and-lepton.md "English original")为准。
 
-<sub>第 12 层 · 编排与云服务 · 约 8 分钟阅读 · 最后核实：2026-11-05</sub>
+<sub>第 12 层 · 编排与云服务 · 约 8 分钟阅读 · 最后核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
@@ -12,7 +12,7 @@
 - 🟡 **2025 年的战略转向：** 据报道，随着英伟达不再试图与 AWS 和 Azure 竞争，DGX Cloud 的大部分容量被转用于英伟达自身的研究 [[S90068]](../../../sources/bibliography.md#s90068)；另据报道，一笔约 $1.5B、从 Lambda 租回约 18,000 颗 GPU 的交易也指向同一方向 [[S483]](../../../sources/bibliography.md#s483)。
 - **[DGX Cloud Lepton](../../glossary.md#dgx-cloud-lepton)（2025 年 5 月）是一个市场平台，而不是一朵云。** 它在不持有硬件的情况下把开发者导流至合作伙伴的容量（CoreWeave、Crusoe、Lambda、Nebius、Nscale 等）[[S598]](../../../sources/bibliography.md#s598)[[S12009]](../../../sources/bibliography.md#s12009)，其基础是对 Lepton AI 的收购（2025 年 4 月；据报道金额为数亿美元）[[S478]](../../../sources/bibliography.md#s478)[[S479]](../../../sources/bibliography.md#s479)。
 - **英伟达还是最后的买家：** 在 2032-04-13 之前承接 CoreWeave 最多 $6.3B 的未售出容量 [[S90067]](../../../sources/bibliography.md#s90067)，这包含在 2026 年 7 月披露的 $36B AI 云容量协议之内 [[S407]](../../../sources/bibliography.md#s407)[[S430]](../../../sources/bibliography.md#s430)。
-- **为何不做完整的公有云：** 在英伟达 Q2 FY2027 约 $89B 的数据中心收入中，超大规模客户贡献约 $48.7B [[S90011]](../../../sources/bibliography.md#s90011)[[S90013]](../../../sources/bibliography.md#s90013)。与它们竞争会引发渠道冲突，并加速它们的自研芯片。
+- **为何不做完整的公有云：** 在英伟达 Q3 FY2027 $107.6B 的数据中心收入中，超大规模客户贡献约 $60.1B [[S91002]](../../../sources/bibliography.md#s91002)。与它们竞争会引发渠道冲突，并加速它们的自研芯片。
 - **弱点：** 英伟达如今在硬件公司的资产负债表上背负着云服务式的承诺（合计约 $65B）[[S407]](../../../sources/bibliography.md#s407)；一旦需求走弱，这些承诺就会从支撑变成成本。
 
 ![英伟达披露的多年期云服务协议柱状图：FY2023 末（2023 年 1 月，DGX Cloud 推出前夕）$2.23B，Q1 FY2026（2025 年 4 月）$10.6B，FY2026 末（2026 年 1 月）$27.0B，Q1 FY2027 $30B，Q2 FY2027（2026 年 7 月）$29B。这些承诺用于支付英伟达为 DGX Cloud 以及越来越多地为自身研究而向云合作伙伴租用的容量；它们与 2026 年 7 月披露的 $36B AI 云容量协议相互独立。](../../../assets/charts/12-nvidia-cloud-service-commitments.svg)
@@ -77,9 +77,9 @@ sequenceDiagram
 
 ## 英伟达为何避免与超大规模云厂商正面竞争
 
-1. **客户集中：** 超大规模云厂商约占 Q2 FY2027 数据中心收入的 55%（约 $89B 中的 $48.7B）[[S90011]](../../../sources/bibliography.md#s90011)[[S90013]](../../../sources/bibliography.md#s90013)。自建一朵与之竞争的云，将使最大客户的订单面临风险。
+1. **客户集中：** 超大规模云厂商约占 Q3 FY2027 数据中心收入的 56%（$107.6B 中的 $60.1B）[[S91002]](../../../sources/bibliography.md#s91002)。自建一朵与之竞争的云，将使最大客户的订单面临风险。
 2. **它们的替代方案是真实存在的：** 每家超大规模云厂商都有自研加速器（TPU、Trainium、Maia、MTIA）；渠道冲突只会加速其采用。
-3. **经济模式不同：** 英伟达在出货时即赚取约 75% 的毛利率 [[S3]](../../../sources/bibliography.md#s3)；云厂商则要在数年间逐步赚回，并承担利用率与融资风险。
+3. **经济模式不同：** 英伟达在出货时即赚取约 75% 的毛利率（Q3 FY2027 GAAP 毛利率为 74.8%）[[S91001]](../../../sources/bibliography.md#s91001)；云厂商则要在数年间逐步赚回，并承担利用率与融资风险。
 
 > [!TIP]
 > **算例 —— 出售与出租一颗 GB300 GPU 的对比。** 英伟达的收入在出货时即确认（在 ODM 层面，机架售价约合每 GPU $55K [[S332]](../../../sources/bibliography.md#s332)）。一家云厂商若以假设的 $3.00/小时、60% 利用率出租同一颗 GPU，六年可收入约 $95K（3.00 × 8,760 × 0.6 × 6），且尚未扣除电力、设施、人员和利息（🔴 假设）。**结论：** 云厂商多出来的收入是以六年的风险换来的；英伟达宁愿为每一朵云供货，也不愿自己成为一朵云。
@@ -101,7 +101,6 @@ sequenceDiagram
 
 <!-- Auto-generated from the [S…] citations on this page by `make build`. Edit sources/registry/*.csv, not this list. -->
 
-- [**S3**](../../../sources/bibliography.md#s3) StorageNewsletter, *NVIDIA Q2 Fiscal 2027 results coverage: revenue $96.2B*, 2026-08-27. [Link](https://www.storagenewsletter.com/2026/08/27/nvidia-fiscal-2q27-financial-results/)
 - [**S332**](../../../sources/bibliography.md#s332) Tiger Brokers (iTiger), *Morgan Stanley's BOM analysis of NVIDIA's Rubin: GPU share declines; PCB, MLCC and ABF substrate values soar*, 2026-05-20. [Link](https://www.itiger.com/news/1188068712)
 - [**S391**](../../../sources/bibliography.md#s391) AWS, *Amazon EC2 P5 instances (NVIDIA H100) - product and on-demand pricing*, 2023-07-26. [Link](https://aws.amazon.com/ec2/instance-types/p5/)
 - [**S393**](../../../sources/bibliography.md#s393) Latent Space (Eugene Cheah), *$2 H100s: how the GPU bubble burst*, 2024-10. [Link](https://www.latent.space/p/gpu-bubble)
@@ -121,7 +120,7 @@ sequenceDiagram
 - [**S12009**](../../../sources/bibliography.md#s12009) DatacenterDynamics, *Nvidia launches Lepton AI platform connecting GPU cloud providers' resources*, 2025-05. [Link](https://www.datacenterdynamics.com/en/news/nvidia-launches-lepton-ai-platform-connecting-gpu-cloud-providers-resources/)
 - [**S12516**](../../../sources/bibliography.md#s12516) SemiAnalysis, *The Great GPU Shortage - Rental Capacity - Launching our H100 1 Year Rental Price Index*, 2026-03. [Link](https://newsletter.semianalysis.com/p/the-great-gpu-shortage-rental-capacity)
 - [**S12529**](../../../sources/bibliography.md#s12529) NVIDIA Technical Blog, *Introducing NVIDIA DGX Cloud Lepton: a unified AI platform built for developers*, 2025-05. [Link](https://developer.nvidia.com/blog/introducing-nvidia-dgx-cloud-lepton-a-unified-ai-platform-built-for-developers)
-- [**S90011**](../../../sources/bibliography.md#s90011) Nasdaq (Zacks), *NVIDIA Q2 earnings beat on Blackwell Ultra and Data Center strength*, 2026-08-27. [Link](https://www.nasdaq.com/articles/nvidia-q2-earnings-beat-blackwell-ultra-data-center-strength)
-- [**S90013**](../../../sources/bibliography.md#s90013) Quartr, *NVIDIA (NVDA) Q2 2027 earnings summary*, 2026-08-26. [Link](https://quartr.com/events/nvidia-corporation-nvda-q2-2027_33dRoFp6)
 - [**S90067**](../../../sources/bibliography.md#s90067) DatacenterDynamics, *Nvidia to purchase unsold compute capacity from CoreWeave for $6.3bn*, 2025-09-16. [Link](https://www.datacenterdynamics.com/en/news/nvidia-to-purchase-unsold-compute-capacity-from-coreweave-for-63bn/)
 - [**S90068**](../../../sources/bibliography.md#s90068) Tom's Hardware, *Nvidia steps back from DGX Cloud — stops trying to compete with AWS and Azure*, 2025-09. [Link](https://www.tomshardware.com/tech-industry/nvidia-steps-back-from-dgx-cloud)
+- [**S91001**](../../../sources/bibliography.md#s91001) NVIDIA Newsroom, *NVIDIA Announces Financial Results for Third Quarter Fiscal 2027*, 2026-11-17. [Link](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027)
+- [**S91002**](../../../sources/bibliography.md#s91002) U.S. SEC (EDGAR), *NVIDIA Form 8-K exhibit: Q3 FY2027 press release*, 2026-11-17. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000088/q3fy27pr.htm)

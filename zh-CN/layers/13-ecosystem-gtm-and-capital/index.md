@@ -3,19 +3,19 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/13-ecosystem-gtm-and-capital/index.md "English original")为准。
 
-<sub>第 13 层 · 12 层技术栈的最顶层 · 开发者、初创企业、主权与企业渠道、资本部署 · 约 8 分钟阅读 · 最近核实：2026-11-05</sub>
+<sub>第 13 层 · 12 层技术栈的最顶层 · 开发者、初创企业、主权与企业渠道、资本部署 · 约 8 分钟阅读 · 最近核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
 - **本层把英伟达的技术转化为订单：**涵盖 [CUDA](../../glossary.md#cuda) 开发者（~6M，自 GTC 2025 以来持平 [[S536]](../../../sources/bibliography.md#s536)[[S528]](../../../sources/bibliography.md#s528)）、初创企业、各国政府、企业客户，以及为买方提供资金的资本。
 - **开发者漏斗顶部持续扩大：**GTC 参会人数从 2009 年的 ~1,500 人增长到 2026 年预计的 >30,000 人，来自 >190 个国家和地区 [[S13024]](../../../sources/bibliography.md#s13024)[[S13533]](../../../sources/bibliography.md#s13533)；[NVIDIA Inception](../../glossary.md#nvidia-inception) 到 2022 年覆盖 ~10,000 家初创企业 [[S531]](../../../sources/bibliography.md#s531)，据二手资料，到 2025 年已 >22,000 家 [[S13536]](../../../sources/bibliography.md#s13536)。
 - **[主权 AI](../../glossary.md#sovereign-ai) 已成为需求支柱：**FY2026 收入 > ~$30B（+80%）[[S90071]](../../../sources/bibliography.md#s90071)，约占 $215.9B 的 ~14% [[S1]](../../../sources/bibliography.md#s1)。已公布的国家级交易合计涉及 ~1.03M 颗英伟达 GPU，以 HUMAIN（最多 600,000 颗）和韩国（260,000 颗）为首 [[S13003]](../../../sources/bibliography.md#s13003)[[S13000]](../../../sources/bibliography.md#s13000)。
-- **一半的数据中心需求不经过[超大规模云厂商](../../glossary.md#hyperscaler)：**AI 云、工业与企业客户约 ~$40.3B，占 Q2 FY2027 数据中心收入的 45% [[S406]](../../../sources/bibliography.md#s406)；这部分需求通过 OEM、系统集成商和[新兴云服务商（neocloud）](../../glossary.md#neocloud)触达，而非依靠庞大的直销团队。
-- **英伟达已成为资本配置者：**其私有公司股权从 $3.4B（2025 年 1 月）增至 $51.2B（2026 年 7 月），全部股权持仓增至 ~$99B [[S13043]](../../../sources/bibliography.md#s13043)[[S90072]](../../../sources/bibliography.md#s90072)[[S90073]](../../../sources/bibliography.md#s90073)，其中以对 OpenAI 的 ~$30B（🟡 有报道）[[S90015]](../../../sources/bibliography.md#s90015) 和对 Anthropic 最多 $10B [[S90075]](../../../sources/bibliography.md#s90075) 为最大。
+- **近一半的数据中心需求不经过[超大规模云厂商](../../glossary.md#hyperscaler)：**AI 云、工业与企业客户约 ~$47.5B，占 Q3 FY2027 数据中心收入的 44% [[S91002]](../../../sources/bibliography.md#s91002)；这部分需求通过 OEM、系统集成商和[新兴云服务商（neocloud）](../../glossary.md#neocloud)触达，而非依靠庞大的直销团队。
+- **英伟达已成为资本配置者：**其私有公司股权在 21 个月内增长约 19 倍，从 $3.4B（2025 年 1 月）增至 ~$65.5B（2026 年 10 月）🟡，全部股权持仓在 2026 年 7 月达到 ~$99B [[S13043]](../../../sources/bibliography.md#s13043)[[S91021]](../../../sources/bibliography.md#s91021)[[S90072]](../../../sources/bibliography.md#s90072)[[S90073]](../../../sources/bibliography.md#s90073)，其中以对 OpenAI 的 ~$30B（🟡 有报道）[[S90015]](../../../sources/bibliography.md#s90015) 和对 Anthropic 最多 $10B [[S90075]](../../../sources/bibliography.md#s90075) 为最大。2026 年 11 月，英伟达以约 $1B 收购 Naver 4.13% 的股份，并据报道在 Anthropic IPO 时认购了约 $10B 的 N 类股 🟡 [[S91022]](../../../sources/bibliography.md#s91022)[[S91024]](../../../sources/bibliography.md#s91024)。
 - **弱点与看空情景：**这一闭环带有循环融资色彩，且高度集中。单一直接客户贡献了 Q2 FY2027 收入的 16% [[S90069]](../../../sources/bibliography.md#s90069)；H1 FY2027 $23.7B 的股权投资净收益美化了利润 [[S90072]](../../../sources/bibliography.md#s90072)；各国主权 GPU 计划远超已落地的确定订单 [[S13514]](../../../sources/bibliography.md#s13514)[[S13516]](../../../sources/bibliography.md#s13516)。
 - **本层最强挑战者：**竞争对手同样以资本和生态竞争。AMD 向 OpenAI 授予最多 160M 股的认股权证，与 6 GW 部署挂钩 [[S13506]](../../../sources/bibliography.md#s13506)；谷歌向 Anthropic 供应最多 1M 颗 TPU [[S90026]](../../../sources/bibliography.md#s90026)；HUMAIN 也与 AMD（500 MW）和高通（Qualcomm）（200 MW）签约 [[S13517]](../../../sources/bibliography.md#s13517)[[S90030]](../../../sources/bibliography.md#s90030)。
 
-![英伟达数据中心收入按客户类型划分的堆叠柱状图：Q1 FY2027 超大规模云厂商约 $38B，AI 云、工业与企业客户（ACIE）约 $37B（49%）；Q2 FY2027 超大规模云厂商约 $48.7B，ACIE 约 $40.3B（45%）。通过合作伙伴和新兴云服务商触达的非超大规模买方已接近数据中心需求的一半。](../../../assets/charts/13-dc-revenue-by-customer-type.svg)
+![堆叠柱状图：英伟达数据中心收入按客户类型划分（超大规模云厂商与 AI 云、工业与企业客户，即 ACIE）：Q1 FY2027 超大规模云厂商约 $38.0B，ACIE 约 $37.0B（49%）；Q2 FY2027 超大规模云厂商约 $48.7B，ACIE 约 $40.3B（45%）；Q3 FY2027 超大规模云厂商约 $60.1B，ACIE 约 $47.5B（44%）。通过合作伙伴与新兴云服务商触达的非超大规模买家，接近数据中心需求的一半。](../../../assets/charts/13-dc-revenue-by-customer-type.svg)
 
 ## 本层的职能，以及薄弱时会出什么问题
 
@@ -28,10 +28,10 @@
 
 | 指标 | 最新数值 | 为何重要 |
 |---|---|---|
-| 非超大规模客户占数据中心收入比重 | ~45%（Q2 FY2027）[[S406]](../../../sources/bibliography.md#s406) | 摆脱对自研芯片买方的依赖、实现多元化 |
+| 非超大规模客户占数据中心收入比重 | ~44%（Q3 FY2027）[[S91002]](../../../sources/bibliography.md#s91002) | 摆脱对自研芯片买方的依赖、实现多元化 |
 | 主权收入 | > ~$30B，+80%（FY2026）[[S90071]](../../../sources/bibliography.md#s90071) | 一个兼具政治与经济属性的需求来源 |
 | 最大直接客户 | 占 Q2 FY2027 收入的 16% [[S90069]](../../../sources/bibliography.md#s90069) | 集中度与议价能力风险 |
-| 持有股权 | ~$99B（2026 年 7 月）[[S90073]](../../../sources/bibliography.md#s90073) | 循环融资敞口的规模 |
+| 持有股权 | ~$99B（2026 年 7 月）；私募股权 ~$65.5B（2026 年 10 月）🟡 [[S90073]](../../../sources/bibliography.md#s90073)[[S91021]](../../../sources/bibliography.md#s91021) | 循环融资敞口的规模 |
 | 注册 CUDA 开发者 | ~6M，自 2025 年以来持平 [[S528]](../../../sources/bibliography.md#s528) | 软件锁定效应的领先指标 |
 
 ## 本层在技术栈中的位置
@@ -96,7 +96,7 @@ mindmap
 | Q4 | 优势来源？ | 装机基础生态，加上竞争对手无法匹敌的资产负债表 | [发展历程与建成之路](history-and-how-built.md) |
 | Q5 | 最强挑战者？ | 超大规模云厂商生态（谷歌 TPU）以及 AMD 的“以股权换吉瓦”方案 | [竞争格局](competition.md) |
 | Q6 | 复制成本？ | 数十年的开发者关系积累，外加 ~$100B 可部署资本 | [发展历程与建成之路](history-and-how-built.md) |
-| Q7 | 路线图与变数？ | 2026–27 年主权项目分期落地、第三方融资平台、GTC DC（2026 年 12 月） | [路线图](roadmap.md) |
+| Q7 | 路线图与变数？ | 2026–27 年主权项目分期落地、第三方融资平台、反垄断与资本开支周期 | [路线图](roadmap.md) |
 | Q8 | 价值池与并购机会？ | 渠道、融资与新兴云服务商股权；私有生态公司 | [价值链与企业发展视角](value-chain-and-corp-dev.md) |
 
 ## 本层各页
@@ -158,3 +158,7 @@ mindmap
 - [**S90072**](../../../sources/bibliography.md#s90072) Unite.AI, *Nvidia's AI sector equity stakes grow, SEC filing shows*, 2026-08. [Link](https://unite.ai/nvidias-ai-sector-equity-stakes-grow-sec-filing-shows)
 - [**S90073**](../../../sources/bibliography.md#s90073) FourWeekMBA, *NVIDIA's $99 billion investment portfolio and the circular financing loop at the center of AI*, 2026-08. [Link](https://fourweekmba.com/ai-nvidia-99-billion-investment-portfolio-circular-financing-ai/)
 - [**S90075**](../../../sources/bibliography.md#s90075) Windows Central, *NVIDIA joins Microsoft's push on Claude — piling billions into Anthropic's future*, 2025-11-18. [Link](https://www.windowscentral.com/microsoft/nvidia-joins-microsofts-push-on-claude-piling-billions-into-anthropics-future)
+- [**S91002**](../../../sources/bibliography.md#s91002) U.S. SEC (EDGAR), *NVIDIA Form 8-K exhibit: Q3 FY2027 press release*, 2026-11-17. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000088/q3fy27pr.htm)
+- [**S91021**](../../../sources/bibliography.md#s91021) TechCrunch, *Nvidia's startup stakes ballooned to $65B but Huang's exit puts future deals in doubt*, 2026-11-17. [Link](https://techcrunch.com/2026/11/17/nvidias-startup-stakes-ballooned-to-65b-but-huangs-exit-puts-future-deals-in-doubt/)
+- [**S91022**](../../../sources/bibliography.md#s91022) Korea JoongAng Daily, *Nvidia completes $1 billion investment for 4.13% stake in Naver*, 2026-11-06. [Link](https://www.koreajoongangdaily.com/business/nvidia-finalizes-payment-of-1-billion-acquires-over-4-stake-in-naver/12960143)
+- [**S91024**](../../../sources/bibliography.md#s91024) Futurum Group, *Anthropic IPO makes its biggest suppliers shareholders*, 2026-11-19. [Link](https://futurumgroup.com/insights/anthropic-ipo-makes-its-biggest-suppliers-shareholders/)

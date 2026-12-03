@@ -1,6 +1,6 @@
 # Qualcomm: a second datacenter attempt, mapped against NVIDIA
 
-<sub>Cross-cutting 15 · Competitive landscape · ~16 min read · Last verified: 2026-11-05</sub>
+<sub>Cross-cutting 15 · Competitive landscape · ~16 min read · Last verified: 2026-12-03</sub>
 
 > [!IMPORTANT]
 > **Public information only.** Everything on this page comes from Qualcomm's public announcements, filings and press
@@ -17,13 +17,16 @@
 - **Accelerators bet on memory capacity, not HBM.** AI200 (2026) puts 768 GB of [LPDDR](../../glossary.md#lpddr) on each card in
   160 kW liquid-cooled racks; AI250 (2027) adds [near-memory compute](../../glossary.md#near-memory-compute); Dragonfly AI300
   (2028) claims 54× AI200's memory bandwidth and uses [UALink](../../glossary.md#ualink) and [ESUN](../../glossary.md#esun) [scale-up](../../glossary.md#scale-up) [[S173]](../../sources/bibliography.md#s173)[[S90060]](../../sources/bibliography.md#s90060). No AI200 volume shipment
-  was public by 2026-11-05 🔴 [[S90028]](../../sources/bibliography.md#s90028).
+  was public by 2026-12-03 🔴; a Dragonfly AI200 rack opened for customer evaluation on Cirrascale on 2026-11-17, with no
+  performance data, volumes or dates [[S90028]](../../sources/bibliography.md#s90028)[[S91039]](../../sources/bibliography.md#s91039).
 - **CPUs are a partner play with NVIDIA and a standalone play.** Qualcomm joined [NVLink](../../glossary.md#nvlink) Fusion for server CPUs in May
   2025 [[S90031]](../../sources/bibliography.md#s90031); the Dragonfly C1000 (>250 Oryon cores) has Meta as first customer, deploying from H2 2028 [[S90056]](../../sources/bibliography.md#s90056)[[S90058]](../../sources/bibliography.md#s90058).
 - **Customers now exist on paper.** HUMAIN plans 200 MW [[S90030]](../../sources/bibliography.md#s90030). AWS signed a multi-generation deal for custom inference
   silicon and 1.6T optics, with a warrant for up to 25M Qualcomm shares that vests as AWS buys up to $60B over ~10 years
   🟢 [[S15510]](../../sources/bibliography.md#s15510)[[S15509]](../../sources/bibliography.md#s15509). Two [hyperscaler](../../glossary.md#hyperscaler) custom-silicon contracts exceed $1B each [[S15511]](../../sources/bibliography.md#s15511).
-- **The targets are $5B of datacenter revenue in FY2027 and $15B by FY2029** [[S15512]](../../sources/bibliography.md#s15512)[[S90059]](../../sources/bibliography.md#s90059). The FY2029 goal is ~8% of
+- **The targets are $5B of datacenter revenue in FY2027 and $15B by FY2029** [[S15512]](../../sources/bibliography.md#s15512)[[S90059]](../../sources/bibliography.md#s90059). Qualcomm
+  reiterated both in November and guided Q1 FY2027 datacenter revenue above $650M from custom-silicon shipments, exiting
+  FY2027 at a ~$7B run-rate [[S91038]](../../sources/bibliography.md#s91038); its CEO said supply, not demand, limits the FY2027 target (🟡) [[S91040]](../../sources/bibliography.md#s91040). The FY2029 goal is ~8% of
   NVIDIA's FY2026 data-center revenue [[S1]](../../sources/bibliography.md#s1).
 - **Map vs NVIDIA:** partner in CPUs (NVLink Fusion), competitor in inference accelerators and scale-up standards
   (UALink/ESUN), complement in connectivity IP and portable software.
@@ -52,7 +55,7 @@ from NVIDIA's [HBM](../../glossary.md#hbm) GPUs ([the memory wall](../../layers/
 | Product | Year | Memory | Bandwidth | Power / cooling | Scale-up | Status | Sources |
 |---|---|---|---|---|---|---|---|
 | Cloud AI 100 Ultra | 2023 | 128 GB LPDDR4x | 0.548 TB/s | 150 W card | PCIe | shipping | [[S172]](../../sources/bibliography.md#s172) |
-| AI200 | 2026 | 768 GB LPDDR per card | not disclosed | 160 kW rack, direct liquid | PCIe; Ethernet scale-out | 🔴 no volume seen | [[S173]](../../sources/bibliography.md#s173)[[S90029]](../../sources/bibliography.md#s90029) |
+| AI200 | 2026 | 768 GB LPDDR per card | not disclosed | 160 kW rack (56 cards, ~43 TB), direct liquid | PCIe; Ethernet scale-out | 🔴 no volume seen; customer evaluation on Cirrascale (Nov 2026) | [[S173]](../../sources/bibliography.md#s173)[[S90029]](../../sources/bibliography.md#s90029)[[S91039]](../../sources/bibliography.md#s91039) |
 | AI250 | 2027 | LPDDR + near-memory compute | ">10×" effective vs AI200 (claim) | rack-scale | PCIe; Ethernet | roadmap | [[S173]](../../sources/bibliography.md#s173) |
 | Dragonfly AI300 | 2028 | High Bandwidth Compute Gen 2 | "54×" AI200 (claim) | rack-scale | UALink, ESUN | roadmap | [[S90060]](../../sources/bibliography.md#s90060) |
 | NVIDIA Rubin (reference) | 2026 | 288 GB HBM4 | 19.2 TB/s | liquid-cooled NVL72 rack | NVLink 6, 72 packages | ramping | [[S90006]](../../sources/bibliography.md#s90006)[[S90009]](../../sources/bibliography.md#s90009) |
@@ -110,7 +113,9 @@ brings Mojo and the MAX inference engine, a hardware-portable stack; Mojo was op
 ![Horizontal bar chart of AI-software deal values: Qualcomm-Modular about $3,900M (2026), NVIDIA-Run:ai about $700M (2024), AMD-Silo AI $665M (2024), NVIDIA-CentML up to about $400M (2025), NVIDIA-Deci about $300M (2024) and NVIDIA-OctoAI about $250M (2024). For reference, Modular was valued at $1,600M in its September 2025 Series C and had raised $380M in total, so Qualcomm paid about 2.4 times the last private valuation and about 10 times the capital invested.](../../assets/charts/09-software-deal-values.svg)
 
 **AWS** is the largest public customer signal. Qualcomm and AWS agreed to co-develop custom AI inference chips across
-generations plus optical connectivity up to 1.6T, with revenue expected from Qualcomm's fiscal Q1 2027 [[S15509]](../../sources/bibliography.md#s15509)[[S15510]](../../sources/bibliography.md#s15510).
+generations plus optical connectivity up to 1.6T, with revenue expected from Qualcomm's fiscal Q1 2027 [[S15509]](../../sources/bibliography.md#s15509)[[S15510]](../../sources/bibliography.md#s15510). Qualcomm then guided
+Q1 FY2027 datacenter revenue above $650M from the start of custom-silicon shipments [[S91038]](../../sources/bibliography.md#s91038), and its CEO said most
+revenue comes from two hyperscalers, Amazon the majority (🟡) [[S91040]](../../sources/bibliography.md#s91040).
 
 > [!TIP]
 > **Worked example — reading a purchase-vested warrant.** The warrant covers up to 25M shares at $161.26, ~$4.0B of
@@ -173,7 +178,8 @@ flowchart TB
 > FY2029 would equal ~35% of that base, ~7.7% of NVIDIA's FY2026 data-center revenue ($193.7B) and roughly AMD's 2025
 > data-center revenue (~$16.7B) [[S1]](../../sources/bibliography.md#s1)[[S450]](../../sources/bibliography.md#s450). The FY2027 step ($5B) includes at least $1B from two hyperscaler
 > custom-silicon customers [[S15511]](../../sources/bibliography.md#s15511), so the merchant accelerator share of the near-term target is smaller than the
-> headline.
+> headline. The Q1 FY2027 guide (>$650M) annualises to ~$2.6B, about half the $5B goal, so the target implies a steep
+> ramp toward the ~$7B exit run-rate Qualcomm describes (🔴 repo arithmetic) [[S91038]](../../sources/bibliography.md#s91038).
 
 ## Their best argument, and how much the gap has closed
 
@@ -182,7 +188,7 @@ flowchart TB
 agreements show hyperscale buyers engaging [[S15510]](../../sources/bibliography.md#s15510)[[S90058]](../../sources/bibliography.md#s90058).
 
 **How much the gap has closed:** on shipped datacenter accelerators, little so far; no AI200 volume shipment, MLPerf
-datacenter result or InferenceX result was public by 2026-11-05 🔴 [[S90028]](../../sources/bibliography.md#s90028)[[S602]](../../sources/bibliography.md#s602)[[S620]](../../sources/bibliography.md#s620). On customers and IP, more than at
+datacenter result or InferenceX result was public by 2026-12-03 🔴; customer evaluation on Cirrascale began in November [[S90028]](../../sources/bibliography.md#s90028)[[S602]](../../sources/bibliography.md#s602)[[S620]](../../sources/bibliography.md#s620)[[S91039]](../../sources/bibliography.md#s91039). On customers and IP, more than at
 any time since 2018 (see the timeline above). The repo's matrix scores Qualcomm 2.7 of 5 vs NVIDIA's 4.7 (🔴 analyst judgement; capability chart above).
 
 > [!NOTE]
@@ -199,12 +205,13 @@ any time since 2018 (see the timeline above). The repo's matrix scores Qualcomm 
 
 | Question | Why it matters | Public evidence so far |
 |---|---|---|
-| When does AI200 ship in volume, and to whom besides HUMAIN? | Revenue timing for the FY2027 $5B target | 2026 target; no shipment confirmed [[S173]](../../sources/bibliography.md#s173)[[S90028]](../../sources/bibliography.md#s90028) |
+| When does AI200 ship in volume, and to whom besides HUMAIN? | Revenue timing for the FY2027 $5B target | 2026 target; no shipment confirmed; evaluation on Cirrascale since 2026-11-17 [[S173]](../../sources/bibliography.md#s173)[[S90028]](../../sources/bibliography.md#s90028)[[S91039]](../../sources/bibliography.md#s91039) |
+| Is supply or demand the binding limit on the FY2027 target? | Sets how much of the $5B depends on wafer and memory allocation | CEO: supply, not demand (Dec 2026); data center reported as its own line from FY2027 [[S91040]](../../sources/bibliography.md#s91040)[[S91038]](../../sources/bibliography.md#s91038) |
 | What is AI200's memory bandwidth and measured tokens/s? | Decides which models and latency tiers it can serve | Not disclosed; no MLPerf/InferenceX result [[S602]](../../sources/bibliography.md#s602)[[S620]](../../sources/bibliography.md#s620) |
 | How much of the AWS ceiling ($60B) becomes firm orders? | Warrant vests only with purchases | 3.75M of 25M shares vested on initial commitments [[S15510]](../../sources/bibliography.md#s15510) |
 | Does the NVLink Fusion CPU ship before C1000? | Partner vs standalone priority | No ship date public [[S90031]](../../sources/bibliography.md#s90031)[[S90056]](../../sources/bibliography.md#s90056) |
 | How do Modular's tools reach Qualcomm silicon and rivals' silicon? | Portability helps everyone, including competitors | Mojo open-sourced Aug 2026 [[S9512]](../../sources/bibliography.md#s9512) |
-| How do UALink/ESUN timelines line up with AI300 in 2028? | Scale-up standard maturity | UALink products expected 2027 [[S90051]](../../sources/bibliography.md#s90051) |
+| How do UALink/ESUN timelines line up with AI300 in 2028? | Scale-up standard maturity | UALink products expected 2027; Marvell sees "no longer a market" for dedicated UALink switches and is moving customers to UALink over Ethernet (🟡) [[S90051]](../../sources/bibliography.md#s90051)[[S91074]](../../sources/bibliography.md#s91074) |
 
 ## 🎯 Corp Dev Lens
 
@@ -265,3 +272,7 @@ any time since 2018 (see the timeline above). The repo's matrix scores Qualcomm 
 - [**S90058**](../../sources/bibliography.md#s90058) Constellation Research, *Qualcomm outlines new CPU, AI accelerator roadmap, inks deal with Meta*, 2026-06-24. [Link](https://www.constellationr.com/insights/news/qualcomm-outlines-new-cpu-ai-accelerator-roadmap-inks-deal-meta)
 - [**S90059**](../../sources/bibliography.md#s90059) Counterpoint Research, *Qualcomm unveils data center roadmap at Investor Day 2026*, 2026-06. [Link](https://counterpointresearch.com/cn/reports/qualcomm-unveils-data-center-roadmap-at-investor-day-2026)
 - [**S90060**](../../sources/bibliography.md#s90060) Qualcomm, *Qualcomm Dragonfly AI300 (product page)*, 2026-06. [Link](https://www.qualcomm.com/data-center/products/qualcomm-dragonfly-ai300)
+- [**S91038**](../../sources/bibliography.md#s91038) The Motley Fool, *QUALCOMM (QCOM) Q4 2026 Earnings Call Transcript*, 2026-11-04. [Link](https://www.fool.com/earnings/call-transcripts/2026/11/05/qualcomm-qcom-q4-2026-earnings-call-transcript/)
+- [**S91039**](../../sources/bibliography.md#s91039) The Register, *Qualcomm offers test drive of its rack-scale Nvidia AI challenger*, 2026-11-17. [Link](https://www.theregister.com/systems/2026/11/19/qualcomm-offers-test-drive-of-its-rack-scale-nvidia-ai-challenger/5310966)
+- [**S91040**](../../sources/bibliography.md#s91040) Crypto Briefing, *Qualcomm says supply, not demand, is the ceiling on its $5B data center goal*, 2026-12-01. [Link](https://cryptobriefing.com/qualcomm-data-center-target-supply-constraints/)
+- [**S91074**](../../sources/bibliography.md#s91074) 24/7 Wall St., *Astera Labs Stock Sinks After Marvell's CEO Says There's "No Longer a Market" for UALink Switches*, 2026-12-01. [Link](https://247wallst.com/investing/2026/12/02/astera-labs-stock-sinks-after-marvells-ceo-says-theres-no-longer-a-market-for-ualink-switches/)

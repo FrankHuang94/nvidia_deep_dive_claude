@@ -1,6 +1,6 @@
 # Cluster topologies for 100,000 GPUs
 
-<sub>Layer 06 · Scale-out and scale-across networking · ~8 min read · Last verified: 2026-11-05</sub>
+<sub>Layer 06 · Scale-out and scale-across networking · ~8 min read · Last verified: 2026-12-03</sub>
 
 ## ⚡ The Executive Take
 
@@ -63,7 +63,7 @@ Counted as port-ends, three tiers need six per GPU, matching Huang's "six transc
 > [!TIP]
 > **Worked example — the network bill for 100,000 GB300-class GPUs.** Morgan Stanley puts a GB300 NVL72 at ~$3.99M, ~$55,400 per GPU [[S332]](../../sources/bibliography.md#s332): ~**$5.5B** of racks. If networking is 17–21% of the total [[S6026]](../../sources/bibliography.md#s6026)[[S324]](../../sources/bibliography.md#s324), the cluster costs ~$6.6–7.0B and the network **~$1.1–1.5B**, or ~$11,000–15,000 per GPU, of which Huang's ~$6,000 of optics [[S6016]](../../sources/bibliography.md#s6016) is roughly half (Est.).
 >
-> **Conclusion:** the network is a ~$1B+ line item per 100k GPUs. NVIDIA's networking revenue near ~20% of its Data Center revenue [[S408]](../../sources/bibliography.md#s408)[[S3]](../../sources/bibliography.md#s3) suggests it captures a large share, though that figure includes NVLink [scale-up](../../glossary.md#scale-up) switches.
+> **Conclusion:** the network is a ~$1B+ line item per 100k GPUs. NVIDIA's networking revenue near ~20% of its Data Center revenue [[S408]](../../sources/bibliography.md#s408)[[S3]](../../sources/bibliography.md#s3) (above $21B of $107.6B in Q3 FY2027 [[S91004]](../../sources/bibliography.md#s91004)[[S91001]](../../sources/bibliography.md#s91001)) suggests it captures a large share, though that figure includes NVLink [scale-up](../../glossary.md#scale-up) switches.
 
 ## 4. What real clusters use
 
@@ -110,3 +110,5 @@ Counted as port-ends, three tiers need six per GPU, matching Huang's "six transc
 - [**S34006**](../../sources/bibliography.md#s34006) arXiv:2407.21783 (Llama Team (AI @ Meta)), *The Llama 3 Herd of Models*, 2024-07-31. [Link](https://arxiv.org/abs/2407.21783)
 - [**S34022**](../../sources/bibliography.md#s34022) ACM SIGCOMM 2024 (Adithya Gangidi, Rui Miao, Shengbao Zheng et al. (Meta)), *RDMA over Ethernet for Distributed AI Training at Meta Scale*, 2024-08. [Link](https://doi.org/10.1145/3651890.3672233)
 - [**S90056**](../../sources/bibliography.md#s90056) HPCwire (Qualcomm press release), *Qualcomm unveils data center roadmap for the agentic AI era with new Dragonfly portfolio*, 2026-06-24. [Link](https://www.hpcwire.com/off-the-wire/qualcomm-unveils-data-center-roadmap-for-the-agentic-ai-era-with-new-dragonfly-portfolio/)
+- [**S91001**](../../sources/bibliography.md#s91001) NVIDIA Newsroom, *NVIDIA Announces Financial Results for Third Quarter Fiscal 2027*, 2026-11-17. [Link](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027)
+- [**S91004**](../../sources/bibliography.md#s91004) Yahoo Finance, *NVIDIA (NVDA) Q3 2027 Earnings Call Transcript*, 2026-11-18. [Link](https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-q3-2027-earnings-152811353.html)

@@ -1,6 +1,6 @@
 # CUDA and system software: History and how NVIDIA built it
 
-<sub>Layer 09 · CUDA and system software · ~12 min read · Last verified: 2026-11-05</sub>
+<sub>Layer 09 · CUDA and system software · ~12 min read · Last verified: 2026-12-03</sub>
 
 ## ⚡ The Executive Take
 
@@ -101,7 +101,7 @@ Filings do not split software from hardware R&D, and AMD has not disclosed ROCm 
 | …kept CUDA to Tesla cards only? | No CUDA on the GTX 580s behind AlexNet [[S9530]](../../sources/bibliography.md#s9530) | Deep learning stays on CPUs longer; research habits form elsewhere |
 
 > [!TIP]
-> **Worked example — what open compatibility would put at stake.** Each 5% of FY2026 Data Center revenue ($193.7B) won by a CUDA-compatible rival would be ~$9.7B a year [[S1]](../../sources/bibliography.md#s1). With NVIDIA's GAAP gross margin at 75.0% in Q2 FY2027 [[S3]](../../sources/bibliography.md#s3), price, not just share, would be the first casualty 🔴.
+> **Worked example — what open compatibility would put at stake.** Each 5% of FY2026 Data Center revenue ($193.7B) won by a CUDA-compatible rival would be ~$9.7B a year [[S1]](../../sources/bibliography.md#s1). With NVIDIA's GAAP gross margin at 74.8% in Q3 FY2027 [[S91001]](../../sources/bibliography.md#s91001), price, not just share, would be the first casualty 🔴.
 
 For the full case study, see [CS2 · CUDA: the 15-year bet](../../case-studies/CS2-cuda-the-15-year-bet.md). Hardware milestones: [Layer 02 history](../02-gpu-silicon/history-and-how-built.md); cross-stack story: [How NVIDIA built it](../../cross-cutting/16-how-nvidia-built-it-timeline.md).
 
@@ -118,7 +118,6 @@ For the full case study, see [CS2 · CUDA: the 15-year bet](../../case-studies/C
 
 - [**S1**](../../sources/bibliography.md#s1) NVIDIA Corporation via SEC EDGAR, *NVIDIA Announces Financial Results for Fourth Quarter and Fiscal 2026 (Form 8-K exhibit 99.1)*, 2026-02-25. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000019/q4fy26pr.htm)
 - [**S2**](../../sources/bibliography.md#s2) U.S. Securities and Exchange Commission (EDGAR), *NVIDIA Corporation Form 10-K annual reports FY2020–FY2025 (filing index)*, 2025-02-26. [Link](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001045810&type=10-K&dateb=&owner=include&count=40)
-- [**S3**](../../sources/bibliography.md#s3) StorageNewsletter, *NVIDIA Q2 Fiscal 2027 results coverage: revenue $96.2B*, 2026-08-27. [Link](https://www.storagenewsletter.com/2026/08/27/nvidia-fiscal-2q27-financial-results/)
 - [**S400**](../../sources/bibliography.md#s400) U.S. Securities and Exchange Commission (EDGAR), *NVIDIA Corporation Form 10-K annual reports FY2001–FY2019 (EDGAR filing index)*, 2019-02-21. [Link](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001045810&type=10-K&dateb=&owner=include&count=40)
 - [**S401**](../../sources/bibliography.md#s401) NVIDIA Corporation via SEC EDGAR, *NVIDIA Corporation Form 10-K for fiscal year ended January 25, 2026*, 2026-02-25. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm)
 - [**S479**](../../sources/bibliography.md#s479) Various (press), *Reporting on NVIDIA tuck-in acquisition prices (Run:ai, Deci, Shoreline, OctoAI, Gretel, Lepton, CentML) — The Information, Calcalist, Reuters, CNBC*, 2025-06. [Link](https://www.reuters.com/technology/)
@@ -148,3 +147,4 @@ For the full case study, see [CS2 · CUDA: the 15-year bet](../../case-studies/C
 - [**S9537**](../../sources/bibliography.md#s9537) SemiAnalysis, *AMD 2.0: new sense of urgency; MI450X chance to beat Nvidia; Nvidia's new moat*, 2025-04. [Link](https://newsletter.semianalysis.com/p/amd-2-0-new-sense-of-urgency-mi450x-chance-to-beat-nvidia-nvidias-new-moat)
 - [**S90057**](../../sources/bibliography.md#s90057) StorageReview, *Qualcomm unveils Dragonfly data center roadmap: C1000 CPU, AI300 accelerator and Modular acquisition*, 2026-06-24. [Link](https://www.storagereview.com/es/news/qualcomm-unveils-dragonfly-data-center-roadmap-c1000-cpu-ai300-accelerator-and-modular-acquisition)
 - [**S90066**](../../sources/bibliography.md#s90066) HPCwire (NVIDIA press release), *NVIDIA enters production with Dynamo, the broadly adopted inference operating system for AI factories*, 2026-03-17. [Link](https://www.hpcwire.com/aiwire/tag/dynamo-1-0/)
+- [**S91001**](../../sources/bibliography.md#s91001) NVIDIA Newsroom, *NVIDIA Announces Financial Results for Third Quarter Fiscal 2027*, 2026-11-17. [Link](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027)

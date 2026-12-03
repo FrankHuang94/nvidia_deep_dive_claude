@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/03-memory-packaging-supply-chain/hbm-explained.md "English original")为准。
 
-<sub>第 03 层 · 内存、封装与供应链 · 约 9 分钟阅读 · 最近核实：2026-11-05</sub>
+<sub>第 03 层 · 内存、封装与供应链 · 约 9 分钟阅读 · 最近核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
@@ -11,7 +11,7 @@
 - **[Q3 · 代际进步]** 单堆栈峰值带宽提升 16 倍，从 128 GB/s（2013 年）增至 2,048 GB/s（JEDEC HBM4）[[S370]](../../../sources/bibliography.md#s370)[[S369]](../../../sources/bibliography.md#s369)。就单颗 GPU 而言，从 P100 到 Rubin，带宽由 0.73 增至 19.2 TB/s（26 倍），容量由 16 增至 288 GB（18 倍），Rubin Ultra 规划搭载 16 个堆栈 [[S125]](../../../sources/bibliography.md#s125)[[S33007]](../../../sources/bibliography.md#s33007)[[S35041]](../../../sources/bibliography.md#s35041)。
 - **HBM 之所以昂贵，是因为其制造过程损耗大。** 每 GB 的 HBM3E 需要约 3 倍于 DDR5 的晶圆面积（美光数据）[[S3006]](../../../sources/bibliography.md#s3006)，且一片坏裸片就会让整个堆栈报废。HBM 约占 B200 制造成本的 45%（估计）[[S35020]](../../../sources/bibliography.md#s35020)。
 - 🟡 **HBM4 将基础裸片转向逻辑工艺，且常由台积电（TSMC）制造** [[S3011]](../../../sources/bibliography.md#s3011)[[S3007]](../../../sources/bibliography.md#s3007)，使部分价值池转移至晶圆代工厂和 GPU 设计方。
-- 🟡 **三家供应商，一家领先。** 预计 SK 海力士将供应英伟达（NVIDIA）2026 年一半以上的 HBM；三星也已进入 Rubin HBM4 供应商名单 [[S90039]](../../../sources/bibliography.md#s90039)[[S90041]](../../../sources/bibliography.md#s90041)。
+- 🟡 **三家供应商，一家领先。** 预计 SK 海力士将供应英伟达（NVIDIA）2026 年一半以上的 HBM；三星也已进入 Rubin HBM4 供应商名单 [[S90039]](../../../sources/bibliography.md#s90039)[[S90041]](../../../sources/bibliography.md#s90041)。据报道，三星 HBM4 营收环比增至 3 倍以上，约占其 HBM 营收的 60%；SK 海力士正在出货 12 层 HBM4 [[S91064]](../../../sources/bibliography.md#s91064)。
 
 ![原创示意剖面图，对比 HBM3E 与 HBM4 堆栈：二者均有塑封盖、12 片通过硅通孔与微凸块连接的 DRAM 核心裸片，以及一片基础裸片。HBM3E 的基础裸片采用 DRAM 厂商自身工艺，1,024 根数据线、约 9.2 至 9.8 Gb/s，单堆栈约 1.2 TB/s。HBM4 的基础裸片转向逻辑工艺（如台积电 12 nm），在 Rubin 中为 2,048 根数据线、约 9.4 Gb/s，单堆栈约 2.4 TB/s，并自 HBM4E 起可选定制基础裸片。堆栈通过硅中介层或 CoWoS-L 桥接与 GPU 相连，距离仅 1 至 2 mm；八个堆栈在 B200 上提供 8 TB/s，在 Rubin 上提供 19.2 TB/s。底部说明 HBM 昂贵的原因：每 GB 约 3 倍于 DDR5 的晶圆面积、堆栈级良率损失以及已知良好裸片测试。](../../../assets/diagrams/03-hbm-stack-cross-section.svg)
 
@@ -58,7 +58,7 @@ GPU 层面的提升是引脚速率、总线位宽与堆栈数量三者相乘的�
 ![两组柱状图：HBM 占单位成本的比重从 A100 的约 14% 升至 H100 的约 33%，再到 B200 的约 45%；在所有 AI 加速器中，内存占元器件支出的比重从 2024 年 Q1 的 52% 升至 2025 年 Q4 的 63%。](../../../assets/charts/P5-hbm-cost-share.svg)
 
 > [!WARNING]
-> **误区与事实：** “HBM 每年都会变便宜。”2025–26 年，DDR5 的盈利能力与 HBM 争夺晶圆 [[S3016]](../../../sources/bibliography.md#s3016)，内存在 Rubin 机架成本中的占比大约增至原来的三倍（估计）[[S330]](../../../sources/bibliography.md#s330)[[S332]](../../../sources/bibliography.md#s332)；🟡 美光的目标是到 2026 年底 HBM 晶圆产能达到每月约 100k 片 [[S3017]](../../../sources/bibliography.md#s3017)。
+> **误区与事实：** “HBM 每年都会变便宜。”2025–26 年，DDR5 的盈利能力与 HBM 争夺晶圆 [[S3016]](../../../sources/bibliography.md#s3016)，内存在 Rubin 机架成本中的占比大约增至原来的三倍（估计）[[S330]](../../../sources/bibliography.md#s330)[[S332]](../../../sources/bibliography.md#s332)；🟡 美光的目标是到 2026 年底 HBM 晶圆产能达到每月约 100k 片 [[S3017]](../../../sources/bibliography.md#s3017)，但 TrendForce 仍预计 HBM4 价格将从 2026 年的 ≥$2.05/Gb 升至 2027 年的 $3.00–5.50/Gb [[S91063]](../../../sources/bibliography.md#s91063)。
 
 ## HBM4 的定制基础裸片：逻辑电路进入内存堆栈
 
@@ -117,3 +117,5 @@ GPU 层面的提升是引脚速率、总线位宽与堆栈数量三者相乘的�
 - [**S90039**](../../../sources/bibliography.md#s90039) TrendForce, *Samsung, SK hynix reportedly tapped as NVIDIA Rubin HBM4 suppliers; shipments could start in March*, 2026-03-09. [Link](https://www.trendforce.com/news/2026/03/09/news-samsung-sk%E2%80%AFhynix-reportedly-tapped-as-nvidia-rubin-hbm4-suppliers-shipments-could-start-in-march/)
 - [**S90040**](../../../sources/bibliography.md#s90040) Tom's Hardware, *HBM4 mass production delayed as Nvidia pushes memory specs higher*, 2025. [Link](https://www.tomshardware.com/tech-industry/hbm4-mass-production-delayed-as-nvidia-pushes-memory-specs-higher)
 - [**S90041**](../../../sources/bibliography.md#s90041) I-Connect007 (TrendForce), *NVIDIA seeks to raise HBM4 specs in response to AMD competition; SK hynix expected to remain largest supplier in 2026*, 2025-09. [Link](https://iconnect007.com/article/146969/nvidia-seeks-to-raise-hbm4-specs-in-response-to-amd-competition-sk-hynix-expected-to-remain-largest-supplier-in-2026/146966/aep)
+- [**S91063**](../../../sources/bibliography.md#s91063) Tech Times, *HBM4 Memory Price Forecast: TrendForce Sees $3 to $5.50 Per Gigabit Next Year*, 2026-11-18. [Link](https://www.techtimes.com/articles/331031/20261118/hbm4-memory-price-forecast-trendforce-sees-3-550-per-gigabit-next-year-205-now.htm)
+- [**S91064**](../../../sources/bibliography.md#s91064) Financial News (Korea), *NVIDIA Continues to Secure Long-Term Memory Supply… HBM4 Supply From Samsung and SK hynix Gains Momentum*, 2026-11-18. [Link](https://en.fnnews.com/news/202611181452113938)

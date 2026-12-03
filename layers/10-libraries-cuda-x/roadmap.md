@@ -1,13 +1,13 @@
 # Libraries (CUDA-X): Roadmap
 
-<sub>Layer 10 · Libraries (CUDA-X) · ~9 min read · Last verified: 2026-11-05</sub>
+<sub>Layer 10 · Libraries (CUDA-X) · ~9 min read · Last verified: 2026-12-03</sub>
 
 ## ⚡ The Executive Take
 
 - **NVIDIA's library roadmap follows the silicon.** CUTLASS 4.8.0 and [NCCL](../../glossary.md#nccl) 2.32.3 both added initial Rubin support on 2026-09-17, about six weeks after Rubin production shipments began 🟢 [[S10010]](../../sources/bibliography.md#s10010)[[S10507]](../../sources/bibliography.md#s10507)[[S500]](../../sources/bibliography.md#s500).
 - **NCCL is turning into an inference and MoE library:** a device API and copy-engine collectives (2.28, October 2025), [GPU-initiated networking](../../glossary.md#gpu-initiated-networking), an expert-parallel package (June 2026) and a Compute Fabric Transport (2.31, August 2026) 🟢 [[S10507]](../../sources/bibliography.md#s10507).
 - **Serving software is productised:** [Dynamo](../../glossary.md#dynamo) reached 1.0 at GTC 2026, and v1.5.1 (October 2026) was its first Enterprise Support release 🟢 [[S90066]](../../sources/bibliography.md#s90066)[[S521]](../../sources/bibliography.md#s521).
-- **AMD ships as often as NVIDIA but follows:** [ROCm](../../glossary.md#rocm) 7.0 (September 2025) to ROCm 10.0 (August 2026), yet its RCCL still matched NCCL 2.27 when NCCL was at 2.29 🟢 [[S586]](../../sources/bibliography.md#s586)[[S10509]](../../sources/bibliography.md#s10509)[[S10506]](../../sources/bibliography.md#s10506).
+- **AMD ships as often as NVIDIA but follows:** [ROCm](../../glossary.md#rocm) 7.0 (September 2025) to ROCm 10.2 (November 2026), about one release every six weeks, yet its RCCL still matched NCCL 2.27 when NCCL was at 2.29 🟢 [[S586]](../../sources/bibliography.md#s586)[[S10509]](../../sources/bibliography.md#s10509)[[S10506]](../../sources/bibliography.md#s10506)[[S91033]](../../sources/bibliography.md#s91033).
 - **Google is retiring [PyTorch](../../glossary.md#pytorch)/XLA** for a native TorchTPU stack (open-sourced October 2026; repository archived 2026-11-15), and its eighth-generation TPUs run [FP4](../../glossary.md#fp4) natively 🟢 [[S553]](../../sources/bibliography.md#s553)[[S595]](../../sources/bibliography.md#s595)[[S552]](../../sources/bibliography.md#s552).
 - **[Q7 · Roadmap & what changes the picture]** The picture changes if ports reach near-zero lag or compilers make libraries optional; it holds if NVIDIA keeps day-one support for Rubin Ultra (2027) and Feynman (2028) 🟡 [[S507]](../../sources/bibliography.md#s507)[[S90004]](../../sources/bibliography.md#s90004).
 
@@ -32,7 +32,7 @@ gantt
     section AMD
     ROCm 7.0 with AITER and FP4 🟢         :done, a1, 2025-09-16, 2025-10-30
     ROCm-DS GA with hipDF and hipVS 🟢     :done, a2, 2025-10-15, 2026-03-31
-    ROCm 7.2 to ROCm 10.0 🟢               :done, a3, 2026-01-21, 2026-08-26
+    ROCm 7.2 to ROCm 10.2 🟢               :done, a3, 2026-01-21, 2026-11-18
     RCCL port of NCCL 2.28 🟡              :a4, 2026-09-01, 2026-12-31
     MI500 software enablement 🟡           :a5, 2027-01-01, 2027-12-31
     section Intel and UXL
@@ -55,15 +55,17 @@ gantt
 | NCCL device API, GIN, copy-engine collectives | Oct 2025 – Aug 2026 | shipped | 🟢 | [[S10507]](../../sources/bibliography.md#s10507)[[S10007]](../../sources/bibliography.md#s10007) |
 | Dynamo 1.0 to 1.5.1 (first Enterprise Support release) | Mar – Oct 2026 | shipped | 🟢 | [[S90066]](../../sources/bibliography.md#s90066)[[S521]](../../sources/bibliography.md#s521) |
 | CUDA-Q with NVQLink (17 quantum builders) | from Oct 2025 | rolling out | 🟢 | [[S10519]](../../sources/bibliography.md#s10519) |
+| Space Computing Platform libraries (GeoNeMo, cuGeo, cuRF) | GTC DC, 2026-12-01 | announced | 🟢 | [[S91017]](../../sources/bibliography.md#s91017)[[S91018]](../../sources/bibliography.md#s91018) |
 | Rubin Ultra library support | H2 2027 | planned; Kyber slip reported, NVIDIA denies | 🟡 | [[S507]](../../sources/bibliography.md#s507)[[S508]](../../sources/bibliography.md#s508) |
 | Feynman-era formats | 2028 | roadmap | 🔴 | [[S90004]](../../sources/bibliography.md#s90004) |
 | ROCm 10.0 Core SDK | Aug 2026 | shipped | 🟢 | [[S586]](../../sources/bibliography.md#s586) |
+| ROCm 10.1.0 and 10.2.0 | Oct – Nov 2026 | shipped | 🟢 | [[S91033]](../../sources/bibliography.md#s91033) |
 | RCCL matching NCCL 2.28.3 | listed for ROCm 7.11; not in the changelog as of 2026-11-05 | pending | 🟡 | [[S10509]](../../sources/bibliography.md#s10509) |
 | AMD MI500 (2027) and MI600 (2028) software | 2027 – 2028 | chips on roadmap | 🟢 chips / 🔴 software | [[S538]](../../sources/bibliography.md#s538)[[S541]](../../sources/bibliography.md#s541) |
 | AMD joins UXL; oneDNN as PyTorch x86 default | Oct 2026 | reported | 🟡 | [[S10542]](../../sources/bibliography.md#s10542) |
 | TorchTPU replaces PyTorch/XLA | Oct – Nov 2026 | done | 🟢 | [[S553]](../../sources/bibliography.md#s553)[[S595]](../../sources/bibliography.md#s595) |
 | Huawei CANN open source | from Aug 2025 | in progress | 🟡 | [[S10537]](../../sources/bibliography.md#s10537) |
-| Trainium4 with NVLink Fusion | undated | announced | 🔴 timing | [[S90034]](../../sources/bibliography.md#s90034) |
+| Trainium4 with NVLink Fusion | chip targeted for H2 2027 (AWS, 2026-12-01) | announced | 🟢 chip date / 🔴 software timing | [[S90034]](../../sources/bibliography.md#s90034)[[S91077]](../../sources/bibliography.md#s91077) |
 
 > [!TIP]
 > **Worked example — how fast "day one" really is.** Rubin's production shipments started in early August 2026 [[S500]](../../sources/bibliography.md#s500). Taking mid-August as the reference, CUTLASS and NCCL Rubin support arrived ~33 days later (2026-09-17) [[S10010]](../../sources/bibliography.md#s10010)[[S10507]](../../sources/bibliography.md#s10507). If Rubin Ultra ships in H2 2027 as planned, the same ~1-month gap would put its libraries in late 2027; a reported Kyber slip to 2028 would move both together [[S507]](../../sources/bibliography.md#s507).
@@ -72,7 +74,7 @@ gantt
 
 NCCL moved from 2.13 (2022-07-11) to 2.32 (2026-09-17): 19 minor versions in ~50 months, one every ~2.6 months [[S10506]](../../sources/bibliography.md#s10506). Recent releases target inference and [mixture-of-experts](../../glossary.md#mixture-of-experts) traffic: GPU kernels that start network transfers themselves, copy-engine collectives that free compute units, elastic communicators and an expert-parallel package [[S10507]](../../sources/bibliography.md#s10507) (mechanics in [NCCL, the hidden glue](nccl-the-hidden-glue.md)). AMD now ships ROCm feature releases as often as NVIDIA ships [CUDA](../../glossary.md#cuda)'s, 3–4 a year, but much of the content is a port of what NVIDIA shipped months earlier [[S586]](../../sources/bibliography.md#s586)[[S10509]](../../sources/bibliography.md#s10509).
 
-![Two panels. Left: CUDA majors from 1.0 (2007) to 13.0 (2025) and ROCm majors from 1.0 (2016) to 10.0 (2026), a 9-year head start for CUDA. Right: feature releases per year 2023–2026 — CUDA 3, 3, 4, 4 and ROCm 4, 3, 3, 3 — roughly equal cadence.](../../assets/charts/09-cuda-vs-rocm-release-cadence.svg)
+![Two panels. Left: CUDA majors from 1.0 (2007) to 13.0 (2025) and ROCm majors from 1.0 (2016) to 10.0 (2026), a 9-year head start for CUDA. Right: feature releases per year 2023–2026 — CUDA 3, 3, 4, 4 and ROCm 4, 3, 3, 5 — roughly equal cadence.](../../assets/charts/09-cuda-vs-rocm-release-cadence.svg)
 
 > [!TIP]
 > **Worked example — the follower gap in calendar time.** ROCm 7.2.0 (2026-01-21) still shipped RCCL matching NCCL 2.27.7, tagged 2025-07-24: 181 days earlier, while NCCL had already released 2.28 and 2.29 [[S10509]](../../sources/bibliography.md#s10509)[[S10506]](../../sources/bibliography.md#s10506)[[S586]](../../sources/bibliography.md#s586). With a 12-month GPU cycle, a 98-day lag (ROCm 7.1) leaves AMD customers without a new collective feature for ~27% of each cycle; a 30-day lag would cut that to ~8%.
@@ -140,3 +142,7 @@ CUTLASS 4.8.0 targets Rubin as SM107 and adds [FP8](../../glossary.md#fp8) and F
 - [**S90034**](../../sources/bibliography.md#s90034) NAND Research, *AWS releases Trainium3, teases Trainium4*, 2025-12. [Link](https://nand-research.com/research-note-aws-releases-trainium3-teases-trainium4/4/)
 - [**S90057**](../../sources/bibliography.md#s90057) StorageReview, *Qualcomm unveils Dragonfly data center roadmap: C1000 CPU, AI300 accelerator and Modular acquisition*, 2026-06-24. [Link](https://www.storagereview.com/es/news/qualcomm-unveils-dragonfly-data-center-roadmap-c1000-cpu-ai300-accelerator-and-modular-acquisition)
 - [**S90066**](../../sources/bibliography.md#s90066) HPCwire (NVIDIA press release), *NVIDIA enters production with Dynamo, the broadly adopted inference operating system for AI factories*, 2026-03-17. [Link](https://www.hpcwire.com/aiwire/tag/dynamo-1-0/)
+- [**S91017**](../../sources/bibliography.md#s91017) NVIDIA Blog, *NVIDIA's Ian Buck: America's AI Factories Are Being Built at Home and Headed to Orbit*, 2026-12-01. [Link](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/)
+- [**S91018**](../../sources/bibliography.md#s91018) Yahoo Finance, *Nvidia debuts space-based AI server for orbital data centers designed with SpaceX*, 2026-12-01. [Link](https://finance.yahoo.com/technology/article/nvidia-debuts-space-based-ai-server-for-orbital-data-centers-at-gtc-dc-event-100000888.html)
+- [**S91033**](../../sources/bibliography.md#s91033) AMD (ROCm documentation), *ROCm release history*, 2026-11-18. [Link](https://rocm.docs.amd.com/en/latest/release/versions.html)
+- [**S91077**](../../sources/bibliography.md#s91077) Amazon, *AWS Trainium3SR AI inference chip (re:Invent 2026 explainer)*, 2026-12-01. [Link](https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip)

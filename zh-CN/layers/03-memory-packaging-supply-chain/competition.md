@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/03-memory-packaging-supply-chain/competition.md "English original")为准。
 
-<sub>第 03 层 · 内存、封装与供应链 · 约 12 分钟阅读 · 最近核实：2026-11-05</sub>
+<sub>第 03 层 · 内存、封装与供应链 · 约 12 分钟阅读 · 最近核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
@@ -65,7 +65,7 @@ quadrantChart
 
 ### 谷歌 TPU 与博通 —— pod 级的内存
 
-单颗 Ironwood 芯片落后于 Rubin，但一个 9,216 芯片的超级 pod 可通过谷歌的互连共享 1.77 PB HBM [[S151]](../../../sources/bibliography.md#s151)，TPU 8t pod 更可达约 2 PB [[S239]](../../../sources/bibliography.md#s239)。Anthropic 最多 1M 颗 TPU 的承诺 [[S90026]](../../../sources/bibliography.md#s90026) 使博通在争取 CoWoS 产能时拥有强有力的筹码。
+单颗 Ironwood 芯片落后于 Rubin，但一个 9,216 芯片的超级 pod 可通过谷歌的互连共享 1.77 PB HBM [[S151]](../../../sources/bibliography.md#s151)，TPU 8t pod 更可达约 2 PB [[S239]](../../../sources/bibliography.md#s239)。TPU 8i Max（2026 年 11 月）在一个封装内集成两颗 8i 裸片，HBM 带宽翻倍；媒体称其约为 17.2 TB/s，约为 Rubin 的 90%，而容量说法相互矛盾（384 GB 与“翻倍”）🟡 [[S91085]](../../../sources/bibliography.md#s91085)[[S91086]](../../../sources/bibliography.md#s91086)。Anthropic 最多 1M 颗 TPU 的承诺 [[S90026]](../../../sources/bibliography.md#s90026) 使博通在争取 CoWoS 产能时拥有强有力的筹码。
 
 ### AWS Trainium —— 在带宽上追赶
 
@@ -98,7 +98,7 @@ Cerebras 在一片晶圆上集成 44 GB [SRAM](../../glossary.md#sram)，带宽 
 </details>
 
 > [!NOTE]
-> **🐂 看多观点。** 内存规格只是入场门槛，任何 HBM 买家都能追平；短期内无法追平的是约 60% 的 CoWoS 份额、对三家 HBM 厂商的优先认领权（仅 SK 海力士预计就将供应英伟达 2026 年 HBM 的 50% 以上）[[S90039]](../../../sources/bibliography.md#s90039)，以及 $279B 的承诺 [[S407]](../../../sources/bibliography.md#s407)。Rubin Ultra 的 1 TB [HBM4E](../../glossary.md#hbm4e) 将在 2027 年夺回容量领先地位 [[S110]](../../../sources/bibliography.md#s110)。
+> **🐂 看多观点。** 内存规格只是入场门槛，任何 HBM 买家都能追平；短期内无法追平的是约 60% 的 CoWoS 份额、对三家 HBM 厂商的优先认领权（仅 SK 海力士预计就将供应英伟达 2026 年 HBM 的 50% 以上）[[S90039]](../../../sources/bibliography.md#s90039)，以及截至 Q3 FY2027 的 $390B 承诺 🟡 [[S407]](../../../sources/bibliography.md#s407)[[S91005]](../../../sources/bibliography.md#s91005)。Rubin Ultra 的 1 TB [HBM4E](../../glossary.md#hbm4e) 将在 2027 年夺回容量领先地位 [[S110]](../../../sources/bibliography.md#s110)。
 
 > [!WARNING]
 > **🐻 看空观点。** 英伟达不得不下调已发布的规格，而 AMD 没有 [[S90006]](../../../sources/bibliography.md#s90006)；增长最快的 HBM 供应商三星正优先供应 AMD [[S3512]](../../../sources/bibliography.md#s3512)；CoWoS 产能到 2028 年可能翻倍 [[S3002]](../../../sources/bibliography.md#s3002)，这将削弱配额作为护城河的作用，而恰在此时，据报道 Rubin Ultra 将缩减为双裸片 [[S509]](../../../sources/bibliography.md#s509)。
@@ -156,3 +156,6 @@ Cerebras 在一片晶圆上集成 44 GB [SRAM](../../glossary.md#sram)，带宽 
 - [**S90039**](../../../sources/bibliography.md#s90039) TrendForce, *Samsung, SK hynix reportedly tapped as NVIDIA Rubin HBM4 suppliers; shipments could start in March*, 2026-03-09. [Link](https://www.trendforce.com/news/2026/03/09/news-samsung-sk%E2%80%AFhynix-reportedly-tapped-as-nvidia-rubin-hbm4-suppliers-shipments-could-start-in-march/)
 - [**S90042**](../../../sources/bibliography.md#s90042) TrendForce, *Huawei unveils Ascend 950 with in-house HBM in 2026, touts SuperPoD to rival NVIDIA*, 2025-09-18. [Link](https://www.trendforce.com/news/2025/09/18/news-huawei-unveils-ascend-950-with-in-house-hbm-in-2026-touts-superpod-to-rival-nvidia/)
 - [**S90093**](../../../sources/bibliography.md#s90093) Tom's Hardware, *AMD takes the wraps off its Instinct MI455X AI accelerator: CDNA 5 and Helios rack-scale architecture*, 2026. [Link](https://www.tomshardware.com/pc-components/gpus/amd-takes-the-wraps-off-its-instinct-mi455x-ai-accelerator-cdna-5-and-helios-rack-scale-architecture-combine-to-take-the-fight-to-nvidia-in-the-data-center)
+- [**S91005**](../../../sources/bibliography.md#s91005) Carrying Value (Substack), *Nvidia's Quarter: A First Read, While We Wait for the 10-Q*, 2026-11-18. [Link](https://carryingvalue.substack.com/p/nvidias-quarter-a-first-read-while)
+- [**S91085**](../../../sources/bibliography.md#s91085) Google, *Introducing TPU 8tx and TPU 8i Max*, 2026-11-09. [Link](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/tpu-8i-max-and-8tx/)
+- [**S91086**](../../../sources/bibliography.md#s91086) TrendForce, *Google Marks First 4-TPU Year with 8tx and 8i Max…*, 2026-11-10. [Link](https://www.trendforce.com/news/2026/11/10/news-google-marks-first-ever-4-tpu-year-with-8tx-and-8i-max-as-8i-max-doubles-hbm-bandwidth-to-tackle-memory-wall/)

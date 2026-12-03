@@ -3,28 +3,30 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../cross-cutting/15-competitive-landscape/custom-asic-houses.md "English original")为准。
 
-<sub>跨层专题 15 · 竞争格局 · 阅读约 16 分钟 · 最后核实：2026-11-05</sub>
+<sub>跨层专题 15 · 竞争格局 · 阅读约 16 分钟 · 最后核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
-- **博通（Broadcom）已成为仅次于英伟达（NVIDIA）的第二大 AI 芯片供应商。** 截至 2026-08-02 的季度，其 AI 半导体收入达 $16.7B（同比 +221%），约相当于英伟达当季 $89.0B 数据中心收入的 19% [[S2516]](../../../sources/bibliography.md#s2516)[[S405]](../../../sources/bibliography.md#s405)。管理层预计 FY2026
+- **博通（Broadcom）已成为仅次于英伟达（NVIDIA）的第二大 AI 芯片供应商。** 截至 2026-08-02 的季度，其 AI 半导体收入达 $16.7B（同比 +221%），约相当于英伟达截至 2026 年 7 月当季 $89.0B 数据中心收入的 19%；英伟达截至 10 月的季度随后录得 $107.6B [[S2516]](../../../sources/bibliography.md#s2516)[[S405]](../../../sources/bibliography.md#s405)[[S91002]](../../../sources/bibliography.md#s91002)。管理层预计 FY2026
   为 ~$58B，高于 FY2025 的 $20.2B [[S15501]](../../../sources/bibliography.md#s15501)[[S661]](../../../sources/bibliography.md#s661)。
 - **前瞻表述更为激进。** 博通称已锁定足以支撑 FY2027 ~$115B AI 收入的供应，并对 FY2028 ~$230B 具备“清晰可见度”（line of sight）（🟡 管理层目标，并非已签约收入）[[S15501]](../../../sources/bibliography.md#s15501)。
 - **客户名单即前沿阵营。** 谷歌（Google）的 TPU、Meta 的 MTIA、OpenAI 的 10 GW 项目（2026 年下半年至 2029 年）以及 Anthropic
-  （$10B 订单，其后又追加 $11B 基于 TPU 的机架）均经由博通实现 [[S15552]](../../../sources/bibliography.md#s15552)[[S174]](../../../sources/bibliography.md#s174)[[S15500]](../../../sources/bibliography.md#s15500)。预计 Anthropic 将在 2027 年
+  （$10B 订单，其后又追加 $11B 基于 TPU 的机架；其 S-1 如今显示有 $161.2B 的博通 TPU 设备租赁，以及博通提供的
+  $42.0B 可转换票据额度）均经由博通实现 [[S15552]](../../../sources/bibliography.md#s15552)[[S174]](../../../sources/bibliography.md#s174)[[S15500]](../../../sources/bibliography.md#s15500)[[S91096]](../../../sources/bibliography.md#s91096)。预计 Anthropic 将在 2027 年
   成为其最大的 [XPU](../../glossary.md#xpu) 客户 🟡 [[S15501]](../../../sources/bibliography.md#s15501)。
-- **美满电子（Marvell）是远远落后的第二名。** 其 Q2 FY2027 季度数据中心收入为 $2.17B（+46%），约为
-  博通 AI 收入年化水平的七分之一 [[S15504]](../../../sources/bibliography.md#s15504)。据报道，英伟达于 2026 年 3 月向美满电子投资 $2B，以将其绑定于
+- **美满电子（Marvell）是远远落后的第二名。** 其 Q3 FY2027 季度数据中心收入为 $2.65B（+75%），年化 ~$10.6B，
+  约为博通 ~$58B AI 年收入的五分之一 [[S15504]](../../../sources/bibliography.md#s15504)[[S91075]](../../../sources/bibliography.md#s91075)。它目前预计 FY2028 收入超过 $22B，并同意以全股票方式、
+  按 ~$115B 企业价值收购 Lumentum [[S91101]](../../../sources/bibliography.md#s91101)[[S91076]](../../../sources/bibliography.md#s91076)。据报道，英伟达于 2026 年 3 月向美满电子投资 $2B，以将其绑定于
   [NVLink Fusion](../../glossary.md#nvlink-fusion) 🟡 [[S90037]](../../../sources/bibliography.md#s90037)。
 - **围绕台积电（TSMC）的台湾第二梯队正在成长。** 世芯电子（Alchip，承接 3 nm 的 AWS Trainium3）、创意电子（GUC）和联发科（MediaTek，2026 年
-  AI ASIC 目标 $2B；有报道称承接谷歌 TPU 相关工作）的年收入各在 $1–2B 左右 [[S2517]](../../../sources/bibliography.md#s2517)[[S15506]](../../../sources/bibliography.md#s15506)[[S15508]](../../../sources/bibliography.md#s15508)[[S2518]](../../../sources/bibliography.md#s2518)[[S23008]](../../../sources/bibliography.md#s23008)。
+  AI ASIC 目标 $2B；据报道为谷歌 TPU 8t 的设计方 🟡）的年收入各在 $1–2B 左右 [[S2517]](../../../sources/bibliography.md#s2517)[[S15506]](../../../sources/bibliography.md#s15506)[[S15508]](../../../sources/bibliography.md#s15508)[[S2518]](../../../sources/bibliography.md#s2518)[[S23008]](../../../sources/bibliography.md#s23008)。
 - **其经济性只在超大规模下成立。** 本资料库模型测算，每个项目的盈亏平衡点为 ~87k 个 GPU 等效算力单位；
   若该芯片只能完成 GPU 一半的有效工作量，则升至 ~237k（🔴 估计）[[S2501]](../../../sources/bibliography.md#s2501)[[S35026]](../../../sources/bibliography.md#s35026)。
 - **对英伟达意味着什么：** 按设计合作方价格计，2025 年定制芯片约占 AI 加速器*收入*的 ~10%（估计）[[S416]](../../../sources/bibliography.md#s416)[[S661]](../../../sources/bibliography.md#s661)，但
   TrendForce 预计 2026 年基于 ASIC 的服务器将占 AI 服务器*出货量*的 27.8% [[S2517]](../../../sources/bibliography.md#s2517)。金额份额低估了
   出货量的迁移，而且正在转向的恰恰是最大的买家。
 
-![按日历年对齐的分组柱状图。博通 AI 半导体收入：$3.8B（FY2023）、$12.2B（FY2024）、$20.2B（FY2025），FY2026 约 $58B（Q4 为指引值），FY2027 管理层目标约 $115B，FY2028 具备“清晰可见度”的约 $230B（斜线填充）。英伟达数据中心收入：$47.5B（FY2024）、$115.2B（FY2025）和 $193.7B（FY2026）；仅 FY2027 上半年英伟达就确认了 $164B。博通的 FY2027 目标约相当于英伟达 FY2026 数据中心收入的 59%。](../../../assets/charts/15-broadcom-ai-revenue-guidance.svg)
+![按自然年对齐的分组柱状图。博通 AI 半导体收入：$3.8B（FY2023）、$12.2B（FY2024）、$20.2B（FY2025）、FY2026 约 $58B（含 Q4 指引）、FY2027 管理层目标约 $115B，FY2028 “可见”约 $230B（斜线填充）。英伟达数据中心收入：$47.5B（FY2024）、$115.2B（FY2025）和 $193.7B（FY2026）；英伟达仅 FY2027 前九个月就录得 $272B。博通 FY2027 目标约相当于英伟达 FY2026 数据中心收入的 59%。](../../../assets/charts/15-broadcom-ai-revenue-guidance.svg)
 
 ## 定制 ASIC 业务如何运作
 
@@ -85,13 +87,14 @@ flowchart LR
 
 | 客户项目 | 主要设计合作方 | 其他合作方（有报道） | 状态 | 来源 |
 |---|---|---|---|---|
-| 谷歌 TPU（Ironwood、TPU 8） | 博通 | 联发科负责 v7e/v8e 变体 🟡 | 已出货；Anthropic 采购，Meta 租用 | [[S15552]](../../../sources/bibliography.md#s15552)[[S23008]](../../../sources/bibliography.md#s23008)[[S90025]](../../../sources/bibliography.md#s90025) |
-| Meta MTIA | 博通 | — | 已出货；规划至 2027 年共 4 代 | [[S15551]](../../../sources/bibliography.md#s15551)[[S561]](../../../sources/bibliography.md#s561) |
-| OpenAI “Jalapeño”（10 GW） | 博通（芯片 + 以太网机架） | — | Q3 FY2026 首批出货 🟡 | [[S174]](../../../sources/bibliography.md#s174)[[S15552]](../../../sources/bibliography.md#s15552) |
-| Anthropic（TPU 机架） | 博通（系统销售） | 谷歌（TPU 设计） | $10B + $11B 订单 | [[S15500]](../../../sources/bibliography.md#s15500)[[S655]](../../../sources/bibliography.md#s655) |
+| 谷歌 TPU（Ironwood、TPU 8） | 博通（TPU 8i 已量产出货） | 据报道联发科为 TPU 8t 设计方 🟡；郭明錤称谷歌将 2027 年约 1M 颗的量转向联发科 🔴 | 已出货；Anthropic 采购，Meta 租用，并接近与 Crux AI 签订租约 🟡 | [[S15552]](../../../sources/bibliography.md#s15552)[[S23008]](../../../sources/bibliography.md#s23008)[[S90025]](../../../sources/bibliography.md#s90025)[[S91088]](../../../sources/bibliography.md#s91088)[[S91087]](../../../sources/bibliography.md#s91087)[[S91089]](../../../sources/bibliography.md#s91089) |
+| Meta MTIA | 博通 | — | 已出货；规划至 2027 年共 4 代；合作延长至 2029 年（初始 >1 GW） | [[S15551]](../../../sources/bibliography.md#s15551)[[S561]](../../../sources/bibliography.md#s561)[[S91095]](../../../sources/bibliography.md#s91095) |
+| OpenAI “Jalapeño”（10 GW） | 博通（芯片 + 以太网机架） | — | Q3 FY2026 首批出货 🟡；OpenAI 正洽谈向 SB Energy 租用约 300 MW 用于部署这些芯片 🟡 | [[S174]](../../../sources/bibliography.md#s174)[[S15552]](../../../sources/bibliography.md#s15552)[[S91098]](../../../sources/bibliography.md#s91098) |
+| Anthropic（TPU 机架） | 博通（系统销售） | 谷歌（TPU 设计） | $10B + $11B 订单；S-1：$161.2B 的 TPU 设备租赁及博通提供的 $42.0B 可转换票据额度 | [[S15500]](../../../sources/bibliography.md#s15500)[[S655]](../../../sources/bibliography.md#s655)[[S91096]](../../../sources/bibliography.md#s91096) |
 | AWS Trainium | 自研（Annapurna） | 美满电子（早期代次）、世芯（Trainium3）🟡 | Trn3 自 2026 年第二季度起量产 | [[S2517]](../../../sources/bibliography.md#s2517)[[S90034]](../../../sources/bibliography.md#s90034) |
 | 微软（Microsoft）Maia | 自研 | 美满电子 🟡；可使用 OpenAI 由博通打造芯片的 IP | Maia 200 已部署；Maia 300 于 2027 年推出 | [[S15008]](../../../sources/bibliography.md#s15008)[[S662]](../../../sources/bibliography.md#s662)[[S90044]](../../../sources/bibliography.md#s90044)[[S90046]](../../../sources/bibliography.md#s90046) |
 | AWS 定制推理芯片 + 1.6T 光学器件 | 高通（Qualcomm） | — | 多代合作；自 2027 财年第一季度起贡献收入 🟢 | [[S15510]](../../../sources/bibliography.md#s15510)[[S15509]](../../../sources/bibliography.md#s15509) |
+| 特斯拉 AI5 | 创意电子（有报道） | — | 据报道已赢得（2026 年 11 月）🟡 | [[S91103]](../../../sources/bibliography.md#s91103) |
 
 [AWS Trainium](aws-trainium.md)、
 [谷歌 TPU](google-tpu.md)、
@@ -104,7 +107,9 @@ flowchart LR
 （+86%），其中 AI 占 $16.7B [[S15501]](../../../sources/bibliography.md#s15501)[[S15502]](../../../sources/bibliography.md#s15502)。前沿客户集中度：
 谷歌、Meta、OpenAI 与 Anthropic 均为其公开点名的客户，其 XPU 客户总数为六家 [[S15551]](../../../sources/bibliography.md#s15551)[[S15552]](../../../sources/bibliography.md#s15552)。
 在手订单：陈福阳（Hock Tan）表示，FY2027 翻倍至 ~$115B 已有供应保障，并预计 OpenAI 将部署超过 5 GW 的
-Jalapeño 及其后继产品 🟡 [[S15501]](../../../sources/bibliography.md#s15501)。
+Jalapeño 及其后继产品 🟡 [[S15501]](../../../sources/bibliography.md#s15501)。新的主要风险来自谷歌内部的产品组合：郭明錤（2026-11-20）称，谷歌将
+2027 年博通设计的 TPU 出货量削减约 1M 颗，转而采用联发科的 8t，博通股价当日下跌约 9–11%
+（🔴 单一分析师；各来源对跌幅说法不一）[[S91087]](../../../sources/bibliography.md#s91087)[[S91088]](../../../sources/bibliography.md#s91088)。
 
 ![柱状图：2024 年第一季度至 2026 年第一季度，博通季度 AI 半导体收入一直维持在英伟达数据中心收入的约 11–14%，随后在 2026 年第二季度升至 14%（推算），并在 2026 年第三季度升至 19%，当季博通确认 $16.7B，而英伟达为 $89.0B。博通对下一季度的指引为 $21.7B。](../../../assets/charts/02-broadcom-ai-vs-nvidia-dc.svg)
 
@@ -117,39 +122,44 @@ Jalapeño 及其后继产品 🟡 [[S15501]](../../../sources/bibliography.md#s1
 
 > [!TIP]
 > **算例 —— 将 FY2027 目标与英伟达对照。** 博通 FY2027 ~$115B 的目标约为英伟达
-> FY2026 数据中心收入 $193.7B 的 ~59% [[S15501]](../../../sources/bibliography.md#s15501)[[S1]](../../../sources/bibliography.md#s1)。但英伟达仅在 FY2027 上半年就确认了 $164.2B 的数据中心收入
-> [[S403]](../../../sources/bibliography.md#s403)[[S405]](../../../sources/bibliography.md#s405)，年化 ~$330B。以这一速度衡量，博通的目标仅 ~35%。方向已很清晰；
+> FY2026 数据中心收入 $193.7B 的 ~59% [[S15501]](../../../sources/bibliography.md#s15501)[[S1]](../../../sources/bibliography.md#s1)。但英伟达在 FY2027 上半年确认了 $164.2B 的数据中心收入，
+> 仅 Q3 一个季度又确认了 $107.6B [[S403]](../../../sources/bibliography.md#s403)[[S405]](../../../sources/bibliography.md#s405)[[S91002]](../../../sources/bibliography.md#s91002)，按最新季度年化 ~$430B。以这一速度衡量，博通的目标仅 ~27%。方向已很清晰；
 > 但“定制芯片超越商用芯片”的叙事尚未体现在数字中。
 
 ## 美满电子、世芯、创意电子与联发科：第二梯队
 
-![定制芯片收入规模的水平对数坐标柱状图：博通 FY2026 AI 半导体收入约 $58B（其中定制 XPU 约占 73%）；美满电子按 Q2 FY2027 季度年化的数据中心收入约 $8.7B；联发科 2026 年 AI ASIC 收入目标 $2B；创意电子 2025 年总收入约 $1.07B（由 NT$34.1B 换算）；世芯 2025 年总收入 $0.99B；高通来自两家超大规模云厂商的 FY2027 定制芯片收入至少 $1B（目标）。博通约为美满电子的七倍、世芯的近 60 倍。](../../../assets/charts/15-asic-house-revenue-scale.svg)
+![定制芯片收入规模的对数坐标横向柱状图：博通 FY2026 AI 半导体收入约 $58B（其中定制 XPU 约占 73%）；美满电子按 Q3 FY2027 单季年化的数据中心收入约 $10.6B；联发科（MediaTek）2026 年 AI ASIC 收入目标 $2B；创意电子（GUC）2025 年总收入约 $1.07B（由 NT$34.1B 换算）；世芯电子（Alchip）2025 年总收入 $0.99B；高通来自两家超大规模云厂商的 FY2027 定制芯片收入至少 $1B（目标）。博通约为美满电子的 5 倍，几乎是世芯电子的 59 倍。](../../../assets/charts/15-asic-house-revenue-scale.svg)
 
 **美满电子**销售定制 XPU、光通信 DSP 和交换机。其 Q2 FY2027 季度收入为 $2.739B（+37%），
-其中数据中心占 ~79%；公司预计定制业务收入将在 FY2028 增长一倍以上，另据报道其 FY2027 指引为 ~$12B
-[[S15504]](../../../sources/bibliography.md#s15504)[[S15505]](../../../sources/bibliography.md#s15505)。其弱点在于客户集中：AWS 看来对 Trainium 采取双供应商策略，而世芯拿下了 3 nm 的 Trainium3
+Q3 为 $3.155B，其中数据中心达 $2.65B（同比 +75%，占销售额 84%）[[S15504]](../../../sources/bibliography.md#s15504)[[S91075]](../../../sources/bibliography.md#s91075)。公司目前预计 FY2028 收入超过 $22B，
+数据中心增长 ~100%，并预计定制业务收入将在 FY2028 增长一倍以上、在 FY2029 超过 $12B
+[[S15505]](../../../sources/bibliography.md#s15505)[[S91101]](../../../sources/bibliography.md#s91101)。其弱点在于客户集中：AWS 看来对 Trainium 采取双供应商策略，而世芯拿下了 3 nm 的 Trainium3
 [[S2517]](../../../sources/bibliography.md#s2517)。据报道英伟达持有的 $2B 股份（2026 年 3 月）使美满电子成为与英伟达关系最紧密的设计服务商：它是 NVLink Fusion
 设计合作方，因此由美满电子打造的 XPU 可以置于英伟达机架之内 [[S90037]](../../../sources/bibliography.md#s90037)[[S131]](../../../sources/bibliography.md#s131)。美满电子还于 2026 年 2 月以 $3.25B 预付对价收购了 Celestial AI
-（光子内存互连架构）[[S2513]](../../../sources/bibliography.md#s2513)。
+（光子内存互连架构）[[S2513]](../../../sources/bibliography.md#s2513)。11 月，它同意以全股票方式、按 ~$115B 企业价值收购 Lumentum，预计 2028 年上半年完成；
+据报道英伟达持有的 Lumentum 股份将转换为美满电子股份 [[S91076]](../../../sources/bibliography.md#s91076)。其 CEO 还表示，专用 UALink 交换机“已不再有市场”，
+美满电子正将这些客户转向基于以太网的 UALink 🟡 [[S91074]](../../../sources/bibliography.md#s91074)。
 
 **世芯与创意电子**是隶属台积电生态的台湾设计服务公司。随着 5 nm 项目退坡，世芯 2025 年收入从 ~$1.6B 降至 ~$992M；
 2026 年第二季度起量产的 Trainium3 是其反弹的契机 [[S15506]](../../../sources/bibliography.md#s15506)[[S15507]](../../../sources/bibliography.md#s15507)[[S2517]](../../../sources/bibliography.md#s2517)。创意电子
 作为台积电的关联企业，2025 年收入为 NT$34.1B（~$1.07B）[[S15508]](../../../sources/bibliography.md#s15508)。它们的模式更接近 COT：单颗芯片利润率更低，
-客户锁定程度也更弱。
+客户锁定程度也更弱。据报道，2027 年晶圆代工价格将上涨 10% 至 20% 以上，挤压设计服务商的利润率 🟡
+[[S91102]](../../../sources/bibliography.md#s91102)；另据报道，创意电子赢得了特斯拉 AI5 项目 [[S91103]](../../../sources/bibliography.md#s91103)。
 
 **联发科**带来了手机 SoC 公司的能力（能效、SerDes、大规模量产执行力）。公司将 2026 年
 AI ASIC 目标从 $1B 上调至 $2B，据报道还拿下了谷歌 TPU v7e/v8e 的相关工作，可能负责的是 [I/O 裸片](../../glossary.md#io-die)
-而非计算裸片 🟡 [[S15503]](../../../sources/bibliography.md#s15503)[[S2518]](../../../sources/bibliography.md#s2518)[[S23008]](../../../sources/bibliography.md#s23008)。它也是 [NVLink](../../glossary.md#nvlink) Fusion 的首发合作伙伴 [[S90031]](../../../sources/bibliography.md#s90031)。
+而非计算裸片 🟡 [[S15503]](../../../sources/bibliography.md#s15503)[[S2518]](../../../sources/bibliography.md#s2518)[[S23008]](../../../sources/bibliography.md#s23008)。如今有报道称它是 TPU 8t 训练芯片的设计方，
+郭明錤称谷歌正将 2027 年的出货量转向联发科（🔴 单一分析师）[[S91087]](../../../sources/bibliography.md#s91087)。它也是 [NVLink](../../glossary.md#nvlink) Fusion 的首发合作伙伴 [[S90031]](../../../sources/bibliography.md#s90031)。
 
 > [!TIP]
 > **算例 —— 定制芯片市场内部的差距。** 博通 FY2026 ~$58B 的 AI 收入约为美满电子年化
-> $8.7B 数据中心收入的 ~6.7 倍，世芯 2025 年收入的 ~59 倍 [[S15501]](../../../sources/bibliography.md#s15501)[[S15504]](../../../sources/bibliography.md#s15504)[[S15506]](../../../sources/bibliography.md#s15506)。即使联发科的谷歌业务
+> $10.6B 数据中心收入（Q3 FY2027）的 ~5.5 倍，世芯 2025 年收入的 ~59 倍 [[S15501]](../../../sources/bibliography.md#s15501)[[S91075]](../../../sources/bibliography.md#s91075)[[S15506]](../../../sources/bibliography.md#s15506)。即使联发科的谷歌业务
 > 在其 $2B 目标基础上增长十倍，也仍只有博通 FY2026 的三分之一。定制芯片并非一个碎片化的
 > 市场；它是博通加上一条长尾。
 
 ## 超大规模云厂商为何选择它们，代价几何
 
-动机在于利润率。英伟达 Q2 FY2027 公司整体毛利率为 75.0% [[S405]](../../../sources/bibliography.md#s405)；Epoch AI 估计一颗 B200 的制造成本约
+动机在于利润率。英伟达 Q3 FY2027 公司整体毛利率为 74.8% [[S91001]](../../../sources/bibliography.md#s91001)；Epoch AI 估计一颗 B200 的制造成本约
 ~$6.4K，而售价为 $30–40K [[S35020]](../../../sources/bibliography.md#s35020)[[S35026]](../../../sources/bibliography.md#s35026)。部署数十万颗加速器的买家即便支付了合作方的利润
 和自身的工程费用，只要芯片完成足够多的有效工作，仍然可以胜出。
 
@@ -178,7 +188,7 @@ AI ASIC 目标从 $1B 上调至 $2B，据报道还拿下了谷歌 TPU v7e/v8e �
 | 06 横向扩展网络 | 🟩 领先 | Tomahawk 6 率先达到 102.4 Tb/s；以太网约占 AI 后端交换的三分之二 [[S274]](../../../sources/bibliography.md#s274)[[S90054]](../../../sources/bibliography.md#s90054) |
 | 08 系统与机架 | 🟦 路线不同 | 仅为特定客户（OpenAI、Anthropic）提供机架 [[S174]](../../../sources/bibliography.md#s174)[[S15500]](../../../sources/bibliography.md#s15500) |
 | 09–11 软件 | 🟦 路线不同 | 客户自有软件栈（JAX/XLA、PyTorch 后端） |
-| 13 生态与资本 | 🟥 落后 | 六家 XPU 客户，对比英伟达的广泛渠道；未披露供应商融资 [[S15551]](../../../sources/bibliography.md#s15551) |
+| 13 生态与资本 | 🟥 落后 | 六家 XPU 客户，对比英伟达的广泛渠道；目前已披露一项供应商融资（为 Anthropic 提供的 $42.0B 可转换票据额度） [[S15551]](../../../sources/bibliography.md#s15551)[[S91096]](../../../sources/bibliography.md#s91096) |
 
 本资料库的全局评分见[竞争格局索引](index.md)。
 
@@ -204,7 +214,7 @@ AI ASIC 目标从 $1B 上调至 $2B，据报道还拿下了谷歌 TPU v7e/v8e �
 > [!WARNING]
 > **🐻 看空观点（对英伟达而言）。** 仅博通 FY2027 的目标就为 ~$115B [[S15501]](../../../sources/bibliography.md#s15501)，而其最大客户正是
 > 英伟达同样倚重的实验室。若 Anthropic、OpenAI、谷歌和 Meta 将其 2027–28 年增量中哪怕一半转向定制芯片，
-> 英伟达的超大规模云业务板块（每季 ~$49B）将在需求见顶之前很早就碰到出货量天花板 [[S90011]](../../../sources/bibliography.md#s90011)。
+> 英伟达的超大规模云业务板块（Q3 FY2027 每季 ~$60B）将在需求见顶之前很早就碰到出货量天花板 [[S91002]](../../../sources/bibliography.md#s91002)。
 
 ## 对英伟达份额意味着什么
 
@@ -216,8 +226,8 @@ AI ASIC 目标从 $1B 上调至 $2B，据报道还拿下了谷歌 TPU v7e/v8e �
 > [!TIP]
 > **算例 —— 前三大客户转移意味着什么。** 三家直接客户分别占 FY2027 上半年收入的 16%、15% 和 13%，
 > 合计 44% [[S90069]](../../../sources/bibliography.md#s90069)。若这三家将其英伟达支出中的十个百分点转向定制
-> 芯片，英伟达将损失 ~4.4% 的收入（🔴 本资料库测算）——还不到 Q2
-> FY2027 单季环比增幅（环比 +18%）[[S405]](../../../sources/bibliography.md#s405)。威胁针对的是增长率与定价权，而非 2026 年的收入基数。
+> 芯片，英伟达将损失 ~4.4% 的收入（🔴 本资料库测算）——还不到 Q3
+> FY2027 单季环比增幅（环比 +20%）[[S91001]](../../../sources/bibliography.md#s91001)。威胁针对的是增长率与定价权，而非 2026 年的收入基数。
 
 ## 🎯 企业发展视角
 
@@ -279,7 +289,6 @@ AI ASIC 目标从 $1B 上调至 $2B，据报道还拿下了谷歌 TPU v7e/v8e �
 - [**S23008**](../../../sources/bibliography.md#s23008) TrendForce, *MediaTek reportedly secures Google v7e and v8e TPU orders*, 2025-12-15. [Link](https://www.trendforce.com/news/2025/12/15/news-mediatek-reportedly-secures-google-v7e-v8e-tpu-orders-requests-7-fold-cowos-increase-from-tsmc/)
 - [**S35020**](../../../sources/bibliography.md#s35020) Epoch AI, *NVIDIA's B200 costs around $6,400 to produce, with memory accounting for half*, 2025-12. [Link](https://epoch.ai/data-insights/b200-cost-breakdown)
 - [**S35026**](../../../sources/bibliography.md#s35026) Tom's Hardware, *Nvidia's Jensen Huang says Blackwell GPU to cost $30,000-$40,000, later clarifies that pricing will vary as they won't sell just the chip*, 2024-03-19. [Link](https://www.tomshardware.com/pc-components/gpus/nvidias-jensen-huang-says-blackwell-gpu-to-cost-dollar30000-dollar40000-later-clarifies-that-pricing-will-vary-as-they-wont-sell-just-the-chip)
-- [**S90011**](../../../sources/bibliography.md#s90011) Nasdaq (Zacks), *NVIDIA Q2 earnings beat on Blackwell Ultra and Data Center strength*, 2026-08-27. [Link](https://www.nasdaq.com/articles/nvidia-q2-earnings-beat-blackwell-ultra-data-center-strength)
 - [**S90016**](../../../sources/bibliography.md#s90016) Storyboard18 (Financial Times), *Nvidia set for $30bn OpenAI deal as $100bn partnership shelved, report says (FT)*, 2026-02-20. [Link](https://www.storyboard18.com/digital/nvidia-set-for-30bn-openai-deal-as-100bn-partnership-shelved-report-says-90188.htm)
 - [**S90025**](../../../sources/bibliography.md#s90025) SiliconANGLE, *Google and Meta reportedly strike new multibillion-dollar AI chip deal*, 2026-02-26. [Link](https://siliconangle.com/2026/02/26/google-meta-reportedly-strike-new-multibillion-dollar-ai-chip-deal/)
 - [**S90031**](../../../sources/bibliography.md#s90031) ServeTheHome, *NVIDIA announces NVLink Fusion bringing NVLink to third-party CPUs and accelerators*, 2025-05-19. [Link](https://www.servethehome.com/nvidia-announces-nvlink-fusion-bringing-nvlink-to-third-party-cpus-and-accelerators/nvlink-fusion-partners/)
@@ -290,3 +299,17 @@ AI ASIC 目标从 $1B 上调至 $2B，据报道还拿下了谷歌 TPU v7e/v8e �
 - [**S90052**](../../../sources/bibliography.md#s90052) Synopsys, *Ethernet standards for scale-up AI: an overview of ESUN, SUE, and UALink*, 2025-11. [Link](https://www.synopsys.com/articles/ethernet-standards-scale-up-ai.html)
 - [**S90054**](../../../sources/bibliography.md#s90054) Dell'Oro Group, *Ethernet extends lead in AI scale-out networks despite strong InfiniBand rebound*, 2026. [Link](https://www.delloro.com/news/ethernet-extends-lead-in-ai-scale-out-networks-despite-strong-infiniband-rebound/)
 - [**S90069**](../../../sources/bibliography.md#s90069) NVIDIA Corporation via SEC EDGAR, *NVIDIA Form 10-Q for the quarter ended July 26, 2026 (Q2 FY2027)*, 2026-08. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000075/nvda-20260726.htm)
+- [**S91001**](../../../sources/bibliography.md#s91001) NVIDIA Newsroom, *NVIDIA Announces Financial Results for Third Quarter Fiscal 2027*, 2026-11-17. [Link](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027)
+- [**S91002**](../../../sources/bibliography.md#s91002) U.S. SEC (EDGAR), *NVIDIA Form 8-K exhibit: Q3 FY2027 press release*, 2026-11-17. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000088/q3fy27pr.htm)
+- [**S91074**](../../../sources/bibliography.md#s91074) 24/7 Wall St., *Astera Labs Stock Sinks After Marvell's CEO Says There's "No Longer a Market" for UALink Switches*, 2026-12-01. [Link](https://247wallst.com/investing/2026/12/02/astera-labs-stock-sinks-after-marvells-ceo-says-theres-no-longer-a-market-for-ualink-switches/)
+- [**S91075**](../../../sources/bibliography.md#s91075) Marvell IR, *Marvell Technology, Inc. Reports Third Quarter of Fiscal Year 2027 Financial Results…*, 2026-12-01. [Link](https://investor.marvell.com/news-events/press-releases/detail/1045/marvell-technology-inc-reports-third-quarter-of-fiscal-year-2027-financial-results-and-provides-update-on-lumentum-transaction)
+- [**S91076**](../../../sources/bibliography.md#s91076) U.S. SEC (EDGAR), *Lumentum Form 8-K exhibit 99.1: Marvell to acquire Lumentum (joint press release)*, 2026-11-02. [Link](https://www.sec.gov/Archives/edgar/data/0001633978/000119312526442758/d163169dex991.htm)
+- [**S91087**](../../../sources/bibliography.md#s91087) Investing.com (via Yahoo Finance), *Google reportedly cuts Broadcom-designed TPU plans, eyes more MediaTek chips*, 2026-11-20. [Link](https://finance.yahoo.com/technology/ai/articles/google-reportedly-cuts-broadcom-designed-165518878.html)
+- [**S91088**](../../../sources/bibliography.md#s91088) StockAnalysis, *Broadcom falls 11% after an analyst says Google cut 2027 orders for its TPU 8i chips*, 2026-11-20. [Link](https://stockanalysis.com/news/broadcom-falls-google-tpu-cut-mediatek/)
+- [**S91089**](../../../sources/bibliography.md#s91089) The Next Web, *Meta nears deals worth tens of billions to rent Google's AI chips*, 2026-12-02. [Link](https://thenextweb.com/news/meta-google-tpu-crux-ai-blackstone-lease-bloomberg)
+- [**S91095**](../../../sources/bibliography.md#s91095) Broadcom IR, *Broadcom Announces Extended Partnership with Meta…*, 2026-04-14. [Link](https://investors.broadcom.com/node/64236/pdf)
+- [**S91096**](../../../sources/bibliography.md#s91096) U.S. SEC (EDGAR), *Anthropic, PBC Form S-1/A (Amendment No. 3)*, 2026-11-17. [Link](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm)
+- [**S91098**](../../../sources/bibliography.md#s91098) Investing.com, *OpenAI in talks to place custom chips in SB Energy data center*, 2026-12-01. [Link](https://za.investing.com/news/stock-market-news/openai-in-talks-to-place-custom-chips-in-sb-energy-data-center-the-information-93CH-4604968)
+- [**S91101**](../../../sources/bibliography.md#s91101) Motley Fool, *Marvell (MRVL) Q3 2027 Earnings Call Transcript*, 2026-12-01. [Link](https://www.fool.com/earnings/call-transcripts/2026/12/02/marvell-mrvl-q3-2027-earnings-call-transcript/)
+- [**S91102**](../../../sources/bibliography.md#s91102) TrendForce, *Foundry Price Hikes of 10% to Over 20% Reportedly Loom in 2027…*, 2026-11-17. [Link](https://www.trendforce.com/news/2026/11/17/news-foundry-price-hikes-of-10-to-over-20-reportedly-loom-in-2027-asic-firms-face-margin-pressure/)
+- [**S91103**](../../../sources/bibliography.md#s91103) TrendForce, *TSMC Affiliate GUC Reportedly Lands Tesla AI5 ASIC Project…*, 2026-11-27. [Link](https://www.trendforce.com/news/2026/11/27/news-tsmc-affiliate-guc-reportedly-lands-tesla-ai5-asic-project-but-tight-3nm-supply-could-limit-near-term-ramp-up)

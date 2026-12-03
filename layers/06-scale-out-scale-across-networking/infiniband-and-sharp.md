@@ -1,10 +1,10 @@
 # InfiniBand and SHARP
 
-<sub>Layer 06 · Scale-out and scale-across networking · ~7 min read · Last verified: 2026-11-05</sub>
+<sub>Layer 06 · Scale-out and scale-across networking · ~7 min read · Last verified: 2026-12-03</sub>
 
 ## ⚡ The Executive Take
 
-- **NVIDIA bought its network.** The $6.9B all-cash Mellanox deal (announced 2019-03-11, closed 2020-04-27) brought InfiniBand, Spectrum Ethernet and [ConnectX](../../glossary.md#connectx) NICs in-house [[S464]](../../sources/bibliography.md#s464); networking now sells ~$17.5B a quarter (Est., Q2 FY2027) [[S408]](../../sources/bibliography.md#s408). See [CS1 · Mellanox](../../case-studies/CS1-mellanox-the-best-deal.md).
+- **NVIDIA bought its network.** The $6.9B all-cash Mellanox deal (announced 2019-03-11, closed 2020-04-27) brought InfiniBand, Spectrum Ethernet and [ConnectX](../../glossary.md#connectx) NICs in-house [[S464]](../../sources/bibliography.md#s464); networking now sells above $21B a quarter (Q3 FY2027, per the call) [[S91004]](../../sources/bibliography.md#s91004). See [CS1 · Mellanox](../../case-studies/CS1-mellanox-the-best-deal.md).
 - **[InfiniBand](../../glossary.md#infiniband) was designed for what AI needs:** lossless [credit-based flow control](../../glossary.md#credit-based-flow-control), native [RDMA](../../glossary.md#rdma), [adaptive routing](../../glossary.md#adaptive-routing) and a central [subnet manager](../../glossary.md#subnet-manager) [[S273]](../../sources/bibliography.md#s273).
 - **Port speed rose 80×** from 10 Gb/s (SDR, 2001) to 800 Gb/s (XDR, 2024); switch radix grew from 36 ports (EDR) to 144 ports at 800G on Quantum-X800 [[S273]](../../sources/bibliography.md#s273)[[S264]](../../sources/bibliography.md#s264).
 - **[SHARP](../../glossary.md#sharp) makes the switch do the math,** cutting the data each GPU sends per [all-reduce](../../glossary.md#all-reduce) from ~2× to 1× the message; NVIDIA reported ~2× all-reduce bandwidth on HDR, worth ~17% on BERT training [[S6013]](../../sources/bibliography.md#s6013)[[S6014]](../../sources/bibliography.md#s6014).
@@ -81,7 +81,7 @@ SHARPv1 (EDR) handled small messages; SHARPv2 (HDR) added streaming aggregation 
 
 ## 🎯 Corp Dev Lens
 
-1. **Mellanox as template.** $6.9B [[S464]](../../sources/bibliography.md#s464) bought a business now selling ~2.5× that price every quarter (Est.) [[S408]](../../sources/bibliography.md#s408): buy the system bottleneck before the market prices it. Which interconnect assets (optics, [NIC](../../glossary.md#nic) transport, switch silicon) are today's equivalents?
+1. **Mellanox as template.** $6.9B [[S464]](../../sources/bibliography.md#s464) bought a business now selling ~3× that price every quarter [[S91004]](../../sources/bibliography.md#s91004): buy the system bottleneck before the market prices it. Which interconnect assets (optics, [NIC](../../glossary.md#nic) transport, switch silicon) are today's equivalents?
 2. **InfiniBand's moat is narrowing to SHARP and integration** as Ethernet adds adaptive routing and in-network collectives [[S575]](../../sources/bibliography.md#s575); how long does NVIDIA's NCCL-tuned lead last?
 3. **Single-vendor risk cuts both ways.** Lock-in pushed buyers to Ethernet [[S90054]](../../sources/bibliography.md#s90054); NVIDIA hedged by selling Ethernet itself (see [Spectrum-X Ethernet](spectrum-x-ethernet.md)).
 4. **Qualcomm question (public information only):** could in-network reduction or collective offload differentiate a non-NVIDIA inference rack, or is inference traffic too latency-bound for it to matter?
@@ -95,7 +95,6 @@ SHARPv1 (EDR) handled small messages; SHARPv2 (HDR) added streaming aggregation 
 - [**S266**](../../sources/bibliography.md#s266) NVIDIA Newsroom, *NVIDIA Quantum-2 Takes Supercomputing to New Heights, Into the Cloud*, 2021-11-09. [Link](https://nvidianews.nvidia.com/news/nvidia-quantum-2-takes-supercomputing-to-new-heights-into-the-cloud)
 - [**S273**](../../sources/bibliography.md#s273) NVIDIA Docs, *NVIDIA Networking documentation hub (ConnectX adapter, Quantum and Spectrum switch product briefs and user manuals)*, 2025. [Link](https://docs.nvidia.com/networking/)
 - [**S294**](../../sources/bibliography.md#s294) SemiAnalysis (Dylan Patel et al.), *100,000 H100 Clusters: Power, Network Topology, Ethernet vs InfiniBand, Reliability, Failures, Checkpointing*, 2024-06-17. [Link](https://semianalysis.com/2024/06/17/100000-h100-clusters-power-network/)
-- [**S408**](../../sources/bibliography.md#s408) NVIDIA Corporation, *NVIDIA Corp. (NVDA) Q2 Fiscal 2027 earnings call transcript (26 August 2026)*, 2026-08-26. [Link](https://s201.q4cdn.com/141608511/files/content_files/TRANSCRIPT_-NVIDIA-Corp-NVDA-US-Q2-2027-Earnings-Call-26-August-2026-5_00-PM-ET.pdf)
 - [**S464**](../../sources/bibliography.md#s464) NVIDIA Newsroom, *NVIDIA to Acquire Mellanox for $6.9 Billion*, 2019-03-11. [Link](https://nvidianews.nvidia.com/news/nvidia-to-acquire-mellanox-for-6-9-billion)
 - [**S575**](../../sources/bibliography.md#s575) Network World, *Ultra Ethernet 1.1 extends the specification to scale-up networks and adds programmable congestion control*, 2026-10. [Link](https://www.networkworld.com/article/4235340/ultra-ethernet-1-1-extends-the-specification-to-scale-up-networks-and-adds-programmable-congestion-control.html)
 - [**S6013**](../../sources/bibliography.md#s6013) HPCwire, *Accelerating HPC and AI workflows with Mellanox's Scalable Hierarchical Aggregation and Reduction Protocol (SHARP)*, 2019-05-06. [Link](https://www.hpcwire.com/2019/05/06/accelerating-hpc-and-ai-workflows-with-mellanoxs-scalable-hierarchical-aggregation-and-reduction-protocol-sharp/)
@@ -106,3 +105,4 @@ SHARPv1 (EDR) handled small messages; SHARPv2 (HDR) added streaming aggregation 
 - [**S34024**](../../sources/bibliography.md#s34024) NVIDIA Docs, *NVIDIA Scalable Hierarchical Aggregation and Reduction Protocol (SHARP) documentation*, 2024. [Link](https://docs.nvidia.com/networking/display/sharpv3)
 - [**S90053**](../../sources/bibliography.md#s90053) Dell'Oro Group, *Ethernet more than doubles size of InfiniBand as the leading fabric for AI scale-out networks in 2025*, 2026. [Link](https://www.delloro.com/news/ethernet-more-than-doubles-size-of-infiniband-as-the-leading-fabric-for-ai-scale-out-networks-in-2025/)
 - [**S90054**](../../sources/bibliography.md#s90054) Dell'Oro Group, *Ethernet extends lead in AI scale-out networks despite strong InfiniBand rebound*, 2026. [Link](https://www.delloro.com/news/ethernet-extends-lead-in-ai-scale-out-networks-despite-strong-infiniband-rebound/)
+- [**S91004**](../../sources/bibliography.md#s91004) Yahoo Finance, *NVIDIA (NVDA) Q3 2027 Earnings Call Transcript*, 2026-11-18. [Link](https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-q3-2027-earnings-152811353.html)

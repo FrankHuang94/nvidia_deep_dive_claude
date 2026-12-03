@@ -3,22 +3,22 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/12-orchestration-and-cloud-services/hyperscalers-vs-neoclouds.md "English original")为准。
 
-<sub>第 12 层 · 编排与云服务 · 约 8 分钟阅读 · 最后核实：2026-11-05</sub>
+<sub>第 12 层 · 编排与云服务 · 约 8 分钟阅读 · 最后核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
-- **[超大规模云厂商](../../glossary.md#hyperscaler)既是英伟达最大的客户，也是最有实力的对手。** 在 Q2 FY2027 数据中心收入中，超大规模云厂商约贡献 $48.7B [[S90011]](../../../sources/bibliography.md#s90011)；2024 年，微软、亚马逊和谷歌在约 173 万颗可追踪的 Hopper GPU 中买下了约 85 万颗（Omdia 估计）[[S12014]](../../../sources/bibliography.md#s12014)。每家也都在自研加速器：TPU、Trainium、Maia、MTIA [[S90026]](../../../sources/bibliography.md#s90026)[[S90035]](../../../sources/bibliography.md#s90035)[[S90044]](../../../sources/bibliography.md#s90044)[[S160]](../../../sources/bibliography.md#s160)。
+- **[超大规模云厂商](../../glossary.md#hyperscaler)既是英伟达最大的客户，也是最有实力的对手。** 在 Q3 FY2027 数据中心收入中，超大规模云厂商约贡献 $60.1B [[S91002]](../../../sources/bibliography.md#s91002)；2024 年，微软、亚马逊和谷歌在约 173 万颗可追踪的 Hopper GPU 中买下了约 85 万颗（Omdia 估计）[[S12014]](../../../sources/bibliography.md#s12014)。每家也都在自研加速器：TPU、Trainium、Maia、MTIA [[S90026]](../../../sources/bibliography.md#s90026)[[S90035]](../../../sources/bibliography.md#s90035)[[S90044]](../../../sources/bibliography.md#s90044)[[S160]](../../../sources/bibliography.md#s160)。
 - **[新兴云服务商（neocloud）](../../glossary.md#neocloud)以英伟达为先。** 截至 2026 年 8 月，CoreWeave 在运行功率约 1.5 GW，[签约功率](../../glossary.md#contracted-power) 4.2 GW [[S12010]](../../../sources/bibliography.md#s12010)；Nebius 的目标是到 2026 年底签约约 5 GW [[S12010]](../../../sources/bibliography.md#s12010)。Synergy 估计 2025 年新兴云服务商收入超过 $25B，到 2030 年将达到约 $180B（二手引用）[[S12022]](../../../sources/bibliography.md#s12022)。
-- **甲骨文是准新兴云服务商：** 其 Zettascale10 集群目标最多容纳 800,000 颗英伟达 GPU [[S6008]](../../../sources/bibliography.md#s6008)，但它同时也订购了 50,000 颗 AMD MI450 [[S90022]](../../../sources/bibliography.md#s90022)。
+- **甲骨文是准新兴云服务商：** 其 Zettascale10 集群目标最多容纳 800,000 颗英伟达 GPU [[S6008]](../../../sources/bibliography.md#s6008)，但它同时也订购了 50,000 颗 AMD MI450 [[S90022]](../../../sources/bibliography.md#s90022)。甲骨文称，其约 $300B、4.5 GW 的 OpenAI 合同在完成约 $20B 融资后已“资金全部到位”，Vera Rubin 机架将在数周内交付（2026 年 11 月）[[S91097]](../../../sources/bibliography.md#s91097)。
 - **英伟达用资本引导需求：** 对 CoreWeave 的 $2B 入股（2026 年 1 月）[[S472]](../../../sources/bibliography.md#s472)，对 Nebius、Crusoe、Lambda、Together AI 和 Nscale 的持股 [[S481]](../../../sources/bibliography.md#s481)，$6.3B 的 CoreWeave 兜底承诺 [[S90067]](../../../sources/bibliography.md#s90067)，以及 Lepton 的需求路由 [[S598]](../../../sources/bibliography.md#s598)。
-- **客户结构正在变化，但并不均衡：** [主权 AI](../../glossary.md#sovereign-ai) 在 FY2026 超过约 $30B；Q1 FY2027 中 [ACIE](../../glossary.md#acie)（约 $37B）与超大规模云厂商大致持平；Q2 FY2027 区域性新兴云服务商环比增长 35% [[S90071]](../../../sources/bibliography.md#s90071)。然而在 Q2，超大规模云厂商占数据中心收入的比例却从约 51% 升至约 55% [[S403]](../../../sources/bibliography.md#s403)[[S90011]](../../../sources/bibliography.md#s90011)。
-- **弱点：** 新兴云服务商最大的租户正是超大规模云厂商和 AI 实验室（微软签下了超过 $60B 的新兴云服务商合同 [[S12526]](../../../sources/bibliography.md#s12526)；Meta 与 CoreWeave 签约 $14.2B [[S12527]](../../../sources/bibliography.md#s12527)），因此许多所谓“多元化”的需求其实是超大规模云厂商的溢出需求。
+- **客户结构正在变化，但并不均衡：** [主权 AI](../../glossary.md#sovereign-ai) 在 FY2026 超过约 $30B；Q1 FY2027 中 [ACIE](../../glossary.md#acie)（约 $37B）与超大规模云厂商大致持平；Q2 FY2027 区域性新兴云服务商环比增长 35% [[S90071]](../../../sources/bibliography.md#s90071)。然而超大规模云厂商占数据中心收入的比例却从 Q1 的约 51% 升至 Q2 的约 55% 和 Q3 FY2027 的约 56% [[S403]](../../../sources/bibliography.md#s403)[[S90011]](../../../sources/bibliography.md#s90011)[[S91002]](../../../sources/bibliography.md#s91002)。
+- **弱点：** 新兴云服务商最大的租户正是超大规模云厂商和 AI 实验室（微软签下了超过 $60B 的新兴云服务商合同 [[S12526]](../../../sources/bibliography.md#s12526)；Meta 与 CoreWeave 签约 $14.2B [[S12527]](../../../sources/bibliography.md#s12527)），因此许多所谓“多元化”的需求其实是超大规模云厂商的溢出需求。微软如今计划减少合作的新兴云服务商数量 🟡 [[S91093]](../../../sources/bibliography.md#s91093)。
 
 ![2024 年 Hopper GPU 采购量估计（Omdia）水平柱状图：微软 485,000；字节跳动和腾讯各约 230,000（主要为中国特供的 H20/H800）；Meta 224,000；xAI/特斯拉约 200,000；亚马逊 196,000；谷歌 169,000。三大超大规模云厂商合计约 85 万颗，占可追踪的 173 万颗的 49%。作为对比，CoreWeave 报告 2024 年底已安装各代 GPU 超过 25 万颗。](../../../assets/charts/12-gpu-purchases-by-buyer-2024.svg)
 
 ## 既是伙伴又是对手：与超大规模云厂商的关系
 
-超大规模云厂商就像一家连锁超市，既售卖知名品牌，也卖自有品牌。它今天需要知名品牌来填满货架，明天则要靠自有品牌来保护利润率。谷歌向 Anthropic（最多 100 万颗 TPU）[[S90026]](../../../sources/bibliography.md#s90026)和 Meta [[S90025]](../../../sources/bibliography.md#s90025)出租 TPU 容量；AWS 用约 500,000 颗 Trainium2 芯片搭建了 Project Rainier [[S90034]](../../../sources/bibliography.md#s90034)；微软在 Maia 200 上运行 Copilot [[S90044]](../../../sources/bibliography.md#s90044)。
+超大规模云厂商就像一家连锁超市，既售卖知名品牌，也卖自有品牌。它今天需要知名品牌来填满货架，明天则要靠自有品牌来保护利润率。谷歌向 Anthropic（最多 100 万颗 TPU）[[S90026]](../../../sources/bibliography.md#s90026)和 Meta [[S90025]](../../../sources/bibliography.md#s90025)出租 TPU 容量；AWS 用约 500,000 颗 Trainium2 芯片搭建了 Project Rainier [[S90034]](../../../sources/bibliography.md#s90034)，Claude 如今运行在超过 100 万颗 Trainium2 上 [[S91077]](../../../sources/bibliography.md#s91077)；微软在 Maia 200 上运行 Copilot [[S90044]](../../../sources/bibliography.md#s90044)。知名品牌仍在填满货架：AWS 于 2026-12-01 正式推出 Vera Rubin（P7）实例，并计划与英伟达在 2027–2028 年再部署约 200 万颗英伟达 GPU [[S91079]](../../../sources/bibliography.md#s91079)[[S91080]](../../../sources/bibliography.md#s91080)。
 
 | 维度 | 超大规模云厂商 | 新兴云服务商 | 主权 / 企业 | 英伟达（DGX Cloud、Lepton） |
 |---|---|---|---|---|
@@ -29,7 +29,7 @@
 | 与英伟达的股权关系 | 🟥 无 | 🟩 常见 | 🟨 部分有 | 不适用 |
 
 > [!TIP]
-> **算例 —— Q1 → Q2 FY2027 的客户结构。** Q1：在 $75.2B 数据中心收入中，超大规模云厂商约 $38B（约 51%），ACIE 约 $37B [[S403]](../../../sources/bibliography.md#s403)。Q2：在约 $89.0B 中，超大规模云厂商约 $48.7B（约 55%），ACIE 约 $40.3B [[S90011]](../../../sources/bibliography.md#s90011)[[S90013]](../../../sources/bibliography.md#s90013)[[S406]](../../../sources/bibliography.md#s406)。超大规模云厂商环比增长约 28%，ACIE 约 9%。**结论：** 多元化是真实的（主权客户、新兴云服务商），但超大规模云厂商一个季度的追赶就逆转了占比的变化。
+> **算例 —— Q1 → Q3 FY2027 的客户结构。** Q1：在 $75.2B 数据中心收入中，超大规模云厂商约 $38B（约 51%），ACIE 约 $37B [[S403]](../../../sources/bibliography.md#s403)。Q2：在约 $89.0B 中，超大规模云厂商约 $48.7B（约 55%），ACIE 约 $40.3B [[S90011]](../../../sources/bibliography.md#s90011)[[S90013]](../../../sources/bibliography.md#s90013)[[S406]](../../../sources/bibliography.md#s406)。超大规模云厂商环比增长约 28%，ACIE 约 9%。Q3：在 $107.6B 中，超大规模云厂商约 $60.1B（约 56%），ACIE 约 $47.5B；超大规模云厂商环比增长约 23%，ACIE 约 18% [[S91002]](../../../sources/bibliography.md#s91002)。**结论：** 多元化是真实的（主权客户、新兴云服务商），但超大规模云厂商一个季度的追赶就逆转了占比的变化，Q3 也维持了这一格局。
 
 ## 新兴云服务商：借助外部资产负债表的纯 GPU 云
 
@@ -127,3 +127,9 @@ quadrantChart
 - [**S90044**](../../../sources/bibliography.md#s90044) eWeek, *Microsoft introduces Maia 200, its most powerful AI chip yet*, 2026-01-27. [Link](https://www.eweek.com/news/microsoft-maia-200-ai-chip/)
 - [**S90067**](../../../sources/bibliography.md#s90067) DatacenterDynamics, *Nvidia to purchase unsold compute capacity from CoreWeave for $6.3bn*, 2025-09-16. [Link](https://www.datacenterdynamics.com/en/news/nvidia-to-purchase-unsold-compute-capacity-from-coreweave-for-63bn/)
 - [**S90071**](../../../sources/bibliography.md#s90071) Crypto Briefing, *Nvidia CFO emphasizes neutral partnership with AI customers as company diversifies beyond hyperscalers*, 2026. [Link](https://cryptobriefing.com/nvidia-cfo-neutral-ai-partnership/)
+- [**S91002**](../../../sources/bibliography.md#s91002) U.S. SEC (EDGAR), *NVIDIA Form 8-K exhibit: Q3 FY2027 press release*, 2026-11-17. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000088/q3fy27pr.htm)
+- [**S91077**](../../../sources/bibliography.md#s91077) Amazon, *AWS Trainium3SR AI inference chip (re:Invent 2026 explainer)*, 2026-12-01. [Link](https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip)
+- [**S91079**](../../../sources/bibliography.md#s91079) AWS What's New, *Amazon EC2 P7-VeraRubin and P7-Rubin now available*, 2026-12-01. [Link](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/)
+- [**S91080**](../../../sources/bibliography.md#s91080) NVIDIA Newsroom, *AWS and NVIDIA to deliver 2 million additional GPUs…*, 2026-08-26. [Link](https://nvidianews.nvidia.com/news/aws-and-nvidia-to-deliver-2-million-additional-gpus-and-next-generation-infrastructure-for-agentic-and-physical-ai)
+- [**S91093**](../../../sources/bibliography.md#s91093) CNBC, *Microsoft plans to use fewer neoclouds as AI buildout shows signs of strain*, 2026-11-06. [Link](https://www.cnbc.com/2026/11/06/microsoft-moves-to-consolidate-its-relationships-with-neoclouds-in-ai.html)
+- [**S91097**](../../../sources/bibliography.md#s91097) The Next Web, *Oracle says its OpenAI contract is fully funded…*, 2026-11-20. [Link](https://thenextweb.com/news/oracle-openai-contract-fully-funded-20bn-raise)

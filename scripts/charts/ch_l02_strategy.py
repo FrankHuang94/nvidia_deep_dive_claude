@@ -247,7 +247,7 @@ LABEL_OFF = {"Trn2": (0, -11), "Gaudi 3": (0, -11), "Ascend 950": (0, -11), "960
              "Ironwood": (0, -13), "MI355X": (8, -9),  # QA 2026-11-05: Ironwood moved below its point (was under lines)
              "GB300": (0, 10), "Rubin": (9, -6), "MI455X": (-9, 4),
              "MI300X": (0, 10), "H100": (0, 10), "B200": (0, 10)}
-TRN4_FP8_MULT = 3.0  # AWS claim: Trainium4 3x Trainium3 FP8 (S90034, S557); repo applies it to the Trn3 figure
+TRN4_FP8_MULT = 3.0  # AWS claim: Trainium4 3x Trainium3 FP8 (S90034, S557); the Dec 2026 "10x compute" target (S91077) names no precision
 
 
 @register
@@ -385,7 +385,7 @@ def chip_startup_valuations():
         title=f"AI-chip start-up values span ~$1.6B–${top.value_usd_b:.0f}B; Groq's ~$20B exit went to NVIDIA",
         subtitle="Latest disclosed valuation or deal value, US$ billions (basis varies: see labels)",
         alt=("Horizontal bar chart of AI-chip start-up values: Cerebras about $40B at its May 2026 IPO (reports up to ~$56B fully "
-             "diluted); Groq ~$20B NVIDIA licence and team deal (Dec 2025); Etched $10.3B (Series C, Jul 2026, reported); "
+             "diluted); Etched $21B (Series D, Aug 2026, reported); Groq ~$20B NVIDIA licence and team deal (Dec 2025); "
              "Lightmatter $4.4B (Oct 2024); Celestial AI $3.25B upfront from Marvell (Feb 2026); Tenstorrent ~$2.7B post-money "
              "(Dec 2024); d-Matrix $2.0B (Nov 2025); SambaNova ~$1.6B in stalled Intel talks versus $5B in 2021."),
         data=["l02_chip_startups.csv"], chapters=["02", "13", "19"],

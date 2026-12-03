@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/04-cpu-grace-vera/competition.md "English original")为准。
 
-<sub>第 04 层 · CPU（Grace、Vera）· 阅读约 12 分钟 · 最近核实：2026-11-05</sub>
+<sub>第 04 层 · CPU（Grace、Vera）· 阅读约 12 分钟 · 最近核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
@@ -50,7 +50,7 @@
 
 ### AMD EPYC：最强挑战者
 
-AMD 在 x86 服务器 CPU 出货量中的份额从 2025 年第一季度的 27.2% 升至 2026 年第二季度的 34.5%，按金额计约为 46% [[S4504]](../../../sources/bibliography.md#s4504)[[S4505]](../../../sources/bibliography.md#s4505)[[S4503]](../../../sources/bibliography.md#s4503)。Venice（2 nm，最多 256 核，1.6 TB/s）随 Helios 一同发布，在 Helios 中 18 颗 Venice CPU 为 72 块 MI455X 担任主机 [[S144]](../../../sources/bibliography.md#s144)[[S538]](../../../sources/bibliography.md#s538)。AMD 2026 年第三季度数据中心收入同比增长 97% [[S542]](../../../sources/bibliography.md#s542)。
+AMD 在 x86 服务器 CPU 出货量中的份额从 2025 年第一季度的 27.2% 升至 2026 年第二季度的 34.5%，按金额计约为 46% [[S4504]](../../../sources/bibliography.md#s4504)[[S4505]](../../../sources/bibliography.md#s4505)[[S4503]](../../../sources/bibliography.md#s4503)。Venice（2 nm，最多 256 核，1.6 TB/s）随 Helios 一同发布，在 Helios 中 18 颗 Venice CPU 为 72 块 MI455X 担任主机 [[S144]](../../../sources/bibliography.md#s144)[[S538]](../../../sources/bibliography.md#s538)。AMD 2026 年第三季度数据中心收入同比增长 97%，达 $8.546B [[S542]](../../../sources/bibliography.md#s542)[[S91030]](../../../sources/bibliography.md#s91030)；AMD 称 Anthropic、Meta、微软、OpenAI 和 OCI 已在首批 Helios 机架上运行工作负载 [[S91030]](../../../sources/bibliography.md#s91030)，微软已在实验室为其首个 Helios 机架（18 颗 Venice 主机）通电做验证，尚未投产 [[S91092]](../../../sources/bibliography.md#s91092)。
 
 **最有力的论点：**大多数与 AI 相关的 CPU 工作（数据准备、智能体工具调用、数据库）都是普通的 x86 软件，需要的是核心数和兼容性，而不是 1.8 TB/s 的 GPU 链路。**差距是否缩小：**内存带宽上已追平；GPU 链路上没有（落后约 7 倍）。
 
@@ -62,7 +62,7 @@ AMD 在 x86 服务器 CPU 出货量中的份额从 2025 年第一季度的 27.2%
 
 ### 超大规模云厂商自研 Arm
 
-Graviton5（192 核，DDR5-8800，PCIe Gen6）于 2026-06-10 全面上市 [[S4526]](../../../sources/bibliography.md#s4526)。微软的 132 核 Cobalt 200 在 2026 年年中仍处于预览阶段，谷歌（Google）的 Axion 则用于 C4A 及更新的虚拟机 [[S184]](../../../sources/bibliography.md#s184)[[S4526]](../../../sources/bibliography.md#s4526)[[S547]](../../../sources/bibliography.md#s547)。它们与 Grace 使用相同的 Arm 指令集：这验证了英伟达的软件生态，但也把英伟达挡在了最大的通用集群之外。
+Graviton5（192 核，DDR5-8800，PCIe Gen6）于 2026-06-10 全面上市 [[S4526]](../../../sources/bibliography.md#s4526)。微软的 132 核 Cobalt 200 在 2026 年年中仍处于预览阶段，其虚拟机已于 2026-11-17 全面上市 [[S91091]](../../../sources/bibliography.md#s91091)；谷歌（Google）的 Axion 则用于 C4A 及更新的虚拟机 [[S184]](../../../sources/bibliography.md#s184)[[S4526]](../../../sources/bibliography.md#s4526)[[S547]](../../../sources/bibliography.md#s547)。它们与 Grace 使用相同的 Arm 指令集：这验证了英伟达的软件生态，但也把英伟达挡在了最大的通用集群之外。
 
 ### 商用、国家队与新晋 Arm 玩家
 
@@ -70,7 +70,7 @@ Graviton5（192 核，DDR5-8800，PCIe Gen6）于 2026-06-10 全面上市 [[S452
 
 ### 高通（仅基于公开信息）
 
-高通于 2017 年 11 月推出 48 核的 Centriq 2400，随后在 2018 年将该部门从约 1,000 人裁减至约 50 人 [[S4542]](../../../sources/bibliography.md#s4542)[[S4543]](../../../sources/bibliography.md#s4543)[[S4544]](../../../sources/bibliography.md#s4544)。2021 年以 $1.4B 收购 NUVIA，在 Computex 2025 上宣布推出基于 Oryon、支持 NVLink Fusion 的数据中心 CPU [[S4517]](../../../sources/bibliography.md#s4517)，并于 2025 年 12 月收购 Ventana（[RISC-V](../../glossary.md#risc-v)）和 Alphawave（互连）[[S4538]](../../../sources/bibliography.md#s4538)[[S4516]](../../../sources/bibliography.md#s4516)[[S4512]](../../../sources/bibliography.md#s4512)[[S4513]](../../../sources/bibliography.md#s4513)。目前没有 2026 年出货的确认信息 🔴 [[S90028]](../../../sources/bibliography.md#s90028)。待解问题：它瞄准哪种插槽（挂接英伟达的主机还是独立 CPU），以及其 RISC-V 与 Arm 路线图如何分工。
+高通于 2017 年 11 月推出 48 核的 Centriq 2400，随后在 2018 年将该部门从约 1,000 人裁减至约 50 人 [[S4542]](../../../sources/bibliography.md#s4542)[[S4543]](../../../sources/bibliography.md#s4543)[[S4544]](../../../sources/bibliography.md#s4544)。2021 年以 $1.4B 收购 NUVIA，在 Computex 2025 上宣布推出基于 Oryon、支持 NVLink Fusion 的数据中心 CPU [[S4517]](../../../sources/bibliography.md#s4517)，并于 2025 年 12 月收购 Ventana（[RISC-V](../../glossary.md#risc-v)）和 Alphawave（互连）[[S4538]](../../../sources/bibliography.md#s4538)[[S4516]](../../../sources/bibliography.md#s4516)[[S4512]](../../../sources/bibliography.md#s4512)[[S4513]](../../../sources/bibliography.md#s4513)。目前没有 2026 年 CPU 出货的确认信息 🔴 [[S90028]](../../../sources/bibliography.md#s90028)；高通预计 2027 财年第一季度（2026 年 10–12 月）数据中心收入超过 $650M，来自定制芯片出货 [[S91038]](../../../sources/bibliography.md#s91038)，其中有多少是 CPU 仍是开放问题。待解问题：它瞄准哪种插槽（挂接英伟达的主机还是独立 CPU），以及其 RISC-V 与 Arm 路线图如何分工。
 
 > [!TIP]
 > **算例 —— 为什么收入份额夸大了 Arm。** IDC 统计的 2026 年第一季度 $58.7B 非 x86 服务器收入 [[S4501]](../../../sources/bibliography.md#s4501)，按摩根士丹利对 GB300 NVL72 约 $3.99M 的估计 [[S332]](../../../sources/bibliography.md#s332)，相当于约 14,700 个机架。这些机架包含约 530,000 颗 Grace CPU（每架 36 颗）[[S396]](../../../sources/bibliography.md#s396)，其价值仅约占机架成本的 2%（[价值链](value-chain-and-corp-dev.md)）。是 GPU 带着 CPU 一起走。
@@ -159,3 +159,7 @@ quadrantChart
 - [**S90003**](../../../sources/bibliography.md#s90003) eWeek, *Everything Nvidia Just Announced at GTC 2026: 7 Chips, 5 Racks, 1 Giant Bet on Agentic AI*, 2026-03-17. [Link](https://www.eweek.com/news/nvidia-gtc-2026-ai-inference-vera-rubin-neuron/)
 - [**S90028**](../../../sources/bibliography.md#s90028) TechRepublic, *Qualcomm unveils AI chips to rival Nvidia, AMD*, 2025-10-27. [Link](https://techrepublic.com/article/news-qualcomm-unveils-ai-chips-to-rival-nvidia-amd)
 - [**S90031**](../../../sources/bibliography.md#s90031) ServeTheHome, *NVIDIA announces NVLink Fusion bringing NVLink to third-party CPUs and accelerators*, 2025-05-19. [Link](https://www.servethehome.com/nvidia-announces-nvlink-fusion-bringing-nvlink-to-third-party-cpus-and-accelerators/nvlink-fusion-partners/)
+- [**S91030**](../../../sources/bibliography.md#s91030) AMD Newsroom, *AMD Reports Third Quarter 2026 Financial Results*, 2026-11-03. [Link](https://newsroom.amd.com/news/amd-reports-third-quarter-2026-earnings/)
+- [**S91038**](../../../sources/bibliography.md#s91038) The Motley Fool, *QUALCOMM (QCOM) Q4 2026 Earnings Call Transcript*, 2026-11-04. [Link](https://www.fool.com/earnings/call-transcripts/2026/11/05/qualcomm-qcom-q4-2026-earnings-call-transcript/)
+- [**S91091**](../../../sources/bibliography.md#s91091) Microsoft (Official Blog), *Ignite 2026: Building the frontier ecosystem*, 2026-11-17. [Link](https://blogs.microsoft.com/blog/2026/11/17/ignite-2026-building-the-frontier-ecosystem/)
+- [**S91092**](../../../sources/bibliography.md#s91092) AMD Newsroom, *Microsoft Running Workload Validation with AMD Helios Rackscale Solution*, 2026-11-23. [Link](https://newsroom.amd.com/news/microsoft-running-workload-validation-amd-helios-rackscale-solution/)

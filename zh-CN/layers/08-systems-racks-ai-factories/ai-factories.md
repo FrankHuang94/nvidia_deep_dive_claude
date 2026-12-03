@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/08-systems-racks-ai-factories/ai-factories.md "English original")为准。
 
-<sub>第 08 层 · 系统、机架与 AI 工厂 · 约 11 分钟阅读 · 最后核实：2026-11-05</sub>
+<sub>第 08 层 · 系统、机架与 AI 工厂 · 约 11 分钟阅读 · 最后核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
@@ -57,7 +57,7 @@ flowchart TB
   class DSX,REF,POD,RACK,NET,SW nvidia
 ```
 
-- **[DGX SuperPOD](../../glossary.md#superpod)：** 8 个 GB200 NVL72 机架，576 颗 GPU，稀疏 [FP4](../../glossary.md#fp4) 算力 11.5 EF [[S396]](../../../sources/bibliography.md#s396)；Vera Rubin POD 跨 40 个机架，约 60 EF [[S511]](../../../sources/bibliography.md#s511)。
+- **[DGX SuperPOD](../../glossary.md#superpod)：** 8 个 GB200 NVL72 机架，576 颗 GPU，稀疏 [FP4](../../glossary.md#fp4) 算力 11.5 EF [[S396]](../../../sources/bibliography.md#s396)；Vera Rubin POD 跨 40 个机架，约 60 EF [[S511]](../../../sources/bibliography.md#s511)。在 GTC DC（2026-12-01）上，英伟达把这套蓝图延伸到了太空：与 SpaceX 合作设计的 Kyber Galaxy 是面向轨道数据中心的 Vera Rubin 机架，体积约为 NVL72 机架的三分之一、能力相近，属于其太空计算平台（Space Computing Platform），计划自 2027 年起发射 🔴 [[S91017]](../../../sources/bibliography.md#s91017)[[S91018]](../../../sources/bibliography.md#s91018)。
 - **[Omniverse DSX](../../glossary.md#digital-twin)：** 面向吉瓦级站点的数字孪生蓝图（2025 年 10 月）[[S8018]](../../../sources/bibliography.md#s8018)，自 GTC 2026 起随 Vera Rubin DSX 参考设计全面推出，目标是提升每瓦 token 数并缩短投产时间。维谛（Vertiv，预制化 OneCore Rubin DSX）、Switch 以及携手卡特彼勒（Caterpillar）的 Nscale 均基于它进行建设 [[S8017]](../../../sources/bibliography.md#s8017)[[S90063]](../../../sources/bibliography.md#s90063)。
 - **[Mission Control](../../glossary.md#mission-control)**（GTC 2025）将 Base Command Manager 与 Run:ai 相结合，实现资源调配、监控和故障诊断的自动化，英伟达称其可将利用率最高提升 5 倍（厂商说法）[[S8019]](../../../sources/bibliography.md#s8019)[[S8020]](../../../sources/bibliography.md#s8020)；[Dynamo](../../glossary.md#dynamo) 1.0 负责推理调度 [[S90066]](../../../sources/bibliography.md#s90066)（[第 11 层](../11-inference-and-ai-software/index.md)）。
 
@@ -151,3 +151,5 @@ gantt
 - [**S32004**](../../../sources/bibliography.md#s32004) NVIDIA, *NVIDIA GB300 NVL72 / Blackwell Ultra (product page)*, 2025-03. [Link](https://www.nvidia.com/en-us/data-center/gb300-nvl72/)
 - [**S90063**](../../../sources/bibliography.md#s90063) Converge Digest, *The megawatt shift: NVIDIA's 800 VDC strategy*, 2026. [Link](https://convergedigest.com/the-megawatt-shift-nvidias-800-vdc-strategy/)
 - [**S90066**](../../../sources/bibliography.md#s90066) HPCwire (NVIDIA press release), *NVIDIA enters production with Dynamo, the broadly adopted inference operating system for AI factories*, 2026-03-17. [Link](https://www.hpcwire.com/aiwire/tag/dynamo-1-0/)
+- [**S91017**](../../../sources/bibliography.md#s91017) NVIDIA Blog, *NVIDIA's Ian Buck: America's AI Factories Are Being Built at Home and Headed to Orbit*, 2026-12-01. [Link](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/)
+- [**S91018**](../../../sources/bibliography.md#s91018) Yahoo Finance, *Nvidia debuts space-based AI server for orbital data centers designed with SpaceX*, 2026-12-01. [Link](https://finance.yahoo.com/technology/article/nvidia-debuts-space-based-ai-server-for-orbital-data-centers-at-gtc-dc-event-100000888.html)

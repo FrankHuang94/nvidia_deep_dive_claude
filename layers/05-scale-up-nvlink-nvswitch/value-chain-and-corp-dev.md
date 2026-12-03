@@ -1,15 +1,15 @@
 # Scale-up (NVLink, NVSwitch): Value chain and corp dev angles
 
-<sub>Layer 05 · Scale-up (NVLink, NVSwitch) · ~12 min read · Last verified: 2026-11-05</sub>
+<sub>Layer 05 · Scale-up (NVLink, NVSwitch) · ~12 min read · Last verified: 2026-12-03</sub>
 
 ## ⚡ The Executive Take
 
-- **NVIDIA keeps most of the [scale-up](../../glossary.md#scale-up) value:** networking reached ~$11B in Q4 FY2026, growth driven primarily by [NVLink](../../glossary.md#nvlink) switches, and ~$17.5B in Q2 FY2027 (Est.), a fifth of Data Center revenue [[S402]](../../sources/bibliography.md#s402)[[S5514]](../../sources/bibliography.md#s5514)[[S408]](../../sources/bibliography.md#s408)[[S90013]](../../sources/bibliography.md#s90013).
+- **NVIDIA keeps most of the [scale-up](../../glossary.md#scale-up) value:** networking reached ~$11B in Q4 FY2026, growth driven primarily by [NVLink](../../glossary.md#nvlink) switches, and ~$17.5B in Q2 FY2027 (Est.), a fifth of Data Center revenue [[S402]](../../sources/bibliography.md#s402)[[S5514]](../../sources/bibliography.md#s5514)[[S408]](../../sources/bibliography.md#s408)[[S90013]](../../sources/bibliography.md#s90013); the Q3 call put it above $21B [[S91004]](../../sources/bibliography.md#s91004).
 - **Switch content per rack doubles with Rubin:** 36 NVLink switch chips per [NVL72](../../glossary.md#nvl72), up from 18 in GB300. They sit in the ~19% of a $7.8M Vera Rubin rack that is not GPU, memory, CPU, cooling or ODM margin (Est., Morgan Stanley; repo remainder) [[S332]](../../sources/bibliography.md#s332)[[S330]](../../sources/bibliography.md#s330).
 - **The copper suppliers are growing fast too.** Amphenol's Q3 2026 sales rose 65% to $10.2B, with AI about three-quarters of IT datacom [[S5503]](../../sources/bibliography.md#s5503). Credo's revenue tripled to $1.335B in FY2026 on [active electrical cables](../../glossary.md#active-electrical-cable) [[S5504]](../../sources/bibliography.md#s5504). Astera Labs doubled to $392M a quarter [[S3524]](../../sources/bibliography.md#s3524).
 - **[SerDes](../../glossary.md#serdes) IP is consolidating:** Qualcomm closed its ~$2.4B Alphawave Semi deal on 2025-12-18. Synopsys and Cadence license IP into [NVLink Fusion](../../glossary.md#nvlink-fusion) [[S4514]](../../sources/bibliography.md#s4514)[[S4513]](../../sources/bibliography.md#s4513)[[S217]](../../sources/bibliography.md#s217).
 - **Optics and switch start-ups are being bought:** Marvell closed Celestial AI ($3.25B upfront) and XConn in February 2026, and NVIDIA hired Enfabrica's team for >$900M [[S2513]](../../sources/bibliography.md#s2513)[[S5508]](../../sources/bibliography.md#s5508)[[S475]](../../sources/bibliography.md#s475).
-- **[Q8 · Value pools & M&A angles]** There are four value pools: switch silicon, SerDes IP, copper interconnect and [optical I/O](../../glossary.md#optical-io). NVIDIA owns the first in its racks; [UALink](../../glossary.md#ualink) and Ethernet scale-up open it to merchants in 2027 🟡 [[S90051]](../../sources/bibliography.md#s90051)[[S275]](../../sources/bibliography.md#s275).
+- **[Q8 · Value pools & M&A angles]** There are four value pools: switch silicon, SerDes IP, copper interconnect and [optical I/O](../../glossary.md#optical-io). NVIDIA owns the first in its racks; [UALink](../../glossary.md#ualink) and Ethernet scale-up open it to merchants in 2027 🟡 [[S90051]](../../sources/bibliography.md#s90051)[[S275]](../../sources/bibliography.md#s275), though Marvell says dedicated UALink switches no longer have a market 🟡 [[S91074]](../../sources/bibliography.md#s91074).
 
 ![Horizontal bar chart of quarterly revenue: NVIDIA networking about $17.5B in Q2 FY2027 (estimate from the CFO's +18% q/q on $14.8B; growth in Q4 FY2026 was driven primarily by NVLink scale-up switches), Amphenol AI-related IT datacom about $3.7B in Q3 2026 (derived: 48% of $10.2B sales, three-quarters AI), Credo $0.48B (quarter to August 2026) and Astera Labs $0.39B (Q2 2026, guiding ~$0.55B for Q3). Together the three suppliers book about $4.6B, roughly a quarter of NVIDIA's networking.](../../assets/charts/05-scale-up-supplier-revenue.svg)
 
@@ -21,7 +21,7 @@ A scale-up domain has four kinds of content: **switch silicon** (NVIDIA, or Broa
 
 | Value pool | Who captures it | Evidence of economics | Source |
 |---|---|---|---|
-| Switch silicon and trays | NVIDIA; Broadcom (Helios); UALink entrants from 2027 | NVIDIA GAAP gross margin 75% (company-wide, Q2 FY2027); switch chips per GPU 0.25 → 0.5 | [[S3]](../../sources/bibliography.md#s3)[[S332]](../../sources/bibliography.md#s332) |
+| Switch silicon and trays | NVIDIA; Broadcom (Helios); UALink entrants from 2027 | NVIDIA GAAP gross margin 74.8% (company-wide, Q3 FY2027); switch chips per GPU 0.25 → 0.5 | [[S3]](../../sources/bibliography.md#s3)[[S332]](../../sources/bibliography.md#s332)[[S91001]](../../sources/bibliography.md#s91001) |
 | SerDes IP | In-house (NVIDIA, Broadcom); Synopsys, Cadence; Alphawave (Qualcomm) | Alphawave ~$2.4B | [[S217]](../../sources/bibliography.md#s217)[[S4514]](../../sources/bibliography.md#s4514) |
 | Copper spine, cables, connectors | Amphenol and other connector makers | Amphenol Q3 2026 sales $10.2B, +65% y/y; ~5,184 cables per GB200 NVL72 | [[S5503]](../../sources/bibliography.md#s5503)[[S5517]](../../sources/bibliography.md#s5517) |
 | Retimers, AECs, fabric switches | Astera Labs, Credo, Marvell | Astera ~72% GAAP gross margin (Q3 guide) | [[S3525]](../../sources/bibliography.md#s3525)[[S5504]](../../sources/bibliography.md#s5504) |
@@ -30,7 +30,7 @@ A scale-up domain has four kinds of content: **switch silicon** (NVIDIA, or Broa
 > [!TIP]
 > **Worked example — what the copper spine is worth to the buyer.** NVIDIA says copper instead of optics saves ~20 kW per NVL72 [[S5515]](../../sources/bibliography.md#s5515), about 15% of a GB200 rack's ~132 kW peak [[S33021]](../../sources/bibliography.md#s33021). In a power-capped hall that is ~15% more racks for the same grid connection. Electricity alone, at an assumed $0.08/kWh, is 20 kW × 8,760 h × 5 years ≈ 876 MWh ≈ $70,000 per rack. The ~5,184 copper cables per GB200 rack are worth more to the buyer than their bill-of-materials line suggests [[S5517]](../../sources/bibliography.md#s5517), which is why connector makers such as Amphenol share in NVLink's growth.
 
-![Two-panel chart. Left: NVIDIA quarterly networking revenue from $0.9B (est.) in Q1FY24 to about $17.5B in Q2FY27, 5.5 times Q1FY25. Right: networking share of Data Center fell to 8% during the Blackwell compute ramp then rose to about 20% as NVLink, Spectrum-X and InfiniBand scaled.](../../assets/charts/06-networking-revenue-and-share.svg)
+![Two-panel chart. Left: NVIDIA quarterly networking revenue from $0.9B (est.) in Q1FY24 to about $21.0B in Q3FY27, 6.6 times Q1FY25. Right: networking share of Data Center fell to 8% during the Blackwell compute ramp then rose to about 20% as NVLink, Spectrum-X and InfiniBand scaled.](../../assets/charts/06-networking-revenue-and-share.svg)
 
 <details>
 <summary>🔧 Under the hood: where retimers and AECs fit, and where they don't</summary>
@@ -41,7 +41,7 @@ Passive copper at 200G per lane reaches only ~1–2 m [[S262]](../../sources/bib
 
 ## Suppliers, partners and private companies
 
-**NVLink Fusion partners** at launch were MediaTek, Marvell, Alchip and Astera Labs (custom silicon and connectivity), Synopsys and Cadence (IP), and Qualcomm and Fujitsu (CPUs) [[S217]](../../sources/bibliography.md#s217)[[S90031]](../../sources/bibliography.md#s90031). Arm Neoverse support (November 2025), AWS Trainium4 (December 2025) and a $2B NVIDIA stake in Marvell (March 2026) followed [[S219]](../../sources/bibliography.md#s219)[[S518]](../../sources/bibliography.md#s518)[[S218]](../../sources/bibliography.md#s218). Several also back the open camp: Astera Labs sits on the UALink board [[S5520]](../../sources/bibliography.md#s5520), and Marvell bought XConn's [PCIe](../../glossary.md#pcie)/CXL switch team, positioned for UALink-era switching [[S5508]](../../sources/bibliography.md#s5508)[[S5510]](../../sources/bibliography.md#s5510).
+**NVLink Fusion partners** at launch were MediaTek, Marvell, Alchip and Astera Labs (custom silicon and connectivity), Synopsys and Cadence (IP), and Qualcomm and Fujitsu (CPUs) [[S217]](../../sources/bibliography.md#s217)[[S90031]](../../sources/bibliography.md#s90031). Arm Neoverse support (November 2025), AWS Trainium4 (December 2025) and a $2B NVIDIA stake in Marvell (March 2026) followed [[S219]](../../sources/bibliography.md#s219)[[S518]](../../sources/bibliography.md#s518)[[S218]](../../sources/bibliography.md#s218), and d-Matrix says its Raptor chip attaches via Fusion 🟡 [[S91059]](../../sources/bibliography.md#s91059). Several also back the open camp: Astera Labs sits on the UALink board [[S5520]](../../sources/bibliography.md#s5520), and Marvell bought XConn's [PCIe](../../glossary.md#pcie)/CXL switch team, positioned for UALink-era switching [[S5508]](../../sources/bibliography.md#s5508)[[S5510]](../../sources/bibliography.md#s5510); Marvell has since moved its UALink team to Ethernet, saying dedicated UALink switches no longer have a market 🟡 [[S91074]](../../sources/bibliography.md#s91074).
 
 | Private company | What it does | Last public funding | Why it matters |
 |---|---|---|---|
@@ -80,7 +80,7 @@ flowchart LR
 - **Switch silicon:** the largest and most contested pool; it grows with switch chips per GPU (0.25 → 0.5 in Rubin), defended by Fusion and annual cadence [[S332]](../../sources/bibliography.md#s332).
 - **SerDes IP:** small revenue, decisive capability; Alphawave, Celestial AI and Enfabrica have all been absorbed.
 - **Copper interconnect:** rides unit volume in both camps.
-- **Optics:** the option on 2028 multi-rack domains; Ayar Labs, Lightmatter and Marvell are courted by both camps 🔴.
+- **Optics:** the option on 2028 multi-rack domains; Ayar Labs, Lightmatter and Marvell are courted by both camps 🔴; Marvell's pending ~$115B Lumentum bid would add lasers [[S91076]](../../sources/bibliography.md#s91076).
 
 ## 🎯 Corp Dev Lens
 
@@ -136,3 +136,8 @@ flowchart LR
 - [**S90048**](../../sources/bibliography.md#s90048) Converge Digest, *NVIDIA debuts Spectrum-X and Quantum-X Photonics switches*, 2025-03-18. [Link](https://convergedigest.com/nvidia-debuts-spectrum-x-and-quantum-x-photonics-switches/)
 - [**S90051**](../../sources/bibliography.md#s90051) SDxCentral, *UALink Consortium takes another swing at Nvidia's NVLink supremacy with specification 2.0*, 2026-04. [Link](https://www.sdxcentral.com/news/ualink-consortium-takes-another-swing-at-nvidias-nvlink-supremacy-with-specification-20/)
 - [**S90060**](../../sources/bibliography.md#s90060) Qualcomm, *Qualcomm Dragonfly AI300 (product page)*, 2026-06. [Link](https://www.qualcomm.com/data-center/products/qualcomm-dragonfly-ai300)
+- [**S91001**](../../sources/bibliography.md#s91001) NVIDIA Newsroom, *NVIDIA Announces Financial Results for Third Quarter Fiscal 2027*, 2026-11-17. [Link](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027)
+- [**S91004**](../../sources/bibliography.md#s91004) Yahoo Finance, *NVIDIA (NVDA) Q3 2027 Earnings Call Transcript*, 2026-11-18. [Link](https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-q3-2027-earnings-152811353.html)
+- [**S91059**](../../sources/bibliography.md#s91059) SiliconANGLE, *Raptor chip stacks 3D DRAM to tackle inference memory limits*, 2026-11-19. [Link](https://siliconangle.com/2026/11/19/raptor-chip-stacks-3d-dram-tackle-inference-memory-limits-sc26/)
+- [**S91074**](../../sources/bibliography.md#s91074) 24/7 Wall St., *Astera Labs Stock Sinks After Marvell's CEO Says There's "No Longer a Market" for UALink Switches*, 2026-12-01. [Link](https://247wallst.com/investing/2026/12/02/astera-labs-stock-sinks-after-marvells-ceo-says-theres-no-longer-a-market-for-ualink-switches/)
+- [**S91076**](../../sources/bibliography.md#s91076) U.S. SEC (EDGAR), *Lumentum Form 8-K exhibit 99.1: Marvell to acquire Lumentum (joint press release)*, 2026-11-02. [Link](https://www.sec.gov/Archives/edgar/data/0001633978/000119312526442758/d163169dex991.htm)

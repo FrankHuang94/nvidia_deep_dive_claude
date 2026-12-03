@@ -1,12 +1,12 @@
 # Microsoft Maia — an inference engine for Copilot
 
-<sub>Cross-cutting 15 · Competitive landscape · Maia 100/200/300, Cobalt CPUs, the OpenAI relationship · ~13 min read · Last verified: 2026-11-05</sub>
+<sub>Cross-cutting 15 · Competitive landscape · Maia 100/200/300, Cobalt CPUs, the OpenAI relationship · ~13 min read · Last verified: 2026-12-03</sub>
 
 ## ⚡ The Executive Take
 
 - **Late start, fast follow.** [Maia](../../glossary.md#maia) 100 (announced 2023, detailed 2024) saw only limited internal use [[S157]](../../sources/bibliography.md#s157). Maia 200, announced in January 2026, is deployed in the US, Europe and Australia and runs Microsoft 365 Copilot [[S158]](../../sources/bibliography.md#s158)[[S90044]](../../sources/bibliography.md#s90044).
 - **An inference-only design.** Maia 200 pairs >10 [PFLOPS](../../glossary.md#flops) of [FP4](../../glossary.md#fp4) and >5 PFLOPS of [FP8](../../glossary.md#fp8) with 216 GB of [HBM3E](../../glossary.md#hbm3e) at ~7 TB/s and 272 MB of on-chip [SRAM](../../glossary.md#sram), at 750 W [[S158]](../../sources/bibliography.md#s158). Microsoft claims ~30% better [performance per dollar](../../glossary.md#perf-per-dollar) than the latest hardware in its fleet [[S15007]](../../sources/bibliography.md#s15007).
-- **Maia 300 aims at Rubin-class memory.** Unveiled on 2026-10-12, it lists 288 GB of [HBM4](../../glossary.md#hbm4) at 18 TB/s and up to 13.8 PFLOPS FP4 at 950 W, in 96-chip racks, for production in 2027 (🟢 announced, vendor figures) [[S15005]](../../sources/bibliography.md#s15005)[[S15006]](../../sources/bibliography.md#s15006)[[S90046]](../../sources/bibliography.md#s90046).
+- **Maia 300 aims at Rubin-class memory.** Unveiled on 2026-10-12, it lists 288 GB of [HBM4](../../glossary.md#hbm4) at 18 TB/s and up to 13.8 PFLOPS FP4 at 950 W, in 96-chip racks, for production in 2027 (🟢 announced, vendor figures) [[S15005]](../../sources/bibliography.md#s15005)[[S15006]](../../sources/bibliography.md#s15006)[[S90046]](../../sources/bibliography.md#s90046). At Ignite on 2026-11-17 Microsoft restated its "40 percent more tokens per watt" claim but gave no new specs or timing [[S91091]](../../sources/bibliography.md#s91091).
 - **Multi-gigawatt ambitions.** Microsoft plans multi-gigawatt Maia deployments from 2027 and is reportedly negotiating TSMC capacity for >300,000 Maia 300s (🟡) [[S90045]](../../sources/bibliography.md#s90045)[[S559]](../../sources/bibliography.md#s559).
 - **OpenAI's chip work feeds Maia.** Microsoft has access to OpenAI's system-level chip IP, developed with Broadcom, and says it will build on it for Maia [[S15008]](../../sources/bibliography.md#s15008).
 - **Weakness:** Microsoft was NVIDIA's largest Hopper buyer in 2024 (~485,000, Est.) and still runs mostly NVIDIA [[S12014]](../../sources/bibliography.md#s12014). Maia 200 has ~36% of Rubin's memory bandwidth, no public benchmarks, and software built for first-party models only [[S15014]](../../sources/bibliography.md#s15014).
@@ -44,13 +44,13 @@ Unlike most [hyperscalers](../../glossary.md#hyperscaler), Microsoft publishes c
 
 ## Cobalt and the rest of Microsoft's silicon
 
-Maia is one of three in-house chips. [Azure Cobalt](../../glossary.md#azure-cobalt) 100 (128 Arm Neoverse N2 cores) reached general availability in October 2024 [[S183]](../../sources/bibliography.md#s183); Cobalt 200 (132 Neoverse V3 cores on TSMC 3 nm) followed in November 2025, alongside new Azure Boost offload cards [[S184]](../../sources/bibliography.md#s184)[[S4024]](../../sources/bibliography.md#s4024). Together they let Microsoft build a rack where the CPU, the offload card and the accelerator are its own. It still buys most AI compute from NVIDIA and is reported as the first major deployer of AMD's Helios (🟡) [[S90024]](../../sources/bibliography.md#s90024).
+Maia is one of three in-house chips. [Azure Cobalt](../../glossary.md#azure-cobalt) 100 (128 Arm Neoverse N2 cores) reached general availability in October 2024 [[S183]](../../sources/bibliography.md#s183); Cobalt 200 (132 Neoverse V3 cores on TSMC 3 nm) was announced in November 2025, alongside new Azure Boost offload cards, and its VMs became generally available on 2026-11-17 with up to 50% better CPU performance than Cobalt 100 [[S184]](../../sources/bibliography.md#s184)[[S4024]](../../sources/bibliography.md#s4024)[[S91091]](../../sources/bibliography.md#s91091). Together they let Microsoft build a rack where the CPU, the offload card and the accelerator are its own. It still buys most AI compute from NVIDIA. AMD's Helios was reported to have Azure as its first major deployment (🟡); AMD says Microsoft energised its first Helios rack in a lab on 2026-11-23 for validation, with at-scale Azure inference deployment planned but no rack count or date [[S90024]](../../sources/bibliography.md#s90024)[[S91092]](../../sources/bibliography.md#s91092). Microsoft also plans to use fewer neoclouds after delivery delays (🟡) [[S91093]](../../sources/bibliography.md#s91093).
 
 ```mermaid
 flowchart TB
     subgraph Azure["Azure AI fleet (2026)"]
       NVF["NVIDIA GB300 and Vera Rubin<br/>largest share"]
-      AMDH["AMD Helios<br/>first major deployment (reported)"]
+      AMDH["AMD Helios<br/>first rack in lab validation"]
       MAIA["Maia 200 now<br/>Maia 300 from 2027"]
       COB["Cobalt CPUs<br/>Azure Boost offload"]
     end
@@ -67,7 +67,7 @@ flowchart TB
     class COB msft
 ```
 
-<sub>Sources: [[S12014]](../../sources/bibliography.md#s12014)[[S90024]](../../sources/bibliography.md#s90024)[[S15005]](../../sources/bibliography.md#s15005)[[S183]](../../sources/bibliography.md#s183)[[S184]](../../sources/bibliography.md#s184)[[S15008]](../../sources/bibliography.md#s15008)[[S90044]](../../sources/bibliography.md#s90044)[[S90075]](../../sources/bibliography.md#s90075).</sub>
+<sub>Sources: [[S12014]](../../sources/bibliography.md#s12014)[[S90024]](../../sources/bibliography.md#s90024)[[S15005]](../../sources/bibliography.md#s15005)[[S183]](../../sources/bibliography.md#s183)[[S184]](../../sources/bibliography.md#s184)[[S15008]](../../sources/bibliography.md#s15008)[[S90044]](../../sources/bibliography.md#s90044)[[S90075]](../../sources/bibliography.md#s90075)[[S91091]](../../sources/bibliography.md#s91091)[[S91092]](../../sources/bibliography.md#s91092).</sub>
 
 ![Horizontal bar chart of estimated 2024 Hopper GPU purchases (Omdia): Microsoft 485,000; ByteDance and Tencent about 230,000 each (mostly China-specific H20/H800); Meta 224,000; xAI/Tesla about 200,000; Amazon 196,000; Google 169,000. The three hyperscalers total about 850K, 49% of the 1.73 million tracked. For comparison, CoreWeave reported more than 250K GPUs of all generations installed at the end of 2024.](../../assets/charts/12-gpu-purchases-by-buyer-2024.svg)
 
@@ -76,7 +76,7 @@ flowchart TB
 
 ## The OpenAI relationship
 
-Microsoft's silicon strategy is entangled with OpenAI. In the October 2025 restructuring OpenAI committed to buy an incremental $250B of Azure services, Microsoft gave up its right of first refusal as OpenAI's compute provider, and it kept ~27% of the company [[S15009]](../../sources/bibliography.md#s15009). A month later Microsoft's CEO said Microsoft has access to OpenAI's system-level chip work, which OpenAI develops with Broadcom, and will instantiate and then extend it [[S15008]](../../sources/bibliography.md#s15008). Microsoft also committed up to $5B to Anthropic, which in turn committed $30B to Azure compute on NVIDIA systems [[S90075]](../../sources/bibliography.md#s90075).
+Microsoft's silicon strategy is entangled with OpenAI. In the October 2025 restructuring OpenAI committed to buy an incremental $250B of Azure services, Microsoft gave up its right of first refusal as OpenAI's compute provider, and it kept ~27% of the company [[S15009]](../../sources/bibliography.md#s15009). A month later Microsoft's CEO said Microsoft has access to OpenAI's system-level chip work, which OpenAI develops with Broadcom, and will instantiate and then extend it [[S15008]](../../sources/bibliography.md#s15008). Microsoft also committed up to $5B to Anthropic, which in turn committed $30B to Azure compute on NVIDIA systems [[S90075]](../../sources/bibliography.md#s90075); Anthropic's S-1/A now puts its Microsoft commitment at ≥$47.2B and up to $49.2B through June 2033 [[S91096]](../../sources/bibliography.md#s91096).
 
 > [!TIP]
 > **Worked example — what OpenAI's chip could add to Maia.** SemiAnalysis reports OpenAI's Broadcom-built inference ASIC at 13.4 PFLOPS of MXFP4 on one N3P die with 15.4 TB/s of HBM4 (🟡) [[S628]](../../sources/bibliography.md#s628). Maia 300 lists up to 13.8 PFLOPS FP4 and 18 TB/s [[S15005]](../../sources/bibliography.md#s15005). **Conclusion:** the two designs land in the same class, so the IP right is less about a better chip than about a second design team and Broadcom's packaging and supply chain at no extra R&D cost. That lowers the cost of Microsoft staying in the custom-silicon race, whichever design wins internally.
@@ -88,8 +88,8 @@ Microsoft's silicon strategy is entangled with OpenAI. In the October 2025 restr
 | Layer | Verdict vs NVIDIA | Reason |
 |---|---|---|
 | 02 Accelerator silicon | 🟥 Behind | Maia 200 >5 PFLOPS FP8 vs Rubin 17.5; Maia 300 not until 2027 [[S158]](../../sources/bibliography.md#s158)[[S33005]](../../sources/bibliography.md#s33005) |
-| 03 Memory, packaging, supply | 🟥 Behind | Still negotiating TSMC capacity for Maia 300 [[S559]](../../sources/bibliography.md#s559) |
-| 04 CPU | 🟥 Behind | Cobalt in early deployment; no coherent CPU-accelerator link [[S184]](../../sources/bibliography.md#s184) |
+| 03 Memory, packaging, supply | 🟥 Behind | Still negotiating TSMC capacity for Maia 300; first public customer for Intel's EMIB packaging for Azure first-party silicon (chips undisclosed) [[S559]](../../sources/bibliography.md#s559)[[S91036]](../../sources/bibliography.md#s91036) |
+| 04 CPU | 🟥 Behind | Cobalt 200 VMs generally available since 2026-11-17; no coherent CPU-accelerator link [[S184]](../../sources/bibliography.md#s184)[[S91091]](../../sources/bibliography.md#s91091) |
 | 05 Scale-up | 🟥 Behind | 2.8 TB/s per chip over Ethernet, clusters up to 6,144 chips [[S158]](../../sources/bibliography.md#s158) |
 | 06 Scale-out | 🟦 Different | Azure Ethernet fabrics, not sold [[S6005]](../../sources/bibliography.md#s6005) |
 | 07 DPU and offload | 🟦 Different | Azure Boost, internal [[S4024]](../../sources/bibliography.md#s4024) |
@@ -109,7 +109,7 @@ Microsoft's silicon strategy is entangled with OpenAI. In the October 2025 restr
 
 **How much the gap has closed.**
 
-| Measure | Then | Now (Nov 2026) | Source |
+| Measure | Then | Now (Dec 2026) | Source |
 |---|---|---|---|
 | Memory bandwidth vs NVIDIA flagship | 38% (Maia 100 vs H200, 2024) | 36% (Maia 200 vs Rubin); Maia 300 claims 94% of today's Rubin in 2027 | [[S15014]](../../sources/bibliography.md#s15014)[[S15005]](../../sources/bibliography.md#s15005) |
 | HBM capacity | 64 GB | 216 GB (Maia 200), 288 GB (Maia 300) | [[S157]](../../sources/bibliography.md#s157)[[S158]](../../sources/bibliography.md#s158)[[S15005]](../../sources/bibliography.md#s15005) |
@@ -127,7 +127,7 @@ Microsoft's silicon strategy is entangled with OpenAI. In the October 2025 restr
 1. **Captive inference demand.** Maia's case rests on first-party workloads (Copilot, Foundry) [[S15007]](../../sources/bibliography.md#s15007). Which other companies have enough of their own inference demand to justify an inference ASIC, and could a merchant inference vendor serve them more cheaply than a custom program?
 2. **IP-sharing as a new deal form.** Microsoft's access to OpenAI's chip IP [[S15008]](../../sources/bibliography.md#s15008) is a partnership structure, not an acquisition. Could similar licence-plus-co-development deals let others enter custom silicon without a full design team?
 3. **Tokens per megawatt as the battleground.** Maia 300's headline claim is 40% more tokens per MW than GPUs [[S15005]](../../sources/bibliography.md#s15005). If buyers adopt that metric, what verification would make a challenger's claim credible: MLPerf Power, InferenceX or customer disclosures?
-4. **Second-source leverage.** Microsoft buys NVIDIA, deploys AMD Helios (🟡) and builds Maia [[S90024]](../../sources/bibliography.md#s90024). How much of Maia's value is the chip itself, and how much the price leverage it gives Azure in NVIDIA negotiations?
+4. **Second-source leverage.** Microsoft buys NVIDIA, is validating AMD Helios ahead of a planned Azure deployment and builds Maia [[S90024]](../../sources/bibliography.md#s90024)[[S91092]](../../sources/bibliography.md#s91092). How much of Maia's value is the chip itself, and how much the price leverage it gives Azure in NVIDIA negotiations?
 
 ## 📚 Sources
 
@@ -159,3 +159,8 @@ Microsoft's silicon strategy is entangled with OpenAI. In the October 2025 restr
 - [**S90045**](../../sources/bibliography.md#s90045) Pulse 2.0, *Microsoft to expand Azure Maia AI infrastructure to multi-gigawatt deployments starting in 2027*, 2026-10. [Link](https://pulse2.com/microsoft-to-expand-azure-maia-ai-infrastructure/)
 - [**S90046**](../../sources/bibliography.md#s90046) IT Brief UK, *Microsoft unveils Maia 300 for 2027 AI deployments*, 2026-10. [Link](https://itbrief.co.uk/story/microsoft-unveils-maia-300-for-2027-ai-deployments)
 - [**S90075**](../../sources/bibliography.md#s90075) Windows Central, *NVIDIA joins Microsoft's push on Claude — piling billions into Anthropic's future*, 2025-11-18. [Link](https://www.windowscentral.com/microsoft/nvidia-joins-microsofts-push-on-claude-piling-billions-into-anthropics-future)
+- [**S91036**](../../sources/bibliography.md#s91036) Microsoft Source, *Microsoft and Intel deepen collaboration to deliver differentiated Azure infrastructure*, 2026-11-18. [Link](https://news.microsoft.com/source/2026/11/18/microsoft-and-intel-deepen-collaboration-to-deliver-differentiated-azure-infrastructure/)
+- [**S91091**](../../sources/bibliography.md#s91091) Microsoft (Official Blog), *Ignite 2026: Building the frontier ecosystem*, 2026-11-17. [Link](https://blogs.microsoft.com/blog/2026/11/17/ignite-2026-building-the-frontier-ecosystem/)
+- [**S91092**](../../sources/bibliography.md#s91092) AMD Newsroom, *Microsoft Running Workload Validation with AMD Helios Rackscale Solution*, 2026-11-23. [Link](https://newsroom.amd.com/news/microsoft-running-workload-validation-amd-helios-rackscale-solution/)
+- [**S91093**](../../sources/bibliography.md#s91093) CNBC, *Microsoft plans to use fewer neoclouds as AI buildout shows signs of strain*, 2026-11-06. [Link](https://www.cnbc.com/2026/11/06/microsoft-moves-to-consolidate-its-relationships-with-neoclouds-in-ai.html)
+- [**S91096**](../../sources/bibliography.md#s91096) U.S. SEC (EDGAR), *Anthropic, PBC Form S-1/A (Amendment No. 3)*, 2026-11-17. [Link](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm)

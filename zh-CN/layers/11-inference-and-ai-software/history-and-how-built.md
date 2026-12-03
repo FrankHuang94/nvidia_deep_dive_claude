@@ -88,7 +88,7 @@ flowchart LR
 > [!TIP]
 > **算例 —— AMD 的追赶账单。** 在 SemiAnalysis 于 2024 年 12 月发表对 [ROCm](../../glossary.md#rocm) 的批评之后，AMD 在软件上进入“战时状态”（"wartime mode"）[[S9537]](../../../sources/bibliography.md#s9537)，在 Silo AI（$665M）之外又纳入了 Brium、Untether AI 团队和 MK1 [[S9506]](../../../sources/bibliography.md#s9506)[[S9507]](../../../sources/bibliography.md#s9507)[[S9509]](../../../sources/bibliography.md#s9509)。到 2026 年 4 月，MI355X 在 MLPerf Llama 2 70B 上与 B200 持平（每 GPU 12,935 对比 12,994 tokens/s）[[S602]](../../../sources/bibliography.md#s602)，但在每用户 150 tokens/s 的[智能体](../../glossary.md#agentic-ai)推理服务中仍落后最多 5× [[S636]](../../../sources/bibliography.md#s636)。单芯片持平用了 ~16 个月；机架级持平仍无定论。
 
-![按层划分的英伟达 81 笔交易水平堆叠柱状图：第 13 层（实验室与生态）有 24 笔，几乎全是股权投资；第 12 层（编排与云服务）有 18 笔，既有 Run:ai 这类补强收购，也有对新兴云服务商的入股；第 11 层（推理软件）有 11 笔，大多为收购；芯片、CPU 和网络各层交易数量少但金额大（Mellanox、Arm、英特尔）。](../../../assets/charts/13-deals-count-by-layer.svg)
+![英伟达 83 笔交易按层级划分的横向堆叠柱状图：第 13 层（实验室与生态）25 笔，几乎全部为股权投资；第 12 层（编排与云）18 笔，混合了 Run:ai 等补强收购与新兴云服务商股权；第 11 层（推理软件）11 笔，大多为收购；芯片、CPU 和网络层交易数量少但金额大（Mellanox、Arm、英特尔）。](../../../assets/charts/13-deals-count-by-layer.svg)
 
 ## 反事实推演 —— 如果英伟达没有……
 

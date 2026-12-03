@@ -3,22 +3,22 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/02-gpu-silicon/roadmap.md "English original")为准。
 
-<sub>第 02 层 · GPU 芯片 · 约 10 分钟阅读 · 最后核实：2026-11-05</sub>
+<sub>第 02 层 · GPU 芯片 · 约 10 分钟阅读 · 最后核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
 - **Rubin 已在出货；接下来两步已定出时间。** 量产出货于 2026 年 8 月开始，批量放量在
-  第四季度 [[S500]](../../../sources/bibliography.md#s500)[[S90009]](../../../sources/bibliography.md#s90009)；🟢 Rubin Ultra 官方定于 2027 年下半年推出，🟢 Feynman 定于 2028 年 [[S35018]](../../../sources/bibliography.md#s35018)[[S109]](../../../sources/bibliography.md#s109)。
+  第四季度 [[S500]](../../../sources/bibliography.md#s500)[[S90009]](../../../sources/bibliography.md#s90009)，Rubin 出货首季收入约 $20B [[S91004]](../../../sources/bibliography.md#s91004)；🟢 Rubin Ultra 官方定于 2027 年下半年推出，🟢 Feynman 定于 2028 年，Q3 FY2027 财报电话会上再次重申 [[S35018]](../../../sources/bibliography.md#s35018)[[S109]](../../../sources/bibliography.md#s109)[[S91004]](../../../sources/bibliography.md#s91004)。
 - **Rubin 的规格在发布后遭下调：** 单 GPU [HBM4](../../glossary.md#hbm4) 带宽从 22 TB/s 降至 19.2 TB/s，[NVLink](../../glossary.md#nvlink) 6 从 3.6 TB/s 降至
   3.0 TB/s；容量（288 GB）和算力不变 [[S90006]](../../../sources/bibliography.md#s90006)[[S90007]](../../../sources/bibliography.md#s90007)。原因尚无定论（🔴）[[S104]](../../../sources/bibliography.md#s104)。
 - **两个项目发生了变动。** 🟡 Rubin CPX 从 GTC 2026 路线图中消失，据报道将以采用 HBM4 的重新设计版本于 1Q27 回归
   [[S115]](../../../sources/bibliography.md#s115)[[S117]](../../../sources/bibliography.md#s117)；🟢 Groq 3 LPU 接替了推理加速器的位置 [[S113]](../../../sources/bibliography.md#s113)[[S506]](../../../sources/bibliography.md#s506)。
 - **Rubin Ultra 是最大的悬而未决问题：** 🟡 有报道称其将改为双裸片封装、内存从 1 TB 降为 768 GB，且
-  Kyber 机架推迟至 2028 年 [[S509]](../../../sources/bibliography.md#s509)[[S111]](../../../sources/bibliography.md#s111)[[S507]](../../../sources/bibliography.md#s507)；而英伟达（NVIDIA）称“路线图不变” [[S508]](../../../sources/bibliography.md#s508)。
-- **所有厂商都进入一年一代的节奏：** 🟢 AMD MI500（2027）和 MI600（2028）[[S538]](../../../sources/bibliography.md#s538)，🟢 TPU 8t/8i（2026 年底）
-  [[S550]](../../../sources/bibliography.md#s550)，🟢 Trainium4（AWS 宣称 FP8 提升 3 倍）[[S90034]](../../../sources/bibliography.md#s90034)，🟡 Maia 300（2027）[[S90046]](../../../sources/bibliography.md#s90046)，🟢 昇腾（Ascend）960/970 [[S90042]](../../../sources/bibliography.md#s90042)。
+  Kyber 机架推迟至 2028 年 [[S509]](../../../sources/bibliography.md#s509)[[S111]](../../../sources/bibliography.md#s111)[[S507]](../../../sources/bibliography.md#s507)；而英伟达（NVIDIA）称“路线图不变” [[S508]](../../../sources/bibliography.md#s508)。GTC DC 发布的 Kyber Galaxy 是轨道用 Vera Rubin 机架，而非 144 封装的 Kyber，因此并未回答该时间问题 [[S91017]](../../../sources/bibliography.md#s91017)[[S91018]](../../../sources/bibliography.md#s91018)。
+- **所有厂商都进入一年一代的节奏：** 🟢 AMD MI500（2027）和 MI600（2028）[[S538]](../../../sources/bibliography.md#s538)，🟢 TPU 8t/8i 以及 8tx 和 8i Max（2026 年底）
+  [[S550]](../../../sources/bibliography.md#s550)[[S91085]](../../../sources/bibliography.md#s91085)，🟢 Trainium4（AWS 现目标为 10 倍算力，2027 年下半年）[[S90034]](../../../sources/bibliography.md#s90034)[[S91077]](../../../sources/bibliography.md#s91077)，🟡 Maia 300（2027）[[S90046]](../../../sources/bibliography.md#s90046)，🟢 昇腾（Ascend）960/970 [[S90042]](../../../sources/bibliography.md#s90042)。
 - **按单芯片计，英伟达和 AMD 正与 ASIC 拉开差距：** 估计 Rubin Ultra 的 [FP8](../../glossary.md#fp8) 算力约为 35 [PFLOPS](../../glossary.md#flops)，而
-  Trainium4 约为 7.6，昇腾 960 为 2（本资料库根据厂商公布的倍数估算）[[S35018]](../../../sources/bibliography.md#s35018)[[S90034]](../../../sources/bibliography.md#s90034)[[S163]](../../../sources/bibliography.md#s163)。
+  Trainium4 约为 7.6，昇腾 960 为 2（本资料库根据厂商公布的倍数估算）[[S35018]](../../../sources/bibliography.md#s35018)[[S90034]](../../../sources/bibliography.md#s90034)[[S163]](../../../sources/bibliography.md#s163)。Trainium4 的约 7.6 基于 AWS 此前宣称的 FP8 提升 3 倍；新的 10 倍算力目标未说明口径（单芯片还是整机架）🔴 [[S91077]](../../../sources/bibliography.md#s91077)。
 
 ![对数坐标折线图：各厂商旗舰产品单芯片 FP8 算力随年份的变化：英伟达从 2.0 PFLOPS（H100，2022）升至 17.5（Rubin，2026），Rubin Ultra（2027）估计约 35；AMD 从 2.6（MI300X，2023）升至 20（MI455X，2026，未说明口径）；谷歌 Ironwood 为 4.6（2025）；AWS Trainium2 为 1.3，Trainium3 为 2.5，Trainium4 估计约 7.6；微软 Maia 200 为 5；英特尔 Gaudi 3 为 1.8；华为昇腾 950 为 1，960 为 2，970 到 2028 年为 4 PFLOPS。](../../../assets/charts/02-fp8-roadmap-by-vendor.svg)
 
@@ -49,11 +49,11 @@ gantt
     section 谷歌
     🟢 Trillium v6e                      :done, g1, 2024-12-11, 2025-11-30
     🟢 Ironwood v7                       :done, g2, 2025-11-15, 2026-11-30
-    🟢 TPU 8t 与 8i                      :g3, 2026-12-01, 2027-11-30
+    🟢 TPU 8t、8i、8tx 与 8i Max         :g3, 2026-12-01, 2027-11-30
     section AWS
     🟢 Trainium2                         :done, w1, 2024-12-03, 2025-12-01
     🟢 Trainium3                         :active, w2, 2025-12-02, 2026-12-31
-    🟡 Trainium4 未给出日期              :w3, 2027-01-01, 2027-12-31
+    🟢 Trainium4 AWS 目标 2027 年下半年  :w3, 2027-07-01, 2027-12-31
     section 微软与 Meta
     🟢 Maia 200                          :active, m1, 2026-01-27, 2026-12-31
     🟡 Maia 300                          :m2, 2027-01-01, 2027-12-31
@@ -77,20 +77,20 @@ gantt
 
 | 项目 | 时间窗口 | 状态 | 置信度 | 来源 |
 |---|---|---|---|---|
-| 英伟达 Rubin GPU | 2026 年第三季度 → 第四季度放量 | 出货中；规格于 2026 年 9–10 月调整 | 🟢 | [[S500]](../../../sources/bibliography.md#s500)[[S90009]](../../../sources/bibliography.md#s90009)[[S90006]](../../../sources/bibliography.md#s90006) |
+| 英伟达 Rubin GPU | 2026 年第三季度 → 第四季度放量 | 出货中；首季收入约 $20B；规格于 2026 年 9–10 月调整 | 🟢 | [[S500]](../../../sources/bibliography.md#s500)[[S90009]](../../../sources/bibliography.md#s90009)[[S90006]](../../../sources/bibliography.md#s90006)[[S91004]](../../../sources/bibliography.md#s91004) |
 | 英伟达 Rubin CPX | 原定 2026 年底；据报道改为 1Q27 | 推迟 | 🟡 | [[S33023]](../../../sources/bibliography.md#s33023)[[S115]](../../../sources/bibliography.md#s115)[[S117]](../../../sources/bibliography.md#s117) |
-| 英伟达 Groq 3 LPU（LP30） | 2026 年第三季度 | 量产中 | 🟢 | [[S113]](../../../sources/bibliography.md#s113)[[S506]](../../../sources/bibliography.md#s506) |
-| 英伟达 Rubin Ultra | 2027 年下半年 | 路线图；有双裸片和 768 GB 的报道 | 🟢 时间 / 🟡 变更 | [[S35018]](../../../sources/bibliography.md#s35018)[[S509]](../../../sources/bibliography.md#s509)[[S111]](../../../sources/bibliography.md#s111) |
+| 英伟达 Groq 3 LPU（LP30） | 2026 年第三季度 | 量产中；Groq 3 LPX 于 GTC DC（2026 年 12 月）亮相 | 🟢 | [[S113]](../../../sources/bibliography.md#s113)[[S506]](../../../sources/bibliography.md#s506)[[S91017]](../../../sources/bibliography.md#s91017) |
+| 英伟达 Rubin Ultra | 2027 年下半年 | 路线图，2026 年 11 月重申；有双裸片和 768 GB 的报道 | 🟢 时间 / 🟡 变更 | [[S35018]](../../../sources/bibliography.md#s35018)[[S509]](../../../sources/bibliography.md#s509)[[S111]](../../../sources/bibliography.md#s111)[[S91004]](../../../sources/bibliography.md#s91004) |
 | 英伟达 Feynman、LP40、Rosa CPU | 2028 | 路线图 | 🟢 名称 / 🟡 细节 | [[S109]](../../../sources/bibliography.md#s109)[[S90004]](../../../sources/bibliography.md#s90004) |
 | AMD MI455X（Helios） | 2026 年第三季度末，第四季度放量 | 出货中 | 🟢 | [[S538]](../../../sources/bibliography.md#s538)[[S90020]](../../../sources/bibliography.md#s90020)[[S90021]](../../../sources/bibliography.md#s90021) |
 | AMD MI500 / MI600 | 2027 / 2028 | 路线图 | 🟢 | [[S538]](../../../sources/bibliography.md#s538)[[S90023]](../../../sources/bibliography.md#s90023) |
-| 谷歌（Google）TPU 8t / 8i | “2026 年晚些时候” | 已发布 | 🟢 | [[S550]](../../../sources/bibliography.md#s550)[[S552]](../../../sources/bibliography.md#s552) |
-| AWS Trainium4 | 无日期（估计 2027） | 路线图 | 🟡 | [[S90034]](../../../sources/bibliography.md#s90034)[[S518]](../../../sources/bibliography.md#s518) |
-| 微软（Microsoft）Maia 200 / 300 | 2026 年 1 月 / 2027 | 出货中 / 路线图 | 🟢 / 🟡 | [[S90044]](../../../sources/bibliography.md#s90044)[[S90046]](../../../sources/bibliography.md#s90046) |
+| 谷歌（Google）TPU 8t / 8i / 8tx / 8i Max | “2026 年晚些时候” | 已发布；8tx 和 8i Max 于 2026-11-09 新增 | 🟢 | [[S550]](../../../sources/bibliography.md#s550)[[S552]](../../../sources/bibliography.md#s552)[[S91085]](../../../sources/bibliography.md#s91085) |
+| AWS Trainium4 | 2027 年下半年（AWS 目标） | 路线图；相对 Trn3 为 10 倍算力、5 倍带宽、2 倍容量；媒体规格未经证实 | 🟢 时间 / 🔴 规格 | [[S90034]](../../../sources/bibliography.md#s90034)[[S518]](../../../sources/bibliography.md#s518)[[S91077]](../../../sources/bibliography.md#s91077)[[S91078]](../../../sources/bibliography.md#s91078) |
+| 微软（Microsoft）Maia 200 / 300 | 2026 年 1 月 / 2027 | 出货中 / 路线图（2026 年 11 月重申，无新规格） | 🟢 / 🟡 | [[S90044]](../../../sources/bibliography.md#s90044)[[S90046]](../../../sources/bibliography.md#s90046)[[S91091]](../../../sources/bibliography.md#s91091) |
 | Meta MTIA 400 / 450 / 500 | 2026 / 2027 年初 / 2027 年末 | 已发布 / 路线图 | 🟡 | [[S561]](../../../sources/bibliography.md#s561) |
-| 英特尔（Intel）Crescent Island | 2026 年下半年送样 | 已发布 | 🟢 | [[S162]](../../../sources/bibliography.md#s162)[[S564]](../../../sources/bibliography.md#s564) |
+| 英特尔（Intel）Crescent Island（D270） | 已送样；无全面上市日期 | 160 GB LPDDR5X、1.5 TB/s、1.3 PFLOPS FP8、350 W | 🟢 规格 / 🟡 时间 | [[S162]](../../../sources/bibliography.md#s162)[[S564]](../../../sources/bibliography.md#s564)[[S91035]](../../../sources/bibliography.md#s91035) |
 | 华为昇腾 950DT / 960 / 970 | 2026 年第四季度 / 2027 / 2028 | 路线图；SuperPoD 出货未经证实 | 🟢 / 🔴 | [[S90042]](../../../sources/bibliography.md#s90042)[[S567]](../../../sources/bibliography.md#s567)[[S90043]](../../../sources/bibliography.md#s90043) |
-| 高通（Qualcomm）AI200 / AI250 | 2026 / 2027 | 已发布；尚无确认的出货 | 🟢 / 🔴 | [[S173]](../../../sources/bibliography.md#s173)[[S90028]](../../../sources/bibliography.md#s90028) |
+| 高通（Qualcomm）AI200 / AI250 | 2026 / 2027 | 已发布；AI200 机架开放客户评估（2026 年 11 月）；尚无确认的出货 | 🟢 / 🔴 | [[S173]](../../../sources/bibliography.md#s173)[[S90028]](../../../sources/bibliography.md#s90028)[[S91039]](../../../sources/bibliography.md#s91039) |
 
 ![旗舰加速器时间线：英伟达 B200（2024 年第四季度）、B300（2025 年第三季度）、Rubin（2026 年第三季度）、Rubin Ultra（2027 年下半年）、Feynman（2028）；AMD 的 MI325X、MI355X 和 MI455X 均在同一季度上市（三年中有三年），MI500（2027）和 MI600（2028）在规划中；谷歌 Trillium、Ironwood 和 TPU 8t/8i 均在当年 12 月至第四季度推出；AWS Trn2 和 Trn3 均在 12 月推出，Trn4 估计在 2027 年。](../../../assets/charts/17-competitor-roadmap-alignment.svg)
 
@@ -121,19 +121,19 @@ Feynman），外加用于解码的 LPU [[S109]](../../../sources/bibliography.md
 - 🟡 **Rubin Ultra 降级或延期。** 双裸片、768 GB 的产品或推迟至 2028 年的 Kyber 机架 [[S509]](../../../sources/bibliography.md#s509)[[S111]](../../../sources/bibliography.md#s111)[[S507]](../../../sources/bibliography.md#s507)，将使
   MI500（2027）[[S538]](../../../sources/bibliography.md#s538) 连续第二年在内存上领先。
 - 🟡 **AMD 放量受阻。** 2026 年 2 月有报道称 MI455X 机架延期，AMD 予以否认 [[S2521]](../../../sources/bibliography.md#s2521)[[S2524]](../../../sources/bibliography.md#s2524)；Helios
-  到 2027 年上半年的出货量将是检验 [[S90020]](../../../sources/bibliography.md#s90020)。
+  到 2027 年上半年的出货量将是检验 [[S90020]](../../../sources/bibliography.md#s90020)。AMD 称已有五家客户在首批 Helios 机架上运行工作负载；HPE 称其 Helios 机架已可供货，但也有报道称尚未出货 [[S91030]](../../../sources/bibliography.md#s91030)[[S91034]](../../../sources/bibliography.md#s91034)。
 - 🟡 **HBM4/HBM4E 不达预期。** SK 海力士供应英伟达 2026 年一半以上的 HBM [[S90039]](../../../sources/bibliography.md#s90039)；以带宽为主导的
   路线图首先暴露于引脚速率和良率问题。
 - 🟢 **TPU 成为商用芯片。** Meta 的租用与采购谈判，加上自 2027 年起进入甲骨文（Oracle）云的 TPU，将为
-  买家提供第二个全栈供应商 [[S90025]](../../../sources/bibliography.md#s90025)[[S552]](../../../sources/bibliography.md#s552)。
-- 🟢 **对手芯片内置 [NVLink Fusion](../../glossary.md#nvlink-fusion)。** Trainium4 在设计上即支持它 [[S90034]](../../../sources/bibliography.md#s90034)：英伟达将能从
+  买家提供第二个全栈供应商 [[S90025]](../../../sources/bibliography.md#s90025)[[S552]](../../../sources/bibliography.md#s552)。据报道，Meta 即将从 Crux AI 租用约 375 MW 的 TPU，尚未签约 🟡 [[S91089]](../../../sources/bibliography.md#s91089)；亚马逊计划自 2027 年底起在 AWS 之外销售 Trainium [[S91082]](../../../sources/bibliography.md#s91082)。
+- 🟢 **对手芯片内置 [NVLink Fusion](../../glossary.md#nvlink-fusion)。** Trainium4 在设计上即支持它 [[S90034]](../../../sources/bibliography.md#s90034)（一份二手摘要称其混用 UALink 与 NVLink Fusion 🔴 [[S91078]](../../../sources/bibliography.md#s91078)）：英伟达将能从
   定制芯片中获利，而不只是与之竞争。
 - 🟡 **OpenAI 的自研加速器。** 自 2026 年下半年起部署 10 GW 的 OpenAI–博通（Broadcom）机架 [[S174]](../../../sources/bibliography.md#s174)；SemiAnalysis 认为
   首款芯片单裸片可实现 13.4 PFLOPS MXFP4，而 Rubin 每颗裸片为 17.5 [[S628]](../../../sources/bibliography.md#s628)。
-- 🔴 **中国市场重新开放或关闭。** H200 的销售已获许可，但需将 25% 的收入上缴美国政府 [[S90032]](../../../sources/bibliography.md#s90032)；
+- 🔴 **中国市场重新开放或关闭。** H200 的销售曾获许可，但需将 25% 的收入上缴美国政府 [[S90032]](../../../sources/bibliography.md#s90032)；英伟达在 Q3 FY2027 向中国出货 $2.4B 获许可的 Hopper 产品后停止出货，Q4 指引假设为零 [[S91002]](../../../sources/bibliography.md#s91002)[[S91043]](../../../sources/bibliography.md#s91043)；
   华为已将昇腾 960 提前至 2027 年第一季度 [[S567]](../../../sources/bibliography.md#s567)。
 - 🟢 **需求超过供给。** 黄仁勋估计到 2027 年 Blackwell 加 Rubin 的需求规模达 $1T [[S90001]](../../../sources/bibliography.md#s90001)[[S90002]](../../../sources/bibliography.md#s90002)；
-  CFO 称 FY2028 将受供应约束 [[S90012]](../../../sources/bibliography.md#s90012)。只要这一状况持续，规格下滑就不会造成多少份额损失。
+  CFO 称 FY2028 将受供应约束 [[S90012]](../../../sources/bibliography.md#s90012)，并于 11 月给出 FY2028 收入增长约 75% 的指引 [[S91004]](../../../sources/bibliography.md#s91004)。只要这一状况持续，规格下滑就不会造成多少份额损失。
 
 > [!TIP]
 > **算例 —— 据报道的 Rubin Ultra 内存削减的代价。** 一个 144 个封装的 Kyber 机架，若每个
@@ -223,3 +223,18 @@ Feynman），外加用于解码的 LPU [[S109]](../../../sources/bibliography.md
 - [**S90044**](../../../sources/bibliography.md#s90044) eWeek, *Microsoft introduces Maia 200, its most powerful AI chip yet*, 2026-01-27. [Link](https://www.eweek.com/news/microsoft-maia-200-ai-chip/)
 - [**S90046**](../../../sources/bibliography.md#s90046) IT Brief UK, *Microsoft unveils Maia 300 for 2027 AI deployments*, 2026-10. [Link](https://itbrief.co.uk/story/microsoft-unveils-maia-300-for-2027-ai-deployments)
 - [**S90093**](../../../sources/bibliography.md#s90093) Tom's Hardware, *AMD takes the wraps off its Instinct MI455X AI accelerator: CDNA 5 and Helios rack-scale architecture*, 2026. [Link](https://www.tomshardware.com/pc-components/gpus/amd-takes-the-wraps-off-its-instinct-mi455x-ai-accelerator-cdna-5-and-helios-rack-scale-architecture-combine-to-take-the-fight-to-nvidia-in-the-data-center)
+- [**S91002**](../../../sources/bibliography.md#s91002) U.S. SEC (EDGAR), *NVIDIA Form 8-K exhibit: Q3 FY2027 press release*, 2026-11-17. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000088/q3fy27pr.htm)
+- [**S91004**](../../../sources/bibliography.md#s91004) Yahoo Finance, *NVIDIA (NVDA) Q3 2027 Earnings Call Transcript*, 2026-11-18. [Link](https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-q3-2027-earnings-152811353.html)
+- [**S91017**](../../../sources/bibliography.md#s91017) NVIDIA Blog, *NVIDIA's Ian Buck: America's AI Factories Are Being Built at Home and Headed to Orbit*, 2026-12-01. [Link](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/)
+- [**S91018**](../../../sources/bibliography.md#s91018) Yahoo Finance, *Nvidia debuts space-based AI server for orbital data centers designed with SpaceX*, 2026-12-01. [Link](https://finance.yahoo.com/technology/article/nvidia-debuts-space-based-ai-server-for-orbital-data-centers-at-gtc-dc-event-100000888.html)
+- [**S91030**](../../../sources/bibliography.md#s91030) AMD Newsroom, *AMD Reports Third Quarter 2026 Financial Results*, 2026-11-03. [Link](https://newsroom.amd.com/news/amd-reports-third-quarter-2026-earnings/)
+- [**S91034**](../../../sources/bibliography.md#s91034) HPE Newsroom, *HPE and AMD accelerate open, at-scale AI infrastructure solutions*, 2026-12-02. [Link](https://hpe.com/us/en/newsroom/press-release/2026/12/hpe-and-amd-accelerate-open-at-scale-ai-infrastructure-solutions.html)
+- [**S91035**](../../../sources/bibliography.md#s91035) Intel Newsroom, *The case for Intel GPU D270 in high-performance computing*, 2026-11-16. [Link](https://www.intel.com/content/www/us/en/newsroom/news/data-center/why-intel-gpu-d270-belongs-in-the-hpc-conversation.html)
+- [**S91039**](../../../sources/bibliography.md#s91039) The Register, *Qualcomm offers test drive of its rack-scale Nvidia AI challenger*, 2026-11-17. [Link](https://www.theregister.com/systems/2026/11/19/qualcomm-offers-test-drive-of-its-rack-scale-nvidia-ai-challenger/5310966)
+- [**S91043**](../../../sources/bibliography.md#s91043) The Motley Fool, *NVIDIA (NVDA) Q3 2027 Earnings Call Transcript*, 2026-11-17. [Link](https://www.fool.com/earnings/call-transcripts/2026/11/18/nvidia-nvda-q3-2027-earnings-call-transcript/)
+- [**S91077**](../../../sources/bibliography.md#s91077) Amazon, *AWS Trainium3SR AI inference chip (re:Invent 2026 explainer)*, 2026-12-01. [Link](https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip)
+- [**S91078**](../../../sources/bibliography.md#s91078) TechTimes, *Amazon Unveils Trainium3SR Inference Chip: 512 GB SRAM Per System…*, 2026-12-02. [Link](https://www.techtimes.com/articles/331998/20261202/amazon-unveils-trainium3sr-inference-chip-512-gb-sram-per-system-falls-short-ergo-model-weights.htm)
+- [**S91082**](../../../sources/bibliography.md#s91082) TechTimes, *Amazon Commits to Selling Trainium Chips Outside AWS*, 2026-10-30. [Link](https://www.techtimes.com/articles/329735/20261030/amazon-commits-selling-trainium-chips-outside-aws-late-2027-target-set.htm)
+- [**S91085**](../../../sources/bibliography.md#s91085) Google, *Introducing TPU 8tx and TPU 8i Max*, 2026-11-09. [Link](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/tpu-8i-max-and-8tx/)
+- [**S91089**](../../../sources/bibliography.md#s91089) The Next Web, *Meta nears deals worth tens of billions to rent Google's AI chips*, 2026-12-02. [Link](https://thenextweb.com/news/meta-google-tpu-crux-ai-blackstone-lease-bloomberg)
+- [**S91091**](../../../sources/bibliography.md#s91091) Microsoft (Official Blog), *Ignite 2026: Building the frontier ecosystem*, 2026-11-17. [Link](https://blogs.microsoft.com/blog/2026/11/17/ignite-2026-building-the-frontier-ecosystem/)

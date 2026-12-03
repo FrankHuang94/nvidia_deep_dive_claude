@@ -3,13 +3,13 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../cross-cutting/15-competitive-landscape/microsoft-maia.md "English original")为准。
 
-<sub>跨层专题 15 · 竞争格局 · Maia 100/200/300、Cobalt CPU、与 OpenAI 的关系 · 约 13 分钟阅读 · 最后核实：2026-11-05</sub>
+<sub>跨层专题 15 · 竞争格局 · Maia 100/200/300、Cobalt CPU、与 OpenAI 的关系 · 约 13 分钟阅读 · 最后核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
 - **起步晚，跟进快。** [Maia](../../glossary.md#maia) 100（2023 年发布，2024 年公布细节）仅在内部有限使用 [[S157]](../../../sources/bibliography.md#s157)。Maia 200 于 2026 年 1 月发布，已部署在美国、欧洲和澳大利亚，并运行 Microsoft 365 Copilot [[S158]](../../../sources/bibliography.md#s158)[[S90044]](../../../sources/bibliography.md#s90044)。
 - **纯推理设计。** Maia 200 将超过 10 [PFLOPS](../../glossary.md#flops) 的 [FP4](../../glossary.md#fp4) 和超过 5 PFLOPS 的 [FP8](../../glossary.md#fp8) 算力，与 216 GB、约 7 TB/s 的 [HBM3E](../../glossary.md#hbm3e) 以及 272 MB 片上 [SRAM](../../glossary.md#sram) 相结合，功耗为 750 W [[S158]](../../../sources/bibliography.md#s158)。微软（Microsoft）宣称其[每美元性能](../../glossary.md#perf-per-dollar)比其集群中的最新硬件高约 30% [[S15007]](../../../sources/bibliography.md#s15007)。
-- **Maia 300 瞄准 Rubin 级内存。** 该芯片于 2026-10-12 发布，标称 288 GB [HBM4](../../glossary.md#hbm4)、18 TB/s 带宽和最高 13.8 PFLOPS FP4，功耗 950 W，采用 96 芯片机架，计划 2027 年量产（🟢 已发布，厂商数据）[[S15005]](../../../sources/bibliography.md#s15005)[[S15006]](../../../sources/bibliography.md#s15006)[[S90046]](../../../sources/bibliography.md#s90046)。
+- **Maia 300 瞄准 Rubin 级内存。** 该芯片于 2026-10-12 发布，标称 288 GB [HBM4](../../glossary.md#hbm4)、18 TB/s 带宽和最高 13.8 PFLOPS FP4，功耗 950 W，采用 96 芯片机架，计划 2027 年量产（🟢 已发布，厂商数据）[[S15005]](../../../sources/bibliography.md#s15005)[[S15006]](../../../sources/bibliography.md#s15006)[[S90046]](../../../sources/bibliography.md#s90046)。在 2026-11-17 的 Ignite 大会上，微软重申“每瓦 token 数高 40%”的说法，但未公布新的规格或时间表 [[S91091]](../../../sources/bibliography.md#s91091)。
 - **数吉瓦级的雄心。** 微软计划自 2027 年起进行数吉瓦级的 Maia 部署，据报道正就超过 300,000 颗 Maia 300 与台积电（TSMC）洽谈产能（🟡）[[S90045]](../../../sources/bibliography.md#s90045)[[S559]](../../../sources/bibliography.md#s559)。
 - **OpenAI 的芯片工作反哺 Maia。** 微软可获取 OpenAI 与博通（Broadcom）联合开发的系统级芯片 IP，并表示将在此基础上开发 Maia [[S15008]](../../../sources/bibliography.md#s15008)。
 - **弱点：** 微软是 2024 年英伟达（NVIDIA）Hopper 的最大买家（约 485,000 颗，估计），目前仍以英伟达为主 [[S12014]](../../../sources/bibliography.md#s12014)。Maia 200 的内存带宽约为 Rubin 的 36%，没有公开基准测试，软件也仅为自有模型打造 [[S15014]](../../../sources/bibliography.md#s15014)。
@@ -47,13 +47,13 @@ Maia 300 是微软首款小芯片（chiplet）设计：一个 N2P 计算裸片�
 
 ## Cobalt 与微软的其他芯片
 
-Maia 是微软三款自研芯片之一。[Azure Cobalt](../../glossary.md#azure-cobalt) 100（128 个 Arm Neoverse N2 核心）于 2024 年 10 月正式商用 [[S183]](../../../sources/bibliography.md#s183)；Cobalt 200（基于台积电 3 nm 的 132 个 Neoverse V3 核心）于 2025 年 11 月推出，同时发布了新的 Azure Boost 卸载卡 [[S184]](../../../sources/bibliography.md#s184)[[S4024]](../../../sources/bibliography.md#s4024)。三者合力，使微软能够打造一个 CPU、卸载卡和加速器均为自研的机架。不过它仍从英伟达采购大部分 AI 算力，且据报道是 AMD Helios 的首个大型部署方（🟡）[[S90024]](../../../sources/bibliography.md#s90024)。
+Maia 是微软三款自研芯片之一。[Azure Cobalt](../../glossary.md#azure-cobalt) 100（128 个 Arm Neoverse N2 核心）于 2024 年 10 月正式商用 [[S183]](../../../sources/bibliography.md#s183)；Cobalt 200（基于台积电 3 nm 的 132 个 Neoverse V3 核心）于 2025 年 11 月发布，同时发布了新的 Azure Boost 卸载卡；其虚拟机于 2026-11-17 正式商用，CPU 性能较 Cobalt 100 最高提升 50% [[S184]](../../../sources/bibliography.md#s184)[[S4024]](../../../sources/bibliography.md#s4024)[[S91091]](../../../sources/bibliography.md#s91091)。三者合力，使微软能够打造一个 CPU、卸载卡和加速器均为自研的机架。不过它仍从英伟达采购大部分 AI 算力。此前有报道称 Azure 是 AMD Helios 的首个大型部署方（🟡）；AMD 表示，微软已于 2026-11-23 在实验室为首个 Helios 机架通电并进行验证，计划在 Azure 大规模部署用于推理，但未公布机架数量或时间 [[S90024]](../../../sources/bibliography.md#s90024)[[S91092]](../../../sources/bibliography.md#s91092)。微软还计划在交付延迟后减少合作的新兴云服务商（neocloud）数量（🟡）[[S91093]](../../../sources/bibliography.md#s91093)。
 
 ```mermaid
 flowchart TB
     subgraph Azure["Azure AI 集群（2026）"]
       NVF["英伟达 GB300 与 Vera Rubin<br/>占比最大"]
-      AMDH["AMD Helios<br/>首个大型部署（有报道）"]
+      AMDH["AMD Helios<br/>首个机架实验室验证"]
       MAIA["目前为 Maia 200<br/>2027 年起为 Maia 300"]
       COB["Cobalt CPU<br/>Azure Boost 卸载"]
     end
@@ -70,7 +70,7 @@ flowchart TB
     class COB msft
 ```
 
-<sub>来源：[[S12014]](../../../sources/bibliography.md#s12014)[[S90024]](../../../sources/bibliography.md#s90024)[[S15005]](../../../sources/bibliography.md#s15005)[[S183]](../../../sources/bibliography.md#s183)[[S184]](../../../sources/bibliography.md#s184)[[S15008]](../../../sources/bibliography.md#s15008)[[S90044]](../../../sources/bibliography.md#s90044)[[S90075]](../../../sources/bibliography.md#s90075)。</sub>
+<sub>来源：[[S12014]](../../../sources/bibliography.md#s12014)[[S90024]](../../../sources/bibliography.md#s90024)[[S15005]](../../../sources/bibliography.md#s15005)[[S183]](../../../sources/bibliography.md#s183)[[S184]](../../../sources/bibliography.md#s184)[[S15008]](../../../sources/bibliography.md#s15008)[[S90044]](../../../sources/bibliography.md#s90044)[[S90075]](../../../sources/bibliography.md#s90075)[[S91091]](../../../sources/bibliography.md#s91091)[[S91092]](../../../sources/bibliography.md#s91092)。</sub>
 
 ![按买家划分的 2024 年 Hopper GPU 采购量估计（Omdia）水平柱状图：微软 485,000；字节跳动和腾讯各约 230,000（主要为中国特供版 H20/H800）；Meta 224,000；xAI/特斯拉约 200,000；亚马逊 196,000；谷歌 169,000。三家超大规模云厂商合计约 850K，占所追踪的约 1.73M 颗的 49%。作为对比，CoreWeave 报告称截至 2024 年底已部署超过 250K 颗各代 GPU。](../../../assets/charts/12-gpu-purchases-by-buyer-2024.svg)
 
@@ -79,7 +79,7 @@ flowchart TB
 
 ## 与 OpenAI 的关系
 
-微软的芯片战略与 OpenAI 紧密交织。在 2025 年 10 月的重组中，OpenAI 承诺额外采购 $250B 的 Azure 服务，微软放弃了作为 OpenAI 算力供应商的优先购买权，并保留了该公司约 27% 的股份 [[S15009]](../../../sources/bibliography.md#s15009)。一个月后，微软 CEO 表示，微软可获取 OpenAI 与博通联合开发的系统级芯片成果，并将先加以实现、再进一步扩展 [[S15008]](../../../sources/bibliography.md#s15008)。微软还承诺向 Anthropic 投资最多 $5B，而 Anthropic 则承诺采购 $30B 基于英伟达系统的 Azure 算力 [[S90075]](../../../sources/bibliography.md#s90075)。
+微软的芯片战略与 OpenAI 紧密交织。在 2025 年 10 月的重组中，OpenAI 承诺额外采购 $250B 的 Azure 服务，微软放弃了作为 OpenAI 算力供应商的优先购买权，并保留了该公司约 27% 的股份 [[S15009]](../../../sources/bibliography.md#s15009)。一个月后，微软 CEO 表示，微软可获取 OpenAI 与博通联合开发的系统级芯片成果，并将先加以实现、再进一步扩展 [[S15008]](../../../sources/bibliography.md#s15008)。微软还承诺向 Anthropic 投资最多 $5B，而 Anthropic 则承诺采购 $30B 基于英伟达系统的 Azure 算力 [[S90075]](../../../sources/bibliography.md#s90075)；Anthropic 的 S-1/A 现将其对微软的承诺列为至少 $47.2B、最多 $49.2B，期限至 2033 年 6 月 [[S91096]](../../../sources/bibliography.md#s91096)。
 
 > [!TIP]
 > **算例 —— OpenAI 的芯片能为 Maia 带来什么。** SemiAnalysis 报道称，OpenAI 由博通打造的推理 ASIC 在单个 N3P 裸片上提供 13.4 PFLOPS 的 MXFP4 算力，配备 15.4 TB/s 的 HBM4（🟡）[[S628]](../../../sources/bibliography.md#s628)。Maia 300 标称最高 13.8 PFLOPS FP4 和 18 TB/s [[S15005]](../../../sources/bibliography.md#s15005)。**结论：** 两款设计处于同一级别，因此这项 IP 权利的意义与其说是获得一款更好的芯片，不如说是在无需额外研发成本的情况下获得第二支设计团队，以及博通的封装和供应链。无论内部哪款设计胜出，这都降低了微软留在定制芯片竞赛中的成本。
@@ -91,8 +91,8 @@ flowchart TB
 | 层级 | 相对英伟达的判定 | 理由 |
 |---|---|---|
 | 02 加速器芯片 | 🟥 落后 | Maia 200 >5 PFLOPS FP8 vs Rubin 17.5；Maia 300 要到 2027 年 [[S158]](../../../sources/bibliography.md#s158)[[S33005]](../../../sources/bibliography.md#s33005) |
-| 03 内存、封装与供应 | 🟥 落后 | 仍在为 Maia 300 洽谈台积电产能 [[S559]](../../../sources/bibliography.md#s559) |
-| 04 CPU | 🟥 落后 | Cobalt 处于早期部署阶段；没有一致性 CPU-加速器链路 [[S184]](../../../sources/bibliography.md#s184) |
+| 03 内存、封装与供应 | 🟥 落后 | 仍在为 Maia 300 洽谈台积电产能；成为英特尔 EMIB 封装的首个公开客户，用于 Azure 自研芯片（具体芯片未披露）[[S559]](../../../sources/bibliography.md#s559)[[S91036]](../../../sources/bibliography.md#s91036) |
+| 04 CPU | 🟥 落后 | Cobalt 200 虚拟机自 2026-11-17 起正式商用；没有一致性 CPU-加速器链路 [[S184]](../../../sources/bibliography.md#s184)[[S91091]](../../../sources/bibliography.md#s91091) |
 | 05 纵向扩展 | 🟥 落后 | 基于以太网每芯片 2.8 TB/s，集群最多 6,144 颗芯片 [[S158]](../../../sources/bibliography.md#s158) |
 | 06 横向扩展 | 🟦 路线不同 | Azure 以太网架构，不对外销售 [[S6005]](../../../sources/bibliography.md#s6005) |
 | 07 DPU 与卸载 | 🟦 路线不同 | Azure Boost，内部使用 [[S4024]](../../../sources/bibliography.md#s4024) |
@@ -112,7 +112,7 @@ flowchart TB
 
 **差距缩小了多少。**
 
-| 指标 | 过去 | 现在（2026 年 11 月） | 来源 |
+| 指标 | 过去 | 现在（2026 年 12 月） | 来源 |
 |---|---|---|---|
 | 内存带宽对比英伟达旗舰 | 38%（Maia 100 vs H200，2024） | 36%（Maia 200 vs Rubin）；Maia 300 宣称 2027 年达到当前 Rubin 的 94% | [[S15014]](../../../sources/bibliography.md#s15014)[[S15005]](../../../sources/bibliography.md#s15005) |
 | HBM 容量 | 64 GB | 216 GB（Maia 200），288 GB（Maia 300） | [[S157]](../../../sources/bibliography.md#s157)[[S158]](../../../sources/bibliography.md#s158)[[S15005]](../../../sources/bibliography.md#s15005) |
@@ -130,7 +130,7 @@ flowchart TB
 1. **自用推理需求。** Maia 的立论基础是自有工作负载（Copilot、Foundry）[[S15007]](../../../sources/bibliography.md#s15007)。还有哪些公司拥有足够的自有推理需求来支撑一款推理 ASIC？商用推理厂商能否以低于定制项目的成本为它们提供服务？
 2. **IP 共享作为一种新的交易形式。** 微软获取 OpenAI 芯片 IP 的权利 [[S15008]](../../../sources/bibliography.md#s15008) 是一种合作结构，而非收购。类似的“授权 + 联合开发”交易，能否让其他公司无需组建完整的设计团队就进入定制芯片领域？
 3. **每兆瓦 token 数成为主战场。** Maia 300 的核心宣传点是每 MW token 数比 GPU 高 40% [[S15005]](../../../sources/bibliography.md#s15005)。如果买家采用这一指标，什么样的验证能让挑战者的说法令人信服：MLPerf Power、InferenceX 还是客户披露？
-4. **第二供应商带来的议价筹码。** 微软采购英伟达、部署 AMD Helios（🟡）并自研 Maia [[S90024]](../../../sources/bibliography.md#s90024)。Maia 的价值有多少来自芯片本身，又有多少来自它为 Azure 在与英伟达谈判时提供的价格筹码？
+4. **第二供应商带来的议价筹码。** 微软采购英伟达、在计划的 Azure 部署前验证 AMD Helios，并自研 Maia [[S90024]](../../../sources/bibliography.md#s90024)[[S91092]](../../../sources/bibliography.md#s91092)。Maia 的价值有多少来自芯片本身，又有多少来自它为 Azure 在与英伟达谈判时提供的价格筹码？
 
 ## 📚 来源（Sources）
 
@@ -162,3 +162,8 @@ flowchart TB
 - [**S90045**](../../../sources/bibliography.md#s90045) Pulse 2.0, *Microsoft to expand Azure Maia AI infrastructure to multi-gigawatt deployments starting in 2027*, 2026-10. [Link](https://pulse2.com/microsoft-to-expand-azure-maia-ai-infrastructure/)
 - [**S90046**](../../../sources/bibliography.md#s90046) IT Brief UK, *Microsoft unveils Maia 300 for 2027 AI deployments*, 2026-10. [Link](https://itbrief.co.uk/story/microsoft-unveils-maia-300-for-2027-ai-deployments)
 - [**S90075**](../../../sources/bibliography.md#s90075) Windows Central, *NVIDIA joins Microsoft's push on Claude — piling billions into Anthropic's future*, 2025-11-18. [Link](https://www.windowscentral.com/microsoft/nvidia-joins-microsofts-push-on-claude-piling-billions-into-anthropics-future)
+- [**S91036**](../../../sources/bibliography.md#s91036) Microsoft Source, *Microsoft and Intel deepen collaboration to deliver differentiated Azure infrastructure*, 2026-11-18. [Link](https://news.microsoft.com/source/2026/11/18/microsoft-and-intel-deepen-collaboration-to-deliver-differentiated-azure-infrastructure/)
+- [**S91091**](../../../sources/bibliography.md#s91091) Microsoft (Official Blog), *Ignite 2026: Building the frontier ecosystem*, 2026-11-17. [Link](https://blogs.microsoft.com/blog/2026/11/17/ignite-2026-building-the-frontier-ecosystem/)
+- [**S91092**](../../../sources/bibliography.md#s91092) AMD Newsroom, *Microsoft Running Workload Validation with AMD Helios Rackscale Solution*, 2026-11-23. [Link](https://newsroom.amd.com/news/microsoft-running-workload-validation-amd-helios-rackscale-solution/)
+- [**S91093**](../../../sources/bibliography.md#s91093) CNBC, *Microsoft plans to use fewer neoclouds as AI buildout shows signs of strain*, 2026-11-06. [Link](https://www.cnbc.com/2026/11/06/microsoft-moves-to-consolidate-its-relationships-with-neoclouds-in-ai.html)
+- [**S91096**](../../../sources/bibliography.md#s91096) U.S. SEC (EDGAR), *Anthropic, PBC Form S-1/A (Amendment No. 3)*, 2026-11-17. [Link](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm)

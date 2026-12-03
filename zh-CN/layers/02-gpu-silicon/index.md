@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/02-gpu-silicon/index.md "English original")为准。
 
-<sub>第 02 层（共 12 层）· 加速器芯片本身：SM、张量核心、数值格式、多裸片封装 · 约 10 分钟阅读 · 最后核实：2026-11-05</sub>
+<sub>第 02 层（共 12 层）· 加速器芯片本身：SM、张量核心、数值格式、多裸片封装 · 约 10 分钟阅读 · 最后核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
@@ -11,7 +11,7 @@
 - **2017 年以来的大部分提升来自更低精度的数值，而非更大的芯片。** Rubin 的稠密 [NVFP4](../../glossary.md#nvfp4) 算力为 35 [PFLOPS](../../glossary.md#flops)，约为 V100 FP16 算力（125 TFLOPS）的 280 倍；但若按 16 位精度比较，提升仅约 32 倍 [[S33005]](../../../sources/bibliography.md#s33005)[[S33010]](../../../sources/bibliography.md#s33010)[[S100]](../../../sources/bibliography.md#s100)。
 - **芯片在 2017 年撞上尺寸墙。** 自 V100 以来，每一代旗舰裸片都用掉了 858 mm² [光罩尺寸极限](../../glossary.md#reticle-limit)的约 95% [[S35010]](../../../sources/bibliography.md#s35010)[[S126]](../../../sources/bibliography.md#s126)；自 Blackwell 起，英伟达（NVIDIA）通过 10 TB/s 的 [NV-HBI](../../glossary.md#nv-hbi) 链路把两颗光罩尺寸的[裸片（die）](../../glossary.md#die)连在一起来扩展规模 [[S35014]](../../../sources/bibliography.md#s35014)[[S208]](../../../sources/bibliography.md#s208)。
 - **内存决定推理的节奏。** 从 H100（3.35 TB/s）到 Rubin（19.2 TB/s），单 GPU 的 [HBM](../../glossary.md#hbm) 带宽仅提升约 5.7 倍，而低精度算力提升约 18 倍 [[S33002]](../../../sources/bibliography.md#s33002)[[S33007]](../../../sources/bibliography.md#s33007)。
-- **2026 年出现了规格回调：** 9–10 月间，Rubin 的 [HBM4](../../glossary.md#hbm4) 带宽由 22 TB/s 下调至 19.2 TB/s，单 GPU 的 [NVLink](../../glossary.md#nvlink) 6 带宽由 3.6 TB/s 下调至 3.0 TB/s 🟢 [[S90006]](../../../sources/bibliography.md#s90006)[[S90007]](../../../sources/bibliography.md#s90007)[[S103]](../../../sources/bibliography.md#s103)；Vera Rubin 已于 2026 年 8 月初开始量产出货 [[S500]](../../../sources/bibliography.md#s500)[[S90009]](../../../sources/bibliography.md#s90009)。
+- **2026 年出现了规格回调：** 9–10 月间，Rubin 的 [HBM4](../../glossary.md#hbm4) 带宽由 22 TB/s 下调至 19.2 TB/s，单 GPU 的 [NVLink](../../glossary.md#nvlink) 6 带宽由 3.6 TB/s 下调至 3.0 TB/s 🟢 [[S90006]](../../../sources/bibliography.md#s90006)[[S90007]](../../../sources/bibliography.md#s90007)[[S103]](../../../sources/bibliography.md#s103)；Vera Rubin 已于 2026 年 8 月初开始量产出货 [[S500]](../../../sources/bibliography.md#s500)[[S90009]](../../../sources/bibliography.md#s90009)，Rubin 首季收入约 $20B，是英伟达最快的产品放量 [[S91001]](../../../sources/bibliography.md#s91001)[[S91004]](../../../sources/bibliography.md#s91004)。
 - **弱点 / 最强挑战者：** 纸面上，AMD MI455X 宣称 [FP8](../../glossary.md#fp8) 算力达 20 PFLOPS（未说明稠密还是稀疏）、配备 432 GB HBM4，而 Rubin 为 17.5 PFLOPS 和 288 GB [[S144]](../../../sources/bibliography.md#s144)[[S33005]](../../../sources/bibliography.md#s33005)；据报道，OpenAI 委托博通（Broadcom）打造的 [ASIC](../../glossary.md#asic) 在单颗裸片上实现 13.4 PFLOPS MXFP4 🟡 [[S628]](../../../sources/bibliography.md#s628)。🔴 本资料库观点：芯片层面的领先优势如今以月计，而非以代计。
 - **芯片是利润引擎。** 一颗 B200 的制造成本估计约 $6,400，售价则为 $30–40K（估计，Epoch AI）[[S35020]](../../../sources/bibliography.md#s35020)[[S35026]](../../../sources/bibliography.md#s35026)。
 
@@ -158,3 +158,5 @@ mindmap
 - [**S90006**](../../../sources/bibliography.md#s90006) TweakTown, *Nvidia cuts Vera Rubin's memory bandwidth by up to 26% and AMD's Helios now leads in memory bandwidth*, 2026-10. [Link](https://www.tweaktown.com/news/114304/nvidia-cuts-vera-rubins-memory-bandwidth-by-up-to-26-percent-and-amds-helios-now-leads-in-memory-bandwidth/index.html)
 - [**S90007**](../../../sources/bibliography.md#s90007) TechRadar Pro, *Nvidia forced to dial back key bandwidth targets on Vera Rubin*, 2026-10. [Link](https://techradar.com/pro/nvidia-forced-to-dial-back-key-bandwidth-targets-on-vera-rubin-hardware-tweaks-will-affect-target-specifications-for-memory-and-interconnect-fabric)
 - [**S90009**](../../../sources/bibliography.md#s90009) GamesBeat, *Nvidia Vera Rubin ramps into full production for fall launch*, 2026. [Link](https://gamesbeat.com/nvidia-vera-rubin-ramps-into-full-production-for-fall-launch-again/)
+- [**S91001**](../../../sources/bibliography.md#s91001) NVIDIA Newsroom, *NVIDIA Announces Financial Results for Third Quarter Fiscal 2027*, 2026-11-17. [Link](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027)
+- [**S91004**](../../../sources/bibliography.md#s91004) Yahoo Finance, *NVIDIA (NVDA) Q3 2027 Earnings Call Transcript*, 2026-11-18. [Link](https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-q3-2027-earnings-152811353.html)

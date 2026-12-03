@@ -1,6 +1,6 @@
 # Libraries (CUDA-X): Value chain and corp dev angles
 
-<sub>Layer 10 · Libraries (CUDA-X) · ~10 min read · Last verified: 2026-11-05</sub>
+<sub>Layer 10 · Libraries (CUDA-X) · ~10 min read · Last verified: 2026-12-03</sub>
 
 ## ⚡ The Executive Take
 
@@ -9,14 +9,14 @@
 - **Pull-through outside AI is real but early:** Snowflake ML ships cuML and cuDF by default (November 2025), Databricks announced GPU work on Photon (2024), and TSMC runs cuLitho in production [[S10521]](../../sources/bibliography.md#s10521)[[S10522]](../../sources/bibliography.md#s10522)[[S10031]](../../sources/bibliography.md#s10031).
 - **EDA and simulation are consolidating around GPUs:** Synopsys closed its $35B Ansys deal in July 2025 and NVIDIA bought a $2B Synopsys stake in December 2025 [[S10524]](../../sources/bibliography.md#s10524)[[S471]](../../sources/bibliography.md#s471).
 - **Bear evidence:** GPUs often make analytics cheaper rather than faster. In an AWS 1 TB Spark test the GPU run was 1.06× faster but ~80% cheaper; an NVIDIA Databricks case found RAPIDS only ~6% cheaper than Photon [[S10020]](../../sources/bibliography.md#s10020)[[S10523]](../../sources/bibliography.md#s10523).
-- **M&A:** of 12 chip-vendor software acquisitions since 2022 sampled here, 6 have public prices, led by Qualcomm's announced $3.9B Modular deal, ~5.6× NVIDIA's ~$0.7B Run:ai [[S90057]](../../sources/bibliography.md#s90057)[[S476]](../../sources/bibliography.md#s476)[[S10531]](../../sources/bibliography.md#s10531).
+- **M&A:** of 12 chip-vendor software acquisitions since 2022 sampled here, 6 have public prices, led by Qualcomm's announced $3.9B Modular deal, ~5.6× NVIDIA's ~$0.7B Run:ai [[S90057]](../../sources/bibliography.md#s90057)[[S476]](../../sources/bibliography.md#s476)[[S10531]](../../sources/bibliography.md#s10531). Amazon's purchase of Decart's optimisation stack and team for Trainium software, reported at ~$5.5–7.5B, would top it 🟡 [[S91084]](../../sources/bibliography.md#s91084).
 - **[Q8 · Value pools & M&A angles]** Hardware pull-through in analytics, EDA, quantum and engineering simulation; NVIDIA invests in, rather than buys, the private companies there (PhysicsX, Quantinuum, PsiQuantum) [[S10564]](../../sources/bibliography.md#s10564)[[S10566]](../../sources/bibliography.md#s10566).
 
 ![Log-scale horizontal bar chart of a sample of library, AI-software and tools deals by chip vendors: 13 acquisitions since 2022, 7 with public prices. NVIDIA's pending $12,930M Hugging Face acquisition (announced Sep 2026, close targeted H1 2027) is the largest. Qualcomm's announced $3,900M Modular acquisition (2026) is ~5.6x the largest earlier one, NVIDIA's $700M Run:ai (2024, reported); then $400M CentML, $300M Deci, $250M OctoAI and $88M mental images; AMD's $665M Silo AI (2024); NVIDIA's $2,000M Synopsys equity stake (2025, not an acquisition). AMD's Mipsology, Nod.ai and Brium, Intel's Codeplay and NVIDIA's Ageia, PGI, Bright Computing and Excelero were undisclosed.](../../assets/charts/10-software-deal-values.svg)
 
 ## Who captures the dollars
 
-A library is like a free power adapter that only fits one brand of appliance: it earns nothing itself, but it decides which appliance the customer buys. NVIDIA's dollars arrive as GPU and system revenue at a ~75% GAAP gross margin (Q2 FY2027), plus a thin layer of subscriptions [[S3]](../../sources/bibliography.md#s3)[[S90013]](../../sources/bibliography.md#s90013).
+A library is like a free power adapter that only fits one brand of appliance: it earns nothing itself, but it decides which appliance the customer buys. NVIDIA's dollars arrive as GPU and system revenue at a ~75% GAAP gross margin (74.8% in Q3 FY2027), plus a thin layer of subscriptions [[S91001]](../../sources/bibliography.md#s91001)[[S90013]](../../sources/bibliography.md#s90013).
 
 ```mermaid
 flowchart LR
@@ -42,7 +42,7 @@ flowchart LR
 | Q2 FY2025 call (Aug 2024) | approaching ~$2B by year-end | [[S10527]](../../sources/bibliography.md#s10527) |
 
 > [!TIP]
-> **Worked example — why NVIDIA does not need to charge for libraries.** One 72-GPU rack at list price would pay 72 × $4,500 = $324,000 a year for AI Enterprise [[S10526]](../../sources/bibliography.md#s10526). Even 10,000 fully licensed racks would bring ~$3.2B a year, ~3.4% of a single quarter's revenue ($96.2B in Q2 FY2027) [[S3]](../../sources/bibliography.md#s3). Actual software revenue was ~$2B a year in late 2024 [[S10527]](../../sources/bibliography.md#s10527). The library's value is the GPU it sells.
+> **Worked example — why NVIDIA does not need to charge for libraries.** One 72-GPU rack at list price would pay 72 × $4,500 = $324,000 a year for AI Enterprise [[S10526]](../../sources/bibliography.md#s10526). Even 10,000 fully licensed racks would bring ~$3.2B a year, ~2.8% of a single quarter's revenue ($115.8B in Q3 FY2027) [[S91001]](../../sources/bibliography.md#s91001). Actual software revenue was ~$2B a year in late 2024 [[S10527]](../../sources/bibliography.md#s10527). The library's value is the GPU it sells.
 
 ## Partners and pull-through markets
 
@@ -81,7 +81,7 @@ flowchart LR
 
 NVIDIA's library-layer deals were small tuck-ins: mental images (2007, ~$88M), Ageia/PhysX (2008), The Portland Group compilers (2013), then Bright Computing and Excelero (2022) [[S484]](../../sources/bibliography.md#s484)[[S478]](../../sources/bibliography.md#s478)[[S10534]](../../sources/bibliography.md#s10534). Its 2024–25 AI-software buys were each reported at ~$0.7B or less [[S479]](../../sources/bibliography.md#s479)[[S476]](../../sources/bibliography.md#s476); the exception came in September 2026, when it agreed to buy Hugging Face for ~$12.9B (close targeted H1 2027), its largest deal since Mellanox [[S11500]](../../sources/bibliography.md#s11500)[[S90084]](../../sources/bibliography.md#s90084). AMD bought four AI-software teams in 2023–25 and Intel bought Codeplay for SYCL tools (2022) [[S10529]](../../sources/bibliography.md#s10529)[[S10530]](../../sources/bibliography.md#s10530)[[S10531]](../../sources/bibliography.md#s10531)[[S10532]](../../sources/bibliography.md#s10532)[[S10533]](../../sources/bibliography.md#s10533). NVIDIA's largest library-adjacent commitment is equity (Synopsys, $2B), not an acquisition [[S471]](../../sources/bibliography.md#s471).
 
-![Timeline scatter of 81 NVIDIA acquisitions, acquihire-licence deals and strategic investments from 2000 to 2026, placed on the stack layer each strengthened. Early deals were GPU and mobile silicon tuck-ins; Mellanox ($6.9B, 2019) built the networking layer; since 2023 50 of 65 deals are equity stakes, led by OpenAI, Anthropic, Intel and CoreWeave, plus the ~$20B Groq licence.](../../assets/charts/13-deals-timeline-by-layer.svg)
+![Timeline scatter of 83 NVIDIA acquisitions, acquihire-licence deals and strategic investments from 2000 to 2026, placed on the stack layer each strengthened. Early deals were GPU and mobile silicon tuck-ins; Mellanox ($6.9B, 2019) built the networking layer; since 2023 52 of 67 deals are equity stakes, led by OpenAI, Anthropic, Intel and CoreWeave, plus the ~$20B Groq licence.](../../assets/charts/13-deals-timeline-by-layer.svg)
 
 > [!TIP]
 > **Worked example — buying time.** This repo estimates an AI-core library stack at ~$3B over 5 years, ~$0.6B a year 🔴 ([history](history-and-how-built.md)). Qualcomm's announced $3.9B for Modular equals ~6.5 years of that build budget [[S90057]](../../sources/bibliography.md#s90057). The premium buys a working, hardware-portable stack and its team now, rather than five years of hiring and tuning.
@@ -108,7 +108,6 @@ An ISV or data platform that adopts cuDF or cuML gets years of tuning without hi
 <!-- Auto-generated from the [S…] citations on this page by `make build`. Edit sources/registry/*.csv, not this list. -->
 
 - [**S2**](../../sources/bibliography.md#s2) U.S. Securities and Exchange Commission (EDGAR), *NVIDIA Corporation Form 10-K annual reports FY2020–FY2025 (filing index)*, 2025-02-26. [Link](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001045810&type=10-K&dateb=&owner=include&count=40)
-- [**S3**](../../sources/bibliography.md#s3) StorageNewsletter, *NVIDIA Q2 Fiscal 2027 results coverage: revenue $96.2B*, 2026-08-27. [Link](https://www.storagenewsletter.com/2026/08/27/nvidia-fiscal-2q27-financial-results/)
 - [**S471**](../../sources/bibliography.md#s471) NVIDIA Newsroom, *NVIDIA and Synopsys strategic partnership; NVIDIA $2B investment in Synopsys common stock*, 2025-12-01. [Link](https://nvidianews.nvidia.com/)
 - [**S476**](../../sources/bibliography.md#s476) NVIDIA Blog, *NVIDIA to Acquire GPU Orchestration Software Provider Run:ai*, 2024-04-24. [Link](https://blogs.nvidia.com/blog/runai/)
 - [**S478**](../../sources/bibliography.md#s478) NVIDIA, *NVIDIA Blog and Newsroom acquisition announcements (Cumulus, SwiftStack, DeepMap, Bright Computing, Excelero, Shoreline, Brev.dev, OctoAI, VinBrain, Gretel, Lepton AI, CentML, SchedMD)*, 2025-12. [Link](https://blogs.nvidia.com/)
@@ -153,3 +152,5 @@ An ISV or data platform that adopts cuDF or cuML gets years of tuning without hi
 - [**S90013**](../../sources/bibliography.md#s90013) Quartr, *NVIDIA (NVDA) Q2 2027 earnings summary*, 2026-08-26. [Link](https://quartr.com/events/nvidia-corporation-nvda-q2-2027_33dRoFp6)
 - [**S90057**](../../sources/bibliography.md#s90057) StorageReview, *Qualcomm unveils Dragonfly data center roadmap: C1000 CPU, AI300 accelerator and Modular acquisition*, 2026-06-24. [Link](https://www.storagereview.com/es/news/qualcomm-unveils-dragonfly-data-center-roadmap-c1000-cpu-ai300-accelerator-and-modular-acquisition)
 - [**S90084**](../../sources/bibliography.md#s90084) Advanced Television, *Nvidia acquires Hugging Face for $12.9bn*, 2026-09-04. [Link](https://www.advanced-television.com/2026/09/04/nvidia-acquires-hugging-face-for-12-9bn/)
+- [**S91001**](../../sources/bibliography.md#s91001) NVIDIA Newsroom, *NVIDIA Announces Financial Results for Third Quarter Fiscal 2027*, 2026-11-17. [Link](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027)
+- [**S91084**](../../sources/bibliography.md#s91084) TechCrunch, *Amazon's Decart acquisition is a bet on using software to narrow the silicon gap with Nvidia*, 2026-11-24. [Link](https://techcrunch.com/2026/11/24/amazons-decart-acquisition-is-a-bet-on-using-software-to-narrow-the-gap-with-nvidia-in-the-ai-chip-race/)

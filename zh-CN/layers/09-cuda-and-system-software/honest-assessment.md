@@ -3,14 +3,14 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/09-cuda-and-system-software/honest-assessment.md "English original")为准。
 
-<sub>第 09 层 · CUDA 与系统软件 · 阅读约 9 分钟 · 最后核实：2026-11-05</sub>
+<sub>第 09 层 · CUDA 与系统软件 · 阅读约 9 分钟 · 最后核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
 - **🔴 结论：真实存在，但强弱不均。** 按我们的评分，锁定程度在学术界（4.75/5）和自建部署的企业（4.5）中最高，在前沿实验室（2.75）和受出口管制约束的中国实验室（2.5）中最低。
 - **主流模型的推理是最薄弱的环节**（2.7/5，而训练和新架构约为 3.9）。它所需的内核少、对成本敏感，而且运行规模大到足以覆盖移植成本。
 - **顶端的侵蚀是真实的。** Anthropic 承诺采购最多 100 万颗 TPU [[S653]](../../../sources/bibliography.md#s653)；OpenAI 签下了 6 GW 的 AMD 产能 [[S546]](../../../sources/bibliography.md#s546) 以及 10 GW 由博通（Broadcom）打造的加速器 [[S174]](../../../sources/bibliography.md#s174)；Meta 运行 MTIA 并租用 TPU [[S561]](../../../sources/bibliography.md#s561)[[S90025]](../../../sources/bibliography.md#s90025)。
-- **英伟达的吸引力同样真实。** Q2 FY2027 营收为 $96.2B，其中数据中心约 $89.0B [[S3]](../../../sources/bibliography.md#s3)[[S90011]](../../../sources/bibliography.md#s90011)。Anthropic 也采购了最多 1 GW 的英伟达系统 [[S654]](../../../sources/bibliography.md#s654)，Meta 同意购买数百万颗英伟达芯片 [[S4006]](../../../sources/bibliography.md#s4006)。
+- **英伟达的吸引力同样真实。** Q3 FY2027 营收为 $115.8B，其中数据中心 $107.6B [[S91001]](../../../sources/bibliography.md#s91001)[[S91002]](../../../sources/bibliography.md#s91002)。Anthropic 也采购了最多 1 GW 的英伟达系统 [[S654]](../../../sources/bibliography.md#s654)，Meta 同意购买数百万颗英伟达芯片 [[S4006]](../../../sources/bibliography.md#s4006)。
 - **DeepSeek 是一把双刃剑。** 它深入到 [CUDA](../../glossary.md#cuda) *之下*的 PTX 和 SASS 层面 [[S5005]](../../../sources/bibliography.md#s5005)[[S9010]](../../../sources/bibliography.md#s9010)，随后又于 2026 年 9 月发布了其内核库的昇腾版本 [[S9009]](../../../sources/bibliography.md#s9009)[[S9010]](../../../sources/bibliography.md#s9010)。
 - **软件只是领先优势的一部分。** GB300 [NVL72](../../glossary.md#nvl72) 在每用户 50 tokens/s 下以每百万输出 token 约 $0.156 的成本服务 DeepSeek-V4-Pro，这得益于其 72-GPU 的 [NVLink](../../glossary.md#nvlink) 域 [[S633]](../../../sources/bibliography.md#s633)。
 
@@ -40,7 +40,7 @@
 
 | 参与者 | 侵蚀的证据 | 反面证据 |
 |---|---|---|
-| Anthropic | 最多 100 万颗 TPU，2026 年超过 1 GW [[S653]](../../../sources/bibliography.md#s653)；Trainium 作为主要训练合作伙伴 [[S656]](../../../sources/bibliography.md#s656)；2 GW AMD Helios 计划 [[S9538]](../../../sources/bibliography.md#s9538) | 最多 1 GW 的英伟达 Grace Blackwell / Vera Rubin，并开展联合工程 [[S654]](../../../sources/bibliography.md#s654) |
+| Anthropic | 最多 100 万颗 TPU，2026 年超过 1 GW [[S653]](../../../sources/bibliography.md#s653)；Trainium 作为主要训练合作伙伴 [[S656]](../../../sources/bibliography.md#s656)；2 GW AMD Helios 计划 [[S9538]](../../../sources/bibliography.md#s9538)；S-1/A：博通 TPU 设备租赁 $161.2B、谷歌云 ≥ $121.3B、亚马逊 ≥ $110.0B [[S91096]](../../../sources/bibliography.md#s91096) | 最多 1 GW 的英伟达 Grace Blackwell / Vera Rubin，并开展联合工程 [[S654]](../../../sources/bibliography.md#s654)；S-1/A：SpaceXAI 提供的英伟达 GPU 算力最高 $120.5B [[S91096]](../../../sources/bibliography.md#s91096) |
 | OpenAI | 从 MI450 起的 6 GW AMD [[S546]](../../../sources/bibliography.md#s546)；10 GW 由博通打造的加速器 [[S174]](../../../sources/bibliography.md#s174)；自研 ASIC 对标 Rubin [[S628]](../../../sources/bibliography.md#s628) | 英伟达约 $30B 的股权投资（有报道）[[S90015]](../../../sources/bibliography.md#s90015) |
 | Meta | MTIA 300 已投产，至 2027 年还有三代 [[S561]](../../../sources/bibliography.md#s561)；租用 TPU [[S90025]](../../../sources/bibliography.md#s90025) | 同意购买数百万颗英伟达芯片（2026 年 2 月）[[S4006]](../../../sources/bibliography.md#s4006) |
 | DeepSeek / 中国 | DeepEP 和 DeepGEMM 的昇腾移植版 [[S9009]](../../../sources/bibliography.md#s9009)[[S9010]](../../../sources/bibliography.md#s9010) | DeepGEMM 仍是 CUDA 代码库 [[S9010]](../../../sources/bibliography.md#s9010) |
@@ -54,7 +54,7 @@
 > **误区与事实：“DeepSeek 证明了不需要 CUDA。”** DeepSeek 2025 年的代码*更深地*依赖英伟达特有的 PTX 和 SASS [[S5005]](../../../sources/bibliography.md#s5005)[[S9010]](../../../sources/bibliography.md#s9010)；其昇腾移植版是 2026 年在出口管制下才推出的。**事实：** 它证明的是效率胜过 GPU 数量（[CS5](../../case-studies/CS5-deepseek-moment-and-efficiency-shock.md)），而不是 CUDA 可有可无。
 
 > [!NOTE]
-> **🐂 看多观点。** 每条侵蚀路径在前沿都会漏回 CUDA，新模型也总是先在 CUDA 上运行 [[S633]](../../../sources/bibliography.md#s633)。英伟达选择拥抱而非对抗抽象层，而每季度约 $89B 的数据中心营收 [[S90011]](../../../sources/bibliography.md#s90011) 足以供养比任何竞争对手都多的内核工程师。
+> **🐂 看多观点。** 每条侵蚀路径在前沿都会漏回 CUDA，新模型也总是先在 CUDA 上运行 [[S633]](../../../sources/bibliography.md#s633)。英伟达选择拥抱而非对抗抽象层，而每季度 $107.6B 的数据中心营收（Q3 FY2027）[[S91002]](../../../sources/bibliography.md#s91002) 足以供养比任何竞争对手都多的内核工程师。
 
 > [!WARNING]
 > **🐻 看空观点。** 最大的买家已不再需要这条护城河：Anthropic、谷歌、Meta 和 OpenAI 都在运行或构建非英伟达软件栈 [[S653]](../../../sources/bibliography.md#s653)[[S561]](../../../sources/bibliography.md#s561)[[S174]](../../../sources/bibliography.md#s174)。可移植 DSL 把 AMD 的适配周期从数月缩短到数周 [[S631]](../../../sources/bibliography.md#s631)[[S627]](../../../sources/bibliography.md#s627)，AI 智能体还可能进一步缩短 [[S9538]](../../../sources/bibliography.md#s9538)。随着推理占据大部分算力，护城河所覆盖的支出份额正在缩小。
@@ -84,7 +84,6 @@
 
 <!-- Auto-generated from the [S…] citations on this page by `make build`. Edit sources/registry/*.csv, not this list. -->
 
-- [**S3**](../../../sources/bibliography.md#s3) StorageNewsletter, *NVIDIA Q2 Fiscal 2027 results coverage: revenue $96.2B*, 2026-08-27. [Link](https://www.storagenewsletter.com/2026/08/27/nvidia-fiscal-2q27-financial-results/)
 - [**S174**](../../../sources/bibliography.md#s174) OpenAI, *OpenAI and Broadcom announce strategic collaboration to deploy 10 gigawatts of OpenAI-designed AI accelerators*, 2025-10-13. [Link](https://openai.com/index/openai-and-broadcom-announce-strategic-collaboration/)
 - [**S401**](../../../sources/bibliography.md#s401) NVIDIA Corporation via SEC EDGAR, *NVIDIA Corporation Form 10-K for fiscal year ended January 25, 2026*, 2026-02-25. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm)
 - [**S546**](../../../sources/bibliography.md#s546) TechWire Asia, *AMD Advancing AI 2026: Helios, OpenAI, Meta, Anthropic*, 2026-07. [Link](https://techwireasia.com/2026/07/amd-advancing-ai-2026-helios-openai-meta-anthropic/)
@@ -114,10 +113,12 @@
 - [**S9538**](../../../sources/bibliography.md#s9538) The Next Web, *AMD is investing $5 billion in Anthropic and deploying 2 gigawatts of Helios GPUs to run Claude*, 2026. [Link](https://thenextweb.com/news/amd-anthropic-5-billion-investment-2gw-helios-mi450)
 - [**S34007**](../../../sources/bibliography.md#s34007) arXiv:2412.19437 (DeepSeek-AI), *DeepSeek-V3 Technical Report*, 2024-12-27. [Link](https://arxiv.org/abs/2412.19437)
 - [**S90001**](../../../sources/bibliography.md#s90001) The Star (Reuters), *Nvidia bets on AI inference as chip revenue opportunity hits $1 trillion (Reuters)*, 2026-03-17. [Link](https://www.thestar.com.my/tech/tech-news/2026/03/17/nvidia-bets-on-ai-inference-as-chip-revenue-opportunity-hits-1-trillion)
-- [**S90011**](../../../sources/bibliography.md#s90011) Nasdaq (Zacks), *NVIDIA Q2 earnings beat on Blackwell Ultra and Data Center strength*, 2026-08-27. [Link](https://www.nasdaq.com/articles/nvidia-q2-earnings-beat-blackwell-ultra-data-center-strength)
 - [**S90015**](../../../sources/bibliography.md#s90015) DatacenterDynamics, *Nvidia plans $30bn investment in upcoming OpenAI funding round*, 2026-02. [Link](https://www.datacenterdynamics.com/en/news/nvidia-plans-30bn-investment-in-upcoming-openai-funding-round/)
 - [**S90025**](../../../sources/bibliography.md#s90025) SiliconANGLE, *Google and Meta reportedly strike new multibillion-dollar AI chip deal*, 2026-02-26. [Link](https://siliconangle.com/2026/02/26/google-meta-reportedly-strike-new-multibillion-dollar-ai-chip-deal/)
 - [**S90027**](../../../sources/bibliography.md#s90027) The Next Web, *Google is building a four-partner chip supply chain to challenge Nvidia in AI inference*, 2026. [Link](https://thenextweb.com/news/google-inference-chips-nvidia-challenge-supply-chain)
 - [**S90039**](../../../sources/bibliography.md#s90039) TrendForce, *Samsung, SK hynix reportedly tapped as NVIDIA Rubin HBM4 suppliers; shipments could start in March*, 2026-03-09. [Link](https://www.trendforce.com/news/2026/03/09/news-samsung-sk%E2%80%AFhynix-reportedly-tapped-as-nvidia-rubin-hbm4-suppliers-shipments-could-start-in-march/)
 - [**S90044**](../../../sources/bibliography.md#s90044) eWeek, *Microsoft introduces Maia 200, its most powerful AI chip yet*, 2026-01-27. [Link](https://www.eweek.com/news/microsoft-maia-200-ai-chip/)
 - [**S90071**](../../../sources/bibliography.md#s90071) Crypto Briefing, *Nvidia CFO emphasizes neutral partnership with AI customers as company diversifies beyond hyperscalers*, 2026. [Link](https://cryptobriefing.com/nvidia-cfo-neutral-ai-partnership/)
+- [**S91001**](../../../sources/bibliography.md#s91001) NVIDIA Newsroom, *NVIDIA Announces Financial Results for Third Quarter Fiscal 2027*, 2026-11-17. [Link](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027)
+- [**S91002**](../../../sources/bibliography.md#s91002) U.S. SEC (EDGAR), *NVIDIA Form 8-K exhibit: Q3 FY2027 press release*, 2026-11-17. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000088/q3fy27pr.htm)
+- [**S91096**](../../../sources/bibliography.md#s91096) U.S. SEC (EDGAR), *Anthropic, PBC Form S-1/A (Amendment No. 3)*, 2026-11-17. [Link](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm)

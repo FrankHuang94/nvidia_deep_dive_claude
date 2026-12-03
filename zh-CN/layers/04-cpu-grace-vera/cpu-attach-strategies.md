@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/04-cpu-grace-vera/cpu-attach-strategies.md "English original")为准。
 
-<sub>第 04 层 · CPU（Grace、Vera）· 阅读约 10 分钟 · 最近核实：2026-11-05</sub>
+<sub>第 04 层 · CPU（Grace、Vera）· 阅读约 10 分钟 · 最近核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
@@ -73,8 +73,8 @@ flowchart TB
 | 英伟达 HGX | Xeon 6 或 EPYC | B200 / B300 | PCIe Gen5 | 1:4 | 已出货 [[S319]](../../../sources/bibliography.md#s319)[[S179]](../../../sources/bibliography.md#s179) |
 | AMD | EPYC Venice，≤256 核 | MI455X | PCIe（宣称 Gen6） | 1:4 | 约 2026 年第三季度末 🟡 [[S538]](../../../sources/bibliography.md#s538)[[S4028]](../../../sources/bibliography.md#s4028)[[S90020]](../../../sources/bibliography.md#s90020) |
 | AWS | Graviton5 集群，192 核 | Trainium2/3 | 未披露 | 12–16 个 vCPU | Graviton5 于 2026 年 6 月全面上市 [[S4022]](../../../sources/bibliography.md#s4022)[[S4023]](../../../sources/bibliography.md#s4023)[[S354]](../../../sources/bibliography.md#s354) |
-| 谷歌 | Axion C4A / N4A | TPU Ironwood | 未披露 | 未披露 | N4A 于 2026 年 1 月全面上市 [[S182]](../../../sources/bibliography.md#s182)[[S4026]](../../../sources/bibliography.md#s4026)[[S547]](../../../sources/bibliography.md#s547) |
-| 微软 | Cobalt 200，132 核 | Maia 200 | 未披露 | 未披露 | 2026 年全面上市 [[S4024]](../../../sources/bibliography.md#s4024)[[S4025]](../../../sources/bibliography.md#s4025)[[S90044]](../../../sources/bibliography.md#s90044) |
+| 谷歌 | Axion C4A / N4A | TPU Ironwood | 未披露 | 未披露 | N4A 于 2026 年 1 月全面上市 [[S182]](../../../sources/bibliography.md#s182)[[S4026]](../../../sources/bibliography.md#s4026)[[S547]](../../../sources/bibliography.md#s547)；TPU 8tx（2026 年 11 月）采用第五代 AMD EPYC 主机 [[S91085]](../../../sources/bibliography.md#s91085) |
+| 微软 | Cobalt 200，132 核 | Maia 200 | 未披露 | 未披露 | 虚拟机于 2026-11-17 全面上市 [[S4024]](../../../sources/bibliography.md#s4024)[[S4025]](../../../sources/bibliography.md#s4025)[[S90044]](../../../sources/bibliography.md#s90044)[[S91091]](../../../sources/bibliography.md#s91091) |
 | Meta | x86；独立 Grace，2027 年起 Vera | MTIA、英伟达 | — | — | 🟡 [[S4006]](../../../sources/bibliography.md#s4006)[[S4008]](../../../sources/bibliography.md#s4008) |
 | 华为 | 鲲鹏 → 950（≤192 核） | 昇腾 910C → 950 | 自有互连 | 1:2（CM384） | 950 预计 2026 年推出 🟡 [[S340]](../../../sources/bibliography.md#s340)[[S4031]](../../../sources/bibliography.md#s4031) |
 | 高通 | Dragonfly C1000，约 250 核 | AI200 / AI250 | 计划经 Fusion 接入英伟达 GPU | — | 2028 年下半年 🟡 [[S4029]](../../../sources/bibliography.md#s4029)[[S4030]](../../../sources/bibliography.md#s4030)[[S131]](../../../sources/bibliography.md#s131) |
@@ -156,3 +156,5 @@ flowchart TB
 - [**S90034**](../../../sources/bibliography.md#s90034) NAND Research, *AWS releases Trainium3, teases Trainium4*, 2025-12. [Link](https://nand-research.com/research-note-aws-releases-trainium3-teases-trainium4/4/)
 - [**S90036**](../../../sources/bibliography.md#s90036) Converge Digest, *Arm extends Neoverse with NVIDIA NVLink Fusion*, 2025-11. [Link](https://convergedigest.com/arm-extends-neoverse-with-nvidia-nvlink-fusion/)
 - [**S90044**](../../../sources/bibliography.md#s90044) eWeek, *Microsoft introduces Maia 200, its most powerful AI chip yet*, 2026-01-27. [Link](https://www.eweek.com/news/microsoft-maia-200-ai-chip/)
+- [**S91085**](../../../sources/bibliography.md#s91085) Google, *Introducing TPU 8tx and TPU 8i Max*, 2026-11-09. [Link](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/tpu-8i-max-and-8tx/)
+- [**S91091**](../../../sources/bibliography.md#s91091) Microsoft (Official Blog), *Ignite 2026: Building the frontier ecosystem*, 2026-11-17. [Link](https://blogs.microsoft.com/blog/2026/11/17/ignite-2026-building-the-frontier-ecosystem/)

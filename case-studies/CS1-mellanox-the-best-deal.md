@@ -11,7 +11,7 @@
 - **Even on harsh assumptions it paid back fast.** If only half of networking is credited to Mellanox at its own 65% margin, cumulative gross profit passed the price in FY2025 and reached ~$30B by mid-2026 (🔴 repo model) [[S21014]](../sources/bibliography.md#s21014).
 - **The risks were real, and some remain.** The market moved from InfiniBand to Ethernet (~two-thirds of AI back-end switch sales in 1Q 2026) [[S90054]](../sources/bibliography.md#s90054). Over 5,000 staff in Israel are NVIDIA's largest R&D base outside the US [[S21011]](../sources/bibliography.md#s21011). SAMR found preliminary breaches of its 2020 conditions in September 2025 [[S9505]](../sources/bibliography.md#s9505).
 
-![Two-panel chart. Left: NVIDIA quarterly networking revenue from $0.9B (est.) in Q1FY24 to about $17.5B in Q2FY27, 5.5 times Q1FY25. Right: networking share of Data Center fell to 8% during the Blackwell compute ramp then rose to about 20% as NVLink, Spectrum-X and InfiniBand scaled.](../assets/charts/06-networking-revenue-and-share.svg)
+![Two-panel chart. Left: NVIDIA quarterly networking revenue from $0.9B (est.) in Q1FY24 to about $21.0B in Q3FY27, 6.6 times Q1FY25. Right: networking share of Data Center fell to 8% during the Blackwell compute ramp then rose to about 20% as NVLink, Spectrum-X and InfiniBand scaled.](../assets/charts/06-networking-revenue-and-share.svg)
 
 ## 1. Context
 
@@ -113,7 +113,7 @@ The product line shows how far the franchise moved in six years.
 
 The deal also changed what NVIDIA sells. Networking rides along with compute: about $0.24 of networking per $1 of compute in Q3 FY2027 (Est.: ~$21.0B vs ~$86.6B) [[S91004]](../sources/bibliography.md#s91004)[[S91002]](../sources/bibliography.md#s91002).
 
-![Bar chart of NVIDIA networking revenue per dollar of compute revenue by quarter: about $0.28 in Q1FY24 (estimate), falling to $0.09 in Q4FY25 as Blackwell compute ramped ahead of its networking, then recovering to $0.24 in Q2FY27 (estimate: $17.5B networking vs $71.5B compute) as NVLink switch trays, Spectrum-X Ethernet and 800G InfiniBand shipped with GB200/GB300 racks. Networking includes NVLink scale-up switches, so this is not a pure scale-out attach rate.](../assets/charts/06-networking-attach-per-compute.svg)
+![Bar chart of NVIDIA networking revenue per dollar of compute revenue by quarter: about $0.28 in Q1FY24 (estimate), falling to $0.09 in Q4FY25 as Blackwell compute ramped ahead of its networking, then recovering to $0.24 in Q3FY27 (estimate: $21.0B networking vs $86.6B compute) as NVLink switch trays, Spectrum-X Ethernet and 800G InfiniBand shipped with GB200/GB300 racks. Networking includes NVLink scale-up switches, so this is not a pure scale-out attach rate.](../assets/charts/06-networking-attach-per-compute.svg)
 
 ## 4. Why it worked (or didn't)
 

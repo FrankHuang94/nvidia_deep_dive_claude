@@ -1,6 +1,6 @@
 # CPU (Grace, Vera): Competition
 
-<sub>Layer 04 · CPU (Grace, Vera) · ~12 min read · Last verified: 2026-11-05</sub>
+<sub>Layer 04 · CPU (Grace, Vera) · ~12 min read · Last verified: 2026-12-03</sub>
 
 ## ⚡ The Executive Take
 
@@ -47,7 +47,7 @@ With PCIe, CPU and GPU memories are separate address spaces: software must copy 
 
 ### AMD EPYC: the strongest challenger
 
-AMD went from 27.2% of x86 server CPU units in Q1 2025 to 34.5% in Q2 2026, and to ~46% by value [[S4504]](../../sources/bibliography.md#s4504)[[S4505]](../../sources/bibliography.md#s4505)[[S4503]](../../sources/bibliography.md#s4503). Venice (2 nm, up to 256 cores, 1.6 TB/s) launched with Helios, where 18 Venice CPUs host 72 MI455X [[S144]](../../sources/bibliography.md#s144)[[S538]](../../sources/bibliography.md#s538). AMD's Q3 2026 Data Center revenue rose 97% y/y [[S542]](../../sources/bibliography.md#s542).
+AMD went from 27.2% of x86 server CPU units in Q1 2025 to 34.5% in Q2 2026, and to ~46% by value [[S4504]](../../sources/bibliography.md#s4504)[[S4505]](../../sources/bibliography.md#s4505)[[S4503]](../../sources/bibliography.md#s4503). Venice (2 nm, up to 256 cores, 1.6 TB/s) launched with Helios, where 18 Venice CPUs host 72 MI455X [[S144]](../../sources/bibliography.md#s144)[[S538]](../../sources/bibliography.md#s538). AMD's Q3 2026 Data Center revenue rose 97% y/y to $8.546B [[S542]](../../sources/bibliography.md#s542)[[S91030]](../../sources/bibliography.md#s91030); AMD says Anthropic, Meta, Microsoft, OpenAI and OCI run workloads on the first Helios racks [[S91030]](../../sources/bibliography.md#s91030), and Microsoft has energised its first Helios rack (18 Venice hosts) for lab validation, not production [[S91092]](../../sources/bibliography.md#s91092).
 
 **Best argument:** most AI-adjacent CPU work (data preparation, agent tool calls, databases) is ordinary x86 software that needs cores and compatibility, not a 1.8 TB/s GPU link. **Gap closed:** memory bandwidth, yes; GPU link, no (~7× behind).
 
@@ -59,7 +59,7 @@ Intel still ships most server units (54.9% in Q1 2026 per UBS) [[S4503]](../../s
 
 ### Hyperscaler in-house Arm
 
-Graviton5 (192 cores, DDR5-8800, PCIe Gen6) reached general availability on 2026-06-10 [[S4526]](../../sources/bibliography.md#s4526). Microsoft's 132-core Cobalt 200 was still in preview in mid-2026, and Google's Axion runs C4A and newer VMs [[S184]](../../sources/bibliography.md#s184)[[S4526]](../../sources/bibliography.md#s4526)[[S547]](../../sources/bibliography.md#s547). Same Arm ISA as Grace: they validate NVIDIA's software ecosystem but keep it out of the largest general-purpose fleets.
+Graviton5 (192 cores, DDR5-8800, PCIe Gen6) reached general availability on 2026-06-10 [[S4526]](../../sources/bibliography.md#s4526). Microsoft's 132-core Cobalt 200 was still in preview in mid-2026 and its VMs reached general availability on 2026-11-17 [[S91091]](../../sources/bibliography.md#s91091); Google's Axion runs C4A and newer VMs [[S184]](../../sources/bibliography.md#s184)[[S4526]](../../sources/bibliography.md#s4526)[[S547]](../../sources/bibliography.md#s547). Same Arm ISA as Grace: they validate NVIDIA's software ecosystem but keep it out of the largest general-purpose fleets.
 
 ### Merchant, national and new Arm entrants
 
@@ -67,7 +67,7 @@ SoftBank closed its $6.5B purchase of Ampere in November 2025 [[S4530]](../../so
 
 ### Qualcomm (public information only)
 
-Qualcomm launched the 48-core Centriq 2400 in November 2017, then cut the unit from ~1,000 to ~50 people in 2018 [[S4542]](../../sources/bibliography.md#s4542)[[S4543]](../../sources/bibliography.md#s4543)[[S4544]](../../sources/bibliography.md#s4544). It bought NUVIA for $1.4B in 2021, announced Oryon-based datacenter CPUs with NVLink Fusion at Computex 2025 [[S4517]](../../sources/bibliography.md#s4517), and added Ventana ([RISC-V](../../glossary.md#risc-v)) and Alphawave (connectivity) in December 2025 [[S4538]](../../sources/bibliography.md#s4538)[[S4516]](../../sources/bibliography.md#s4516)[[S4512]](../../sources/bibliography.md#s4512)[[S4513]](../../sources/bibliography.md#s4513). No 2026 shipments are confirmed 🔴 [[S90028]](../../sources/bibliography.md#s90028). Open questions: which socket it targets (NVIDIA-attached host or standalone) and how its RISC-V and Arm roadmaps divide.
+Qualcomm launched the 48-core Centriq 2400 in November 2017, then cut the unit from ~1,000 to ~50 people in 2018 [[S4542]](../../sources/bibliography.md#s4542)[[S4543]](../../sources/bibliography.md#s4543)[[S4544]](../../sources/bibliography.md#s4544). It bought NUVIA for $1.4B in 2021, announced Oryon-based datacenter CPUs with NVLink Fusion at Computex 2025 [[S4517]](../../sources/bibliography.md#s4517), and added Ventana ([RISC-V](../../glossary.md#risc-v)) and Alphawave (connectivity) in December 2025 [[S4538]](../../sources/bibliography.md#s4538)[[S4516]](../../sources/bibliography.md#s4516)[[S4512]](../../sources/bibliography.md#s4512)[[S4513]](../../sources/bibliography.md#s4513). No 2026 CPU shipments are confirmed 🔴 [[S90028]](../../sources/bibliography.md#s90028); Qualcomm guided Q1 FY2027 (Oct–Dec 2026) data-center revenue above $650M from custom-silicon shipments [[S91038]](../../sources/bibliography.md#s91038), and how much of that is CPUs is an open question. Open questions: which socket it targets (NVIDIA-attached host or standalone) and how its RISC-V and Arm roadmaps divide.
 
 > [!TIP]
 > **Worked example — why revenue share overstates Arm.** IDC's $58.7B of Q1 2026 non-x86 server revenue [[S4501]](../../sources/bibliography.md#s4501) equals ~14,700 racks at the ~$3.99M Morgan Stanley estimate for a GB300 NVL72 [[S332]](../../sources/bibliography.md#s332). Those racks hold ~530,000 Grace CPUs (36 each) [[S396]](../../sources/bibliography.md#s396), worth ~2% of rack cost ([value chain](value-chain-and-corp-dev.md)). The GPU carries the CPU along.
@@ -156,3 +156,7 @@ quadrantChart
 - [**S90003**](../../sources/bibliography.md#s90003) eWeek, *Everything Nvidia Just Announced at GTC 2026: 7 Chips, 5 Racks, 1 Giant Bet on Agentic AI*, 2026-03-17. [Link](https://www.eweek.com/news/nvidia-gtc-2026-ai-inference-vera-rubin-neuron/)
 - [**S90028**](../../sources/bibliography.md#s90028) TechRepublic, *Qualcomm unveils AI chips to rival Nvidia, AMD*, 2025-10-27. [Link](https://techrepublic.com/article/news-qualcomm-unveils-ai-chips-to-rival-nvidia-amd)
 - [**S90031**](../../sources/bibliography.md#s90031) ServeTheHome, *NVIDIA announces NVLink Fusion bringing NVLink to third-party CPUs and accelerators*, 2025-05-19. [Link](https://www.servethehome.com/nvidia-announces-nvlink-fusion-bringing-nvlink-to-third-party-cpus-and-accelerators/nvlink-fusion-partners/)
+- [**S91030**](../../sources/bibliography.md#s91030) AMD Newsroom, *AMD Reports Third Quarter 2026 Financial Results*, 2026-11-03. [Link](https://newsroom.amd.com/news/amd-reports-third-quarter-2026-earnings/)
+- [**S91038**](../../sources/bibliography.md#s91038) The Motley Fool, *QUALCOMM (QCOM) Q4 2026 Earnings Call Transcript*, 2026-11-04. [Link](https://www.fool.com/earnings/call-transcripts/2026/11/05/qualcomm-qcom-q4-2026-earnings-call-transcript/)
+- [**S91091**](../../sources/bibliography.md#s91091) Microsoft (Official Blog), *Ignite 2026: Building the frontier ecosystem*, 2026-11-17. [Link](https://blogs.microsoft.com/blog/2026/11/17/ignite-2026-building-the-frontier-ecosystem/)
+- [**S91092**](../../sources/bibliography.md#s91092) AMD Newsroom, *Microsoft Running Workload Validation with AMD Helios Rackscale Solution*, 2026-11-23. [Link](https://newsroom.amd.com/news/microsoft-running-workload-validation-amd-helios-rackscale-solution/)

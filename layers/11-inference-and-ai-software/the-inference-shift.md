@@ -1,13 +1,13 @@
 # The inference shift
 
-<sub>Layer 11 · Inference and AI software · ~8 min read · Last verified: 2026-11-05</sub>
+<sub>Layer 11 · Inference and AI software · ~8 min read · Last verified: 2026-12-03</sub>
 
 ## ⚡ The Executive Take
 
 - **Tokens per task, not users, drive demand.** A reasoning answer generates ~21× a chat reply's tokens; a 30-turn coding agent handles ~1,100× the total (Est.) [[S32025]](../../sources/bibliography.md#s32025). Google's monthly tokens grew ~134× in 18 months [[S32018]](../../sources/bibliography.md#s32018)[[S32020]](../../sources/bibliography.md#s32020).
 - **Inference is sold on a latency curve.** On DeepSeek-R1, GB300 [NVL72](../../glossary.md#nvl72) serves ~6,261 tokens/s per GPU at 50 tokens/s per user but ~562 at 100 [[S621]](../../sources/bibliography.md#s621). Faster tiers cost ~11× more per token (Est.) [[S622]](../../sources/bibliography.md#s622).
-- **Power is the binding budget.** At 50 tokens/s per user, GB300 NVL72 yields ~3.0M tokens/s per MW of all-in power vs ~225k for H200, ~13× [[S621]](../../sources/bibliography.md#s621)[[S622]](../../sources/bibliography.md#s622). 🟡 NVIDIA claims Vera Rubin plus Groq LPX raises tokens per watt 35× [[S113]](../../sources/bibliography.md#s113)[[S90003]](../../sources/bibliography.md#s90003).
-- **NVIDIA's last number: inference was >40% of Data Center revenue** for the year to Q2 FY2025, implying ≥$33B [[S11011]](../../sources/bibliography.md#s11011)[[S441]](../../sources/bibliography.md#s441). 🔴 At that share the latest year's $277.7B would hold ~$111B, but no split has been disclosed since [[S405]](../../sources/bibliography.md#s405).
+- **Power is the binding budget.** At 50 tokens/s per user, GB300 NVL72 yields ~3.0M tokens/s per MW of all-in power vs ~225k for H200, ~13× [[S621]](../../sources/bibliography.md#s621)[[S622]](../../sources/bibliography.md#s622). 🟡 NVIDIA claims Vera Rubin plus Groq LPX raises tokens per watt 35× [[S113]](../../sources/bibliography.md#s113)[[S90003]](../../sources/bibliography.md#s90003). MLPerf Endpoints v1.0 (2026-11-23) made provisioned-power measurement mandatory; NVIDIA claims >10× generational throughput per watt for Vera Rubin NVL72 on agentic inference, some entries provisional 🟡 [[S91069]](../../sources/bibliography.md#s91069)[[S91070]](../../sources/bibliography.md#s91070).
+- **NVIDIA's last number: inference was >40% of Data Center revenue** for the year to Q2 FY2025, implying ≥$33B [[S11011]](../../sources/bibliography.md#s11011)[[S441]](../../sources/bibliography.md#s441). 🔴 At that share the year to Q2 FY2027 ($277.7B) would hold ~$111B, but no split has been disclosed since [[S405]](../../sources/bibliography.md#s405); Q3 FY2027 Data Center revenue alone was $107.6B [[S91002]](../../sources/bibliography.md#s91002).
 - **Management now talks qualitatively.** It cites an "inflection in inference demand" and $1T of Blackwell plus Rubin demand through 2027 [[S409]](../../sources/bibliography.md#s409)[[S90001]](../../sources/bibliography.md#s90001).
 - **The bear point: inference is easier to contest than training.** Requests are independent and cost per token is easy to benchmark. Google's TPU served Qwen3.5 397B for ~$0.18 per million tokens vs ~$0.22 on B200 [[S625]](../../sources/bibliography.md#s625).
 
@@ -126,3 +126,6 @@ The split is soft. The same GPUs train and serve, and reinforcement-learning pos
 - [**S33020**](../../sources/bibliography.md#s33020) NVIDIA (Jensen Huang), *NVIDIA GTC 2025 keynote (Jensen Huang)*, 2025-03-18. [Link](https://www.nvidia.com/gtc/keynote/)
 - [**S90001**](../../sources/bibliography.md#s90001) The Star (Reuters), *Nvidia bets on AI inference as chip revenue opportunity hits $1 trillion (Reuters)*, 2026-03-17. [Link](https://www.thestar.com.my/tech/tech-news/2026/03/17/nvidia-bets-on-ai-inference-as-chip-revenue-opportunity-hits-1-trillion)
 - [**S90003**](../../sources/bibliography.md#s90003) eWeek, *Everything Nvidia Just Announced at GTC 2026: 7 Chips, 5 Racks, 1 Giant Bet on Agentic AI*, 2026-03-17. [Link](https://www.eweek.com/news/nvidia-gtc-2026-ai-inference-vera-rubin-neuron/)
+- [**S91002**](../../sources/bibliography.md#s91002) U.S. SEC (EDGAR), *NVIDIA Form 8-K exhibit: Q3 FY2027 press release*, 2026-11-17. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000088/q3fy27pr.htm)
+- [**S91069**](../../sources/bibliography.md#s91069) MLCommons, *MLPerf Endpoints v1.0: Testing AI Exactly How It's Used*, 2026-11-23. [Link](https://mlcommons.org/2026/11/mlperf-endpoints-how-to-submit/)
+- [**S91070**](../../sources/bibliography.md#s91070) NVIDIA Blog, *NVIDIA Sweeps MLPerf Training and Endpoints…*, 2026-11-23. [Link](https://blogs.nvidia.com/blog/mlperf-training-endpoints-vera-rubin/)

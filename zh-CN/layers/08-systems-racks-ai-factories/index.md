@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/08-systems-racks-ai-factories/index.md "English original")为准。
 
-<sub>第 08 层（共 12 层）· 芯片如何组成机架、机架如何组成 AI 工厂，以及为何电力如今决定节奏 · 约 8 分钟阅读 · 最后核实：2026-11-05</sub>
+<sub>第 08 层（共 12 层）· 芯片如何组成机架、机架如何组成 AI 工厂，以及为何电力如今决定节奏 · 约 8 分钟阅读 · 最后核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
@@ -89,7 +89,7 @@ mindmap
 | Q4 | 优势来源？ | 将芯片、NVLink、供电与散热整合进每年一代的机架设计，并有一个围绕该设计进行制造的 ODM 生态 [[S3014]](../../../sources/bibliography.md#s3014) | [历史与构建过程](history-and-how-built.md) |
 | Q5 | 最强挑战者？ | AMD Helios 机架（72 颗 MI455X、31 TB HBM4），2026 年下半年起供货；谷歌 TPU pod 达 9,216 颗芯片 [[S90021]](../../../sources/bibliography.md#s90021)[[S350]](../../../sources/bibliography.md#s350) | [竞争](competition.md) |
 | Q6 | 复制成本？ | 需要数年时间和数十亿美元：AMD 为 ZT Systems 的机架设计团队支付了 $4.9B [[S8527]](../../../sources/bibliography.md#s8527) | [历史与构建过程](history-and-how-built.md) |
-| Q7 | 路线图？ | Vera Rubin 于 2026 年第四季度上量；Kyber NVL144（约 600 kW）定于 2027 年下半年（有推迟的报道）；800 V 直流机柜排于 2027 年落地 [[S90009]](../../../sources/bibliography.md#s90009)[[S305]](../../../sources/bibliography.md#s305)[[S309]](../../../sources/bibliography.md#s309)[[S90063]](../../../sources/bibliography.md#s90063) | [路线图](roadmap.md) |
+| Q7 | 路线图？ | Vera Rubin 已出货（Q3 FY2027 约 $20B），2026 年第四季度上量；Kyber NVL144（约 600 kW）定于 2027 年下半年（有推迟的报道）；800 V 直流机柜排于 2027 年落地；轨道机架 Kyber Galaxy 自 2027 年起 🔴 [[S90009]](../../../sources/bibliography.md#s90009)[[S305]](../../../sources/bibliography.md#s305)[[S309]](../../../sources/bibliography.md#s309)[[S90063]](../../../sources/bibliography.md#s90063)[[S91001]](../../../sources/bibliography.md#s91001)[[S91017]](../../../sources/bibliography.md#s91017) | [路线图](roadmap.md) |
 | Q8 | 价值池与并购？ | 在 $50–60B 的 1 吉瓦工厂中英伟达约占 $35B；ODM 利润率约 2–3%；其余归电力、散热与设施供应商 [[S398]](../../../sources/bibliography.md#s398)[[S332]](../../../sources/bibliography.md#s332) | [价值链与企业发展](value-chain-and-corp-dev.md) |
 
 ## 本层页面
@@ -154,3 +154,5 @@ mindmap
 - [**S90021**](../../../sources/bibliography.md#s90021) Igor's Lab, *AMD Helios in production: MI455X, EPYC Venice and OpenAI challenge Nvidia AI racks*, 2026. [Link](https://www.igorslab.de/en/amd-helios-in-production-mi455x-epyc-venice-openai-challenge-nvidia-ai-racks/)
 - [**S90061**](../../../sources/bibliography.md#s90061) DatacenterDynamics, *NVIDIA prepares data center industry for 1MW racks and 800 volt DC power architectures*, 2025-10. [Link](https://www.datacenterdynamics.com/en/news/nvidia-prepares-data-center-industry-for-1mw-racks-and-800-volt-dc-power-architectures/)
 - [**S90063**](../../../sources/bibliography.md#s90063) Converge Digest, *The megawatt shift: NVIDIA's 800 VDC strategy*, 2026. [Link](https://convergedigest.com/the-megawatt-shift-nvidias-800-vdc-strategy/)
+- [**S91001**](../../../sources/bibliography.md#s91001) NVIDIA Newsroom, *NVIDIA Announces Financial Results for Third Quarter Fiscal 2027*, 2026-11-17. [Link](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027)
+- [**S91017**](../../../sources/bibliography.md#s91017) NVIDIA Blog, *NVIDIA's Ian Buck: America's AI Factories Are Being Built at Home and Headed to Orbit*, 2026-12-01. [Link](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/)

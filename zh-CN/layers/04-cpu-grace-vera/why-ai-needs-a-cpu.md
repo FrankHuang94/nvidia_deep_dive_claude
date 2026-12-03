@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/04-cpu-grace-vera/why-ai-needs-a-cpu.md "English original")为准。
 
-<sub>第 04 层 · CPU（Grace、Vera）· 阅读约 9 分钟 · 最近核实：2026-11-05</sub>
+<sub>第 04 层 · CPU（Grace、Vera）· 阅读约 9 分钟 · 最近核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
@@ -85,7 +85,7 @@ sequenceDiagram
 > **算例 —— 为一次 RL 训练配置 CPU。** 设想以每沙箱一个核心的方式让 22,500 个沙箱保持满载，这正是英伟达给出的单个 Vera 机架的数字（256 × 88 = 22,528 个核心）[[S4000]](../../../sources/bibliography.md#s4000)。一个 GB200 NVL72 机架有 36 × 72 = 2,592 个 Grace 核心 [[S396]](../../../sources/bibliography.md#s396)[[S129]](../../../sources/bibliography.md#s129)，且这些核心已在为各自的 GPU 服务，因此同样的负载需要 **约 8.7 个 GB200 机架**的主机核心。**结论：**在智能体规模下，专用 CPU 资源池优于借用 GPU 机架的主机；谁提供这个资源池，谁就能抢占一个新的 CPU 插槽市场。
 
 > [!WARNING]
-> **🐻 看空观点：**智能体工具在任何 CPU 上都能运行。Graviton5（192 核）、Cobalt 200（132 核）和 AMD 的 256 核 Venice 都已上市 [[S4022]](../../../sources/bibliography.md#s4022)[[S4024]](../../../sources/bibliography.md#s4024)[[S4028]](../../../sources/bibliography.md#s4028)；沙箱集群是 AI 技术栈中商品化程度最高的部分。
+> **🐻 看空观点：**智能体工具在任何 CPU 上都能运行。Graviton5（192 核）、Cobalt 200（132 核；虚拟机自 2026-11-17 起全面上市 [[S91091]](../../../sources/bibliography.md#s91091)）和 AMD 的 256 核 Venice 都已上市 [[S4022]](../../../sources/bibliography.md#s4022)[[S4024]](../../../sources/bibliography.md#s4024)[[S4028]](../../../sources/bibliography.md#s4028)；沙箱集群是 AI 技术栈中商品化程度最高的部分。
 
 ## 🎯 企业发展视角
 
@@ -124,3 +124,4 @@ sequenceDiagram
 - [**S32004**](../../../sources/bibliography.md#s32004) NVIDIA, *NVIDIA GB300 NVL72 / Blackwell Ultra (product page)*, 2025-03. [Link](https://www.nvidia.com/en-us/data-center/gb300-nvl72/)
 - [**S33022**](../../../sources/bibliography.md#s33022) NVIDIA Docs, *NVIDIA DGX H100 User Guide — Introduction (system specifications)*, 2023. [Link](https://docs.nvidia.com/dgx/dgxh100-user-guide/introduction-to-dgxh100.html)
 - [**S90003**](../../../sources/bibliography.md#s90003) eWeek, *Everything Nvidia Just Announced at GTC 2026: 7 Chips, 5 Racks, 1 Giant Bet on Agentic AI*, 2026-03-17. [Link](https://www.eweek.com/news/nvidia-gtc-2026-ai-inference-vera-rubin-neuron/)
+- [**S91091**](../../../sources/bibliography.md#s91091) Microsoft (Official Blog), *Ignite 2026: Building the frontier ecosystem*, 2026-11-17. [Link](https://blogs.microsoft.com/blog/2026/11/17/ignite-2026-building-the-frontier-ecosystem/)

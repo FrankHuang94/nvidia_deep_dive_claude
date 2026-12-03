@@ -1,6 +1,6 @@
 # 01 — The NVIDIA flywheel
 
-<sub>Chapter 01 · Four reinforcing loops, how strong each one is, and where each could break · ~28 min read · Last verified: 2026-11-05</sub>
+<sub>Chapter 01 · Four reinforcing loops, how strong each one is, and where each could break · ~28 min read · Last verified: 2026-12-03</sub>
 
 > [!NOTE]
 > **How to read this chapter.** A [flywheel](glossary.md#flywheel) is a set of reinforcing loops: each
@@ -12,28 +12,28 @@
 ## ⚡ The Executive Take
 
 - **One hub, four loops.** Revenue reached $215.9B in FY2026, ~43× FY2016's $5.0B [[S1]](sources/bibliography.md#s1)[[S400]](sources/bibliography.md#s400), with
-  Data Center at 90% of it [[S402]](sources/bibliography.md#s402); Q2 FY2027 revenue was $96.2B, +106% year on year, guided to
-  $108B for Q3 [[S405]](sources/bibliography.md#s405). Every loop below deposits into that hub or draws on it.
+  Data Center at 90% of it [[S402]](sources/bibliography.md#s402); Q3 FY2027 revenue was $115.8B, +103% year on year, and Q4 is
+  guided to $130B ± 3% [[S91001]](sources/bibliography.md#s91001). Every loop below deposits into that hub or draws on it.
 - **① Developer loop — big, but no longer accelerating.** NVIDIA's count of CUDA developers tripled
   from 2M (2020) to ~6M (2025) [[S529]](sources/bibliography.md#s529)[[S536]](sources/bibliography.md#s536), then stayed at ~6M in March 2026 [[S528]](sources/bibliography.md#s528); the
   open-source serving stack that now carries most inference ([vLLM](glossary.md#vllm), [SGLang](glossary.md#sglang)) runs on AMD, TPU and
   Ascend as well [[S580]](sources/bibliography.md#s580)[[S582]](sources/bibliography.md#s582).
 - **② Scale / R&D loop — the strongest today.** R&D rose ~14× to $18.5B in FY2026 while falling to
-  ~9% of revenue [[S401]](sources/bibliography.md#s401)[[S400]](sources/bibliography.md#s400), and supply and capacity commitments reached **$279B** in Q2 FY2027
-  [[S407]](sources/bibliography.md#s407) — about 5× TSMC's entire 2026 capex budget [[S35029]](sources/bibliography.md#s35029) — funding an annual cadence
-  (Blackwell Ultra 2025, Rubin 2026, Rubin Ultra 2027, Feynman 2028) [[S33020]](sources/bibliography.md#s33020)[[S502]](sources/bibliography.md#s502).
+  ~9% of revenue [[S401]](sources/bibliography.md#s401)[[S400]](sources/bibliography.md#s400), and supply and capacity commitments reached a reported **~$390B** in Q3
+  FY2027 (🟡; $279B in Q2) [[S91005]](sources/bibliography.md#s91005)[[S407]](sources/bibliography.md#s407) — about 7× TSMC's entire 2026 capex budget [[S35029]](sources/bibliography.md#s35029) — funding an
+  annual cadence (Blackwell Ultra 2025, Rubin 2026, Rubin Ultra 2027, Feynman 2028) [[S33020]](sources/bibliography.md#s33020)[[S502]](sources/bibliography.md#s502)[[S91004]](sources/bibliography.md#s91004).
 - **③ Full-stack loop — share of wallet is rising.** Networking revenue grew from $8.6B (FY2024) to
-  $31.4B (FY2026) [[S416]](sources/bibliography.md#s416)[[S402]](sources/bibliography.md#s402) and NVIDIA says it captures ~$35B of a $50–60B gigawatt AI factory
-  [[S398]](sources/bibliography.md#s398).
+  $31.4B (FY2026) [[S416]](sources/bibliography.md#s416)[[S402]](sources/bibliography.md#s402) and passed $21B in Q3 FY2027 alone [[S91004]](sources/bibliography.md#s91004); NVIDIA says it captures
+  ~$35B of a $50–60B gigawatt AI factory [[S398]](sources/bibliography.md#s398).
 - **④ Capital loop — the newest and most debated.** Since September 2025 NVIDIA has pledged ~$82B
   in equity stakes, licences and backstops (OpenAI ~$30B reported, Groq ~$20B reported, Anthropic up
   to $10B, CoreWeave $8.3B, Intel $5B) [[S480]](sources/bibliography.md#s480)[[S474]](sources/bibliography.md#s474)[[S469]](sources/bibliography.md#s469)[[S473]](sources/bibliography.md#s473)[[S472]](sources/bibliography.md#s472)[[S468]](sources/bibliography.md#s468) — the core of the
   [circular financing](glossary.md#circular-financing) critique [[S431]](sources/bibliography.md#s431)[[S449]](sources/bibliography.md#s449).
-- **Pricing power is the output that funds everything:** GAAP gross margin ~75% in Q2 FY2027
-  [[S405]](sources/bibliography.md#s405) versus 56% in FY2016 [[S400]](sources/bibliography.md#s400), on GPUs whose estimated build cost is ~20% of price
+- **Pricing power is the output that funds everything:** GAAP gross margin 74.8% in Q3 FY2027
+  [[S91001]](sources/bibliography.md#s91001) versus 56% in FY2016 [[S400]](sources/bibliography.md#s400), on GPUs whose estimated build cost is ~20% of price
   [[S35020]](sources/bibliography.md#s35020).
 - **The biggest risk is the coupling.** The loops share one hub, so a demand pause would hit all
-  four at once: $279B of commitments [[S407]](sources/bibliography.md#s407), $36B of AI-cloud capacity guarantees [[S407]](sources/bibliography.md#s407) and four
+  four at once: ~$390B of commitments (🟡) [[S91005]](sources/bibliography.md#s91005), $36B of AI-cloud capacity guarantees [[S407]](sources/bibliography.md#s407) and four
   direct customers at 61% of revenue (Q3 FY2026) [[S412]](sources/bibliography.md#s412) would turn the wheel into a brake. The last
   downturn cut gross margin to 43.5% in a single quarter [[S433]](sources/bibliography.md#s433).
 
@@ -58,7 +58,7 @@ flowchart LR
     A3 --> A4["Best delivered<br/>performance per $"]
   end
   subgraph B["② Scale / R&D loop"]
-    B1["R&D $18.5B<br/>commitments $279B"] --> B2["Annual cadence<br/>B300 · Rubin · Rubin Ultra"]
+    B1["R&D $18.5B<br/>commitments ~$390B"] --> B2["Annual cadence<br/>B300 · Rubin · Rubin Ultra"]
     B2 --> B3["Performance lead<br/>at each launch"]
     B3 --> B4["Pricing power<br/>GM ~75%"]
   end
@@ -94,7 +94,8 @@ increase from data centers:
 > or **$0.09 per dollar** [[S401]](sources/bibliography.md#s401); operating income was $130.4B, **$0.60 per dollar**; net income
 > $120.1B, **$0.56 per dollar** [[S1]](sources/bibliography.md#s1)[[S402]](sources/bibliography.md#s402). In the following six months NVIDIA pledged ~$82B to
 > customers, partners and suppliers (§5) — roughly **two-thirds of a year's net income** recycled
-> into the ecosystem, on top of ~$46B returned to shareholders in Q1–Q2 FY2027 [[S403]](sources/bibliography.md#s403)[[S405]](sources/bibliography.md#s405).
+> into the ecosystem, on top of ~$46B returned to shareholders in Q1–Q2 FY2027 and $28.1B more in Q3
+> [[S403]](sources/bibliography.md#s403)[[S405]](sources/bibliography.md#s405)[[S91001]](sources/bibliography.md#s91001).
 > That allocation is the flywheel made visible: R&D feeds loop ②, commitments feed loops ② and ④,
 > and the stakes feed loop ④.
 
@@ -107,7 +108,7 @@ two years:
 |---|---|---|---|---|
 | ① Developer | Registered CUDA developers | 2M (2020) [[S529]](sources/bibliography.md#s529) | ~6M (Mar 2026) [[S528]](sources/bibliography.md#s528) | Large, flattening |
 | ② Scale / R&D | R&D expense | $1.33B (FY2016) [[S400]](sources/bibliography.md#s400) | $18.5B (FY2026) [[S401]](sources/bibliography.md#s401) | ~14×, lower intensity |
-| ② Scale / R&D | Supply and capacity commitments | $4.79B (Q2 FY2022) [[S420]](sources/bibliography.md#s420) | $279B (Q2 FY2027) [[S407]](sources/bibliography.md#s407) | ~58× (line definitions differ across years [[S90092]](sources/bibliography.md#s90092)), now > a year of revenue |
+| ② Scale / R&D | Supply and capacity commitments | $4.79B (Q2 FY2022) [[S420]](sources/bibliography.md#s420) | ~$390B (Q3 FY2027, 🟡) [[S91005]](sources/bibliography.md#s91005) | ~81× (line definitions differ across years [[S90092]](sources/bibliography.md#s90092)), now ~1.8× FY2026 revenue |
 | ③ Full stack | Networking revenue | $8.6B (FY2024) [[S416]](sources/bibliography.md#s416) | $31.4B (FY2026) [[S402]](sources/bibliography.md#s402) | ~3.7×, ~20% of data center |
 | ④ Capital | Pledged stakes and backstops | ~$0.15B disclosed (2023) [[S481]](sources/bibliography.md#s481)[[S482]](sources/bibliography.md#s482) | ~$82B (Sep 2025–Feb 2026) [[S480]](sources/bibliography.md#s480)[[S474]](sources/bibliography.md#s474)[[S469]](sources/bibliography.md#s469) | New, and the most debated |
 
@@ -224,7 +225,7 @@ both the R&D and the supply bookings.
 ```mermaid
 flowchart LR
   R["Revenue + gross profit"] --> RD["R&D $18.5B (FY2026)<br/>~$10B per architecture"]
-  R --> PO["Supply and capacity commitments<br/>$279B (Q2 FY2027)"]
+  R --> PO["Supply and capacity commitments<br/>~$390B (Q3 FY2027)"]
   RD --> CAD["Annual cadence<br/>2024 · 2025 · 2026 · 2027 · 2028"]
   PO --> VOL["First and largest allocation<br/>~60% of 2026 CoWoS"]
   CAD --> LEAD["Performance lead at launch"]
@@ -268,14 +269,16 @@ timeline
 **Supply pre-commitments: the least visible, most powerful lever.** NVIDIA's
 [purchase obligations](glossary.md#purchase-obligations) — binding orders for wafers, memory,
 packaging and capacity — grew from $4.79B in Q2 FY2022 [[S420]](sources/bibliography.md#s420) to $95.2B at FY2026 year-end [[S401]](sources/bibliography.md#s401),
-$119B in Q1 FY2027 [[S404]](sources/bibliography.md#s404) and **$279B** in Q2 FY2027, mostly memory and manufacturing capacity for
-current and future architectures [[S407]](sources/bibliography.md#s407). The 10-K's $95.2B and the 10-Q's supply and capacity commitments
-are different line items, so the long series is indicative; the like-for-like step is $119B → $279B in one quarter [[S90092]](sources/bibliography.md#s90092).
+$119B in Q1 FY2027 [[S404]](sources/bibliography.md#s404), $279B in Q2, mostly memory and manufacturing capacity for current and future
+architectures [[S407]](sources/bibliography.md#s407), and a reported **~$390B** in Q3 FY2027, mainly multiyear memory purchases, with ~$203B
+reportedly due in FY2028 (🟡 until the Q3 10-Q is checked) [[S91005]](sources/bibliography.md#s91005)[[S91006]](sources/bibliography.md#s91006). Inventory rose to $39.7B for the Rubin ramp
+[[S91027]](sources/bibliography.md#s91027). The 10-K's $95.2B and the 10-Q's supply and capacity commitments are different line items, so the long
+series is indicative; the like-for-like steps are $119B → $279B → ~$390B in two quarters [[S90092]](sources/bibliography.md#s90092).
 
-![Two-panel chart. Left: NVIDIA purchase obligations rose from $4.8B in Q2FY22 to $279B in Q2FY27 while inventory reached $31.6B. Right: commitments were about 1.4 times quarterly revenue before the FY2023 inventory write-downs and are now 2.9 times, mostly memory and capacity for Rubin.](assets/charts/03-purchase-obligations-over-time.svg)
+![Two-panel chart. Left: NVIDIA purchase obligations rose from $4.8B in Q2FY22 to $390B in Q3FY27 while inventory reached $39.7B. Right: commitments were about 1.4 times quarterly revenue before the FY2023 inventory write-downs and are now 3.4 times, mostly memory and capacity for Rubin.](assets/charts/03-purchase-obligations-over-time.svg)
 
 > [!TIP]
-> **Worked example — commitments as a moat.** $279B of commitments [[S407]](sources/bibliography.md#s407) is about **5×** TSMC's
+> **Worked example — commitments as a moat.** ~$390B of commitments (🟡) [[S91005]](sources/bibliography.md#s91005) is about **7×** TSMC's
 > entire 2026 capital-spending budget of $52–56B [[S35029]](sources/bibliography.md#s35029), and press estimates give NVIDIA ~60% of
 > TSMC's 2026 [CoWoS](glossary.md#cowos) allocation (~595K wafers vs ~150K for Broadcom and ~105K for AMD) (🟡) [[S379]](sources/bibliography.md#s379).
 > The commitments are multi-year and include memory, so the comparison is about scale, not like for
@@ -285,17 +288,18 @@ are different line items, so the long series is indicative; the like-for-like st
 > and [Layer 03](layers/03-memory-packaging-supply-chain/index.md).
 
 **Pricing power is the loop's output.** Gross margin climbed from 56.1% in FY2016 to 75.0% in
-FY2025 [[S400]](sources/bibliography.md#s400)[[S416]](sources/bibliography.md#s416), held ~73–78% through the Blackwell ramp, and was ~75% in Q2 FY2027 [[S405]](sources/bibliography.md#s405).
+FY2025 [[S400]](sources/bibliography.md#s400)[[S416]](sources/bibliography.md#s416), held ~73–78% through the Blackwell ramp, and was 74.8% in Q3 FY2027, with a 71–72% trough
+guided for Q4 as Rubin ramps [[S91001]](sources/bibliography.md#s91001).
 Analyst estimates put the B200's build cost at ~$6,400 against a $30–40K price [[S35020]](sources/bibliography.md#s35020)[[S35026]](sources/bibliography.md#s35026).
 
-![Line chart of NVIDIA quarterly gross margin: GAAP margin bottomed at 43.5% in Q2FY23 (gaming inventory charges), rose above 75% during the Hopper ramp, dropped to 60.5% in Q1 FY2026 because of a $4.5B H20 export-control charge (71.3% non-GAAP excluding it), and was about 75% in Q2FY27.](assets/charts/13-gross-margin-trend.svg)
+![Line chart of NVIDIA quarterly gross margin: GAAP margin bottomed at 43.5% in Q2FY23 (gaming inventory charges), rose above 75% during the Hopper ramp, dropped to 60.5% in Q1 FY2026 because of a $4.5B H20 export-control charge (71.3% non-GAAP excluding it), and was about 75% in Q3FY27.](assets/charts/13-gross-margin-trend.svg)
 
 > [!WARNING]
 > **Where loop ② could break.** The same commitments that lock rivals out lock NVIDIA in. When demand
 > paused in 2022, NVIDIA took charges for inventory and for obligations in excess of demand
 > (~$348M in Q3 FY2023 alone) [[S421]](sources/bibliography.md#s421) and gross margin fell to 43.5% [[S433]](sources/bibliography.md#s433); the $4.5B H20 charge in
-> Q1 FY2026 showed the same mechanism triggered by export policy [[S444]](sources/bibliography.md#s444). Today's commitments are ~30×
-> the $9.2B outstanding in Q2 FY2023 [[S420]](sources/bibliography.md#s420)[[S407]](sources/bibliography.md#s407). Other break points: a slipped generation (the reported Kyber delay [[S507]](sources/bibliography.md#s507), Rubin's trimmed
+> Q1 FY2026 showed the same mechanism triggered by export policy [[S444]](sources/bibliography.md#s444). Today's commitments are ~42×
+> the $9.2B outstanding in Q2 FY2023 (🟡) [[S420]](sources/bibliography.md#s420)[[S91005]](sources/bibliography.md#s91005). Other break points: a slipped generation (the reported Kyber delay [[S507]](sources/bibliography.md#s507), Rubin's trimmed
 > [HBM4](glossary.md#hbm4) bandwidth spec [[S103]](sources/bibliography.md#s103)[[S104]](sources/bibliography.md#s104)) or a rival matching the cadence — AMD has committed to an annual
 > Instinct cadence (MI400 2026, MI500 2027) [[S545]](sources/bibliography.md#s545). Depth: [Layer 02](layers/02-gpu-silicon/roadmap.md),
 > [17 — Roadmap](cross-cutting/17-roadmap-2025-2028.md).
@@ -324,10 +328,11 @@ flowchart LR
 
 The best single measure is networking. It grew from $8.6B in FY2024 to $31.4B in FY2026 [[S416]](sources/bibliography.md#s416)[[S402]](sources/bibliography.md#s402)
 and reached $14.8B in Q1 FY2027 alone (+199% year on year) [[S409]](sources/bibliography.md#s409); in Q2 FY2027 it grew another 18%
-sequentially, with [Spectrum-X](glossary.md#spectrum-x) Ethernet revenue up 2.6× year on year [[S408]](sources/bibliography.md#s408). That business came largely from the $6.9B Mellanox acquisition announced in 2019
+sequentially, with [Spectrum-X](glossary.md#spectrum-x) Ethernet revenue up 2.6× year on year [[S408]](sources/bibliography.md#s408), and in Q3 it passed $21B, ~20% of
+Data Center [[S91004]](sources/bibliography.md#s91004). That business came largely from the $6.9B Mellanox acquisition announced in 2019
 [[S464]](sources/bibliography.md#s464) (see [CS1](case-studies/CS1-mellanox-the-best-deal.md)).
 
-![Two-panel chart. Left: NVIDIA quarterly networking revenue from $0.9B (est.) in Q1FY24 to about $17.5B in Q2FY27, 5.5 times Q1FY25. Right: networking share of Data Center fell to 8% during the Blackwell compute ramp then rose to about 20% as NVLink, Spectrum-X and InfiniBand scaled.](assets/charts/06-networking-revenue-and-share.svg)
+![Two-panel chart. Left: NVIDIA quarterly networking revenue from $0.9B (est.) in Q1FY24 to about $21.0B in Q3FY27, 6.6 times Q1FY25. Right: networking share of Data Center fell to 8% during the Blackwell compute ramp then rose to about 20% as NVLink, Spectrum-X and InfiniBand scaled.](assets/charts/06-networking-revenue-and-share.svg)
 
 > [!TIP]
 > **Worked example — share of wallet in a gigawatt.** NVIDIA's CEO put the cost of a 1 GW AI factory
@@ -406,7 +411,9 @@ The pace changed in late 2025. In roughly six months NVIDIA announced:
 - **AI labs:** a letter of intent to invest up to $100B in OpenAI as 10 GW of NVIDIA systems are
   deployed [[S467]](sources/bibliography.md#s467), reportedly replaced by a ~$30B investment in OpenAI's 2026 round (🟡) [[S480]](sources/bibliography.md#s480);
   up to $10B in Anthropic, alongside Microsoft's up to $5B, with Anthropic committing to up to 1 GW
-  of NVIDIA systems [[S469]](sources/bibliography.md#s469); up to $2B in xAI and up to $1B in Poolside (🟡) [[S483]](sources/bibliography.md#s483).
+  of NVIDIA systems [[S469]](sources/bibliography.md#s469); up to $2B in xAI and up to $1B in Poolside (🟡) [[S483]](sources/bibliography.md#s483). Later, at Anthropic's
+  2026-11-18 IPO, NVIDIA reportedly bought ~$10B of non-voting Class N shares (🟡) [[S91024]](sources/bibliography.md#s91024); by October 2026 its
+  non-marketable stakes had reportedly reached ~$65.5B (🟡) [[S91021]](sources/bibliography.md#s91021).
 - **Neoclouds and capacity:** a $6.3B agreement obliging NVIDIA to buy CoreWeave's unsold capacity
   through April 2032 [[S473]](sources/bibliography.md#s473) and a further $2B CoreWeave stake [[S472]](sources/bibliography.md#s472); a ~$1.5B GPU lease-back with
   Lambda (🟡) [[S483]](sources/bibliography.md#s483); and, by Q2 FY2027, **$36B of AI-cloud agreements** under which NVIDIA buys
@@ -432,7 +439,7 @@ The pace changed in late 2025. In roughly six months NVIDIA announced:
 companies whose ability to pay depends on NVIDIA's money or guarantees, so reported growth overstates
 independent demand. (2) *Hidden leverage:* backstops and capacity guarantees ($6.3B CoreWeave; $36B
 AI-cloud agreements) are contingent liabilities that crystallize exactly when demand weakens [[S473]](sources/bibliography.md#s473)[[S407]](sources/bibliography.md#s407);
-Michael Burry called the $95B of purchase obligations "troubling" [[S431]](sources/bibliography.md#s431) before the broader 10-Q commitments line reached $279B (a different line item [[S90092]](sources/bibliography.md#s90092)),
+Michael Burry called the $95B of purchase obligations "troubling" [[S431]](sources/bibliography.md#s431) before the broader 10-Q commitments line reached $279B in Q2 and a reported ~$390B in Q3 (a different line item [[S90092]](sources/bibliography.md#s90092)[[S91005]](sources/bibliography.md#s91005)),
 and a secondary tally of the Q2 FY2027 10-Q counts $366B of total future commitments [[S430]](sources/bibliography.md#s430)[[S449]](sources/bibliography.md#s449).
 (3) *Earnings quality:* Q1 FY2027 net income included ~$15.9B of other income, largely unrealized
 gains on equity stakes such as Intel [[S403]](sources/bibliography.md#s403) — the stakes rise when NVIDIA's ecosystem news is good,
@@ -445,18 +452,18 @@ mostly OEMs and ODMs building for hyperscalers, were 61% of Q3 FY2026 revenue [[
 > **🐂 Bull view.** The pledges total ~$82B against $120B of FY2026 net income [[S1]](sources/bibliography.md#s1) and are spread
 > across the whole ecosystem; most are equity in fast-growing companies, not loans. NVIDIA is
 > seeding the customers, neoclouds and partners that diversify it *away* from four hyperscalers, at
-> a time when the hyperscalers themselves plan ~$558B of 2026 capex (raised from ~$505B in their first guides) [[S12518]](sources/bibliography.md#s12518)[[S12519]](sources/bibliography.md#s12519) [[S460]](sources/bibliography.md#s460)[[S461]](sources/bibliography.md#s461)[[S462]](sources/bibliography.md#s462). A vendor with
+> a time when Alphabet, Amazon and Meta plan ~$560B of 2026 capex (raised from ~$505B in their first guides) [[S12518]](sources/bibliography.md#s12518)[[S12519]](sources/bibliography.md#s12519)[[S91094]](sources/bibliography.md#s91094) [[S460]](sources/bibliography.md#s460)[[S461]](sources/bibliography.md#s461)[[S462]](sources/bibliography.md#s462). A vendor with
 > ~75% gross margins can afford to subsidize adoption the way platform companies always have.
 
 > [!WARNING]
 > **🐻 Bear view.** Loop ④ is the one loop that converts NVIDIA's *cyclical* risk into *balance-sheet*
 > risk. In a downturn the investee labs and neoclouds cut orders, the capacity guarantees are called,
-> the equity stakes are marked down, and the $279B of supply commitments come due — all at once. The
+> the equity stakes are marked down, and the ~$390B of supply commitments come due — all at once. The
 > 2022 bust, at a fraction of today's exposure, cut gross margin by ~22 points in one quarter, from
 > 65.5% to 43.5% [[S432]](sources/bibliography.md#s432)[[S433]](sources/bibliography.md#s433). See [18 — Vulnerabilities and bear case](cross-cutting/18-vulnerabilities-and-bear-case.md)
 > and [Layer 13 — Ecosystem, GTM and capital](layers/13-ecosystem-gtm-and-capital/index.md).
 
-![Line chart of hyperscaler capital expenditure 2022–2026: Alphabet, Amazon and Meta together rise from $127B in 2022 to about $505B in their first 2026 guides (Amazon ~$200B, Alphabet ~$180B midpoint, Meta ~$125B midpoint), since raised to about $558B by October 2026; Microsoft reached $65B in FY2025 and Oracle guided about $50B for FY2026.](assets/charts/18-hyperscaler-capex-trend.svg)
+![Line chart of hyperscaler capital expenditure 2022–2026: Alphabet, Amazon and Meta together rise from $127B in 2022 to about $505B in their first 2026 guides (Amazon ~$200B, Alphabet ~$180B midpoint, Meta ~$125B midpoint), since raised to about $560B by October 2026; Microsoft reached $65B in FY2025 and Oracle guided about $50B for FY2026.](assets/charts/18-hyperscaler-capex-trend.svg)
 
 <details>
 <summary>🔧 Under the hood: how stakes and backstops show up in NVIDIA's accounts</summary>
@@ -487,7 +494,7 @@ coupling is the moat — a rival must replicate four loops, not one — and also
 | Loop | Strength today | Main threat | Threat level | Leading indicator to watch |
 |---|---|---|---|---|
 | ① Developer / software | 🟩 ~6M developers, 1B+ GPUs, CUDA-first research [[S528]](sources/bibliography.md#s528)[[S529]](sources/bibliography.md#s529) | Framework abstraction (PyTorch, Triton, vLLM, TorchTPU) [[S580]](sources/bibliography.md#s580)[[S553]](sources/bibliography.md#s553) | 🟨 Rising | Developer count; share of vLLM/SGLang traffic on non-NVIDIA hardware |
-| ② Scale / R&D | 🟩 $18.5B R&D, $279B commitments, annual cadence [[S401]](sources/bibliography.md#s401)[[S407]](sources/bibliography.md#s407) | Demand pause → write-downs; cadence slips; AMD matching cadence [[S421]](sources/bibliography.md#s421)[[S507]](sources/bibliography.md#s507)[[S545]](sources/bibliography.md#s545) | 🟨 Moderate, high impact | Purchase obligations ÷ revenue; inventory; gross margin |
+| ② Scale / R&D | 🟩 $18.5B R&D, ~$390B commitments (🟡), annual cadence [[S401]](sources/bibliography.md#s401)[[S91005]](sources/bibliography.md#s91005) | Demand pause → write-downs; cadence slips; AMD matching cadence [[S421]](sources/bibliography.md#s421)[[S507]](sources/bibliography.md#s507)[[S545]](sources/bibliography.md#s545) | 🟨 Moderate, high impact | Purchase obligations ÷ revenue; inventory; gross margin |
 | ③ Full stack / systems | 🟩 Networking $31.4B; ~$35B per GW [[S402]](sources/bibliography.md#s402)[[S398]](sources/bibliography.md#s398) | Custom ASIC racks; UALink, UEC, ESUN [[S550]](sources/bibliography.md#s550)[[S556]](sources/bibliography.md#s556)[[S573]](sources/bibliography.md#s573)[[S576]](sources/bibliography.md#s576) | 🟨 Rising | Networking share of DC revenue; NVLink Fusion adopters |
 | ④ Capital / ecosystem | 🟨 ~$82B pledged; $36B capacity guarantees [[S407]](sources/bibliography.md#s407) | Circular-financing unwind; customer concentration 61% [[S412]](sources/bibliography.md#s412)[[S431]](sources/bibliography.md#s431) | 🟥 High | Backstops called; equity marks; investee order growth |
 
@@ -512,7 +519,7 @@ quadrantChart
 > **The one thing to remember.** NVIDIA's advantage is not any single loop — each can be attacked —
 > but the fact that all four run through one hub of revenue and ~75% gross margin. That makes the
 > system self-funding in a boom and **correlated in a bust**: the loop that looks newest (capital)
-> and the one that looks strongest (scale, via $279B of commitments) are the two that would amplify
+> and the one that looks strongest (scale, via ~$390B of commitments) are the two that would amplify
 > a downturn.
 
 <details>
@@ -523,7 +530,7 @@ quadrantChart
   TPUs or Trainium), or if inference shifts to compiled, hardware-neutral graphs where kernel tuning
   is automated. Indicator: framework release notes listing non-NVIDIA targets as tier one.
 - **Loop ② stalls** if hyperscaler capex flattens (it was guided to ~$505B for 2026 across three
-  companies [[S460]](sources/bibliography.md#s460)[[S461]](sources/bibliography.md#s461)[[S462]](sources/bibliography.md#s462), since raised to ~$558B [[S12518]](sources/bibliography.md#s12518)) while commitments are fixed, or if a generation slips by a year —
+  companies [[S460]](sources/bibliography.md#s460)[[S461]](sources/bibliography.md#s461)[[S462]](sources/bibliography.md#s462), since raised to ~$560B [[S12518]](sources/bibliography.md#s12518)[[S91094]](sources/bibliography.md#s91094)) while commitments are fixed, or if a generation slips by a year —
   customers then wait instead of buying the current part.
 - **Loop ③ stalls** if Ethernet-based scale-up ([UEC](glossary.md#ultra-ethernet) 1.1, ESUN) reaches NVLink-class latency at lower
   cost, letting buyers mix GPUs and ASICs in one fabric; NVIDIA's counter is to open NVLink itself
@@ -542,7 +549,7 @@ turn. The table sets out the entry ticket per loop, using NVIDIA's numbers as th
 | Loop | What a rival must build | NVIDIA's benchmark | Est. time / cost to replicate (🔴 repo judgement) | Closest challenger today |
 |---|---|---|---|---|
 | ① Developer | Compiler, tuned libraries, tools, and a research default | ~19 years of CUDA (June 2007 →) and ~6M developers [[S525]](sources/bibliography.md#s525)[[S528]](sources/bibliography.md#s528) | 5–10 years unless frameworks abstract it away; several $B a year of software engineering | Google (JAX/XLA native on TPU) [[S577]](sources/bibliography.md#s577); AMD ROCm [[S586]](sources/bibliography.md#s586) |
-| ② Scale / R&D | Annual architecture cadence plus multi-year supply bookings | R&D $18.5B a year; ~$10B per architecture; $279B commitments [[S401]](sources/bibliography.md#s401)[[S35028]](sources/bibliography.md#s35028)[[S407]](sources/bibliography.md#s407) | Only possible with $20B+ of annual AI revenue to fund it | AMD (annual cadence, MI400 2026, MI500 2027) [[S545]](sources/bibliography.md#s545); Google TPU 8 [[S550]](sources/bibliography.md#s550) |
+| ② Scale / R&D | Annual architecture cadence plus multi-year supply bookings | R&D $18.5B a year; ~$10B per architecture; ~$390B commitments (🟡) [[S401]](sources/bibliography.md#s401)[[S35028]](sources/bibliography.md#s35028)[[S91005]](sources/bibliography.md#s91005) | Only possible with $20B+ of annual AI revenue to fund it | AMD (annual cadence, MI400 2026, MI500 2027) [[S545]](sources/bibliography.md#s545); Google TPU 8 [[S550]](sources/bibliography.md#s550) |
 | ③ Full stack | Scale-up fabric, NICs and switches, rack design, serving software | Networking $31.4B in FY2026; Mellanox bought for $6.9B [[S402]](sources/bibliography.md#s402)[[S464]](sources/bibliography.md#s464) | 3–5 years; buy or partner for networking | AMD Helios with Pensando [[S538]](sources/bibliography.md#s538); Broadcom Tomahawk 6 plus custom XPUs [[S570]](sources/bibliography.md#s570)[[S174]](sources/bibliography.md#s174) |
 | ④ Capital | A balance sheet able to seed customers and guarantee capacity | ~$82B pledged in six months (§5) | Only hyperscale-scale balance sheets | Microsoft and Amazon (stakes in Anthropic and OpenAI) [[S469]](sources/bibliography.md#s469)[[S480]](sources/bibliography.md#s480); Google (TPUs for Anthropic) [[S547]](sources/bibliography.md#s547) |
 
@@ -579,7 +586,7 @@ turn. The table sets out the entry ticket per loop, using NVIDIA's numbers as th
    large AI buyers are *not* financially tied to NVIDIA, and what would a credible second-source
    relationship with them look like (cf. AMD–OpenAI, up to 6 GW [[S546]](sources/bibliography.md#s546))?
 4. **Supply is a competitive weapon.** With ~60% of 2026 CoWoS reportedly allocated to NVIDIA [[S379]](sources/bibliography.md#s379)
-   and $279B of commitments [[S407]](sources/bibliography.md#s407), what memory and packaging capacity can an entrant actually secure
+   and a reported ~$390B of commitments [[S91005]](sources/bibliography.md#s91005), what memory and packaging capacity can an entrant actually secure
    for 2027–2028, and is a supply partnership (HBM maker, OSAT, foundry) worth more than a design
    acquisition?
 5. **Watch the coupling indicators, not the headlines:** purchase obligations ÷ revenue, inventory,
@@ -706,3 +713,11 @@ turn. The table sets out the entry ticket per loop, using NVIDIA's numbers as th
 - [**S35028**](sources/bibliography.md#s35028) TweakTown, *NVIDIA spent $10 billion on developing its next-generation Blackwell GPU*, 2024-03. [Link](https://www.tweaktown.com/news/96987/nvidia-spent-10-billion-on-developing-its-next-generation-blackwell-gpu/index.html)
 - [**S35029**](sources/bibliography.md#s35029) Star Tribune (Associated Press), *Taiwan computer chip maker TSMC to expand investment as profit jumps 35%*, 2026-01-15. [Link](https://www.startribune.com/taiwan-computer-chip-maker-tsmcs-to-expand-investment-as-profit-jumps-35/601564518)
 - [**S90092**](sources/bibliography.md#s90092) Nasdaq (Motley Fool), *Nvidia's supply commitments more than doubled to $279 billion: here's what it does to the stock*, 2026-09. [Link](https://www.nasdaq.com/articles/nvidias-supply-commitments-more-doubled-279-billion-heres-what-it-does-stock)
+- [**S91001**](sources/bibliography.md#s91001) NVIDIA Newsroom, *NVIDIA Announces Financial Results for Third Quarter Fiscal 2027*, 2026-11-17. [Link](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027)
+- [**S91004**](sources/bibliography.md#s91004) Yahoo Finance, *NVIDIA (NVDA) Q3 2027 Earnings Call Transcript*, 2026-11-18. [Link](https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-q3-2027-earnings-152811353.html)
+- [**S91005**](sources/bibliography.md#s91005) Carrying Value (Substack), *Nvidia's Quarter: A First Read, While We Wait for the 10-Q*, 2026-11-18. [Link](https://carryingvalue.substack.com/p/nvidias-quarter-a-first-read-while)
+- [**S91006**](sources/bibliography.md#s91006) BigGo Finance, *NVIDIA Q3 FY2027 Earnings: $115.8B Revenue and Guidance (summary of call)*, 2026-11-17. [Link](https://finance.biggo.com/news/US_NVDA_2026-11-17)
+- [**S91021**](sources/bibliography.md#s91021) TechCrunch, *Nvidia's startup stakes ballooned to $65B but Huang's exit puts future deals in doubt*, 2026-11-17. [Link](https://techcrunch.com/2026/11/17/nvidias-startup-stakes-ballooned-to-65b-but-huangs-exit-puts-future-deals-in-doubt/)
+- [**S91024**](sources/bibliography.md#s91024) Futurum Group, *Anthropic IPO makes its biggest suppliers shareholders*, 2026-11-19. [Link](https://futurumgroup.com/insights/anthropic-ipo-makes-its-biggest-suppliers-shareholders/)
+- [**S91027**](sources/bibliography.md#s91027) MarketScreener (copy of NVIDIA CFO commentary) (Colette Kress), *NVIDIA: Third Quarter 2027 CFO Commentary*, 2026-11-17. [Link](https://www.marketscreener.com/news/nvidia-third-quarter-2027-cfo-commentary-ce785edcdc81f420)
+- [**S91094**](sources/bibliography.md#s91094) U.S. SEC (EDGAR), *Meta Q3 2026 results (8-K Ex. 99.1)*, 2026-10-29. [Link](https://www.sec.gov/Archives/edgar/data/0001326801/000162828026066700/meta-09302026xexhibit991.htm)

@@ -3,14 +3,14 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/12-orchestration-and-cloud-services/competition.md "English original")为准。
 
-<sub>第 12 层 · 编排与云服务 · 约 13 分钟阅读 · 最后核实：2026-11-05</sub>
+<sub>第 12 层 · 编排与云服务 · 约 13 分钟阅读 · 最后核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
 - **英伟达在这一层参与竞争，却并不拥有一朵云。** 它在 2025 年将 [DGX Cloud](../../glossary.md#dgx-cloud) 转为内部使用；[DGX Cloud Lepton](../../glossary.md#dgx-cloud-lepton) 则把开发者导流至合作伙伴的 GPU 🟡 [[S90068]](../../../sources/bibliography.md#s90068)[[S12009]](../../../sources/bibliography.md#s12009)。
 - **它把软件免费送出，把 GPU 利润留给自己：** [KAI Scheduler](../../glossary.md#kai-scheduler)（2025 年）和整个 [Run:ai](../../glossary.md#run-ai) 平台（2026 年 10 月）均已开源，[Slurm](../../glossary.md#slurm) 在英伟达旗下也保持厂商中立 [[S12509]](../../../sources/bibliography.md#s12509)[[S12510]](../../../sources/bibliography.md#s12510)[[S12000]](../../../sources/bibliography.md#s12000)。
-- **[Q5 · 最强挑战者]** [超大规模云厂商](../../glossary.md#hyperscaler)的垂直一体化云掌握客户、容量以及第二种加速器：Anthropic 拥有最多 100 万颗谷歌 TPU，并在 Project Rainier 中使用约 50 万颗 Trainium2 [[S90026]](../../../sources/bibliography.md#s90026)[[S90034]](../../../sources/bibliography.md#s90034)。
-- **即便是对手也在购买英伟达算力：** 微软的 Maia 200 规模尚小，而微软已与纯英伟达的[新兴云服务商（neocloud）](../../glossary.md#neocloud)签订了超过 $60B 的租赁合同 🟡 [[S90044]](../../../sources/bibliography.md#s90044)[[S12526]](../../../sources/bibliography.md#s12526)。
+- **[Q5 · 最强挑战者]** [超大规模云厂商](../../glossary.md#hyperscaler)的垂直一体化云掌握客户、容量以及第二种加速器：Anthropic 拥有最多 100 万颗谷歌 TPU，Claude 如今运行在超过 100 万颗 Trainium2 上，高于 Project Rainier 中的约 50 万颗 [[S90026]](../../../sources/bibliography.md#s90026)[[S90034]](../../../sources/bibliography.md#s90034)[[S91077]](../../../sources/bibliography.md#s91077)。
+- **即便是对手也在购买英伟达算力：** 微软的 Maia 200 规模尚小，而微软已与纯英伟达的[新兴云服务商（neocloud）](../../glossary.md#neocloud)签订了超过 $60B 的租赁合同，但如今计划减少合作的新兴云服务商数量 🟡 [[S90044]](../../../sources/bibliography.md#s90044)[[S12526]](../../../sources/bibliography.md#s12526)[[S91093]](../../../sources/bibliography.md#s91093)。
 - **CoreWeave 是最强的独立技术栈：** 拥有 $104.2B 的[收入积压（revenue backlog）](../../glossary.md#revenue-backlog)，并收购了 Weights & Biases（约 $1.7B）。但其机群全部采用英伟达 GPU，且由英伟达提供兜底承诺 [[S12500]](../../../sources/bibliography.md#s12500)[[S12507]](../../../sources/bibliography.md#s12507)[[S90067]](../../../sources/bibliography.md#s90067)。
 - **看空情景：** 如果超大规模云厂商把工作负载引向自研芯片，英伟达的杠杆（供货分配、股权、市场平台）将无法把客户争取回来。
 
@@ -32,7 +32,7 @@
 <sub>评级为本资料库的判断 🔴；上方热力图涵盖全部九家对手，来源见 `data/l12_competitor_verdicts.csv`。</sub>
 
 > [!TIP]
-> **算例 —— 这个对手同时也是新兴云服务商的最大客户。** 截至 2025 年 11 月，微软已签订超过 $60B 的多年期新兴云服务商租赁合同：Nscale 约 $23B（约 200,000 颗 GB300 GPU）、Nebius $17.4B（最高 $19.4B）以及 IREN $9.7B 🟡 [[S12526]](../../../sources/bibliography.md#s12526)。即便分摊到数年，这仍相当于微软 2026 日历年约 $175B 资本开支指引的约三分之一 🟡 [[S12518]](../../../sources/bibliography.md#s12518)。这些容量基于英伟达 GPU。一家超大规模云厂商可以在芯片上（Maia）与英伟达竞争，同时又是它最大的间接买家之一。
+> **算例 —— 这个对手同时也是新兴云服务商的最大客户。** 截至 2025 年 11 月，微软已签订超过 $60B 的多年期新兴云服务商租赁合同：Nscale 约 $23B（约 200,000 颗 GB300 GPU）、Nebius $17.4B（最高 $19.4B）以及 IREN $9.7B 🟡 [[S12526]](../../../sources/bibliography.md#s12526)。即便分摊到数年，这仍相当于微软 2026 日历年资本开支（7 月约 $175B，10 月约 $170B）的约三分之一 🟡 [[S12518]](../../../sources/bibliography.md#s12518)[[S12519]](../../../sources/bibliography.md#s12519)。2026 年 11 月，CNBC 报道称微软计划减少合作的新兴云服务商数量 🟡 [[S91093]](../../../sources/bibliography.md#s91093)。这些容量基于英伟达 GPU。一家超大规模云厂商可以在芯片上（Maia）与英伟达竞争，同时又是它最大的间接买家之一。
 
 <details>
 <summary>🔧 技术细节：GPU 调度器实际上在决定什么</summary>
@@ -45,11 +45,11 @@
 
 ### 超大规模云厂商的垂直一体化云：最强挑战者
 
-**[Q5 · 最强挑战者]** AWS、谷歌和微软是英伟达最大的客户（在 Q2 FY2027 $89.0B 的数据中心收入中，超大规模云厂商约占 $48.7B 🟡），也是其最全面的对手 [[S406]](../../../sources/bibliography.md#s406)[[S405]](../../../sources/bibliography.md#s405)：
+**[Q5 · 最强挑战者]** AWS、谷歌和微软是英伟达最大的客户（在 Q3 FY2027 $107.6B 的数据中心收入中，超大规模云厂商约占 $60.1B），也是其最全面的对手 [[S91002]](../../../sources/bibliography.md#s91002)：
 
-- **AWS：** Trainium3 已正式商用（2025 年 12 月）；Trainium4 将支持 [NVLink](../../glossary.md#nvlink) Fusion；Project Rainier 中部署了约 50 万颗 Trainium2 [[S90034]](../../../sources/bibliography.md#s90034)[[S90035]](../../../sources/bibliography.md#s90035)。
-- **谷歌：** 为 Anthropic 提供最多 100 万颗 TPU（2026 年超过 1 GW），向 Meta 出租 TPU，并向客户数据中心销售 TPU 🟡 [[S90026]](../../../sources/bibliography.md#s90026)[[S90025]](../../../sources/bibliography.md#s90025)[[S90027]](../../../sources/bibliography.md#s90027)。
-- **微软：** Maia 200 用于运行 Copilot；Maia 300 及吉瓦级部署计划自 2027 年起推进 🟡 [[S90044]](../../../sources/bibliography.md#s90044)[[S90046]](../../../sources/bibliography.md#s90046)[[S90045]](../../../sources/bibliography.md#s90045)。
+- **AWS：** Trainium3 已正式商用（2025 年 12 月）；Trainium4 将支持 [NVLink](../../glossary.md#nvlink) Fusion，AWS 如今的目标是其算力达到 Trainium3 的 10 倍，于 2027 年下半年推出；Claude 运行在超过 100 万颗 Trainium2 上；亚马逊计划自 2027 年底起在 AWS 之外销售 Trainium [[S90034]](../../../sources/bibliography.md#s90034)[[S90035]](../../../sources/bibliography.md#s90035)[[S91077]](../../../sources/bibliography.md#s91077)[[S91082]](../../../sources/bibliography.md#s91082)。AWS 也于 2026-12-01 正式推出了其首批 Vera Rubin 实例（P7） [[S91079]](../../../sources/bibliography.md#s91079)。
+- **谷歌：** 为 Anthropic 提供最多 100 万颗 TPU（2026 年超过 1 GW），向 Meta 出租 TPU，并向客户数据中心销售 TPU 🟡 [[S90026]](../../../sources/bibliography.md#s90026)[[S90025]](../../../sources/bibliography.md#s90025)[[S90027]](../../../sources/bibliography.md#s90027)。据报道，Meta 即将从谷歌与黑石（Blackstone）的合资企业 Crux AI 租用约 375 MW 的 TPU 算力（尚未签约）🟡 [[S91089]](../../../sources/bibliography.md#s91089)[[S91090]](../../../sources/bibliography.md#s91090)。
+- **微软：** Maia 200 用于运行 Copilot；Maia 300 及吉瓦级部署计划自 2027 年起推进 🟡 [[S90044]](../../../sources/bibliography.md#s90044)[[S90046]](../../../sources/bibliography.md#s90046)[[S90045]](../../../sources/bibliography.md#s90045)。Ignite 大会（2026-11-17）未公布 Maia 新规格，微软已在实验室为首个 AMD Helios 机架通电，用于验证 [[S91091]](../../../sources/bibliography.md#s91091)[[S91092]](../../../sources/bibliography.md#s91092)。
 
 **它们最有力的论点：** 账单掌握在云厂商手中。在 Bedrock、Vertex AI 或 Foundry 背后，由服务商决定用哪种芯片，而英伟达的任何杠杆都触及不到这一选择。
 
@@ -100,10 +100,10 @@ quadrantChart
 <sub>定位为本资料库的判断 🔴。英伟达是“需求路由者”：它在不拥有太多容量的情况下引导工作负载的流向（供货分配、Lepton、融资）。</sub>
 
 > [!NOTE]
-> **🐂 看多观点。** 英伟达无需在第 12 层全面获胜。非超大规模买方（新兴云服务商、主权客户、企业）在 Q2 FY2027 数据中心收入中约占 $40.3B，区域性新兴云服务商同比增长超过 3 倍 🟡 [[S406]](../../../sources/bibliography.md#s406)[[S90071]](../../../sources/bibliography.md#s90071)。开源编排栈让每一朵云都更容易在英伟达硬件上运行。
+> **🐂 看多观点。** 英伟达无需在第 12 层全面获胜。非超大规模买方（新兴云服务商、主权客户、企业）在 Q3 FY2027 数据中心收入中约占 $47.5B（44%），区域性新兴云服务商在 Q2 同比增长超过 3 倍 🟡 [[S91002]](../../../sources/bibliography.md#s91002)[[S406]](../../../sources/bibliography.md#s406)[[S90071]](../../../sources/bibliography.md#s90071)。开源编排栈让每一朵云都更容易在英伟达硬件上运行。
 
 > [!WARNING]
-> **🐻 看空观点。** 客户掌控是这一层的稀缺资产，而英伟达恰恰在这方面最弱。TPU 如今已在谷歌之外销售，Trainium4 将支持 [NVLink Fusion](../../glossary.md#nvlink-fusion)，而超大规模云厂商决定 API 背后用哪种芯片 [[S90027]](../../../sources/bibliography.md#s90027)[[S90034]](../../../sources/bibliography.md#s90034)。如果新兴云服务商的融资收紧，英伟达剩下的渠道就会收窄到那些正在构建替代方案的买方身上。
+> **🐻 看空观点。** 客户掌控是这一层的稀缺资产，而英伟达恰恰在这方面最弱。TPU 如今已在谷歌之外销售，亚马逊计划自 2027 年底起在 AWS 之外销售 Trainium，Trainium4 将支持 [NVLink Fusion](../../glossary.md#nvlink-fusion)，而超大规模云厂商决定 API 背后用哪种芯片 [[S90027]](../../../sources/bibliography.md#s90027)[[S91082]](../../../sources/bibliography.md#s91082)[[S90034]](../../../sources/bibliography.md#s90034)。如果新兴云服务商的融资收紧，英伟达剩下的渠道就会收窄到那些正在构建替代方案的买方身上。
 
 ## 🎯 企业发展视角
 
@@ -116,7 +116,6 @@ quadrantChart
 
 <!-- Auto-generated from the [S…] citations on this page by `make build`. Edit sources/registry/*.csv, not this list. -->
 
-- [**S405**](../../../sources/bibliography.md#s405) NVIDIA Corporation via SEC EDGAR, *NVIDIA Announces Financial Results for Second Quarter Fiscal 2027 (Form 8-K exhibit 99.1)*, 2026-08-26. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000073/q2fy27pr.htm)
 - [**S406**](../../../sources/bibliography.md#s406) NVIDIA Corporation (Colette Kress), *CFO Commentary on Second Quarter Fiscal 2027 Results*, 2026-08-26. [Link](https://s201.q4cdn.com/141608511/files/doc_financials/2027/Q227/Q2FY27-CFO-Commentary.pdf)
 - [**S476**](../../../sources/bibliography.md#s476) NVIDIA Blog, *NVIDIA to Acquire GPU Orchestration Software Provider Run:ai*, 2024-04-24. [Link](https://blogs.nvidia.com/blog/runai/)
 - [**S12000**](../../../sources/bibliography.md#s12000) NVIDIA Blog, *NVIDIA Acquires Open-Source Workload Management Provider SchedMD*, 2025-12-15. [Link](https://blogs.nvidia.com/blog/nvidia-acquires-schedmd)
@@ -136,6 +135,7 @@ quadrantChart
 - [**S12512**](../../../sources/bibliography.md#s12512) Techstrong.ai, *NVIDIA hands Run:ai to the open source community*, 2026-10. [Link](https://techstrong.ai/articles/nvidia-hands-runai-to-the-open-source-community/)
 - [**S12517**](../../../sources/bibliography.md#s12517) Silicon Data, *H100 price spike (Silicon Data H100 rental index)*, 2026-01. [Link](https://www.silicondata.com/blog/h100-price-spike)
 - [**S12518**](../../../sources/bibliography.md#s12518) Datacentres.com, *Hyperscaler capex trends: over $700 billion for 2026*, 2026-08. [Link](https://www.datacentres.com/guides/hyperscaler-capex-trends)
+- [**S12519**](../../../sources/bibliography.md#s12519) Hargreaves Lansdown, *AI hyperscalers are expected to finish the year spending a whopping $828 billion on capex*, 2026-10. [Link](https://www.hl.co.uk/news/ai-hyperscalers-are-expected-to-finish-the-year-spending-a-whopping-828-billion-on-capex)
 - [**S12526**](../../../sources/bibliography.md#s12526) Introl, *Microsoft's $60B neocloud bet: buying time in the AI capacity crisis*, 2025-12. [Link](https://introl.com/blog/microsoft-60-billion-neocloud-spending-2025)
 - [**S12530**](../../../sources/bibliography.md#s12530) CoreWeave Blog, *New CoreWeave SUNK capabilities help teams build modern AI research clusters*, 2025. [Link](https://coreweave.com/blog/new-coreweave-sunk-capabilities-help-teams-build-modern-ai-research-clusters)
 - [**S12533**](../../../sources/bibliography.md#s12533) Kubernetes SIGs on GitHub, *Kueue (README)*, 2026. [Link](https://github.com/kubernetes-sigs/kueue)
@@ -152,3 +152,12 @@ quadrantChart
 - [**S90067**](../../../sources/bibliography.md#s90067) DatacenterDynamics, *Nvidia to purchase unsold compute capacity from CoreWeave for $6.3bn*, 2025-09-16. [Link](https://www.datacenterdynamics.com/en/news/nvidia-to-purchase-unsold-compute-capacity-from-coreweave-for-63bn/)
 - [**S90068**](../../../sources/bibliography.md#s90068) Tom's Hardware, *Nvidia steps back from DGX Cloud — stops trying to compete with AWS and Azure*, 2025-09. [Link](https://www.tomshardware.com/tech-industry/nvidia-steps-back-from-dgx-cloud)
 - [**S90071**](../../../sources/bibliography.md#s90071) Crypto Briefing, *Nvidia CFO emphasizes neutral partnership with AI customers as company diversifies beyond hyperscalers*, 2026. [Link](https://cryptobriefing.com/nvidia-cfo-neutral-ai-partnership/)
+- [**S91002**](../../../sources/bibliography.md#s91002) U.S. SEC (EDGAR), *NVIDIA Form 8-K exhibit: Q3 FY2027 press release*, 2026-11-17. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000088/q3fy27pr.htm)
+- [**S91077**](../../../sources/bibliography.md#s91077) Amazon, *AWS Trainium3SR AI inference chip (re:Invent 2026 explainer)*, 2026-12-01. [Link](https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip)
+- [**S91079**](../../../sources/bibliography.md#s91079) AWS What's New, *Amazon EC2 P7-VeraRubin and P7-Rubin now available*, 2026-12-01. [Link](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/)
+- [**S91082**](../../../sources/bibliography.md#s91082) TechTimes, *Amazon Commits to Selling Trainium Chips Outside AWS*, 2026-10-30. [Link](https://www.techtimes.com/articles/329735/20261030/amazon-commits-selling-trainium-chips-outside-aws-late-2027-target-set.htm)
+- [**S91089**](../../../sources/bibliography.md#s91089) The Next Web, *Meta nears deals worth tens of billions to rent Google's AI chips*, 2026-12-02. [Link](https://thenextweb.com/news/meta-google-tpu-crux-ai-blackstone-lease-bloomberg)
+- [**S91090**](../../../sources/bibliography.md#s91090) TipRanks, *Alphabet and Blackstone secure $22B for Crux AI Google TPU buildout*, 2026-12-02. [Link](https://www.tipranks.com/news/alphabet-googl-and-blackstone-bx-secure-22b-for-crux-ai-google-tpu-buildout)
+- [**S91091**](../../../sources/bibliography.md#s91091) Microsoft (Official Blog), *Ignite 2026: Building the frontier ecosystem*, 2026-11-17. [Link](https://blogs.microsoft.com/blog/2026/11/17/ignite-2026-building-the-frontier-ecosystem/)
+- [**S91092**](../../../sources/bibliography.md#s91092) AMD Newsroom, *Microsoft Running Workload Validation with AMD Helios Rackscale Solution*, 2026-11-23. [Link](https://newsroom.amd.com/news/microsoft-running-workload-validation-amd-helios-rackscale-solution/)
+- [**S91093**](../../../sources/bibliography.md#s91093) CNBC, *Microsoft plans to use fewer neoclouds as AI buildout shows signs of strain*, 2026-11-06. [Link](https://www.cnbc.com/2026/11/06/microsoft-moves-to-consolidate-its-relationships-with-neoclouds-in-ai.html)

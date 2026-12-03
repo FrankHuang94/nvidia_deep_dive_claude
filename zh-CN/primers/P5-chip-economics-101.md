@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../primers/P5-chip-economics-101.md "English original")为准。
 
-<sub>入门篇 P5 · 晶圆、良率、光罩尺寸极限、芯粒、封装、HBM 与每 FLOP 成本 · 约 22 分钟阅读 · 最近核实：2026-11-05</sub>
+<sub>入门篇 P5 · 晶圆、良率、光罩尺寸极限、芯粒、封装、HBM 与每 FLOP 成本 · 约 22 分钟阅读 · 最近核实：2026-12-03</sub>
 
 > [!NOTE]
 > **如果你熟悉电子表格和财务、但不熟悉芯片，请从这里开始。** 本篇把一块 GPU 拆解成一个
@@ -344,7 +344,7 @@ HBM、封装（含良率损失）以及基板/测试。没有任何厂商公布�
 > 英伟达在每块 H100 上赚取 ~1,000%——不过是 $25–30K ÷ ~$3,320 [[S35025]](../../sources/bibliography.md#s35025)。换算成毛利率，
 > 芯片层面为 (27,500 − 3,320) / 27,500 ≈ **88%**；B200 则为
 > (35,000 − 6,400) / 35,000 ≈ **82%**（估计）[[S35020]](../../sources/bibliography.md#s35020)[[S35026]](../../sources/bibliography.md#s35026)。英伟达*公布*的公司整体毛利率
-> 更低——FY2025 为 75.0%，FY2026 在计提 $4.5B H20 出口相关费用后为 71.1%，Q2 FY2027 约为 ~75% [[S416]](../../sources/bibliography.md#s416)[[S402]](../../sources/bibliography.md#s402)[[S444]](../../sources/bibliography.md#s444)[[S405]](../../sources/bibliography.md#s405)——原因有四：（1）大部分收入来自整板、[NVLink](../glossary.md#nvlink)
+> 更低——FY2025 为 75.0%，FY2026 在计提 $4.5B H20 出口相关费用后为 71.1%，Q2 FY2027 约为 ~75%，Q3 FY2027 为 74.8%，Q4 指引为 71–72%（Rubin 初期爬坡及内存成本所致）[[S416]](../../sources/bibliography.md#s416)[[S402]](../../sources/bibliography.md#s402)[[S444]](../../sources/bibliography.md#s444)[[S405]](../../sources/bibliography.md#s405)[[S91001]](../../sources/bibliography.md#s91001)——原因有四：（1）大部分收入来自整板、[NVLink](../glossary.md#nvlink)
 > 交换托盘、Grace/Vera CPU、网络及机架组件，其利润率低于裸
 > GPU；（2）存货及采购承诺相关费用计入营业成本；（3）保修、运费
 > 以及测试设备折旧；（4）新产品爬坡期间良率较低。研发费用则*完全*不计入毛利
@@ -558,3 +558,4 @@ $36.3B 的纪录 [[S35033]](../../sources/bibliography.md#s35033)，2025 年为 
 - [**S35040**](../../sources/bibliography.md#s35040) Silicon Analysts, *CoWoS packaging cost: chiplet vs monolithic (2026)*, 2026. [Link](https://siliconanalysts.com/analysis/cowos-packaging-cost-chiplet-vs-monolithic-2026)
 - [**S35042**](../../sources/bibliography.md#s35042) HWCooling, *Nvidia Hopper GPU architecture revealed. 4nm die & 18432 shaders*, 2022-03. [Link](https://www.hwcooling.net/en/nvidia-hopper-gpu-architecture-revealed-4nm-die-18432-shaders/)
 - [**S90006**](../../sources/bibliography.md#s90006) TweakTown, *Nvidia cuts Vera Rubin's memory bandwidth by up to 26% and AMD's Helios now leads in memory bandwidth*, 2026-10. [Link](https://www.tweaktown.com/news/114304/nvidia-cuts-vera-rubins-memory-bandwidth-by-up-to-26-percent-and-amds-helios-now-leads-in-memory-bandwidth/index.html)
+- [**S91001**](../../sources/bibliography.md#s91001) NVIDIA Newsroom, *NVIDIA Announces Financial Results for Third Quarter Fiscal 2027*, 2026-11-17. [Link](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027)

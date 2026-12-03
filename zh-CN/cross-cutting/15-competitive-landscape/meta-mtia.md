@@ -3,14 +3,14 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../cross-cutting/15-competitive-landscape/meta-mtia.md "English original")为准。
 
-<sub>跨层专题 15 · 竞争格局 · 从 MTIA v1 到 MTIA 500、Rivos、Meta 与 AMD、TPU 和英伟达的交易 · 约 13 分钟阅读 · 最后核实：2026-11-05</sub>
+<sub>跨层专题 15 · 竞争格局 · 从 MTIA v1 到 MTIA 500、Rivos、Meta 与 AMD、TPU 和英伟达的交易 · 约 13 分钟阅读 · 最后核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
 - **MTIA 起步于推荐芯片。** [MTIA](../../glossary.md#mtia) v1（2023）和 v2（2024）是采用 LPDDR5 内存的小型低功耗芯片，用于广告和信息流排序：v2 在 90 W 功耗下提供 177 TFLOPS [BF16](../../glossary.md#bf16) 算力，内存 128 GB、带宽约 0.2 TB/s [[S159]](../../../sources/bibliography.md#s159)[[S160]](../../../sources/bibliography.md#s160)。
-- **2026 年它转型为 HBM 级推理产品线。** Meta 宣布以约六个月的节奏推出四代产品：MTIA 300（已量产）、400、450 和 500（2027）。MTIA 500 标称最高 27.6 TB/s 的 [HBM](../../glossary.md#hbm) 带宽和 10 [PFLOPS](../../glossary.md#flops) [FP8](../../glossary.md#fp8) 算力（🟢 已发布；🟡 媒体规格表）[[S15003]](../../../sources/bibliography.md#s15003)[[S15002]](../../../sources/bibliography.md#s15002)[[S561]](../../../sources/bibliography.md#s561)。
+- **2026 年它转型为 HBM 级推理产品线。** Meta 宣布以约六个月的节奏推出四代产品：MTIA 300（已量产）、400、450 和 500（2027）。MTIA 500 标称最高 27.6 TB/s 的 [HBM](../../glossary.md#hbm) 带宽和 10 [PFLOPS](../../glossary.md#flops) [FP8](../../glossary.md#fp8) 算力（🟢 已发布；🟡 媒体规格表）[[S15003]](../../../sources/bibliography.md#s15003)[[S15002]](../../../sources/bibliography.md#s15002)[[S561]](../../../sources/bibliography.md#s561)。博通（Broadcom）的 MTIA 合作已延长至 2029 年，初期规模超过 1 GW [[S91095]](../../../sources/bibliography.md#s91095)。
 - **Meta 在收购芯片人才。** 它收购了 RISC-V 初创公司 Rivos（2025 年 10 月，条款未披露，据报道估值约 $2B），以加速 MTIA 开发（🟡）[[S15004]](../../../sources/bibliography.md#s15004)[[S4518]](../../../sources/bibliography.md#s4518)。
-- **Meta 同时也是其他所有厂商的头部买家。** 2026 年，它承诺采购“数百万颗”英伟达（NVIDIA）Blackwell 和 Rubin GPU 以及 Grace CPU [[S4006]](../../../sources/bibliography.md#s4006)，最多 6 GW 的 AMD Instinct（附 160M 股认股权证）[[S24004]](../../../sources/bibliography.md#s24004)，以及数十亿美元的谷歌（Google）TPU 租用（🟡）[[S90025]](../../../sources/bibliography.md#s90025)。其 2026 年资本开支指引为 $130–145B [[S12518]](../../../sources/bibliography.md#s12518)。
+- **Meta 同时也是其他所有厂商的头部买家。** 2026 年，它承诺采购“数百万颗”英伟达（NVIDIA）Blackwell 和 Rubin GPU 以及 Grace CPU [[S4006]](../../../sources/bibliography.md#s4006)，最多 6 GW 的 AMD Instinct（附 160M 股认股权证）[[S24004]](../../../sources/bibliography.md#s24004)，以及数十亿美元的谷歌（Google）TPU 租用（🟡）[[S90025]](../../../sources/bibliography.md#s90025)；据报道，它目前已接近与 Crux AI 签订为期五年、约 375 MW 的 TPU 租约，另有一笔规模相近的谷歌云交易，均未签署（🟡）[[S91089]](../../../sources/bibliography.md#s91089)。其 2026 年资本开支指引于 10 月收窄至 $135–145B [[S12518]](../../../sources/bibliography.md#s12518)[[S91094]](../../../sources/bibliography.md#s91094)。
 - **它掌控着其他对手所缺乏的软件层。** Meta 创建了 [PyTorch](../../glossary.md#pytorch)；MTIA 的编译器基于 TorchInductor、[Triton](../../glossary.md#triton) 和 MLIR 构建，Meta 还与谷歌联合开发了 TorchTPU [[S9028]](../../../sources/bibliography.md#s9028)[[S553]](../../../sources/bibliography.md#s553)。
 - **弱点：** MTIA 仅限内部使用，相比 Meta 的 GPU 集群规模仍然较小；MTIA 300 的内存带宽约为 Rubin 的 32%，稠密 FP8 约为其 7%（本资料库测算）[[S15014]](../../../sources/bibliography.md#s15014)。
 
@@ -53,14 +53,14 @@ Meta 表示 MTIA 400、450 和 500 共用同一套机箱和机架设计，因此
 
 ## Meta 的芯片战略：部分自研，大部分外购
 
-Meta 运营着公有云之外最大的 AI 集群。其 2026 年资本开支指引为 $130–145B（含融资租赁）[[S12518]](../../../sources/bibliography.md#s12518)。它正在建设 Prometheus（俄亥俄州，2026 年超过 1 GW，目标约 1M 颗 GPU）和 Hyperion（路易斯安那州，将扩展至 5 GW）[[S27007]](../../../sources/bibliography.md#s27007)[[S27009]](../../../sources/bibliography.md#s27009)。MTIA 是这一扩建中的对冲手段，而非替代方案。
+Meta 运营着公有云之外最大的 AI 集群。其 2026 年资本开支指引为 $135–145B（含融资租赁）[[S12518]](../../../sources/bibliography.md#s12518)[[S91094]](../../../sources/bibliography.md#s91094)。它正在建设 Prometheus（俄亥俄州，2026 年超过 1 GW，目标约 1M 颗 GPU）和 Hyperion（路易斯安那州，将扩展至 5 GW）[[S27007]](../../../sources/bibliography.md#s27007)[[S27009]](../../../sources/bibliography.md#s27009)。MTIA 是这一扩建中的对冲手段，而非替代方案。
 
 ```mermaid
 flowchart LR
-    META["Meta AI 集群<br/>2026 年资本开支 $130-145B"]
+    META["Meta AI 集群<br/>2026 年资本开支 $135-145B"]
     NV["英伟达<br/>数百万颗 Blackwell 与 Rubin GPU，<br/>先 Grace 后 Vera CPU，Spectrum-X"]
     AMD["AMD<br/>最多 6 GW，首批为定制 MI450，<br/>160M 股认股权证"]
-    TPU["谷歌 TPU<br/>Ironwood 租用，洽谈采购"]
+    TPU["谷歌 TPU<br/>Ironwood 租用，洽谈 Crux 租约"]
     MTIA["MTIA 300 至 500<br/>自研，排序与生成式 AI 推理"]
     CPU["CPU：Arm AGI CPU，<br/>2028 年起采用高通 C1000"]
     NV --> META
@@ -78,23 +78,23 @@ flowchart LR
     class MTIA meta
 ```
 
-<sub>来源：[[S4006]](../../../sources/bibliography.md#s4006)[[S6009]](../../../sources/bibliography.md#s6009)[[S24004]](../../../sources/bibliography.md#s24004)[[S90025]](../../../sources/bibliography.md#s90025)[[S15003]](../../../sources/bibliography.md#s15003)[[S4510]](../../../sources/bibliography.md#s4510)[[S90058]](../../../sources/bibliography.md#s90058)[[S12518]](../../../sources/bibliography.md#s12518)。</sub>
+<sub>来源：[[S4006]](../../../sources/bibliography.md#s4006)[[S6009]](../../../sources/bibliography.md#s6009)[[S24004]](../../../sources/bibliography.md#s24004)[[S90025]](../../../sources/bibliography.md#s90025)[[S15003]](../../../sources/bibliography.md#s15003)[[S4510]](../../../sources/bibliography.md#s4510)[[S90058]](../../../sources/bibliography.md#s90058)[[S12518]](../../../sources/bibliography.md#s12518)[[S91094]](../../../sources/bibliography.md#s91094)[[S91089]](../../../sources/bibliography.md#s91089)。</sub>
 
 | 供应商 | Meta 的承诺内容 | 状态 | 来源 |
 |---|---|---|---|
 | 英伟达 | 多年期：数百万颗 Blackwell 和 Rubin GPU；大规模采用独立 Grace CPU，随后为 Vera；Spectrum-X 以太网 | 🟢 | [[S4006]](../../../sources/bibliography.md#s4006)[[S4519]](../../../sources/bibliography.md#s4519)[[S6009]](../../../sources/bibliography.md#s6009) |
 | AMD | 最多 6 GW 的 Instinct，首批为基于 MI450 的定制部件；最多 160M 股的认股权证 | 🟢 | [[S24004]](../../../sources/bibliography.md#s24004) |
-| 谷歌 | 数十亿美元的 Ironwood 租用；洽谈为自有站点采购 TPU | 🟡 | [[S90025]](../../../sources/bibliography.md#s90025) |
+| 谷歌 | 数十亿美元的 Ironwood 租用；洽谈为自有站点采购 TPU；接近与 Crux AI（谷歌–黑石）签订为期五年、约 375 MW 的租约，另有一笔规模相近的谷歌云交易，均未签署 | 🟡 | [[S90025]](../../../sources/bibliography.md#s90025)[[S91089]](../../../sources/bibliography.md#s91089) |
 | CoreWeave | 截至 2031 年 $14.2B 的算力 | 🟢 | [[S12527]](../../../sources/bibliography.md#s12527) |
 | Arm | Arm 自研 AGI CPU 的首个客户 | 🟢 | [[S4510]](../../../sources/bibliography.md#s4510) |
 | 高通（Qualcomm）（公开信息） | Dragonfly C1000 服务器 CPU 的首个具名客户，2028 年下半年起量产 | 🟢 | [[S90058]](../../../sources/bibliography.md#s90058) |
 
-![2022–2026 年超大规模云厂商资本开支折线图：Alphabet、亚马逊和 Meta 合计从 2022 年的 $127B 增至其 2026 年首次指引的约 $505B（亚马逊约 $200B、Alphabet 中值约 $180B、Meta 中值约 $125B），到 2026 年 10 月已上调至约 $558B；微软 FY2025 达到 $65B，甲骨文 FY2026 指引约 $50B。](../../../assets/charts/18-hyperscaler-capex-trend.svg)
+![2022–2026 年超大规模云厂商资本开支折线图：Alphabet、亚马逊和 Meta 合计从 2022 年的 $127B 升至 2026 年首次指引中的约 $505B（亚马逊约 $200B，Alphabet 中值约 $180B，Meta 中值约 $125B），到 2026 年 10 月已上调至约 $560B；微软 FY2025 达到 $65B，甲骨文 FY2026 指引约 $50B。](../../../assets/charts/18-hyperscaler-capex-trend.svg)
 
-![2026 年资本开支指引中值折线图：Alphabet 从 $180B（2026 年 2 月）升至 $185B（4 月）和 $200B（7 月）；亚马逊从约 $200B 升至约 $220B；Meta 从 $125B（1 月）升至约 $137.5B（7 月）；微软自然年 2026 年的数据在 7 月约为 $175B，10 月约为 $170B。三大厂商合计从约 $505B 升至 $558B，四大厂商合计约 $728B；其他口径的统计达到 $803-828B。](../../../assets/charts/12-hyperscaler-capex-guidance-drift.svg)
+![2026 年资本开支指引中值折线图：Alphabet 从 $180B（2026 年 2 月）升至 $185B（4 月）和 $200B（7 月）；亚马逊从约 $200B 升至约 $220B；Meta 从 $125B（1 月）升至约 $137.5B（7 月）；微软 2026 自然年的数字 7 月约为 $175B，10 月约为 $170B。三巨头合计从约 $505B 升至 $560B，四巨头合计约 $730B；口径不同的其他统计达到 $803-828B。](../../../assets/charts/12-hyperscaler-capex-guidance-drift.svg)
 
 > [!TIP]
-> **算例 —— Meta 对英伟达承诺的规模。** 摩根士丹利估计一个 Vera Rubin NVL72 机架约 $7.8M，即每颗 GPU 约 $108K（估计）[[S330]](../../../sources/bibliography.md#s330)。一百万颗 Rubin 级 GPU——“数百万颗”的下限 [[S4006]](../../../sources/bibliography.md#s4006)——对应约 $108B 的系统，约为 Meta 2026 年资本开支中值（$137.5B）的 80% [[S12518]](../../../sources/bibliography.md#s12518)。AMD 的 6 GW 按每 GW $10–15B 计算，未来数年将再增加约 $60–90B（估计）[[S24004]](../../../sources/bibliography.md#s24004)。**结论：** 与这些商用采购承诺相比，MTIA 的产出很小。其主要任务是降低 Meta 自身排序和推理流量的成本，并在与英伟达和 AMD 谈判时为 Meta 提供可信的备选方案。
+> **算例 —— Meta 对英伟达承诺的规模。** 摩根士丹利估计一个 Vera Rubin NVL72 机架约 $7.8M，即每颗 GPU 约 $108K（估计）[[S330]](../../../sources/bibliography.md#s330)。一百万颗 Rubin 级 GPU——“数百万颗”的下限 [[S4006]](../../../sources/bibliography.md#s4006)——对应约 $108B 的系统，约为 Meta 2026 年资本开支中值（$140B）的 77% [[S12518]](../../../sources/bibliography.md#s12518)[[S91094]](../../../sources/bibliography.md#s91094)。AMD 的 6 GW 按每 GW $10–15B 计算，未来数年将再增加约 $60–90B（估计）[[S24004]](../../../sources/bibliography.md#s24004)。**结论：** 与这些商用采购承诺相比，MTIA 的产出很小。其主要任务是降低 Meta 自身排序和推理流量的成本，并在与英伟达和 AMD 谈判时为 Meta 提供可信的备选方案。
 
 ## 分层级判定
 
@@ -124,7 +124,7 @@ flowchart LR
 
 **差距缩小了多少。**
 
-| 指标 | 过去 | 现在（2026 年 11 月） | 来源 |
+| 指标 | 过去 | 现在（2026 年 12 月） | 来源 |
 |---|---|---|---|
 | 内存带宽对比英伟达旗舰 | 4%（MTIA v2 vs H200，2024） | 32%（MTIA 300 vs Rubin）；MTIA 500 宣称 2027 年达到 27.6 TB/s | [[S15014]](../../../sources/bibliography.md#s15014)[[S15002]](../../../sources/bibliography.md#s15002) |
 | 稠密 8 位算力对比英伟达旗舰 | 约 18%（v2 INT8 vs H200 FP8） | 约 7%（MTIA 300）；纸面上 MTIA 500 为 Rubin 的 57% | [[S15014]](../../../sources/bibliography.md#s15014) |
@@ -136,7 +136,7 @@ flowchart LR
 > **🐂 看多观点（对 Meta 而言）。** 在 MTIA v2 之后两年内，MTIA 500 的纸面规格在带宽和容量上已接近 Rubin。PyTorch 原生软件栈、固定的机架以及 Rivos 团队，有望让 Meta 在推理——其最大的 AI 工作负载——上实现自给自足 [[S15002]](../../../sources/bibliography.md#s15002)[[S9028]](../../../sources/bibliography.md#s9028)[[S15004]](../../../sources/bibliography.md#s15004)。
 
 > [!WARNING]
-> **🐻 看空观点（对 Meta 而言）。** Meta 不断与英伟达和 AMD 签下创纪录的交易并租用 TPU：这是 MTIA 尚无法承担前沿工作的最明显信号 [[S4006]](../../../sources/bibliography.md#s4006)[[S24004]](../../../sources/bibliography.md#s24004)[[S90025]](../../../sources/bibliography.md#s90025)。其最新芯片仍停留在纸面规格，Rivos 的整合尚未得到证实，而六个月的迭代节奏会成倍放大执行风险。
+> **🐻 看空观点（对 Meta 而言）。** Meta 不断与英伟达和 AMD 签下创纪录的交易并租用 TPU，据报道现在还包括约 375 MW 的 Crux AI 租约（🟡）：这是 MTIA 尚无法承担前沿工作的最明显信号 [[S4006]](../../../sources/bibliography.md#s4006)[[S24004]](../../../sources/bibliography.md#s24004)[[S90025]](../../../sources/bibliography.md#s90025)[[S91089]](../../../sources/bibliography.md#s91089)。其最新芯片仍停留在纸面规格，Rivos 的整合尚未得到证实，而六个月的迭代节奏会成倍放大执行风险。
 
 ## 🎯 企业发展视角
 
@@ -178,3 +178,6 @@ flowchart LR
 - [**S90006**](../../../sources/bibliography.md#s90006) TweakTown, *Nvidia cuts Vera Rubin's memory bandwidth by up to 26% and AMD's Helios now leads in memory bandwidth*, 2026-10. [Link](https://www.tweaktown.com/news/114304/nvidia-cuts-vera-rubins-memory-bandwidth-by-up-to-26-percent-and-amds-helios-now-leads-in-memory-bandwidth/index.html)
 - [**S90025**](../../../sources/bibliography.md#s90025) SiliconANGLE, *Google and Meta reportedly strike new multibillion-dollar AI chip deal*, 2026-02-26. [Link](https://siliconangle.com/2026/02/26/google-meta-reportedly-strike-new-multibillion-dollar-ai-chip-deal/)
 - [**S90058**](../../../sources/bibliography.md#s90058) Constellation Research, *Qualcomm outlines new CPU, AI accelerator roadmap, inks deal with Meta*, 2026-06-24. [Link](https://www.constellationr.com/insights/news/qualcomm-outlines-new-cpu-ai-accelerator-roadmap-inks-deal-meta)
+- [**S91089**](../../../sources/bibliography.md#s91089) The Next Web, *Meta nears deals worth tens of billions to rent Google's AI chips*, 2026-12-02. [Link](https://thenextweb.com/news/meta-google-tpu-crux-ai-blackstone-lease-bloomberg)
+- [**S91094**](../../../sources/bibliography.md#s91094) U.S. SEC (EDGAR), *Meta Q3 2026 results (8-K Ex. 99.1)*, 2026-10-29. [Link](https://www.sec.gov/Archives/edgar/data/0001326801/000162828026066700/meta-09302026xexhibit991.htm)
+- [**S91095**](../../../sources/bibliography.md#s91095) Broadcom IR, *Broadcom Announces Extended Partnership with Meta…*, 2026-04-14. [Link](https://investors.broadcom.com/node/64236/pdf)

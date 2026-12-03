@@ -1,13 +1,13 @@
 # Honest assessment: how strong is the CUDA moat?
 
-<sub>Layer 09 · CUDA and system software · ~9 min read · Last verified: 2026-11-05</sub>
+<sub>Layer 09 · CUDA and system software · ~9 min read · Last verified: 2026-12-03</sub>
 
 ## ⚡ The Executive Take
 
 - **🔴 Verdict: real but uneven.** By our scoring, lock-in is highest in academia (4.75/5) and self-hosting enterprises (4.5), and lowest for frontier labs (2.75) and export-constrained Chinese labs (2.5).
 - **Inference on popular models is the thinnest part** (2.7/5 vs ~3.9 for training and new architectures). It needs few kernels, it is cost-sensitive, and it runs at a scale that pays for porting.
 - **Erosion is real at the top.** Anthropic committed to up to 1M TPUs [[S653]](../../sources/bibliography.md#s653); OpenAI signed for 6 GW of AMD [[S546]](../../sources/bibliography.md#s546) and 10 GW of Broadcom-built accelerators [[S174]](../../sources/bibliography.md#s174); Meta runs MTIA and rents TPUs [[S561]](../../sources/bibliography.md#s561)[[S90025]](../../sources/bibliography.md#s90025).
-- **So is NVIDIA's pull.** Q2 FY2027 revenue was $96.2B, Data Center ~$89.0B [[S3]](../../sources/bibliography.md#s3)[[S90011]](../../sources/bibliography.md#s90011). Anthropic also took up to 1 GW of NVIDIA systems [[S654]](../../sources/bibliography.md#s654), and Meta agreed to buy millions of NVIDIA chips [[S4006]](../../sources/bibliography.md#s4006).
+- **So is NVIDIA's pull.** Q3 FY2027 revenue was $115.8B, Data Center $107.6B [[S91001]](../../sources/bibliography.md#s91001)[[S91002]](../../sources/bibliography.md#s91002). Anthropic also took up to 1 GW of NVIDIA systems [[S654]](../../sources/bibliography.md#s654), and Meta agreed to buy millions of NVIDIA chips [[S4006]](../../sources/bibliography.md#s4006).
 - **DeepSeek cuts both ways.** It went *below* [CUDA](../../glossary.md#cuda) to PTX and SASS [[S5005]](../../sources/bibliography.md#s5005)[[S9010]](../../sources/bibliography.md#s9010), then released Ascend versions of its kernel libraries in September 2026 [[S9009]](../../sources/bibliography.md#s9009)[[S9010]](../../sources/bibliography.md#s9010).
 - **Software is only part of the lead.** GB300 [NVL72](../../glossary.md#nvl72) served DeepSeek-V4-Pro at ~$0.156 per million output tokens at 50 tokens/s per user, helped by its 72-GPU [NVLink](../../glossary.md#nvlink) domain [[S633]](../../sources/bibliography.md#s633).
 
@@ -37,7 +37,7 @@
 
 | Actor | Evidence for erosion | Evidence against |
 |---|---|---|
-| Anthropic | Up to 1M TPUs, >1 GW in 2026 [[S653]](../../sources/bibliography.md#s653); Trainium as primary training partner [[S656]](../../sources/bibliography.md#s656); 2 GW AMD Helios plan [[S9538]](../../sources/bibliography.md#s9538) | Up to 1 GW of NVIDIA Grace Blackwell / Vera Rubin, joint engineering [[S654]](../../sources/bibliography.md#s654) |
+| Anthropic | Up to 1M TPUs, >1 GW in 2026 [[S653]](../../sources/bibliography.md#s653); Trainium as primary training partner [[S656]](../../sources/bibliography.md#s656); 2 GW AMD Helios plan [[S9538]](../../sources/bibliography.md#s9538); S-1/A: Broadcom TPU leases $161.2B, Google cloud ≥ $121.3B, Amazon ≥ $110.0B [[S91096]](../../sources/bibliography.md#s91096) | Up to 1 GW of NVIDIA Grace Blackwell / Vera Rubin, joint engineering [[S654]](../../sources/bibliography.md#s654); S-1/A: up to $120.5B of SpaceXAI NVIDIA-GPU capacity [[S91096]](../../sources/bibliography.md#s91096) |
 | OpenAI | 6 GW AMD from MI450 [[S546]](../../sources/bibliography.md#s546); 10 GW Broadcom-built accelerators [[S174]](../../sources/bibliography.md#s174); in-house ASIC vs Rubin [[S628]](../../sources/bibliography.md#s628) | NVIDIA's ~$30B equity investment (reported) [[S90015]](../../sources/bibliography.md#s90015) |
 | Meta | MTIA 300 in production, three more generations through 2027 [[S561]](../../sources/bibliography.md#s561); rents TPUs [[S90025]](../../sources/bibliography.md#s90025) | Agreed to buy millions of NVIDIA chips (Feb 2026) [[S4006]](../../sources/bibliography.md#s4006) |
 | DeepSeek / China | Ascend ports of DeepEP and DeepGEMM [[S9009]](../../sources/bibliography.md#s9009)[[S9010]](../../sources/bibliography.md#s9010) | DeepGEMM remains a CUDA codebase [[S9010]](../../sources/bibliography.md#s9010) |
@@ -51,7 +51,7 @@
 > **Myth vs. reality: "DeepSeek proved you don't need CUDA."** DeepSeek's 2025 code went *deeper* into NVIDIA-specific PTX and SASS [[S5005]](../../sources/bibliography.md#s5005)[[S9010]](../../sources/bibliography.md#s9010); its Ascend ports came in 2026 under export controls. **Reality:** it proved that efficiency beats raw GPU count ([CS5](../../case-studies/CS5-deepseek-moment-and-efficiency-shock.md)), not that CUDA is optional.
 
 > [!NOTE]
-> **🐂 Bull view.** Every vector leaks back to CUDA at the frontier, and new models run on CUDA first [[S633]](../../sources/bibliography.md#s633). NVIDIA adopts abstractions rather than fighting them, and ~$89B of quarterly Data Center revenue [[S90011]](../../sources/bibliography.md#s90011) funds more kernel engineers than any rival.
+> **🐂 Bull view.** Every vector leaks back to CUDA at the frontier, and new models run on CUDA first [[S633]](../../sources/bibliography.md#s633). NVIDIA adopts abstractions rather than fighting them, and $107.6B of quarterly Data Center revenue (Q3 FY2027) [[S91002]](../../sources/bibliography.md#s91002) funds more kernel engineers than any rival.
 
 > [!WARNING]
 > **🐻 Bear view.** The biggest buyers no longer need the moat: Anthropic, Google, Meta and OpenAI all run or are building non-NVIDIA stacks [[S653]](../../sources/bibliography.md#s653)[[S561]](../../sources/bibliography.md#s561)[[S174]](../../sources/bibliography.md#s174). Portable DSLs cut AMD's bring-up from months to weeks [[S631]](../../sources/bibliography.md#s631)[[S627]](../../sources/bibliography.md#s627), and AI agents may cut it further [[S9538]](../../sources/bibliography.md#s9538). As inference takes most compute, the moat covers a shrinking share of dollars.
@@ -81,7 +81,6 @@
 
 <!-- Auto-generated from the [S…] citations on this page by `make build`. Edit sources/registry/*.csv, not this list. -->
 
-- [**S3**](../../sources/bibliography.md#s3) StorageNewsletter, *NVIDIA Q2 Fiscal 2027 results coverage: revenue $96.2B*, 2026-08-27. [Link](https://www.storagenewsletter.com/2026/08/27/nvidia-fiscal-2q27-financial-results/)
 - [**S174**](../../sources/bibliography.md#s174) OpenAI, *OpenAI and Broadcom announce strategic collaboration to deploy 10 gigawatts of OpenAI-designed AI accelerators*, 2025-10-13. [Link](https://openai.com/index/openai-and-broadcom-announce-strategic-collaboration/)
 - [**S401**](../../sources/bibliography.md#s401) NVIDIA Corporation via SEC EDGAR, *NVIDIA Corporation Form 10-K for fiscal year ended January 25, 2026*, 2026-02-25. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm)
 - [**S546**](../../sources/bibliography.md#s546) TechWire Asia, *AMD Advancing AI 2026: Helios, OpenAI, Meta, Anthropic*, 2026-07. [Link](https://techwireasia.com/2026/07/amd-advancing-ai-2026-helios-openai-meta-anthropic/)
@@ -111,10 +110,12 @@
 - [**S9538**](../../sources/bibliography.md#s9538) The Next Web, *AMD is investing $5 billion in Anthropic and deploying 2 gigawatts of Helios GPUs to run Claude*, 2026. [Link](https://thenextweb.com/news/amd-anthropic-5-billion-investment-2gw-helios-mi450)
 - [**S34007**](../../sources/bibliography.md#s34007) arXiv:2412.19437 (DeepSeek-AI), *DeepSeek-V3 Technical Report*, 2024-12-27. [Link](https://arxiv.org/abs/2412.19437)
 - [**S90001**](../../sources/bibliography.md#s90001) The Star (Reuters), *Nvidia bets on AI inference as chip revenue opportunity hits $1 trillion (Reuters)*, 2026-03-17. [Link](https://www.thestar.com.my/tech/tech-news/2026/03/17/nvidia-bets-on-ai-inference-as-chip-revenue-opportunity-hits-1-trillion)
-- [**S90011**](../../sources/bibliography.md#s90011) Nasdaq (Zacks), *NVIDIA Q2 earnings beat on Blackwell Ultra and Data Center strength*, 2026-08-27. [Link](https://www.nasdaq.com/articles/nvidia-q2-earnings-beat-blackwell-ultra-data-center-strength)
 - [**S90015**](../../sources/bibliography.md#s90015) DatacenterDynamics, *Nvidia plans $30bn investment in upcoming OpenAI funding round*, 2026-02. [Link](https://www.datacenterdynamics.com/en/news/nvidia-plans-30bn-investment-in-upcoming-openai-funding-round/)
 - [**S90025**](../../sources/bibliography.md#s90025) SiliconANGLE, *Google and Meta reportedly strike new multibillion-dollar AI chip deal*, 2026-02-26. [Link](https://siliconangle.com/2026/02/26/google-meta-reportedly-strike-new-multibillion-dollar-ai-chip-deal/)
 - [**S90027**](../../sources/bibliography.md#s90027) The Next Web, *Google is building a four-partner chip supply chain to challenge Nvidia in AI inference*, 2026. [Link](https://thenextweb.com/news/google-inference-chips-nvidia-challenge-supply-chain)
 - [**S90039**](../../sources/bibliography.md#s90039) TrendForce, *Samsung, SK hynix reportedly tapped as NVIDIA Rubin HBM4 suppliers; shipments could start in March*, 2026-03-09. [Link](https://www.trendforce.com/news/2026/03/09/news-samsung-sk%E2%80%AFhynix-reportedly-tapped-as-nvidia-rubin-hbm4-suppliers-shipments-could-start-in-march/)
 - [**S90044**](../../sources/bibliography.md#s90044) eWeek, *Microsoft introduces Maia 200, its most powerful AI chip yet*, 2026-01-27. [Link](https://www.eweek.com/news/microsoft-maia-200-ai-chip/)
 - [**S90071**](../../sources/bibliography.md#s90071) Crypto Briefing, *Nvidia CFO emphasizes neutral partnership with AI customers as company diversifies beyond hyperscalers*, 2026. [Link](https://cryptobriefing.com/nvidia-cfo-neutral-ai-partnership/)
+- [**S91001**](../../sources/bibliography.md#s91001) NVIDIA Newsroom, *NVIDIA Announces Financial Results for Third Quarter Fiscal 2027*, 2026-11-17. [Link](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027)
+- [**S91002**](../../sources/bibliography.md#s91002) U.S. SEC (EDGAR), *NVIDIA Form 8-K exhibit: Q3 FY2027 press release*, 2026-11-17. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000088/q3fy27pr.htm)
+- [**S91096**](../../sources/bibliography.md#s91096) U.S. SEC (EDGAR), *Anthropic, PBC Form S-1/A (Amendment No. 3)*, 2026-11-17. [Link](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm)

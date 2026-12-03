@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/02-gpu-silicon/history-and-how-built.md "English original")为准。
 
-<sub>第 02 层 · GPU 芯片 · 约 11 分钟阅读 · 最后核实：2026-11-05</sub>
+<sub>第 02 层 · GPU 芯片 · 约 11 分钟阅读 · 最后核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
@@ -107,8 +107,8 @@ GB，23.3 对 19.2 TB/s [[S144]](../../../sources/bibliography.md#s144)[[S90093]
 
 > [!TIP]
 > **算例 —— 同一个项目，两张资产负债表。** Blackwell 的开发成本约为 $10B [[S35028]](../../../sources/bibliography.md#s35028)。按约 75% 的
-> 毛利率计，英伟达只需约 $13.3B 的收入即可收回，约相当于其 $89.0B 季度数据中心
-> 收入的 **4.5 周** [[S405]](../../../sources/bibliography.md#s405)。AMD 2024 年数据中心 GPU 收入“超过 50 亿美元” [[S663]](../../../sources/bibliography.md#s663)：同样的 $13.3B 相当于
+> 毛利率计，英伟达只需约 $13.3B 的收入即可收回，约相当于其 Q3 FY2027 $107.6B 季度数据中心
+> 收入的 **1.6 周**（$107.6B ÷ 13 周 ≈ 每周 $8.3B）[[S405]](../../../sources/bibliography.md#s405)[[S91001]](../../../sources/bibliography.md#s91001)。AMD 2024 年数据中心 GPU 收入“超过 50 亿美元” [[S663]](../../../sources/bibliography.md#s663)：同样的 $13.3B 相当于
 > 其 **2.5 年以上**的收入。规模让入场门票对在位者而言只是个零头。
 
 <details>
@@ -196,3 +196,4 @@ GB，23.3 对 19.2 TB/s [[S144]](../../../sources/bibliography.md#s144)[[S90093]
 - [**S90019**](../../../sources/bibliography.md#s90019) TechSpot, *Nvidia's $20 billion Groq deal looks a lot like an acquisition*, 2025-12. [Link](https://www.techspot.com/news/110723-nvidia-20-billion-groq-deal-looks-lot-like.html)
 - [**S90046**](../../../sources/bibliography.md#s90046) IT Brief UK, *Microsoft unveils Maia 300 for 2027 AI deployments*, 2026-10. [Link](https://itbrief.co.uk/story/microsoft-unveils-maia-300-for-2027-ai-deployments)
 - [**S90093**](../../../sources/bibliography.md#s90093) Tom's Hardware, *AMD takes the wraps off its Instinct MI455X AI accelerator: CDNA 5 and Helios rack-scale architecture*, 2026. [Link](https://www.tomshardware.com/pc-components/gpus/amd-takes-the-wraps-off-its-instinct-mi455x-ai-accelerator-cdna-5-and-helios-rack-scale-architecture-combine-to-take-the-fight-to-nvidia-in-the-data-center)
+- [**S91001**](../../../sources/bibliography.md#s91001) NVIDIA Newsroom, *NVIDIA Announces Financial Results for Third Quarter Fiscal 2027*, 2026-11-17. [Link](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027)

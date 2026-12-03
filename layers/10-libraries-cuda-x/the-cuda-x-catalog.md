@@ -1,13 +1,13 @@
 # The CUDA-X catalog: what each library does
 
-<sub>Layer 10 · Libraries (CUDA-X) · ~12 min read · Last verified: 2026-11-05</sub>
+<sub>Layer 10 · Libraries (CUDA-X) · ~12 min read · Last verified: 2026-12-03</sub>
 
 ## ⚡ The Executive Take
 
 - **[CUDA-X](../../glossary.md#cuda-x) is a catalog of pre-tuned engines,** each packaging years of GPU tuning for one domain. NVIDIA cites "hundreds" [[S10047]](../../sources/bibliography.md#s10047); about 20 carry most of the commercial weight, and they are listed below.
 - **The AI core is small and mostly closed.** [cuBLAS](../../glossary.md#cublas) (matrix math) and [cuDNN](../../glossary.md#cudnn) (neural-network layers) ship under proprietary licences [[S10038]](../../sources/bibliography.md#s10038). [CUTLASS](../../glossary.md#cutlass), the open template kit for custom kernels, gained a Python DSL in version 4.0 (June 2025) [[S10010]](../../sources/bibliography.md#s10010).
 - **Library quality is money.** Lifting a 70B training run from 41% to 52% of peak FLOPS (Meta's Llama 3 vs NVIDIA's Megatron benchmark) [[S34006]](../../sources/bibliography.md#s34006)[[S34002]](../../sources/bibliography.md#s34002), saves ~0.4M B200-hours on a 15T-token run.
-- **The newer libraries serve customers outside AI.** TSMC runs [cuLitho](../../glossary.md#culitho) in production [[S10031]](../../sources/bibliography.md#s10031). A peer-reviewed study measured [Parabricks](../../glossary.md#parabricks) germline calling up to 65× faster than CPU [[S10033]](../../sources/bibliography.md#s10033).
+- **The newer libraries serve customers outside AI.** TSMC runs [cuLitho](../../glossary.md#culitho) in production [[S10031]](../../sources/bibliography.md#s10031). A peer-reviewed study measured [Parabricks](../../glossary.md#parabricks) germline calling up to 65× faster than CPU [[S10033]](../../sources/bibliography.md#s10033). At GTC DC (2026-12-01) NVIDIA added GeoNeMo, cuGeo and cuRF for its Space Computing Platform [[S91017]](../../sources/bibliography.md#s91017)[[S91018]](../../sources/bibliography.md#s91018).
 - **Speed-ups vary, and the largest come from NVIDIA's own tests.** NVIDIA's cudf.pandas test shows ~150× [[S10014]](../../sources/bibliography.md#s10014); an independent re-test found 50–70× [[S10046]](../../sources/bibliography.md#s10046). cuML's zero-code-change mode has a ~5.8× median, and a low-rank PCA runs 2× *slower* [[S10015]](../../sources/bibliography.md#s10015).
 - **Licensing is moving toward open source at the edges.** cuDF, cuOpt and Warp are now Apache 2.0 [[S10011]](../../sources/bibliography.md#s10011)[[S10026]](../../sources/bibliography.md#s10026)[[S10028]](../../sources/bibliography.md#s10028), while the hardest-won tuning stays closed and NVIDIA-only.
 
@@ -167,3 +167,5 @@ Most libraries launched since 2018 target workloads that ran on CPUs. The method
 - [**S34002**](../../sources/bibliography.md#s34002) arXiv:2104.04473 (SC21) (Deepak Narayanan, Mohammad Shoeybi, Jared Casper et al. (NVIDIA; Stanford; Microsoft)), *Efficient Large-Scale Language Model Training on GPU Clusters Using Megatron-LM*, 2021-04-09. [Link](https://arxiv.org/abs/2104.04473)
 - [**S34006**](../../sources/bibliography.md#s34006) arXiv:2407.21783 (Llama Team (AI @ Meta)), *The Llama 3 Herd of Models*, 2024-07-31. [Link](https://arxiv.org/abs/2407.21783)
 - [**S90063**](../../sources/bibliography.md#s90063) Converge Digest, *The megawatt shift: NVIDIA's 800 VDC strategy*, 2026. [Link](https://convergedigest.com/the-megawatt-shift-nvidias-800-vdc-strategy/)
+- [**S91017**](../../sources/bibliography.md#s91017) NVIDIA Blog, *NVIDIA's Ian Buck: America's AI Factories Are Being Built at Home and Headed to Orbit*, 2026-12-01. [Link](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/)
+- [**S91018**](../../sources/bibliography.md#s91018) Yahoo Finance, *Nvidia debuts space-based AI server for orbital data centers designed with SpaceX*, 2026-12-01. [Link](https://finance.yahoo.com/technology/article/nvidia-debuts-space-based-ai-server-for-orbital-data-centers-at-gtc-dc-event-100000888.html)

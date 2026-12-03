@@ -2,7 +2,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/07-dpu-supernic-storage-security/history-and-how-built.md "English original")为准。
 
-<sub>第 07 层 · DPU、SuperNIC、存储与安全 · 阅读约 9 分钟 · 最后核实：2026-11-05</sub>
+<sub>第 07 层 · DPU、SuperNIC、存储与安全 · 阅读约 9 分钟 · 最后核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
@@ -10,7 +10,7 @@
 - **[数据处理器（DPU）](../../glossary.md#dpu)同样是买来的：**EZchip 收购了 Tilera（2014，最高 $130M），Mellanox 收购了 EZchip（$811M，2016），并在数月后发布了 [BlueField](../../glossary.md#bluefield) [[S7510]](../../../sources/bibliography.md#s7510)[[S7507]](../../../sources/bibliography.md#s7507)[[S7509]](../../../sources/bibliography.md#s7509)。
 - **交易完成后不到六个月，英伟达就推出了 BlueField-2 和 [DOCA](../../glossary.md#doca) 软件套件**（2020-10-05）[[S270]](../../../sources/bibliography.md#s270)。
 - **2023 年，[网卡（NIC）](../../glossary.md#nic)被重新定位为 GPU 的组成部分：**[Spectrum-X](../../glossary.md#spectrum-x) 将 Spectrum-4 交换机与 BlueField-3 [SuperNIC](../../glossary.md#supernic) 配套 [[S271]](../../../sources/bibliography.md#s271)；BlueField-4（2025 年 10 月）将一颗 64 核 Grace 与 ConnectX-9 融为一体，并把 DPU 的方向指向存储 [[S272]](../../../sources/bibliography.md#s272)[[S512]](../../../sources/bibliography.md#s512)[[S7511]](../../../sources/bibliography.md#s7511)。
-- **回报：**网络业务在 Q2 FY2027 创下约 $17.5B 的纪录，一个季度的收入就约为 Mellanox 收购价的 2.5× [[S90012]](../../../sources/bibliography.md#s90012)[[S464]](../../../sources/bibliography.md#s464)。
+- **回报：**网络业务在 Q3 FY2027 超过 $21B（财报电话会），创下纪录，一个季度的收入就约为 Mellanox 收购价的 3× [[S91004]](../../../sources/bibliography.md#s91004)[[S464]](../../../sources/bibliography.md#s464)。
 - **[Q4]** 优势更多来自配套与协同设计（在英伟达机架中每颗 GPU 配一块网卡，并与其交换机和软件库联合调优），而非网卡芯片本身——竞争对手如今一年内就能复制后者。
 - **[Q6]** 估计 🔴：一块商用 800G AI 网卡约需 3–4 年、约 $0.5–1B；一项 DPU 业务需 5–7 年、约 $1.5–3B；而像 Mellanox 这样的业务已无法再买到第二次。
 
@@ -49,7 +49,7 @@ Mellanox 销售的是 [RDMA](../../glossary.md#rdma) 网卡：服务器之间可
 > [!TIP]
 > **算例 —— 收购之后的提速。**在 Mellanox 时期，ConnectX 从 56G（2011）提升至 200G（ConnectX-6，2017）：六年约 3.6× [[S273]](../../../sources/bibliography.md#s273)。在英伟达旗下，它从 400G（ConnectX-7，2022）提升至 1.6T（ConnectX-9，2026）：四年 4× [[S266]](../../../sources/bibliography.md#s266)[[S33004]](../../../sources/bibliography.md#s33004)。一旦网卡搭上 GPU 的年度路线图，翻倍周期就从约 3.3 年缩短到约 2 年。
 
-![双联图。左图：英伟达季度网络业务收入从 Q1FY24 的 $0.9B（估计）增长到 Q2FY27 的约 $17.5B，为 Q1FY25 的 5.5 倍。右图：网络业务占数据中心收入的比重在 Blackwell 计算产品放量期间降至 8%，随后随着 NVLink、Spectrum-X 和 InfiniBand 的规模扩大回升至约 20%。](../../../assets/charts/06-networking-revenue-and-share.svg)
+![双面板图。左：英伟达季度网络收入从 Q1FY24 的 $0.9B（估计）增至 Q3FY27 的约 $21.0B，为 Q1FY25 的 6.6 倍。右：网络业务占数据中心收入的比例在 Blackwell 算力产品爬坡期间降至 8%，随后随 NVLink、Spectrum-X 与 InfiniBand 放量升至约 20%。](../../../assets/charts/06-networking-revenue-and-share.svg)
 
 <sub>网络业务包括 NVLink、InfiniBand 和 Spectrum-X 交换机，以及 ConnectX 和 BlueField；英伟达不单独披露网卡或 DPU 收入。见[第 06 层发展历程](../06-scale-out-scale-across-networking/history-and-how-built.md)。</sub>
 
@@ -75,7 +75,7 @@ flowchart LR
 
 ![网卡与 DPU 交易的对数坐标横向柱状图：英伟达以 $6,900M 收购 Mellanox（2020 年完成），AMD 以 $1,900M 收购 Pensando（2022），英伟达据报道以 >$900M 达成 Enfabrica 团队与授权交易（2025），Mellanox 以 $811M 收购 EZchip（2016），亚马逊据报道以约 $370M 收购后来成为 Nitro 的 Annapurna Labs（2015），微软据报道以约 $190M 收购 Fungible（2023），EZchip 以最高 $130M 收购 Tilera（2014）；英伟达收购存储软件公司 Excelero（2022）的金额未披露。](../../../assets/charts/07-dpu-nic-deal-values.svg)
 
-亚马逊的 Annapurna 交易（2015 年 1 月）约 3 年后催生了 Nitro System，约 10 年后催生了 400G 的 Nitro 卡 [[S4540]](../../../sources/bibliography.md#s4540)[[S7533]](../../../sources/bibliography.md#s7533)[[S7503]](../../../sources/bibliography.md#s7503)。微软的 Fungible 交易（2023 年 1 月）约 22 个月后变成了 Azure Boost DPU [[S7506]](../../../sources/bibliography.md#s7506)[[S7504]](../../../sources/bibliography.md#s7504)。AMD 的 Pensando 交易（2022 年 5 月）在 2026 年产出了一款 800G AI 网卡，但仍落后 ConnectX-9 一档 [[S7527]](../../../sources/bibliography.md#s7527)[[S7500]](../../../sources/bibliography.md#s7500)。
+亚马逊的 Annapurna 交易（2015 年 1 月）约 3 年后催生了 Nitro System，约 10 年后催生了 400G 的 Nitro 卡，2026 年 12 月又发布了 1.6T 的 Nitro v7 卡 [[S4540]](../../../sources/bibliography.md#s4540)[[S7533]](../../../sources/bibliography.md#s7533)[[S7503]](../../../sources/bibliography.md#s7503)[[S91077]](../../../sources/bibliography.md#s91077)。微软的 Fungible 交易（2023 年 1 月）约 22 个月后变成了 Azure Boost DPU [[S7506]](../../../sources/bibliography.md#s7506)[[S7504]](../../../sources/bibliography.md#s7504)。AMD 的 Pensando 交易（2022 年 5 月）在 2026 年产出了一款 800G AI 网卡，但仍落后 ConnectX-9 一档 [[S7527]](../../../sources/bibliography.md#s7527)[[S7500]](../../../sources/bibliography.md#s7500)。
 
 | 路径 | 做出有竞争力产品所需时间 | 资金（估计，本资料库 🔴） | 人才（估计，本资料库 🔴） |
 |---|---|---|---|
@@ -96,7 +96,7 @@ flowchart LR
 
 ## 反事实推演 —— 如果英伟达当初没有……
 
-- 🔴 **……收购 Mellanox？**英伟达将只能配套第三方网卡，就像 AMD 在收购 Pensando 之前那样：没有 Spectrum-X，没有 1:1 的 SuperNIC 配套，没有 BlueField 的存储布局，而每季度约 $17.5B 的网络业务将由 Mellanox 的最终买家、博通及其他厂商瓜分 [[S90012]](../../../sources/bibliography.md#s90012)。
+- 🔴 **……收购 Mellanox？**英伟达将只能配套第三方网卡，就像 AMD 在收购 Pensando 之前那样：没有 Spectrum-X，没有 1:1 的 SuperNIC 配套，没有 BlueField 的存储布局，而每季度超过 $21B 的网络业务将由 Mellanox 的最终买家、博通及其他厂商瓜分 [[S91004]](../../../sources/bibliography.md#s91004)。
 - 🔴 **……在[超大规模云厂商](../../glossary.md#hyperscaler)那里输给了自研 DPU？**事实确实如此：AWS（Annapurna）、微软（Fungible）和谷歌（Titanium，与英特尔合作）都选择了自研卡 [[S4540]](../../../sources/bibliography.md#s4540)[[S7504]](../../../sources/bibliography.md#s7504)[[S7520]](../../../sources/bibliography.md#s7520)。若统一采用 BlueField，就等于把它们的云安全交给英伟达的固件，这正是它们没有这样做的原因。
 - 🔴 **……进军以太网？**截至 1Q 2026，以太网在 AI 后端交换机销售中的占比已从约 20% 升至约三分之二（Dell'Oro）；一个只做 InfiniBand 的英伟达将眼睁睁看着大部分后端网卡插槽落入博通和 AMD 之手 [[S90053]](../../../sources/bibliography.md#s90053)[[S90054]](../../../sources/bibliography.md#s90054)。
 
@@ -142,3 +142,5 @@ flowchart LR
 - [**S90012**](../../../sources/bibliography.md#s90012) Tomasz Tunguz (Tomasz Tunguz), *Nvidia Q2 FY27 earnings*, 2026-08. [Link](https://www.tomtunguz.com/nvidia-q2-fy27-earnings/index.md)
 - [**S90053**](../../../sources/bibliography.md#s90053) Dell'Oro Group, *Ethernet more than doubles size of InfiniBand as the leading fabric for AI scale-out networks in 2025*, 2026. [Link](https://www.delloro.com/news/ethernet-more-than-doubles-size-of-infiniband-as-the-leading-fabric-for-ai-scale-out-networks-in-2025/)
 - [**S90054**](../../../sources/bibliography.md#s90054) Dell'Oro Group, *Ethernet extends lead in AI scale-out networks despite strong InfiniBand rebound*, 2026. [Link](https://www.delloro.com/news/ethernet-extends-lead-in-ai-scale-out-networks-despite-strong-infiniband-rebound/)
+- [**S91004**](../../../sources/bibliography.md#s91004) Yahoo Finance, *NVIDIA (NVDA) Q3 2027 Earnings Call Transcript*, 2026-11-18. [Link](https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-q3-2027-earnings-152811353.html)
+- [**S91077**](../../../sources/bibliography.md#s91077) Amazon, *AWS Trainium3SR AI inference chip (re:Invent 2026 explainer)*, 2026-12-01. [Link](https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip)

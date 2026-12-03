@@ -3,14 +3,14 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/08-systems-racks-ai-factories/value-chain-and-corp-dev.md "English original")为准。
 
-<sub>第 08 层 · 系统、机架与 AI 工厂 · 约 12 分钟阅读 · 最后核实：2026-11-05</sub>
+<sub>第 08 层 · 系统、机架与 AI 工厂 · 约 12 分钟阅读 · 最后核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
 - **英伟达（NVIDIA）拿走了一个机架的大部分价值。** 在一个估计价值 $3.99M 的 GB300 [NVL72](../../glossary.md#nvl72) 中，约 $2.27M（约 57%）是英伟达在 GPU 上的毛利。[ODM](../../glossary.md#odm) 保留约 $108K（2.7%），液冷成本约 $50K（估计，摩根士丹利）[[S332]](../../../sources/bibliography.md#s332)[[S334]](../../../sources/bibliography.md#s334)。
 - **集成商靠微薄的利润运营。** 在 Vera Rubin 机架上，ODM 毛利率降至约 1.9%（估计）[[S332]](../../../sources/bibliography.md#s332)。广达的 GB 机架服务器毛利率约 5%（凯基证券）[[S8529]](../../../sources/bibliography.md#s8529)[[S8530]](../../../sources/bibliography.md#s8530)；戴尔对 AI 服务器的营业利润率目标为个位数中段 [[S8502]](../../../sources/bibliography.md#s8502)[[S8503]](../../../sources/bibliography.md#s8503)。
 - **价值从 OEM 转移到了英伟达。** 英伟达产品在系统中的占比，从 HGX 服务器的约 50–75% 升至 NVL72 机架的约 71–84%（🔴 本资料库根据分析师的[物料清单](../../glossary.md#bill-of-materials)估计）。
-- **内存是新的分利者。** 内存在机架物料清单中的占比从约 9%（GB300）升至约 26%（Vera Rubin）（估计，摩根士丹利）[[S332]](../../../sources/bibliography.md#s332)[[S331]](../../../sources/bibliography.md#s331)。
+- **内存是新的分利者。** 内存在机架物料清单中的占比从约 9%（GB300）升至约 26%（Vera Rubin）（估计，摩根士丹利）[[S332]](../../../sources/bibliography.md#s332)[[S331]](../../../sources/bibliography.md#s331)。英伟达自己给出的 Q4 FY2027 毛利率指引为 71–72%，原因是 Rubin 初期爬坡和内存成本 [[S91001]](../../../sources/bibliography.md#s91001)；据报道，服务器厂商要求在交付时按高于合同价 25–45% 的价格结算 🟡 [[S91065]](../../../sources/bibliography.md#s91065)。
 - **电力与散热是高利润的基础设施价值池。** 2026 年第三季度，维谛（Vertiv）销售额增长 61%，调整后营业利润率为 25.2% [[S8507]](../../../sources/bibliography.md#s8507)。伊顿（Boyd Thermal，$9.5B）、施耐德（Motivair）和维谛（PurgeRite）正在进行整合 [[S8508]](../../../sources/bibliography.md#s8508)[[S8513]](../../../sources/bibliography.md#s8513)[[S8510]](../../../sources/bibliography.md#s8510)。
 - **[Q8 · 价值池与并购机会]** 有三类资产以溢价成交：机架设计团队（ZT，AMD 净付出约 $2B）、散热与电力业务，以及数据中心主体建筑（Aligned，$40B）[[S5527]](../../../sources/bibliography.md#s5527)[[S8521]](../../../sources/bibliography.md#s8521)。
 
@@ -37,7 +37,7 @@ flowchart LR
 
 | 价值池（GB300 NVL72，估计） | 归属方 | 每机架金额 | 占比 | 龙头企业利润率 |
 |---|---|---|---|---|
-| GPU 毛利 | 英伟达 | 约 $2.27M | 约 57% | 毛利率 75.0% [[S405]](../../../sources/bibliography.md#s405) |
+| GPU 毛利 | 英伟达 | 约 $2.27M | 约 57% | 毛利率 74.8%（Q3 FY2027）[[S91001]](../../../sources/bibliography.md#s91001) |
 | GPU 裸片、CoWoS-L、测试 | 台积电（TSMC）、封测厂（OSAT） | 约 $0.25M | 约 6% | 台积电毛利率 66.4% [[S3538]](../../../sources/bibliography.md#s3538) |
 | HBM3E + LPDDR5X | SK 海力士、三星、美光（Micron） | 约 $0.37M | 约 9%（Vera Rubin 上 → 约 26%） | 美光毛利率 86.8% [[S3533]](../../../sources/bibliography.md#s3533) |
 | 其他部件（Grace、交换托盘、网卡、PCB、电源架、线缆） | 英伟达、安费诺（Amphenol）、台达等 | 约 $0.94M | 约 24% | 安费诺销售额同比 +65% [[S5503]](../../../sources/bibliography.md#s5503) |
@@ -149,3 +149,5 @@ HGX：8 颗 GPU，每颗 $25–30K（2023 年市场价）[[S356]](../../../sourc
 - [**S8529**](../../../sources/bibliography.md#s8529) KGI Securities, *Quanta Computer (2382 TT) company update*, 2026-02-26. [Link](https://www.kgi.com.hk/en/-/media/files/kgishk/research-reports/tw-reports/quanta-computer_2382-tt_26022026.pdf)
 - [**S8530**](../../../sources/bibliography.md#s8530) DIGITIMES Asia, *Quanta posts record Q1 2026 results as AI server shift squeezes gross margin*, 2026-05-14. [Link](https://apps.digitimes.com/news/a20260514PD244.html)
 - [**S90030**](../../../sources/bibliography.md#s90030) Morningstar, *Qualcomm: Humain deal provides some AI upside*, 2025-10. [Link](https://www.morningstar.com/stocks/qualcomm-humain-deal-provides-some-ai-upside)
+- [**S91001**](../../../sources/bibliography.md#s91001) NVIDIA Newsroom, *NVIDIA Announces Financial Results for Third Quarter Fiscal 2027*, 2026-11-17. [Link](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027)
+- [**S91065**](../../../sources/bibliography.md#s91065) Korea JoongAng Daily, *AI server buyers face surprise price hikes after signing contracts as chip prices rise*, 2026-11-25. [Link](https://www.koreajoongangdaily.com/business/ai-server-buyers-face-surprise-price-hikes-after-signing-contracts-as-chip-prices-rise/12986598)

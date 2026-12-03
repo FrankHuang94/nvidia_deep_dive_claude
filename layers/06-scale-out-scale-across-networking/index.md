@@ -1,11 +1,11 @@
 # Layer 06 — Scale-out and scale-across networking
 
-<sub>Layer 06 of 12 · the GPU-to-GPU fabric beyond one NVLink domain, and between data centers · ~7 min read · Last verified: 2026-11-05</sub>
+<sub>Layer 06 of 12 · the GPU-to-GPU fabric beyond one NVLink domain, and between data centers · ~7 min read · Last verified: 2026-12-03</sub>
 
 ## ⚡ The Executive Take
 
 - **The job ([scale-out](../../glossary.md#scale-out)):** join many [NVLink](../../glossary.md#nvlink) domains into one machine; in a repo model, 1% of flows running 10× slow makes a training step ~3.2× longer (Est.) [[S6029]](../../sources/bibliography.md#s6029).
-- **NVIDIA sells [InfiniBand](../../glossary.md#infiniband), [Spectrum-X](../../glossary.md#spectrum-x) Ethernet and [ConnectX](../../glossary.md#connectx) [SuperNICs](../../glossary.md#supernic),** all from the $6.9B Mellanox deal [[S464]](../../sources/bibliography.md#s464). Networking reached a record $14.8B in Q1 FY2027 and ~$17.5B in Q2 (Est.), ~20% of Data Center revenue [[S90014]](../../sources/bibliography.md#s90014)[[S408]](../../sources/bibliography.md#s408).
+- **NVIDIA sells [InfiniBand](../../glossary.md#infiniband), [Spectrum-X](../../glossary.md#spectrum-x) Ethernet and [ConnectX](../../glossary.md#connectx) [SuperNICs](../../glossary.md#supernic),** all from the $6.9B Mellanox deal [[S464]](../../sources/bibliography.md#s464). Networking reached a record $14.8B in Q1 FY2027, ~$17.5B in Q2 (Est.) [[S90014]](../../sources/bibliography.md#s90014)[[S408]](../../sources/bibliography.md#s408) and above $21B in Q3, ~20% of Data Center revenue (per the call; the CFO commentary no longer splits it out) [[S91004]](../../sources/bibliography.md#s91004).
 - **Generational progress:** InfiniBand ports went from 10 to 800 Gb/s (2001–2024) [[S273]](../../sources/bibliography.md#s273); per-GPU [NIC](../../glossary.md#nic) bandwidth from 400 Gb/s (ConnectX-7) to 1.6 Tb/s (ConnectX-9, 2026) [[S266]](../../sources/bibliography.md#s266)[[S33004]](../../sources/bibliography.md#s33004); switch capacity 25.6 → 115.2 Tb/s from Quantum-2 to Quantum-X800 [[S266]](../../sources/bibliography.md#s266)[[S264]](../../sources/bibliography.md#s264).
 - **Buyers chose Ethernet, so NVIDIA did too:** Ethernet was ~two-thirds of AI back-end switch sales in 1Q 2026 🟡 [[S90054]](../../sources/bibliography.md#s90054); Spectrum-X grew 2.6× y/y in Q2 FY2027 [[S408]](../../sources/bibliography.md#s408) and runs xAI's 100,000-GPU Colossus [[S6000]](../../sources/bibliography.md#s6000).
 - **Scale is expensive:** a 100,000-GPU fabric needs ~3,500 switches and ~350,000 optical modules in three tiers (Est.) [[S294]](../../sources/bibliography.md#s294), and networking is ~17–21% of cluster hardware capex [[S6026]](../../sources/bibliography.md#s6026)[[S324]](../../sources/bibliography.md#s324).
@@ -113,7 +113,7 @@ mindmap
 
 1. **The network is a ~$1B line item per 100,000 GPUs** (Est.; see [Cluster topologies](cluster-topologies-100k-gpus.md)); every architecture change (tiers, planes, CPO) shifts those dollars among switch silicon, NICs, optics and integrators.
 2. **NVIDIA's leverage is the bundle.** Spectrum-X's advantage needs NVIDIA NICs and switches together; if Ultra Ethernet NICs match it, the premium shrinks to software and support [[S575]](../../sources/bibliography.md#s575).
-3. **Optics and lasers are the next bottleneck** as CPO moves value from pluggable-module makers to switch packages and laser suppliers [[S90049]](../../sources/bibliography.md#s90049).
+3. **Optics and lasers are the next bottleneck** as CPO moves value from pluggable-module makers to switch packages and laser suppliers [[S90049]](../../sources/bibliography.md#s90049); Marvell's pending ~$115B all-stock bid for Lumentum (close expected H1 2028) prices that shift [[S91076]](../../sources/bibliography.md#s91076).
 4. **Qualcomm question (public information only):** Qualcomm's AI200/AI250 racks [[S173]](../../sources/bibliography.md#s173) and 2028 Dragonfly roadmap [[S90056]](../../sources/bibliography.md#s90056) need scale-out fabrics; build, partner (merchant Ethernet, [UEC](../../glossary.md#ultra-ethernet) NICs) or buy NIC and optical-I/O capability?
 
 ## 📚 Sources
@@ -146,3 +146,5 @@ mindmap
 - [**S90049**](../../sources/bibliography.md#s90049) Tom's Hardware, *Nvidia outlines plans for using light for communication between AI GPUs by 2026*, 2025-03. [Link](https://www.tomshardware.com/networking/nvidia-outlines-plans-for-using-light-for-communication-between-ai-gpus-by-2026-silicon-photonics-and-co-packaged-optics-may-become-mandatory-for-next-gen-ai-data-centers)
 - [**S90054**](../../sources/bibliography.md#s90054) Dell'Oro Group, *Ethernet extends lead in AI scale-out networks despite strong InfiniBand rebound*, 2026. [Link](https://www.delloro.com/news/ethernet-extends-lead-in-ai-scale-out-networks-despite-strong-infiniband-rebound/)
 - [**S90056**](../../sources/bibliography.md#s90056) HPCwire (Qualcomm press release), *Qualcomm unveils data center roadmap for the agentic AI era with new Dragonfly portfolio*, 2026-06-24. [Link](https://www.hpcwire.com/off-the-wire/qualcomm-unveils-data-center-roadmap-for-the-agentic-ai-era-with-new-dragonfly-portfolio/)
+- [**S91004**](../../sources/bibliography.md#s91004) Yahoo Finance, *NVIDIA (NVDA) Q3 2027 Earnings Call Transcript*, 2026-11-18. [Link](https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-q3-2027-earnings-152811353.html)
+- [**S91076**](../../sources/bibliography.md#s91076) U.S. SEC (EDGAR), *Lumentum Form 8-K exhibit 99.1: Marvell to acquire Lumentum (joint press release)*, 2026-11-02. [Link](https://www.sec.gov/Archives/edgar/data/0001633978/000119312526442758/d163169dex991.htm)

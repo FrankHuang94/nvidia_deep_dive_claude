@@ -262,24 +262,25 @@ def trainium_generations():
     prods = ["Trainium (Trn1)", "Trainium2", "Trainium3", "Trainium4"]
     d = acc[acc["product"].isin(prods)].set_index("product").reindex(prods).reset_index()
     fp8 = d.fp8_tflops_dense.astype(float).values / 1000
-    fp8[3] = fp8[2] * 3  # AWS claim: >=3x Trainium3 FP8 (repo Est.)
+    fp8[3] = fp8[2] * 3  # AWS's last FP8-specific claim (re:Invent 2025: >=3x Trainium3 FP8); the 2026 "10x compute" target names no precision (repo Est.)
     bw = d.memory_bandwidth_tbs.values
     dom = d.max_scale_up_domain.values.astype(float)
-    labels = ["Trn1\n2022", "Trn2\n2024", "Trn3\n2025", "Trn4 (Est.)\n2027?"]
+    labels = ["Trn1\n2022", "Trn2\n2024", "Trn3\n2025", "Trn4 (Est.)\nH2 2027"]
     est = [False, False, False, True]
     c = Chart(
         id="15-trainium-generations",
-        title=(f"Trainium FP8 per chip rose ~{fp8[2] / fp8[0]:.0f}× from Trn1 to Trn3; AWS claims Trainium4 "
-               f"triples it and moves to NVLink Fusion"),
+        title=(f"Trainium FP8 per chip rose ~{fp8[2] / fp8[0]:.0f}× from Trn1 to Trn3; AWS now targets 10× Trn3's "
+               f"compute for Trainium4 in H2 2027"),
         subtitle=("Per chip: dense FP8 PFLOPS and HBM bandwidth (TB/s); scale-up domain = chips per UltraServer or instance; "
-                  "Trainium4 = repo Est. from AWS multipliers"),
+                  "Trainium4 = repo Est.: FP8 from AWS's ≥3× FP8 claim (2025), bandwidth from its 5× target (2026)"),
         alt=(f"Three bar panels of AWS Trainium generations. Dense FP8 per chip: Trn1 0.19 PFLOPS (2022), Trn2 1.3 (2024), "
              f"Trn3 2.52 (2025), about {fp8[2] / fp8[0]:.0f} times in three years, and an estimated ~{fp8[3]:.1f} for Trainium4 "
-             f"from AWS's claim of at least 3 times Trn3. HBM bandwidth: 0.82, 2.9 and 4.9 TB/s, with Trainium4 estimated at "
-             f"~19.6 TB/s from AWS's 4 times claim. Scale-up domain: 16 chips per Trn1 instance, 64 per Trn2 UltraServer and "
+             f"(H2 2027) from AWS's 2025 claim of at least 3 times Trn3 FP8; AWS's December 2026 target of 10 times Trainium3 "
+             f"compute names no precision and does not say whether it is per chip. HBM bandwidth: 0.82, 2.9 and 4.9 TB/s, with Trainium4 estimated at ~{bw[3]:.1f} TB/s from AWS's 5 times "
+             f"target (press estimates match). Scale-up domain: 16 chips per Trn1 instance, 64 per Trn2 UltraServer and "
              f"144 per Trn3 UltraServer; Trainium4 is to adopt NVIDIA NVLink Fusion, so its domain is not yet defined."),
         data=[ACC], chapters=["15", "02", "05"],
-        source="AWS Neuron docs and re:Invent 2025", source_ids=sources_of(d) + ["S90034"],
+        source="AWS Neuron docs, re:Invent 2025 and 2026", source_ids=sources_of(d) + ["S90034", "S91077"],
         note="Hatched = repo estimate from vendor multipliers",
     )
     fig, axs = c.figure_grid(1, 3, width=12.5, height=5.4)
@@ -497,6 +498,8 @@ def hyperscaler_capex_vs_silicon():
     cap = met[met.metric == "capex_guidance_mid"]
     cap_total = cap.value.sum()
     nv = met[met.metric == "dc_hyperscale_revenue_annualized"].value.iloc[0]
+    nvq = met[met.metric == "dc_hyperscale_revenue_annualized"].period.iloc[0].replace(" annualized", "")
+    capv = {e: cap[cap.entity == e].value.iloc[0] for e in cap.entity}
     avgo = met[met.metric == "ai_semiconductor_revenue_annualized"].value.iloc[0]
     aws = met[met.metric == "custom_silicon_run_rate"].value.iloc[0]
     amd = met[met.metric == "dc_segment_revenue_annualized"].value.iloc[0]
@@ -509,9 +512,9 @@ def hyperscaler_capex_vs_silicon():
                f"Big-4's ~${cap_total:.0f}B 2026 capex"),
         subtitle=("US$ B per year, 2026: Big-4 capex guidance (midpoints) vs annualized supplier run-rates; scopes differ "
                   "(see notes): an order-of-magnitude view of who captures the hyperscaler AI dollar"),
-        alt=(f"Horizontal bar chart. The four largest hyperscalers guide about ${cap_total:.0f}B of 2026 capex (Amazon ~$220B, "
-             f"Alphabet ~$200B, Microsoft ~$170B, Meta ~$138B, midpoints). Against that, NVIDIA's hyperscale Data Center revenue "
-             f"annualizes to about ${nv:.0f}B (first half of FY2027 times two), roughly {nv / cap_total * 100:.0f}% of the capex; "
+        alt=(f"Horizontal bar chart. The four largest hyperscalers guide about ${cap_total:.0f}B of 2026 capex (Amazon ~${capv['Amazon']:.0f}B, "
+             f"Alphabet ~${capv['Alphabet']:.0f}B, Microsoft ~${capv['Microsoft']:.0f}B, Meta ~${capv['Meta']:.0f}B, midpoints). "
+             f"Against that, NVIDIA's hyperscale Data Center revenue annualizes to about ${nv:.0f}B ({nvq} times four), roughly {nv / cap_total * 100:.0f}% of the capex; "
              f"Broadcom's AI semiconductor revenue annualizes to about ${avgo:.0f}B (Q3 FY2026 times four, including networking "
              f"and non-hyperscaler customers); Amazon's own custom-silicon business passed a ${aws:.0f}B run rate; AMD's whole "
              f"Data Center segment annualizes to about ${amd:.0f}B. Most capex goes to buildings, power, networking and memory, "
@@ -521,7 +524,7 @@ def hyperscaler_capex_vs_silicon():
         note="Est.: run-rates annualized by repo; scopes not identical",
     )
     fig, ax = c.figure(width=11.5, height=5.6)
-    labels = ["Big-4 capex 2026 (guidance midpoints)", "NVIDIA hyperscale DC revenue (H1 FY27 ×2)",
+    labels = ["Big-4 capex 2026 (guidance midpoints)", f"NVIDIA hyperscale DC revenue ({nvq.replace('FY20', 'FY')} ×4)",
               "Broadcom AI semis (Q3 FY26 ×4)", "AMD Data Center segment (Q3 2026 ×4)", "Amazon custom silicon run-rate"]
     y = np.arange(len(labels))[::-1]
     # stacked capex bar

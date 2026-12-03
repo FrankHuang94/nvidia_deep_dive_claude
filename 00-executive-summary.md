@@ -1,6 +1,6 @@
 # 00 — Executive summary: how and why NVIDIA became indispensable
 
-<sub>Synthesis · the whole repository on one page per depth · ~22 min read · Last verified: 2026-11-05</sub>
+<sub>Synthesis · the whole repository on one page per depth · ~22 min read · Last verified: 2026-12-03</sub>
 
 ## ⚡ The Executive Take
 
@@ -8,14 +8,14 @@
   rivals sell parts of it.** It took ~87% of AI data-center silicon revenue in 2025, against ~90% in 2023, while
   that pool grew from ~$53B to ~$224B (Est., repo calculation) [[S416]](sources/bibliography.md#s416)[[S1]](sources/bibliography.md#s1)[[S660]](sources/bibliography.md#s660)[[S661]](sources/bibliography.md#s661)[[S663]](sources/bibliography.md#s663). Data Center was 90% of FY2026
   revenue of $215.9B [[S1]](sources/bibliography.md#s1)[[S402]](sources/bibliography.md#s402).
-- **Demand is not the constraint; supply and margin are.** Q2 FY2027 revenue was $96.2B (+106% y/y) at a 75.0%
-  GAAP [gross margin](glossary.md#gross-margin), and Q3 is guided to $108B ± 2% [[S405]](sources/bibliography.md#s405)[[S3]](sources/bibliography.md#s3). 🟢 Management frames ~70%
-  FY2028 growth as [supply-constrained](glossary.md#supply-constrained) and guides the margin to a 71–72% trough in
-  Q4 FY2027 on memory costs, then 72–73% in FY2028 [[S90085]](sources/bibliography.md#s90085)[[S90086]](sources/bibliography.md#s90086)[[S18000]](sources/bibliography.md#s18000).
+- **Demand is not the constraint; supply and margin are.** Q3 FY2027 revenue was $115.8B (+103% y/y), above the
+  $108B ± 2% guide, at a 74.8% GAAP [gross margin](glossary.md#gross-margin), and Q4 is guided to $130B ± 3% [[S91001]](sources/bibliography.md#s91001)[[S91002]](sources/bibliography.md#s91002). 🟢 Management
+  raised FY2028 growth to ~75% (from ~70%), framed as [supply-constrained](glossary.md#supply-constrained), and guides
+  the margin to a 71–72% trough in Q4 FY2027 on the Rubin ramp and memory costs, then 72–73% in FY2028 [[S91001]](sources/bibliography.md#s91001)[[S91004]](sources/bibliography.md#s91004)[[S18000]](sources/bibliography.md#s18000).
 - **The [moat](glossary.md#moat) is the bundle, not the chip.** 🔴 On this repo's layer verdicts it is deepest in
   libraries (4.5 of 5), supply, scale-up, racks and ecosystem (4.0 each), and thinnest in CPUs and cloud services
-  (2.0) [[S1500]](sources/bibliography.md#s1500). The gap is narrowing in 6 of 12 layers and widening only in supply, where commitments reached
-  $279B [[S407]](sources/bibliography.md#s407).
+  (2.0) [[S1500]](sources/bibliography.md#s1500). The gap is narrowing in 6 of 12 layers and widening only in supply, where commitments reached a
+  reported $390B in Q3 FY2027 (🟡) [[S91005]](sources/bibliography.md#s91005)[[S91006]](sources/bibliography.md#s91006).
 - **The money and the moat sit in different places.** The GPU is the profit engine: a B200 costs ~$6,400 to build
   against a $30–40K price (Est.) [[S35020]](sources/bibliography.md#s35020)[[S35026]](sources/bibliography.md#s35026). CUDA and the [CUDA-X](glossary.md#cuda-x) libraries, the deepest moats, are free and
   earn their keep by protecting that margin [[S1509]](sources/bibliography.md#s1509)[[S1510]](sources/bibliography.md#s1510).
@@ -24,13 +24,16 @@
   [TPUs](glossary.md#tpu) [[S653]](sources/bibliography.md#s653); Broadcom's AI revenue rose from ~12% to ~19% of NVIDIA's Data Center revenue
   [[S2516]](sources/bibliography.md#s2516)[[S1500]](sources/bibliography.md#s1500). OpenAI, Anthropic and Meta now run multi-vendor portfolios [[S24000]](sources/bibliography.md#s24000)[[S174]](sources/bibliography.md#s174)[[S24004]](sources/bibliography.md#s24004).
 - **The bear case is concentration, financing and substitution, not weak demand.** One direct customer was 16%
-  of Q2 FY2027 revenue [[S90069]](sources/bibliography.md#s90069); NVIDIA bought $42.4B of equity in H1 FY2027, ~24% of revenue [[S90072]](sources/bibliography.md#s90072)[[S18007]](sources/bibliography.md#s18007).
-  🔴 The repo's most probable bear outcome is gross margin drifting from 75% toward the mid-60s [[S18027]](sources/bibliography.md#s18027).
-- **What to watch next:** Q3 FY2027 results on 2026-11-17 [[S17005]](sources/bibliography.md#s17005), the GTC DC keynote on 2026-12-01 [[S90047]](sources/bibliography.md#s90047),
-  the Vera Rubin volume ramp [[S90009]](sources/bibliography.md#s90009), AMD Helios at OpenAI [[S90021]](sources/bibliography.md#s90021), external TPU sales [[S90027]](sources/bibliography.md#s90027), the $12.9B
-  [Hugging Face](glossary.md#hugging-face) close [[S11500]](sources/bibliography.md#s11500) and China licences [[S90032]](sources/bibliography.md#s90032).
+  of Q2 FY2027 revenue [[S90069]](sources/bibliography.md#s90069); NVIDIA bought $42.4B of equity in H1 FY2027, ~24% of revenue, and a reported ~$16B
+  more in Q3 [[S90072]](sources/bibliography.md#s90072)[[S18007]](sources/bibliography.md#s18007)[[S91021]](sources/bibliography.md#s91021). 🔴 The repo's most probable bear outcome is gross margin drifting from 75% toward
+  the mid-60s [[S18027]](sources/bibliography.md#s18027).
+- **What to watch next:** Q4 FY2027 results against the $130B guide and the margin trough [[S91001]](sources/bibliography.md#s91001); governance after
+  Huang resigned as CEO on 2026-11-12 and was reinstated on 2026-11-23 [[S91007]](sources/bibliography.md#s91007)[[S91008]](sources/bibliography.md#s91008); the congressional inquiry into
+  alleged diversion of NVIDIA chips to China (🟡) [[S91014]](sources/bibliography.md#s91014)[[S91015]](sources/bibliography.md#s91015); the Vera Rubin ramp, ~$20B in its first quarter [[S91004]](sources/bibliography.md#s91004); AMD
+  Helios at OpenAI [[S90021]](sources/bibliography.md#s90021), external TPU sales [[S90027]](sources/bibliography.md#s90027), the $12.9B [Hugging Face](glossary.md#hugging-face) close [[S11500]](sources/bibliography.md#s11500) and China, where
+  NVIDIA shipped $2.4B of licensed Hopper products in Q3 and then stopped [[S91002]](sources/bibliography.md#s91002)[[S91016]](sources/bibliography.md#s91016).
 
-![Five small bar-chart panels, one per thesis point. 1: DeepSeek-R1 tokens per second per GPU at 50 tokens/s per user rise from about 308 on H200 to about 6,261 on a GB300 NVL72 rack, about 20 times. 2: software alone lifted a B200 from about 2,000 to 4,600 tokens/s per GPU between February and May 2025, 2.3 times. 3: supply and capacity commitments rose from $119B to $279B in one quarter. 4: NVIDIA's private equity stakes rose from $3.4B (January 2025) to $51.2B (July 2026), about 15 times. 5: Broadcom's AI revenue rose from about 12% of NVIDIA's data-center revenue (2024-25 average) to about 19% in calendar Q3 2026.](assets/charts/00-thesis-in-five-numbers.svg)
+![Five small bar-chart panels, one per thesis point. 1: DeepSeek-R1 tokens per second per GPU at 50 tokens/s per user rise from about 308 on H200 to about 6,261 on a GB300 NVL72 rack, about 20 times. 2: software alone lifted a B200 from about 2,000 to 4,600 tokens/s per GPU between February and May 2025, 2.3 times. 3: supply and capacity commitments rose from $119B (Q1 FY2027) to $390B (Q3 FY2027). 4: NVIDIA's private equity stakes rose from $3.4B (Jan 2025) to $65.5B (Oct 2026), about 19 times. 5: Broadcom's AI revenue rose from about 12% of NVIDIA's data-center revenue (2024-25 average) to about 19% in calendar Q3 2026.](assets/charts/00-thesis-in-five-numbers.svg)
 
 ## The five-point thesis
 
@@ -42,7 +45,7 @@ limit. Each links to the pages where the evidence lives.
 flowchart LR
     T1["① Sells the system<br/>NVL72 rack, ~$35B per GW"]:::nvidia --> I(["Lowest cost per token<br/>on the default stack"])
     T2["② Software compounds<br/>CUDA, CUDA-X, Dynamo"]:::nvidia --> T1
-    T3["③ Scale buys supply<br/>$279B commitments"]:::nvidia --> T1
+    T3["③ Scale buys supply<br/>~$390B commitments"]:::nvidia --> T1
     I --> M["~75% gross margin<br/>funds $18.5B R&D a year"]
     M --> T2
     M --> T3
@@ -70,18 +73,20 @@ DeepSeek-R1 throughput on an unchanged GB300 NVL72 rose 2.9× in a year [[S601]]
 B200 from ~2,000 to 4,600 tokens/s per GPU in four months [[S646]](sources/bibliography.md#s646). The lock-in is real but uneven. 🔴 This repo
 scores it 4.5 of 5 for self-hosting enterprises and 2.75 for frontier labs, which can afford to port [[S1509]](sources/bibliography.md#s1509).
 
-**3. Scale buys supply, speed and cadence.** NVIDIA held $279B of supply and capacity commitments at Q2 FY2027,
-up from $119B a quarter earlier [[S407]](sources/bibliography.md#s407)[[S404]](sources/bibliography.md#s404), and booked ~60% of TSMC's 2026 [CoWoS](glossary.md#cowos) wafers (🟡
-Est.) [[S379]](sources/bibliography.md#s379). R&D of $18.5B in FY2026 was only ~9% of revenue [[S401]](sources/bibliography.md#s401). That pays for an
-[annual cadence](glossary.md#annual-cadence): Blackwell Ultra in 2025, Vera Rubin shipping since August 2026, 🟢
-Rubin Ultra in H2 2027 and 🟢 Feynman in 2028 [[S500]](sources/bibliography.md#s500)[[S90009]](sources/bibliography.md#s90009)[[S35018]](sources/bibliography.md#s35018)[[S109]](sources/bibliography.md#s109). NVIDIA dates its GPUs 26–40 months
+**3. Scale buys supply, speed and cadence.** NVIDIA's supply and capacity commitments rose from $119B at Q1 FY2027
+to $279B at Q2 and a reported $390B at Q3, mainly multiyear memory purchases (🟡 until the Q3 10-Q is checked)
+[[S404]](sources/bibliography.md#s404)[[S407]](sources/bibliography.md#s407)[[S91005]](sources/bibliography.md#s91005)[[S91006]](sources/bibliography.md#s91006). It also booked ~60% of TSMC's 2026 [CoWoS](glossary.md#cowos) wafers (🟡 Est.) [[S379]](sources/bibliography.md#s379). R&D of $18.5B in FY2026
+was only ~9% of revenue [[S401]](sources/bibliography.md#s401). That pays for an [annual cadence](glossary.md#annual-cadence): Blackwell Ultra in 2025, Vera Rubin
+shipping since August 2026 (~$20B of revenue in its first quarter, NVIDIA's fastest ramp), 🟢 Rubin Ultra in H2 2027
+and 🟢 Feynman in 2028 [[S500]](sources/bibliography.md#s500)[[S90009]](sources/bibliography.md#s90009)[[S91004]](sources/bibliography.md#s91004)[[S35018]](sources/bibliography.md#s35018)[[S109]](sources/bibliography.md#s109). NVIDIA dates its GPUs 26–40 months
 before they ship, which lets buyers plan gigawatt sites around its calendar (🔴 repo analysis) [[S17006]](sources/bibliography.md#s17006).
 
 **4. Capital and ecosystem make NVIDIA the default counterparty.** NVIDIA's equity stakes total ~$99B (a CNBC
 aggregation of the July 2026 10-Q) [[S90073]](sources/bibliography.md#s90073). They include ~$30B in OpenAI (🟡) and up to $10B in Anthropic
-[[S90015]](sources/bibliography.md#s90015)[[S90075]](sources/bibliography.md#s90075). Sovereign AI brought in more than ~$30B in FY2026 [[S90071]](sources/bibliography.md#s90071). AI clouds, industrial and enterprise
-buyers ([ACIE](glossary.md#acie)) took ~$40.3B, 45% of Q2 FY2027 Data Center revenue, mostly through partners and
-[neoclouds](glossary.md#neocloud) [[S406]](sources/bibliography.md#s406). The same loop draws the
+[[S90015]](sources/bibliography.md#s90015)[[S90075]](sources/bibliography.md#s90075), plus a reported ~$10B of non-voting Anthropic shares bought alongside its 2026-11-18 IPO (🟡)
+[[S91024]](sources/bibliography.md#s91024). Sovereign AI brought in more than ~$30B in FY2026 [[S90071]](sources/bibliography.md#s90071). AI clouds, industrial and enterprise
+buyers ([ACIE](glossary.md#acie)) took ~$47.5B, 44% of Q3 FY2027 Data Center revenue (by difference), mostly through
+partners and [neoclouds](glossary.md#neocloud) [[S91002]](sources/bibliography.md#s91002). The same loop draws the
 [circular-financing](glossary.md#circular-financing) critique: H1 FY2027 equity purchases equal ~24% of revenue,
 Lucent's ratio at its 2000 peak [[S90072]](sources/bibliography.md#s90072)[[S18007]](sources/bibliography.md#s18007).
 
@@ -155,55 +160,55 @@ year, as one product, so rivals must match a moving bundle, not a part.
 | FY2026 revenue | $215.9B (+65%) | ~43× FY2016's $5.0B | [[S1]](sources/bibliography.md#s1)[[S400]](sources/bibliography.md#s400) |
 | FY2026 Data Center revenue | $193.7B, 90% of revenue | The AI business is the company | [[S1]](sources/bibliography.md#s1)[[S402]](sources/bibliography.md#s402) |
 | FY2026 networking revenue | ~$31.4B (Est.), from $8.6B in FY2024 | The Mellanox franchise, now ~20% of Data Center | [[S402]](sources/bibliography.md#s402)[[S416]](sources/bibliography.md#s416) |
-| Q2 FY2027 revenue / Data Center | $96.2B (+106% y/y) / $89.0B (+117% y/y) | Growth re-accelerated on Blackwell Ultra | [[S405]](sources/bibliography.md#s405) |
-| Q2 FY2027 Data Center mix | Hyperscale ~$48.7B (55%); ACIE ~$40.3B (45%) | Almost half of demand comes without a hyperscaler | [[S406]](sources/bibliography.md#s406)[[S90011]](sources/bibliography.md#s90011) |
-| Q2 FY2027 networking | ~$17.5B (Est., +18% q/q); Spectrum-X 2.6× y/y | Ethernet is now NVIDIA's growth line | [[S408]](sources/bibliography.md#s408)[[S90012]](sources/bibliography.md#s90012) |
-| Q2 FY2027 GAAP gross margin | 75.0% | Pricing power at peak volume | [[S405]](sources/bibliography.md#s405) |
-| Q3 FY2027 guidance | $108B ± 2%; gross margin 74% ± 50 bp; no China DC compute | Results due 2026-11-17 | [[S3]](sources/bibliography.md#s3)[[S90085]](sources/bibliography.md#s90085)[[S17005]](sources/bibliography.md#s17005) |
-| FY2028 preliminary outlook | 🟢 ~70% revenue growth, supply-constrained | Consensus had expected ~45% | [[S90086]](sources/bibliography.md#s90086)[[S18000]](sources/bibliography.md#s18000) |
-| Gross-margin path | 🟢 Trough 71–72% in Q4 FY2027; 72–73% in FY2028 | Memory costs above plan; price rises follow | [[S90085]](sources/bibliography.md#s90085)[[S18000]](sources/bibliography.md#s18000) |
-| Supply and capacity commitments | $279B (2.9× quarterly revenue) | Allocation as a weapon, and a fixed cost in a downturn | [[S407]](sources/bibliography.md#s407)[[S18027]](sources/bibliography.md#s18027) |
+| Q3 FY2027 revenue / Data Center | $115.8B (+103% y/y) / $107.6B (+110% y/y) | Beat the $108B guide; Vera Rubin added ~$20B in its first quarter | [[S91001]](sources/bibliography.md#s91001)[[S91004]](sources/bibliography.md#s91004) |
+| Q3 FY2027 Data Center mix | Hyperscale $60.1B (56%); ACIE ~$47.5B (44%, by difference) | Almost half of demand comes without a hyperscaler | [[S91002]](sources/bibliography.md#s91002) |
+| Q3 FY2027 networking | Above $21B (call), ~20% of Data Center; no longer split out in the CFO commentary | Ethernet and NVLink keep networking a growth line | [[S91004]](sources/bibliography.md#s91004) |
+| Q3 FY2027 GAAP gross margin | 74.8% (non-GAAP 74.9%) | Pricing power at peak volume | [[S91001]](sources/bibliography.md#s91001) |
+| Q4 FY2027 guidance | $130B ± 3%; gross margin 71–72%; no China DC compute | Q3 beat its $108B guide by ~7% | [[S91001]](sources/bibliography.md#s91001) |
+| FY2028 preliminary outlook | 🟢 ~75% revenue growth (raised from ~70%), supply-constrained | 🔴 ~$740B on a ~$424B FY2027 base (repo arithmetic) | [[S91004]](sources/bibliography.md#s91004)[[S91001]](sources/bibliography.md#s91001)[[S18000]](sources/bibliography.md#s18000) |
+| Gross-margin path | 🟢 Trough 71–72% in Q4 FY2027; 72–73% in FY2028 | Rubin ramp and memory costs; price rises follow | [[S91001]](sources/bibliography.md#s91001)[[S91004]](sources/bibliography.md#s91004)[[S18000]](sources/bibliography.md#s18000) |
+| Supply and capacity commitments | 🟡 $390B (3.4× quarterly revenue), from $279B at Q2 | Allocation as a weapon, and a fixed cost in a downturn | [[S91005]](sources/bibliography.md#s91005)[[S91006]](sources/bibliography.md#s91006)[[S18027]](sources/bibliography.md#s18027) |
 | Largest direct customer | 16% of Q2 FY2027 revenue; three were 44% of H1 | Concentration is the amplifier of every other risk | [[S90069]](sources/bibliography.md#s90069) |
-| Equity stakes | ~$99B; H1 FY2027 purchases $42.4B | The capital loop and the circular-financing debate | [[S90073]](sources/bibliography.md#s90073)[[S90072]](sources/bibliography.md#s90072) |
+| Equity stakes | ~$99B (July 10-Q); 🟡 non-marketable ~$65.5B by Oct 2026; H1 FY2027 purchases $42.4B | The capital loop and the circular-financing debate | [[S90073]](sources/bibliography.md#s90073)[[S91021]](sources/bibliography.md#s91021)[[S90072]](sources/bibliography.md#s90072) |
 | Share of AI data-center silicon revenue | ~87% (2025) vs ~90% (2023) (Est.) | Share has barely moved while the pool quadrupled | [[S416]](sources/bibliography.md#s416)[[S660]](sources/bibliography.md#s660)[[S663]](sources/bibliography.md#s663) |
-| Market value | ~$5.3–5.8T (Aug–Oct 2026); 🔴 ~14× guided FY2028 earnings | The market already prices a peak | [[S18004]](sources/bibliography.md#s18004)[[S18005]](sources/bibliography.md#s18005)[[S18027]](sources/bibliography.md#s18027) |
+| Market value | ~$3.8T at the 2026-12-01 close (🟡), after the November selloff, from a $239.24 record close (2026-10-06); 🔴 ~9× guided FY2028 earnings | The price already assumes profits shrink after FY2028 | [[S91013]](sources/bibliography.md#s91013)[[S91012]](sources/bibliography.md#s91012)[[S18027]](sources/bibliography.md#s18027) |
 
 ![Stacked bar chart of NVIDIA annual revenue by segment FY2016–FY2026: Data Center rose from $0.34B (7%) to $193.7B (90%) while gaming grew from $2.8B to about $16B; total revenue went from $5.0B to $216B.](assets/charts/00-annual-revenue-by-segment.svg)
 
-Two features of the latest quarter stand out. Data Center now splits two ways: hyperscale and ACIE roughly 55:45
-by customer [[S406]](sources/bibliography.md#s406), compute and networking roughly 80:20 by product [[S405]](sources/bibliography.md#s405)[[S408]](sources/bibliography.md#s408). And the guide is a supply guide:
+Two features of the latest quarter stand out. Data Center now splits two ways: hyperscale and ACIE roughly 56:44
+by customer [[S91002]](sources/bibliography.md#s91002), compute and networking roughly 80:20 by product (Est.; NVIDIA no longer reports the split) [[S91004]](sources/bibliography.md#s91004). And the guide is a supply guide:
 management says FY2028 growth is limited by what supply allows [[S18000]](sources/bibliography.md#s18000). At GTC 2026 it sized Blackwell plus Vera Rubin demand at
 $1 trillion through 2027 (🟡 outlets differ on "orders" versus "revenue opportunity") [[S90001]](sources/bibliography.md#s90001)[[S90002]](sources/bibliography.md#s90002).
 
 ```mermaid
 sankey-beta
-Q2 FY2027 revenue,Data Center,89.0
-Q2 FY2027 revenue,Edge Computing,7.2
-Data Center,Compute (Est.),71.5
-Data Center,Networking (Est.),17.5
+Q3 FY2027 revenue,Data Center,107.6
+Q3 FY2027 revenue,Edge Computing,8.2
+Data Center,Compute (Est.),86.6
+Data Center,Networking (Est.),21.0
 ```
 
-<sub>Q2 FY2027 revenue by platform, US$ B. The compute/networking split is estimated from the reported +18% q/q
-networking growth on Q1's $14.8B [[S405]](sources/bibliography.md#s405)[[S408]](sources/bibliography.md#s408)[[S90014]](sources/bibliography.md#s90014).</sub>
+<sub>Q3 FY2027 revenue by platform, US$ B. The compute/networking split is estimated from the "above $21B" networking
+figure given on the call; NVIDIA no longer reports it [[S91001]](sources/bibliography.md#s91001)[[S91002]](sources/bibliography.md#s91002)[[S91004]](sources/bibliography.md#s91004).</sub>
 
-![Line chart of NVIDIA's quarterly GAAP gross margin from Q1 FY2025 (78.4%) through the H20-charge quarter Q1 FY2026 (60.5%) back to 75.0% in Q2 FY2027, followed by management guidance: 74% plus or minus 0.5 points for Q3 FY2027, a 71-72% trough in Q4 FY2027 because memory costs run above plan, and 72-73% for FY2028 as price increases take effect. A dashed reference line at 65% marks chapter 18's most probable bear outcome, a drift toward the mid-60s.](assets/charts/00-gross-margin-path-and-guide.svg)
+![Line chart of NVIDIA's quarterly GAAP gross margin from Q1 FY2025 (78.4%) through the H20-charge quarter Q1 FY2026 (60.5%) back to 74.8% in Q3 FY2027, followed by management guidance: a 71-72% trough in Q4 FY2027 because of the initial Rubin ramp and memory costs, and 72-73% for FY2028 as price increases take effect. A dashed reference line at 65% marks chapter 18's most probable bear outcome, a drift toward the mid-60s.](assets/charts/00-gross-margin-path-and-guide.svg)
 
 > [!TIP]
-> **Worked example — what the guide is worth in dollars.** Each point of gross margin on the $108B Q3 guide is
-> ~$1.1B of quarterly gross profit, so the guided slide from 75% to the 71–72% trough costs ~$3–4B a quarter at that
-> revenue level (repo arithmetic) [[S3]](sources/bibliography.md#s3)[[S90085]](sources/bibliography.md#s90085). Chapter 18's FY2028 path, ~$697B of revenue at a ~72.5% margin, gives
-> ~$505B of gross profit (🔴 repo arithmetic) [[S18027]](sources/bibliography.md#s18027)[[S18000]](sources/bibliography.md#s18000). If margin instead drifts to 65%, the repo's most
-> probable bear case, gross profit falls to ~$453B on the same revenue, ~$52B less. **Conclusion:** NVIDIA's
+> **Worked example — what the guide is worth in dollars.** Each point of gross margin on the $130B Q4 guide is
+> ~$1.3B of quarterly gross profit, so the guided slide from Q3's 74.8% to the 71–72% trough costs ~$3.6–4.9B a
+> quarter at that revenue level (repo arithmetic) [[S91001]](sources/bibliography.md#s91001). Chapter 18's FY2028 path, ~$740B of revenue (+75%) at a
+> ~72.5% margin, gives ~$537B of gross profit (🔴 repo arithmetic) [[S18027]](sources/bibliography.md#s18027)[[S91004]](sources/bibliography.md#s91004)[[S18000]](sources/bibliography.md#s18000). If margin instead drifts to 65%,
+> the repo's most probable bear case, gross profit falls to ~$481B on the same revenue, ~$56B less. **Conclusion:** NVIDIA's
 > earnings risk sits in margin points, not in units shipped, and memory prices now move those points.
 
 <details>
-<summary>🔧 Under the hood: reconciling the Q2 FY2027 mix numbers</summary>
+<summary>🔧 Under the hood: reconciling the Q3 FY2027 mix numbers</summary>
 
-Q1 FY2027 networking was a record $14.8B [[S90014]](sources/bibliography.md#s90014); for Q2 NVIDIA said networking grew 18% q/q, so this repo uses
-~$17.5B (14.8 × 1.18), marked "Est." [[S408]](sources/bibliography.md#s408)[[S90012]](sources/bibliography.md#s90012). Compute is Data Center minus networking, ~$71.5B. The customer
-split (hyperscale ~$48.7B, ACIE ~$40.3B) comes from the CFO commentary [[S406]](sources/bibliography.md#s406). Both splits add to $89.0B but cut the
-same revenue differently, so they cannot share one flow. Margins are GAAP; GAAP and non-GAAP have differed by ~0.1
-point since Q1 FY2027 [[S403]](sources/bibliography.md#s403).
+NVIDIA no longer splits Data Center into compute and networking in its CFO commentary; on the Q3 call it put
+networking above $21B, so this repo uses ~$21.0B, marked "Est." [[S91004]](sources/bibliography.md#s91004). Compute is Data Center minus networking,
+~$86.6B. The customer split (hyperscale $60.1B, ACIE ~$47.5B by difference) comes from the press release [[S91002]](sources/bibliography.md#s91002). Both
+splits add to $107.6B but cut the same revenue differently, so they cannot share one flow. Margins are GAAP; GAAP
+and non-GAAP differed by 0.1 point in Q3 (74.8% vs 74.9%) [[S91001]](sources/bibliography.md#s91001).
 
 </details>
 
@@ -222,8 +227,9 @@ TB/s, ~21% more bandwidth) [[S144]](sources/bibliography.md#s144)[[S90093]](sour
 
 **[Layer 03 · Memory, packaging and supply chain](layers/03-memory-packaging-supply-chain/index.md) — deep, 4.0 ↗.**
 For inference, memory binds before compute; HBM is ~45% of a B200's build cost (Est.) [[S35020]](sources/bibliography.md#s35020). NVIDIA buys from the
-same three HBM makers as its rivals, so its edge is allocation, not technology: $279B of commitments and ~60% of
-2026 CoWoS (🟡 Est.) [[S407]](sources/bibliography.md#s407)[[S379]](sources/bibliography.md#s379). This is the one layer where the gap is widening. The price is a fixed cost that
+same three HBM makers as its rivals, so its edge is allocation, not technology: a reported $390B of commitments (🟡)
+and ~60% of 2026 CoWoS (🟡 Est.) [[S91005]](sources/bibliography.md#s91005)[[S379]](sources/bibliography.md#s379), plus new substrate and packaging deals with Kinsus and SPIL in
+November 2026 [[S91062]](sources/bibliography.md#s91062). This is the one layer where the gap is widening. The price is a fixed cost that
 made NVIDIA the shock absorber in the $4.5B H20 charge [[S414]](sources/bibliography.md#s414).
 
 **[Layer 04 · CPU](layers/04-cpu-grace-vera/index.md) — thin, 2.0 →.** Grace and Vera matter for integration. A
@@ -236,12 +242,13 @@ rack [[S4028]](sources/bibliography.md#s4028)[[S538]](sources/bibliography.md#s5
 is the signature product. Vera Rubin's domain reaches 216 TB/s after the 2026 cut, carried over a copper spine that
 avoids ~19 kW and ~$0.7M of optics per rack (Est.) [[S200]](sources/bibliography.md#s200)[[S201]](sources/bibliography.md#s201)[[S5000]](sources/bibliography.md#s5000)[[S5016]](sources/bibliography.md#s5016). AMD's Helios claims 260 TB/s over
 [UALink](glossary.md#ualink)-on-Ethernet, and Google's TPU pods reach 9,216 chips [[S226]](sources/bibliography.md#s226)[[S232]](sources/bibliography.md#s232). Open UALink products
-arrive in 2027 [[S90051]](sources/bibliography.md#s90051). [NVLink Fusion](glossary.md#nvlink-fusion) is NVIDIA's counter: it opens the link to 13
+arrive in 2027 [[S90051]](sources/bibliography.md#s90051), though Marvell now sees no market for dedicated UALink switches (🟡) [[S91074]](sources/bibliography.md#s91074). [NVLink Fusion](glossary.md#nvlink-fusion) is NVIDIA's counter: it opens the link to 13
 partners, including Qualcomm, Fujitsu, Intel and AWS Trainium4, but keeps NVIDIA silicon in every system (🟡)
 [[S131]](sources/bibliography.md#s131)[[S518]](sources/bibliography.md#s518)[[S5018]](sources/bibliography.md#s5018).
 
 **[Layer 06 · Scale-out networking](layers/06-scale-out-scale-across-networking/index.md) — contested, 3.0 →.**
-Mellanox ($6.9B in 2019) became a ~$31.4B-a-year business [[S464]](sources/bibliography.md#s464)[[S402]](sources/bibliography.md#s402). Buyers chose Ethernet, about two-thirds of
+Mellanox ($6.9B in 2019) became a ~$31.4B-a-year business in FY2026 and passed $21B in Q3 FY2027 alone
+[[S464]](sources/bibliography.md#s464)[[S402]](sources/bibliography.md#s402)[[S91004]](sources/bibliography.md#s91004). Buyers chose Ethernet, about two-thirds of
 AI back-end switch sales in 1Q 2026 (🟡 Dell'Oro), and NVIDIA followed with [Spectrum-X](glossary.md#spectrum-x), up
 2.6× y/y [[S90054]](sources/bibliography.md#s90054)[[S408]](sources/bibliography.md#s408). Broadcom shipped a 102.4 Tb/s switch ~12 months before Spectrum-6, and Celestica led AI
 back-end switching in 1Q 2026 [[S274]](sources/bibliography.md#s274)[[S6019]](sources/bibliography.md#s6019)[[S90054]](sources/bibliography.md#s90054). NVIDIA's edge is [NIC](glossary.md#nic), switch and [NCCL](glossary.md#nccl) tuning sold as a bundle.
@@ -256,8 +263,10 @@ run their own offload (AWS Nitro, Google Titanium), and Helios gives each GPU 2.
 Power per NVIDIA system rose from 3.2 kW (DGX-1) to ~132 kW (GB300 NVL72) and ~600 kW planned for Kyber, so liquid
 cooling and 800 V DC power are now part of the product [[S310]](sources/bibliography.md#s310)[[S337]](sources/bibliography.md#s337)[[S305]](sources/bibliography.md#s305)[[S90063]](sources/bibliography.md#s90063). The output metric is
 [tokens per megawatt](glossary.md#tokens-per-megawatt), where GB300 NVL72 leads [[S621]](sources/bibliography.md#s621)[[S622]](sources/bibliography.md#s622). AMD's Helios (31 TB of
-[HBM4](glossary.md#hbm4), ~1.5× Vera Rubin's) ships from around end-Q3 2026 and leads on 3 of 7 rack metrics on paper
-[[S90020]](sources/bibliography.md#s90020)[[S90021]](sources/bibliography.md#s90021)[[S1508]](sources/bibliography.md#s1508).
+[HBM4](glossary.md#hbm4), ~1.5× Vera Rubin's) began shipping around end-Q3 2026 and leads on 3 of 7 rack metrics on
+paper; AMD says five customers, OpenAI among them, run workloads on its first racks [[S90020]](sources/bibliography.md#s90020)[[S90021]](sources/bibliography.md#s90021)[[S1508]](sources/bibliography.md#s1508)[[S91030]](sources/bibliography.md#s91030).
+At GTC DC (2026-12-01), where Huang did not give the keynote, NVIDIA showed Kyber Galaxy, a Vera Rubin rack for
+orbital data centers designed with SpaceX (launches planned from 2027, 🔴 timing) [[S91017]](sources/bibliography.md#s91017)[[S91018]](sources/bibliography.md#s91018)[[S91020]](sources/bibliography.md#s91020).
 
 **[Layer 09 · CUDA and system software](layers/09-cuda-and-system-software/index.md) — contested, 3.5 ↘.** The moat is
 the long tail: ~6M developers, flat since 2025, and native support in every major framework [[S528]](sources/bibliography.md#s528)[[S587]](sources/bibliography.md#s587). Erosion is
@@ -284,7 +293,8 @@ commitments and a $6.3B CoreWeave backstop [[S407]](sources/bibliography.md#s407
 
 **[Layer 13 · Ecosystem, go-to-market and capital](layers/13-ecosystem-gtm-and-capital/index.md) — deep, 4.0 ↘.**
 [Sovereign AI](glossary.md#sovereign-ai) passed ~$30B in FY2026, and announced country deals name ~1.03M NVIDIA GPUs
-[[S90071]](sources/bibliography.md#s90071)[[S13003]](sources/bibliography.md#s13003)[[S13000]](sources/bibliography.md#s13000). Private stakes grew from $3.4B to $51.2B in 18 months [[S13043]](sources/bibliography.md#s13043)[[S90072]](sources/bibliography.md#s90072). The balance-sheet
+[[S90071]](sources/bibliography.md#s90071)[[S13003]](sources/bibliography.md#s13003)[[S13000]](sources/bibliography.md#s13000). Private stakes grew ~19×, from $3.4B (January 2025) to a reported ~$65.5B (October
+2026) (🟡) [[S13043]](sources/bibliography.md#s13043)[[S91021]](sources/bibliography.md#s91021). The balance-sheet
 gap is widening, but the demand gap is narrowing. Broadcom's AI revenue, the clearest gauge of the hyperscaler-plus-Broadcom
 coalition, went from ~11–14% to ~19% of NVIDIA's Data Center revenue in about two years [[S2516]](sources/bibliography.md#s2516)[[S1513]](sources/bibliography.md#s1513).
 
@@ -304,9 +314,9 @@ coalition, went from ~11–14% to ~19% of NVIDIA's Data Center revenue in about 
 | Rank | Layer | Moat score | Trend | What holds the moat | Where it leaks |
 |---|---|---:|:---:|---|---|
 | 1 | [10 Libraries](layers/10-libraries-cuda-x/index.md) | 4.5 | → | Tuning across every GPU generation; 15-domain breadth | AI core copyable (RCCL from NCCL) [[S10002]](sources/bibliography.md#s10002) |
-| 2 | [03 Memory & supply](layers/03-memory-packaging-supply-chain/index.md) | 4.0 | ↗ | $279B commitments; ~60% of 2026 CoWoS [[S407]](sources/bibliography.md#s407)[[S379]](sources/bibliography.md#s379) | HBM makers capture the margin [[S35020]](sources/bibliography.md#s35020) |
+| 2 | [03 Memory & supply](layers/03-memory-packaging-supply-chain/index.md) | 4.0 | ↗ | ~$390B commitments (🟡); ~60% of 2026 CoWoS [[S91005]](sources/bibliography.md#s91005)[[S379]](sources/bibliography.md#s379) | HBM makers capture the margin [[S35020]](sources/bibliography.md#s35020) |
 | 3 | [05 Scale-up](layers/05-scale-up-nvlink-nvswitch/index.md) | 4.0 | ↘ | 72-GPU domain in volume; copper spine [[S5000]](sources/bibliography.md#s5000) | Helios 260 TB/s; UALink 2027 [[S226]](sources/bibliography.md#s226)[[S90051]](sources/bibliography.md#s90051) |
-| 4 | [08 Systems](layers/08-systems-racks-ai-factories/index.md) | 4.0 | ↘ | Annual rack design, ODM ecosystem [[S3014]](sources/bibliography.md#s3014) | Helios ships from end-Q3 2026 [[S90020]](sources/bibliography.md#s90020) |
+| 4 | [08 Systems](layers/08-systems-racks-ai-factories/index.md) | 4.0 | ↘ | Annual rack design, ODM ecosystem [[S3014]](sources/bibliography.md#s3014) | Helios shipping; first racks in customer use [[S90020]](sources/bibliography.md#s90020)[[S91030]](sources/bibliography.md#s91030) |
 | 5 | [13 Ecosystem & capital](layers/13-ecosystem-gtm-and-capital/index.md) | 4.0 | ↘ | ~$99B of stakes; channel reach [[S90073]](sources/bibliography.md#s90073) | Broadcom coalition at ~19% of NVIDIA DC [[S2516]](sources/bibliography.md#s2516) |
 | 6 | [09 CUDA](layers/09-cuda-and-system-software/index.md) | 3.5 | ↘ | Long tail, day-0 support [[S633]](sources/bibliography.md#s633) | Frontier labs port; ROCm lag 26 days [[S631]](sources/bibliography.md#s631) |
 | 7 | [02 GPU silicon](layers/02-gpu-silicon/index.md) | 3.0 | ↘ | Cadence, NVFP4, two-die packaging [[S100]](sources/bibliography.md#s100) | MI455X matches or beats on paper [[S144]](sources/bibliography.md#s144)[[S90093]](sources/bibliography.md#s90093) |
@@ -369,8 +379,8 @@ price before they show up in volume [[S18027]](sources/bibliography.md#s18027).
 | Risk (chapter 18 score) | The bear argument, in one line | NVIDIA's best counter |
 |---|---|---|
 | Hyperscaler ASICs (16) | Broadcom's quarterly AI revenue is ~19% of NVIDIA's Data Center; Anthropic has up to 1M TPUs [[S2516]](sources/bibliography.md#s2516)[[S653]](sources/bibliography.md#s653) | Rivals cap price, not volume; NVLink Fusion co-opts Trainium4 [[S518]](sources/bibliography.md#s518) |
-| Circular financing and capex cycle (15) | Commitments of 2.9× quarterly revenue vs ~1.4× before the FY2023 bust [[S407]](sources/bibliography.md#s407) | $50.3B of operating cash flow in one quarter funds it [[S403]](sources/bibliography.md#s403) |
-| Customer concentration (12) | One direct customer 16%; three 44% of H1 FY2027 [[S90069]](sources/bibliography.md#s90069) | ACIE is 45% of Data Center and growing [[S406]](sources/bibliography.md#s406) |
+| Circular financing and capex cycle (15) | Commitments of ~3.4× quarterly revenue (🟡) vs ~1.4× before the FY2023 bust [[S91005]](sources/bibliography.md#s91005) | $48.3B of operating cash flow in Q3 FY2027 funds it [[S91027]](sources/bibliography.md#s91027) |
+| Customer concentration (12) | One direct customer 16%; three 44% of H1 FY2027 [[S90069]](sources/bibliography.md#s90069) | ACIE is ~44% of Data Center and growing in dollars [[S91002]](sources/bibliography.md#s91002) |
 | Inference commoditization (12) | Open engines run anywhere; TPU ~18% cheaper per token [[S580]](sources/bibliography.md#s580)[[S625]](sources/bibliography.md#s625) | Rack-scale serving keeps the cost lead at chat speeds [[S14000]](sources/bibliography.md#s14000) |
 | Software abstraction (9) | Triton, JAX and Mojo make code portable [[S578]](sources/bibliography.md#s578)[[S9511]](sources/bibliography.md#s9511) | Day-0 support and the library long tail [[S633]](sources/bibliography.md#s633)[[S1510]](sources/bibliography.md#s1510) |
 
@@ -380,9 +390,10 @@ interconnect standards 6 each, and the TSMC/Taiwan concentration 5, a low-probab
 both NVIDIA's largest customers and its most capable substitutes [[S90069]](sources/bibliography.md#s90069)[[S90011]](sources/bibliography.md#s90011).
 
 > [!NOTE]
-> **🐂 Bull view.** Demand still exceeds supply, and management guides ~70% FY2028 growth with the market valuing the
-> company near 14× guided FY2028 earnings, a multiple that implies only ~2% a year of growth afterwards (🔴 repo
-> arithmetic) [[S18000]](sources/bibliography.md#s18000)[[S18027]](sources/bibliography.md#s18027). Every challenger attacks one or two layers; none ships the whole system at volume.
+> **🐂 Bull view.** Demand still exceeds supply, and management guides ~75% FY2028 growth. After the November
+> selloff the market values the company near 9× guided FY2028 earnings, a multiple that implies earnings falling
+> ~2% a year afterwards (🔴 repo arithmetic) [[S91004]](sources/bibliography.md#s91004)[[S18000]](sources/bibliography.md#s18000)[[S18027]](sources/bibliography.md#s18027)[[S91013]](sources/bibliography.md#s91013). Every challenger attacks one or two layers; none
+> ships the whole system at volume.
 
 > [!WARNING]
 > **🐻 Bear view.** The price umbrella is already shrinking at the top. Chapter 14 estimates that a ~20% GB300
@@ -392,37 +403,35 @@ both NVIDIA's largest customers and its most capable substitutes [[S90069]](sour
 
 > [!TIP]
 > **Worked example — the price ceiling an ASIC sets.** Case study CS3 estimates that matching the TPU's cost per token
-> would take NVIDIA's margin on that business to ~62% (🔴) [[S23010]](sources/bibliography.md#s23010). Apply that only to hyperscale (~55% of Data
-> Center revenue) and keep 75% elsewhere: 0.55 × 62% + 0.45 × 75% ≈ **68%** [[S90011]](sources/bibliography.md#s90011)[[S18027]](sources/bibliography.md#s18027). On ~$697B of guided
-> FY2028 revenue, 4.5 points below the guided ~72.5% is ~$31B of gross profit a year (🔴 repo arithmetic). **Conclusion:**
+> would take NVIDIA's margin on that business to ~62% (🔴) [[S23010]](sources/bibliography.md#s23010). Apply that only to hyperscale (~56% of Data
+> Center revenue) and keep 75% elsewhere: 0.56 × 62% + 0.44 × 75% ≈ **68%** [[S91002]](sources/bibliography.md#s91002)[[S18027]](sources/bibliography.md#s18027). On ~$740B of guided
+> FY2028 revenue, 4.5 points below the guided ~72.5% is ~$33B of gross profit a year (🔴 repo arithmetic). **Conclusion:**
 > the ASIC threat is worth tens of billions of dollars a year without NVIDIA losing a single hyperscale order.
 
-## What to watch, November 2026 to mid-2027
+## What to watch, December 2026 to mid-2027
 
 ```mermaid
 timeline
     title Signals that would change the verdicts
-    2026-11-17 : Q3 FY2027 results
-               : $108B guide and 74% margin
-    2026-12-01 : GTC DC keynote
-               : Kyber date and 800 V DC partners
-    Q4 2026 : Vera Rubin volume ramp
-            : Helios at OpenAI and Azure
-    H1 2027 : Hugging Face close and reviews
-            : Gross-margin trough of 71-72%
-    2027 : UALink products and Trainium4
-         : Rubin Ultra in H2 and TPU sales
+    Dec 2026 : China-diversion inquiry in Congress
+             : Board export-control committee
+    Q4 FY2027 : Results vs the $130B guide
+              : Gross-margin trough of 71-72%
+    H1 2027 : Vera Rubin volume and Helios at OpenAI
+            : Hugging Face close and reviews
+    H2 2027 : Trainium4 and Rubin Ultra
+            : UALink products and TPU sales
 ```
 
 | Event or signal | When | What to look for | What would change the picture |
 |---|---|---|---|
-| Q3 FY2027 results | 2026-11-17 [[S17005]](sources/bibliography.md#s17005) | Data Center vs the $108B guide; 74% margin; "supply-constrained" language [[S3]](sources/bibliography.md#s3)[[S90085]](sources/bibliography.md#s90085) | Softer supply language would raise the [Osborne effect](glossary.md#osborne-effect) risk [[S17006]](sources/bibliography.md#s17006) |
-| GTC DC keynote | 2026-12-01 [[S90047]](sources/bibliography.md#s90047) | Kyber date, Rubin CPX status, 800 V DC partners [[S507]](sources/bibliography.md#s507)[[S90063]](sources/bibliography.md#s90063) | A confirmed Kyber slip to 2028 gives open-fabric racks a year [[S507]](sources/bibliography.md#s507)[[S508]](sources/bibliography.md#s508) |
-| Vera Rubin ramp | Volume Q4 2026, growth through H1 2027 [[S90009]](sources/bibliography.md#s90009) | Shipments against the revised 19.2 TB/s spec [[S90006]](sources/bibliography.md#s90006) | Further spec cuts would test roadmap credibility |
-| AMD Helios | First shipments ~end Q3 2026; OpenAI from Q4 2026 [[S90020]](sources/bibliography.md#s90020)[[S90021]](sources/bibliography.md#s90021) | Volume deployments at OpenAI, Oracle and Azure (🟡) [[S90022]](sources/bibliography.md#s90022)[[S90024]](sources/bibliography.md#s90024) | Rack-scale volume would make AMD a true second source |
-| External TPU sales | 2026–2027 | Anthropic's up to 1M TPUs; Meta talks to buy; Oracle hosting from 2027 [[S653]](sources/bibliography.md#s653)[[S90025]](sources/bibliography.md#s90025)[[S552]](sources/bibliography.md#s552) | Merchant-like TPU sales would cap NVIDIA pricing beyond Google |
+| Q4 FY2027 results | Next quarterly report | Revenue vs the $130B ± 3% guide; the 71–72% margin trough; "supply-constrained" language [[S91001]](sources/bibliography.md#s91001)[[S91004]](sources/bibliography.md#s91004) | Softer supply language would raise the [Osborne effect](glossary.md#osborne-effect) risk [[S17006]](sources/bibliography.md#s17006) |
+| Governance and the China-diversion inquiry | From 2026-12-01 | Closed-door House hearings with conflicting accounts; Huang's Senate testimony; the board's new National Security and Export Control Committee (🟡) [[S91014]](sources/bibliography.md#s91014)[[S91028]](sources/bibliography.md#s91028)[[S91050]](sources/bibliography.md#s91050) | A finding against NVIDIA itself; a Justice Department official said NVIDIA is not under investigation [[S91015]](sources/bibliography.md#s91015) |
+| Vera Rubin ramp | Shipping since Q3 FY2027 (~$20B in its first quarter); growth through H1 2027 [[S90009]](sources/bibliography.md#s90009)[[S91004]](sources/bibliography.md#s91004) | Shipments against the revised 19.2 TB/s spec [[S90006]](sources/bibliography.md#s90006) | Further spec cuts would test roadmap credibility |
+| AMD Helios | First racks running customer workloads (AMD, 2026-11-03); OpenAI from Q4 2026 [[S91030]](sources/bibliography.md#s91030)[[S90021]](sources/bibliography.md#s90021) | Volume deployments at OpenAI, Oracle and Azure (🟡) [[S90022]](sources/bibliography.md#s90022)[[S90024]](sources/bibliography.md#s90024) | Rack-scale volume would make AMD a true second source |
+| External TPU sales | 2026–2027 | Anthropic's up to 1M TPUs; Meta reportedly near a ~375 MW TPU lease (🟡); Oracle hosting from 2027 [[S653]](sources/bibliography.md#s653)[[S91089]](sources/bibliography.md#s91089)[[S552]](sources/bibliography.md#s552) | Merchant-like TPU sales would cap NVIDIA pricing beyond Google |
 | Hugging Face close | Targeted H1 2027 [[S11500]](sources/bibliography.md#s11500) | EU review and DOJ interest; neutrality pledges [[S11027]](sources/bibliography.md#s11027)[[S11028]](sources/bibliography.md#s11028) | Conditions would test NVIDIA as a neutral model platform |
-| China | Ongoing | H200 licences vs revenue recognised (none yet); guidance excludes China DC compute [[S90081]](sources/bibliography.md#s90081)[[S90032]](sources/bibliography.md#s90032) | A third-country rule reaching the Gulf matters more than China [[S18027]](sources/bibliography.md#s18027) |
+| China | Ongoing | $2.4B of licensed Hopper sales in Q3, then a halt; the Q4 guide assumes no China DC compute [[S91002]](sources/bibliography.md#s91002)[[S91016]](sources/bibliography.md#s91016) | Third-country rules matter more than China: the November BIS rule added licence needs for Brazil and four Southeast Asian countries [[S91041]](sources/bibliography.md#s91041)[[S18027]](sources/bibliography.md#s18027) |
 | Broadcom AI revenue | Next quarter guided $21.7B [[S2516]](sources/bibliography.md#s2516) | The ASIC share of NVIDIA's Data Center revenue | A sustained rise above ~20% would confirm the ASIC risk |
 
 > [!TIP]
@@ -466,13 +475,13 @@ Modular purchase [[S9511]](sources/bibliography.md#s9511) and a custom-silicon a
    [[S14000]](sources/bibliography.md#s14000)[[S621]](sources/bibliography.md#s621). Chip-level parity or better (AMD's MI455X) did not translate into revenue parity: NVIDIA's data-center revenue
    lead over AMD widened from 3.3× to 13× between early 2023 and mid-2026 [[S450]](sources/bibliography.md#s450)[[S543]](sources/bibliography.md#s543)[[S405]](sources/bibliography.md#s405).
 2. **Follow the margin, not the share.** Share of AI silicon revenue moved only from ~90% to ~87% in two years
-   [[S416]](sources/bibliography.md#s416)[[S660]](sources/bibliography.md#s660)[[S663]](sources/bibliography.md#s663). The more sensitive signal is the gross-margin path from 75% to the guided 71–72% trough, and
-   whether hyperscale pricing pushes it toward the repo's mid-60s bear case [[S90085]](sources/bibliography.md#s90085)[[S18027]](sources/bibliography.md#s18027).
+   [[S416]](sources/bibliography.md#s416)[[S660]](sources/bibliography.md#s660)[[S663]](sources/bibliography.md#s663). The more sensitive signal is the gross-margin path from 74.8% in Q3 FY2027 to the guided 71–72%
+   trough, and whether hyperscale pricing pushes it toward the repo's mid-60s bear case [[S91001]](sources/bibliography.md#s91001)[[S18027]](sources/bibliography.md#s18027).
 3. **The defensive layers are where portability assets get priced.** Groq's ~$20B licence (~2.9× its last private
    valuation), Qualcomm's ~$3.9B Modular purchase and NVIDIA's $12.9B Hugging Face deal all price software or
    architecture that changes switching costs [[S90019]](sources/bibliography.md#s90019)[[S9511]](sources/bibliography.md#s9511)[[S11500]](sources/bibliography.md#s11500). Which independent compiler, serving and
    kernel assets remain, and who could buy them?
-4. **Supply is the one widening gap.** With $279B committed and ~60% of 2026 CoWoS [[S407]](sources/bibliography.md#s407)[[S379]](sources/bibliography.md#s379), what HBM and
+4. **Supply is the one widening gap.** With a reported $390B committed (🟡) and ~60% of 2026 CoWoS [[S91005]](sources/bibliography.md#s91005)[[S379]](sources/bibliography.md#s379), what HBM and
    packaging capacity can a new entrant secure for 2027–2028, and is a supply partnership worth more than a design
    acquisition?
 5. **Partner or compete is a layer-by-layer choice.** NVLink Fusion lets rivals' CPUs and accelerators ship into
@@ -484,7 +493,6 @@ Modular purchase [[S9511]](sources/bibliography.md#s9511) and a custom-silicon a
 <!-- Auto-generated from the [S…] citations on this page by `make build`. Edit sources/registry/*.csv, not this list. -->
 
 - [**S1**](sources/bibliography.md#s1) NVIDIA Corporation via SEC EDGAR, *NVIDIA Announces Financial Results for Fourth Quarter and Fiscal 2026 (Form 8-K exhibit 99.1)*, 2026-02-25. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000019/q4fy26pr.htm)
-- [**S3**](sources/bibliography.md#s3) StorageNewsletter, *NVIDIA Q2 Fiscal 2027 results coverage: revenue $96.2B*, 2026-08-27. [Link](https://www.storagenewsletter.com/2026/08/27/nvidia-fiscal-2q27-financial-results/)
 - [**S100**](sources/bibliography.md#s100) NVIDIA Technical Blog, *Inside the NVIDIA Vera Rubin Platform: Six New Chips, One AI Supercomputer*, 2026-01-05. [Link](https://developer.nvidia.com/blog/inside-the-nvidia-rubin-platform-six-new-chips-one-ai-supercomputer/)
 - [**S102**](sources/bibliography.md#s102) NVIDIA, *NVIDIA DGX Vera Rubin NVL72*, 2026. [Link](https://www.nvidia.com/en-us/data-center/dgx-vera-rubin-nvl72/)
 - [**S109**](sources/bibliography.md#s109) NVIDIA Blog, *NVIDIA GTC 2026: Live Updates on What's Next in AI*, 2026-03-16. [Link](https://blogs.nvidia.com/blog/gtc-2026-news/)
@@ -515,10 +523,8 @@ Modular purchase [[S9511]](sources/bibliography.md#s9511) and a custom-silicon a
 - [**S400**](sources/bibliography.md#s400) U.S. Securities and Exchange Commission (EDGAR), *NVIDIA Corporation Form 10-K annual reports FY2001–FY2019 (EDGAR filing index)*, 2019-02-21. [Link](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001045810&type=10-K&dateb=&owner=include&count=40)
 - [**S401**](sources/bibliography.md#s401) NVIDIA Corporation via SEC EDGAR, *NVIDIA Corporation Form 10-K for fiscal year ended January 25, 2026*, 2026-02-25. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm)
 - [**S402**](sources/bibliography.md#s402) NVIDIA Corporation via SEC EDGAR (Colette Kress), *CFO Commentary on Fourth Quarter and Fiscal 2026 Results (Form 8-K exhibit 99.2)*, 2026-02-25. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000019/q4fy26cfocommentary.htm)
-- [**S403**](sources/bibliography.md#s403) NVIDIA Corporation via SEC EDGAR, *NVIDIA Announces Financial Results for First Quarter Fiscal 2027 (Form 8-K exhibit 99.1)*, 2026-05-20. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000051/q1fy27pr.htm)
 - [**S404**](sources/bibliography.md#s404) NVIDIA Corporation via SEC EDGAR, *NVIDIA Corporation Form 10-Q for quarter ended April 26, 2026*, 2026-05-27. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000052/nvda-20260426.htm)
 - [**S405**](sources/bibliography.md#s405) NVIDIA Corporation via SEC EDGAR, *NVIDIA Announces Financial Results for Second Quarter Fiscal 2027 (Form 8-K exhibit 99.1)*, 2026-08-26. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000073/q2fy27pr.htm)
-- [**S406**](sources/bibliography.md#s406) NVIDIA Corporation (Colette Kress), *CFO Commentary on Second Quarter Fiscal 2027 Results*, 2026-08-26. [Link](https://s201.q4cdn.com/141608511/files/doc_financials/2027/Q227/Q2FY27-CFO-Commentary.pdf)
 - [**S407**](sources/bibliography.md#s407) NVIDIA Corporation via SEC EDGAR, *NVIDIA Corporation Form 10-Q for quarter ended July 26, 2026*, 2026-08-28. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm)
 - [**S408**](sources/bibliography.md#s408) NVIDIA Corporation, *NVIDIA Corp. (NVDA) Q2 Fiscal 2027 earnings call transcript (26 August 2026)*, 2026-08-26. [Link](https://s201.q4cdn.com/141608511/files/content_files/TRANSCRIPT_-NVIDIA-Corp-NVDA-US-Q2-2027-Earnings-Call-26-August-2026-5_00-PM-ET.pdf)
 - [**S414**](sources/bibliography.md#s414) NVIDIA Corporation via SEC EDGAR, *NVIDIA Corporation Form 10-Q for quarter ended April 27, 2025*, 2025-05-28. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581025000116/nvda-20250427.htm)
@@ -527,8 +533,6 @@ Modular purchase [[S9511]](sources/bibliography.md#s9511) and a custom-silicon a
 - [**S464**](sources/bibliography.md#s464) NVIDIA Newsroom, *NVIDIA to Acquire Mellanox for $6.9 Billion*, 2019-03-11. [Link](https://nvidianews.nvidia.com/news/nvidia-to-acquire-mellanox-for-6-9-billion)
 - [**S479**](sources/bibliography.md#s479) Various (press), *Reporting on NVIDIA tuck-in acquisition prices (Run:ai, Deci, Shoreline, OctoAI, Gretel, Lepton, CentML) — The Information, Calcalist, Reuters, CNBC*, 2025-06. [Link](https://www.reuters.com/technology/)
 - [**S500**](sources/bibliography.md#s500) NVIDIA Corporation, *NVIDIA Q2 Fiscal 2027 Quarterly Presentation (CFO commentary deck)*, 2026-08-26. [Link](https://s201.q4cdn.com/141608511/files/doc_financials/2027/Q227/NVDA-F2Q27-Quarterly-Presentation-final-1.pdf)
-- [**S507**](sources/bibliography.md#s507) Tom's Hardware, *Nvidia's Kyber rack for Rubin Ultra slips to 2028*, 2026-07-06. [Link](https://www.tomshardware.com/pc-components/gpus/nvidias-kyber-rack-for-rubin-ultra-slips-to-2028)
-- [**S508**](sources/bibliography.md#s508) Wccftech, *NVIDIA Quashes Rubin & Kyber Rack Delay Rumors, Says 'Chip Roadmap Is Intact'*, 2026-07. [Link](https://wccftech.com/nvidia-quashes-rubin-kyber-rack-delay-rumors-says-chip-roadmap-is-intact/)
 - [**S518**](sources/bibliography.md#s518) ServeTheHome, *NVIDIA NVLink Fusion tapped for future AWS Trainium4 deployments*, 2025-12-02. [Link](https://www.servethehome.com/nvidia-nvlink-fusion-tapped-for-future-aws-trainium4-deployments/)
 - [**S528**](sources/bibliography.md#s528) NVIDIA Developer Forums, *20 Years of CUDA: Honoring the Architects of the Accelerated Age*, 2026-03. [Link](https://forums.developer.nvidia.com/t/20-years-of-cuda-honoring-the-architects-of-the-accelerated-age/364654)
 - [**S538**](sources/bibliography.md#s538) AMD Investor Relations, *AAI 2026: AMD Delivers Full-Stack Compute for the Agentic AI Era*, 2026-07-23. [Link](https://ir.amd.com/news-events/press-releases/detail/1294/aai-2026-amd-delivers-full-stack-compute-for-the-agentic-ai-era)
@@ -591,13 +595,10 @@ Modular purchase [[S9511]](sources/bibliography.md#s9511) and a custom-silicon a
 - [**S13043**](sources/bibliography.md#s13043) NVIDIA Corporation via SEC EDGAR, *NVIDIA FY2026 Form 10-K, note: non-marketable equity securities (XBRL R17)*, 2026-02-25. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/R17.htm)
 - [**S14000**](sources/bibliography.md#s14000) nvidia_deep_dive_claude repository, *Repo analysis: chapter 14 TCO model (scripts/tco/tco_model.py with data/x14_tco_scenarios.csv)*, 2026-11-05. [Link](https://github.com/FrankHuang94/nvidia_deep_dive_claude/blob/main/scripts/tco/README.md)
 - [**S15014**](sources/bibliography.md#s15014) nvidia_deep_dive_claude repository, *Repo analysis: Chapter 15A competitive-landscape calculations (gap-to-flagship ratios, implied AMD commitment value, hyperscaler wallet shares, breadth vs depth)*, 2026-11-05. [Link](https://github.com/FrankHuang94/nvidia_deep_dive_claude/blob/main/cross-cutting/15-competitive-landscape/index.md)
-- [**S17005**](sources/bibliography.md#s17005) NVIDIA Newsroom, *NVIDIA Sets Conference Call for Third-Quarter Financial Results*, 2026-10-28. [Link](https://nvidianews.nvidia.com/news/nvidia-sets-conference-call-for-third-quarter-financial-results-6928873)
 - [**S17006**](sources/bibliography.md#s17006) nvidia_deep_dive_claude repository, *Repo analysis: chapter 17 pre-announcement horizon and Osborne-effect test*, 2026-11-05. [Link](https://github.com/FrankHuang94/nvidia_deep_dive_claude/blob/main/cross-cutting/17-roadmap-2025-2028.md)
 - [**S18000**](sources/bibliography.md#s18000) Implicator.ai, *Nvidia guides ~70% fiscal 2028 growth as memory costs squeeze margins*, 2026-08-27. [Link](https://www.implicator.ai/nvidia-70-percent-growth-forecast-margin-outlook/)
-- [**S18004**](sources/bibliography.md#s18004) TS2 Tech, *Nvidia shares fall 4.6%, wiping out $253 billion as margin concerns eclipse $108 billion forecast*, 2026-08-28. [Link](https://ts2.tech/?p=21256496)
-- [**S18005**](sources/bibliography.md#s18005) Crowdfund Insider, *Nvidia ($NVDA) nears $6T market cap as company stock hits ATH*, 2026-10. [Link](https://www.crowdfundinsider.com/?p=316268)
 - [**S18007**](sources/bibliography.md#s18007) tomtunguz.com (Tomasz Tunguz), *Circular financing: does Nvidia's $110B bet echo the telecom bubble?*, 2025-11. [Link](https://tomtunguz.com/nvidia_nortel_vendor_financing_comparison/)
-- [**S18027**](sources/bibliography.md#s18027) nvidia_deep_dive_claude repository, *Repo analysis: chapter 18 risk scores, financing ratios and valuation scenarios*, 2026-11-05. [Link](https://github.com/FrankHuang94/nvidia_deep_dive_claude/blob/main/cross-cutting/18-vulnerabilities-and-bear-case.md)
+- [**S18027**](sources/bibliography.md#s18027) nvidia_deep_dive_claude repository, *Repo analysis: chapter 18 risk scores, financing ratios and valuation scenarios*, 2026-12-03. [Link](https://github.com/FrankHuang94/nvidia_deep_dive_claude/blob/main/cross-cutting/18-vulnerabilities-and-bear-case.md)
 - [**S23010**](sources/bibliography.md#s23010) nvidia_deep_dive_claude repository, *Repo analysis: CS3 TPU economics (break-even fleet for an in-house ASIC, per-token gap vs B200, implied GPU price cut)*, 2026-11-05. [Link](https://github.com/FrankHuang94/nvidia_deep_dive_claude/blob/main/case-studies/CS3-google-tpu-the-credible-alternative.md)
 - [**S24000**](sources/bibliography.md#s24000) AMD (press release PDF), *AMD and OpenAI Announce Strategic Partnership to Deploy 6 Gigawatts of AMD GPUs*, 2025-10-06. [Link](https://d1io3yog0oux5.cloudfront.net/_be34f20d01abfe28aeec9c2c12afe601/amd/news/2025-10-06_AMD_and_OpenAI_Announce_Strategic_Partnership_to_1260.pdf)
 - [**S24004**](sources/bibliography.md#s24004) The Register, *AMD copy-pastes 6 GW chips-for-stock deal in new Meta agreement*, 2026-02-24. [Link](https://www.theregister.com/2026/02/24/amd_copypastes_openai_6gw_chipsforstock/)
@@ -614,15 +615,12 @@ Modular purchase [[S9511]](sources/bibliography.md#s9511) and a custom-silicon a
 - [**S90007**](sources/bibliography.md#s90007) TechRadar Pro, *Nvidia forced to dial back key bandwidth targets on Vera Rubin*, 2026-10. [Link](https://techradar.com/pro/nvidia-forced-to-dial-back-key-bandwidth-targets-on-vera-rubin-hardware-tweaks-will-affect-target-specifications-for-memory-and-interconnect-fabric)
 - [**S90009**](sources/bibliography.md#s90009) GamesBeat, *Nvidia Vera Rubin ramps into full production for fall launch*, 2026. [Link](https://gamesbeat.com/nvidia-vera-rubin-ramps-into-full-production-for-fall-launch-again/)
 - [**S90011**](sources/bibliography.md#s90011) Nasdaq (Zacks), *NVIDIA Q2 earnings beat on Blackwell Ultra and Data Center strength*, 2026-08-27. [Link](https://www.nasdaq.com/articles/nvidia-q2-earnings-beat-blackwell-ultra-data-center-strength)
-- [**S90012**](sources/bibliography.md#s90012) Tomasz Tunguz (Tomasz Tunguz), *Nvidia Q2 FY27 earnings*, 2026-08. [Link](https://www.tomtunguz.com/nvidia-q2-fy27-earnings/index.md)
-- [**S90014**](sources/bibliography.md#s90014) Global Data Center Hub, *NVIDIA posts $81.6 billion quarter and splits into two reporting platforms*, 2026-05. [Link](https://www.globaldatacenterhub.com/p/nvidia-posts-816-billion-quarter)
 - [**S90015**](sources/bibliography.md#s90015) DatacenterDynamics, *Nvidia plans $30bn investment in upcoming OpenAI funding round*, 2026-02. [Link](https://www.datacenterdynamics.com/en/news/nvidia-plans-30bn-investment-in-upcoming-openai-funding-round/)
 - [**S90019**](sources/bibliography.md#s90019) TechSpot, *Nvidia's $20 billion Groq deal looks a lot like an acquisition*, 2025-12. [Link](https://www.techspot.com/news/110723-nvidia-20-billion-groq-deal-looks-lot-like.html)
 - [**S90020**](sources/bibliography.md#s90020) Shacknews, *AMD Helios AI rack system on track for initial shipments in Q3 2026*, 2026. [Link](https://www.shacknews.com/article/150249/amd-helios-ai-system-shipping-q3-2026)
 - [**S90021**](sources/bibliography.md#s90021) Igor's Lab, *AMD Helios in production: MI455X, EPYC Venice and OpenAI challenge Nvidia AI racks*, 2026. [Link](https://www.igorslab.de/en/amd-helios-in-production-mi455x-epyc-venice-openai-challenge-nvidia-ai-racks/)
 - [**S90022**](sources/bibliography.md#s90022) Tom's Hardware, *AMD and Oracle partner to deploy 50,000 MI450 Instinct GPUs*, 2025-10. [Link](https://www.tomshardware.com/tech-industry/artificial-intelligence/amd-and-oracle-partner-to-deploy-50-000-mi450-instinct-gpus-in-new-ai-superclusters-deployment-of-expansion-set-for-2026-powered-by-amds-helios-rack)
 - [**S90024**](sources/bibliography.md#s90024) Crypto Briefing, *AMD's Helios platform ships H2 2026 with Microsoft Azure as first major deployment*, 2026. [Link](https://cryptobriefing.com/amd-helios-platform-ships-h2-2026/)
-- [**S90025**](sources/bibliography.md#s90025) SiliconANGLE, *Google and Meta reportedly strike new multibillion-dollar AI chip deal*, 2026-02-26. [Link](https://siliconangle.com/2026/02/26/google-meta-reportedly-strike-new-multibillion-dollar-ai-chip-deal/)
 - [**S90026**](sources/bibliography.md#s90026) Maginative, *Anthropic secures 1M Google TPUs while keeping Amazon as primary training partner*, 2025-10. [Link](https://www.maginative.com/anthropic-secures-1m-google-tpus-while-keeping-amazon-as-primary-training-partner)
 - [**S90027**](sources/bibliography.md#s90027) The Next Web, *Google is building a four-partner chip supply chain to challenge Nvidia in AI inference*, 2026. [Link](https://thenextweb.com/news/google-inference-chips-nvidia-challenge-supply-chain)
 - [**S90031**](sources/bibliography.md#s90031) ServeTheHome, *NVIDIA announces NVLink Fusion bringing NVLink to third-party CPUs and accelerators*, 2025-05-19. [Link](https://www.servethehome.com/nvidia-announces-nvlink-fusion-bringing-nvlink-to-third-party-cpus-and-accelerators/nvlink-fusion-partners/)
@@ -630,7 +628,6 @@ Modular purchase [[S9511]](sources/bibliography.md#s9511) and a custom-silicon a
 - [**S90034**](sources/bibliography.md#s90034) NAND Research, *AWS releases Trainium3, teases Trainium4*, 2025-12. [Link](https://nand-research.com/research-note-aws-releases-trainium3-teases-trainium4/4/)
 - [**S90035**](sources/bibliography.md#s90035) Business Today ME, *Trainium3 UltraServers now available*, 2025-12. [Link](https://businesstoday.me/tech-news/trainium3-ultraservers-now-available-enabling-customers-to-train-and-deploy-ai-models-fasterat-lower-cost/)
 - [**S90044**](sources/bibliography.md#s90044) eWeek, *Microsoft introduces Maia 200, its most powerful AI chip yet*, 2026-01-27. [Link](https://www.eweek.com/news/microsoft-maia-200-ai-chip/)
-- [**S90047**](sources/bibliography.md#s90047) NVIDIA, *NVIDIA GTC DC 2026 (November 30 – December 3, 2026)*, 2026. [Link](https://www.nvidia.com/en-us/gtc-dc/topics/ai-policy/)
 - [**S90051**](sources/bibliography.md#s90051) SDxCentral, *UALink Consortium takes another swing at Nvidia's NVLink supremacy with specification 2.0*, 2026-04. [Link](https://www.sdxcentral.com/news/ualink-consortium-takes-another-swing-at-nvidias-nvlink-supremacy-with-specification-20/)
 - [**S90052**](sources/bibliography.md#s90052) Synopsys, *Ethernet standards for scale-up AI: an overview of ESUN, SUE, and UALink*, 2025-11. [Link](https://www.synopsys.com/articles/ethernet-standards-scale-up-ai.html)
 - [**S90054**](sources/bibliography.md#s90054) Dell'Oro Group, *Ethernet extends lead in AI scale-out networks despite strong InfiniBand rebound*, 2026. [Link](https://www.delloro.com/news/ethernet-extends-lead-in-ai-scale-out-networks-despite-strong-infiniband-rebound/)
@@ -644,8 +641,30 @@ Modular purchase [[S9511]](sources/bibliography.md#s9511) and a custom-silicon a
 - [**S90072**](sources/bibliography.md#s90072) Unite.AI, *Nvidia's AI sector equity stakes grow, SEC filing shows*, 2026-08. [Link](https://unite.ai/nvidias-ai-sector-equity-stakes-grow-sec-filing-shows)
 - [**S90073**](sources/bibliography.md#s90073) FourWeekMBA, *NVIDIA's $99 billion investment portfolio and the circular financing loop at the center of AI*, 2026-08. [Link](https://fourweekmba.com/ai-nvidia-99-billion-investment-portfolio-circular-financing-ai/)
 - [**S90075**](sources/bibliography.md#s90075) Windows Central, *NVIDIA joins Microsoft's push on Claude — piling billions into Anthropic's future*, 2025-11-18. [Link](https://www.windowscentral.com/microsoft/nvidia-joins-microsofts-push-on-claude-piling-billions-into-anthropics-future)
-- [**S90081**](sources/bibliography.md#s90081) NVIDIA Corporation via SEC EDGAR, *NVIDIA Form 10-K for fiscal year 2026 (ended January 25, 2026)*, 2026-02. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm)
-- [**S90085**](sources/bibliography.md#s90085) Shacknews, *NVIDIA (NVDA) expects gross margin decrease over next two quarters*, 2026-08-26. [Link](https://www.shacknews.com/article/150499/nvidia-nvda-gross-margin-decrease-fy27)
-- [**S90086**](sources/bibliography.md#s90086) Implicator.ai, *Nvidia's 70 percent growth forecast and margin outlook*, 2026-08-27. [Link](https://www.implicator.ai/nvidia-70-percent-growth-forecast-margin-outlook.md)
 - [**S90087**](sources/bibliography.md#s90087) HotHardware, *Qualcomm strikes major Amazon AWS deal for custom AI data center chips*, 2026-09-08. [Link](https://hothardware.com/news/qualcomm-strikes-deal-amazon-custom-ai-data-center-chips)
 - [**S90093**](sources/bibliography.md#s90093) Tom's Hardware, *AMD takes the wraps off its Instinct MI455X AI accelerator: CDNA 5 and Helios rack-scale architecture*, 2026. [Link](https://www.tomshardware.com/pc-components/gpus/amd-takes-the-wraps-off-its-instinct-mi455x-ai-accelerator-cdna-5-and-helios-rack-scale-architecture-combine-to-take-the-fight-to-nvidia-in-the-data-center)
+- [**S91001**](sources/bibliography.md#s91001) NVIDIA Newsroom, *NVIDIA Announces Financial Results for Third Quarter Fiscal 2027*, 2026-11-17. [Link](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027)
+- [**S91002**](sources/bibliography.md#s91002) U.S. SEC (EDGAR), *NVIDIA Form 8-K exhibit: Q3 FY2027 press release*, 2026-11-17. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000088/q3fy27pr.htm)
+- [**S91004**](sources/bibliography.md#s91004) Yahoo Finance, *NVIDIA (NVDA) Q3 2027 Earnings Call Transcript*, 2026-11-18. [Link](https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-q3-2027-earnings-152811353.html)
+- [**S91005**](sources/bibliography.md#s91005) Carrying Value (Substack), *Nvidia's Quarter: A First Read, While We Wait for the 10-Q*, 2026-11-18. [Link](https://carryingvalue.substack.com/p/nvidias-quarter-a-first-read-while)
+- [**S91006**](sources/bibliography.md#s91006) BigGo Finance, *NVIDIA Q3 FY2027 Earnings: $115.8B Revenue and Guidance (summary of call)*, 2026-11-17. [Link](https://finance.biggo.com/news/US_NVDA_2026-11-17)
+- [**S91007**](sources/bibliography.md#s91007) U.S. SEC (EDGAR), *NVIDIA Form 8-K: CEO transition (Jensen Huang resignation; Colette Kress interim CEO; Harvey C. Jones chair)*, 2026-11-12. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvidiaannouncesceotransiti.htm)
+- [**S91008**](sources/bibliography.md#s91008) NVIDIA Newsroom, *NVIDIA Board Reinstates Jensen Huang as President and CEO and Board Director*, 2026-11-23. [Link](https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director)
+- [**S91012**](sources/bibliography.md#s91012) CNN, *Tech stock sell-off deepens as AI fears outweigh Huang's Nvidia return*, 2026-11-25. [Link](https://us.cnn.com/2026/11/25/business/ai-sell-off-despite-huang-nvidia-return)
+- [**S91013**](sources/bibliography.md#s91013) StockAnalysis, *NVDA stock price history*, 2026-12-02. [Link](https://stockanalysis.com/stocks/nvda/history/)
+- [**S91014**](sources/bibliography.md#s91014) CNBC, *Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job: Meeks*, 2026-12-02. [Link](https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html)
+- [**S91015**](sources/bibliography.md#s91015) CNBC, *Nvidia not under investigation for illegal chip sales, Blanche says as general counsel testifies*, 2026-12-02. [Link](https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html)
+- [**S91016**](sources/bibliography.md#s91016) CNBC, *Commerce approved sales of more than 879000 AI chips to China: Mast*, 2026-11-19. [Link](https://www.cnbc.com/2026/11/19/nvidia-amd-china-chip-sales-congress.html)
+- [**S91017**](sources/bibliography.md#s91017) NVIDIA Blog, *NVIDIA's Ian Buck: America's AI Factories Are Being Built at Home and Headed to Orbit*, 2026-12-01. [Link](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/)
+- [**S91018**](sources/bibliography.md#s91018) Yahoo Finance, *Nvidia debuts space-based AI server for orbital data centers designed with SpaceX*, 2026-12-01. [Link](https://finance.yahoo.com/technology/article/nvidia-debuts-space-based-ai-server-for-orbital-data-centers-at-gtc-dc-event-100000888.html)
+- [**S91020**](sources/bibliography.md#s91020) CNBC, *Huang jokes about his ouster on stage from GTC DC*, 2026-12-02. [Link](https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html)
+- [**S91021**](sources/bibliography.md#s91021) TechCrunch, *Nvidia's startup stakes ballooned to $65B but Huang's exit puts future deals in doubt*, 2026-11-17. [Link](https://techcrunch.com/2026/11/17/nvidias-startup-stakes-ballooned-to-65b-but-huangs-exit-puts-future-deals-in-doubt/)
+- [**S91024**](sources/bibliography.md#s91024) Futurum Group, *Anthropic IPO makes its biggest suppliers shareholders*, 2026-11-19. [Link](https://futurumgroup.com/insights/anthropic-ipo-makes-its-biggest-suppliers-shareholders/)
+- [**S91027**](sources/bibliography.md#s91027) MarketScreener (copy of NVIDIA CFO commentary) (Colette Kress), *NVIDIA: Third Quarter 2027 CFO Commentary*, 2026-11-17. [Link](https://www.marketscreener.com/news/nvidia-third-quarter-2027-cfo-commentary-ce785edcdc81f420)
+- [**S91028**](sources/bibliography.md#s91028) Washington Examiner, *READ IN FULL: Jensen Huang's statement to Senate banking committee*, 2026-12-02. [Link](https://www.washingtonexaminer.com/policy/technology/4821221/jensen-huang-statement-senate-banking-committee/)
+- [**S91030**](sources/bibliography.md#s91030) AMD Newsroom, *AMD Reports Third Quarter 2026 Financial Results*, 2026-11-03. [Link](https://newsroom.amd.com/news/amd-reports-third-quarter-2026-earnings/)
+- [**S91041**](sources/bibliography.md#s91041) Kirkland & Ellis, *BIS Closes the "Remote Access" Gap (client alert on the BIS remote-access interim final rule)*, 2026-11-16. [Link](https://www.kirkland.com/publications/kirkland-alert/2026/11/bis-closes-the-remote-access-gap)
+- [**S91050**](sources/bibliography.md#s91050) U.S. SEC (EDGAR), *NVIDIA Form 8-K exhibit: board reinstates Jensen Huang; new board committees (2026-11-23 press release)*, 2026-11-23. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm)
+- [**S91062**](sources/bibliography.md#s91062) NVIDIA Newsroom, *NVIDIA Expands Commitments With Supply Chain Partners to Support AI Infrastructure Buildout*, 2026-11-17. [Link](https://nvidianews.nvidia.com/news/nvidia-expands-commitments-with-supply-chain-partners-to-support-ai-infrastructure-buildout)
+- [**S91074**](sources/bibliography.md#s91074) 24/7 Wall St., *Astera Labs Stock Sinks After Marvell's CEO Says There's "No Longer a Market" for UALink Switches*, 2026-12-01. [Link](https://247wallst.com/investing/2026/12/02/astera-labs-stock-sinks-after-marvells-ceo-says-theres-no-longer-a-market-for-ualink-switches/)
+- [**S91089**](sources/bibliography.md#s91089) The Next Web, *Meta nears deals worth tens of billions to rent Google's AI chips*, 2026-12-02. [Link](https://thenextweb.com/news/meta-google-tpu-crux-ai-blackstone-lease-bloomberg)

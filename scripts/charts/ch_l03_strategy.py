@@ -349,7 +349,7 @@ def cowos_capacity_outlook():
                f"~{last.mid_k_wpm / first.mid_k_wpm:.0f}x end-2023"),
         subtitle="TSMC CoWoS capacity at year end, k wafers/month: midpoint and range of press-reported estimates (all Est.)",
         alt=("Bar chart with ranges of estimated TSMC CoWoS capacity at year end: 2023 about 15k wafers per month (13-15k), "
-             "2024 about 35k (32-40k), 2025 about 75k (65-80k), 2026 about 120k (105-130k), 2027 projected 170-200k and 2028 "
+             "2024 about 35k (32-40k), 2025 about 75k (65-80k), 2026 about 120k (105-130k), 2027 projected 170-230k and 2028 "
              "projected about 260k, roughly 17 times end-2023. All figures are analyst or press estimates; TSMC does not disclose "
              "CoWoS capacity in wafers."),
         data=["l03_cowos_outlook.csv"], chapters=["03", "18"],
@@ -394,7 +394,8 @@ def value_chain_margins():
                f"{nv.margin_pct:.1f}%; ODMs ~2%"),
         subtitle="Latest margin by company in the AI-rack supply chain, %; hatched = operating margin (gross is higher) or estimate",
         alt=("Horizontal bar chart of margins: Micron 86.8% GAAP gross margin (fiscal Q4 2026), SK hynix about 80% operating margin "
-             "(Q3 2026), NVIDIA 75.0% gross (Q2 FY2027), Astera Labs about 72% gross (guidance), TSMC 66.4% gross (Q3 2026), "
+             f"(Q3 2026), NVIDIA {nv.margin_pct:.1f}% gross ({nv.period}), Astera Labs about 72% gross (guidance), "
+             "TSMC 66.4% gross (Q3 2026), "
              "Advantest 51.9% operating (FY2026 forecast), Foxconn about 6.3% gross (Q2 2025) and rack ODMs an estimated 2.7% "
              "(GB300 NVL72) and 1.9% (Vera Rubin NVL72) gross margin on the rack."),
         data=["l03_value_chain_margins.csv"], chapters=["03", "13", "18"],

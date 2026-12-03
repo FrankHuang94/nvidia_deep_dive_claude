@@ -1,13 +1,13 @@
 # Orchestration and cloud services: Value chain and corp dev angles
 
-<sub>Layer 12 · Orchestration and cloud services · ~15 min read · Last verified: 2026-11-05</sub>
+<sub>Layer 12 · Orchestration and cloud services · ~15 min read · Last verified: 2026-12-03</sub>
 
 ## ⚡ The Executive Take
 
 - **Most of the GPU-cloud dollar flows back to NVIDIA.** In a ~$50–60B gigawatt AI factory, ~$35B is NVIDIA content; at ~75% gross margin, about $26B of that is NVIDIA gross profit (Est.) [[S398]](../../sources/bibliography.md#s398)[[S405]](../../sources/bibliography.md#s405).
 - **Neoclouds carry the risk.** CoreWeave plans ~2.9× and Nebius ~7× as much 2026 capex as 2026 revenue. CoreWeave carries $35.1B of debt and paid $640M of interest in Q2 2026 [[S12500]](../../sources/bibliography.md#s12500)[[S12503]](../../sources/bibliography.md#s12503)[[S12501]](../../sources/bibliography.md#s12501).
 - **Rental prices are the swing factor.** H100 rentals fell ~80% from 2023 to a $1.70/hr low in October 2025, then rose 38% to $2.35 by March 2026 [[S393]](../../sources/bibliography.md#s393)[[S12516]](../../sources/bibliography.md#s12516).
-- **NVIDIA's ties to its customers total ~$189B:** ~$99B of equity stakes, ~$25B of further equity commitments, $36B of AI-cloud capacity agreements and $29B of cloud service agreements. FY2026 revenue was $216B [[S90072]](../../sources/bibliography.md#s90072)[[S90069]](../../sources/bibliography.md#s90069)[[S407]](../../sources/bibliography.md#s407)[[S1]](../../sources/bibliography.md#s1).
+- **NVIDIA's ties to its customers total ~$189B:** ~$99B of equity stakes, ~$25B of further equity commitments, $36B of AI-cloud capacity agreements and $29B of cloud service agreements (July 2026). FY2026 revenue was $216B [[S90072]](../../sources/bibliography.md#s90072)[[S90069]](../../sources/bibliography.md#s90069)[[S407]](../../sources/bibliography.md#s407)[[S1]](../../sources/bibliography.md#s1). Private stakes alone reached ~$65.5B by end-October 2026 🟡 [[S91021]](../../sources/bibliography.md#s91021).
 - **The [circular-financing](../../glossary.md#circular-financing) debate is real on both sides.** H1 FY2027 equity purchases ($42.4B) were ~24% of H1 revenue. Yet the ~$45B pledged to five customers is ~7% of the NVIDIA content in their ~19 GW plans 🔴 [[S90072]](../../sources/bibliography.md#s90072)[[S403]](../../sources/bibliography.md#s403)[[S405]](../../sources/bibliography.md#s405)[[S398]](../../sources/bibliography.md#s398).
 - **[Q8 · Value pools & M&A angles]** The open pools are financing, pre-IPO neocloud equity and utilization tooling; orchestration software alone is commoditized.
 
@@ -25,7 +25,7 @@ NVIDIA systems content,NVIDIA gross profit,26
 NVIDIA systems content,NVIDIA cost of goods,9
 ```
 
-<sub>US$ B per gigawatt, Est. 🔴: $55B midpoint and $35B NVIDIA content per NVIDIA's CEO [[S398]](../../sources/bibliography.md#s398); gross profit at the ~75% Q2 FY2027 GAAP gross margin [[S405]](../../sources/bibliography.md#s405). Cost of goods covers TSMC, HBM makers and ODMs ([layer 03](../03-memory-packaging-supply-chain/value-chain-and-corp-dev.md)).</sub>
+<sub>US$ B per gigawatt, Est. 🔴: $55B midpoint and $35B NVIDIA content per NVIDIA's CEO [[S398]](../../sources/bibliography.md#s398); gross profit at the ~75% Q3 FY2027 GAAP gross margin (74.8%) [[S91001]](../../sources/bibliography.md#s91001). Cost of goods covers TSMC, HBM makers and ODMs ([layer 03](../03-memory-packaging-supply-chain/value-chain-and-corp-dev.md)).</sub>
 
 ![Grouped bar chart of 2026 guidance: CoreWeave revenue $12.4–13.2B versus capex $35–39B (about 2.9 dollars of capex per dollar of revenue) with a $104.2B revenue backlog; Nebius revenue $3.0–3.4B versus capex $20–25B (about 7.0 to 1). The gap is funded by debt, customer prepayments and equity, which is why financing terms drive neocloud economics.](../../assets/charts/12-neocloud-capex-vs-revenue-2026.svg)
 
@@ -67,11 +67,11 @@ NVIDIA invests in, guarantees capacity for and rents back from companies that bu
 
 ![Bubble chart of NVIDIA investments in customers: OpenAI (about $30B in 2026, after an up-to-$100B letter of intent tied to 10 GW), Anthropic (up to $10B, up to 1 GW), CoreWeave ($2.35B equity, >5 GW plan), xAI (up to $2B, ~1 GW) and Poolside (up to $1B, 2 GW). In total about $45B against ~19 GW, the core of the circular-financing debate.](../../assets/charts/12-investments-in-customers-bubble.svg)
 
-![Bar chart of NVIDIA's non-marketable (private) equity securities: $3.4B at end-January 2025, $22.3B at end-January 2026, $42.3B in April 2026 and $51.2B in July 2026, about 15 times in 18 months. A final stacked bar adds $42.8B of marketable equity and $5.0B of locked-up public equity for about $99B in July 2026. Equity purchases were $42.4B in H1 FY2027 versus $1.2B a year earlier; much of the rest is mark-to-market gains.](../../assets/charts/13-equity-holdings-growth.svg)
+![Bar chart of NVIDIA's non-marketable (private) equity securities: $3.4B at end-January 2025, then $22.3B in January 2026, $42.3B in April 2026, $51.2B in July 2026, $65.5B in October 2026, about 19 times in 21 months. A final stacked bar adds $42.8B of marketable equity and $5.0B of locked-up public equity for about $99B in July 2026, the latest quarter with that split. Equity purchases were $42.4B in H1 FY2027 versus $1.2B a year earlier; much of the rest is mark-to-market gains.](../../assets/charts/13-equity-holdings-growth.svg)
 
 > [!WARNING]
 > **🐻 Bear view (steelmanned).**
-> 1. **Scale.** Equity purchases jumped from $1.2B (H1 FY2026) to $42.4B (H1 FY2027), ~24% of H1 FY2027 revenue of $177.8B [[S90072]](../../sources/bibliography.md#s90072)[[S403]](../../sources/bibliography.md#s403)[[S405]](../../sources/bibliography.md#s405).
+> 1. **Scale.** Equity purchases jumped from $1.2B (H1 FY2026) to $42.4B (H1 FY2027), ~24% of H1 FY2027 revenue of $177.8B, with ~$16B more invested in Q3 🟡 [[S90072]](../../sources/bibliography.md#s90072)[[S403]](../../sources/bibliography.md#s403)[[S405]](../../sources/bibliography.md#s405)[[S91021]](../../sources/bibliography.md#s91021).
 > 2. **Earnings quality.** Q1 FY2027 net income of $58.3B included ~$15.9B of other income, largely unrealized [mark-to-market](../../glossary.md#mark-to-market) gains that reverse in a downturn [[S403]](../../sources/bibliography.md#s403).
 > 3. **Capacity buy-backs.** NVIDIA has agreed to buy $36B of AI-cloud capacity partners cannot resell, plus $29B of cloud service commitments [[S407]](../../sources/bibliography.md#s407). Part of its customers' utilization is NVIDIA itself.
 > 4. **Concentration.** Three direct customers were 16%, 15% and 13% of H1 FY2027 revenue, and big buyers such as OpenAI, Anthropic and CoreWeave are also investees [[S90069]](../../sources/bibliography.md#s90069)[[S90015]](../../sources/bibliography.md#s90015)[[S90075]](../../sources/bibliography.md#s90075)[[S472]](../../sources/bibliography.md#s472).
@@ -80,9 +80,9 @@ NVIDIA invests in, guarantees capacity for and rents back from companies that bu
 > [!NOTE]
 > **🐂 Bull view (steelmanned).**
 > 1. **Small relative to what it unlocks.** The ~$45B pledged to five customers supports plans for ~19 GW. At ~$35B of NVIDIA content per GW, that is ~$665B of potential content, so the stakes are a ~7% "rebate" 🔴 [[S398]](../../sources/bibliography.md#s398).
-> 2. **Strategic.** Non-hyperscale buyers (ACIE) were ~$40.3B of Q2 FY2027 Data Center revenue; supporting them reduces dependence on ASIC-building hyperscalers [[S406]](../../sources/bibliography.md#s406).
+> 2. **Strategic.** Non-hyperscale buyers (ACIE) were ~$47.5B (44%) of Q3 FY2027 Data Center revenue; supporting them reduces dependence on ASIC-building hyperscalers [[S91002]](../../sources/bibliography.md#s91002).
 > 3. **Demand shows in prices.** H100 rents rose 38% in five months, capacity was booked through September 2026, and NVIDIA's outlook is supply-constrained [[S12516]](../../sources/bibliography.md#s12516)[[S90012]](../../sources/bibliography.md#s90012).
-> 4. **Risk is moving to third parties.** The financing platforms aim to mobilize >$500B from six asset managers, not NVIDIA's balance sheet 🟡 [[S12528]](../../sources/bibliography.md#s12528).
+> 4. **Risk is moving to third parties.** The financing platforms aim to mobilize >$500B from six asset managers, not NVIDIA's balance sheet 🟡 [[S12528]](../../sources/bibliography.md#s12528). Apollo and Goldman Sachs priced ~$44B of notes funding Vera Rubin GPUs for SpaceX, the largest GPU financing to date [[S91099]](../../sources/bibliography.md#s91099).
 > 5. **Everyone does it.** Google backstops Fluidstack's leases; AMD gave OpenAI warrants for up to 160M shares [[S12525]](../../sources/bibliography.md#s12525)[[S13506]](../../sources/bibliography.md#s13506).
 
 > [!TIP]
@@ -128,7 +128,7 @@ Public information only; several valuations are press-reported.
 1. **Financing the build-out.** Neocloud capex runs 3–7× revenue, so whoever prices GPU-backed credit and backstops earns a spread. NVIDIA, Google and private credit are already there [[S12500]](../../sources/bibliography.md#s12500)[[S12503]](../../sources/bibliography.md#s12503)[[S12528]](../../sources/bibliography.md#s12528)[[S12525]](../../sources/bibliography.md#s12525).
 2. **Pre-IPO neocloud equity.** Crusoe, Lambda and Nscale are heading for public markets with combined last-round values of ~$60B 🟡 [[S12522]](../../sources/bibliography.md#s12522)[[S12521]](../../sources/bibliography.md#s12521)[[S12520]](../../sources/bibliography.md#s12520).
 3. **Utilization tooling.** Schedulers are free, but recovery, multi-cloud brokerage and inference endpoints still turn idle GPU-hours into revenue ([competition](competition.md)).
-4. **Hardware-neutral capacity.** Neoclouds that run non-NVIDIA accelerators would need neutral software (Kueue, Ray, SkyPilot, or portability stacks such as the Modular platform Qualcomm bought for ~$3.9B, closed 2026-07-29 [[S9511]](../../sources/bibliography.md#s9511)) [[S12533]](../../sources/bibliography.md#s12533)[[S12535]](../../sources/bibliography.md#s12535)[[S12534]](../../sources/bibliography.md#s12534)[[S90057]](../../sources/bibliography.md#s90057).
+4. **Hardware-neutral capacity.** OpenAI is reportedly in talks to lease ~300 MW from SoftBank's SB Energy for its Broadcom-co-designed chips 🟡 [[S91098]](../../sources/bibliography.md#s91098). Neoclouds that run non-NVIDIA accelerators would need neutral software (Kueue, Ray, SkyPilot, or portability stacks such as the Modular platform Qualcomm bought for ~$3.9B, closed 2026-07-29 [[S9511]](../../sources/bibliography.md#s9511)) [[S12533]](../../sources/bibliography.md#s12533)[[S12535]](../../sources/bibliography.md#s12535)[[S12534]](../../sources/bibliography.md#s12534)[[S90057]](../../sources/bibliography.md#s90057).
 
 ## 🎯 Corp Dev Lens
 
@@ -150,7 +150,6 @@ Public information only; several valuations are press-reported.
 - [**S398**](../../sources/bibliography.md#s398) NVIDIA Investor Relations, *NVIDIA Q2 FY2026 earnings call (2025-08-27): AI factory economics commentary*, 2025-08-27. [Link](https://investor.nvidia.com/events-and-presentations/events-and-presentations/default.aspx)
 - [**S403**](../../sources/bibliography.md#s403) NVIDIA Corporation via SEC EDGAR, *NVIDIA Announces Financial Results for First Quarter Fiscal 2027 (Form 8-K exhibit 99.1)*, 2026-05-20. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000051/q1fy27pr.htm)
 - [**S405**](../../sources/bibliography.md#s405) NVIDIA Corporation via SEC EDGAR, *NVIDIA Announces Financial Results for Second Quarter Fiscal 2027 (Form 8-K exhibit 99.1)*, 2026-08-26. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000073/q2fy27pr.htm)
-- [**S406**](../../sources/bibliography.md#s406) NVIDIA Corporation (Colette Kress), *CFO Commentary on Second Quarter Fiscal 2027 Results*, 2026-08-26. [Link](https://s201.q4cdn.com/141608511/files/doc_financials/2027/Q227/Q2FY27-CFO-Commentary.pdf)
 - [**S407**](../../sources/bibliography.md#s407) NVIDIA Corporation via SEC EDGAR, *NVIDIA Corporation Form 10-Q for quarter ended July 26, 2026*, 2026-08-28. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm)
 - [**S472**](../../sources/bibliography.md#s472) CoreWeave Newsroom, *CoreWeave and NVIDIA expand partnership; NVIDIA invests $2B in CoreWeave Class A stock*, 2026-01-26. [Link](https://www.coreweave.com/news)
 - [**S476**](../../sources/bibliography.md#s476) NVIDIA Blog, *NVIDIA to Acquire GPU Orchestration Software Provider Run:ai*, 2024-04-24. [Link](https://blogs.nvidia.com/blog/runai/)
@@ -194,3 +193,8 @@ Public information only; several valuations are press-reported.
 - [**S90072**](../../sources/bibliography.md#s90072) Unite.AI, *Nvidia's AI sector equity stakes grow, SEC filing shows*, 2026-08. [Link](https://unite.ai/nvidias-ai-sector-equity-stakes-grow-sec-filing-shows)
 - [**S90074**](../../sources/bibliography.md#s90074) Kavout, *Nvidia's AI dominance meets circular financing: a systemic risk underpriced?*, 2026. [Link](https://www.kavout.com/market-lens/nvidia-s-ai-dominance-meets-circular-financing-a-systemic-risk-underpriced)
 - [**S90075**](../../sources/bibliography.md#s90075) Windows Central, *NVIDIA joins Microsoft's push on Claude — piling billions into Anthropic's future*, 2025-11-18. [Link](https://www.windowscentral.com/microsoft/nvidia-joins-microsofts-push-on-claude-piling-billions-into-anthropics-future)
+- [**S91001**](../../sources/bibliography.md#s91001) NVIDIA Newsroom, *NVIDIA Announces Financial Results for Third Quarter Fiscal 2027*, 2026-11-17. [Link](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027)
+- [**S91002**](../../sources/bibliography.md#s91002) U.S. SEC (EDGAR), *NVIDIA Form 8-K exhibit: Q3 FY2027 press release*, 2026-11-17. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000088/q3fy27pr.htm)
+- [**S91021**](../../sources/bibliography.md#s91021) TechCrunch, *Nvidia's startup stakes ballooned to $65B but Huang's exit puts future deals in doubt*, 2026-11-17. [Link](https://techcrunch.com/2026/11/17/nvidias-startup-stakes-ballooned-to-65b-but-huangs-exit-puts-future-deals-in-doubt/)
+- [**S91098**](../../sources/bibliography.md#s91098) Investing.com, *OpenAI in talks to place custom chips in SB Energy data center*, 2026-12-01. [Link](https://za.investing.com/news/stock-market-news/openai-in-talks-to-place-custom-chips-in-sb-energy-data-center-the-information-93CH-4604968)
+- [**S91099**](../../sources/bibliography.md#s91099) Apollo, *Apollo and Goldman Sachs Announce Pricing of $44 Billion SpaceX GPU Financing*, 2026-11-20. [Link](https://www.apollo.com/insights-news/pressreleases/2026/11/apollo-and-goldman-sachs-announce-pricing-of-44-billion-spacex-gpu-financing-3407671)

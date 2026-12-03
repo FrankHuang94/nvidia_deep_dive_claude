@@ -1,6 +1,6 @@
 # AI factories: tokens per megawatt, blueprints and build-out speed
 
-<sub>Layer 08 · Systems, racks and AI factories · ~11 min read · Last verified: 2026-11-05</sub>
+<sub>Layer 08 · Systems, racks and AI factories · ~11 min read · Last verified: 2026-12-03</sub>
 
 ## ⚡ The Executive Take
 
@@ -54,7 +54,7 @@ flowchart TB
   class DSX,REF,POD,RACK,NET,SW nvidia
 ```
 
-- **[DGX SuperPOD](../../glossary.md#superpod):** 8 GB200 NVL72 racks, 576 GPUs, 11.5 EF sparse [FP4](../../glossary.md#fp4) [[S396]](../../sources/bibliography.md#s396); the Vera Rubin POD spans 40 racks, ~60 EF [[S511]](../../sources/bibliography.md#s511).
+- **[DGX SuperPOD](../../glossary.md#superpod):** 8 GB200 NVL72 racks, 576 GPUs, 11.5 EF sparse [FP4](../../glossary.md#fp4) [[S396]](../../sources/bibliography.md#s396); the Vera Rubin POD spans 40 racks, ~60 EF [[S511]](../../sources/bibliography.md#s511). At GTC DC (2026-12-01) NVIDIA extended the blueprint to orbit: Kyber Galaxy, a Vera Rubin rack for orbital data centers designed with SpaceX at about one-third an NVL72 rack's size and similar capability, is part of a Space Computing Platform, with launches planned from 2027 🔴 [[S91017]](../../sources/bibliography.md#s91017)[[S91018]](../../sources/bibliography.md#s91018).
 - **[Omniverse DSX](../../glossary.md#digital-twin):** a digital-twin blueprint for gigawatt sites (October 2025) [[S8018]](../../sources/bibliography.md#s8018), generally available with the Vera Rubin DSX reference design since GTC 2026, aimed at tokens per watt and time to first production. Vertiv (prefabricated OneCore Rubin DSX), Switch and Nscale with Caterpillar build on it [[S8017]](../../sources/bibliography.md#s8017)[[S90063]](../../sources/bibliography.md#s90063).
 - **[Mission Control](../../glossary.md#mission-control)** (GTC 2025) automates provisioning, monitoring and failure diagnosis by combining Base Command Manager with Run:ai, which NVIDIA says can raise utilization up to 5× (vendor claim) [[S8019]](../../sources/bibliography.md#s8019)[[S8020]](../../sources/bibliography.md#s8020); [Dynamo](../../glossary.md#dynamo) 1.0 schedules inference [[S90066]](../../sources/bibliography.md#s90066) ([layer 11](../11-inference-and-ai-software/index.md)).
 
@@ -148,3 +148,5 @@ An NVL72 must pass [NVLink](../../glossary.md#nvlink), liquid-loop and power tes
 - [**S32004**](../../sources/bibliography.md#s32004) NVIDIA, *NVIDIA GB300 NVL72 / Blackwell Ultra (product page)*, 2025-03. [Link](https://www.nvidia.com/en-us/data-center/gb300-nvl72/)
 - [**S90063**](../../sources/bibliography.md#s90063) Converge Digest, *The megawatt shift: NVIDIA's 800 VDC strategy*, 2026. [Link](https://convergedigest.com/the-megawatt-shift-nvidias-800-vdc-strategy/)
 - [**S90066**](../../sources/bibliography.md#s90066) HPCwire (NVIDIA press release), *NVIDIA enters production with Dynamo, the broadly adopted inference operating system for AI factories*, 2026-03-17. [Link](https://www.hpcwire.com/aiwire/tag/dynamo-1-0/)
+- [**S91017**](../../sources/bibliography.md#s91017) NVIDIA Blog, *NVIDIA's Ian Buck: America's AI Factories Are Being Built at Home and Headed to Orbit*, 2026-12-01. [Link](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/)
+- [**S91018**](../../sources/bibliography.md#s91018) Yahoo Finance, *Nvidia debuts space-based AI server for orbital data centers designed with SpaceX*, 2026-12-01. [Link](https://finance.yahoo.com/technology/article/nvidia-debuts-space-based-ai-server-for-orbital-data-centers-at-gtc-dc-event-100000888.html)

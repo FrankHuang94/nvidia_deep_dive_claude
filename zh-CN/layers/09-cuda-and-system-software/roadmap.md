@@ -3,13 +3,13 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/09-cuda-and-system-software/roadmap.md "English original")为准。
 
-<sub>第 09 层 · CUDA 与系统软件 · 阅读约 10 分钟 · 最后核实：2026-11-05</sub>
+<sub>第 09 层 · CUDA 与系统软件 · 阅读约 10 分钟 · 最后核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
 - **CUDA 如今按季度节奏发布。** [CUDA](../../glossary.md#cuda) 13.0 于 2025-08-04 推出，此后又发布了五个 13.x 小版本，13.5 于 2026-11-04 发布 [[S523]](../../../sources/bibliography.md#s523)。CUDA 13 放弃了对 Maxwell、Pascal 和 Volta 的支持 🟡 [[S90065]](../../../sources/bibliography.md#s90065)。
 - **英伟达正把正门搬到 Python。** CUDA 13.1 推出了 CUDA Tile 和 cuTile Python，13.2 把 tile 编程扩展到 Ampere 和 Ada [[S9521]](../../../sources/bibliography.md#s9521)[[S527]](../../../sources/bibliography.md#s527)。推理服务层 [Dynamo](../../glossary.md#dynamo) 于 2026 年 3 月以 Apache 2.0 许可发布 1.0 版 [[S90066]](../../../sources/bibliography.md#s90066)。
-- **AMD 追平了节奏，但没有追平内容。** [ROCm](../../glossary.md#rocm) 从 7.0（2025 年 9 月）起，经由新的 Core SDK 发布线，于 2026-08-26 发展到 10.0 [[S586]](../../../sources/bibliography.md#s586)。新功能相对 CUDA 的滞后已从约九年缩短到数周，但长尾依然落后（[竞争格局](competition.md)；发布节奏图见[侵蚀路径](erosion-vectors.md)）。
+- **AMD 追平了节奏，但没有追平内容。** [ROCm](../../glossary.md#rocm) 从 7.0（2025 年 9 月）起，经由新的 Core SDK 发布线，于 2026-08-26 发展到 10.0，随后发布了 10.1.0（2026-10-05）和 10.2.0（2026-11-18）[[S586]](../../../sources/bibliography.md#s586)[[S91033]](../../../sources/bibliography.md#s91033)。新功能相对 CUDA 的滞后已从约九年缩短到数周，但长尾依然落后（[竞争格局](competition.md)；发布节奏图见[侵蚀路径](erosion-vectors.md)）。
 - **竞争对手 2026 年的动作都围绕开放展开。** 谷歌（Google）的 TorchTPU 取代了 [PyTorch](../../glossary.md#pytorch)/XLA（后者于 2026-11-15 归档）；AWS 的 TorchNeuron 处于公开 beta；[Mojo](../../glossary.md#mojo) 的编译器于 2026 年 8 月开源 [[S553]](../../../sources/bibliography.md#s553)[[S595]](../../../sources/bibliography.md#s595)[[S9525]](../../../sources/bibliography.md#s9525)[[S9512]](../../../sources/bibliography.md#s9512)。
 - **[Q7 · 路线图与变数]** 预计英伟达会在添加自有 Python 层的同时，让 CUDA 继续成为每个可移植层（Triton、Helion、[vLLM](../../glossary.md#vllm)）支持最好的目标平台。如果 AI 编写的内核让移植变得廉价，或者某家[超大规模云厂商](../../glossary.md#hyperscaler)把开放软件栈与商用硬件结合起来，格局就会改变 🔴。
 
@@ -26,17 +26,17 @@ gantt
     section 英伟达
     CUDA 12.4 至 12.9 🟢           :done, 2024-03-06, 2025-05-01
     CUDA 13.0 至 13.5 🟢           :active, 2025-08-04, 2026-11-04
-    CUDA Tile 与 cuTile Python 🟢 :active, 2025-12-05, 2026-11-05
+    CUDA Tile 与 cuTile Python 🟢 :active, 2025-12-05, 2026-12-03
     Dynamo 从发布到 1.0 🟢        :done, 2025-03-18, 2026-03-16
     下一个 CUDA 大版本 🔴             :2027-01-01, 2027-12-31
     section AMD
     ROCm 6.1 至 6.4 🟢             :done, 2024-04-16, 2025-04-11
     ROCm 7.0 至 7.2 🟢             :done, 2025-09-16, 2026-01-21
-    ROCm Core SDK 7.14 至 10.0 🟢  :active, 2026-07-15, 2026-11-05
+    ROCm Core SDK 7.14 至 10.2 🟢  :active, 2026-07-15, 2026-12-03
     MI500 时代的 ROCm 🔴          :2027-01-01, 2027-12-31
     section 超大规模云厂商与华为
     CANN 开源 🟢           :done, 2025-08-05, 2025-09-01
-    TorchNeuron beta 🟢            :active, 2025-12-02, 2026-11-05
+    TorchNeuron beta 🟢            :active, 2025-12-02, 2026-12-03
     TorchTPU 取代 PyTorch XLA 🟢 :active, 2026-10-01, 2026-11-15
     section 可移植层
     Helion 加入 PyTorch 基金会 🟢 :done, 2026-03-01, 2026-04-15
@@ -53,11 +53,12 @@ gantt
 | CUDA Tile / cuTile Python；13.2 扩展至 Ampere 和 Ada | 2025-12 → 2026-03 | 已发布 | 🟢 | [[S9521]](../../../sources/bibliography.md#s9521)[[S527]](../../../sources/bibliography.md#s527) |
 | Dynamo 1.0；1.5.1 是首个提供企业级支持的版本 | 2026-03 → 2026-10 | 已发布 | 🟢 | [[S90066]](../../../sources/bibliography.md#s90066)[[S521]](../../../sources/bibliography.md#s521) |
 | ROCm 10.0，已通过 PyTorch 2.13 和 vLLM 0.27 验证 | 2026-08-26 | 已发布 | 🟢 | [[S586]](../../../sources/bibliography.md#s586) |
+| ROCm 10.1.0 与 10.2.0（约每六周一版） | 2026-10-05 / 2026-11-18 | 已发布 | 🟢 | [[S91033]](../../../sources/bibliography.md#s91033) |
 | TorchTPU 取代 PyTorch/XLA（后者于 2026-11-15 归档） | 2026-10 → 2026-11 | 已发布 | 🟢 | [[S553]](../../../sources/bibliography.md#s553)[[S595]](../../../sources/bibliography.md#s595) |
 | TorchNeuron 正式发布（GA） | 尚未宣布（自 2025-12 起处于 beta） | beta | 🔴 | [[S9525]](../../../sources/bibliography.md#s9525) |
 | Helion 可编译为 Triton 和英伟达 TileIR | 2026 | 已发布 | 🟢 | [[S9523]](../../../sources/bibliography.md#s9523) |
 | Mojo/MAX 运行于高通 Dragonfly AI300（2028 年产品） | 尚未宣布（AI300 预计 2028 年推出） | — | 🔴 | [[S90056]](../../../sources/bibliography.md#s90056)[[S9511]](../../../sources/bibliography.md#s9511) |
-| 英伟达在 GTC DC 上的软件发布（主题演讲 2026-12-01） | 2026-12-01，晚于本页日期 | — | 🔴 | [[S90047]](../../../sources/bibliography.md#s90047) |
+| 英伟达在 GTC DC 上的软件发布（主题演讲由 Ian Buck 发表） | 2026-12-01 | 已发布：太空计算平台软件库（GeoNeMo、cuGeo、cuRF）、Nemotron 4 | 🟢 | [[S90047]](../../../sources/bibliography.md#s90047)[[S91017]](../../../sources/bibliography.md#s91017)[[S91019]](../../../sources/bibliography.md#s91019) |
 
 > [!TIP]
 > **算例 —— 滞后缩短得有多快。** ROCm 1.0 比 CUDA 1.0 晚了 **106 个月**（2007 年 6 月 → 2016 年 4 月）[[S525]](../../../sources/bibliography.md#s525)[[S586]](../../../sources/bibliography.md#s586)。[FP4](../../glossary.md#fp4) 支持晚了 **约 8 个月**：CUDA 12.8（2025 年 1 月）对 ROCm 7.0（2025 年 9 月）[[S524]](../../../sources/bibliography.md#s524)[[S90064]](../../../sources/bibliography.md#s90064)。DeepSeek-V4 的可用服务比 CUDA 的首日方案晚了 **约 26 天** [[S631]](../../../sources/bibliography.md#s631)[[S633]](../../../sources/bibliography.md#s633)。每一步都缩短了约十倍，但买家要为*最后*那段差距买单，而且每次重要模型发布时它都会重现。
@@ -91,7 +92,7 @@ gantt
 
 1. 英伟达在开源推理服务层（Dynamo）的同时，保持编译器栈（CUDA、Tile IR）封闭。挑战者应当首先开放哪一层，才能赢得最多的开发者好感？
 2. 高通的 Mojo 路线图是否需要 AI300 时代的芯片（2028 年）来证明自己，还是可以先在英伟达和 AMD GPU 上赢得用户 [[S90056]](../../../sources/bibliography.md#s90056)[[S9513]](../../../sources/bibliography.md#s9513)？
-3. 由于 GTC DC（2026-12-01）晚于本页的截止日期，哪些发布会改变上述判断：新的 CUDA 大版本、Tile IR 覆盖更多 GPU，还是 Dynamo 的定价？
+3. GTC DC（2026-12-01）的重点是新的领域软件库（GeoNeMo、cuGeo、cuRF）、Vera RTX PRO Server 和 Nemotron 4 [[S91017]](../../../sources/bibliography.md#s91017)[[S91019]](../../../sources/bibliography.md#s91019)；哪些发布会改变上述判断：新的 CUDA 大版本、Tile IR 覆盖更多 GPU，还是 Dynamo 的定价？
 4. 如果编程智能体压缩了移植时间，那么稀缺资产是内核编写人才、基准测试基础设施（InferenceX 式），还是对模型的抢先获取权？
 
 ## 📚 来源（Sources）
@@ -128,3 +129,6 @@ gantt
 - [**S90064**](../../../sources/bibliography.md#s90064) The Register, *ROCm 7: AMD tries to catch CUDA with performance-boosting software*, 2025-09-17. [Link](https://www.theregister.com/2025/09/17/amd_rocm_7_chases_nvidia_cuda/)
 - [**S90065**](../../../sources/bibliography.md#s90065) Spheron, *CUDA news today: NVIDIA toolkit, AMD ROCm and AI frameworks 2026*, 2026. [Link](https://www.spheron.network/blog/cuda-news-today-nvidia-toolkit-amd-rocm-ai-frameworks-2026/)
 - [**S90066**](../../../sources/bibliography.md#s90066) HPCwire (NVIDIA press release), *NVIDIA enters production with Dynamo, the broadly adopted inference operating system for AI factories*, 2026-03-17. [Link](https://www.hpcwire.com/aiwire/tag/dynamo-1-0/)
+- [**S91017**](../../../sources/bibliography.md#s91017) NVIDIA Blog, *NVIDIA's Ian Buck: America's AI Factories Are Being Built at Home and Headed to Orbit*, 2026-12-01. [Link](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/)
+- [**S91019**](../../../sources/bibliography.md#s91019) AI Magazine, *NVIDIA GTC DC: Open Models, Cerebras and Agent Skills*, 2026-12-02. [Link](https://aimagazine.com/news/nvidia-gtc-dc-open-models-cerebras-and-agent-skills)
+- [**S91033**](../../../sources/bibliography.md#s91033) AMD (ROCm documentation), *ROCm release history*, 2026-11-18. [Link](https://rocm.docs.amd.com/en/latest/release/versions.html)

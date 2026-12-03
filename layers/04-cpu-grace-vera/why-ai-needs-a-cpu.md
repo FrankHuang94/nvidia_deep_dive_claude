@@ -1,6 +1,6 @@
 # Why an AI system needs a CPU
 
-<sub>Layer 04 · CPU (Grace, Vera) · ~9 min read · Last verified: 2026-11-05</sub>
+<sub>Layer 04 · CPU (Grace, Vera) · ~9 min read · Last verified: 2026-12-03</sub>
 
 ## ⚡ The Executive Take
 
@@ -82,7 +82,7 @@ The industry noticed in 2026: Intel said ratios could move toward 1:1 from today
 > **Worked example — sizing CPUs for an RL run.** Keep 22,500 sandboxes busy at one core each, NVIDIA's figure for one Vera rack (256 × 88 = 22,528 cores) [[S4000]](../../sources/bibliography.md#s4000). A GB200 NVL72 rack carries 36 × 72 = 2,592 Grace cores [[S396]](../../sources/bibliography.md#s396)[[S129]](../../sources/bibliography.md#s129), already busy serving their own GPUs, so the same load would need the host cores of **~8.7 GB200 racks**. **Conclusion:** at agentic scale a dedicated CPU pool beats borrowing GPU-rack hosts, and whoever supplies that pool captures a new CPU socket market.
 
 > [!WARNING]
-> **🐻 Bear view:** agent tools run on any CPU. Graviton5 (192 cores), Cobalt 200 (132) and AMD's 256-core Venice are already in market [[S4022]](../../sources/bibliography.md#s4022)[[S4024]](../../sources/bibliography.md#s4024)[[S4028]](../../sources/bibliography.md#s4028); the sandbox fleet is the most commoditized part of the AI stack.
+> **🐻 Bear view:** agent tools run on any CPU. Graviton5 (192 cores), Cobalt 200 (132; VMs GA since 2026-11-17 [[S91091]](../../sources/bibliography.md#s91091)) and AMD's 256-core Venice are already in market [[S4022]](../../sources/bibliography.md#s4022)[[S4024]](../../sources/bibliography.md#s4024)[[S4028]](../../sources/bibliography.md#s4028); the sandbox fleet is the most commoditized part of the AI stack.
 
 ## 🎯 Corp Dev Lens
 
@@ -121,3 +121,4 @@ The industry noticed in 2026: Intel said ratios could move toward 1:1 from today
 - [**S32004**](../../sources/bibliography.md#s32004) NVIDIA, *NVIDIA GB300 NVL72 / Blackwell Ultra (product page)*, 2025-03. [Link](https://www.nvidia.com/en-us/data-center/gb300-nvl72/)
 - [**S33022**](../../sources/bibliography.md#s33022) NVIDIA Docs, *NVIDIA DGX H100 User Guide — Introduction (system specifications)*, 2023. [Link](https://docs.nvidia.com/dgx/dgxh100-user-guide/introduction-to-dgxh100.html)
 - [**S90003**](../../sources/bibliography.md#s90003) eWeek, *Everything Nvidia Just Announced at GTC 2026: 7 Chips, 5 Racks, 1 Giant Bet on Agentic AI*, 2026-03-17. [Link](https://www.eweek.com/news/nvidia-gtc-2026-ai-inference-vera-rubin-neuron/)
+- [**S91091**](../../sources/bibliography.md#s91091) Microsoft (Official Blog), *Ignite 2026: Building the frontier ecosystem*, 2026-11-17. [Link](https://blogs.microsoft.com/blog/2026/11/17/ignite-2026-building-the-frontier-ecosystem/)

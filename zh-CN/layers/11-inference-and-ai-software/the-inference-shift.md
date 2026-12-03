@@ -3,14 +3,14 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/11-inference-and-ai-software/the-inference-shift.md "English original")为准。
 
-<sub>第 11 层 · 推理与 AI 软件 · 约 8 分钟阅读 · 最近核实：2026-11-05</sub>
+<sub>第 11 层 · 推理与 AI 软件 · 约 8 分钟阅读 · 最近核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
 - **驱动需求的是每项任务的 token 数，而非用户数。** 一次推理型回答生成的 token 为普通聊天回复的 ~21×；一个 30 轮的编程智能体处理的总量为 ~1,100×（估计）[[S32025]](../../../sources/bibliography.md#s32025)。谷歌（Google）的月度 token 量在 18 个月内增长 ~134× [[S32018]](../../../sources/bibliography.md#s32018)[[S32020]](../../../sources/bibliography.md#s32020)。
 - **推理按延迟曲线定价销售。** 运行 DeepSeek-R1 时，GB300 [NVL72](../../glossary.md#nvl72) 在每用户 50 tokens/s 下每 GPU 可输出 ~6,261 tokens/s，而在每用户 100 tokens/s 下仅为 ~562 [[S621]](../../../sources/bibliography.md#s621)。更快的档位每 token 成本高出 ~11×（估计）[[S622]](../../../sources/bibliography.md#s622)。
-- **电力是硬约束。** 在每用户 50 tokens/s 下，按全口径功耗计，GB300 NVL72 每兆瓦产出 ~3.0M tokens/s，H200 仅 ~225k，相差 ~13× [[S621]](../../../sources/bibliography.md#s621)[[S622]](../../../sources/bibliography.md#s622)。🟡 英伟达（NVIDIA）宣称 Vera Rubin 搭配 Groq LPX 可将每瓦 token 数提升 35× [[S113]](../../../sources/bibliography.md#s113)[[S90003]](../../../sources/bibliography.md#s90003)。
-- **英伟达最后一次披露的数字：截至 Q2 FY2025 的一年中，推理占数据中心收入 >40%**，意味着 ≥$33B [[S11011]](../../../sources/bibliography.md#s11011)[[S441]](../../../sources/bibliography.md#s441)。🔴 若维持这一占比，最近一年 $277.7B 的数据中心收入中将有 ~$111B 来自推理，但此后从未再披露拆分 [[S405]](../../../sources/bibliography.md#s405)。
+- **电力是硬约束。** 在每用户 50 tokens/s 下，按全口径功耗计，GB300 NVL72 每兆瓦产出 ~3.0M tokens/s，H200 仅 ~225k，相差 ~13× [[S621]](../../../sources/bibliography.md#s621)[[S622]](../../../sources/bibliography.md#s622)。🟡 英伟达（NVIDIA）宣称 Vera Rubin 搭配 Groq LPX 可将每瓦 token 数提升 35× [[S113]](../../../sources/bibliography.md#s113)[[S90003]](../../../sources/bibliography.md#s90003)。MLPerf Endpoints v1.0（2026-11-23）首次强制测量供电功率；英伟达宣称 Vera Rubin NVL72 在智能体推理上的每瓦吞吐量较上一代提升 >10×，部分结果仍为暂定 🟡 [[S91069]](../../../sources/bibliography.md#s91069)[[S91070]](../../../sources/bibliography.md#s91070)。
+- **英伟达最后一次披露的数字：截至 Q2 FY2025 的一年中，推理占数据中心收入 >40%**，意味着 ≥$33B [[S11011]](../../../sources/bibliography.md#s11011)[[S441]](../../../sources/bibliography.md#s441)。🔴 若维持这一占比，截至 Q2 FY2027 的一年 $277.7B 的数据中心收入中将有 ~$111B 来自推理，但此后从未再披露拆分 [[S405]](../../../sources/bibliography.md#s405)；仅 Q3 FY2027 一个季度的数据中心收入就达 $107.6B [[S91002]](../../../sources/bibliography.md#s91002)。
 - **管理层如今只作定性表述。** 其提到“推理需求出现拐点”，以及截至 2027 年 Blackwell 加 Rubin 合计 $1T 的需求 [[S409]](../../../sources/bibliography.md#s409)[[S90001]](../../../sources/bibliography.md#s90001)。
 - **看空要点：推理比训练更容易被争夺。** 推理请求彼此独立，每 token 成本也容易做基准测试。谷歌 TPU 运行 Qwen3.5 397B 的成本为每百万 token ~$0.18，而 B200 为 ~$0.22 [[S625]](../../../sources/bibliography.md#s625)。
 
@@ -129,3 +129,6 @@ SemiAnalysis 的 InferenceX 每晚在各系统上跑遍不同引擎、并行设�
 - [**S33020**](../../../sources/bibliography.md#s33020) NVIDIA (Jensen Huang), *NVIDIA GTC 2025 keynote (Jensen Huang)*, 2025-03-18. [Link](https://www.nvidia.com/gtc/keynote/)
 - [**S90001**](../../../sources/bibliography.md#s90001) The Star (Reuters), *Nvidia bets on AI inference as chip revenue opportunity hits $1 trillion (Reuters)*, 2026-03-17. [Link](https://www.thestar.com.my/tech/tech-news/2026/03/17/nvidia-bets-on-ai-inference-as-chip-revenue-opportunity-hits-1-trillion)
 - [**S90003**](../../../sources/bibliography.md#s90003) eWeek, *Everything Nvidia Just Announced at GTC 2026: 7 Chips, 5 Racks, 1 Giant Bet on Agentic AI*, 2026-03-17. [Link](https://www.eweek.com/news/nvidia-gtc-2026-ai-inference-vera-rubin-neuron/)
+- [**S91002**](../../../sources/bibliography.md#s91002) U.S. SEC (EDGAR), *NVIDIA Form 8-K exhibit: Q3 FY2027 press release*, 2026-11-17. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000088/q3fy27pr.htm)
+- [**S91069**](../../../sources/bibliography.md#s91069) MLCommons, *MLPerf Endpoints v1.0: Testing AI Exactly How It's Used*, 2026-11-23. [Link](https://mlcommons.org/2026/11/mlperf-endpoints-how-to-submit/)
+- [**S91070**](../../../sources/bibliography.md#s91070) NVIDIA Blog, *NVIDIA Sweeps MLPerf Training and Endpoints…*, 2026-11-23. [Link](https://blogs.nvidia.com/blog/mlperf-training-endpoints-vera-rubin/)

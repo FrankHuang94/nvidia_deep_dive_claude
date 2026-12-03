@@ -2,7 +2,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/07-dpu-supernic-storage-security/competition.md "English original")为准。
 
-<sub>第 07 层 · DPU、SuperNIC、存储与安全 · 阅读约 9 分钟 · 最后核实：2026-11-05</sub>
+<sub>第 07 层 · DPU、SuperNIC、存储与安全 · 阅读约 9 分钟 · 最后核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
@@ -10,7 +10,7 @@
 - **在速度上英伟达领先一步：**ConnectX-9 随 Vera Rubin 以每颗 GPU 1.6 Tb/s 出货；博通（Broadcom）的 Thor Ultra 和 AMD 的 Vulcano 为 800 Gb/s [[S33004]](../../../sources/bibliography.md#s33004)[[S7529]](../../../sources/bibliography.md#s7529)[[S7500]](../../../sources/bibliography.md#s7500)。
 - **每一步都被更快地复制：**竞争对手追平 400G 用了约 3 年，追平 800G 最多只用了 1 年，这得益于开放的[超以太网（Ultra Ethernet）](../../glossary.md#ultra-ethernet) 1.0 规范（2025 年 6 月）（见[路线图](roadmap.md)）[[S266]](../../../sources/bibliography.md#s266)[[S289]](../../../sources/bibliography.md#s289)[[S7528]](../../../sources/bibliography.md#s7528)。
 - **AMD 用网卡数量换带宽：**Helios 为每颗 MI455X 配三块 800G Vulcano 网卡，即 2.4 Tb/s，而 Rubin 为 1.6 Tb/s [[S228]](../../../sources/bibliography.md#s228)[[S7500]](../../../sources/bibliography.md#s7500)。
-- **[Q5 · 最强挑战者]** [超大规模云厂商](../../glossary.md#hyperscaler)的自研卸载方案，以 [AWS Nitro](../../glossary.md#aws-nitro) 为首：当前每一代 EC2 实例都运行在它之上，AWS 的 GPU 实例通过自有的 [EFA](../../glossary.md#efa)、而非 [ConnectX](../../glossary.md#connectx) 进行横向扩展 [[S7503]](../../../sources/bibliography.md#s7503)[[S292]](../../../sources/bibliography.md#s292)。微软（Microsoft，Azure Boost DPU）和谷歌（Google，Titanium、Falcon）沿用同一套打法 [[S7504]](../../../sources/bibliography.md#s7504)[[S7520]](../../../sources/bibliography.md#s7520)[[S7519]](../../../sources/bibliography.md#s7519)。
+- **[Q5 · 最强挑战者]** [超大规模云厂商](../../glossary.md#hyperscaler)的自研卸载方案，以 [AWS Nitro](../../glossary.md#aws-nitro) 为首：当前每一代 EC2 实例都运行在它之上，AWS 的 GPU 实例通过自有的 [EFA](../../glossary.md#efa)、而非 [ConnectX](../../glossary.md#connectx) 进行横向扩展 [[S7503]](../../../sources/bibliography.md#s7503)[[S292]](../../../sources/bibliography.md#s292)。Nitro v7（2026-12-01）每卡最高 1.6 Tb/s，是 v6 的 4×，与 ConnectX-9 同属一个档位 [[S91077]](../../../sources/bibliography.md#s91077)。微软（Microsoft，Azure Boost DPU）和谷歌（Google，Titanium、Falcon）沿用同一套打法 [[S7504]](../../../sources/bibliography.md#s7504)[[S7520]](../../../sources/bibliography.md#s7520)[[S7519]](../../../sources/bibliography.md#s7519)。
 - **这块价值池增长迅速：**Dell'Oro 数据显示，SmartNIC 与 DPU 收入在 1Q 2025 同比增长 71%，在 2Q 2025 翻倍 [[S7522]](../../../sources/bibliography.md#s7522)[[S7523]](../../../sources/bibliography.md#s7523)。
 
 ![8 家网卡与 DPU 挑战者在六个维度上对标英伟达的热力图。5 家竞争对手在单设备带宽上落后（AWS Nitro v6 每卡 400G，AMD Vulcano 和博通 Thor Ultra 800G，英特尔 IPU 200G，而 ConnectX-9 为 1.6 Tb/s）；AMD Pensando 和博通借助超以太网在 AI 传输特性上与英伟达持平；博通在开放性上领先，AWS Nitro 在部署规模上领先（共 2 个“领先”单元格）；谷歌、微软和 AWS 大多为“路线不同”，因为其卸载芯片为自用（共 17 个此类单元格）。](../../../assets/charts/07-nic-dpu-competitor-heatmap.svg)
@@ -21,7 +21,7 @@
 
 | 竞争对手（最佳产品） | 单设备带宽 | 可编程性 | AI 传输特性 | 商用可得性 | 生态 / 软件 |
 |---|---|---|---|---|---|
-| AWS Nitro v6 + EFA | 🟥 每卡 400G，对比 1.6T | 🟦 AWS 专有固件 | 🟨 [SRD](../../glossary.md#srd) 多路径 | 🟦 不对外销售 | 🟦 覆盖全部 EC2 |
+| AWS Nitro v6 + EFA | 🟥 每卡 400G，对比 1.6T；1.6T 的 v7 已于 2026-12 发布 [[S91077]](../../../sources/bibliography.md#s91077) | 🟦 AWS 专有固件 | 🟨 [SRD](../../glossary.md#srd) 多路径 | 🟦 不对外销售 | 🟦 覆盖全部 EC2 |
 | AMD Pensando Vulcano / Salina | 🟥 800G（每 GPU 3 块） | 🟨 [P4](../../glossary.md#p4-language) 对 [DOCA](../../glossary.md#doca) | 🟨 支持 UEC 1.0 | 🟨 对外销售；Helios 默认配置 | 🟥 SDK 用户基础小 |
 | Broadcom Thor Ultra | 🟥 800G | 🟥 固定功能 | 🟨 UEC 包裁剪（trimming）、多路径 | 🟩 适配任意 UEC 交换机 | 🟥 2025-10 起送样 |
 | Intel IPU E2100（与谷歌合作） | 🟥 200G | 🟨 P4 + 16 个 Arm 核心 | 🟦 [Falcon](../../glossary.md#falcon-transport) 平台 | 🟥 基本只有一个客户 | 🟥 出售评估后该部门得以保留 |
@@ -44,9 +44,9 @@
 
 ### AWS Nitro 与 EFA：最强挑战者
 
-亚马逊于 2015 年以据报道约 $350–370M 收购 Annapurna Labs；完整的 Nitro System（卸载[虚拟机管理程序（hypervisor）](../../glossary.md#hypervisor)、网络、存储与安全）在 re:Invent 2017 上亮相 [[S4540]](../../../sources/bibliography.md#s4540)[[S7533]](../../../sources/bibliography.md#s7533)。AWS 目前列出的第六代 Nitro 每卡最高 400 Gb/s，并在近期的 GPU 实例上支持基于 EFA 的 RDMA [[S7503]](../../../sources/bibliography.md#s7503)。EFA 为 p5（8× H100）或 p6-b200（8× B200）实例提供 3.2 Tb/s，即每颗 GPU 400 Gb/s [[S292]](../../../sources/bibliography.md#s292)。
+亚马逊于 2015 年以据报道约 $350–370M 收购 Annapurna Labs；完整的 Nitro System（卸载[虚拟机管理程序（hypervisor）](../../glossary.md#hypervisor)、网络、存储与安全）在 re:Invent 2017 上亮相 [[S4540]](../../../sources/bibliography.md#s4540)[[S7533]](../../../sources/bibliography.md#s7533)。AWS 目前列出的第六代 Nitro 每卡最高 400 Gb/s，并在近期的 GPU 实例上支持基于 EFA 的 RDMA [[S7503]](../../../sources/bibliography.md#s7503)。在 2026-12-01 的 re:Invent 上，AWS 发布了每卡最高 1.6 Tb/s 的 Nitro v7，是 v6 的 4× [[S91077]](../../../sources/bibliography.md#s91077)。EFA 为 p5（8× H100）或 p6-b200（8× B200）实例提供 3.2 Tb/s，即每颗 GPU 400 Gb/s [[S292]](../../../sources/bibliography.md#s292)。
 
-**最有力的论据：**谁掌控虚拟机管理程序，谁就掌控网卡；AWS 本来就需要在每台服务器中部署 Nitro，因此加上 RDMA 传输的边际成本很低。**已缩小的差距：**AWS 追平了 H100 时代每颗 GPU 400 Gb/s 的水平，但一块 Nitro v6 卡的带宽仅为 ConnectX-9 的四分之一，且不在 AWS 以外销售 [[S7503]](../../../sources/bibliography.md#s7503)[[S33004]](../../../sources/bibliography.md#s33004)。
+**最有力的论据：**谁掌控虚拟机管理程序，谁就掌控网卡；AWS 本来就需要在每台服务器中部署 Nitro，因此加上 RDMA 传输的边际成本很低。**已缩小的差距：**AWS 追平了 H100 时代每颗 GPU 400 Gb/s 的水平；Nitro v7 又把单卡带宽从 ConnectX-9 的四分之一（v6）提升到同一 1.6T 档位，但它仍不在 AWS 以外销售 [[S7503]](../../../sources/bibliography.md#s7503)[[S33004]](../../../sources/bibliography.md#s33004)[[S91077]](../../../sources/bibliography.md#s91077)。
 
 > [!TIP]
 > **算例 —— 英伟达在 AWS 放弃的网卡收入。**p5 每 8 颗 GPU 提供 3,200 Gb/s，与每颗 H100 配一块 ConnectX-7 时每颗 GPU 400 Gb/s 的水平相同 [[S292]](../../../sources/bibliography.md#s292)[[S266]](../../../sources/bibliography.md#s266)。每有 100,000 颗英伟达 GPU 部署在 EFA 之后，英伟达就少出货相应的 SuperNIC；按每块 400G 网卡假设 $1,000–2,000 计（估计，本资料库 🔴），即有 $100–200M 的网卡芯片收入留在了 Annapurna 手中。
@@ -88,7 +88,7 @@ quadrantChart
 <sub>交换机领域的竞争对手：[第 06 层竞争](../06-scale-out-scale-across-networking/competition.md)；所有层级：[竞争格局](../../cross-cutting/15-competitive-landscape/index.md)。</sub>
 
 > [!NOTE]
-> **🐂 看多观点。**每个 [NVL72](../../glossary.md#nvl72) 机架出货 72 块 SuperNIC，而 ConnectX-9 是唯一已量产的 1.6 Tb/s 网卡 [[S33004]](../../../sources/bibliography.md#s33004)[[S501]](../../../sources/bibliography.md#s501)。BlueField-4 则增加了在存储领域的立足点：十二家存储厂商基于其 STX 参考架构进行协同设计 [[S7511]](../../../sources/bibliography.md#s7511)。竞争对手会复制每一次速度跃升，但英伟达总能率先迈出下一步。
+> **🐂 看多观点。**每个 [NVL72](../../glossary.md#nvl72) 机架出货 72 块 SuperNIC，而 ConnectX-9 是唯一已量产的商用 1.6 Tb/s 网卡；AWS 自用的 Nitro v7 宣称达到同一档位 [[S33004]](../../../sources/bibliography.md#s33004)[[S501]](../../../sources/bibliography.md#s501)[[S91077]](../../../sources/bibliography.md#s91077)。BlueField-4 则增加了在存储领域的立足点：十二家存储厂商基于其 STX 参考架构进行协同设计 [[S7511]](../../../sources/bibliography.md#s7511)。竞争对手会复制每一次速度跃升，但英伟达总能率先迈出下一步。
 
 > [!WARNING]
 > **🐻 看空观点。**最大的买家拥有自己的网卡：Nitro 与 EFA、Azure Boost、Titanium 与 Falcon [[S7503]](../../../sources/bibliography.md#s7503)[[S7504]](../../../sources/bibliography.md#s7504)[[S7520]](../../../sources/bibliography.md#s7520)。超以太网将 AI 网卡变成一种标准部件，博通和 AMD 可将其销往搭配任意交换机的系统 [[S7528]](../../../sources/bibliography.md#s7528)[[S7529]](../../../sources/bibliography.md#s7529)。如果机架不再属于英伟达，网卡也就不再属于它。
@@ -135,3 +135,4 @@ quadrantChart
 - [**S33004**](../../../sources/bibliography.md#s33004) NVIDIA Newsroom, *NVIDIA Kicks Off the Next Generation of AI With Rubin — Six New Chips; One Incredible AI Supercomputer*, 2026-01-05. [Link](https://nvidianews.nvidia.com/news/rubin-platform-ai-supercomputer)
 - [**S90020**](../../../sources/bibliography.md#s90020) Shacknews, *AMD Helios AI rack system on track for initial shipments in Q3 2026*, 2026. [Link](https://www.shacknews.com/article/150249/amd-helios-ai-system-shipping-q3-2026)
 - [**S90028**](../../../sources/bibliography.md#s90028) TechRepublic, *Qualcomm unveils AI chips to rival Nvidia, AMD*, 2025-10-27. [Link](https://techrepublic.com/article/news-qualcomm-unveils-ai-chips-to-rival-nvidia-amd)
+- [**S91077**](../../../sources/bibliography.md#s91077) Amazon, *AWS Trainium3SR AI inference chip (re:Invent 2026 explainer)*, 2026-12-01. [Link](https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip)

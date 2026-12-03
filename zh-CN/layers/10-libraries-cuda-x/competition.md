@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/10-libraries-cuda-x/competition.md "English original")为准。
 
-<sub>第 10 层 · 软件库（CUDA-X） · 约 12 分钟阅读 · 最近核实：2026-11-05</sub>
+<sub>第 10 层 · 软件库（CUDA-X） · 约 12 分钟阅读 · 最近核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
@@ -87,7 +87,7 @@ flowchart LR
 
 ### AMD ROCm：最强挑战者
 
-ROCm 7.0（2025 年 9 月）新增了 AITER 算子以及 [FP4](../../glossary.md#fp4)/FP6 格式；ROCm 10.0 于 2026 年 8 月接踵而至 [[S90064]](../../../sources/bibliography.md#s90064)[[S586]](../../../sources/bibliography.md#s586)。ROCm-DS 是 AMD 对 [RAPIDS](../../glossary.md#rapids) 的分叉版本，于 2025 年 10 月正式发布，其中 hipDF 与 cuDF 25.02 的 API 对齐；hipGRAPH 到 2026 年 3 月仍处于早期访问阶段 [[S10511]](../../../sources/bibliography.md#s10511)[[S10512]](../../../sources/bibliography.md#s10512)。AMD 通过收购软件团队来加快进度：Mipsology 和 Nod.ai（2023 年）、Silo AI（$665M，2024 年）以及 Brium（2025 年）[[S10529]](../../../sources/bibliography.md#s10529)[[S10530]](../../../sources/bibliography.md#s10530)[[S10531]](../../../sources/bibliography.md#s10531)[[S10532]](../../../sources/bibliography.md#s10532)。SemiAnalysis 在 2024 年 12 月曾提出严厉批评，到 2025 年 4 月则看到了新的紧迫感，但仍认为 AMD 给 AI 软件工程师的薪酬偏低 [[S10536]](../../../sources/bibliography.md#s10536)[[S10535]](../../../sources/bibliography.md#s10535)。
+ROCm 7.0（2025 年 9 月）新增了 AITER 算子以及 [FP4](../../glossary.md#fp4)/FP6 格式；ROCm 10.0 于 2026 年 8 月接踵而至，随后又发布了 10.1.0（2026-10-05）和 10.2.0（2026-11-18）[[S90064]](../../../sources/bibliography.md#s90064)[[S586]](../../../sources/bibliography.md#s586)[[S91033]](../../../sources/bibliography.md#s91033)。ROCm-DS 是 AMD 对 [RAPIDS](../../glossary.md#rapids) 的分叉版本，于 2025 年 10 月正式发布，其中 hipDF 与 cuDF 25.02 的 API 对齐；hipGRAPH 到 2026 年 3 月仍处于早期访问阶段 [[S10511]](../../../sources/bibliography.md#s10511)[[S10512]](../../../sources/bibliography.md#s10512)。AMD 通过收购软件团队来加快进度：Mipsology 和 Nod.ai（2023 年）、Silo AI（$665M，2024 年）以及 Brium（2025 年）[[S10529]](../../../sources/bibliography.md#s10529)[[S10530]](../../../sources/bibliography.md#s10530)[[S10531]](../../../sources/bibliography.md#s10531)[[S10532]](../../../sources/bibliography.md#s10532)。SemiAnalysis 在 2024 年 12 月曾提出严厉批评，到 2025 年 4 月则看到了新的紧迫感，但仍认为 AMD 给 AI 软件工程师的薪酬偏低 [[S10536]](../../../sources/bibliography.md#s10536)[[S10535]](../../../sources/bibliography.md#s10535)。
 
 **最有力的论据：**AI 支出集中在少数几类运算上（GEMM、注意力、集合通信），而前沿实验室无论如何都会自己编写内核；3 个领域的持平，加上对 vLLM 和 [SGLang](../../glossary.md#sglang) 的一流支持，覆盖了大部分加速器支出 [[S580]](../../../sources/bibliography.md#s580)[[S582]](../../../sources/bibliography.md#s582)。**已缩小的差距：**集合通信缩小到约 3 个月；数据框约 8 个月；[分离式推理服务（disaggregated serving）](../../glossary.md#disaggregated-serving)和 KV 分层存储在 2025 年仍有滞后（分析师观点）[[S10570]](../../../sources/bibliography.md#s10570)；15 个领域中仍有 12 个落后。CUDA 与 ROCm 的平台层面对比，参见[第 09 层竞争格局](../09-cuda-and-system-software/competition.md)。
 
@@ -186,3 +186,4 @@ quadrantChart
 - [**S90028**](../../../sources/bibliography.md#s90028) TechRepublic, *Qualcomm unveils AI chips to rival Nvidia, AMD*, 2025-10-27. [Link](https://techrepublic.com/article/news-qualcomm-unveils-ai-chips-to-rival-nvidia-amd)
 - [**S90057**](../../../sources/bibliography.md#s90057) StorageReview, *Qualcomm unveils Dragonfly data center roadmap: C1000 CPU, AI300 accelerator and Modular acquisition*, 2026-06-24. [Link](https://www.storagereview.com/es/news/qualcomm-unveils-dragonfly-data-center-roadmap-c1000-cpu-ai300-accelerator-and-modular-acquisition)
 - [**S90064**](../../../sources/bibliography.md#s90064) The Register, *ROCm 7: AMD tries to catch CUDA with performance-boosting software*, 2025-09-17. [Link](https://www.theregister.com/2025/09/17/amd_rocm_7_chases_nvidia_cuda/)
+- [**S91033**](../../../sources/bibliography.md#s91033) AMD (ROCm documentation), *ROCm release history*, 2026-11-18. [Link](https://rocm.docs.amd.com/en/latest/release/versions.html)

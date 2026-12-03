@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/11-inference-and-ai-software/nim-nemo-nemotron-and-ai-enterprise.md "English original")为准。
 
-<sub>第 11 层 · 推理与 AI 软件 · 约 9 分钟阅读 · 最近核实：2026-11-05</sub>
+<sub>第 11 层 · 推理与 AI 软件 · 约 9 分钟阅读 · 最近核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
@@ -11,7 +11,7 @@
 - **开发免费，生产需要许可。** 在生产环境中使用 NIM 需要 [NVIDIA AI Enterprise](../../glossary.md#nvidia-ai-enterprise)，价格为每 GPU 每年 $4,500 起，或在云上每 [GPU 小时](../../glossary.md#gpu-hour) ~$1 [[S11013]](../../../sources/bibliography.md#s11013)，相当于在 B200 年度所有者成本之上再加 ~30% [[S622]](../../../sources/bibliography.md#s622)。🟡 在 GTC Berlin（2026 年 10 月 22 日）上，黄仁勋提出智能体软件每 GPU 每年 ~$2,000 的设想，但未公布价目表 [[S11016]](../../../sources/bibliography.md#s11016)[[S11017]](../../../sources/bibliography.md#s11017)。
 - **直接收入规模很小。** 软件、SaaS 与支持服务在 Q4 FY2024 达到 ~$1B 的年化收入 [[S9516]](../../../sources/bibliography.md#s9516)，管理层指引 FY2025 末达到 ~$2B [[S11011]](../../../sources/bibliography.md#s11011)，不到最近一年 $277.7B 数据中心收入的 1% [[S405]](../../../sources/bibliography.md#s405)。
 - **英伟达（NVIDIA）如今已是前沿开放模型的开发者。** [Nemotron](../../glossary.md#nemotron) 3 Nano 于 2025 年 12 月发布 [[S11021]](../../../sources/bibliography.md#s11021)；Nemotron 3 Ultra（总参数 550B，激活参数 55B）在 GTC 2026 上宣布，并开放权重 [[S11019]](../../../sources/bibliography.md#s11019)。Nemotron 3 模型每个 token 只使用 ~10% 的权重，而 2024 年的 Nemotron-4 340B 为 100% [[S11019]](../../../sources/bibliography.md#s11019)[[S34020]](../../../sources/bibliography.md#s34020)。
-- **它正在把合作伙伴拉进来。** 🟢 由八家实验室组成的 Nemotron 联盟（包括 Mistral AI 和 Perplexity）正在 DGX Cloud 上开发 Nemotron 4 [[S11022]](../../../sources/bibliography.md#s11022)。🟡 英伟达已同意以 ~$12.9B 收购 Hugging Face，预计在 2027 年上半年完成交割，但须经审查 [[S11025]](../../../sources/bibliography.md#s11025)[[S11026]](../../../sources/bibliography.md#s11026)[[S11027]](../../../sources/bibliography.md#s11027)。
+- **它正在把合作伙伴拉进来。** 🟢 由八家实验室组成的 Nemotron 联盟（包括 Mistral AI 和 Perplexity）正在 DGX Cloud 上开发 Nemotron 4；英伟达已在 GTC DC（2026-12-01）上发布该系列，定位为面向长时运行智能体的开放多模态模型，Nemotron 4 Super 将率先于 2027 年第一季度推出 [[S11022]](../../../sources/bibliography.md#s11022)[[S91019]](../../../sources/bibliography.md#s91019)。🟡 英伟达已同意以 ~$12.9B 收购 Hugging Face，预计在 2027 年上半年完成交割，但须经审查 [[S11025]](../../../sources/bibliography.md#s11025)[[S11026]](../../../sources/bibliography.md#s11026)[[S11027]](../../../sources/bibliography.md#s11027)。
 - **弱点：产品频繁更迭与渠道冲突。** NeMo Agent Toolkit 和 RAG Blueprint 已于 2026 年 10 月被弃用 [[S11030]](../../../sources/bibliography.md#s11030)[[S11031]](../../../sources/bibliography.md#s11031)。自建模型并掌控主要的模型中心，使英伟达更加逼近其最大客户的业务领地。
 
 ![英伟达开放 Nemotron 模型总参数与激活参数的对数坐标成对水平柱状图：Nemotron-4 340B（2024 年 6 月，稠密）总参数 340B、激活 340B；Nemotron 3 Nano 30B-A3B（2025-12-15）总参数 31.6B、激活 3.6B（11%）；Nemotron 3 Super 120B-A12B（2026-03）总参数 120.6B、激活 12.7B（11%）；Nemotron 3 Ultra 550B-A55B（2026-03-16）总参数 550B、激活 55B（10%）；Nemotron 3.5 Lightning 30B-A3B（2026）总参数 30B、激活 3B（10%）；Nemotron 3.5 Super VL 120B-A12B（2026）总参数 120B、激活 12B（10%）。Nemotron 3 一代采用 Mamba-Transformer 混合的混合专家设计，每个 token 只激活约十分之一的权重，降低了生成每个 token 所需的内存带宽和计算量。](../../../assets/charts/11-nemotron-total-vs-active-parameters.svg)
@@ -151,3 +151,4 @@ timeline
 - [**S90025**](../../../sources/bibliography.md#s90025) SiliconANGLE, *Google and Meta reportedly strike new multibillion-dollar AI chip deal*, 2026-02-26. [Link](https://siliconangle.com/2026/02/26/google-meta-reportedly-strike-new-multibillion-dollar-ai-chip-deal/)
 - [**S90069**](../../../sources/bibliography.md#s90069) NVIDIA Corporation via SEC EDGAR, *NVIDIA Form 10-Q for the quarter ended July 26, 2026 (Q2 FY2027)*, 2026-08. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000075/nvda-20260726.htm)
 - [**S90071**](../../../sources/bibliography.md#s90071) Crypto Briefing, *Nvidia CFO emphasizes neutral partnership with AI customers as company diversifies beyond hyperscalers*, 2026. [Link](https://cryptobriefing.com/nvidia-cfo-neutral-ai-partnership/)
+- [**S91019**](../../../sources/bibliography.md#s91019) AI Magazine, *NVIDIA GTC DC: Open Models, Cerebras and Agent Skills*, 2026-12-02. [Link](https://aimagazine.com/news/nvidia-gtc-dc-open-models-cerebras-and-agent-skills)

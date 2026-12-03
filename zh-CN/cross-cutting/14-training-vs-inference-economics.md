@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../cross-cutting/14-training-vs-inference-economics.md "English original")为准。
 
-<sub>跨层专题 14 · 总拥有成本（TCO）模型、每 token 成本与每兆瓦 token 产出 · 约 35 分钟阅读 · 最后核实：2026-11-05</sub>
+<sub>跨层专题 14 · 总拥有成本（TCO）模型、每 token 成本与每兆瓦 token 产出 · 约 35 分钟阅读 · 最后核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
@@ -18,7 +18,7 @@
 ![对数刻度水平条形图：每用户 50 tokens/s 下每百万 DeepSeek-R1 token 的估计所有者成本，基准情景及 P10 至 P90 区间：Vera Rubin NVL72 $0.094（$0.068–$0.13），模型推算；Helios MI455X $0.129（$0.086–$0.20），模型推算；GB300 NVL72 $0.156（$0.13–$0.23）；TPU v7（谷歌自用）$0.452（$0.24–$0.53），模型推算；TPU v7（外部所有者）$0.532（$0.29–$0.63），模型推算；B200 HGX $0.583（$0.47–$0.86）；Trainium3 $0.615（$0.41–$0.99），模型推算；MI355X（8-GPU）$0.978（$0.77–$1.41）；Trainium2 $1.612（$1.13–$2.35），模型推算；H200 HGX $2.233（$2.01–$3.61）。在该运行点上，英伟达机架级系统领先；在每用户 100 tokens/s 下，TPU 与 Trainium3 的估计值与 GB300 持平。](../../assets/charts/14-tco-cost-per-million-tokens-ranges.svg)
 
 > [!IMPORTANT]
-> **模型输出的所有数字均为估计值（标注“估计”）。** 吞吐量仅对 H200、B200、GB300 和 MI355X 为实测值（SemiAnalysis InferenceX）。Vera Rubin、AMD Helios、谷歌 TPU v7 和 AWS Trainium 均基于锚点与乘数**模型推算**，并标注 🔴。AMD、谷歌和 AWS 系统的价格均未公开。诚实的输出应是区间，而非点估计。模型、输入与输出见 [`scripts/tco/`](../scripts/tco/README.md)。
+> **模型输出的所有数字均为估计值（标注“估计”）。** 吞吐量仅对 H200、B200、GB300 和 MI355X 为实测值（SemiAnalysis InferenceX）。Vera Rubin、AMD Helios、谷歌 TPU v7 和 AWS Trainium 均基于锚点与乘数**模型推算**，并标注 🔴。InferenceX 此后发布了 Vera Rubin NVL72 的*预览*结果（在一个模型上每美元 token 产出为 GB300 的 ~9–21 倍，而本模型为 ~1.7 倍），但软件修复在一周内使结果变动了 1.6–12.9 倍，因此模型暂未采用（🔴 预览）[[S91072]](../../sources/bibliography.md#s91072)[[S91073]](../../sources/bibliography.md#s91073)。AMD、谷歌和 AWS 系统的价格均未公开。诚实的输出应是区间，而非点估计。模型、输入与输出见 [`scripts/tco/`](../scripts/tco/README.md)。
 
 ## 1. 同一芯片上的两门生意：训练与推理的经济学为何不同
 
@@ -233,9 +233,9 @@ SemiAnalysis 对 TPU 的直接测量从另一侧印证了同一观点。在 Qwen
 
 ## 6. 关键洞见：~75% 的毛利率为何能与最低 TCO 并存
 
-英伟达在 Q2 FY2027 实现了 75.0% 的 GAAP 毛利率 [[S405]](../../sources/bibliography.md#s405)。天真的解读是，其客户支付的价格是芯片成本的三到四倍。模型显示了为何许多客户仍能获得最低的每 token 成本。共有五种机制在起作用。
+英伟达在 Q3 FY2027 实现了 74.8% 的 GAAP 毛利率（Q2 为 75.0%），并因 Rubin 爬坡和内存成本上升将 Q4 指引定为 71–72% [[S91001]](../../sources/bibliography.md#s91001)[[S405]](../../sources/bibliography.md#s405)。天真的解读是，其客户支付的价格是芯片成本的三到四倍。模型显示了为何许多客户仍能获得最低的每 token 成本。共有五种机制在起作用。
 
-![英伟达季度毛利率折线图：GAAP 毛利率在 Q2FY23 触底至 43.5%（游戏业务库存减值），在 Hopper 放量期间升至 75% 以上，在 Q1 FY2026 因 $4.5B 的 H20 出口管制费用降至 60.5%（剔除该项后非 GAAP 为 71.3%），在 Q2FY27 约为 75%。](../../assets/charts/13-gross-margin-trend.svg)
+![英伟达季度毛利率折线图：GAAP 毛利率在 Q2FY23 触底于 43.5%（游戏库存费用），在 Hopper 爬坡期间升至 75% 以上，Q1 FY2026 因 $4.5B 的 H20 出口管制费用降至 60.5%（剔除该项的非 GAAP 毛利率为 71.3%），Q3FY27 约为 75%。](../../assets/charts/13-gross-margin-trend.svg)
 
 **1 · 毛利只占 token 成本的少数。** ~75% 的毛利率只适用于英伟达自身的内容。在 GB300 机架中，英伟达在 GPU 上获得的毛利约占机架价格的 ~57%（估计）[[S332]](../../sources/bibliography.md#s332)[[S35020]](../../sources/bibliography.md#s35020)。计入网络、设施、电力、运维和融资后，机架约占 token 成本的 ~60%。净结果：token 成本中 ~24% 为英伟达毛利（计入相应融资则为 ~32%）。即便英伟达将毛利减半，GB300 的每 token 成本也只会下降 ~18%（估计）[[S14000]](../../sources/bibliography.md#s14000)。
 
@@ -326,7 +326,7 @@ flowchart TD
 > **🐂 看多观点（定制芯片）：** 最大的买家掌握着需求、模型和数据中心。英伟达每一代产品都会留下几个季度的窗口期，在此期间，一款针对单一模型系列、单一运行点调优的 [ASIC](../glossary.md#asic) 能在每 token 成本上胜过商用 GPU。它们只需赢下自己的工作负载，而非所有人的工作负载 [[S625]](../../sources/bibliography.md#s625)[[S653]](../../sources/bibliography.md#s653)。
 
 > [!WARNING]
-> **🐻 看空观点（定制芯片）：** 模型的区间恰恰在 TPU 和 Trainium 上最宽（P10–P90 跨度达 ~2 倍），因为没有人在公开基准测试上发布其吞吐量；Ironwood 缺席了 MLPerf Inference 6.0 [[S613]](../../sources/bibliography.md#s613)。在一个运行点上胜出的芯片会在另一个运行点上落败，而一次模型变更就可能使其沦为搁浅资产。参见[第 09 层的客观评估](../layers/09-cuda-and-system-software/honest-assessment.md)。
+> **🐻 看空观点（定制芯片）：** 模型的区间恰恰在 TPU 和 Trainium 上最宽（P10–P90 跨度达 ~2 倍），因为没有人在公开基准测试上发布其吞吐量；Ironwood 缺席了 MLPerf Inference 6.0 [[S613]](../../sources/bibliography.md#s613)，不过它已在 MLPerf Training v6.1 中首次提交训练结果 [[S91068]](../../sources/bibliography.md#s91068)。在一个运行点上胜出的芯片会在另一个运行点上落败，而一次模型变更就可能使其沦为搁浅资产。参见[第 09 层的客观评估](../layers/09-cuda-and-system-software/honest-assessment.md)。
 
 ## 8. 训练经济学：一次前沿训练运行在各平台上的成本
 
@@ -339,7 +339,7 @@ flowchart TD
 > [!TIP]
 > **算例 —— 在 GB300 上运行一次 10²⁷-FLOP 训练。** 每 GPU 有效算力 = 5.0 PFLOPS × 30% MFU × 90% goodput = 1.35 PFLOPS。10²⁷ ÷ 1.35 × 10¹⁵ ÷ 3,600 = **~206M GPU 小时**。按满功率下每小时 ~$2.50 计算，该训练运行成本 ~$515M（P10–P90 $435–669M）。在 100,000 块 GPU 上需 ~86 天，以及一个 ~244 MW 的站点（估计）[[S14000]](../../sources/bibliography.md#s14000)。Vera Rubin 可在 ~26 天内完成，成本 ~$294M，功耗 ~380 MW（🔴）。按每 100 MW 电力计，Rubin 需 ~100 天完成，TPU v7 需 ~129 天，GB300 需 ~209 天。**结论：** 英伟达在训练上的卖点不是每 FLOP 价格，而是[训练时长](../glossary.md#time-to-train)，以及训练运行能够达到预期 MFU 的确定性。
 
-为何前沿实验室仍主要在英伟达平台上训练？第一，在 10,000+ 芯片规模上实际交付的 MFU 才是难点：[NCCL](../glossary.md#nccl)、网络和故障恢复决定了 30% 是否会变成 20%（[第 10 层](../layers/10-libraries-cuda-x/nccl-the-hidden-glue.md)）。第二，时间是有价格的。对于一个下一代模型可能带来数十亿美元收入的实验室而言，提早一个月完成的训练运行，其价值超过硬件上的节省。第三，同一集群随后可用于推理，第 6 节所述优势在此适用。反面证据也确实存在：谷歌在 TPU 上训练 Gemini [[S23005]](../../sources/bibliography.md#s23005)，Anthropic 则将工作负载分布在 TPU、Trainium 和英伟达 GPU 上 [[S653]](../../sources/bibliography.md#s653)。
+为何前沿实验室仍主要在英伟达平台上训练？第一，在 10,000+ 芯片规模上实际交付的 MFU 才是难点：[NCCL](../glossary.md#nccl)、网络和故障恢复决定了 30% 是否会变成 20%（[第 10 层](../layers/10-libraries-cuda-x/nccl-the-hidden-glue.md)）。第二，时间是有价格的。对于一个下一代模型可能带来数十亿美元收入的实验室而言，提早一个月完成的训练运行，其价值超过硬件上的节省。第三，同一集群随后可用于推理，第 6 节所述优势在此适用。反面证据也确实存在：谷歌在 TPU 上训练 Gemini [[S23005]](../../sources/bibliography.md#s23005)，Anthropic 则将工作负载分布在 TPU、Trainium 和英伟达 GPU 上 [[S653]](../../sources/bibliography.md#s653)。MLPerf Training v6.1（2026-11-16）首次收录了 Rubin 和 TPU v7 Ironwood 的结果；英伟达宣称每 GPU 性能最高为 GB300 NVL72 的 2 倍，但各家集群规模不同，排名并非同口径比较 🟡 [[S91068]](../../sources/bibliography.md#s91068)[[S91070]](../../sources/bibliography.md#s91070)。
 
 ![按每 GPU 小时 $2 计算的租赁等价算力成本对数刻度水平条形图：Llama 3.1 8B 约 $2.9M（1.46M GPU 小时），DeepSeek-V3 $5.6M（2.788M H800 小时），Llama 3.1 70B $14M，Llama 3.1 405B 约 $62M（30.84M H100 小时），Grok 4 约 $492M（Epoch AI 估计 246M H100 小时）。](../../assets/charts/P1-training-run-cost.svg)
 
@@ -398,7 +398,7 @@ flowchart TD
 
 ## 🎯 企业发展视角
 
-1. **制胜指标是在指定运行点下实测的每兆瓦每秒 token 数。** 更便宜的加速器小时并不足够：模型显示，26% 的小时折扣会输给 8.5 倍的吞吐量差距。对于任何推理挑战者，包括高通（Qualcomm）的 AI200/AI250 和 Dragonfly AI300（仅基于公开公告）[[S90028]](../../sources/bibliography.md#s90028)[[S90060]](../../sources/bibliography.md#s90060)，哪些运行点和模型（稠密、长提示、批处理、高交互速度）对 NVL72 最不利？什么样的公开证据能让每 token 成本的宣称具有可信度？
+1. **制胜指标是在指定运行点下实测的每兆瓦每秒 token 数。** 更便宜的加速器小时并不足够：模型显示，26% 的小时折扣会输给 8.5 倍的吞吐量差距。对于任何推理挑战者，包括高通（Qualcomm）的 AI200/AI250 和 Dragonfly AI300（仅基于公开公告）[[S90028]](../../sources/bibliography.md#s90028)[[S90060]](../../sources/bibliography.md#s90060)，哪些运行点和模型（稠密、长提示、批处理、高交互速度）对 NVL72 最不利？什么样的公开证据能让每 token 成本的宣称具有可信度？高通于 2026 年 11 月在 Cirrascale 上开放了 Dragonfly AI200 机架供客户评估，但未公布性能数据 [[S91039]](../../sources/bibliography.md#s91039)。
 2. **英伟达的毛利率可守，但并非不可撼动。** ~20% 的降价即可追平最强的自有运营替代方案，且仍保留 ~66% 的毛利率（🔴）。预计英伟达将通过捆绑销售、融资和路线图时机来防守，而非下调标价。这给以价格取胜的第二供应商留下了多少空间？
 3. **电力是稀缺投入，因此已通电的站点是战略资产。** 在一个固定的 100 MW 站点上，各平台的年度成本相近，而已出货系统之间的 token 产出相差最多 ~15 倍（估计）。与站点所有者、电力公司和 800 VDC 供应商的合作，其价值可能高于芯片性能的增量提升（[第 08 层](../layers/08-systems-racks-ai-factories/ai-factories.md)）。
 4. **软件对每 token 成本的杠杆作用与硬件同样大。** MTP、宽专家并行和服务引擎可在硬件不变的情况下使成本变动 2–20 倍 [[S624]](../../sources/bibliography.md#s624)[[S631]](../../sources/bibliography.md#s631)。掌控或影响服务栈（[Dynamo](../glossary.md#dynamo)、vLLM、[SGLang](../glossary.md#sglang)，或高通的 Modular/Mojo [[S9511]](../../sources/bibliography.md#s9511)），每美元的价值可能高于芯片功能。在新模型上实现首日（day-0）性能的最低成本路径是什么？
@@ -487,3 +487,9 @@ flowchart TD
 - [**S90060**](../../sources/bibliography.md#s90060) Qualcomm, *Qualcomm Dragonfly AI300 (product page)*, 2026-06. [Link](https://www.qualcomm.com/data-center/products/qualcomm-dragonfly-ai300)
 - [**S90067**](../../sources/bibliography.md#s90067) DatacenterDynamics, *Nvidia to purchase unsold compute capacity from CoreWeave for $6.3bn*, 2025-09-16. [Link](https://www.datacenterdynamics.com/en/news/nvidia-to-purchase-unsold-compute-capacity-from-coreweave-for-63bn/)
 - [**S90093**](../../sources/bibliography.md#s90093) Tom's Hardware, *AMD takes the wraps off its Instinct MI455X AI accelerator: CDNA 5 and Helios rack-scale architecture*, 2026. [Link](https://www.tomshardware.com/pc-components/gpus/amd-takes-the-wraps-off-its-instinct-mi455x-ai-accelerator-cdna-5-and-helios-rack-scale-architecture-combine-to-take-the-fight-to-nvidia-in-the-data-center)
+- [**S91001**](../../sources/bibliography.md#s91001) NVIDIA Newsroom, *NVIDIA Announces Financial Results for Third Quarter Fiscal 2027*, 2026-11-17. [Link](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027)
+- [**S91039**](../../sources/bibliography.md#s91039) The Register, *Qualcomm offers test drive of its rack-scale Nvidia AI challenger*, 2026-11-17. [Link](https://www.theregister.com/systems/2026/11/19/qualcomm-offers-test-drive-of-its-rack-scale-nvidia-ai-challenger/5310966)
+- [**S91068**](../../sources/bibliography.md#s91068) MLCommons, *MLPerf Training v6.1 Results: Record Participation*, 2026-11-16. [Link](https://mlcommons.org/2026/11/mlperf-training-v6-1-results/)
+- [**S91070**](../../sources/bibliography.md#s91070) NVIDIA Blog, *NVIDIA Sweeps MLPerf Training and Endpoints…*, 2026-11-23. [Link](https://blogs.nvidia.com/blog/mlperf-training-endpoints-vera-rubin/)
+- [**S91072**](../../sources/bibliography.md#s91072) FourWeekMBA, *SemiAnalysis Preview Shows Nvidia Rubin Gains of Up to 12.9x*, 2026-11-01. [Link](https://fourweekmba.com/ai-semianalysis-preview-nvidia-rubin-sglang-gains-up-to-12-9x/)
+- [**S91073**](../../sources/bibliography.md#s91073) SemiAnalysis, *InferenceX: open inference benchmark dashboard (Vera Rubin NVL72 preview results)*, 2026-11-01. [Link](https://inferencex.semianalysis.com/)

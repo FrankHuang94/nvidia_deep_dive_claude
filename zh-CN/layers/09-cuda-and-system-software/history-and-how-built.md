@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/09-cuda-and-system-software/history-and-how-built.md "English original")为准。
 
-<sub>第 09 层 · CUDA 与系统软件 · 阅读约 12 分钟 · 最后核实：2026-11-05</sub>
+<sub>第 09 层 · CUDA 与系统软件 · 阅读约 12 分钟 · 最后核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
@@ -104,7 +104,7 @@ timeline
 | ……只在 Tesla 计算卡上提供 CUDA？ | 支撑 AlexNet 的 GTX 580 上没有 CUDA [[S9530]](../../../sources/bibliography.md#s9530) | 深度学习会在 CPU 上停留更久；研究习惯会在别处形成 |
 
 > [!TIP]
-> **算例 —— 开放兼容会让多少利益面临风险。** 兼容 CUDA 的竞争对手每从 FY2026 数据中心营收（$193.7B）中夺走 5%，就相当于每年约 $9.7B [[S1]](../../../sources/bibliography.md#s1)。考虑到英伟达在 Q2 FY2027 的 GAAP 毛利率为 75.0% [[S3]](../../../sources/bibliography.md#s3)，首先受到冲击的将是价格，而不仅仅是份额 🔴。
+> **算例 —— 开放兼容会让多少利益面临风险。** 兼容 CUDA 的竞争对手每从 FY2026 数据中心营收（$193.7B）中夺走 5%，就相当于每年约 $9.7B [[S1]](../../../sources/bibliography.md#s1)。考虑到英伟达在 Q3 FY2027 的 GAAP 毛利率为 74.8% [[S91001]](../../../sources/bibliography.md#s91001)，首先受到冲击的将是价格，而不仅仅是份额 🔴。
 
 完整案例研究见 [CS2 · CUDA：十五年的赌注](../../case-studies/CS2-cuda-the-15-year-bet.md)。硬件里程碑见[第 02 层发展历程](../02-gpu-silicon/history-and-how-built.md)；跨层全景见[英伟达如何建成今日格局](../../cross-cutting/16-how-nvidia-built-it-timeline.md)。
 
@@ -121,7 +121,6 @@ timeline
 
 - [**S1**](../../../sources/bibliography.md#s1) NVIDIA Corporation via SEC EDGAR, *NVIDIA Announces Financial Results for Fourth Quarter and Fiscal 2026 (Form 8-K exhibit 99.1)*, 2026-02-25. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000019/q4fy26pr.htm)
 - [**S2**](../../../sources/bibliography.md#s2) U.S. Securities and Exchange Commission (EDGAR), *NVIDIA Corporation Form 10-K annual reports FY2020–FY2025 (filing index)*, 2025-02-26. [Link](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001045810&type=10-K&dateb=&owner=include&count=40)
-- [**S3**](../../../sources/bibliography.md#s3) StorageNewsletter, *NVIDIA Q2 Fiscal 2027 results coverage: revenue $96.2B*, 2026-08-27. [Link](https://www.storagenewsletter.com/2026/08/27/nvidia-fiscal-2q27-financial-results/)
 - [**S400**](../../../sources/bibliography.md#s400) U.S. Securities and Exchange Commission (EDGAR), *NVIDIA Corporation Form 10-K annual reports FY2001–FY2019 (EDGAR filing index)*, 2019-02-21. [Link](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001045810&type=10-K&dateb=&owner=include&count=40)
 - [**S401**](../../../sources/bibliography.md#s401) NVIDIA Corporation via SEC EDGAR, *NVIDIA Corporation Form 10-K for fiscal year ended January 25, 2026*, 2026-02-25. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm)
 - [**S479**](../../../sources/bibliography.md#s479) Various (press), *Reporting on NVIDIA tuck-in acquisition prices (Run:ai, Deci, Shoreline, OctoAI, Gretel, Lepton, CentML) — The Information, Calcalist, Reuters, CNBC*, 2025-06. [Link](https://www.reuters.com/technology/)
@@ -151,3 +150,4 @@ timeline
 - [**S9537**](../../../sources/bibliography.md#s9537) SemiAnalysis, *AMD 2.0: new sense of urgency; MI450X chance to beat Nvidia; Nvidia's new moat*, 2025-04. [Link](https://newsletter.semianalysis.com/p/amd-2-0-new-sense-of-urgency-mi450x-chance-to-beat-nvidia-nvidias-new-moat)
 - [**S90057**](../../../sources/bibliography.md#s90057) StorageReview, *Qualcomm unveils Dragonfly data center roadmap: C1000 CPU, AI300 accelerator and Modular acquisition*, 2026-06-24. [Link](https://www.storagereview.com/es/news/qualcomm-unveils-dragonfly-data-center-roadmap-c1000-cpu-ai300-accelerator-and-modular-acquisition)
 - [**S90066**](../../../sources/bibliography.md#s90066) HPCwire (NVIDIA press release), *NVIDIA enters production with Dynamo, the broadly adopted inference operating system for AI factories*, 2026-03-17. [Link](https://www.hpcwire.com/aiwire/tag/dynamo-1-0/)
+- [**S91001**](../../../sources/bibliography.md#s91001) NVIDIA Newsroom, *NVIDIA Announces Financial Results for Third Quarter Fiscal 2027*, 2026-11-17. [Link](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027)

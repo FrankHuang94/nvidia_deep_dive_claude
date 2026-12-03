@@ -1,6 +1,6 @@
 # Generations: Volta to Feynman
 
-<sub>Layer 02 · GPU silicon · What each generation added, then vs. now, and the 2026 Rubin revisions · ~7 min read · Last verified: 2026-11-05</sub>
+<sub>Layer 02 · GPU silicon · What each generation added, then vs. now, and the 2026 Rubin revisions · ~7 min read · Last verified: 2026-12-03</sub>
 
 ## ⚡ The Executive Take
 
@@ -9,7 +9,7 @@
 - **Transistors per GPU rose 16× from V100 to Rubin** (21.1B → 336B), the last 4× by adding a second die [[S126]](../../sources/bibliography.md#s126)[[S100]](../../sources/bibliography.md#s100).
 - **Power rose ~7.7×** from 300 W (V100) to ~2,300 W for Rubin's reported Max-P profile [[S33010]](../../sources/bibliography.md#s33010)[[S106]](../../sources/bibliography.md#s106).
 - **2026 brought NVIDIA's first visible spec retreat:** Rubin's [HBM4](../../glossary.md#hbm4) fell from 22 to 19.2 TB/s per GPU and NVLink 6 from 3.6 to 3.0 TB/s 🟢; the cause is unconfirmed 🔴 [[S90006]](../../sources/bibliography.md#s90006)[[S90007]](../../sources/bibliography.md#s90007)[[S90008]](../../sources/bibliography.md#s90008).
-- **The roadmap is getting more heterogeneous:** Rubin CPX left the GTC 2026 roadmap 🟡 [[S115]](../../sources/bibliography.md#s115), a Groq-derived [LPU](../../glossary.md#lpu) now sits beside Rubin [[S114]](../../sources/bibliography.md#s114), and Feynman is reported with an LP40 LPU and a Rosa CPU 🟡 [[S90004]](../../sources/bibliography.md#s90004).
+- **The roadmap is getting more heterogeneous:** Rubin CPX left the GTC 2026 roadmap 🟡 [[S115]](../../sources/bibliography.md#s115), a Groq-derived [LPU](../../glossary.md#lpu) now sits beside Rubin [[S114]](../../sources/bibliography.md#s114), GTC DC (Dec 2026) added a Cerebras partnership on disaggregated inference [[S91017]](../../sources/bibliography.md#s91017)[[S91019]](../../sources/bibliography.md#s91019), and Feynman is reported with an LP40 LPU and a Rosa CPU 🟡 [[S90004]](../../sources/bibliography.md#s90004).
 
 ![Bar chart of transistors per NVIDIA datacenter GPU: P100 15.3B (2016), V100 21.1B, A100 54.2B, H100 80B, B200 208B on two dies and Rubin 336B on two dies, a 22-fold rise; since Blackwell the growth comes from adding a second reticle-sized die.](../../assets/charts/02-transistor-count-by-generation.svg)
 
@@ -78,7 +78,7 @@ timeline
   was pushed out to focus on LPU decode 🟡 [[S115]](../../sources/bibliography.md#s115)[[S116]](../../sources/bibliography.md#s116); an analyst reports a redesign with HBM4 for 1Q27
   🔴 [[S117]](../../sources/bibliography.md#s117).
 - **Groq 3 LPU (LP30)**: ~500 MB of [SRAM](../../glossary.md#sram) at ~150 TB/s and ~1.2 PFLOPS FP8 per chip, 256 per LPX rack,
-  shipping beside Vera Rubin [[S114]](../../sources/bibliography.md#s114)[[S90003]](../../sources/bibliography.md#s90003).
+  shipping beside Vera Rubin [[S114]](../../sources/bibliography.md#s114)[[S90003]](../../sources/bibliography.md#s90003); at GTC DC NVIDIA positioned a Groq 3 LPX for real-time agent safety [[S91017]](../../sources/bibliography.md#s91017).
 - **Feynman (2028)**: die stacking and custom HBM, Kyber NVL1152 racks with copper and co-packaged optics
   🟡 [[S502]](../../sources/bibliography.md#s502)[[S108]](../../sources/bibliography.md#s108); process reported as TSMC A16 🔴 [[S119]](../../sources/bibliography.md#s119). No compute or memory figures are published.
 
@@ -132,3 +132,5 @@ timeline
 - [**S90007**](../../sources/bibliography.md#s90007) TechRadar Pro, *Nvidia forced to dial back key bandwidth targets on Vera Rubin*, 2026-10. [Link](https://techradar.com/pro/nvidia-forced-to-dial-back-key-bandwidth-targets-on-vera-rubin-hardware-tweaks-will-affect-target-specifications-for-memory-and-interconnect-fabric)
 - [**S90008**](../../sources/bibliography.md#s90008) XenoSpectrum, *Nvidia Rubin bandwidth specification (HGX vs NVL72)*, 2026-10. [Link](https://xenospectrum.com/en/nvidia-rubin-bandwidth-specification-hgx-nvl72/)
 - [**S90009**](../../sources/bibliography.md#s90009) GamesBeat, *Nvidia Vera Rubin ramps into full production for fall launch*, 2026. [Link](https://gamesbeat.com/nvidia-vera-rubin-ramps-into-full-production-for-fall-launch-again/)
+- [**S91017**](../../sources/bibliography.md#s91017) NVIDIA Blog, *NVIDIA's Ian Buck: America's AI Factories Are Being Built at Home and Headed to Orbit*, 2026-12-01. [Link](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/)
+- [**S91019**](../../sources/bibliography.md#s91019) AI Magazine, *NVIDIA GTC DC: Open Models, Cerebras and Agent Skills*, 2026-12-02. [Link](https://aimagazine.com/news/nvidia-gtc-dc-open-models-cerebras-and-agent-skills)

@@ -1,6 +1,6 @@
 # DPU, SuperNIC, storage, security: Roadmap
 
-<sub>Layer 07 · DPU, SuperNIC, storage, security · ~10 min read · Last verified: 2026-11-05</sub>
+<sub>Layer 07 · DPU, SuperNIC, storage, security · ~10 min read · Last verified: 2026-12-03</sub>
 
 ## ⚡ The Executive Take
 
@@ -8,7 +8,7 @@
 - **The DPU is being repurposed for storage:** BlueField-4 STX, a reference design for [context-memory storage](../../glossary.md#context-memory-storage) (KV caches on flash), reaches partners' platforms in H2 2026; NVIDIA claims up to 5× token throughput against an unspecified baseline 🟢 [[S7511]](../../sources/bibliography.md#s7511)[[S3012]](../../sources/bibliography.md#s3012).
 - **2028 is named but blank:** Feynman pairs ConnectX-10 and BlueField-5, with no published specs 🟡 [[S109]](../../sources/bibliography.md#s109)[[S502]](../../sources/bibliography.md#s502)[[S90004]](../../sources/bibliography.md#s90004); secondary sources conflict on speed 🔴 [[S213]](../../sources/bibliography.md#s213).
 - **Only AMD matches NVIDIA's naming horizon:** Vulcano (2026), Como/Monza (2027) and Palma/Levanzo (2028) are named, without specs 🟢 [[S538]](../../sources/bibliography.md#s538)[[S7500]](../../sources/bibliography.md#s7500).
-- **No rival has announced a 1.6T [NIC](../../glossary.md#nic):** Broadcom's Thor Ultra (800G) was sampling from October 2025 and AWS's Nitro v6 runs up to 400 Gb/s per card [[S7529]](../../sources/bibliography.md#s7529)[[S7503]](../../sources/bibliography.md#s7503).
+- **No merchant rival has announced a 1.6T [NIC](../../glossary.md#nic):** Broadcom's Thor Ultra (800G) was sampling from October 2025; AWS's captive Nitro v7 (2026-12-01) reaches up to 1.6 Tb/s per card, 4× Nitro v6's 400 Gb/s 🟢 [[S7529]](../../sources/bibliography.md#s7529)[[S7503]](../../sources/bibliography.md#s7503)[[S91077]](../../sources/bibliography.md#s91077).
 - **[Q7 · Roadmap & what changes the picture]** The roadmap is safe on speed; what could change the picture is commercial: [Ultra Ethernet](../../glossary.md#ultra-ethernet) NICs proven at scale, NICs absorbed into accelerators or optics, and [hyperscalers](../../glossary.md#hyperscaler) extending [captive silicon](../../glossary.md#captive-silicon) to the [back-end network](../../glossary.md#back-end-network).
 
 ## The 2024–2028 roadmap
@@ -57,6 +57,7 @@ gantt
 | AMD Como / Monza; Palma / Levanzo | 2027; 2028 | names only | 🟢 names / 🔴 specs | [[S538]](../../sources/bibliography.md#s538) |
 | Broadcom Thor Ultra, 800G UEC | sampling since 2025-10 | sampling | 🟢 | [[S7529]](../../sources/bibliography.md#s7529) |
 | AWS Nitro v6, up to 400G per card | 2025 | shipping (captive) | 🟢 | [[S7503]](../../sources/bibliography.md#s7503) |
+| AWS Nitro v7, up to 1.6T per card (4× v6) | announced 2026-12-01 | announced (captive) | 🟢 | [[S91077]](../../sources/bibliography.md#s91077) |
 | Xsight Labs E1, 800G DPU | 2026 | early operator wins | 🟡 | [[S7517]](../../sources/bibliography.md#s7517) |
 
 > [!TIP]
@@ -85,7 +86,7 @@ NVIDIA's own cadence has sped up (400G to 1.6T in four years, against six years 
 NVIDIA's NIC and DPU roadmap is the most fully named through 2028, and its speed lead is real but one step deep. What could change the picture lies mostly outside its silicon:
 
 - **Ultra Ethernet proven at scale.** A 100k-accelerator cluster on Thor Ultra or Vulcano NICs matching [Spectrum-X](../../glossary.md#spectrum-x) results would make the AI NIC a standard part [[S7528]](../../sources/bibliography.md#s7528)[[S7529]](../../sources/bibliography.md#s7529)[[S7500]](../../sources/bibliography.md#s7500).
-- **Hyperscalers extend captive NICs to the back end.** AWS already runs EFA for GPU instances; if Microsoft and Google follow, 1:1 SuperNIC attach shrinks to [neoclouds](../../glossary.md#neocloud), sovereign and enterprise buyers [[S292]](../../sources/bibliography.md#s292)[[S7504]](../../sources/bibliography.md#s7504)[[S7520]](../../sources/bibliography.md#s7520).
+- **Hyperscalers extend captive NICs to the back end.** AWS already runs EFA for GPU instances, and Nitro v7 now reaches ConnectX-9's 1.6 Tb/s class [[S91077]](../../sources/bibliography.md#s91077); if Microsoft and Google follow, 1:1 SuperNIC attach shrinks to [neoclouds](../../glossary.md#neocloud), sovereign and enterprise buyers [[S292]](../../sources/bibliography.md#s292)[[S7504]](../../sources/bibliography.md#s7504)[[S7520]](../../sources/bibliography.md#s7520).
 - **The NIC disappears into something else.** Intel's Gaudi 3 put 24 × 200 GbE on the die; co-packaged optics or die-to-die NIC attach could do the same at higher speed [[S296]](../../sources/bibliography.md#s296).
 - **Context memory becomes a standard storage tier.** BlueField-4 then gains attach in storage servers, unless storage vendors get the same result on merchant silicon [[S7511]](../../sources/bibliography.md#s7511)[[S3012]](../../sources/bibliography.md#s3012).
 - 🔴 **ConnectX-10's speed.** 3.2 Tb/s would reopen the gap; 1.6 Tb/s would let rivals catch up.
@@ -95,7 +96,7 @@ NVIDIA's NIC and DPU roadmap is the most fully named through 2028, and its speed
 
 ## 🎯 Corp Dev Lens
 
-1. With no rival 1.6T NIC announced, is the 2027–2028 merchant gap a window for a new entrant or proof that 200G-lane SerDes plus RDMA transport is too hard to build quickly?
+1. With no merchant rival 1.6T NIC announced (AWS's Nitro v7 is captive), is the 2027–2028 merchant gap a window for a new entrant or proof that 200G-lane SerDes plus RDMA transport is too hard to build quickly?
 2. If NICs migrate into accelerator packages or optics, which IP (SerDes, transport engines, PCIe/CXL switches) becomes the scarce asset to own?
 3. BlueField-4 STX turns storage servers into an NVIDIA attach point: do storage vendors embrace it as a partner programme or route around it?
 4. AMD names NIC successors for 2027 and 2028: does a matched NIC roadmap become table stakes for anyone selling rack-scale AI systems?
@@ -134,3 +135,4 @@ NVIDIA's NIC and DPU roadmap is the most fully named through 2028, and its speed
 - [**S90004**](../../sources/bibliography.md#s90004) TrendForce, *Key GTC takeaways: how Samsung, Micron, Intel and more power NVIDIA's Vera Rubin and Feynman*, 2026-03-17. [Link](https://www.trendforce.com/news/2026/03/17/news-key-gtc-takeaways-how-samsung-micron-intel-more-power-nvidias-vera-rubin-and-feynman/)
 - [**S90006**](../../sources/bibliography.md#s90006) TweakTown, *Nvidia cuts Vera Rubin's memory bandwidth by up to 26% and AMD's Helios now leads in memory bandwidth*, 2026-10. [Link](https://www.tweaktown.com/news/114304/nvidia-cuts-vera-rubins-memory-bandwidth-by-up-to-26-percent-and-amds-helios-now-leads-in-memory-bandwidth/index.html)
 - [**S90020**](../../sources/bibliography.md#s90020) Shacknews, *AMD Helios AI rack system on track for initial shipments in Q3 2026*, 2026. [Link](https://www.shacknews.com/article/150249/amd-helios-ai-system-shipping-q3-2026)
+- [**S91077**](../../sources/bibliography.md#s91077) Amazon, *AWS Trainium3SR AI inference chip (re:Invent 2026 explainer)*, 2026-12-01. [Link](https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip)

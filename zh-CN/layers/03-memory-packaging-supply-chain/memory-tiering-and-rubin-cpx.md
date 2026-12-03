@@ -3,12 +3,12 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/03-memory-packaging-supply-chain/memory-tiering-and-rubin-cpx.md "English original")为准。
 
-<sub>第 03 层 · 内存、封装与供应链 · 约 9 分钟阅读 · 最近核实：2026-11-05</sub>
+<sub>第 03 层 · 内存、封装与供应链 · 约 9 分钟阅读 · 最近核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
 - **推理使用的是一架“内存阶梯”。** 每往下一级，都是以带宽换容量：片上 [SRAM](../../glossary.md#sram)、[高带宽内存（HBM）](../../glossary.md#hbm)、[GDDR7](../../glossary.md#gddr)、[LPDDR5X](../../glossary.md#lpddr5x)，然后是 NVMe 闪存。Rubin 的 [HBM4](../../glossary.md#hbm4) 速度是 Vera 的 LPDDR5X 的 16 倍，但容量只有其五分之一（19.2 TB/s、288 GB 对 1.2 TB/s、1.5 TB）[[S33007]](../../../sources/bibliography.md#s33007)[[S100]](../../../sources/bibliography.md#s100)。
-- **[预填充（prefill）](../../glossary.md#prefill)与[解码（decode）](../../glossary.md#decode)需要不同的内存。** 预填充受算力限制，解码受带宽限制 [[S33025]](../../../sources/bibliography.md#s33025)，因此[分离式服务（disaggregated serving）](../../glossary.md#disaggregated-serving)将二者拆开 [[S32014]](../../../sources/bibliography.md#s32014)；英伟达（NVIDIA）的 [Dynamo](../../glossary.md#dynamo) 自 2026 年 3 月起已在生产环境中进行这种调度 [[S520]](../../../sources/bibliography.md#s520)[[S90066]](../../../sources/bibliography.md#s90066)。
+- **[预填充（prefill）](../../glossary.md#prefill)与[解码（decode）](../../glossary.md#decode)需要不同的内存。** 预填充受算力限制，解码受带宽限制 [[S33025]](../../../sources/bibliography.md#s33025)，因此[分离式服务（disaggregated serving）](../../glossary.md#disaggregated-serving)将二者拆开 [[S32014]](../../../sources/bibliography.md#s32014)；英伟达（NVIDIA）的 [Dynamo](../../glossary.md#dynamo) 自 2026 年 3 月起已在生产环境中进行这种调度 [[S520]](../../../sources/bibliography.md#s520)[[S90066]](../../../sources/bibliography.md#s90066)；英伟达还在 GTC DC（2026 年 12 月）宣布与 Cerebras 合作开展分离式推理 [[S91017]](../../../sources/bibliography.md#s91017)[[S91019]](../../../sources/bibliography.md#s91019)。
 - **英伟达如今每一层级都在卖。** Vera 通过 1.8 TB/s 链路在两颗 GPU 之后增加最多 1.5 TB 的 LPDDR5X [[S100]](../../../sources/bibliography.md#s100)；🟢 BlueField-4 存储为 [KV 缓存卸载（KV-cache offload）](../../glossary.md#kv-cache-offload)增加了一个 NVMe 层级 [[S3012]](../../../sources/bibliography.md#s3012)；源自 Groq 的 LPU 则增加了 SRAM 层级 [[S114]](../../../sources/bibliography.md#s114)。
 - 🟡 **[Rubin CPX](../../glossary.md#rubin-cpx) 前途未卜。** 它于 2025 年作为采用 GDDR7 的预填充 GPU 发布（30 [PFLOPS](../../glossary.md#flops) [NVFP4](../../glossary.md#nvfp4)、128 GB）[[S33023]](../../../sources/bibliography.md#s33023)，却未出现在 GTC 2026 路线图上 [[S115]](../../../sources/bibliography.md#s115)；🔴 有分析师报道其将以 HBM4 版本于 2027 年 Q1 复活 [[S117]](../../../sources/bibliography.md#s117)。
 - **竞争对手从容量端发起进攻。** AMD 的 MI455X 搭载 432 GB HBM4 [[S144]](../../../sources/bibliography.md#s144)；高通（Qualcomm）的 AI200 每卡搭载 768 GB [LPDDR](../../glossary.md#lpddr)，其 2028 年的 AI300 宣称内存带宽为 AI200 的 54 倍（公开信息）[[S173]](../../../sources/bibliography.md#s173)[[S90060]](../../../sources/bibliography.md#s90060)。
@@ -85,6 +85,7 @@ sequenceDiagram
 | 高通 AI200 | 每卡 LPDDR | 768 GB；带宽未披露 [[S173]](../../../sources/bibliography.md#s173) | 🟦 重每美元 GB 数，轻速度 |
 | 高通 AI250 / AI300 | 近存计算 | 有效带宽为 AI200 的 10 倍以上（2027 年）；54 倍（2028 年），均为厂商宣称 [[S173]](../../../sources/bibliography.md#s173)[[S90060]](../../../sources/bibliography.md#s90060) | 🟦 尚未验证 |
 | Cerebras WSE-3 | 晶圆级 SRAM | 44 GB、21 PB/s [[S166]](../../../sources/bibliography.md#s166) | 🟦 带宽极高，容量很小 |
+| AWS Trainium3SR | SRAM 解码芯片，与负责预填充的 Trainium3 搭配 | 据报道每套系统 512 GB SRAM；亚马逊 Ergo 模型最高 2,200 输出 tokens/s，而仅用 Trainium3 时 >400 [[S91077]](../../../sources/bibliography.md#s91077)[[S91078]](../../../sources/bibliography.md#s91078) | 🟦 分离式 SRAM 解码，有限预览 |
 
 > [!TIP]
 > **算例 —— 面向大型[混合专家模型（MoE）](../../glossary.md#mixture-of-experts)：容量优先对比带宽优先。** DeepSeek-V3 在 FP8 下服务 64 位用户、32k 上下文约需 745 GB（估计）[[S3000]](../../../sources/bibliography.md#s3000)：一张 768 GB 的 AI200 卡或三颗 Rubin [[S173]](../../../sources/bibliography.md#s173)。解码时每个 token 读取约 37 GB 的激活参数 [[S34007]](../../../sources/bibliography.md#s34007)；🔴 假设带宽约为 1.2 TB/s（Vera 级 LPDDR5X；高通未披露带宽），单个流的上限约为 30 tokens/s，而在 19.2 TB/s 下约为 500。**商业解读：** 容量优先更适合批处理与后台智能体，而非交互式对话。
@@ -134,3 +135,7 @@ sequenceDiagram
 - [**S90060**](../../../sources/bibliography.md#s90060) Qualcomm, *Qualcomm Dragonfly AI300 (product page)*, 2026-06. [Link](https://www.qualcomm.com/data-center/products/qualcomm-dragonfly-ai300)
 - [**S90066**](../../../sources/bibliography.md#s90066) HPCwire (NVIDIA press release), *NVIDIA enters production with Dynamo, the broadly adopted inference operating system for AI factories*, 2026-03-17. [Link](https://www.hpcwire.com/aiwire/tag/dynamo-1-0/)
 - [**S90093**](../../../sources/bibliography.md#s90093) Tom's Hardware, *AMD takes the wraps off its Instinct MI455X AI accelerator: CDNA 5 and Helios rack-scale architecture*, 2026. [Link](https://www.tomshardware.com/pc-components/gpus/amd-takes-the-wraps-off-its-instinct-mi455x-ai-accelerator-cdna-5-and-helios-rack-scale-architecture-combine-to-take-the-fight-to-nvidia-in-the-data-center)
+- [**S91017**](../../../sources/bibliography.md#s91017) NVIDIA Blog, *NVIDIA's Ian Buck: America's AI Factories Are Being Built at Home and Headed to Orbit*, 2026-12-01. [Link](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/)
+- [**S91019**](../../../sources/bibliography.md#s91019) AI Magazine, *NVIDIA GTC DC: Open Models, Cerebras and Agent Skills*, 2026-12-02. [Link](https://aimagazine.com/news/nvidia-gtc-dc-open-models-cerebras-and-agent-skills)
+- [**S91077**](../../../sources/bibliography.md#s91077) Amazon, *AWS Trainium3SR AI inference chip (re:Invent 2026 explainer)*, 2026-12-01. [Link](https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip)
+- [**S91078**](../../../sources/bibliography.md#s91078) TechTimes, *Amazon Unveils Trainium3SR Inference Chip: 512 GB SRAM Per System…*, 2026-12-02. [Link](https://www.techtimes.com/articles/331998/20261202/amazon-unveils-trainium3sr-inference-chip-512-gb-sram-per-system-falls-short-ergo-model-weights.htm)

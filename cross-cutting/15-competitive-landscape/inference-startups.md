@@ -1,27 +1,29 @@
 # Inference start-ups: Cerebras, Groq, SambaNova, Tenstorrent, d-Matrix, Etched and others
 
-<sub>Cross-cutting 15 · Competitive landscape · ~15 min read · Last verified: 2026-11-05</sub>
+<sub>Cross-cutting 15 · Competitive landscape · ~15 min read · Last verified: 2026-12-03</sub>
 
 ## ⚡ The Executive Take
 
 - **Capital is back, at higher marks.** Cerebras listed on Nasdaq in May 2026, raising $5.55B at ~$40B (up to ~$56B
-  fully diluted) [[S2504]](../../sources/bibliography.md#s2504)[[S2505]](../../sources/bibliography.md#s2505); Tenstorrent raised $1.5B at $6.2B (October 2026), Etched reached $10.3B and Positron
-  $5B [[S15516]](../../sources/bibliography.md#s15516)[[S2507]](../../sources/bibliography.md#s2507)[[S11521]](../../sources/bibliography.md#s11521).
+  fully diluted) [[S2504]](../../sources/bibliography.md#s2504)[[S2505]](../../sources/bibliography.md#s2505); Tenstorrent raised $1.5B at $6.2B (October 2026), Etched went from $10.3B (July) to
+  $21B (August), Fractile reached a reported ~$7B with no chip shipped and Positron $5B [[S15516]](../../sources/bibliography.md#s15516)[[S2507]](../../sources/bibliography.md#s2507)[[S91058]](../../sources/bibliography.md#s91058)[[S91057]](../../sources/bibliography.md#s91057)[[S11521]](../../sources/bibliography.md#s11521).
 - **The largest exit was a licence, not an acquisition.** NVIDIA paid a reported ~$20B for a non-exclusive licence of
   Groq's technology plus its founder and team; Groq keeps running GroqCloud [[S90018]](../../sources/bibliography.md#s90018)[[S90019]](../../sources/bibliography.md#s90019). The design now ships inside
-  NVIDIA's roadmap as the Groq 3 LPX rack (256 [LPUs](../../glossary.md#lpu)) 🟢 [[S90003]](../../sources/bibliography.md#s90003)[[S114]](../../sources/bibliography.md#s114).
-- **Valuations run far ahead of revenue.** Cerebras booked $180.1M of GAAP revenue in Q2 2026 (+74%) and guided
-  ~$880–890M for the year; ~$40B at IPO is ~45× that guidance [[S15514]](../../sources/bibliography.md#s15514)[[S2505]](../../sources/bibliography.md#s2505).
+  NVIDIA's roadmap as the Groq 3 LPX rack (256 [LPUs](../../glossary.md#lpu)) 🟢 [[S90003]](../../sources/bibliography.md#s90003)[[S114]](../../sources/bibliography.md#s114). Groq's own mark reset to
+  ~$3.5B in August 2026, and it is seeking a round at $8B pre-money (🟡, not closed) [[S91056]](../../sources/bibliography.md#s91056).
+- **Valuations run far ahead of revenue.** Cerebras booked $180.1M of GAAP revenue in Q2 2026 (+74%) and $210.8M in Q3,
+  and raised its 2026 core revenue guide to $940–960M; ~$40B at IPO is ~42× that guidance [[S15514]](../../sources/bibliography.md#s15514)[[S91055]](../../sources/bibliography.md#s91055)[[S2505]](../../sources/bibliography.md#s2505).
 - **Speed is the wedge.** Decode is memory-bound, so chips that keep weights in [SRAM](../../glossary.md#sram) or on a whole
   wafer serve more tokens per second per user; OpenAI agreed to buy up to 750 MW of Cerebras capacity through 2028
-  (>$10B reported) [[S11523]](../../sources/bibliography.md#s11523)[[S634]](../../sources/bibliography.md#s634).
+  (>$10B reported) [[S11523]](../../sources/bibliography.md#s11523)[[S634]](../../sources/bibliography.md#s634). Cerebras now reports $26.1B of RPO [[S91055]](../../sources/bibliography.md#s91055), and at GTC DC in December
+  NVIDIA announced a Cerebras partnership on disaggregated inference [[S91017]](../../sources/bibliography.md#s91017)[[S91019]](../../sources/bibliography.md#s91019).
 - **Outcomes have polarised.** Graphcore sold to SoftBank for ~$0.6B against a $2.77B 2020 valuation [[S15519]](../../sources/bibliography.md#s15519);
   SambaNova talked at ~$1.6B including debt with Intel, then reportedly raised at ~$11B (conflicting reports) 🟡
   [[S2512]](../../sources/bibliography.md#s2512)[[S15518]](../../sources/bibliography.md#s15518).
 - **Survival odds favour an anchor customer or a niche NVIDIA does not serve.** NVIDIA's Groq deal shows it will buy a
   niche that threatens it, which caps the upside for the next SRAM entrant (🔴 repo analysis).
 
-![Log-scale timeline of AI-chip start-up valuation marks. Cerebras $8.1B (Sep 2025), ~$23B (Feb 2026) and ~$40B at its May 2026 IPO; Groq $6.9B (Sep 2025) then a ~$20B NVIDIA licence-and-team deal (Dec 2025); Etched >$5B (Jan 2026) then $10.3B (Jul 2026); Tenstorrent ~$2.7B (Dec 2024) then $6.2B (Oct 2026); Positron ~$1B (Feb 2026) then $5B (Sep 2026); SambaNova $5B (2021), a ~$1.6B Intel offer including debt (Dec 2025, stalled) and a reported ~$11B Series F (Jul 2026, conflicting reports); d-Matrix $2B (Nov 2025); Lightmatter $4.4B (Oct 2024); Graphcore $2.77B (2020) sold to SoftBank for ~$0.6B (2024); Celestial AI acquired by Marvell for $3.25B upfront (Feb 2026).](../../assets/charts/15-startup-valuation-marks.svg)
+![Log-scale timeline of AI-chip start-up valuation marks. Cerebras $8.1B (Sep 2025), ~$23B (Feb 2026) and ~$40B at its May 2026 IPO; Groq $6.9B (Sep 2025), a ~$20B NVIDIA licence-and-team deal (Dec 2025) and then its own ~$3.5B post-money mark (Aug 2026), with a round sought at $8B pre-money (Nov 2026, not closed); Etched >$5B (Jan 2026), $10.3B (Jul 2026) and $21B (Aug 2026); Fractile ~$7B (Nov 2026, no chip shipped yet); Tenstorrent ~$2.7B (Dec 2024) then $6.2B (Oct 2026); Positron ~$1B (Feb 2026) then $5B (Sep 2026); SambaNova $5B (2021), a ~$1.6B Intel offer including debt (Dec 2025, stalled) and a reported ~$11B Series F (Jul 2026, conflicting reports); d-Matrix $2B (Nov 2025); Lightmatter $4.4B (Oct 2024); Graphcore $2.77B (2020) sold to SoftBank for ~$0.6B (2024); Celestial AI acquired by Marvell for $3.25B upfront (Feb 2026).](../../assets/charts/15-startup-valuation-marks.svg)
 
 ## The technical bets, explained
 
@@ -32,13 +34,14 @@ memory bandwidth divided by the bytes of weights. GPUs keep weights in [HBM](../
 | Company | Bet | Memory per chip / system | Bandwidth | Status (2026) | Latest mark | Sources |
 |---|---|---|---|---|---|---|
 | Cerebras | [Wafer-scale](../../glossary.md#wafer-scale) engine | 44 GB on-wafer SRAM | ~21 PB/s | Public (CBRS); cloud + systems | ~$40B IPO | [[S166]](../../sources/bibliography.md#s166)[[S2505]](../../sources/bibliography.md#s2505) |
-| Groq | SRAM [LPU](../../glossary.md#lpu), compiler-scheduled | 230 MB (v1); 500 MB (Groq 3, NVIDIA) | 80 / 150 TB/s | Licensed to NVIDIA; GroqCloud continues | ~$20B deal | [[S167]](../../sources/bibliography.md#s167)[[S114]](../../sources/bibliography.md#s114)[[S90019]](../../sources/bibliography.md#s90019) |
-| SambaNova | [Dataflow](../../glossary.md#dataflow-architecture) RDU, three memory tiers | 520 MB SRAM + 64 GB HBM + up to 1.5 TB DDR | n/d | Raised from Vista and Intel (Feb 2026) | ~$11B reported 🟡 | [[S168]](../../sources/bibliography.md#s168)[[S15517]](../../sources/bibliography.md#s15517)[[S15518]](../../sources/bibliography.md#s15518) |
+| Groq | SRAM [LPU](../../glossary.md#lpu), compiler-scheduled | 230 MB (v1); 500 MB (Groq 3, NVIDIA) | 80 / 150 TB/s | Licensed to NVIDIA; GroqCloud continues | ~$20B deal; own mark ~$3.5B, seeking $8B pre-money 🟡 | [[S167]](../../sources/bibliography.md#s167)[[S114]](../../sources/bibliography.md#s114)[[S90019]](../../sources/bibliography.md#s90019)[[S91056]](../../sources/bibliography.md#s91056) |
+| SambaNova | [Dataflow](../../glossary.md#dataflow-architecture) RDU, three memory tiers | 520 MB SRAM + 64 GB HBM + up to 1.5 TB DDR | n/d | Raised from Vista and Intel (Feb 2026); SN50 in Supermicro systems | ~$11B reported 🟡 | [[S168]](../../sources/bibliography.md#s168)[[S15517]](../../sources/bibliography.md#s15517)[[S15518]](../../sources/bibliography.md#s15518)[[S91061]](../../sources/bibliography.md#s91061) |
 | Tenstorrent | RISC-V + Tensix cores, Ethernet scale-out, open software | 32 GB GDDR6 | 0.512 TB/s | Series E | $6.2B | [[S169]](../../sources/bibliography.md#s169)[[S15516]](../../sources/bibliography.md#s15516) |
-| d-Matrix | Digital [compute-in-memory](../../glossary.md#compute-in-memory) | 2 GB SRAM + 256 GB LPDDR5 | 150 TB/s (SRAM) | Shipping Corsair | $2.0B | [[S170]](../../sources/bibliography.md#s170)[[S2511]](../../sources/bibliography.md#s2511) |
-| Etched | [Model-specific ASIC](../../glossary.md#model-specific-asic) (transformers only) | 144 GB HBM3E | n/d | ~$1B pre-orders reported | $10.3B | [[S171]](../../sources/bibliography.md#s171)[[S2507]](../../sources/bibliography.md#s2507) |
+| d-Matrix | Digital [compute-in-memory](../../glossary.md#compute-in-memory) | 2 GB SRAM + 256 GB LPDDR5 | 150 TB/s (SRAM) | Shipping Corsair; Raptor racks Q4 2027 (claim) | $2.0B | [[S170]](../../sources/bibliography.md#s170)[[S2511]](../../sources/bibliography.md#s2511)[[S91059]](../../sources/bibliography.md#s91059) |
+| Etched | [Model-specific ASIC](../../glossary.md#model-specific-asic) (transformers only) | 144 GB HBM3E | n/d | ~$1B pre-orders reported; Jane Street first production customer 🟡 | $21B | [[S171]](../../sources/bibliography.md#s171)[[S2507]](../../sources/bibliography.md#s2507)[[S91058]](../../sources/bibliography.md#s91058) |
 | MatX | LLM-specific accelerator | n/d | n/d | Shipments planned 2027 | undisclosed ($500M raise) | [[S2508]](../../sources/bibliography.md#s2508) |
 | Positron | Memory-first inference | n/d | n/d | Series C | $5B | [[S11521]](../../sources/bibliography.md#s11521) |
+| Fractile | DRAM stacked on logic | n/d | n/d | No chip shipped; first chips 2027 | ~$7B reported 🟡 | [[S91057]](../../sources/bibliography.md#s91057) |
 | Lightmatter | Photonic interconnect | — | — | NVLink Fusion link reported 🟡 | $4.4B (2024) | [[S2510]](../../sources/bibliography.md#s2510)[[S5022]](../../sources/bibliography.md#s5022) |
 
 ![Heatmap of eight inference challengers on five dimensions. Open-source serving (vLLM, SGLang, llm-d) is at parity on speed, cost and maturity and leads on model coverage and hardware breadth (seven hardware families). Google TPU leads on throughput per dollar (~18% below B200 per token); Cerebras and Groq lead on tokens per second per user thanks to on-chip SRAM but trail on cost; AMD is at parity on cost and model coverage but behind on interactivity and software; 6 of 7 hardware challengers are behind on software maturity; AWS, Microsoft and Qualcomm lack public benchmarks and are mostly 'different approach' or 'behind'.](../../assets/charts/11-inference-challenger-heatmap.svg)
@@ -73,24 +76,33 @@ memory bandwidth divided by the bytes of weights. GPUs keep weights in [HBM](../
 **Cerebras** is the only independent that has reached public markets. Beyond the IPO, its anchor is OpenAI: up to 750 MW
 of inference capacity as a cloud service, in tranches through 2028 [[S11523]](../../sources/bibliography.md#s11523)[[S11524]](../../sources/bibliography.md#s11524). Q2 2026 core cloud revenue grew 287%
 to $127.7M, and the company reports ~600 MW of contracted data-center capacity [[S15514]](../../sources/bibliography.md#s15514)[[S15515]](../../sources/bibliography.md#s15515). Concentration and
-margins are the watch items: the company's core gross margin was ~41% in Q2 🟡 [[S15514]](../../sources/bibliography.md#s15514).
+margins are the watch items: the company's core gross margin was ~41% in Q2 🟡 [[S15514]](../../sources/bibliography.md#s15514). In Q3 GAAP revenue
+reached $210.8M; Cerebras raised its 2026 core revenue guide to $940–960M, reported $26.1B of RPO, added Microsoft as its
+third hyperscaler customer and plans the CS-5 for early summer 2027 [[S91055]](../../sources/bibliography.md#s91055). At GTC DC NVIDIA announced a Cerebras
+partnership on disaggregated inference [[S91017]](../../sources/bibliography.md#s91017)[[S91019]](../../sources/bibliography.md#s91019).
 
 **Groq** shows how NVIDIA neutralises a niche. The December 2025 deal licensed the LPU non-exclusively and moved founder
 Jonathan Ross, president Sunny Madra and team to NVIDIA; Groq continues under CEO Simon Edwards [[S90018]](../../sources/bibliography.md#s90018)[[S474]](../../sources/bibliography.md#s474). NVIDIA's
 GTC 2026 roadmap put a 256-LPU Groq 3 LPX rack beside Vera Rubin, and Feynman (2028) is reported with an LP40 LPU 🟡
-[[S90003]](../../sources/bibliography.md#s90003)[[S90004]](../../sources/bibliography.md#s90004). Former Groq employees have sued the board over the deal [[S118]](../../sources/bibliography.md#s118).
+[[S90003]](../../sources/bibliography.md#s90003)[[S90004]](../../sources/bibliography.md#s90004). Former Groq employees have sued the board over the deal [[S118]](../../sources/bibliography.md#s118). Groq's own mark reset to ~$3.5B
+post-money in August 2026; Bloomberg reports it is now seeking a round at $8B pre-money, not closed 🟡 [[S91056]](../../sources/bibliography.md#s91056).
 
 **SambaNova** illustrates how volatile marks are: $5B in 2021, ~$1.6B including debt in stalled Intel talks (Dec 2025),
 then a Vista-led ~$350M round with Intel participating (Feb 2026) and a reported ~$1B Series F at ~$11B (July 2026) that
-another outlet puts far lower 🟡 [[S2512]](../../sources/bibliography.md#s2512)[[S15517]](../../sources/bibliography.md#s15517)[[S15518]](../../sources/bibliography.md#s15518). Intel's CEO chairs its board [[S2512]](../../sources/bibliography.md#s2512).
+another outlet puts far lower 🟡 [[S2512]](../../sources/bibliography.md#s2512)[[S15517]](../../sources/bibliography.md#s15517)[[S15518]](../../sources/bibliography.md#s15518). Intel's CEO chairs its board [[S2512]](../../sources/bibliography.md#s2512). Supermicro will build and sell SN50 systems alongside NVIDIA GPUs 🟡
+[[S91061]](../../sources/bibliography.md#s91061).
 
 **Tenstorrent** sells open: RISC-V CPUs and Tensix AI cores, Ethernet between chips, and an Apache-2.0 software stack
 (tt-metal) [[S169]](../../sources/bibliography.md#s169)[[S9535]](../../sources/bibliography.md#s9535). Its October 2026 Series E ($1.5B at $6.2B) funds volume manufacturing and Galaxy systems
 [[S15516]](../../sources/bibliography.md#s15516). IP licensing gives it revenue that pure chip start-ups lack.
 
-**d-Matrix, Etched, MatX and Positron** are pre-scale. d-Matrix ships the Corsair card (2 GB SRAM at 150 TB/s plus 256 GB
-LPDDR5) [[S170]](../../sources/bibliography.md#s170). Etched reports ~$1B of Sohu pre-orders but no verified shipments [[S2507]](../../sources/bibliography.md#s2507)[[S171]](../../sources/bibliography.md#s171). MatX raised $500M and
-plans shipments in 2027 [[S2508]](../../sources/bibliography.md#s2508). Positron's mark rose from ~$1B to $5B within 2026 [[S11520]](../../sources/bibliography.md#s11520)[[S11521]](../../sources/bibliography.md#s11521).
+**d-Matrix, Etched, MatX, Positron and Fractile** are pre-scale. d-Matrix ships the Corsair card (2 GB SRAM at 150 TB/s plus 256 GB
+LPDDR5) [[S170]](../../sources/bibliography.md#s170); its Raptor successor stacks 3D DRAM under compute, attaches via NVLink Fusion and targets racks
+in Q4 2027 (🟡 vendor claims) [[S91059]](../../sources/bibliography.md#s91059). Etched reports ~$1B of Sohu pre-orders [[S2507]](../../sources/bibliography.md#s2507)[[S171]](../../sources/bibliography.md#s171); Jane Street, which led its
+$700M Series D at $21B, is reported as its first production customer 🟡 [[S91058]](../../sources/bibliography.md#s91058). MatX raised $500M and
+plans shipments in 2027 [[S2508]](../../sources/bibliography.md#s2508). Positron's mark rose from ~$1B to $5B within 2026 [[S11520]](../../sources/bibliography.md#s11520)[[S11521]](../../sources/bibliography.md#s11521). Fractile raised $720M at a reported ~$7B with no
+chip shipped; first chips are due in 2027 🟡 [[S91057]](../../sources/bibliography.md#s91057). Outside accelerators, Nuvacore, a data-centre CPU start-up, is
+raising at more than $2.2B 🟡 [[S91060]](../../sources/bibliography.md#s91060).
 
 **Photonics** has split in two: Lightmatter ($4.4B, 2024) sells optical interconnect and is reported joining [NVLink](../../glossary.md#nvlink)
 Fusion 🟡 [[S2510]](../../sources/bibliography.md#s2510)[[S5022]](../../sources/bibliography.md#s5022); Celestial AI's photonic memory fabric went to Marvell for $3.25B upfront [[S2513]](../../sources/bibliography.md#s2513).
@@ -98,22 +110,23 @@ Fusion 🟡 [[S2510]](../../sources/bibliography.md#s2510)[[S5022]](../../source
 > [!TIP]
 > **Worked example — how big is Cerebras's OpenAI contract relative to Cerebras?** OpenAI may buy up to 750 MW of
 > capacity through 2028, reported at more than $10B [[S11523]](../../sources/bibliography.md#s11523). Spread over roughly three years that is ~$3.3B a year,
-> about 3.8× Cerebras's ~$885M 2026 revenue guidance [[S15514]](../../sources/bibliography.md#s15514). At ~23 kW per CS-3 system [[S166]](../../sources/bibliography.md#s166), 750 MW of IT load would
+> about 3.5× the ~$950M midpoint of Cerebras's raised 2026 core revenue guide [[S91055]](../../sources/bibliography.md#s91055). At ~23 kW per CS-3 system [[S166]](../../sources/bibliography.md#s166), 750 MW of IT load would
 > be ~32,600 systems, each one a full wafer (🔴 upper bound; facility power is not all IT load). One customer could
 > therefore set Cerebras's revenue, its TSMC wafer needs and its concentration risk for years.
 
-![Horizontal bar chart of AI-chip start-up values: Cerebras about $40B at its May 2026 IPO (reports up to ~$56B fully diluted); Groq ~$20B NVIDIA licence and team deal (Dec 2025); Etched $10.3B (Series C, Jul 2026, reported); Lightmatter $4.4B (Oct 2024); Celestial AI $3.25B upfront from Marvell (Feb 2026); Tenstorrent ~$2.7B post-money (Dec 2024); d-Matrix $2.0B (Nov 2025); SambaNova ~$1.6B in stalled Intel talks versus $5B in 2021.](../../assets/charts/02-chip-startup-valuations.svg)
+![Horizontal bar chart of AI-chip start-up values: Cerebras about $40B at its May 2026 IPO (reports up to ~$56B fully diluted); Etched $21B (Series D, Aug 2026, reported); Groq ~$20B NVIDIA licence and team deal (Dec 2025); Lightmatter $4.4B (Oct 2024); Celestial AI $3.25B upfront from Marvell (Feb 2026); Tenstorrent ~$2.7B post-money (Dec 2024); d-Matrix $2.0B (Nov 2025); SambaNova ~$1.6B in stalled Intel talks versus $5B in 2021.](../../assets/charts/02-chip-startup-valuations.svg)
 
 ## Funding versus revenue
 
 > [!TIP]
-> **Worked example — what the market pays per dollar of Cerebras revenue.** IPO value ~$40B ÷ 2026 revenue guidance of
-> ~$885M (midpoint) ≈ 45× sales [[S2505]](../../sources/bibliography.md#s2505)[[S15514]](../../sources/bibliography.md#s15514). NVIDIA's FY2026 revenue was $215.9B [[S1]](../../sources/bibliography.md#s1); at a ~$5.76T market value
-> (2026-10-05) that is ~27× trailing sales [[S18005]](../../sources/bibliography.md#s18005). Investors price Cerebras as if its revenue grows
+> **Worked example — what the market pays per dollar of Cerebras revenue.** IPO value ~$40B ÷ 2026 core revenue guidance of
+> ~$950M (midpoint) ≈ 42× sales [[S2505]](../../sources/bibliography.md#s2505)[[S91055]](../../sources/bibliography.md#s91055). NVIDIA's FY2026 revenue was $215.9B [[S1]](../../sources/bibliography.md#s1); at a ~$5.76T market value
+> (2026-10-05) that was ~27× trailing sales [[S18005]](../../sources/bibliography.md#s18005), and at ~$3.8T on 2026-12-01 (🟡) it is ~18×, or ~9× FY2027E
+> revenue of ~$424B (🔴 repo arithmetic) [[S91011]](../../sources/bibliography.md#s91011)[[S91013]](../../sources/bibliography.md#s91013)[[S91001]](../../sources/bibliography.md#s91001). Investors price Cerebras as if its revenue grows
 > severalfold, which depends on OpenAI's 750 MW tranches arriving on time [[S11523]](../../sources/bibliography.md#s11523). Groq's ~$20B deal was ~2.9× its $6.9B
 > round three months earlier [[S90019]](../../sources/bibliography.md#s90019): the strategic buyer, not the venture market, set the top price.
 
-![Log-scale horizontal bar chart of inference start-up valuations. Inference clouds: Fireworks AI ~$15,000M (talks, May 2026), Together AI $8,300M (Jul 2026), Baseten $5,000M (Jan 2026), Modal ~$2,500M (talks). Serving software: Hugging Face $12,930M (NVIDIA acquisition announced Sep 2026, pending), Modular $3,900M (acquired by Qualcomm, 2026), Inferact (vLLM) $800M and RadixArk (SGLang) $400M seed valuations. Silicon: Cerebras ~$40,000M at its May 2026 IPO, Etched $10,300M, Groq $6,900M before its ~$20B NVIDIA licence, Positron $5,000M, Tenstorrent ~$2,700M, d-Matrix $2,000M, SambaNova ~$1,600M (Intel offer talks); MatX and FuriosaAI valuations undisclosed.](../../assets/charts/11-inference-startup-valuations.svg)
+![Log-scale horizontal bar chart of inference start-up valuations. Inference clouds: Fireworks AI ~$15,000M (talks, May 2026), Together AI $8,300M (Jul 2026), Baseten $5,000M (Jan 2026), Modal ~$2,500M (talks). Serving software: Hugging Face $12,930M (NVIDIA acquisition announced Sep 2026, pending), Modular $3,900M (acquired by Qualcomm, 2026), Inferact (vLLM) $800M and RadixArk (SGLang) $400M seed valuations. Silicon: Cerebras ~$40,000M at its May 2026 IPO, Etched $21,000M, Groq $6,900M before its ~$20B NVIDIA licence, Positron $5,000M, Tenstorrent ~$2,700M, d-Matrix $2,000M, SambaNova ~$1,600M (Intel offer talks); MatX and FuriosaAI valuations undisclosed.](../../assets/charts/11-inference-startup-valuations.svg)
 
 The chart above makes a second point: inference *clouds* (Fireworks, Together, Baseten) now price like chip start-ups,
 because they capture token revenue without silicon risk [[S11514]](../../sources/bibliography.md#s11514)[[S11516]](../../sources/bibliography.md#s11516). A chip start-up's alternative to selling chips
@@ -217,7 +230,7 @@ Cerebras 2.8 and Groq 2.2 of 5 vs NVIDIA's 4.7 ([index](index.md)).
 
 1. Groq sold at ~2.9× its last round as a licence plus team [[S90019]](../../sources/bibliography.md#s90019); Graphcore sold below capital raised [[S15519]](../../sources/bibliography.md#s15519). What
    separated them: a working cloud with paying users, a technology a platform needed, or timing?
-2. Marks rose 2–5× in 2026 while revenue stays small (Cerebras ~45× 2026 sales). How should a strategic acquirer weigh
+2. Marks rose 2–5× in 2026 while revenue stays small (Cerebras ~42× 2026 sales). How should a strategic acquirer weigh
    a start-up's design against the option of licensing it or hiring its team, as NVIDIA did?
 3. Which bets remain independent of NVIDIA's roadmap? Wafer-scale and compute-in-memory are not on it; SRAM decode now
    is (LPX) [[S90003]](../../sources/bibliography.md#s90003).
@@ -276,3 +289,15 @@ Cerebras 2.8 and Groq 2.2 of 5 vs NVIDIA's 4.7 ([index](index.md)).
 - [**S90006**](../../sources/bibliography.md#s90006) TweakTown, *Nvidia cuts Vera Rubin's memory bandwidth by up to 26% and AMD's Helios now leads in memory bandwidth*, 2026-10. [Link](https://www.tweaktown.com/news/114304/nvidia-cuts-vera-rubins-memory-bandwidth-by-up-to-26-percent-and-amds-helios-now-leads-in-memory-bandwidth/index.html)
 - [**S90018**](../../sources/bibliography.md#s90018) Constellation Research, *Nvidia's Groq deal: acquisition, acquihire or creative licensing deal?*, 2025-12. [Link](https://www.constellationr.com/insights/news/nvidias-groq-deal-acquisition-acquihire-or-creative-licensing-deal)
 - [**S90019**](../../sources/bibliography.md#s90019) TechSpot, *Nvidia's $20 billion Groq deal looks a lot like an acquisition*, 2025-12. [Link](https://www.techspot.com/news/110723-nvidia-20-billion-groq-deal-looks-lot-like.html)
+- [**S91001**](../../sources/bibliography.md#s91001) NVIDIA Newsroom, *NVIDIA Announces Financial Results for Third Quarter Fiscal 2027*, 2026-11-17. [Link](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027)
+- [**S91011**](../../sources/bibliography.md#s91011) Al Jazeera, *Nvidia stock cools after Huang's return-driven surge*, 2026-11-24. [Link](https://www.aljazeera.com/news/2026/11/24/nvidia-stock-cools-after-huangs-return-driven-surge)
+- [**S91013**](../../sources/bibliography.md#s91013) StockAnalysis, *NVDA stock price history*, 2026-12-02. [Link](https://stockanalysis.com/stocks/nvda/history/)
+- [**S91017**](../../sources/bibliography.md#s91017) NVIDIA Blog, *NVIDIA's Ian Buck: America's AI Factories Are Being Built at Home and Headed to Orbit*, 2026-12-01. [Link](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/)
+- [**S91019**](../../sources/bibliography.md#s91019) AI Magazine, *NVIDIA GTC DC: Open Models, Cerebras and Agent Skills*, 2026-12-02. [Link](https://aimagazine.com/news/nvidia-gtc-dc-open-models-cerebras-and-agent-skills)
+- [**S91055**](../../sources/bibliography.md#s91055) U.S. SEC (EDGAR), *Cerebras Systems Form 8-K: third quarter 2026 financial results*, 2026-11-12. [Link](https://www.sec.gov/Archives/edgar/data/0002021728/000162828026073366/cbrsannouncesfinancialresu.htm)
+- [**S91056**](../../sources/bibliography.md#s91056) Bloomberg, *Neocloud Groq Aims to Double Value to $8 Billion Amid AI Selloff*, 2026-11-06. [Link](https://www.bloomberg.com/news/articles/2026-11-06/neocloud-groq-aims-to-double-value-to-8-billion-amid-ai-selloff)
+- [**S91057**](../../sources/bibliography.md#s91057) DatacenterDynamics, *UK chip startup Fractile valued at $7bn following $720m Series C funding round*, 2026-11-11. [Link](https://www.datacenterdynamics.com/en/news/uk-chip-startup-fractile-valued-at-7bn-following-720m-series-c-funding-round/)
+- [**S91058**](../../sources/bibliography.md#s91058) TechCrunch, *Etched's valuation doubles to $21B in a month*, 2026-08-18. [Link](https://techcrunch.com/2026/08/18/etcheds-valuation-doubles-to-21b-in-a-month/)
+- [**S91059**](../../sources/bibliography.md#s91059) SiliconANGLE, *Raptor chip stacks 3D DRAM to tackle inference memory limits*, 2026-11-19. [Link](https://siliconangle.com/2026/11/19/raptor-chip-stacks-3d-dram-tackle-inference-memory-limits-sc26/)
+- [**S91060**](../../sources/bibliography.md#s91060) Bloomberg, *Nuvacore Raises $200 Million, Reaches $2.2 Billion Valuation*, 2026-11-30. [Link](https://www.bloomberg.com/news/articles/2026-11-30/chip-startup-nuvacore-valued-at-2-2-billion-in-fundraising-push)
+- [**S91061**](../../sources/bibliography.md#s91061) DatacenterDynamics, *SambaNova partners with Supermicro for SN50 RDU deployments*, 2026-11-03. [Link](https://www.datacenterdynamics.com/en/news/sambanova-partners-with-supermicro-for-sn50-rdu-deployments/)

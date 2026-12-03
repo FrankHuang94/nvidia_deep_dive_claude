@@ -1,6 +1,6 @@
 # DPU, SuperNIC, storage, security: Competition
 
-<sub>Layer 07 · DPU, SuperNIC, storage, security · ~9 min read · Last verified: 2026-11-05</sub>
+<sub>Layer 07 · DPU, SuperNIC, storage, security · ~9 min read · Last verified: 2026-12-03</sub>
 
 ## ⚡ The Executive Take
 
@@ -8,7 +8,7 @@
 - **On speed NVIDIA is one step ahead:** ConnectX-9 ships at 1.6 Tb/s per GPU with Vera Rubin; Broadcom's Thor Ultra and AMD's Vulcano are at 800 Gb/s [[S33004]](../../sources/bibliography.md#s33004)[[S7529]](../../sources/bibliography.md#s7529)[[S7500]](../../sources/bibliography.md#s7500).
 - **Each step is copied faster:** rivals took ~3 years to match 400G but at most one to match 800G, helped by the open [Ultra Ethernet](../../glossary.md#ultra-ethernet) 1.0 spec (June 2025) ([roadmap](roadmap.md)) [[S266]](../../sources/bibliography.md#s266)[[S289]](../../sources/bibliography.md#s289)[[S7528]](../../sources/bibliography.md#s7528).
 - **AMD buys bandwidth with NIC count:** Helios gives each MI455X three 800G Vulcano NICs, 2.4 Tb/s against Rubin's 1.6 Tb/s [[S228]](../../sources/bibliography.md#s228)[[S7500]](../../sources/bibliography.md#s7500).
-- **[Q5 · Strongest challenger]** [Hyperscalers](../../glossary.md#hyperscaler)' in-house offload, led by [AWS Nitro](../../glossary.md#aws-nitro): every current-generation EC2 instance runs on it, and AWS GPU instances scale out over its own [EFA](../../glossary.md#efa), not [ConnectX](../../glossary.md#connectx) [[S7503]](../../sources/bibliography.md#s7503)[[S292]](../../sources/bibliography.md#s292). Microsoft (Azure Boost DPU) and Google (Titanium, Falcon) follow the same playbook [[S7504]](../../sources/bibliography.md#s7504)[[S7520]](../../sources/bibliography.md#s7520)[[S7519]](../../sources/bibliography.md#s7519).
+- **[Q5 · Strongest challenger]** [Hyperscalers](../../glossary.md#hyperscaler)' in-house offload, led by [AWS Nitro](../../glossary.md#aws-nitro): every current-generation EC2 instance runs on it, and AWS GPU instances scale out over its own [EFA](../../glossary.md#efa), not [ConnectX](../../glossary.md#connectx) [[S7503]](../../sources/bibliography.md#s7503)[[S292]](../../sources/bibliography.md#s292). Nitro v7 (2026-12-01) reaches up to 1.6 Tb/s per card, 4× v6 and the same class as ConnectX-9 [[S91077]](../../sources/bibliography.md#s91077). Microsoft (Azure Boost DPU) and Google (Titanium, Falcon) follow the same playbook [[S7504]](../../sources/bibliography.md#s7504)[[S7520]](../../sources/bibliography.md#s7520)[[S7519]](../../sources/bibliography.md#s7519).
 - **The pool is growing fast:** Dell'Oro saw SmartNIC and DPU revenue up 71% y/y in 1Q 2025 and doubling in 2Q 2025 [[S7522]](../../sources/bibliography.md#s7522)[[S7523]](../../sources/bibliography.md#s7523).
 
 ![Heatmap of 8 NIC and DPU challengers against NVIDIA on six dimensions. 5 rivals trail on bandwidth per device (AWS Nitro v6 400G per card, AMD Vulcano and Broadcom Thor Ultra 800G, Intel IPU 200G vs ConnectX-9 at 1.6 Tb/s); AMD Pensando and Broadcom reach parity on AI-transport features via Ultra Ethernet; Broadcom leads on openness and AWS Nitro leads on deployed scale (2 'leads' cells in total); Google, Microsoft and AWS are mostly 'different approach' because their offload silicon is captive (17 such cells).](../../assets/charts/07-nic-dpu-competitor-heatmap.svg)
@@ -19,7 +19,7 @@ In a factory, the SuperNIC is the GPU's **loading dock** and the DPU the **front
 
 | Rival (best device) | Bandwidth per device | Programmability | AI-transport features | Merchant availability | Ecosystem / software |
 |---|---|---|---|---|---|
-| AWS Nitro v6 + EFA | 🟥 400G per card vs 1.6T | 🟦 AWS-only firmware | 🟨 [SRD](../../glossary.md#srd) multipath | 🟦 not sold | 🟦 all of EC2 |
+| AWS Nitro v6 + EFA | 🟥 400G per card vs 1.6T; v7 at 1.6T announced 2026-12 [[S91077]](../../sources/bibliography.md#s91077) | 🟦 AWS-only firmware | 🟨 [SRD](../../glossary.md#srd) multipath | 🟦 not sold | 🟦 all of EC2 |
 | AMD Pensando Vulcano / Salina | 🟥 800G (3 per GPU) | 🟨 [P4](../../glossary.md#p4-language) vs [DOCA](../../glossary.md#doca) | 🟨 UEC 1.0 ready | 🟨 sold; Helios default | 🟥 small SDK base |
 | Broadcom Thor Ultra | 🟥 800G | 🟥 fixed-function | 🟨 UEC trimming, multipath | 🟩 any UEC switch | 🟥 sampling since 2025-10 |
 | Intel IPU E2100 (with Google) | 🟥 200G | 🟨 P4 + 16 Arm cores | 🟦 [Falcon](../../glossary.md#falcon-transport) platform | 🟥 mostly one customer | 🟥 unit kept after sale review |
@@ -42,9 +42,9 @@ Classic [RoCE](../../glossary.md#roce) ([RDMA](../../glossary.md#rdma) over Ethe
 
 ### AWS Nitro and EFA: the strongest challenger
 
-Amazon bought Annapurna Labs for a reported ~$350–370M in 2015; the full Nitro System (offloaded [hypervisor](../../glossary.md#hypervisor), networking, storage, security) arrived at re:Invent 2017 [[S4540]](../../sources/bibliography.md#s4540)[[S7533]](../../sources/bibliography.md#s7533). AWS now lists a sixth Nitro generation at up to 400 Gb/s per card, with RDMA over EFA on recent GPU instances [[S7503]](../../sources/bibliography.md#s7503). EFA gives a p5 (8× H100) or p6-b200 (8× B200) instance 3.2 Tb/s, 400 Gb/s per GPU [[S292]](../../sources/bibliography.md#s292).
+Amazon bought Annapurna Labs for a reported ~$350–370M in 2015; the full Nitro System (offloaded [hypervisor](../../glossary.md#hypervisor), networking, storage, security) arrived at re:Invent 2017 [[S4540]](../../sources/bibliography.md#s4540)[[S7533]](../../sources/bibliography.md#s7533). AWS now lists a sixth Nitro generation at up to 400 Gb/s per card, with RDMA over EFA on recent GPU instances [[S7503]](../../sources/bibliography.md#s7503). At re:Invent on 2026-12-01 it announced Nitro v7 at up to 1.6 Tb/s per card, 4× v6 [[S91077]](../../sources/bibliography.md#s91077). EFA gives a p5 (8× H100) or p6-b200 (8× B200) instance 3.2 Tb/s, 400 Gb/s per GPU [[S292]](../../sources/bibliography.md#s292).
 
-**Best argument:** whoever owns the hypervisor owns the NIC; AWS needs Nitro in every server anyway, so adding RDMA transport costs it little. **Gap closed:** AWS matched the H100 era's 400 Gb/s per GPU, but a Nitro v6 card carries a quarter of ConnectX-9's bandwidth and is not sold outside AWS [[S7503]](../../sources/bibliography.md#s7503)[[S33004]](../../sources/bibliography.md#s33004).
+**Best argument:** whoever owns the hypervisor owns the NIC; AWS needs Nitro in every server anyway, so adding RDMA transport costs it little. **Gap closed:** AWS matched the H100 era's 400 Gb/s per GPU, and Nitro v7 lifts a card from a quarter of ConnectX-9's bandwidth (v6) to the same 1.6T class; it is still not sold outside AWS [[S7503]](../../sources/bibliography.md#s7503)[[S33004]](../../sources/bibliography.md#s33004)[[S91077]](../../sources/bibliography.md#s91077).
 
 > [!TIP]
 > **Worked example — NIC revenue NVIDIA forgoes at AWS.** p5 delivers 3,200 Gb/s per 8 GPUs, the same 400 Gb/s per GPU as one ConnectX-7 per H100 [[S292]](../../sources/bibliography.md#s292)[[S266]](../../sources/bibliography.md#s266). For every 100,000 NVIDIA GPUs behind EFA, NVIDIA ships no SuperNIC; at an assumed $1,000–2,000 per 400G NIC (Est., repo 🔴) that is $100–200M of NIC silicon kept by Annapurna.
@@ -86,7 +86,7 @@ quadrantChart
 <sub>Switch rivals: [layer 06 competition](../06-scale-out-scale-across-networking/competition.md); all layers: [competitive landscape](../../cross-cutting/15-competitive-landscape/index.md).</sub>
 
 > [!NOTE]
-> **🐂 Bull view.** Every [NVL72](../../glossary.md#nvl72) rack ships 72 SuperNICs, and ConnectX-9 is the only 1.6 Tb/s NIC in production [[S33004]](../../sources/bibliography.md#s33004)[[S501]](../../sources/bibliography.md#s501). BlueField-4 adds a storage foothold: twelve storage vendors co-design on its STX reference architecture [[S7511]](../../sources/bibliography.md#s7511). Rivals copy each speed step, but NVIDIA reaches the next one first.
+> **🐂 Bull view.** Every [NVL72](../../glossary.md#nvl72) rack ships 72 SuperNICs, and ConnectX-9 is the only merchant 1.6 Tb/s NIC in production; AWS's captive Nitro v7 claims the same class [[S33004]](../../sources/bibliography.md#s33004)[[S501]](../../sources/bibliography.md#s501)[[S91077]](../../sources/bibliography.md#s91077). BlueField-4 adds a storage foothold: twelve storage vendors co-design on its STX reference architecture [[S7511]](../../sources/bibliography.md#s7511). Rivals copy each speed step, but NVIDIA reaches the next one first.
 
 > [!WARNING]
 > **🐻 Bear view.** The biggest buyers own their NIC: Nitro and EFA, Azure Boost, Titanium and Falcon [[S7503]](../../sources/bibliography.md#s7503)[[S7504]](../../sources/bibliography.md#s7504)[[S7520]](../../sources/bibliography.md#s7520). Ultra Ethernet turns the AI NIC into a standard part that Broadcom and AMD sell into any switch [[S7528]](../../sources/bibliography.md#s7528)[[S7529]](../../sources/bibliography.md#s7529). If the rack is no longer NVIDIA's, neither is the NIC.
@@ -133,3 +133,4 @@ quadrantChart
 - [**S33004**](../../sources/bibliography.md#s33004) NVIDIA Newsroom, *NVIDIA Kicks Off the Next Generation of AI With Rubin — Six New Chips; One Incredible AI Supercomputer*, 2026-01-05. [Link](https://nvidianews.nvidia.com/news/rubin-platform-ai-supercomputer)
 - [**S90020**](../../sources/bibliography.md#s90020) Shacknews, *AMD Helios AI rack system on track for initial shipments in Q3 2026*, 2026. [Link](https://www.shacknews.com/article/150249/amd-helios-ai-system-shipping-q3-2026)
 - [**S90028**](../../sources/bibliography.md#s90028) TechRepublic, *Qualcomm unveils AI chips to rival Nvidia, AMD*, 2025-10-27. [Link](https://techrepublic.com/article/news-qualcomm-unveils-ai-chips-to-rival-nvidia-amd)
+- [**S91077**](../../sources/bibliography.md#s91077) Amazon, *AWS Trainium3SR AI inference chip (re:Invent 2026 explainer)*, 2026-12-01. [Link](https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip)

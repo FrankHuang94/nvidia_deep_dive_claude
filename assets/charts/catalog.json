@@ -523,7 +523,7 @@
     "id": "02-chip-startup-valuations",
     "title": "AI-chip start-up values span ~$1.6B–$40B; Groq's ~$20B exit went to NVIDIA",
     "subtitle": "Latest disclosed valuation or deal value, US$ billions (basis varies: see labels)",
-    "alt": "Horizontal bar chart of AI-chip start-up values: Cerebras about $40B at its May 2026 IPO (reports up to ~$56B fully diluted); Groq ~$20B NVIDIA licence and team deal (Dec 2025); Etched $10.3B (Series C, Jul 2026, reported); Lightmatter $4.4B (Oct 2024); Celestial AI $3.25B upfront from Marvell (Feb 2026); Tenstorrent ~$2.7B post-money (Dec 2024); d-Matrix $2.0B (Nov 2025); SambaNova ~$1.6B in stalled Intel talks versus $5B in 2021.",
+    "alt": "Horizontal bar chart of AI-chip start-up values: Cerebras about $40B at its May 2026 IPO (reports up to ~$56B fully diluted); Etched $21B (Series D, Aug 2026, reported); Groq ~$20B NVIDIA licence and team deal (Dec 2025); Lightmatter $4.4B (Oct 2024); Celestial AI $3.25B upfront from Marvell (Feb 2026); Tenstorrent ~$2.7B post-money (Dec 2024); d-Matrix $2.0B (Nov 2025); SambaNova ~$1.6B in stalled Intel talks versus $5B in 2021.",
     "data": [
       "l02_chip_startups.csv"
     ],
@@ -539,12 +539,13 @@
       "S2509",
       "S2513",
       "S2510",
-      "S2507",
-      "S2506",
       "S90018",
       "S90019",
       "S474",
       "S118",
+      "S91058",
+      "S2507",
+      "S2506",
       "S2504",
       "S2505"
     ],
@@ -1306,7 +1307,7 @@
     "id": "03-cowos-capacity-outlook-2028",
     "title": "Reported plans would take CoWoS to ~260k wafers/month by 2028, ~17x end-2023",
     "subtitle": "TSMC CoWoS capacity at year end, k wafers/month: midpoint and range of press-reported estimates (all Est.)",
-    "alt": "Bar chart with ranges of estimated TSMC CoWoS capacity at year end: 2023 about 15k wafers per month (13-15k), 2024 about 35k (32-40k), 2025 about 75k (65-80k), 2026 about 120k (105-130k), 2027 projected 170-200k and 2028 projected about 260k, roughly 17 times end-2023. All figures are analyst or press estimates; TSMC does not disclose CoWoS capacity in wafers.",
+    "alt": "Bar chart with ranges of estimated TSMC CoWoS capacity at year end: 2023 about 15k wafers per month (13-15k), 2024 about 35k (32-40k), 2025 about 75k (65-80k), 2026 about 120k (105-130k), 2027 projected 170-230k and 2028 projected about 260k, roughly 17 times end-2023. All figures are analyst or press estimates; TSMC does not disclose CoWoS capacity in wafers.",
     "data": [
       "l03_cowos_outlook.csv"
     ],
@@ -1321,7 +1322,8 @@
       "S90039",
       "S3002",
       "S3510",
-      "S3001"
+      "S3001",
+      "S91067"
     ],
     "kind": "data",
     "asof": "2026-12-03",
@@ -1974,9 +1976,9 @@
   },
   {
     "id": "03-value-chain-margins",
-    "title": "Memory makers now out-earn NVIDIA: Micron's gross margin 86.8% vs NVIDIA's 75.0%; ODMs ~2%",
+    "title": "Memory makers now out-earn NVIDIA: Micron's gross margin 86.8% vs NVIDIA's 74.8%; ODMs ~2%",
     "subtitle": "Latest margin by company in the AI-rack supply chain, %; hatched = operating margin (gross is higher) or estimate",
-    "alt": "Horizontal bar chart of margins: Micron 86.8% GAAP gross margin (fiscal Q4 2026), SK hynix about 80% operating margin (Q3 2026), NVIDIA 75.0% gross (Q2 FY2027), Astera Labs about 72% gross (guidance), TSMC 66.4% gross (Q3 2026), Advantest 51.9% operating (FY2026 forecast), Foxconn about 6.3% gross (Q2 2025) and rack ODMs an estimated 2.7% (GB300 NVL72) and 1.9% (Vera Rubin NVL72) gross margin on the rack.",
+    "alt": "Horizontal bar chart of margins: Micron 86.8% GAAP gross margin (fiscal Q4 2026), SK hynix about 80% operating margin (Q3 2026), NVIDIA 74.8% gross (Q3 FY2027), Astera Labs about 72% gross (guidance), TSMC 66.4% gross (Q3 2026), Advantest 51.9% operating (FY2026 forecast), Foxconn about 6.3% gross (Q2 2025) and rack ODMs an estimated 2.7% (GB300 NVL72) and 1.9% (Vera Rubin NVL72) gross margin on the rack.",
     "data": [
       "l03_value_chain_margins.csv"
     ],
@@ -1992,8 +1994,7 @@
       "S3521",
       "S3538",
       "S3525",
-      "S405",
-      "S90012",
+      "S91001",
       "S3502",
       "S3533"
     ],
@@ -5646,9 +5647,9 @@
   },
   {
     "id": "09-cuda-vs-rocm-release-cadence",
-    "title": "ROCm started 9 years after CUDA but now ships feature releases at the same pace: 3–4 a year",
+    "title": "ROCm started 9 years after CUDA but now ships feature releases at the same pace: 3–5 a year",
     "subtitle": "Left: major versions on a timeline. Right: feature releases (x.y, excl. patches) per calendar year, 2023–2026 YTD",
-    "alt": "Two panels. Left: CUDA majors from 1.0 (2007) to 13.0 (2025) and ROCm majors from 1.0 (2016) to 10.0 (2026), a 9-year head start for CUDA. Right: feature releases per year 2023–2026 — CUDA 3, 3, 4, 4 and ROCm 4, 3, 3, 3 — roughly equal cadence.",
+    "alt": "Two panels. Left: CUDA majors from 1.0 (2007) to 13.0 (2025) and ROCm majors from 1.0 (2016) to 10.0 (2026), a 9-year head start for CUDA. Right: feature releases per year 2023–2026 — CUDA 3, 3, 4, 4 and ROCm 4, 3, 3, 5 — roughly equal cadence.",
     "data": [
       "software_ecosystem.csv"
     ],
@@ -5663,7 +5664,8 @@
       "S524",
       "S523",
       "S527",
-      "S586"
+      "S586",
+      "S91033"
     ],
     "kind": "data",
     "asof": "2026-12-03",
@@ -6906,9 +6908,9 @@
   },
   {
     "id": "11-inference-startup-valuations",
-    "title": "Inference clouds price like chip start-ups: Fireworks ~$15B vs Etched $10.3B",
+    "title": "Inference clouds price like chip start-ups: Fireworks ~$15B vs Etched $21.0B",
     "subtitle": "Last disclosed or reported valuation, US$ millions (log scale); Cerebras at IPO pricing; acquisitions at deal price",
-    "alt": "Log-scale horizontal bar chart of inference start-up valuations. Inference clouds: Fireworks AI ~$15,000M (talks, May 2026), Together AI $8,300M (Jul 2026), Baseten $5,000M (Jan 2026), Modal ~$2,500M (talks). Serving software: Hugging Face $12,930M (NVIDIA acquisition announced Sep 2026, pending), Modular $3,900M (acquired by Qualcomm, 2026), Inferact (vLLM) $800M and RadixArk (SGLang) $400M seed valuations. Silicon: Cerebras ~$40,000M at its May 2026 IPO, Etched $10,300M, Groq $6,900M before its ~$20B NVIDIA licence, Positron $5,000M, Tenstorrent ~$2,700M, d-Matrix $2,000M, SambaNova ~$1,600M (Intel offer talks); MatX and FuriosaAI valuations undisclosed.",
+    "alt": "Log-scale horizontal bar chart of inference start-up valuations. Inference clouds: Fireworks AI ~$15,000M (talks, May 2026), Together AI $8,300M (Jul 2026), Baseten $5,000M (Jan 2026), Modal ~$2,500M (talks). Serving software: Hugging Face $12,930M (NVIDIA acquisition announced Sep 2026, pending), Modular $3,900M (acquired by Qualcomm, 2026), Inferact (vLLM) $800M and RadixArk (SGLang) $400M seed valuations. Silicon: Cerebras ~$40,000M at its May 2026 IPO, Etched $21,000M, Groq $6,900M before its ~$20B NVIDIA licence, Positron $5,000M, Tenstorrent ~$2,700M, d-Matrix $2,000M, SambaNova ~$1,600M (Intel offer talks); MatX and FuriosaAI valuations undisclosed.",
     "data": [
       "l11_private_companies.csv"
     ],
@@ -6930,6 +6932,7 @@
       "S11513",
       "S2504",
       "S2505",
+      "S91058",
       "S2507",
       "S90019",
       "S11521",
@@ -7815,7 +7818,7 @@
     "id": "13-deployable-capital-vs-peers",
     "title": "NVIDIA's ~$57B cash pile beats AMD, Broadcom and Qualcomm combined (~$47B)",
     "subtitle": "Left: cash and liquid securities at latest quarter end (US$ B). Right: free cash flow in the latest quarter found (US$ B). Hatched = aggregator estimate",
-    "alt": "Two-panel bar chart. Left: cash and liquid securities at the latest quarter end: NVIDIA $56.6B of cash and debt securities (July 2026) plus $42.8B of listed equity stakes, Broadcom $24.0B (August 2026), AMD $15.8B (September 2026, debt $7.1B) and Qualcomm $7.7B (September 2026, debt $15.1B), so the three peers together hold about $47B. Right: latest quarterly free cash flow: NVIDIA $48.6B (Q1 FY2027), Broadcom $13.7B, AMD about $2.6B and Qualcomm about $1.9B (aggregator estimates).",
+    "alt": "Two-panel bar chart. Left: cash and liquid securities at the latest quarter end: NVIDIA $56.6B of cash and debt securities (July 2026) plus $42.8B of listed equity stakes, Broadcom $24.0B (August 2026), AMD $15.8B (September 2026, debt $7.1B) and Qualcomm $7.7B (September 2026, debt $15.1B), so the three peers together hold about $47B. Right: latest quarterly free cash flow: NVIDIA $43.8B (Q3 FY2027), Broadcom $13.7B, AMD about $2.6B and Qualcomm about $1.9B (aggregator estimates).",
     "data": [
       "l13_strat_peer_capital.csv"
     ],
@@ -7828,7 +7831,7 @@
     "source_ids": [
       "S13500",
       "S90072",
-      "S403",
+      "S91027",
       "S13501",
       "S13505",
       "S2516",
@@ -9919,7 +9922,7 @@
     "id": "15-broadcom-ai-revenue-guidance",
     "title": "Broadcom's AI revenue rose ~15× to ~$58B; its FY2027 goal is ~59% of NVIDIA's FY2026 DC",
     "subtitle": "US$ B per fiscal year, aligned by calendar year (Broadcom FY ends ~Nov; NVIDIA FY ends late Jan, so NVIDIA FY2026 ≈ CY2025)",
-    "alt": "Grouped bar chart aligned by calendar year. Broadcom AI semiconductor revenue: $3.8B (FY2023), $12.2B (FY2024), $20.2B (FY2025), about $58B in FY2026 (Q4 guided), a management target of about $115B for FY2027 and a 'line of sight' to about $230B in FY2028 (hatched). NVIDIA data-center revenue: $47.5B (FY2024), $115.2B (FY2025) and $193.7B (FY2026); NVIDIA booked $164B in the first half of FY2027 alone. Broadcom's FY2027 target equals about 59% of NVIDIA's FY2026 data-center revenue.",
+    "alt": "Grouped bar chart aligned by calendar year. Broadcom AI semiconductor revenue: $3.8B (FY2023), $12.2B (FY2024), $20.2B (FY2025), about $58B in FY2026 (Q4 guided), a management target of about $115B for FY2027 and a 'line of sight' to about $230B in FY2028 (hatched). NVIDIA data-center revenue: $47.5B (FY2024), $115.2B (FY2025) and $193.7B (FY2026); NVIDIA booked $272B in the first nine months of FY2027 alone. Broadcom's FY2027 target equals about 59% of NVIDIA's FY2026 data-center revenue.",
     "data": [
       "x15_custom_silicon_scale.csv"
     ],
@@ -9942,7 +9945,7 @@
       "S402",
       "S403",
       "S405",
-      "S90011"
+      "S91001"
     ],
     "kind": "data",
     "asof": "2026-12-03",
@@ -10347,9 +10350,9 @@
   },
   {
     "id": "15-hyperscaler-capex-vs-silicon-2026",
-    "title": "Est.: NVIDIA's ~$173B hyperscale run-rate equals ~24% of the Big-4's ~$728B 2026 capex",
+    "title": "Est.: NVIDIA's ~$240B hyperscale run-rate equals ~33% of the Big-4's ~$730B 2026 capex",
     "subtitle": "US$ B per year, 2026: Big-4 capex guidance (midpoints) vs annualized supplier run-rates; scopes differ (see notes): an order-of-magnitude view of who captures the hyperscaler AI dollar",
-    "alt": "Horizontal bar chart. The four largest hyperscalers guide about $728B of 2026 capex (Amazon ~$220B, Alphabet ~$200B, Microsoft ~$170B, Meta ~$138B, midpoints). Against that, NVIDIA's hyperscale Data Center revenue annualizes to about $173B (first half of FY2027 times two), roughly 24% of the capex; Broadcom's AI semiconductor revenue annualizes to about $67B (Q3 FY2026 times four, including networking and non-hyperscaler customers); Amazon's own custom-silicon business passed a $20B run rate; AMD's whole Data Center segment annualizes to about $34B. Most capex goes to buildings, power, networking and memory, not accelerators.",
+    "alt": "Horizontal bar chart. The four largest hyperscalers guide about $730B of 2026 capex (Amazon ~$220B, Alphabet ~$200B, Microsoft ~$170B, Meta ~$140B, midpoints). Against that, NVIDIA's hyperscale Data Center revenue annualizes to about $240B (Q3 FY2027 times four), roughly 33% of the capex; Broadcom's AI semiconductor revenue annualizes to about $67B (Q3 FY2026 times four, including networking and non-hyperscaler customers); Amazon's own custom-silicon business passed a $25B run rate; AMD's whole Data Center segment annualizes to about $34B. Most capex goes to buildings, power, networking and memory, not accelerators.",
     "data": [
       "x15a_competitor_metrics.csv"
     ],
@@ -10362,10 +10365,10 @@
     "source_ids": [
       "S12518",
       "S12519",
-      "S403",
-      "S406",
-      "S90011",
+      "S91094",
+      "S91002",
       "S2516",
+      "S91081",
       "S15000",
       "S91030",
       "S15014"
@@ -10902,7 +10905,7 @@
   },
   {
     "id": "15-qualcomm-dc-roadmap-timeline",
-    "title": "Qualcomm's datacenter push: 11 public moves since May 2025; accelerator volume is a 2026–28 target",
+    "title": "Qualcomm's datacenter push: 12 public moves since May 2025; accelerator volume is a 2026–28 target",
     "subtitle": "Public announcements only, by lane; filled = shipped / closed / signed, hollow = announced roadmap, × = exit",
     "alt": "Timeline of Qualcomm's public datacenter moves in four lanes. Before 2025: Centriq 2400 server CPU (Nov 2017), the unit wound down (2018), NUVIA bought for $1.4B (2021) and the Cloud AI 100 Ultra card (2023). Since May 2025: NVLink Fusion CPU partnership and HUMAIN MoU (May 2025); AI200 and AI250 unveiled with HUMAIN's 200 MW plan (Oct 2025); Ventana (RISC-V) and Alphawave (~$2.4B) acquisitions (Dec 2025); Investor Day with the Dragonfly C1000 CPU for Meta, the AI300 accelerator and the Modular deal (Jun 2026); Modular closed at $3.9B (Jul 2026); a multi-generation AWS custom inference-silicon and 1.6T optics deal backed by a $4B warrant (Sep 2026). Roadmap: AI200 in 2026 (no volume shipment confirmed by Nov 2026), AI250 in 2027, AI300 and C1000 deployments in 2028.",
     "data": [
@@ -10935,7 +10938,8 @@
       "S9511",
       "S9512",
       "S15510",
-      "S15509"
+      "S15509",
+      "S91039"
     ],
     "kind": "data",
     "asof": "2026-12-03",
@@ -11202,9 +11206,9 @@
   },
   {
     "id": "15-trainium-generations",
-    "title": "Trainium FP8 per chip rose ~13× from Trn1 to Trn3; AWS claims Trainium4 triples it and moves to NVLink Fusion",
-    "subtitle": "Per chip: dense FP8 PFLOPS and HBM bandwidth (TB/s); scale-up domain = chips per UltraServer or instance; Trainium4 = repo Est. from AWS multipliers",
-    "alt": "Three bar panels of AWS Trainium generations. Dense FP8 per chip: Trn1 0.19 PFLOPS (2022), Trn2 1.3 (2024), Trn3 2.52 (2025), about 13 times in three years, and an estimated ~7.6 for Trainium4 from AWS's claim of at least 3 times Trn3. HBM bandwidth: 0.82, 2.9 and 4.9 TB/s, with Trainium4 estimated at ~19.6 TB/s from AWS's 4 times claim. Scale-up domain: 16 chips per Trn1 instance, 64 per Trn2 UltraServer and 144 per Trn3 UltraServer; Trainium4 is to adopt NVIDIA NVLink Fusion, so its domain is not yet defined.",
+    "title": "Trainium FP8 per chip rose ~13× from Trn1 to Trn3; AWS now targets 10× Trn3's compute for Trainium4 in H2 2027",
+    "subtitle": "Per chip: dense FP8 PFLOPS and HBM bandwidth (TB/s); scale-up domain = chips per UltraServer or instance; Trainium4 = repo Est.: FP8 from AWS's ≥3× FP8 claim (2025), bandwidth from its 5× target (2026)",
+    "alt": "Three bar panels of AWS Trainium generations. Dense FP8 per chip: Trn1 0.19 PFLOPS (2022), Trn2 1.3 (2024), Trn3 2.52 (2025), about 13 times in three years, and an estimated ~7.6 for Trainium4 (H2 2027) from AWS's 2025 claim of at least 3 times Trn3 FP8; AWS's December 2026 target of 10 times Trainium3 compute names no precision and does not say whether it is per chip. HBM bandwidth: 0.82, 2.9 and 4.9 TB/s, with Trainium4 estimated at ~24.5 TB/s from AWS's 5 times target (press estimates match). Scale-up domain: 16 chips per Trn1 instance, 64 per Trn2 UltraServer and 144 per Trn3 UltraServer; Trainium4 is to adopt NVIDIA NVLink Fusion, so its domain is not yet defined.",
     "data": [
       "competitor_accelerators.csv"
     ],
@@ -11213,14 +11217,15 @@
       "02",
       "05"
     ],
-    "source": "AWS Neuron docs and re:Invent 2025",
+    "source": "AWS Neuron docs, re:Invent 2025 and 2026",
     "source_ids": [
       "S152",
       "S154",
       "S155",
       "S156",
       "S91077",
-      "S90034"
+      "S90034",
+      "S91077"
     ],
     "kind": "data",
     "asof": "2026-12-03",

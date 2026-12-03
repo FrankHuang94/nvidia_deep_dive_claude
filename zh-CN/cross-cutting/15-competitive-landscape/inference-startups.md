@@ -3,28 +3,30 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../cross-cutting/15-competitive-landscape/inference-startups.md "English original")为准。
 
-<sub>跨层专题 15 · 竞争格局 · 阅读约 15 分钟 · 最后核实：2026-11-05</sub>
+<sub>跨层专题 15 · 竞争格局 · 阅读约 15 分钟 · 最后核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
 - **资本回归，估值走高。** Cerebras 于 2026 年 5 月在纳斯达克上市，以 ~$40B 估值（完全摊薄口径最高达 ~$56B）募资 $5.55B
-  [[S2504]](../../../sources/bibliography.md#s2504)[[S2505]](../../../sources/bibliography.md#s2505)；Tenstorrent 以 $6.2B 估值募资 $1.5B（2026 年 10 月），Etched 估值达 $10.3B，Positron 达
-  $5B [[S15516]](../../../sources/bibliography.md#s15516)[[S2507]](../../../sources/bibliography.md#s2507)[[S11521]](../../../sources/bibliography.md#s11521)。
+  [[S2504]](../../../sources/bibliography.md#s2504)[[S2505]](../../../sources/bibliography.md#s2505)；Tenstorrent 以 $6.2B 估值募资 $1.5B（2026 年 10 月），Etched 估值从 $10.3B（7 月）升至 $21B（8 月），
+  Fractile 在尚未出货芯片的情况下据报道估值达 ~$7B，Positron 达 $5B [[S15516]](../../../sources/bibliography.md#s15516)[[S2507]](../../../sources/bibliography.md#s2507)[[S91058]](../../../sources/bibliography.md#s91058)[[S91057]](../../../sources/bibliography.md#s91057)[[S11521]](../../../sources/bibliography.md#s11521)。
 - **规模最大的退出是一笔授权交易，而非收购。** 据报道，英伟达（NVIDIA）支付 ~$20B，获得 Groq 技术的非独家授权，
   并吸纳其创始人和团队；Groq 继续运营 GroqCloud [[S90018]](../../../sources/bibliography.md#s90018)[[S90019]](../../../sources/bibliography.md#s90019)。该设计如今已纳入
-  英伟达路线图，以 Groq 3 LPX 机架（256 颗 [LPU](../../glossary.md#lpu)）的形式出货 🟢 [[S90003]](../../../sources/bibliography.md#s90003)[[S114]](../../../sources/bibliography.md#s114)。
-- **估值远远领先于收入。** Cerebras 2026 年第二季度 GAAP 收入为 $180.1M（+74%），全年指引
-  ~$880–890M；上市时 ~$40B 的估值约为该指引的 ~45 倍 [[S15514]](../../../sources/bibliography.md#s15514)[[S2505]](../../../sources/bibliography.md#s2505)。
+  英伟达路线图，以 Groq 3 LPX 机架（256 颗 [LPU](../../glossary.md#lpu)）的形式出货 🟢 [[S90003]](../../../sources/bibliography.md#s90003)[[S114]](../../../sources/bibliography.md#s114)。Groq 自身估值已于 2026 年 8 月
+  重置为 ~$3.5B，目前正寻求以 $8B 投前估值融资（🟡，尚未完成）[[S91056]](../../../sources/bibliography.md#s91056)。
+- **估值远远领先于收入。** Cerebras 2026 年第二季度 GAAP 收入为 $180.1M（+74%），第三季度为 $210.8M，
+  并将 2026 年核心收入指引上调至 $940–960M；上市时 ~$40B 的估值约为该指引的 ~42 倍 [[S15514]](../../../sources/bibliography.md#s15514)[[S91055]](../../../sources/bibliography.md#s91055)[[S2505]](../../../sources/bibliography.md#s2505)。
 - **速度是突破口。** 解码受限于内存带宽，因此将权重存放在 [SRAM](../../glossary.md#sram) 或整片
   晶圆上的芯片，可以为每个用户提供更高的每秒 token 数；OpenAI 同意在 2028 年前采购最多 750 MW 的 Cerebras 算力
-  （据报道 >$10B）[[S11523]](../../../sources/bibliography.md#s11523)[[S634]](../../../sources/bibliography.md#s634)。
+  （据报道 >$10B）[[S11523]](../../../sources/bibliography.md#s11523)[[S634]](../../../sources/bibliography.md#s634)。Cerebras 目前报告的剩余履约义务（RPO）为 $26.1B [[S91055]](../../../sources/bibliography.md#s91055)；
+  英伟达在 12 月的 GTC DC 上宣布与 Cerebras 就分离式推理开展合作 [[S91017]](../../../sources/bibliography.md#s91017)[[S91019]](../../../sources/bibliography.md#s91019)。
 - **结局已两极分化。** Graphcore 以 ~$0.6B 出售给软银，而其 2020 年估值为 $2.77B [[S15519]](../../../sources/bibliography.md#s15519)；
   SambaNova 曾与英特尔（Intel）以含债务 ~$1.6B 的价格洽谈，随后据报道以 ~$11B 估值融资（报道相互矛盾）🟡
   [[S2512]](../../../sources/bibliography.md#s2512)[[S15518]](../../../sources/bibliography.md#s15518)。
 - **生存几率偏向拥有锚定客户或身处英伟达未覆盖细分市场的公司。** 英伟达与 Groq 的交易表明，它会买下
   对其构成威胁的细分市场，这限制了下一家 SRAM 新进入者的上行空间（🔴 本资料库分析）。
 
-![AI 芯片初创公司估值节点的对数坐标时间线。Cerebras：$8.1B（2025 年 9 月）、 ~$23B（2026 年 2 月），2026 年 5 月上市时 ~$40B；Groq：$6.9B（2025 年 9 月），随后与英伟达达成 ~$20B 的授权加团队交易（2025 年 12 月）；Etched：>$5B（2026 年 1 月），随后 $10.3B（2026 年 7 月）；Tenstorrent：~$2.7B（2024 年 12 月），随后 $6.2B（2026 年 10 月）；Positron：~$1B（2026 年 2 月），随后 $5B（2026 年 9 月）；SambaNova：$5B（2021 年），英特尔含债务 ~$1.6B 的报价（2025 年 12 月，已搁置），以及据报道 ~$11B 的 F 轮（2026 年 7 月，报道相互矛盾）；d-Matrix：$2B（2025 年 11 月）；Lightmatter：$4.4B（2024 年 10 月）；Graphcore：$2.77B（2020 年），以 ~$0.6B 出售给软银（2024 年）；Celestial AI：被美满电子以 $3.25B 预付对价收购（2026 年 2 月）。](../../../assets/charts/15-startup-valuation-marks.svg)
+![AI 芯片初创公司估值标记的对数坐标时间线。Cerebras：$8.1B（2025 年 9 月）、约 $23B（2026 年 2 月），2026 年 5 月 IPO 时约 $40B；Groq：$6.9B（2025 年 9 月），约 $20B 的英伟达授权加团队交易（2025 年 12 月），随后自身投后估值约 $3.5B（2026 年 8 月），并寻求以 $8B 投前估值融资（2026 年 11 月，尚未完成）；Etched：>$5B（2026 年 1 月）、$10.3B（2026 年 7 月）和 $21B（2026 年 8 月）；Fractile：约 $7B（2026 年 11 月，尚未交付芯片）；Tenstorrent：约 $2.7B（2024 年 12 月），随后 $6.2B（2026 年 10 月）；Positron：约 $1B（2026 年 2 月），随后 $5B（2026 年 9 月）；SambaNova：$5B（2021），英特尔约 $1.6B（含债务）的收购要约（2025 年 12 月，已搁置），以及据报道约 $11B 的 F 轮（2026 年 7 月，报道相互矛盾）；d-Matrix：$2B（2025 年 11 月）；Lightmatter：$4.4B（2024 年 10 月）；Graphcore：$2.77B（2020），以约 $0.6B 出售给软银（2024）；Celestial AI：被美满电子以首付 $3.25B 收购（2026 年 2 月）。](../../../assets/charts/15-startup-valuation-marks.svg)
 
 ## 技术押注详解
 
@@ -35,13 +37,14 @@
 | 公司 | 押注方向 | 每芯片 / 每系统内存 | 带宽 | 状态（2026 年） | 最新估值 | 来源 |
 |---|---|---|---|---|---|---|
 | Cerebras | [晶圆级](../../glossary.md#wafer-scale)引擎 | 44 GB 片上 SRAM | ~21 PB/s | 已上市（CBRS）；云服务 + 系统 | ~$40B IPO | [[S166]](../../../sources/bibliography.md#s166)[[S2505]](../../../sources/bibliography.md#s2505) |
-| Groq | SRAM [LPU](../../glossary.md#lpu)，编译器静态调度 | 230 MB（v1）；500 MB（Groq 3，英伟达） | 80 / 150 TB/s | 已授权给英伟达；GroqCloud 继续运营 | ~$20B 交易 | [[S167]](../../../sources/bibliography.md#s167)[[S114]](../../../sources/bibliography.md#s114)[[S90019]](../../../sources/bibliography.md#s90019) |
-| SambaNova | [数据流](../../glossary.md#dataflow-architecture) RDU，三级内存 | 520 MB SRAM + 64 GB HBM + 最多 1.5 TB DDR | 未披露 | 获 Vista 和英特尔投资（2026 年 2 月） | 据报道 ~$11B 🟡 | [[S168]](../../../sources/bibliography.md#s168)[[S15517]](../../../sources/bibliography.md#s15517)[[S15518]](../../../sources/bibliography.md#s15518) |
+| Groq | SRAM [LPU](../../glossary.md#lpu)，编译器静态调度 | 230 MB（v1）；500 MB（Groq 3，英伟达） | 80 / 150 TB/s | 已授权给英伟达；GroqCloud 继续运营 | ~$20B 交易；自身估值 ~$3.5B，正寻求 $8B 投前估值 🟡 | [[S167]](../../../sources/bibliography.md#s167)[[S114]](../../../sources/bibliography.md#s114)[[S90019]](../../../sources/bibliography.md#s90019)[[S91056]](../../../sources/bibliography.md#s91056) |
+| SambaNova | [数据流](../../glossary.md#dataflow-architecture) RDU，三级内存 | 520 MB SRAM + 64 GB HBM + 最多 1.5 TB DDR | 未披露 | 获 Vista 和英特尔投资（2026 年 2 月）；SN50 进入 Supermicro 系统 | 据报道 ~$11B 🟡 | [[S168]](../../../sources/bibliography.md#s168)[[S15517]](../../../sources/bibliography.md#s15517)[[S15518]](../../../sources/bibliography.md#s15518)[[S91061]](../../../sources/bibliography.md#s91061) |
 | Tenstorrent | RISC-V + Tensix 核心，以太网横向扩展，开放软件 | 32 GB GDDR6 | 0.512 TB/s | E 轮 | $6.2B | [[S169]](../../../sources/bibliography.md#s169)[[S15516]](../../../sources/bibliography.md#s15516) |
-| d-Matrix | 数字[存内计算](../../glossary.md#compute-in-memory) | 2 GB SRAM + 256 GB LPDDR5 | 150 TB/s（SRAM） | Corsair 已出货 | $2.0B | [[S170]](../../../sources/bibliography.md#s170)[[S2511]](../../../sources/bibliography.md#s2511) |
-| Etched | [模型专用 ASIC](../../glossary.md#model-specific-asic)（仅支持 Transformer） | 144 GB HBM3E | 未披露 | 据报道预订单 ~$1B | $10.3B | [[S171]](../../../sources/bibliography.md#s171)[[S2507]](../../../sources/bibliography.md#s2507) |
+| d-Matrix | 数字[存内计算](../../glossary.md#compute-in-memory) | 2 GB SRAM + 256 GB LPDDR5 | 150 TB/s（SRAM） | Corsair 已出货；Raptor 机架 2027 年第四季度（厂商说法） | $2.0B | [[S170]](../../../sources/bibliography.md#s170)[[S2511]](../../../sources/bibliography.md#s2511)[[S91059]](../../../sources/bibliography.md#s91059) |
+| Etched | [模型专用 ASIC](../../glossary.md#model-specific-asic)（仅支持 Transformer） | 144 GB HBM3E | 未披露 | 据报道预订单 ~$1B；Jane Street 为首个量产客户 🟡 | $21B | [[S171]](../../../sources/bibliography.md#s171)[[S2507]](../../../sources/bibliography.md#s2507)[[S91058]](../../../sources/bibliography.md#s91058) |
 | MatX | LLM 专用加速器 | 未披露 | 未披露 | 计划 2027 年出货 | 未披露（融资 $500M） | [[S2508]](../../../sources/bibliography.md#s2508) |
 | Positron | 内存优先的推理芯片 | 未披露 | 未披露 | C 轮 | $5B | [[S11521]](../../../sources/bibliography.md#s11521) |
+| Fractile | 逻辑芯片上堆叠 DRAM | 未披露 | 未披露 | 尚未出货芯片；首批芯片 2027 年 | 据报道 ~$7B 🟡 | [[S91057]](../../../sources/bibliography.md#s91057) |
 | Lightmatter | 光子互连 | — | — | 据报道接入 NVLink Fusion 🟡 | $4.4B（2024 年） | [[S2510]](../../../sources/bibliography.md#s2510)[[S5022]](../../../sources/bibliography.md#s5022) |
 
 ![八家推理挑战者在五个维度上的热力图。开源推理服务框架（vLLM、SGLang、llm-d）在速度、成本和成熟度上与英伟达持平，在模型覆盖和硬件广度（七个硬件家族）上领先。谷歌 TPU 在每美元吞吐量上领先（单 token 成本比 B200 低约 18%）；Cerebras 和 Groq 凭借片上 SRAM 在每用户每秒 token 数上领先，但在成本上落后；AMD 在成本和模型覆盖上持平，但在交互速度和软件上落后；7 家硬件挑战者中有 6 家在软件成熟度上落后；AWS、微软和高通缺乏公开基准测试，大多被评为“路线不同”或“落后”。](../../../assets/charts/11-inference-challenger-heatmap.svg)
@@ -76,24 +79,32 @@
 **Cerebras** 是唯一一家登陆公开市场的独立公司。除 IPO 外，其锚定客户是 OpenAI：以云服务形式提供最多 750 MW
 推理算力，分批交付至 2028 年 [[S11523]](../../../sources/bibliography.md#s11523)[[S11524]](../../../sources/bibliography.md#s11524)。2026 年第二季度核心云业务收入增长 287%
 至 $127.7M，公司报告已签约 ~600 MW 数据中心容量 [[S15514]](../../../sources/bibliography.md#s15514)[[S15515]](../../../sources/bibliography.md#s15515)。客户集中度和
-利润率是需要关注的指标：公司第二季度核心毛利率为 ~41% 🟡 [[S15514]](../../../sources/bibliography.md#s15514)。
+利润率是需要关注的指标：公司第二季度核心毛利率为 ~41% 🟡 [[S15514]](../../../sources/bibliography.md#s15514)。第三季度 GAAP 收入
+达到 $210.8M；Cerebras 将 2026 年核心收入指引上调至 $940–960M，报告 RPO 为 $26.1B，新增微软（Microsoft）为其第三家超大规模云客户，
+并计划于 2027 年初夏推出 CS-5 [[S91055]](../../../sources/bibliography.md#s91055)。英伟达在 GTC DC 上宣布与 Cerebras 就分离式推理开展合作 [[S91017]](../../../sources/bibliography.md#s91017)[[S91019]](../../../sources/bibliography.md#s91019)。
 
 **Groq** 展示了英伟达如何化解一个细分市场的威胁。2025 年 12 月的交易以非独家方式授权了 LPU，并将创始人
 Jonathan Ross、总裁 Sunny Madra 及团队转入英伟达；Groq 在 CEO Simon Edwards 领导下继续运营 [[S90018]](../../../sources/bibliography.md#s90018)[[S474]](../../../sources/bibliography.md#s474)。英伟达
 GTC 2026 路线图将 256-LPU 的 Groq 3 LPX 机架与 Vera Rubin 并列，另据报道 Feynman（2028 年）将搭配 LP40 LPU 🟡
-[[S90003]](../../../sources/bibliography.md#s90003)[[S90004]](../../../sources/bibliography.md#s90004)。Groq 前员工已就该交易起诉董事会 [[S118]](../../../sources/bibliography.md#s118)。
+[[S90003]](../../../sources/bibliography.md#s90003)[[S90004]](../../../sources/bibliography.md#s90004)。Groq 前员工已就该交易起诉董事会 [[S118]](../../../sources/bibliography.md#s118)。Groq 自身估值已于 2026 年 8 月重置为投后
+~$3.5B；据彭博报道，它正寻求以 $8B 投前估值进行新一轮融资，尚未完成 🟡 [[S91056]](../../../sources/bibliography.md#s91056)。
 
 **SambaNova** 说明了估值有多么波动：2021 年 $5B，在已搁置的英特尔谈判中含债务 ~$1.6B（2025 年 12 月），
 随后是 Vista 领投、英特尔参投的 ~$350M 融资（2026 年 2 月），以及据报道估值 ~$11B 的 ~$1B F 轮（2026 年 7 月）——
-但另一家媒体给出的数字要低得多 🟡 [[S2512]](../../../sources/bibliography.md#s2512)[[S15517]](../../../sources/bibliography.md#s15517)[[S15518]](../../../sources/bibliography.md#s15518)。英特尔 CEO 担任其董事长 [[S2512]](../../../sources/bibliography.md#s2512)。
+但另一家媒体给出的数字要低得多 🟡 [[S2512]](../../../sources/bibliography.md#s2512)[[S15517]](../../../sources/bibliography.md#s15517)[[S15518]](../../../sources/bibliography.md#s15518)。英特尔 CEO 担任其董事长 [[S2512]](../../../sources/bibliography.md#s2512)。Supermicro 将制造并销售搭载 SN50 的系统，与英伟达 GPU 一同销售 🟡
+[[S91061]](../../../sources/bibliography.md#s91061)。
 
 **Tenstorrent** 主打开放：RISC-V CPU 和 Tensix AI 核心、芯片间以太网互连，以及 Apache-2.0 软件栈
 （tt-metal）[[S169]](../../../sources/bibliography.md#s169)[[S9535]](../../../sources/bibliography.md#s9535)。其 2026 年 10 月的 E 轮融资（$1.5B，估值 $6.2B）用于资助量产和 Galaxy 系统
 [[S15516]](../../../sources/bibliography.md#s15516)。IP 授权为其带来了纯芯片初创公司所没有的收入。
 
-**d-Matrix、Etched、MatX 和 Positron** 尚未形成规模。d-Matrix 已出货 Corsair 加速卡（2 GB SRAM，带宽 150 TB/s，外加 256 GB
-LPDDR5）[[S170]](../../../sources/bibliography.md#s170)。Etched 报告 Sohu 预订单 ~$1B，但尚无经核实的出货 [[S2507]](../../../sources/bibliography.md#s2507)[[S171]](../../../sources/bibliography.md#s171)。MatX 募资 $500M，
-计划 2027 年出货 [[S2508]](../../../sources/bibliography.md#s2508)。Positron 的估值在 2026 年内从 ~$1B 升至 $5B [[S11520]](../../../sources/bibliography.md#s11520)[[S11521]](../../../sources/bibliography.md#s11521)。
+**d-Matrix、Etched、MatX、Positron 和 Fractile** 尚未形成规模。d-Matrix 已出货 Corsair 加速卡（2 GB SRAM，带宽 150 TB/s，外加 256 GB
+LPDDR5）[[S170]](../../../sources/bibliography.md#s170)；其后继产品 Raptor 将 3D DRAM 堆叠在计算单元之下，通过 NVLink Fusion 挂接，目标是
+2027 年第四季度推出机架（🟡 厂商说法）[[S91059]](../../../sources/bibliography.md#s91059)。Etched 报告 Sohu 预订单 ~$1B [[S2507]](../../../sources/bibliography.md#s2507)[[S171]](../../../sources/bibliography.md#s171)；领投其 $700M D 轮
+（估值 $21B）的 Jane Street 据报道是其首个量产客户 🟡 [[S91058]](../../../sources/bibliography.md#s91058)。MatX 募资 $500M，
+计划 2027 年出货 [[S2508]](../../../sources/bibliography.md#s2508)。Positron 的估值在 2026 年内从 ~$1B 升至 $5B [[S11520]](../../../sources/bibliography.md#s11520)[[S11521]](../../../sources/bibliography.md#s11521)。Fractile 以据报道 ~$7B 的估值募资 $720M，
+尚未出货芯片，首批芯片预计 2027 年推出 🟡 [[S91057]](../../../sources/bibliography.md#s91057)。在加速器之外，数据中心 CPU 初创公司 Nuvacore 正以超过 $2.2B
+的估值融资 🟡 [[S91060]](../../../sources/bibliography.md#s91060)。
 
 **光子**领域已一分为二：Lightmatter（$4.4B，2024 年）销售光互连，据报道正加入 [NVLink](../../glossary.md#nvlink)
 Fusion 🟡 [[S2510]](../../../sources/bibliography.md#s2510)[[S5022]](../../../sources/bibliography.md#s5022)；Celestial AI 的光子内存互连架构则以 $3.25B 预付对价归入美满电子（Marvell）[[S2513]](../../../sources/bibliography.md#s2513)。
@@ -101,22 +112,23 @@ Fusion 🟡 [[S2510]](../../../sources/bibliography.md#s2510)[[S5022]](../../../
 > [!TIP]
 > **算例 —— Cerebras 与 OpenAI 的合同相对 Cerebras 自身有多大？** OpenAI 可能在 2028 年前采购最多 750 MW
 > 算力，据报道金额超过 $10B [[S11523]](../../../sources/bibliography.md#s11523)。按约三年摊分，每年 ~$3.3B，
-> 约为 Cerebras 2026 年 ~$885M 收入指引的 3.8 倍 [[S15514]](../../../sources/bibliography.md#s15514)。按每套 CS-3 系统 ~23 kW 计算 [[S166]](../../../sources/bibliography.md#s166)，750 MW 的 IT 负载
+> 约为 Cerebras 上调后 2026 年核心收入指引中值（~$950M）的 3.5 倍 [[S91055]](../../../sources/bibliography.md#s91055)。按每套 CS-3 系统 ~23 kW 计算 [[S166]](../../../sources/bibliography.md#s166)，750 MW 的 IT 负载
 > 对应 ~32,600 套系统，每套都是一整片晶圆（🔴 上限估计；设施电力并非全部是 IT 负载）。因此，单一客户
 > 就可能在未来数年内决定 Cerebras 的收入、其对台积电（TSMC）晶圆的需求以及其客户集中度风险。
 
-![AI 芯片初创公司价值水平柱状图：Cerebras 2026 年 5 月上市时约 $40B（有报道称完全摊薄口径最高 ~$56B）；Groq 与英伟达 ~$20B 的授权加团队交易（2025 年 12 月）；Etched $10.3B（C 轮，2026 年 7 月，有报道）；Lightmatter $4.4B（2024 年 10 月）；Celestial AI 获美满电子 $3.25B 预付对价（2026 年 2 月）；Tenstorrent 投后 ~$2.7B（2024 年 12 月）；d-Matrix $2.0B（2025 年 11 月）；SambaNova 在已搁置的英特尔谈判中 ~$1.6B，而 2021 年为 $5B。](../../../assets/charts/02-chip-startup-valuations.svg)
+![AI 芯片初创企业估值横向柱状图：Cerebras 在 2026 年 5 月 IPO 时约 $40B（有报道称完全稀释后最高约 $56B）；Etched $21B（D 轮，2026 年 8 月，有报道）；Groq 与英伟达约 $20B 的授权与团队交易（2025 年 12 月）；Lightmatter $4.4B（2024 年 10 月）；Celestial AI 获美满电子 $3.25B 预付对价（2026 年 2 月）；Tenstorrent 投后估值约 $2.7B（2024 年 12 月）；d-Matrix $2.0B（2025 年 11 月）；SambaNova 在停滞的英特尔谈判中约 $1.6B，而 2021 年为 $5B。](../../../assets/charts/02-chip-startup-valuations.svg)
 
 ## 融资与收入对比
 
 > [!TIP]
-> **算例 —— 市场为 Cerebras 每一美元收入支付多少。** IPO 估值 ~$40B ÷ 2026 年收入指引
-> ~$885M（中值）≈ 45 倍市销率 [[S2505]](../../../sources/bibliography.md#s2505)[[S15514]](../../../sources/bibliography.md#s15514)。英伟达 FY2026 收入为 $215.9B [[S1]](../../../sources/bibliography.md#s1)；以 ~$5.76T 市值
-> （2026-10-05）计，为 ~27 倍历史市销率 [[S18005]](../../../sources/bibliography.md#s18005)。投资者对 Cerebras 的定价，相当于假设其收入将增长
+> **算例 —— 市场为 Cerebras 每一美元收入支付多少。** IPO 估值 ~$40B ÷ 2026 年核心收入指引
+> ~$950M（中值）≈ 42 倍市销率 [[S2505]](../../../sources/bibliography.md#s2505)[[S91055]](../../../sources/bibliography.md#s91055)。英伟达 FY2026 收入为 $215.9B [[S1]](../../../sources/bibliography.md#s1)；以 ~$5.76T 市值
+> （2026-10-05）计，为 ~27 倍历史市销率 [[S18005]](../../../sources/bibliography.md#s18005)；以 2026-12-01 约 $3.8T 的市值（🟡）计，则为 ~18 倍，
+> 或约为 FY2027E 收入 ~$424B 的 ~9 倍（🔴 本资料库测算）[[S91011]](../../../sources/bibliography.md#s91011)[[S91013]](../../../sources/bibliography.md#s91013)[[S91001]](../../../sources/bibliography.md#s91001)。投资者对 Cerebras 的定价，相当于假设其收入将增长
 > 数倍，而这取决于 OpenAI 的 750 MW 分批交付能否按时到位 [[S11523]](../../../sources/bibliography.md#s11523)。Groq ~$20B 的交易价约为其三个月前 $6.9B
 > 融资估值的 ~2.9 倍 [[S90019]](../../../sources/bibliography.md#s90019)：决定最高价格的是战略买家，而非风险投资市场。
 
-![推理初创公司估值的对数坐标水平柱状图。推理云：Fireworks AI ~$15,000M（洽谈中，2026 年 5 月）、Together AI $8,300M（2026 年 7 月）、Baseten $5,000M（2026 年 1 月）、Modal ~$2,500M（洽谈中）。推理服务软件：Hugging Face $12,930M（英伟达于 2026 年 9 月宣布收购，待完成）、Modular $3,900M（2026 年被高通收购）、Inferact（vLLM）$800M 和 RadixArk（SGLang）$400M 种子轮估值。芯片：Cerebras 2026 年 5 月上市时 ~$40,000M、Etched $10,300M、Groq 在与英伟达达成 ~$20B 授权前为 $6,900M、Positron $5,000M、Tenstorrent ~$2,700M、d-Matrix $2,000M、SambaNova ~$1,600M（英特尔报价洽谈）；MatX 和 FuriosaAI 估值未披露。](../../../assets/charts/11-inference-startup-valuations.svg)
+![推理初创公司估值的对数坐标水平柱状图。推理云：Fireworks AI 约 $15,000M（洽谈中，2026 年 5 月）、Together AI $8,300M（2026 年 7 月）、Baseten $5,000M（2026 年 1 月）、Modal 约 $2,500M（洽谈中）。推理服务软件：Hugging Face $12,930M（英伟达于 2026 年 9 月宣布收购，尚待完成）、Modular $3,900M（2026 年被高通收购）、Inferact（vLLM）$800M 与 RadixArk（SGLang）$400M 的种子轮估值。芯片：Cerebras 在 2026 年 5 月 IPO 时约 $40,000M、Etched $21,000M、Groq 在获英伟达约 $20B 授权前为 $6,900M、Positron $5,000M、Tenstorrent 约 $2,700M、d-Matrix $2,000M、SambaNova 约 $1,600M（英特尔要约洽谈）；MatX 和 FuriosaAI 估值未披露。](../../../assets/charts/11-inference-startup-valuations.svg)
 
 上图还说明了第二点：推理*云*（Fireworks、Together、Baseten）的估值如今已与芯片初创公司相当，
 因为它们无需承担芯片风险即可获取 token 收入 [[S11514]](../../../sources/bibliography.md#s11514)[[S11516]](../../../sources/bibliography.md#s11516)。芯片初创公司除了卖芯片之外的另一条路，
@@ -220,7 +232,7 @@ Cerebras 打 2.8 分、Groq 打 2.2 分（满分 5），英伟达为 4.7（[索�
 
 1. Groq 以授权加团队的形式，按其最近一轮估值 ~2.9 倍的价格出售 [[S90019]](../../../sources/bibliography.md#s90019)；Graphcore 的售价则低于累计融资额 [[S15519]](../../../sources/bibliography.md#s15519)。两者
    的分野在于什么：一个有付费用户的成熟云服务、一项平台所需的技术，还是时机？
-2. 2026 年估值上涨 2–5 倍，而收入依然很小（Cerebras 约为 2026 年销售额的 ~45 倍）。战略收购方应如何权衡
+2. 2026 年估值上涨 2–5 倍，而收入依然很小（Cerebras 约为 2026 年销售额的 ~42 倍）。战略收购方应如何权衡
    收购一家初创公司的设计，与像英伟达那样获取授权或招募其团队这两种选择？
 3. 哪些押注仍独立于英伟达的路线图之外？晶圆级和存内计算不在其中；SRAM 解码如今已在其中
    （LPX）[[S90003]](../../../sources/bibliography.md#s90003)。
@@ -279,3 +291,15 @@ Cerebras 打 2.8 分、Groq 打 2.2 分（满分 5），英伟达为 4.7（[索�
 - [**S90006**](../../../sources/bibliography.md#s90006) TweakTown, *Nvidia cuts Vera Rubin's memory bandwidth by up to 26% and AMD's Helios now leads in memory bandwidth*, 2026-10. [Link](https://www.tweaktown.com/news/114304/nvidia-cuts-vera-rubins-memory-bandwidth-by-up-to-26-percent-and-amds-helios-now-leads-in-memory-bandwidth/index.html)
 - [**S90018**](../../../sources/bibliography.md#s90018) Constellation Research, *Nvidia's Groq deal: acquisition, acquihire or creative licensing deal?*, 2025-12. [Link](https://www.constellationr.com/insights/news/nvidias-groq-deal-acquisition-acquihire-or-creative-licensing-deal)
 - [**S90019**](../../../sources/bibliography.md#s90019) TechSpot, *Nvidia's $20 billion Groq deal looks a lot like an acquisition*, 2025-12. [Link](https://www.techspot.com/news/110723-nvidia-20-billion-groq-deal-looks-lot-like.html)
+- [**S91001**](../../../sources/bibliography.md#s91001) NVIDIA Newsroom, *NVIDIA Announces Financial Results for Third Quarter Fiscal 2027*, 2026-11-17. [Link](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027)
+- [**S91011**](../../../sources/bibliography.md#s91011) Al Jazeera, *Nvidia stock cools after Huang's return-driven surge*, 2026-11-24. [Link](https://www.aljazeera.com/news/2026/11/24/nvidia-stock-cools-after-huangs-return-driven-surge)
+- [**S91013**](../../../sources/bibliography.md#s91013) StockAnalysis, *NVDA stock price history*, 2026-12-02. [Link](https://stockanalysis.com/stocks/nvda/history/)
+- [**S91017**](../../../sources/bibliography.md#s91017) NVIDIA Blog, *NVIDIA's Ian Buck: America's AI Factories Are Being Built at Home and Headed to Orbit*, 2026-12-01. [Link](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/)
+- [**S91019**](../../../sources/bibliography.md#s91019) AI Magazine, *NVIDIA GTC DC: Open Models, Cerebras and Agent Skills*, 2026-12-02. [Link](https://aimagazine.com/news/nvidia-gtc-dc-open-models-cerebras-and-agent-skills)
+- [**S91055**](../../../sources/bibliography.md#s91055) U.S. SEC (EDGAR), *Cerebras Systems Form 8-K: third quarter 2026 financial results*, 2026-11-12. [Link](https://www.sec.gov/Archives/edgar/data/0002021728/000162828026073366/cbrsannouncesfinancialresu.htm)
+- [**S91056**](../../../sources/bibliography.md#s91056) Bloomberg, *Neocloud Groq Aims to Double Value to $8 Billion Amid AI Selloff*, 2026-11-06. [Link](https://www.bloomberg.com/news/articles/2026-11-06/neocloud-groq-aims-to-double-value-to-8-billion-amid-ai-selloff)
+- [**S91057**](../../../sources/bibliography.md#s91057) DatacenterDynamics, *UK chip startup Fractile valued at $7bn following $720m Series C funding round*, 2026-11-11. [Link](https://www.datacenterdynamics.com/en/news/uk-chip-startup-fractile-valued-at-7bn-following-720m-series-c-funding-round/)
+- [**S91058**](../../../sources/bibliography.md#s91058) TechCrunch, *Etched's valuation doubles to $21B in a month*, 2026-08-18. [Link](https://techcrunch.com/2026/08/18/etcheds-valuation-doubles-to-21b-in-a-month/)
+- [**S91059**](../../../sources/bibliography.md#s91059) SiliconANGLE, *Raptor chip stacks 3D DRAM to tackle inference memory limits*, 2026-11-19. [Link](https://siliconangle.com/2026/11/19/raptor-chip-stacks-3d-dram-tackle-inference-memory-limits-sc26/)
+- [**S91060**](../../../sources/bibliography.md#s91060) Bloomberg, *Nuvacore Raises $200 Million, Reaches $2.2 Billion Valuation*, 2026-11-30. [Link](https://www.bloomberg.com/news/articles/2026-11-30/chip-startup-nuvacore-valued-at-2-2-billion-in-fundraising-push)
+- [**S91061**](../../../sources/bibliography.md#s91061) DatacenterDynamics, *SambaNova partners with Supermicro for SN50 RDU deployments*, 2026-11-03. [Link](https://www.datacenterdynamics.com/en/news/sambanova-partners-with-supermicro-for-sn50-rdu-deployments/)

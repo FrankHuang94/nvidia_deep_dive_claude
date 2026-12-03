@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/03-memory-packaging-supply-chain/roadmap.md "English original")为准。
 
-<sub>第 03 层 · 内存、封装与供应链 · 约 11 分钟阅读 · 最近核实：2026-11-05</sub>
+<sub>第 03 层 · 内存、封装与供应链 · 约 11 分钟阅读 · 最近核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
@@ -11,7 +11,7 @@
 - **2027 年将迎来 [HBM4E](../../glossary.md#hbm4e) 与定制基础裸片。** 三星与 SK 海力士已于 2026 年 5–6 月送样 HBM4E [[S3528]](../../../sources/bibliography.md#s3528)；TrendForce 预计 HBM4E 将占 2027 年市场的约 40% [[S3531]](../../../sources/bibliography.md#s3531)，[HBM 基础裸片](../../glossary.md#hbm-base-die)将转向台积电 N3P 等逻辑工艺 [[S3008]](../../../sources/bibliography.md#s3008)[[S3011]](../../../sources/bibliography.md#s3011)。
 - **英伟达（NVIDIA）已公布的 2027 年跃升是 Rubin Ultra：16 个堆栈、1 TB HBM4E** [[S35018]](../../../sources/bibliography.md#s35018)[[S110]](../../../sources/bibliography.md#s110)。🟡 有报道称其可能以 768 GB 或双裸片封装形式出货 [[S111]](../../../sources/bibliography.md#s111)[[S509]](../../../sources/bibliography.md#s509)；英伟达则表示其路线图保持不变 [[S508]](../../../sources/bibliography.md#s508)。
 - **AMD 继续坚持容量优先。** MI455X（432 GB、23.3 TB/s）于 2026 年出货，MI500 将于 2027 年跟进 [[S144]](../../../sources/bibliography.md#s144)[[S90093]](../../../sources/bibliography.md#s90093)[[S538]](../../../sources/bibliography.md#s538)；AWS 宣称 Trainium4 的内存带宽将是 Trainium3 的四倍 [[S156]](../../../sources/bibliography.md#s156)。
-- **封装产能持续复合增长。** 据估计，[CoWoS](../../glossary.md#cowos) 产能在 2026 年底约为每月 105–130k 片晶圆，2027 年为 170–200k 片，到 2028 年约为 260k 片 [[S90039]](../../../sources/bibliography.md#s90039)[[S3510]](../../../sources/bibliography.md#s3510)[[S3002]](../../../sources/bibliography.md#s3002)。🟡 面板级 [CoPoS](../../glossary.md#copos) 预计在 2028 年下半年之前不会量产 [[S3004]](../../../sources/bibliography.md#s3004)。
+- **封装产能持续复合增长。** 据估计，[CoWoS](../../glossary.md#cowos) 产能在 2026 年底约为每月 105–130k 片晶圆，2027 年为 170–200k 片（较新估计约 190–230k 片 [[S91067]](../../../sources/bibliography.md#s91067)），到 2028 年约为 260k 片 [[S90039]](../../../sources/bibliography.md#s90039)[[S3510]](../../../sources/bibliography.md#s3510)[[S3002]](../../../sources/bibliography.md#s3002)。🟡 面板级 [CoPoS](../../glossary.md#copos) 预计在 2028 年下半年之前不会量产 [[S3004]](../../../sources/bibliography.md#s3004)。
 - > [!TIP]
 > **算例 —— 内存价格敏感性。** 在约 $7.8M 的 Vera Rubin 机架中，内存约占 $2.0M（估计）[[S330]](../../../sources/bibliography.md#s330)。内存价格每上涨 10%，每台机架成本增加约 $200K（+2.6%）；若价格翻倍，则增加约 $2.0M（+26%），英伟达必须将其转嫁或自行消化（🔴 本资料库测算）。
 
@@ -66,11 +66,11 @@ gantt
 | AMD MI455X 432 GB HBM4；MI500 | 2026；2027 | 已出货；路线图 | 🟢 | [[S144]](../../../sources/bibliography.md#s144)[[S538]](../../../sources/bibliography.md#s538) |
 | 三星 + SK 海力士 HBM4E 送样 | 2026 年 5–6 月 | 送样中 | 🟡 | [[S3528]](../../../sources/bibliography.md#s3528) |
 | 美光 HBM4E，基础裸片由台积电制造 | 2027 | 路线图 | 🟡 | [[S3007]](../../../sources/bibliography.md#s3007) |
-| CoWoS 约每月 170–200k 片晶圆 | 2027 年底 | 预测 | 🟡 | [[S3510]](../../../sources/bibliography.md#s3510)[[S3001]](../../../sources/bibliography.md#s3001) |
+| CoWoS 约每月 170–200k 片晶圆（较新估计约 190–230k 片） | 2027 年底 | 预测 | 🟡 | [[S3510]](../../../sources/bibliography.md#s3510)[[S3001]](../../../sources/bibliography.md#s3001)[[S91067]](../../../sources/bibliography.md#s91067) |
 | CoPoS 面板级封装量产 | 2028 年下半年至 2029 年（或更晚） | 试产 | 🔴 | [[S3004]](../../../sources/bibliography.md#s3004)[[S3508]](../../../sources/bibliography.md#s3508) |
 | 华为昇腾 960 / 970 自研 HBM（960：288 GB；9.6 / 14.4 TB/s） | 2027 / 2028 | 路线图 | 🟡 | [[S163]](../../../sources/bibliography.md#s163) |
 
-![带区间的柱状图，展示年末台积电 CoWoS 产能估计：2023 年约每月 15k 片晶圆（13-15k），2024 年约 35k（32-40k），2025 年约 75k（65-80k），2026 年约 120k（105-130k），2027 年预计 170-200k，2028 年预计约 260k，约为 2023 年底的 17 倍。所有数字均为分析师或媒体估计；台积电不以晶圆数披露 CoWoS 产能。](../../../assets/charts/03-cowos-capacity-outlook-2028.svg)
+![台积电 CoWoS 年末产能估计的带区间柱状图：2023 年约每月 15k 片晶圆（13-15k），2024 年约 35k（32-40k），2025 年约 75k（65-80k），2026 年约 120k（105-130k），2027 年预计 170-230k，2028 年预计约 260k，约为 2023 年底的 17 倍。所有数字均为分析师或媒体估计；台积电不披露以晶圆计的 CoWoS 产能。](../../../assets/charts/03-cowos-capacity-outlook-2028.svg)
 
 > [!TIP]
 > **算例 —— 晶圆数不等于封装数。** CoWoS 产能可能大致翻倍，从约 120–130k 片（2026 年底）增至每月约 260k 片晶圆（2028 年）[[S3002]](../../../sources/bibliography.md#s3002)。但一片 300 mm 晶圆可容纳约 11–16 个 Rubin 封装，而四裸片 Rubin Ultra 级封装仅约 4–6 个（本资料库估计）[[S3000]](../../../sources/bibliography.md#s3000)。如果产出转向 Ultra 级封装，两倍的晶圆产出的 GPU 数量大致持平甚至更少（🔴），这就是为什么即便产能增长，更大的封装仍会让封装产能保持紧张。
@@ -91,7 +91,7 @@ gantt
 > **算例 —— 引脚速率解释了 Rubin 的规格修订。** Rubin 搭载八个 2,048 位的 HBM4 堆栈 [[S360]](../../../sources/bibliography.md#s360)。按 8 Gb/s（JEDEC）计：8 × 2,048 × 8 ÷ 8 = 16.4 TB/s。按约 9.4 Gb/s 计：19.2 TB/s，即修订后的数字。按约 10.7 Gb/s 计：约 21.9 TB/s，即 22 TB/s 的发布目标 [[S103]](../../../sources/bibliography.md#s103)[[S90006]](../../../sources/bibliography.md#s90006)。英伟达曾要求供应商提供 >10–11 Gb/s [[S90041]](../../../sources/bibliography.md#s90041)；据报道量产器件的速率更低。Rubin Ultra 以 16 个堆栈实现约 32 TB/s，每引脚只需约 7.8 Gb/s（本资料库测算），这是依靠堆栈数量而非速率的更稳妥押注。
 
 > [!TIP]
-> **算例 —— 1 TB 的内存账单。** 按伯恩斯坦（Bernstein）对 2027 年 HBM4 约 $53/GB 的预测 [[S333]](../../../sources/bibliography.md#s333)，Rubin Ultra 的 1 TB 每颗 GPU 约需 $54K 的 HBM，而同价格下 Rubin 的 288 GB 约为 $15K（🔴 本资料库测算）。768 GB 方案每颗 GPU 可节省约 $14K，这可能是相关报道背后的一个合理原因。TrendForce 预计 2027 年 HBM 综合价格将上涨 121% [[S3520]](../../../sources/bibliography.md#s3520)。
+> **算例 —— 1 TB 的内存账单。** 按伯恩斯坦（Bernstein）对 2027 年 HBM4 约 $53/GB 的预测 [[S333]](../../../sources/bibliography.md#s333)，Rubin Ultra 的 1 TB 每颗 GPU 约需 $54K 的 HBM，而同价格下 Rubin 的 288 GB 约为 $15K（🔴 本资料库测算）。768 GB 方案每颗 GPU 可节省约 $14K，这可能是相关报道背后的一个合理原因。TrendForce 预计 2027 年 HBM 综合价格将上涨 121% [[S3520]](../../../sources/bibliography.md#s3520)，并将 HBM4 价格预测定为 $3.00–5.50/Gb（约 $24–44/GB，低于伯恩斯坦的数字）🟡 [[S91063]](../../../sources/bibliography.md#s91063)。
 
 <details>
 <summary>🔧 技术细节：为什么面板级封装与定制基础裸片很重要</summary>
@@ -103,9 +103,9 @@ gantt
 ## 哪些因素会改变格局
 
 - **HBM4E 的速率与良率。** 若再像 Rubin 那样未达预期，AMD 将再获得一个带宽卖点；若爬坡顺利，英伟达将凭借 Rubin Ultra 恢复领先。
-- **三星的份额。** 预测称到 2026 年 Q4 其份额将接近 40% [[S3501]](../../../sources/bibliography.md#s3501)；如果这部分产能向 AMD 倾斜 [[S3512]](../../../sources/bibliography.md#s3512)，英伟达的多源采购优势将缩小。
-- **CoWoS 供应超过需求。** 预计到 2026 年底缺口将从约 20% 收窄至约 10% [[S3505]](../../../sources/bibliography.md#s3505)；凯基证券（KGI）预计 2027 年英伟达与博通各增加约 100k 片晶圆 [[S3001]](../../../sources/bibliography.md#s3001)。封装产能充裕将削弱配额作为护城河的作用。
-- **内存价格。** 内存已约占 Vera Rubin 机架成本的 26%（估计）[[S330]](../../../sources/bibliography.md#s330)；HBM 价格进一步上涨，挤压的要么是英伟达的利润率，要么是客户的预算。
+- **三星的份额。** 预测称到 2026 年 Q4 其份额将接近 40% [[S3501]](../../../sources/bibliography.md#s3501)；如果这部分产能向 AMD 倾斜 [[S3512]](../../../sources/bibliography.md#s3512)，英伟达的多源采购优势将缩小。据报道，三星 HBM4 营收环比增至 3 倍以上 🟡 [[S91064]](../../../sources/bibliography.md#s91064)。
+- **CoWoS 供应超过需求。** 预计到 2026 年底缺口将从约 20% 收窄至约 10% [[S3505]](../../../sources/bibliography.md#s3505)；凯基证券（KGI）预计 2027 年英伟达与博通各增加约 100k 片晶圆 [[S3001]](../../../sources/bibliography.md#s3001)；据报道台积电正考虑把 CoWoS 价格最多上调 20% 🟡 [[S91067]](../../../sources/bibliography.md#s91067)。封装产能充裕将削弱配额作为护城河的作用。
+- **内存价格。** 内存已约占 Vera Rubin 机架成本的 26%（估计）[[S330]](../../../sources/bibliography.md#s330)；HBM 价格进一步上涨，挤压的要么是英伟达的利润率，要么是客户的预算。两者均已显现：英伟达把 Q4 FY2027 毛利率指引定为 71–72%，部分归因于内存成本 [[S91001]](../../../sources/bibliography.md#s91001)；据报道戴尔、慧与、联想与超微正要求交货时在合同价基础上加价 25–45% 🟡 [[S91065]](../../../sources/bibliography.md#s91065)。
 - **中国。** 长鑫存储（CXMT）计划于 2027 年扩产 [HBM3E](../../glossary.md#hbm3e) [[S3516]](../../../sources/bibliography.md#s3516)；华为的目标是到 2028 年达到 14.4 TB/s [[S163]](../../../sources/bibliography.md#s163)。
 
 **[Q7 · 路线图与变数]** 只有当 1 TB 的 Rubin Ultra 如期按公布规格出货时，英伟达的路线图才能在 2027 年夺回容量领先；更大的变数在于封装与 HBM 供应是否不再稀缺。
@@ -170,3 +170,8 @@ gantt
 - [**S90039**](../../../sources/bibliography.md#s90039) TrendForce, *Samsung, SK hynix reportedly tapped as NVIDIA Rubin HBM4 suppliers; shipments could start in March*, 2026-03-09. [Link](https://www.trendforce.com/news/2026/03/09/news-samsung-sk%E2%80%AFhynix-reportedly-tapped-as-nvidia-rubin-hbm4-suppliers-shipments-could-start-in-march/)
 - [**S90041**](../../../sources/bibliography.md#s90041) I-Connect007 (TrendForce), *NVIDIA seeks to raise HBM4 specs in response to AMD competition; SK hynix expected to remain largest supplier in 2026*, 2025-09. [Link](https://iconnect007.com/article/146969/nvidia-seeks-to-raise-hbm4-specs-in-response-to-amd-competition-sk-hynix-expected-to-remain-largest-supplier-in-2026/146966/aep)
 - [**S90093**](../../../sources/bibliography.md#s90093) Tom's Hardware, *AMD takes the wraps off its Instinct MI455X AI accelerator: CDNA 5 and Helios rack-scale architecture*, 2026. [Link](https://www.tomshardware.com/pc-components/gpus/amd-takes-the-wraps-off-its-instinct-mi455x-ai-accelerator-cdna-5-and-helios-rack-scale-architecture-combine-to-take-the-fight-to-nvidia-in-the-data-center)
+- [**S91001**](../../../sources/bibliography.md#s91001) NVIDIA Newsroom, *NVIDIA Announces Financial Results for Third Quarter Fiscal 2027*, 2026-11-17. [Link](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027)
+- [**S91063**](../../../sources/bibliography.md#s91063) Tech Times, *HBM4 Memory Price Forecast: TrendForce Sees $3 to $5.50 Per Gigabit Next Year*, 2026-11-18. [Link](https://www.techtimes.com/articles/331031/20261118/hbm4-memory-price-forecast-trendforce-sees-3-550-per-gigabit-next-year-205-now.htm)
+- [**S91064**](../../../sources/bibliography.md#s91064) Financial News (Korea), *NVIDIA Continues to Secure Long-Term Memory Supply… HBM4 Supply From Samsung and SK hynix Gains Momentum*, 2026-11-18. [Link](https://en.fnnews.com/news/202611181452113938)
+- [**S91065**](../../../sources/bibliography.md#s91065) Korea JoongAng Daily, *AI server buyers face surprise price hikes after signing contracts as chip prices rise*, 2026-11-25. [Link](https://www.koreajoongangdaily.com/business/ai-server-buyers-face-surprise-price-hikes-after-signing-contracts-as-chip-prices-rise/12986598)
+- [**S91067**](../../../sources/bibliography.md#s91067) TrendForce, *TSMC Reportedly Eyes 20% CoWoS Price Hike…*, 2026-10-27. [Link](https://www.trendforce.com/news/2026/10/27/news-tsmc-reportedly-eyes-20-cowos-price-hike-skips-equipment-price-renegotiations-amid-ai-demand-surge/)

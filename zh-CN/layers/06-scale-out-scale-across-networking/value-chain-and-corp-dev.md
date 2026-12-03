@@ -3,15 +3,15 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/06-scale-out-scale-across-networking/value-chain-and-corp-dev.md "English original")为准。
 
-<sub>第 06 层 · 横向扩展与跨数据中心网络 · 约 10 分钟阅读 · 最后核实：2026-11-05</sub>
+<sub>第 06 层 · 横向扩展与跨数据中心网络 · 约 10 分钟阅读 · 最后核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
 - **网络占集群的五分之一。** 各方估计网络约占 AI 集群硬件资本开支的 17–21%；SemiAnalysis 的 GB200 [NVL72](../../glossary.md#nvl72) 全口径成本意味着网络加存储约占 20.5% [[S6026]](../../../sources/bibliography.md#s6026)[[S324]](../../../sources/bibliography.md#s324)。
-- **英伟达占据最大的单一价值池。** 其 FY2026 网络收入（约 $31.4B，含 [NVLink](../../glossary.md#nvlink) 交换机）约为中际旭创（Innolight）2025 年收入的 6 倍、Arista 2026 年 AI 目标的约 9 倍 [[S402]](../../../sources/bibliography.md#s402)[[S6513]](../../../sources/bibliography.md#s6513)[[S6500]](../../../sources/bibliography.md#s6500)。
+- **英伟达占据最大的单一价值池。** 其 FY2026 网络收入（约 $31.4B，含 [NVLink](../../glossary.md#nvlink) 交换机）约为中际旭创（Innolight）2025 年收入的 6 倍、Arista 2026 年 AI 目标的约 9 倍 [[S402]](../../../sources/bibliography.md#s402)[[S6513]](../../../sources/bibliography.md#s6513)[[S6500]](../../../sources/bibliography.md#s6500)；仅 Q3 FY2027 一个季度其网络收入就超过 $21B [[S91004]](../../../sources/bibliography.md#s91004)。
 - **光学器件是增长最快、也最稀缺的环节。** 2025 年中际旭创增长 61%，新易盛（Eoptolink）增长 189% [[S6513]](../../../sources/bibliography.md#s6513)；Credo 2026 财年增长 206% [[S6515]](../../../sources/bibliography.md#s6515)。Coherent 表示其数据中心订单超过当前产能的 4 倍 [[S6512]](../../../sources/bibliography.md#s6512)。
-- **英伟达正在花钱买供应安全。** 2026 年 3 月，它分别向 Lumentum 和 Coherent 投资 $2B，并与共封装光学激光器的采购承诺挂钩 [[S6511]](../../../sources/bibliography.md#s6511)。
-- **本层的并购交易确定了入场价格。** Mellanox（$6.9B）、AMD–Pensando（$1.9B）、美满电子（Marvell）–Celestial AI（约 $3.25B）、高通（Qualcomm）–Alphawave（约 $2.4B）以及慧与（HPE）–瞻博网络（Juniper）（$14B）[[S464]](../../../sources/bibliography.md#s464)[[S6521]](../../../sources/bibliography.md#s6521)[[S2513]](../../../sources/bibliography.md#s2513)[[S4514]](../../../sources/bibliography.md#s4514)[[S6522]](../../../sources/bibliography.md#s6522)。
+- **英伟达正在花钱买供应安全。** 2026 年 3 月，它分别向 Lumentum 和 Coherent 投资 $2B，并与共封装光学激光器的采购承诺挂钩 [[S6511]](../../../sources/bibliography.md#s6511)。若美满电子（Marvell）尚待完成的全股票收购 Lumentum 交易完成（预计 2028 年上半年），该持股将转换为美满电子股份 [[S91076]](../../../sources/bibliography.md#s91076)。
+- **本层的并购交易确定了入场价格。** 美满电子–Lumentum（企业价值约 $115B，2026 年 11 月宣布，尚待完成）[[S91076]](../../../sources/bibliography.md#s91076) 如今远超 Mellanox（$6.9B）、AMD–Pensando（$1.9B）、美满电子（Marvell）–Celestial AI（约 $3.25B）、高通（Qualcomm）–Alphawave（约 $2.4B）以及慧与（HPE）–瞻博网络（Juniper）（$14B）[[S464]](../../../sources/bibliography.md#s464)[[S6521]](../../../sources/bibliography.md#s6521)[[S2513]](../../../sources/bibliography.md#s2513)[[S4514]](../../../sources/bibliography.md#s4514)[[S6522]](../../../sources/bibliography.md#s6522)。
 - **光学与网络领域的私营初创公司估值高企：** Ayar Labs 约 $3.75B，Lightmatter $4.4B，Nexthop AI $4.2B，Upscale AI 约 $2B [[S6519]](../../../sources/bibliography.md#s6519)[[S2510]](../../../sources/bibliography.md#s2510)[[S6517]](../../../sources/bibliography.md#s6517)[[S6518]](../../../sources/bibliography.md#s6518)。
 - **[Q8 · 价值池与并购机会]** 尚未被占据的席位是面向非英伟达加速器的[横向扩展（scale-out）](../../glossary.md#scale-out)[网卡（NIC）](../../glossary.md#nic)，以及光学器件供应链。英伟达已通过股权投资锁定了后者。
 
@@ -43,13 +43,13 @@ flowchart LR
 | 交换芯片 | 博通、英伟达、思科、美满电子 | 博通 AI 网络同比 >2.5 倍 [[S6505]](../../../sources/bibliography.md#s6505) | 102.4T 级供应商寥寥 [[S274]](../../../sources/bibliography.md#s274)[[S6503]](../../../sources/bibliography.md#s6503) | 自研 Spectrum 与 Quantum |
 | 网卡 | 英伟达、博通、AMD | 每 GPU 一块网卡（英伟达）或三块（AMD）[[S33004]](../../../sources/bibliography.md#s33004)[[S228]](../../../sources/bibliography.md#s228) | 英伟达公司整体毛利率约 75% [[S405]](../../../sources/bibliography.md#s405) | 以 1.6 Tb/s 领先 |
 | 光模块 | 中际旭创、新易盛、Coherent | 2025 年收入分别为 $5.3B 和 $3.5B [[S6513]](../../../sources/bibliography.md#s6513) | 供应受限 [[S6512]](../../../sources/bibliography.md#s6512) | 买方；CPO 把价值转入交换机 |
-| 激光器与光子器件 | Lumentum、Coherent、台积电 | 英伟达各投资 $2B [[S6511]](../../../sources/bibliography.md#s6511) | 稀缺；制约 CPO 放量 [[S6507]](../../../sources/bibliography.md#s6507) | 股权投资 + 采购承诺 |
+| 激光器与光子器件 | Lumentum、Coherent、台积电 | 英伟达各投资 $2B [[S6511]](../../../sources/bibliography.md#s6511)；美满电子以约 $115B 企业价值收购 Lumentum [[S91076]](../../../sources/bibliography.md#s91076) | 稀缺；制约 CPO 放量 [[S6507]](../../../sources/bibliography.md#s6507) | 股权投资 + 采购承诺 |
 | 铜缆与 DSP | Credo、美满电子、博通 | Credo $1.34B（+206%）[[S6515]](../../../sources/bibliography.md#s6515) | Credo 非 GAAP 净利润 >$660M 🟡 [[S6515]](../../../sources/bibliography.md#s6515) | 买方 |
 
 > [!TIP]
 > **算例 —— 一个 100,000 GPU 集群中的光学器件。** 黄仁勋给出的口径是每颗 GPU 约六个光模块，每个约 $1,000、约 30 W [[S6016]](../../../sources/bibliography.md#s6016)。即每颗 GPU 约 $6,000 的光学器件，100,000 颗 GPU 约 $600M、约 18 MW。一个这样的集群约相当于中际旭创 2025 年收入的 11% [[S6513]](../../../sources/bibliography.md#s6513)。共封装光学会把其中大部分价值从模块厂商转移到交换机封装中，而那正是英伟达和博通的销售领域。因此英伟达买的是激光器产能，而不是光模块。
 
-![网络领域交易的对数刻度水平条形图：慧与–瞻博网络 $14B（2024 年宣布），英伟达–Mellanox $6.9B（2019），美满电子–Celestial AI 首付约 $3.25B（2025），高通–Alphawave 约 $2.4B（2025），英伟达分别向 Lumentum、Coherent 和美满电子各投资 $2B（2026），AMD–Pensando $1.9B（2022），以及英伟达约 $0.9B 的 Enfabrica 收购式招聘（2025）；英伟达–Cumulus（2020）和美满电子–Innovium（2021）的交易条款不在本资料库的来源中。](../../../assets/charts/06-networking-deal-values.svg)
+![网络领域交易的对数坐标横向柱状图：美满电子以全股票方式收购 Lumentum，企业价值约 $115B（2026 年 11 月宣布，尚待完成，预计 H1 2028 交割）；慧与收购瞻博网络 $14B（2024 年宣布）；英伟达收购 Mellanox $6.9B（2019）；美满电子收购 Celestial AI，首付约 $3.25B（2025）；高通收购 Alphawave 约 $2.4B（2025）；英伟达分别向 Lumentum、Coherent 和美满电子各投资 $2B 入股（2026）；AMD 收购 Pensando $1.9B（2022）；英伟达约 $0.9B 的 Enfabrica 收购式招聘（2025）；英伟达收购 Cumulus（2020）和美满电子收购 Innovium（2021）的条款不在本资料库的来源中。](../../../assets/charts/06-networking-deal-values.svg)
 
 ## 本层的并购历史
 
@@ -62,6 +62,7 @@ flowchart LR
 | 2022-04 | AMD–Pensando | 约 $1.9B | Pollara 与 Vulcano 背后的 DPU/AI 网卡团队 | [[S6521]](../../../sources/bibliography.md#s6521) |
 | 2026-02 | 美满电子–Celestial AI（已完成） | 首付约 $3.25B | 面向内存与计算的光子互连 | [[S2513]](../../../sources/bibliography.md#s2513) |
 | 2025-12 | 高通–Alphawave（已完成） | 约 $2.4B | SerDes 与互连 IP | [[S4513]](../../../sources/bibliography.md#s4513)[[S4514]](../../../sources/bibliography.md#s4514) |
+| 2026-11 | 美满电子–Lumentum（已宣布，尚待完成；预计 2028 年上半年交割） | 企业价值约 $115B，全股票 | 激光器与光子器件；英伟达持股将转为美满电子股份 | [[S91076]](../../../sources/bibliography.md#s91076) |
 
 > [!TIP]
 > **算例 —— 供应安全让英伟达花了多少钱。** $4B 的激光器股权投资 [[S6511]](../../../sources/bibliography.md#s6511) 约相当于 FY2026 网络收入（约 $31.4B）的 13% [[S402]](../../../sources/bibliography.md#s402)。它还不到黄仁勋所称截至 2027 年 Blackwell 与 Vera Rubin $1 万亿需求的 1% [[S90001]](../../../sources/bibliography.md#s90001)。非独家的股权投资买到的是优先权，而非排他。这与其[高带宽内存（HBM）](../../glossary.md#hbm)和 [CoWoS](../../glossary.md#cowos) 承诺是同一套打法（见[第 03 层](../03-memory-packaging-supply-chain/value-chain-and-corp-dev.md)）。
@@ -74,7 +75,7 @@ flowchart LR
 | Lightmatter | 光子互连（Passage） | D 轮 $400M，估值 $4.4B（2024 年 10 月）[[S2510]](../../../sources/bibliography.md#s2510) | Celestial AI 在光子互连领域的竞争对手 |
 | Xscape Photonics | 用于光链路的多波长激光器 | 在 $37M 追加融资后 A 轮合计约 $81M（2026 年 3 月）；NVentures 为投资方 [[S6520]](../../../sources/bibliography.md#s6520) | CPO 的激光器供应 |
 | Nexthop AI | 面向超大规模云厂商的 AI 交换机与软件 | B 轮 $500M，估值 $4.2B（2026 年 3 月）[[S6517]](../../../sources/bibliography.md#s6517) | “白牌 + 软件”模式的挑战者 |
-| Upscale AI | 基于开放标准的纵向扩展与横向扩展交换 | 累计融资约 $500M，估值约 $2B（2026）[[S6518]](../../../sources/bibliography.md#s6518) | UALink/ESUN 商用替代方案 |
+| Upscale AI | 基于开放标准的纵向扩展与横向扩展交换 | 累计融资约 $500M，估值约 $2B（2026）[[S6518]](../../../sources/bibliography.md#s6518) | UALink/ESUN 商用替代方案；美满电子现称专用 UALink 交换机已无市场 🟡 [[S91074]](../../../sources/bibliography.md#s91074) |
 | Eridu | 高端口数 AI 网络芯片 | A 轮 $200M，累计约 $230M（2026 年 3 月）[[S6516]](../../../sources/bibliography.md#s6516) | 交换机端口数领域的新进入者 |
 | Celestial AI | 光子互连 | 被美满电子收购（2026 年 2 月完成）[[S2513]](../../../sources/bibliography.md#s2513) | 光子领域的基准价格 |
 | Enfabrica | SuperNIC 与内存互连 | 团队与授权归英伟达（2025 年 9 月）[[S475]](../../../sources/bibliography.md#s475) | 网卡团队的基准价格 |
@@ -82,7 +83,7 @@ flowchart LR
 <sub>仅基于公开信息；融资数据以报道为准，未经独立核实。</sub>
 
 > [!TIP]
-> **算例 —— $4.2B 的估值意味着什么。** 仅作示意 🔴，假设投资者按约 10 倍前瞻市销率定价。则 Nexthop AI 的 $4.2B [[S6517]](../../../sources/bibliography.md#s6517) 意味着约 $420M 的年收入，约为英伟达约 $70B 网络收入运行率的 0.6% [[S408]](../../../sources/bibliography.md#s408)。初创公司只需赢得一家[超大规模云厂商](../../glossary.md#hyperscaler)的设计订单，而不必战胜英伟达，这就是它们的融资规模大且早的原因。
+> **算例 —— $4.2B 的估值意味着什么。** 仅作示意 🔴，假设投资者按约 10 倍前瞻市销率定价。则 Nexthop AI 的 $4.2B [[S6517]](../../../sources/bibliography.md#s6517) 意味着约 $420M 的年收入，约为英伟达约 $84B 网络收入运行率（Q3 FY2027）的 0.5% [[S91004]](../../../sources/bibliography.md#s91004)。初创公司只需赢得一家[超大规模云厂商](../../glossary.md#hyperscaler)的设计订单，而不必战胜英伟达，这就是它们的融资规模大且早的原因。
 
 <details>
 <summary>🔧 技术细节：为何 CPO 会把利润从模块厂商转移给芯片厂商</summary>
@@ -99,7 +100,7 @@ flowchart LR
 
 ## 🎯 企业发展视角
 
-1. 英伟达对 Lumentum 和 Coherent 的股权投资是非独家的 [[S6511]](../../../sources/bibliography.md#s6511)。2027 年还剩多少激光器产能留给其他 CPO 买家？价格几何？
+1. 英伟达对 Lumentum 和 Coherent 的股权投资是非独家的 [[S6511]](../../../sources/bibliography.md#s6511)。2027 年还剩多少激光器产能留给其他 CPO 买家？价格几何？若 Lumentum 并入美满电子这一交换芯片与定制芯片竞争对手，英伟达的优先权能否保持 [[S91076]](../../../sources/bibliography.md#s91076)？
 2. UEC 网卡是大多数非英伟达机架中缺失的一环。对于一家加速器厂商，网卡团队（Enfabrica 约花费 $900M [[S475]](../../../sources/bibliography.md#s475)）和 [SerDes](../../glossary.md#serdes) 资产（Alphawave [[S4513]](../../../sources/bibliography.md#s4513)），哪个是更好的起点？
 3. 初创公司估值（尚未形成规模收入时即达 $2–4B）[[S6517]](../../../sources/bibliography.md#s6517)[[S6518]](../../../sources/bibliography.md#s6518)[[S6519]](../../../sources/bibliography.md#s6519) 超过了 Mellanox 2019 年约 5 倍市销率的倍数 [[S464]](../../../sources/bibliography.md#s464)[[S6510]](../../../sources/bibliography.md#s6510)。少数股权投资加商业协议，是否比取得控制权更好的切入方式？
 4. CPO 把价值从模块厂商转移到交换机封装。哪些光学器件供应商（中际旭创、新易盛、Coherent）受冲击最大？哪些会作为激光器供应商受益？
@@ -120,7 +121,6 @@ flowchart LR
 - [**S324**](../../../sources/bibliography.md#s324) fal.ai, *NVIDIA GB200 price in 2026: what a GPU, a tray and an NVL72 rack cost*, 2026. [Link](https://fal.ai/learn/serverless/nvidia-gb200-price)
 - [**S402**](../../../sources/bibliography.md#s402) NVIDIA Corporation via SEC EDGAR (Colette Kress), *CFO Commentary on Fourth Quarter and Fiscal 2026 Results (Form 8-K exhibit 99.2)*, 2026-02-25. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000019/q4fy26cfocommentary.htm)
 - [**S405**](../../../sources/bibliography.md#s405) NVIDIA Corporation via SEC EDGAR, *NVIDIA Announces Financial Results for Second Quarter Fiscal 2027 (Form 8-K exhibit 99.1)*, 2026-08-26. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000073/q2fy27pr.htm)
-- [**S408**](../../../sources/bibliography.md#s408) NVIDIA Corporation, *NVIDIA Corp. (NVDA) Q2 Fiscal 2027 earnings call transcript (26 August 2026)*, 2026-08-26. [Link](https://s201.q4cdn.com/141608511/files/content_files/TRANSCRIPT_-NVIDIA-Corp-NVDA-US-Q2-2027-Earnings-Call-26-August-2026-5_00-PM-ET.pdf)
 - [**S464**](../../../sources/bibliography.md#s464) NVIDIA Newsroom, *NVIDIA to Acquire Mellanox for $6.9 Billion*, 2019-03-11. [Link](https://nvidianews.nvidia.com/news/nvidia-to-acquire-mellanox-for-6-9-billion)
 - [**S475**](../../../sources/bibliography.md#s475) CNBC, *Nvidia spends over $900 million on Enfabrica CEO, AI startup technology*, 2025-09-18. [Link](https://www.cnbc.com/technology/)
 - [**S478**](../../../sources/bibliography.md#s478) NVIDIA, *NVIDIA Blog and Newsroom acquisition announcements (Cumulus, SwiftStack, DeepMap, Bright Computing, Excelero, Shoreline, Brev.dev, OctoAI, VinBrain, Gretel, Lepton AI, CentML, SchedMD)*, 2025-12. [Link](https://blogs.nvidia.com/)
@@ -149,3 +149,6 @@ flowchart LR
 - [**S6523**](../../../sources/bibliography.md#s6523) Dell'Oro Group, *AI back-end networks switch sales surpass front-end networks for the first time in 2Q2026*, 2026-08. [Link](https://www.delloro.com/news/ai-back-end-networks-switch-sales-surpass-front-end-networks-for-the-first-time-in-2q2026/)
 - [**S33004**](../../../sources/bibliography.md#s33004) NVIDIA Newsroom, *NVIDIA Kicks Off the Next Generation of AI With Rubin — Six New Chips; One Incredible AI Supercomputer*, 2026-01-05. [Link](https://nvidianews.nvidia.com/news/rubin-platform-ai-supercomputer)
 - [**S90001**](../../../sources/bibliography.md#s90001) The Star (Reuters), *Nvidia bets on AI inference as chip revenue opportunity hits $1 trillion (Reuters)*, 2026-03-17. [Link](https://www.thestar.com.my/tech/tech-news/2026/03/17/nvidia-bets-on-ai-inference-as-chip-revenue-opportunity-hits-1-trillion)
+- [**S91004**](../../../sources/bibliography.md#s91004) Yahoo Finance, *NVIDIA (NVDA) Q3 2027 Earnings Call Transcript*, 2026-11-18. [Link](https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-q3-2027-earnings-152811353.html)
+- [**S91074**](../../../sources/bibliography.md#s91074) 24/7 Wall St., *Astera Labs Stock Sinks After Marvell's CEO Says There's "No Longer a Market" for UALink Switches*, 2026-12-01. [Link](https://247wallst.com/investing/2026/12/02/astera-labs-stock-sinks-after-marvells-ceo-says-theres-no-longer-a-market-for-ualink-switches/)
+- [**S91076**](../../../sources/bibliography.md#s91076) U.S. SEC (EDGAR), *Lumentum Form 8-K exhibit 99.1: Marvell to acquire Lumentum (joint press release)*, 2026-11-02. [Link](https://www.sec.gov/Archives/edgar/data/0001633978/000119312526442758/d163169dex991.htm)

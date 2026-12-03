@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/09-cuda-and-system-software/competition.md "English original")为准。
 
-<sub>第 09 层 · CUDA 与系统软件 · 阅读约 13 分钟 · 最后核实：2026-11-05</sub>
+<sub>第 09 层 · CUDA 与系统软件 · 阅读约 13 分钟 · 最后核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
@@ -32,7 +32,7 @@
 | Triton（OpenAI，多厂商） | 🟦 位于 PyTorch 之下的一层 | 🟨 在许多算子上接近手工调优水平 | 🟥 调试能力薄弱 | 🟨 每款芯片需重新编译 | 🟩 torch.compile 的默认选择 | 🟩 开源 |
 | Mojo / MAX（高通） | 🟥 自有框架，用户少 | 🟦 厂商宣称已追平 | 🟥 尚不成熟 | 🟨 基于编译器 | 🟥 小 | 🟩 自 2026 年起采用 Apache 2.0 |
 
-<sub>评级为本资料库的判断 🔴，即截至 2026-11-05 竞争对手相对英伟达 CUDA 的表现。证据：框架评分 [[S587]](../../../sources/bibliography.md#s587)[[S586]](../../../sources/bibliography.md#s586)；首日支持与内核 [[S633]](../../../sources/bibliography.md#s633)[[S627]](../../../sources/bibliography.md#s627)；开放程度 [[S9524]](../../../sources/bibliography.md#s9524)[[S9525]](../../../sources/bibliography.md#s9525)[[S9512]](../../../sources/bibliography.md#s9512)[[S9526]](../../../sources/bibliography.md#s9526)；开发者 [[S528]](../../../sources/bibliography.md#s528)。</sub>
+<sub>评级为本资料库的判断 🔴，即截至 2026-12-03 竞争对手相对英伟达 CUDA 的表现。证据：框架评分 [[S587]](../../../sources/bibliography.md#s587)[[S586]](../../../sources/bibliography.md#s586)；首日支持与内核 [[S633]](../../../sources/bibliography.md#s633)[[S627]](../../../sources/bibliography.md#s627)；开放程度 [[S9524]](../../../sources/bibliography.md#s9524)[[S9525]](../../../sources/bibliography.md#s9525)[[S9512]](../../../sources/bibliography.md#s9512)[[S9526]](../../../sources/bibliography.md#s9526)；开发者 [[S528]](../../../sources/bibliography.md#s528)。</sub>
 
 > [!TIP]
 > **算例 —— 31 个拉取请求值多少钱。** InferenceX 估计 MI355X 的拥有成本约为每 [GPU 小时](../../glossary.md#gpu-hour) $1.50 [[S622]](../../../sources/bibliography.md#s622)。在 DeepSeek-V4 发布首日，其峰值为每 GPU 67.4 tokens/s，因此 $1.50 ÷ (67.4 × 3,600) × 10⁶ ≈ **每百万 token $6.18**。经过 26 天的内核工作，峰值达到 2,256 tokens/s，即 **约每百万 token $0.18**：同样的芯片便宜了 33 倍 [[S631]](../../../sources/bibliography.md#s631)。在可用的每用户 15 tokens/s 条件下，成本从约 $4.01 降至约 $0.33。在 CUDA 上，B200 方案首日即可运行，此后的软件增益约为 1.7 倍（到第 42 天，每兆瓦从约 300k 提升到约 500k tokens/s）[[S633]](../../../sources/bibliography.md#s633)。对买家而言，切换成本就是损失的这一个月，而且每出一个新模型就要重来一遍。
@@ -50,7 +50,7 @@
 
 ### AMD ROCm：广度最接近，首日支持落后
 
-ROCm 比 CUDA 晚起步九年，但如今与 CUDA 一样每年发布 3–4 个功能版本 [[S586]](../../../sources/bibliography.md#s586)[[S525]](../../../sources/bibliography.md#s525)。ROCm 7.0（2025 年 9 月）新增了 AITER 调优算子、FP4/FP6 和 Windows 支持 [[S90064]](../../../sources/bibliography.md#s90064)。ROCm 10.0（2026 年 8 月）已通过 PyTorch 2.13、vLLM 0.27 和 SGLang 0.5.15 的验证 [[S586]](../../../sources/bibliography.md#s586)。AMD 在吸引了 2,000 多名开发者参会的 Advancing AI 2026 上推出了 ROCm.ai 助手 [[S9518]](../../../sources/bibliography.md#s9518)[[S9519]](../../../sources/bibliography.md#s9519)。它还与 Anthropic 达成协议，使用 Claude 加速 ROCm 开发 🟡 [[S9538]](../../../sources/bibliography.md#s9538)。**最有力的论据：** 开源，且已进入所有重要框架的主代码树。**差距：** AMD 自家的引擎（ATOM）在某条[智能体（agentic）](../../glossary.md#agentic-ai)曲线的部分区间上，每 token 成本优于运行 vLLM 的 GB300 [NVL72](../../glossary.md#nvl72)，但很少有实验室在生产中运行 ATOM；而上游 vLLM 在发布第一周内无法在 MI355X 上处理长上下文任务 [[S627]](../../../sources/bibliography.md#s627)。
+ROCm 比 CUDA 晚起步九年，但如今与 CUDA 一样每年发布 3–4 个功能版本 [[S586]](../../../sources/bibliography.md#s586)[[S525]](../../../sources/bibliography.md#s525)。ROCm 7.0（2025 年 9 月）新增了 AITER 调优算子、FP4/FP6 和 Windows 支持 [[S90064]](../../../sources/bibliography.md#s90064)。ROCm 10.0（2026 年 8 月）已通过 PyTorch 2.13、vLLM 0.27 和 SGLang 0.5.15 的验证 [[S586]](../../../sources/bibliography.md#s586)；随后又发布了 ROCm 10.1.0（2026-10-05）和 10.2.0（2026-11-18），大约每六周一个版本 [[S91033]](../../../sources/bibliography.md#s91033)。AMD 在吸引了 2,000 多名开发者参会的 Advancing AI 2026 上推出了 ROCm.ai 助手 [[S9518]](../../../sources/bibliography.md#s9518)[[S9519]](../../../sources/bibliography.md#s9519)。它还与 Anthropic 达成协议，使用 Claude 加速 ROCm 开发 🟡 [[S9538]](../../../sources/bibliography.md#s9538)。**最有力的论据：** 开源，且已进入所有重要框架的主代码树。**差距：** AMD 自家的引擎（ATOM）在某条[智能体（agentic）](../../glossary.md#agentic-ai)曲线的部分区间上，每 token 成本优于运行 vLLM 的 GB300 [NVL72](../../glossary.md#nvl72)，但很少有实验室在生产中运行 ATOM；而上游 vLLM 在发布第一周内无法在 MI355X 上处理长上下文任务 [[S627]](../../../sources/bibliography.md#s627)。
 
 > [!TIP]
 > **算例 —— 5 倍的每 token 差距意味着什么。** SemiAnalysis 发现，在每用户 150 tokens/s 的 GLM 5.3 上，英伟达每 token 成本最多比 MI355X 低 5 倍 [[S636]](../../../sources/bibliography.md#s636)。MI355X 的拥有成本约为每 GPU 小时 $1.50 [[S622]](../../../sources/bibliography.md#s622)。在吞吐量相同的前提下，要弥合 5 倍差距，每小时成本需降至约 $0.30。这就是 SemiAnalysis 得出“即使硬件免费也无法弥合差距”这一结论的原因 [[S627]](../../../sources/bibliography.md#s627)。在其他场景下，排名则会反转 [[S637]](../../../sources/bibliography.md#s637)。
@@ -61,7 +61,7 @@ ROCm 比 CUDA 晚起步九年，但如今与 CUDA 一样每年发布 3–4 个�
 
 ### AWS Neuron、华为 CANN、英特尔 oneAPI
 
-- **AWS：** TorchNeuron 是开源的原生 PyTorch 后端（在 Neuron 2.33 中进入公开 beta）。NKI 的编译器采用 Apache 2.0 许可，构建于 [MLIR](../../glossary.md#mlir) 之上 [[S9525]](../../../sources/bibliography.md#s9525)。
+- **AWS：** TorchNeuron 是开源的原生 PyTorch 后端（在 Neuron 2.33 中进入公开 beta）。NKI 的编译器采用 Apache 2.0 许可，构建于 [MLIR](../../glossary.md#mlir) 之上 [[S9525]](../../../sources/bibliography.md#s9525)。亚马逊正在收购 Decart 的优化软件栈及其团队，以改进 Trainium 软件，据报道价格约 $5.5–7.5B 🟡 [[S91084]](../../../sources/bibliography.md#s91084)。
 - **华为：** CANN 于 2025 年 8 月开源，配有 torch_npu、MindSpeed、triton-ascend 和 vllm-ascend 适配器。昇腾（Ascend）有公开记录的 DeepSeek-V4 首日支持 [[S9524]](../../../sources/bibliography.md#s9524)[[S592]](../../../sources/bibliography.md#s592)[[S581]](../../../sources/bibliography.md#s581)[[S633]](../../../sources/bibliography.md#s633)。出口管制使其成为中国的默认选择。
 - **英特尔：** [oneAPI](../../glossary.md#oneapi)/[SYCL](../../glossary.md#sycl) 归属 UXL 基金会，其创始成员包括 Arm、Google Cloud 和高通。该基金会 2026 年的计划从演示转向实用指南 [[S9526]](../../../sources/bibliography.md#s9526)[[S9527]](../../../sources/bibliography.md#s9527)。
 
@@ -153,3 +153,5 @@ quadrantChart
 - [**S90026**](../../../sources/bibliography.md#s90026) Maginative, *Anthropic secures 1M Google TPUs while keeping Amazon as primary training partner*, 2025-10. [Link](https://www.maginative.com/anthropic-secures-1m-google-tpus-while-keeping-amazon-as-primary-training-partner)
 - [**S90057**](../../../sources/bibliography.md#s90057) StorageReview, *Qualcomm unveils Dragonfly data center roadmap: C1000 CPU, AI300 accelerator and Modular acquisition*, 2026-06-24. [Link](https://www.storagereview.com/es/news/qualcomm-unveils-dragonfly-data-center-roadmap-c1000-cpu-ai300-accelerator-and-modular-acquisition)
 - [**S90064**](../../../sources/bibliography.md#s90064) The Register, *ROCm 7: AMD tries to catch CUDA with performance-boosting software*, 2025-09-17. [Link](https://www.theregister.com/2025/09/17/amd_rocm_7_chases_nvidia_cuda/)
+- [**S91033**](../../../sources/bibliography.md#s91033) AMD (ROCm documentation), *ROCm release history*, 2026-11-18. [Link](https://rocm.docs.amd.com/en/latest/release/versions.html)
+- [**S91084**](../../../sources/bibliography.md#s91084) TechCrunch, *Amazon's Decart acquisition is a bet on using software to narrow the silicon gap with Nvidia*, 2026-11-24. [Link](https://techcrunch.com/2026/11/24/amazons-decart-acquisition-is-a-bet-on-using-software-to-narrow-the-gap-with-nvidia-in-the-ai-chip-race/)

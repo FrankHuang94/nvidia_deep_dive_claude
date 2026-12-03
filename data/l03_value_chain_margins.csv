@@ -1,7 +1,7 @@
 company,role,period,metric,margin_pct,confidence,source_id,notes
 Micron,HBM / DRAM maker,FQ4 2026 (to 2026-09-03),gross,86.8,confirmed,S3533,GAAP gross margin; revenue $54.23B.
 SK hynix,HBM / DRAM maker,Q3 2026,operating,79.7,reported,S3502,"Preliminary: operating profit KRW 83.3T on revenue KRW 104.6T (~80%); gross margin is higher by definition."
-NVIDIA,GPU and system designer,Q2 FY2027,gross,75.0,confirmed,S405;S90012,GAAP gross margin.
+NVIDIA,GPU and system designer,Q3 FY2027,gross,74.8,confirmed,S91001,GAAP gross margin (75.0% in Q2 FY2027).
 Astera Labs,connectivity silicon (PCIe/CXL),Q3 2026 guidance,gross,72.0,reported,S3525,Company guidance of ~72% GAAP gross margin.
 TSMC,foundry + CoWoS packaging,Q3 2026,gross,66.4,confirmed,S3538,"Company-wide; advanced packaging ~10% of 2025 revenue (S3509)."
 Advantest,test equipment,FY2026 forecast (to 2027-03),operating,51.9,confirmed,S3521,Company forecast raised on SoC tester demand.

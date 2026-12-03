@@ -3,14 +3,14 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/13-ecosystem-gtm-and-capital/competition.md "English original")为准。
 
-<sub>第 13 层 · 生态、市场进入与资本 · 约 11 分钟阅读 · 最近核实：2026-11-05</sub>
+<sub>第 13 层 · 生态、市场进入与资本 · 约 11 分钟阅读 · 最近核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
 - **竞争的焦点在于谁为买方提供资金、培训和销售，而非芯片本身。** 英伟达拥有 ~6M [CUDA](../../glossary.md#cuda) 开发者、FY2026 >$30B 的[主权 AI](../../glossary.md#sovereign-ai) 收入，以及单季度 $48.6B 的[自由现金流](../../glossary.md#free-cash-flow) [[S528]](../../../sources/bibliography.md#s528)[[S90071]](../../../sources/bibliography.md#s90071)[[S403]](../../../sources/bibliography.md#s403)。
 - **资本火力严重失衡。** 2026 年 7 月，英伟达持有 ~$57B 的现金和债务证券，超过 AMD（$15.8B）、博通（Broadcom）（$24.0B）和高通（$7.7B）三者之和 [[S13500]](../../../sources/bibliography.md#s13500)[[S13501]](../../../sources/bibliography.md#s13501)[[S2516]](../../../sources/bibliography.md#s2516)[[S13503]](../../../sources/bibliography.md#s13503)。
 - **AMD 以股权而非现金支付。** OpenAI 持有最多 160M 股 AMD 股票的[认股权证](../../glossary.md#warrant)，随其部署 1 GW 至 6 GW 的 AMD GPU 逐步归属 [[S13506]](../../../sources/bibliography.md#s13506)；🟡 AMD 还计划向 Anthropic 投资最多 $5B，配套 2 GW 的 Helios [[S9538]](../../../sources/bibliography.md#s9538)。
-- **博通不出资也能赢单。** OpenAI 的 10 GW 定制加速器项目未披露任何供应商资本投入 [[S174]](../../../sources/bibliography.md#s174)，而博通在截至 2026 年 8 月的季度 AI 收入达到 $16.7B，约为英伟达数据中心收入的 ~19% [[S2516]](../../../sources/bibliography.md#s2516)[[S405]](../../../sources/bibliography.md#s405)。
+- **博通基本不出资也能赢单。** OpenAI 的 10 GW 定制加速器项目未披露任何供应商资本投入 [[S174]](../../../sources/bibliography.md#s174)，但 Anthropic 的 S-1 显示，博通除 $161.2B 的 TPU 设备租赁外，还提供了 $42.0B 的可转换票据额度 [[S91096]](../../../sources/bibliography.md#s91096)。博通在截至 2026 年 8 月的季度 AI 收入达到 $16.7B，约为英伟达数据中心收入的 ~19% [[S2516]](../../../sources/bibliography.md#s2516)[[S405]](../../../sources/bibliography.md#s405)。
 - **[Q5 · 最强挑战者]** [超大规模云厂商](../../glossary.md#hyperscaler)与博通主导的定制 [ASIC](../../glossary.md#asic) 联盟：在 OpenAI 已公布的 26 GW 中，英伟达仅占 10 GW；在四家大买方中合计约占 ~39%。
 - **英伟达的弱点：资金买到的是配额，而非排他性。** OpenAI 和 Anthropic 接受了英伟达的股权投资，却仍与 AMD、博通和谷歌签约 [[S13506]](../../../sources/bibliography.md#s13506)[[S174]](../../../sources/bibliography.md#s174)[[S655]](../../../sources/bibliography.md#s655)。
 
@@ -25,13 +25,13 @@
 | 谷歌（TPU） | 🟦 其云上的 [JAX](../../glossary.md#jax)/[XLA](../../glossary.md#xla) | 🟩 最高 $350k 云额度 | 🟥 国家级交易很少 | 🟦 持有 Anthropic 股权 | 🟥 主要是 Google Cloud |
 | AWS（Trainium） | 🟦 Neuron SDK | 🟩 Activate 云额度 | 🟦 出售云区域而非芯片 | 🟦 Anthropic、Rainier | 🟥 仅 AWS |
 | 微软（Maia） | 🟦 Maia 仅限内部 | 🟩 ~$150k Founders Hub | 🟦 主权云 | 🟦 Anthropic $5B，>$60B 新兴云服务商交易 | 🟥 仅 Azure |
-| 博通联盟 | 🟦 客户自有技术栈 | 🟥 无 | 🟥 无 | 🟥 无供应商资本 | 🟦 4–5 家巨头买方 |
+| 博通联盟 | 🟦 客户自有技术栈 | 🟥 无 | 🟥 无 | 🟦 向 Anthropic 提供租赁和 $42.0B 票据额度 | 🟦 4–5 家巨头买方 |
 | AMD | 🟥 [ROCm](../../glossary.md#rocm) 规模小得多 | 🟥 未发现 Inception 级计划 | 🟥 HUMAIN 500 MW | 🟦 认股权证与股权投资 | 🟨 相同的 OEM |
 | 英特尔 | 🟥 oneAPI 属小众 | 🟥 未发现 | 🟥 无 | 🟥 自身融资 ~$23B | 🟨 x86 OEM 覆盖广 |
 | 华为 | 🟦 [CANN](../../glossary.md#cann) 已开源 | 🟦 每年 30k 块开发板 | 🟦 中国优先 | 🟦 与国家方向一致 | 🟦 仅限中国 |
 | 高通 | 🟦 Modular 技术栈（2026 年 7 月完成收购） | 🟥 无此规模计划 | 🟥 HUMAIN 200 MW | 🟥 $7.7B 现金，净负债 | 🟦 Meta、HUMAIN |
 
-<sub>评级 = 竞争对手相对英伟达（🟩 竞争对手领先 · 🟨 持平 · 🟥 竞争对手落后 · 🟦 路线不同）。本资料库判断 🔴，依据 [[S13519]](../../../sources/bibliography.md#s13519)[[S13520]](../../../sources/bibliography.md#s13520)[[S90034]](../../../sources/bibliography.md#s90034)[[S90075]](../../../sources/bibliography.md#s90075)[[S12526]](../../../sources/bibliography.md#s12526)[[S174]](../../../sources/bibliography.md#s174)[[S9518]](../../../sources/bibliography.md#s9518)[[S13517]](../../../sources/bibliography.md#s13517)[[S13532]](../../../sources/bibliography.md#s13532)[[S13521]](../../../sources/bibliography.md#s13521)[[S13523]](../../../sources/bibliography.md#s13523)[[S9511]](../../../sources/bibliography.md#s9511)[[S90030]](../../../sources/bibliography.md#s90030)[[S13503]](../../../sources/bibliography.md#s13503)。</sub>
+<sub>评级 = 竞争对手相对英伟达（🟩 竞争对手领先 · 🟨 持平 · 🟥 竞争对手落后 · 🟦 路线不同）。本资料库判断 🔴，依据 [[S13519]](../../../sources/bibliography.md#s13519)[[S13520]](../../../sources/bibliography.md#s13520)[[S90034]](../../../sources/bibliography.md#s90034)[[S90075]](../../../sources/bibliography.md#s90075)[[S12526]](../../../sources/bibliography.md#s12526)[[S174]](../../../sources/bibliography.md#s174)[[S9518]](../../../sources/bibliography.md#s9518)[[S13517]](../../../sources/bibliography.md#s13517)[[S13532]](../../../sources/bibliography.md#s13532)[[S13521]](../../../sources/bibliography.md#s13521)[[S13523]](../../../sources/bibliography.md#s13523)[[S9511]](../../../sources/bibliography.md#s9511)[[S90030]](../../../sources/bibliography.md#s90030)[[S13503]](../../../sources/bibliography.md#s13503)[[S91096]](../../../sources/bibliography.md#s91096)。</sub>
 
 ```mermaid
 quadrantChart
@@ -67,9 +67,9 @@ quadrantChart
 
 ### 超大规模云厂商与博通主导的定制 ASIC 联盟：最强挑战者
 
-**拥有什么。** 谷歌向 Anthropic 供应最多 1M 颗 TPU（2026 年 >1 GW），并自 2027 年起追加多吉瓦规模，同时向 Meta 出租 Ironwood，并把 TPU 部署进客户的数据中心 [[S90026]](../../../sources/bibliography.md#s90026)[[S655]](../../../sources/bibliography.md#s655)[[S90025]](../../../sources/bibliography.md#s90025)[[S90027]](../../../sources/bibliography.md#s90027)。AWS 以 ~500k 颗 Trainium2 芯片建成了 Project Rainier；微软计划自 2027 年起部署多吉瓦的 Maia [[S90034]](../../../sources/bibliography.md#s90034)[[S90045]](../../../sources/bibliography.md#s90045)。博通还与 OpenAI 共同开发其 10 GW 项目（2026 年下半年至 2029 年）[[S174]](../../../sources/bibliography.md#s174)。
+**拥有什么。** 谷歌向 Anthropic 供应最多 1M 颗 TPU（2026 年 >1 GW），并自 2027 年起追加多吉瓦规模，同时向 Meta 出租 Ironwood，并把 TPU 部署进客户的数据中心 [[S90026]](../../../sources/bibliography.md#s90026)[[S655]](../../../sources/bibliography.md#s655)[[S90025]](../../../sources/bibliography.md#s90025)[[S90027]](../../../sources/bibliography.md#s90027)。据报道，Meta 即将从谷歌与黑石（Blackstone）的 TPU 合资企业 Crux AI 租用约 375 MW 的 TPU 算力（尚未签约）🟡 [[S91089]](../../../sources/bibliography.md#s91089)[[S91090]](../../../sources/bibliography.md#s91090)。AWS 以 ~500k 颗 Trainium2 芯片建成了 Project Rainier，Claude 如今运行在超过 100 万颗 Trainium2 上，亚马逊还计划自 2027 年底起在 AWS 之外销售 Trainium；微软计划自 2027 年起部署多吉瓦的 Maia [[S90034]](../../../sources/bibliography.md#s90034)[[S91077]](../../../sources/bibliography.md#s91077)[[S91082]](../../../sources/bibliography.md#s91082)[[S90045]](../../../sources/bibliography.md#s90045)。Anthropic 的 S-1 列出约 $900.9B 的算力承诺，其中包括博通 TPU 租赁 $161.2B、谷歌 ≥ $121.3B 和亚马逊 ≥ $110.0B [[S91096]](../../../sources/bibliography.md#s91096)。博通还与 OpenAI 共同开发其 10 GW 项目（2026 年下半年至 2029 年）[[S174]](../../../sources/bibliography.md#s174)。
 
-**最有力的论据。** 它掌握需求：超大规模云厂商同时是云服务商、芯片设计者和投资者，因此它可以资助一家实验室（微软向 Anthropic 投资最多 $5B [[S90075]](../../../sources/bibliography.md#s90075)）、向其出租算力，并引导其转向[自研芯片（captive silicon）](../../glossary.md#captive-silicon)，而无需为配额付费。
+**最有力的论据。** 它掌握需求：超大规模云厂商同时是云服务商、芯片设计者和投资者，因此它可以资助一家实验室（微软向 Anthropic 投资最多 $5B [[S90075]](../../../sources/bibliography.md#s90075)）、向其出租算力，并引导其转向[自研芯片（captive silicon）](../../glossary.md#captive-silicon)，而无需为配额付费。在 Anthropic 2026 年 11 月 IPO 时，谷歌、微软、AMD 和博通与英伟达一起参与了约 $26B 的 N 类股私募配售 🟡 [[S91024]](../../../sources/bibliography.md#s91024)。
 
 **差距缩小了多少。** 博通的 AI 收入从相当于英伟达数据中心收入的 ~11–14%（2024 年至 2026 年初），上升到截至 2026 年 8 月季度的 ~19%，下一季度指引为 $21.7B [[S2516]](../../../sources/bibliography.md#s2516)。
 
@@ -93,12 +93,12 @@ quadrantChart
 
 **英特尔**拥有最广泛的 [x86](../../glossary.md#x86) OEM 渠道，但需要 ~$23B 的外部资本，其中包括英伟达以 $5B 换取的 ~4% 股权；其晶圆代工业务取决于两家潜在 14A 客户自 2026 年下半年起的决定 🟡 [[S13532]](../../../sources/bibliography.md#s13532)[[S4009]](../../../sources/bibliography.md#s4009)[[S13531]](../../../sources/bibliography.md#s13531)。**华为**于 2025 年底开源了 CANN，每年资助 30,000 块开发板和 1,500 [PFLOPS](../../glossary.md#flops) 的开发者算力，并称外部开发者占 CANN 社区的 61% 🟡；未公布绝对人数 [[S13521]](../../../sources/bibliography.md#s13521)[[S13523]](../../../sources/bibliography.md#s13523)[[S9524]](../../../sources/bibliography.md#s9524)。**高通（仅基于公开信息）**拥有 AI200（2026 年）和 AI250（2027 年）机架、200 MW 的 HUMAIN 计划、以 Meta 为首个客户的 C1000 CPU（2028 年下半年）以及 AI300（2028 年）；它于 2026-07-29 完成了对 Modular 的全股票收购（据报道 ~$3.9B），并于 2025 年 12 月完成对 Alphawave 的收购 [[S90028]](../../../sources/bibliography.md#s90028)[[S90030]](../../../sources/bibliography.md#s90030)[[S90058]](../../../sources/bibliography.md#s90058)[[S90060]](../../../sources/bibliography.md#s90060)[[S9511]](../../../sources/bibliography.md#s9511)[[S90057]](../../../sources/bibliography.md#s90057)[[S4513]](../../../sources/bibliography.md#s4513)。
 
-![双面板柱状图。左图：最近一个季度末的现金及流动性证券：英伟达持有 $56.6B 现金和债务证券（2026 年 7 月），另有 $42.8B 上市公司股权；博通 $24.0B（2026 年 8 月）；AMD $15.8B（2026 年 9 月，债务 $7.1B）；高通 $7.7B（2026 年 9 月，债务 $15.1B）；三家同业合计约 $47B。右图：最近一个季度的自由现金流：英伟达 $48.6B（Q1 FY2027），博通 $13.7B，AMD 约 $2.6B，高通约 $1.9B（数据聚合平台估计）。](../../../assets/charts/13-deployable-capital-vs-peers.svg)
+![双面板柱状图。左：最近季度末的现金及流动性证券：英伟达现金及债务证券 $56.6B（2026 年 7 月），另有 $42.8B 上市公司股权；博通 $24.0B（2026 年 8 月）；AMD $15.8B（2026 年 9 月，债务 $7.1B）；高通 $7.7B（2026 年 9 月，债务 $15.1B），三家同行合计约 $47B。右：最近一个季度的自由现金流：英伟达 $43.8B（Q3 FY2027），博通 $13.7B，AMD 约 $2.6B，高通约 $1.9B（数据聚合商估计）。](../../../assets/charts/13-deployable-capital-vs-peers.svg)
 
 ![2022–2024 年研发支出分组柱状图：英伟达从 $7.3B 增至 $12.9B，2024 年 AMD 为 $6.5B、博通 $9.3B（含 VMware）、英特尔 $16.5B；英伟达 FY2026 $18.5B 的研发支出未在图中显示。](../../../assets/charts/13-rd-expense-vs-peers.svg)
 
 > [!NOTE]
-> **🐂 看多观点。** 只有英伟达同时是开发者平台、主权合作伙伴和融资方；其一个季度的自由现金流就超过同业的现金总和，其融资平台还计划为客户撬动 >$500B 的第三方资本 [[S403]](../../../sources/bibliography.md#s403)[[S12528]](../../../sources/bibliography.md#s12528)。
+> **🐂 看多观点。** 只有英伟达同时是开发者平台、主权合作伙伴和融资方；其一个季度的自由现金流（Q1 FY2027 为 $48.6B，Q3 为 $43.8B）就与同业的现金总和（约 $47B）大致相当，其融资平台还计划为客户撬动 >$500B 的第三方资本 [[S403]](../../../sources/bibliography.md#s403)[[S91027]](../../../sources/bibliography.md#s91027)[[S12528]](../../../sources/bibliography.md#s12528)。
 
 > [!WARNING]
 > **🐻 看空观点。** 最大的买方拿了英伟达的钱，照样多源采购：定制芯片在 OpenAI 占 10 GW，AMD 在 Anthropic 的份额不断扩大，博通的 AI 收入已相当于英伟达数据中心收入的 ~19% [[S174]](../../../sources/bibliography.md#s174)[[S9538]](../../../sources/bibliography.md#s9538)[[S2516]](../../../sources/bibliography.md#s2516)。每一笔股权投资还会招致[循环融资](../../glossary.md#circular-financing)和反垄断方面的质疑（[路线图](roadmap.md)）。
@@ -168,3 +168,10 @@ quadrantChart
 - [**S90071**](../../../sources/bibliography.md#s90071) Crypto Briefing, *Nvidia CFO emphasizes neutral partnership with AI customers as company diversifies beyond hyperscalers*, 2026. [Link](https://cryptobriefing.com/nvidia-cfo-neutral-ai-partnership/)
 - [**S90072**](../../../sources/bibliography.md#s90072) Unite.AI, *Nvidia's AI sector equity stakes grow, SEC filing shows*, 2026-08. [Link](https://unite.ai/nvidias-ai-sector-equity-stakes-grow-sec-filing-shows)
 - [**S90075**](../../../sources/bibliography.md#s90075) Windows Central, *NVIDIA joins Microsoft's push on Claude — piling billions into Anthropic's future*, 2025-11-18. [Link](https://www.windowscentral.com/microsoft/nvidia-joins-microsofts-push-on-claude-piling-billions-into-anthropics-future)
+- [**S91024**](../../../sources/bibliography.md#s91024) Futurum Group, *Anthropic IPO makes its biggest suppliers shareholders*, 2026-11-19. [Link](https://futurumgroup.com/insights/anthropic-ipo-makes-its-biggest-suppliers-shareholders/)
+- [**S91027**](../../../sources/bibliography.md#s91027) MarketScreener (copy of NVIDIA CFO commentary) (Colette Kress), *NVIDIA: Third Quarter 2027 CFO Commentary*, 2026-11-17. [Link](https://www.marketscreener.com/news/nvidia-third-quarter-2027-cfo-commentary-ce785edcdc81f420)
+- [**S91077**](../../../sources/bibliography.md#s91077) Amazon, *AWS Trainium3SR AI inference chip (re:Invent 2026 explainer)*, 2026-12-01. [Link](https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip)
+- [**S91082**](../../../sources/bibliography.md#s91082) TechTimes, *Amazon Commits to Selling Trainium Chips Outside AWS*, 2026-10-30. [Link](https://www.techtimes.com/articles/329735/20261030/amazon-commits-selling-trainium-chips-outside-aws-late-2027-target-set.htm)
+- [**S91089**](../../../sources/bibliography.md#s91089) The Next Web, *Meta nears deals worth tens of billions to rent Google's AI chips*, 2026-12-02. [Link](https://thenextweb.com/news/meta-google-tpu-crux-ai-blackstone-lease-bloomberg)
+- [**S91090**](../../../sources/bibliography.md#s91090) TipRanks, *Alphabet and Blackstone secure $22B for Crux AI Google TPU buildout*, 2026-12-02. [Link](https://www.tipranks.com/news/alphabet-googl-and-blackstone-bx-secure-22b-for-crux-ai-google-tpu-buildout)
+- [**S91096**](../../../sources/bibliography.md#s91096) U.S. SEC (EDGAR), *Anthropic, PBC Form S-1/A (Amendment No. 3)*, 2026-11-17. [Link](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm)

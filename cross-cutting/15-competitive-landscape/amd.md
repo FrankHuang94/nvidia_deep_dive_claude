@@ -1,15 +1,15 @@
 # AMD — the merchant challenger
 
-<sub>Cross-cutting 15 · Competitive landscape · AMD Instinct, ROCm, Helios · ~16 min read · Last verified: 2026-11-05</sub>
+<sub>Cross-cutting 15 · Competitive landscape · AMD Instinct, ROCm, Helios · ~16 min read · Last verified: 2026-12-03</sub>
 
 ## ⚡ The Executive Take
 
 - **On paper AMD has caught up.** Every Instinct GPU since the MI300X has matched or beaten NVIDIA's same-year flagship on [HBM](../../glossary.md#hbm) capacity and dense FP8 (repo comparison) [[S15014]](../../sources/bibliography.md#s15014). The MI455X lists 432 GB of [HBM4](../../glossary.md#hbm4) at 23.3 TB/s and 20 [PFLOPS](../../glossary.md#flops) FP8 (basis unstated) against Rubin's 288 GB, 19.2 TB/s and 17.5 PFLOPS [[S144]](../../sources/bibliography.md#s144)[[S90093]](../../sources/bibliography.md#s90093)[[S33005]](../../sources/bibliography.md#s33005)[[S90006]](../../sources/bibliography.md#s90006).
 - **AMD now sells a rack, not just a GPU.** [Helios](../../glossary.md#amd-helios) joins 72 MI455X with EPYC "Venice" CPUs and Pensando NICs: 2.9 EF [FP4](../../glossary.md#fp4), 1.4 EF FP8 and 31 TB of HBM4. It is in production, with first shipments from ~end Q3 2026 (🟢/🟡) [[S90021]](../../sources/bibliography.md#s90021)[[S90020]](../../sources/bibliography.md#s90020). Its design team came with [ZT Systems](../../glossary.md#zt-systems) ($4.9B, closed March 2025) [[S8527]](../../sources/bibliography.md#s8527).
 - **Frontier buyers committed up to 14 GW.** OpenAI (6 GW) and Meta (6 GW) were paid partly in AMD [warrants](../../glossary.md#warrant); Anthropic added up to 2 GW [[S24000]](../../sources/bibliography.md#s24000)[[S24004]](../../sources/bibliography.md#s24004)[[S9538]](../../sources/bibliography.md#s9538). At $10–20B of hardware per GW that is ~$140–280B over several years (Est.) [[S15014]](../../sources/bibliography.md#s15014).
-- **Revenue is growing fast but the gap is wider.** Data Center revenue grew +107% y/y in Q2 2026 and +97% in Q3 [[S543]](../../sources/bibliography.md#s543)[[S542]](../../sources/bibliography.md#s542). Yet NVIDIA's data-center revenue went from 3.3× AMD's in early 2023 to ~13× in mid-2026 (repo calculation) [[S450]](../../sources/bibliography.md#s450)[[S405]](../../sources/bibliography.md#s405).
-- **Software is the binding constraint.** [ROCm](../../glossary.md#rocm) went from 7.0 (September 2025) to 10.0 (August 2026) [[S586]](../../sources/bibliography.md#s586). Even so, DeepSeek-V4-Pro needed 27 days to serve usefully on MI355X against day 0 on CUDA [[S633]](../../sources/bibliography.md#s633).
-- **Biggest weakness:** no field record at rack scale. NVIDIA is on its third NVL72 generation; Helios is AMD's first, and one analyst expected first production tokens on MI455X racks only in Q2 2027 (🟡) [[S624]](../../sources/bibliography.md#s624).
+- **Revenue is growing fast but the gap is wider.** Data Center revenue grew +107% y/y in Q2 2026 and +97% in Q3, to a record $8.5B; AMD guides Q4 revenue to ~$17B ± 3 % [[S543]](../../sources/bibliography.md#s543)[[S542]](../../sources/bibliography.md#s542)[[S91030]](../../sources/bibliography.md#s91030). Yet NVIDIA's data-center revenue went from 3.3× AMD's in early 2023 to ~12.6× in Q3 2026 ($107.6B vs $8.5B, repo calculation) [[S450]](../../sources/bibliography.md#s450)[[S91002]](../../sources/bibliography.md#s91002)[[S91030]](../../sources/bibliography.md#s91030).
+- **Software is the binding constraint.** [ROCm](../../glossary.md#rocm) went from 7.0 (September 2025) to 10.0 (August 2026) and 10.2 (November 2026), now on a roughly six-week cadence [[S586]](../../sources/bibliography.md#s586)[[S91033]](../../sources/bibliography.md#s91033). Even so, DeepSeek-V4-Pro needed 27 days to serve usefully on MI355X against day 0 on CUDA [[S633]](../../sources/bibliography.md#s633).
+- **Biggest weakness:** almost no field record at rack scale. NVIDIA is on its third NVL72 generation; Helios is AMD's first. AMD says five customers already run workloads on first Helios racks [[S91030]](../../sources/bibliography.md#s91030), but volume is a 2027 event: TensorWave's 457 MW for OpenAI starts in H1 2027 [[S91032]](../../sources/bibliography.md#s91032), and one analyst expected first production tokens on MI455X racks only in Q2 2027 (🟡) [[S624]](../../sources/bibliography.md#s624).
 
 ![Three grouped-bar panels comparing AMD Instinct GPUs with NVIDIA's same-year flagship. Dense FP8: MI300X 2.6 vs H100 2.0 PFLOPS (2023), MI325X 2.6 vs H200 2.0 (2024), MI355X 5.0 vs GB300 5.0 (2025), MI455X 20 vs Rubin 17.5 (2026, AMD basis unstated). HBM capacity: 192 vs 80 GB, 256 vs 141, 288 vs 288 and 432 vs 288. HBM bandwidth: 5.3 vs 3.35 TB/s, 6.0 vs 4.8, 8.0 vs 8.0 and 23.3 vs 19.2 after NVIDIA's 2026 Rubin revision. AMD's gap to NVIDIA is therefore not on the spec sheet but in software, racks and revenue.](../../assets/charts/15-amd-instinct-vs-nvidia-generations.svg)
 
@@ -98,7 +98,7 @@ ZT Systems supplied the rack-design skills. AMD paid $4.9B, closed the deal on 2
 > [!TIP]
 > **Worked example — what AMD paid for rack know-how.** Net cost = $4.9B − $2.25B − $0.3B = **$2.35B**, or $1.9B if the full earn-out is paid [[S5527]](../../sources/bibliography.md#s5527). That is ~7% of AMD's ~$34B annualized Data Center revenue (Q3 2026, Est.) [[S15014]](../../sources/bibliography.md#s15014). It underpins up to 14 GW of commitments, worth ~$140–280B over several years (Est.) [[S15014]](../../sources/bibliography.md#s15014). **Conclusion:** for a challenger, a proven rack-integration team is worth far more than its asset value, a pattern NVIDIA set with Mellanox ([CS1](../../case-studies/CS1-mellanox-the-best-deal.md)).
 
-Timing is the open question. AMD says Helios is in production, shipping from ~end Q3 2026, with OpenAI's large-scale deployment from Q4 2026 [[S90020]](../../sources/bibliography.md#s90020)[[S90021]](../../sources/bibliography.md#s90021). AMD denied a February 2026 report of an MI455X slip [[S2521]](../../sources/bibliography.md#s2521)[[S2524]](../../sources/bibliography.md#s2524). SemiAnalysis expected first production tokens only in Q2 2027 (🟡) [[S624]](../../sources/bibliography.md#s624). The repo treats volume Helios as a 2027 event.
+Timing is the open question. AMD says Helios is in production, shipping from ~end Q3 2026, with OpenAI's large-scale deployment from Q4 2026 [[S90020]](../../sources/bibliography.md#s90020)[[S90021]](../../sources/bibliography.md#s90021). AMD denied a February 2026 report of an MI455X slip [[S2521]](../../sources/bibliography.md#s2521)[[S2524]](../../sources/bibliography.md#s2524). SemiAnalysis expected first production tokens only in Q2 2027 (🟡) [[S624]](../../sources/bibliography.md#s624). By November AMD said Anthropic, Meta, Microsoft, OpenAI and OCI were running workloads on first Helios racks [[S91030]](../../sources/bibliography.md#s91030). Microsoft has energised its first rack in a lab for validation, not production [[S91092]](../../sources/bibliography.md#s91092), and HPE says its validated Helios rack is available, though some coverage says such racks are not yet shipping (🟡) [[S91034]](../../sources/bibliography.md#s91034). The repo still treats volume Helios as a 2027 event.
 
 ## The OpenAI and Meta warrant deals
 
@@ -109,8 +109,9 @@ AMD's commercial breakthrough was an [equity-for-capacity](../../glossary.md#equ
 | OpenAI (2025-10-06) | Up to 6 GW, MI450 from H2 2026 | Warrant, 160M shares | 🟢 Ramp from Q4 2026 | [[S24000]](../../sources/bibliography.md#s24000)[[S90021]](../../sources/bibliography.md#s90021) |
 | Oracle (2025-10) | 50,000 MI450 | Purchase | 🟢 From 2026 | [[S90022]](../../sources/bibliography.md#s90022) |
 | Meta (2026-02-24) | Up to 6 GW, custom MI450 first | Warrant, 160M shares | 🟢 First GW H2 2026 | [[S24004]](../../sources/bibliography.md#s24004) |
-| Anthropic (2026) | Up to 2 GW of Helios | AMD invests up to $5B | 🟡 Reported | [[S9538]](../../sources/bibliography.md#s9538)[[S538]](../../sources/bibliography.md#s538) |
-| Microsoft Azure | First major Helios deployment | — | 🟡 Reported | [[S90024]](../../sources/bibliography.md#s90024) |
+| Anthropic (2026) | Up to 2 GW of Helios | AMD invests up to $5B | 🟡 Reported; S-1 lists Helios supply with no fixed amount | [[S9538]](../../sources/bibliography.md#s9538)[[S538]](../../sources/bibliography.md#s538)[[S91096]](../../sources/bibliography.md#s91096) |
+| Microsoft Azure | First Helios rack energised in a lab (2026-11-23); at-scale inference deployment planned | — | 🟢 Validation; no rack count or GA date | [[S90024]](../../sources/bibliography.md#s90024)[[S91092]](../../sources/bibliography.md#s91092) |
+| TensorWave for OpenAI (2026-11-16) | 457 MW of MI455X/Helios over six years (not stated whether inside OpenAI's 6 GW) | Capacity contract (value undisclosed) | 🟢 First capacity H1 2027, full ~early 2028 | [[S91032]](../../sources/bibliography.md#s91032) |
 
 ![Two panels. Left: AMD's announced gigawatt commitments are OpenAI 6 GW (Oct 2025), Meta 6 GW (Feb 2026) and Anthropic up to 2 GW (2026), 14 GW in total, all maximums tied to deployment. Right: at a repo scenario of $10B, $15B or $20B of AMD hardware per GW, 14 GW implies about $140B, $210B or $280B of revenue over several years, compared with AMD's Data Center segment run-rate of about $34B a year (Q3 2026 annualized, including server CPUs): roughly 4 to 8 years of today's business.](../../assets/charts/15-amd-gigawatt-commitments.svg)
 
@@ -121,9 +122,9 @@ AMD's commercial breakthrough was an [equity-for-capacity](../../glossary.md#equ
 
 ## Financials: growing fast, falling further behind in dollars
 
-AMD's Data Center segment (including EPYC CPUs and Pensando NICs) grew from $6.5B in 2023 to $12.6B in 2024 and ~$16.7B in 2025 [[S450]](../../sources/bibliography.md#s450). In 2026 it reported $5.8B in Q1 (+57%), $6.7B in Q2 (+107%) and +97% in Q3 (~$8.55B, repo estimate from the growth rate) [[S24009]](../../sources/bibliography.md#s24009)[[S543]](../../sources/bibliography.md#s543)[[S542]](../../sources/bibliography.md#s542). AMD does not disclose Instinct revenue; it said data-center GPU revenue exceeded $5B in 2024 [[S663]](../../sources/bibliography.md#s663).
+AMD's Data Center segment (including EPYC CPUs and Pensando NICs) grew from $6.5B in 2023 to $12.6B in 2024 and ~$16.7B in 2025 [[S450]](../../sources/bibliography.md#s450). In 2026 it reported $5.8B in Q1 (+57%), $6.7B in Q2 (+107%) and a record $8.546B in Q3 (+97%) [[S24009]](../../sources/bibliography.md#s24009)[[S543]](../../sources/bibliography.md#s543)[[S542]](../../sources/bibliography.md#s542)[[S91030]](../../sources/bibliography.md#s91030). AMD guides Q4 revenue to ~$17B ± 3 %, with Data Center up ~50 % q/q, and expects 2027 revenue growth above 80 % (🟡, call summaries) [[S91030]](../../sources/bibliography.md#s91030)[[S91031]](../../sources/bibliography.md#s91031). AMD does not disclose Instinct revenue; it said data-center GPU revenue exceeded $5B in 2024 [[S663]](../../sources/bibliography.md#s663).
 
-![Two-panel chart, calendar 2023-Q1 to 2026-Q3. Left: AMD's Data Center segment revenue rose from $1.3B to $8.6B a quarter (2026-Q3 is a repo estimate from AMD's +97% y/y), about 6.6 times, while NVIDIA's Data Center revenue rose from $4.3B to $89.0B (2026-Q2). Right: NVIDIA's data-center revenue was 3.3 times AMD's in 2023-Q1, 9.2 times in 2024-Q4 and 13.3 times in 2026-Q2: the second source has not yet narrowed the revenue gap. AMD's figure includes EPYC server CPUs, so its GPU-only gap is larger.](../../assets/charts/CS4-amd-vs-nvidia-dc-revenue.svg)
+![Two-panel chart, calendar 2023-Q1 to 2026-Q3. Left: AMD's Data Center segment revenue rose from $1.3B to $8.5B a quarter (2026-Q3 as reported), about 6.6 times, while NVIDIA's Data Center revenue rose from $4.3B to $107.6B (2026-Q3). Right: NVIDIA's data-center revenue was 3.3 times AMD's in 2023-Q1, 9.2 times in 2024-Q4 and 12.6 times in 2026-Q3: the second source has not yet narrowed the revenue gap. AMD's figure includes EPYC server CPUs, so its GPU-only gap is larger.](../../assets/charts/CS4-amd-vs-nvidia-dc-revenue.svg)
 
 ![Grouped bar chart of data-center revenue 2022–2025: NVIDIA rose from $15B to $194B; AMD Data Center from $6.0B to $16.7B; Broadcom AI semiconductors reached $20.2B; Intel DCAI fell from $19.2B to $12.8B (partly re-segmentation); Marvell data center $4.2B.](../../assets/charts/18-nvidia-vs-peers-dc-revenue.svg)
 
@@ -138,7 +139,7 @@ At its November 2025 Financial Analyst Day AMD targeted, over three to five year
 
 | Layer | Verdict vs NVIDIA | Reason |
 |---|---|---|
-| 02 GPU silicon | 🟨 Parity | MI355X matches B200 on MLPerf Llama 2 70B (12,935 vs 12,994 tokens/s) [[S602]](../../sources/bibliography.md#s602) |
+| 02 GPU silicon | 🟨 Parity | MI355X matches B200 on MLPerf Llama 2 70B (12,935 vs 12,994 tokens/s) [[S602]](../../sources/bibliography.md#s602); in MLPerf Training v6.1 AMD says MI355X trails B300 by 4.7–7.4 % on two tests (🟡) [[S91068]](../../sources/bibliography.md#s91068)[[S91070]](../../sources/bibliography.md#s91070) |
 | 03 Memory, packaging, supply | 🟥 Behind | Leads on HBM per GPU but holds a much smaller CoWoS and HBM allocation [[S379]](../../sources/bibliography.md#s379) |
 | 04 CPU | 🟩 Leads | EPYC (Venice, up to 256 cores) is the most common x86 AI host [[S4028]](../../sources/bibliography.md#s4028) |
 | 05 Scale-up | 🟥 Behind today (🟦 on paper) | 8-GPU Infinity Fabric until Helios; 3.6 vs 3.0 TB/s per GPU on paper [[S5522]](../../sources/bibliography.md#s5522)[[S90007]](../../sources/bibliography.md#s90007) |
@@ -160,14 +161,14 @@ At its November 2025 Financial Analyst Day AMD targeted, over three to five year
 
 **How much the gap has closed.**
 
-| Measure | Then | Now (Nov 2026) | Source |
+| Measure | Then | Now (Dec 2026) | Source |
 |---|---|---|---|
 | HBM per GPU vs NVIDIA flagship | 192 vs 80 GB (2023) | 432 vs 288 GB | [[S141]](../../sources/bibliography.md#s141)[[S144]](../../sources/bibliography.md#s144)[[S33005]](../../sources/bibliography.md#s33005) |
 | Single-node fine-tuning, 8 GPUs | MI300X ~28–29 min (2025) vs ~5.6 for GB300 | MI355X 8.3 vs 5.6 min: 1.5× | [[S609]](../../sources/bibliography.md#s609) |
 | Software lag on a new model | Years | 26 days (DeepSeek-V4-Pro) | [[S633]](../../sources/bibliography.md#s633) |
 | Scale-up domain | 8 GPUs | 72 GPUs (Helios) | [[S226]](../../sources/bibliography.md#s226) |
 | Share of AI silicon revenue | ~0.9% (2023, Est.) | ~3% (2025, Est.) | [[S15014]](../../sources/bibliography.md#s15014) |
-| NVIDIA ÷ AMD data-center revenue | 3.3× (2023-Q1) | ~13× (2026-Q2) | [[S450]](../../sources/bibliography.md#s450)[[S405]](../../sources/bibliography.md#s405) |
+| NVIDIA ÷ AMD data-center revenue | 3.3× (2023-Q1) | ~12.6× (2026-Q3) | [[S450]](../../sources/bibliography.md#s450)[[S91002]](../../sources/bibliography.md#s91002)[[S91030]](../../sources/bibliography.md#s91030) |
 
 The hardware gap has closed; the software gap has narrowed from years to weeks; the revenue gap has widened.
 
@@ -175,7 +176,7 @@ The hardware gap has closed; the software gap has narrowed from years to weeks; 
 > **🐂 Bull view (for AMD).** AMD is the only rival with a merchant GPU, a rack, a CPU and NICs, and it now ships them on NVIDIA's annual cadence. With 14 GW committed and HBM leadership, it needs only a few points of a ~$436B pool (2026E) to double its AI business: each point is ~$4.4B (Est.) [[S15014]](../../sources/bibliography.md#s15014). Its FAD target of >80% a year would take Instinct past ~$100B by 2030 (repo arithmetic) [[S15012]](../../sources/bibliography.md#s15012).
 
 > [!WARNING]
-> **🐻 Bear view (for AMD).** Specs are not deployments. Helios is unproven at scale, ROCm still loses weeks on every new model, and the revenue gap to NVIDIA widened to ~13× [[S633]](../../sources/bibliography.md#s633)[[S405]](../../sources/bibliography.md#s405). The warrant deals tie 2027–28 revenue to two customers' financing and dilute owners by up to ~20% [[S24003]](../../sources/bibliography.md#s24003). If MI450 underdelivers, OpenAI and Meta can simply deploy fewer gigawatts.
+> **🐻 Bear view (for AMD).** Specs are not deployments. Helios is unproven at scale, ROCm still loses weeks on every new model, and the revenue gap to NVIDIA widened to ~12.6× [[S633]](../../sources/bibliography.md#s633)[[S91002]](../../sources/bibliography.md#s91002)[[S91030]](../../sources/bibliography.md#s91030). The warrant deals tie 2027–28 revenue to two customers' financing and dilute owners by up to ~20% [[S24003]](../../sources/bibliography.md#s24003). If MI450 underdelivers, OpenAI and Meta can simply deploy fewer gigawatts.
 
 ## 🎯 Corp Dev Lens
 
@@ -262,3 +263,13 @@ The hardware gap has closed; the software gap has narrowed from years to weeks; 
 - [**S90064**](../../sources/bibliography.md#s90064) The Register, *ROCm 7: AMD tries to catch CUDA with performance-boosting software*, 2025-09-17. [Link](https://www.theregister.com/2025/09/17/amd_rocm_7_chases_nvidia_cuda/)
 - [**S90075**](../../sources/bibliography.md#s90075) Windows Central, *NVIDIA joins Microsoft's push on Claude — piling billions into Anthropic's future*, 2025-11-18. [Link](https://www.windowscentral.com/microsoft/nvidia-joins-microsofts-push-on-claude-piling-billions-into-anthropics-future)
 - [**S90093**](../../sources/bibliography.md#s90093) Tom's Hardware, *AMD takes the wraps off its Instinct MI455X AI accelerator: CDNA 5 and Helios rack-scale architecture*, 2026. [Link](https://www.tomshardware.com/pc-components/gpus/amd-takes-the-wraps-off-its-instinct-mi455x-ai-accelerator-cdna-5-and-helios-rack-scale-architecture-combine-to-take-the-fight-to-nvidia-in-the-data-center)
+- [**S91002**](../../sources/bibliography.md#s91002) U.S. SEC (EDGAR), *NVIDIA Form 8-K exhibit: Q3 FY2027 press release*, 2026-11-17. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000088/q3fy27pr.htm)
+- [**S91030**](../../sources/bibliography.md#s91030) AMD Newsroom, *AMD Reports Third Quarter 2026 Financial Results*, 2026-11-03. [Link](https://newsroom.amd.com/news/amd-reports-third-quarter-2026-earnings/)
+- [**S91031**](../../sources/bibliography.md#s91031) Benzinga, *Advanced Micro Devices Q3 2026 Earnings Call Transcript*, 2026-11-03. [Link](https://www.benzinga.com/news/26/11/62849372/advanced-micro-devices-q3-2026-earnings-call-transcript)
+- [**S91032**](../../sources/bibliography.md#s91032) TensorWave, *TensorWave to Provide OpenAI with 457 Megawatts of AMD-Powered AI Infrastructure*, 2026-11-16. [Link](https://tensorwave.com/blog/tensorwave-to-provide-openai-with-457-megawatts-of-amd-powered-ai-infrastructure)
+- [**S91033**](../../sources/bibliography.md#s91033) AMD (ROCm documentation), *ROCm release history*, 2026-11-18. [Link](https://rocm.docs.amd.com/en/latest/release/versions.html)
+- [**S91034**](../../sources/bibliography.md#s91034) HPE Newsroom, *HPE and AMD accelerate open, at-scale AI infrastructure solutions*, 2026-12-02. [Link](https://hpe.com/us/en/newsroom/press-release/2026/12/hpe-and-amd-accelerate-open-at-scale-ai-infrastructure-solutions.html)
+- [**S91068**](../../sources/bibliography.md#s91068) MLCommons, *MLPerf Training v6.1 Results: Record Participation*, 2026-11-16. [Link](https://mlcommons.org/2026/11/mlperf-training-v6-1-results/)
+- [**S91070**](../../sources/bibliography.md#s91070) NVIDIA Blog, *NVIDIA Sweeps MLPerf Training and Endpoints…*, 2026-11-23. [Link](https://blogs.nvidia.com/blog/mlperf-training-endpoints-vera-rubin/)
+- [**S91092**](../../sources/bibliography.md#s91092) AMD Newsroom, *Microsoft Running Workload Validation with AMD Helios Rackscale Solution*, 2026-11-23. [Link](https://newsroom.amd.com/news/microsoft-running-workload-validation-amd-helios-rackscale-solution/)
+- [**S91096**](../../sources/bibliography.md#s91096) U.S. SEC (EDGAR), *Anthropic, PBC Form S-1/A (Amendment No. 3)*, 2026-11-17. [Link](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm)

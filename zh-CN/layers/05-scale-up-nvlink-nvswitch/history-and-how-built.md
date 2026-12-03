@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/05-scale-up-nvlink-nvswitch/history-and-how-built.md "English original")为准。
 
-<sub>第 05 层 · 纵向扩展（NVLink、NVSwitch）· 约 11 分钟阅读 · 最后核实：2026-11-05</sub>
+<sub>第 05 层 · 纵向扩展（NVLink、NVSwitch）· 约 11 分钟阅读 · 最后核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
@@ -80,7 +80,7 @@ NVLink 5 交换芯片有 72 个端口 [[S207]](../../../sources/bibliography.md#
 
 ## 复制成本
 
-**[Q6 · 复制成本]** [UALink](../../glossary.md#ualink) 是最好的自然实验：AMD、博通（Broadcom）、思科（Cisco）、谷歌、慧与（HPE）、英特尔（Intel）、Meta 和微软于 2024 年 5 月成立该联盟 [[S5519]](../../../sources/bibliography.md#s5519)，于 2025 年 4 月和 2026 年 4 月发布规范，预计 2027 年推出产品 🟡 [[S573]](../../../sources/bibliography.md#s573)[[S574]](../../../sources/bibliography.md#s574)[[S90051]](../../../sources/bibliography.md#s90051)，成员已超过 65 家 [[S5521]](../../../sources/bibliography.md#s5521)。交易为各个部件标出了价格：Upscale AI 为一颗 UALink 交换芯片融资 $200M [[S5506]](../../../sources/bibliography.md#s5506)；高通为 Alphawave 的 SerDes IP 支付约 $2.4B [[S4514]](../../../sources/bibliography.md#s4514)；AMD 以 $4.9B 收购 ZT Systems（2024 年 8 月），保留其机架设计团队，并以最高约 $3B 将制造业务转售给 Sanmina [[S5527]](../../../sources/bibliography.md#s5527)；Helios 大约两年后出货 [[S90020]](../../../sources/bibliography.md#s90020)。
+**[Q6 · 复制成本]** [UALink](../../glossary.md#ualink) 是最好的自然实验：AMD、博通（Broadcom）、思科（Cisco）、谷歌、慧与（HPE）、英特尔（Intel）、Meta 和微软于 2024 年 5 月成立该联盟 [[S5519]](../../../sources/bibliography.md#s5519)，于 2025 年 4 月和 2026 年 4 月发布规范，预计 2027 年推出产品 🟡 [[S573]](../../../sources/bibliography.md#s573)[[S574]](../../../sources/bibliography.md#s574)[[S90051]](../../../sources/bibliography.md#s90051)，成员已超过 65 家 [[S5521]](../../../sources/bibliography.md#s5521)；然而美满电子（Marvell）现称专用 UALink 交换机已无市场，正把客户转向基于以太网的 UALink 🟡 [[S91074]](../../../sources/bibliography.md#s91074)。交易为各个部件标出了价格：Upscale AI 为一颗 UALink 交换芯片融资 $200M [[S5506]](../../../sources/bibliography.md#s5506)；高通为 Alphawave 的 SerDes IP 支付约 $2.4B [[S4514]](../../../sources/bibliography.md#s4514)；AMD 以 $4.9B 收购 ZT Systems（2024 年 8 月），保留其机架设计团队，并以最高约 $3B 将制造业务转售给 Sanmina [[S5527]](../../../sources/bibliography.md#s5527)；Helios 大约两年后出货 [[S90020]](../../../sources/bibliography.md#s90020)。
 
 | 构建模块 | 竞争对手的最快路径 | 时间 | 金额（依据） | 人才 |
 |---|---|---|---|---|
@@ -149,3 +149,4 @@ NVLink 5 交换芯片有 72 个端口 [[S207]](../../../sources/bibliography.md#
 - [**S5527**](../../../sources/bibliography.md#s5527) Evertiq, *AMD completes sale of ZT Systems manufacturing unit to Sanmina*, 2025-10-27. [Link](https://evertiq.com/design/2025-10-27-amd-completes-sale-of-zt-systems-manufacturing-unit-to-sanmina)
 - [**S90020**](../../../sources/bibliography.md#s90020) Shacknews, *AMD Helios AI rack system on track for initial shipments in Q3 2026*, 2026. [Link](https://www.shacknews.com/article/150249/amd-helios-ai-system-shipping-q3-2026)
 - [**S90051**](../../../sources/bibliography.md#s90051) SDxCentral, *UALink Consortium takes another swing at Nvidia's NVLink supremacy with specification 2.0*, 2026-04. [Link](https://www.sdxcentral.com/news/ualink-consortium-takes-another-swing-at-nvidias-nvlink-supremacy-with-specification-20/)
+- [**S91074**](../../../sources/bibliography.md#s91074) 24/7 Wall St., *Astera Labs Stock Sinks After Marvell's CEO Says There's "No Longer a Market" for UALink Switches*, 2026-12-01. [Link](https://247wallst.com/investing/2026/12/02/astera-labs-stock-sinks-after-marvells-ceo-says-theres-no-longer-a-market-for-ualink-switches/)

@@ -3,14 +3,14 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/04-cpu-grace-vera/index.md "English original")为准。
 
-<sub>第 04 层（共 12 层）· AI 系统中的主机 CPU、CPU–GPU 互连与 CPU 内存 · 阅读约 7 分钟 · 最近核实：2026-11-05</sub>
+<sub>第 04 层（共 12 层）· AI 系统中的主机 CPU、CPU–GPU 互连与 CPU 内存 · 阅读约 7 分钟 · 最近核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
 - **每块 GPU 都需要一颗[主机 CPU](../../glossary.md#host-cpu)**，用来启动其任务、为其供给数据、运行推理服务逻辑，并越来越多地执行智能体调用的工具。主机性能不足会让 GPU“挨饿”：由 CPU 负责数据预处理时，一台 16-GPU 的 DGX-2 只发挥出其 ResNet-50 吞吐量的 56% [[S4017]](../../../sources/bibliography.md#s4017)。
 - **英伟达（NVIDIA）的对策是把主机掌握在自己手里。** Grace（72 个 Arm 核心、最高 480 GB LPDDR5X）通过 900 GB/s 的 [NVLink-C2C](../../glossary.md#nvlink-c2c) 与 GPU 相连，带宽约为 [PCIe](../../glossary.md#pcie) Gen5 x16 链路的 7 倍；其[缓存一致性（cache coherence）](../../glossary.md#cache-coherence)使 CPU 内存成为 GPU 的第二个内存层级 [[S129]](../../../sources/bibliography.md#s129)[[S222]](../../../sources/bibliography.md#s222)。
 - **每 GPU 主机带宽**从 128 GB/s（DGX H100）提升至 900 GB/s（GH200）；GB200 让每颗 Grace 搭配两块 GPU 后回落至约 450 GB/s；到 Vera Rubin 又回到约 900 GB/s，同时每块 GPU 可用约 750 GB 的 CPU 内存 [[S128]](../../../sources/bibliography.md#s128)[[S4019]](../../../sources/bibliography.md#s4019)[[S100]](../../../sources/bibliography.md#s100)[[S102]](../../../sources/bibliography.md#s102)。
-- **Vera（2026 年）是英伟达首款采用自研定制核心的 CPU：**88 核、176 线程，最高 1.5 TB LPDDR5X、带宽约 1.2 TB/s，还以 256 颗 CPU 的整机架形态单独销售，用于智能体沙箱 [[S4000]](../../../sources/bibliography.md#s4000)[[S4002]](../../../sources/bibliography.md#s4002)；Meta 是首个大规模单独采购 Grace 的客户 [[S4006]](../../../sources/bibliography.md#s4006)。
+- **Vera（2026 年）是英伟达首款采用自研定制核心的 CPU：**88 核、176 线程，最高 1.5 TB LPDDR5X、带宽约 1.2 TB/s，还以 256 颗 CPU 的整机架形态单独销售，用于智能体沙箱 [[S4000]](../../../sources/bibliography.md#s4000)[[S4002]](../../../sources/bibliography.md#s4002)，自 GTC DC（2026 年 12 月）起也有 Vera RTX PRO Server [[S91017]](../../../sources/bibliography.md#s91017)；Meta 是首个大规模单独采购 Grace 的客户 [[S4006]](../../../sources/bibliography.md#s4006)。
 - **[智能体（agentic）](../../glossary.md#agentic-ai) AI 正在拉动 CPU 需求：**🟡 英特尔（Intel）与 TrendForce 认为 AI 服务器的 CPU:GPU 配比正向 1:2–1:1 演进 [[S4012]](../../../sources/bibliography.md#s4012)[[S4013]](../../../sources/bibliography.md#s4013)，与此同时 2026 年服务器 CPU 供不应求 [[S4015]](../../../sources/bibliography.md#s4015)。
 - **弱点与最强挑战者：**主机仅占机架成本约 2%（在估计约 $7.8M 的 Vera Rubin 机架中约为 $180k）[[S331]](../../../sources/bibliography.md#s331)；通用 CPU 工作负载已高度商品化，Vera 的基准测试领先幅度也有限 [[S4003]](../../../sources/bibliography.md#s4003)。AMD 的 256 核 EPYC Venice 是 Helios 机架的核心 [[S4028]](../../../sources/bibliography.md#s4028)[[S538]](../../../sources/bibliography.md#s538)；AWS、谷歌（Google）与微软（Microsoft）都运行自研 Arm CPU。
 - **英伟达两头下注：**以 $5B 入股英特尔，合作开发带 [NVLink](../../glossary.md#nvlink) 的定制 [x86](../../glossary.md#x86) CPU [[S4009]](../../../sources/bibliography.md#s4009)；同时通过 [NVLink Fusion](../../glossary.md#nvlink-fusion) 接入高通（Qualcomm）与富士通的 CPU [[S90031]](../../../sources/bibliography.md#s90031)。
@@ -148,3 +148,4 @@ mindmap
 - [**S4028**](../../../sources/bibliography.md#s4028) Digital Citizen, *AMD EPYC Venice launches with up to 256 Zen 6 cores and strong agentic AI performance claims*, 2026-07-22. [Link](https://www.digitalcitizen.life/amd-epyc-venice-launches-with-up-to-256-zen-6-cores-and-strong-agentic-ai-performance-claims/)
 - [**S4030**](../../../sources/bibliography.md#s4030) Counterpoint Research, *Qualcomm unveils data center roadmap at Investor Day 2026*, 2026-06. [Link](https://counterpointresearch.com/cn/reports/qualcomm-unveils-data-center-roadmap-at-investor-day-2026)
 - [**S90031**](../../../sources/bibliography.md#s90031) ServeTheHome, *NVIDIA announces NVLink Fusion bringing NVLink to third-party CPUs and accelerators*, 2025-05-19. [Link](https://www.servethehome.com/nvidia-announces-nvlink-fusion-bringing-nvlink-to-third-party-cpus-and-accelerators/nvlink-fusion-partners/)
+- [**S91017**](../../../sources/bibliography.md#s91017) NVIDIA Blog, *NVIDIA's Ian Buck: America's AI Factories Are Being Built at Home and Headed to Orbit*, 2026-12-01. [Link](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/)

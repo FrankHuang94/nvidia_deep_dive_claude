@@ -1,6 +1,6 @@
 # Systems, racks and AI factories: History and how NVIDIA built it
 
-<sub>Layer 08 · Systems, racks and AI factories · ~11 min read · Last verified: 2026-11-05</sub>
+<sub>Layer 08 · Systems, racks and AI factories · ~11 min read · Last verified: 2026-12-03</sub>
 
 ## ⚡ The Executive Take
 
@@ -43,6 +43,7 @@ timeline
 | 2024-10 | Contribute the NVL72 design to OCP | Seeds a compatible supply chain | [[S5001]](../../sources/bibliography.md#s5001)[[S336]](../../sources/bibliography.md#s336) |
 | 2025-05 | 800 V DC power architecture | Prepares sites for ~600 kW–1 MW racks | [[S33019]](../../sources/bibliography.md#s33019)[[S90061]](../../sources/bibliography.md#s90061) |
 | 2026-03 | Vera Rubin POD, Kyber, Groq 3 LPX rack | Sells a 40-rack "AI factory" unit | [[S511]](../../sources/bibliography.md#s511)[[S90003]](../../sources/bibliography.md#s90003) |
+| 2026-12 | Kyber Galaxy: a Vera Rubin rack for orbital data centers, designed with SpaceX | Extends the rack design beyond Earth; launches planned from 2027 🔴 | [[S91017]](../../sources/bibliography.md#s91017)[[S91018]](../../sources/bibliography.md#s91018) |
 
 > [!TIP]
 > **Worked example — what changed between a DGX-1 and an NVL72.** A DGX-1 drew 3.2 kW for 8 GPUs (0.4 kW per GPU) at $129,000, or ~$16,000 per GPU [[S310]](../../sources/bibliography.md#s310). A GB200 NVL72 draws ~120 kW for 72 GPUs (~1.7 kW per GPU) at ~$3.0M (Est., HSBC), ~$42,000 per GPU [[S336]](../../sources/bibliography.md#s336)[[S326]](../../sources/bibliography.md#s326). Power per GPU rose ~4× and price per GPU ~2.6×. The unit of purchase grew ~23× in dollars, and at that size cooling, power and cabling became NVIDIA's design problem, not the OEM's.
@@ -59,8 +60,8 @@ January 2025 reports said the first GB200 NVL72 racks overheated and had chip-to
 **[Q4 · Source of advantage]** NVIDIA's lead in this layer rests on three things that reinforce each other:
 
 1. **System integration.** NVIDIA specifies trays, copper spine, power shelves and cooling loops; ODMs build to that design. A Vera Rubin NVL72 holds 72 Rubin GPUs, 36 Vera CPUs and 36 [NVLink](../../glossary.md#nvlink) switch chips, all NVIDIA silicon [[S102]](../../sources/bibliography.md#s102)[[S332]](../../sources/bibliography.md#s332).
-2. **Supply-chain orchestration.** NVIDIA held $279B of supply and capacity commitments in mid-2026 [[S407]](../../sources/bibliography.md#s407). It allocates scarce [CoWoS](../../glossary.md#cowos)-built GPUs across ODMs such as Foxconn (~40% of AI servers) [[S3014]](../../sources/bibliography.md#s3014). ~20 partners built 800 V DC parts to its roadmap [[S90061]](../../sources/bibliography.md#s90061).
-3. **Co-designed networking.** Owning NVLink, NICs and switches lets NVIDIA tune rack and cluster together. Networking revenue reached a record $14.8B in Q1 FY2027 [[S90014]](../../sources/bibliography.md#s90014)[[S464]](../../sources/bibliography.md#s464).
+2. **Supply-chain orchestration.** NVIDIA's supply and capacity commitments rose from $279B in mid-2026 to $390B at Q3 FY2027, mainly multiyear memory procurement 🟡 [[S407]](../../sources/bibliography.md#s407)[[S91005]](../../sources/bibliography.md#s91005)[[S91006]](../../sources/bibliography.md#s91006). It allocates scarce [CoWoS](../../glossary.md#cowos)-built GPUs across ODMs such as Foxconn (~40% of AI servers) [[S3014]](../../sources/bibliography.md#s3014). ~20 partners built 800 V DC parts to its roadmap [[S90061]](../../sources/bibliography.md#s90061).
+3. **Co-designed networking.** Owning NVLink, NICs and switches lets NVIDIA tune rack and cluster together. Networking revenue topped a record $21B in Q3 FY2027 (call) [[S91004]](../../sources/bibliography.md#s91004)[[S464]](../../sources/bibliography.md#s464).
 
 Raw technology is *not* the moat: Helios matches or beats Vera Rubin NVL72 on paper [[S344]](../../sources/bibliography.md#s344). Speed of execution is: NVIDIA ships a new rack generation roughly every year [[S500]](../../sources/bibliography.md#s500).
 
@@ -77,7 +78,7 @@ Raw technology is *not* the moat: Helios matches or beats Vera Rubin NVL72 on pa
 |---|---|---|---|---|
 | Has competitive accelerators, CPUs and NICs (AMD-like) | 2–3 years | $2–4B | Hundreds to low thousands of system, thermal, power and signal engineers, plus an ODM | ZT net ~$2B; Helios ~2 years after the deal [[S5527]](../../sources/bibliography.md#s5527)[[S90020]](../../sources/bibliography.md#s90020) |
 | Has an accelerator but no scale-up fabric or rack team | 4–5 years | $5–10B | As above, plus switch silicon | Needs a scale-up switch first [[S5524]](../../sources/bibliography.md#s5524) |
-| Wants NVIDIA's annual cadence and supply reach | Not near term | $100B+ of commitments | Hundreds of suppliers | NVIDIA holds $279B [[S407]](../../sources/bibliography.md#s407) |
+| Wants NVIDIA's annual cadence and supply reach | Not near term | $100B+ of commitments | Hundreds of suppliers | NVIDIA holds $390B 🟡 [[S91005]](../../sources/bibliography.md#s91005) |
 
 <sub>All estimates are 🔴 repo analysis built on the cited facts.</sub>
 
@@ -140,6 +141,10 @@ Raw technology is *not* the moat: Helios matches or beats Vera Rubin NVL72 on pa
 - [**S8527**](../../sources/bibliography.md#s8527) AMD Investor Relations, *AMD completes acquisition of ZT Systems*, 2025-03-31. [Link](https://ir.amd.com/news-events/press-releases/detail/1240/amd-completes-acquisition-of-zt-systems)
 - [**S33019**](../../sources/bibliography.md#s33019) NVIDIA Technical Blog, *NVIDIA 800 V HVDC Architecture Will Power the Next Generation of AI Factories*, 2025-05-20. [Link](https://developer.nvidia.com/blog/nvidia-800-v-hvdc-architecture-will-power-the-next-generation-of-ai-factories/)
 - [**S90003**](../../sources/bibliography.md#s90003) eWeek, *Everything Nvidia Just Announced at GTC 2026: 7 Chips, 5 Racks, 1 Giant Bet on Agentic AI*, 2026-03-17. [Link](https://www.eweek.com/news/nvidia-gtc-2026-ai-inference-vera-rubin-neuron/)
-- [**S90014**](../../sources/bibliography.md#s90014) Global Data Center Hub, *NVIDIA posts $81.6 billion quarter and splits into two reporting platforms*, 2026-05. [Link](https://www.globaldatacenterhub.com/p/nvidia-posts-816-billion-quarter)
 - [**S90020**](../../sources/bibliography.md#s90020) Shacknews, *AMD Helios AI rack system on track for initial shipments in Q3 2026*, 2026. [Link](https://www.shacknews.com/article/150249/amd-helios-ai-system-shipping-q3-2026)
 - [**S90061**](../../sources/bibliography.md#s90061) DatacenterDynamics, *NVIDIA prepares data center industry for 1MW racks and 800 volt DC power architectures*, 2025-10. [Link](https://www.datacenterdynamics.com/en/news/nvidia-prepares-data-center-industry-for-1mw-racks-and-800-volt-dc-power-architectures/)
+- [**S91004**](../../sources/bibliography.md#s91004) Yahoo Finance, *NVIDIA (NVDA) Q3 2027 Earnings Call Transcript*, 2026-11-18. [Link](https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-q3-2027-earnings-152811353.html)
+- [**S91005**](../../sources/bibliography.md#s91005) Carrying Value (Substack), *Nvidia's Quarter: A First Read, While We Wait for the 10-Q*, 2026-11-18. [Link](https://carryingvalue.substack.com/p/nvidias-quarter-a-first-read-while)
+- [**S91006**](../../sources/bibliography.md#s91006) BigGo Finance, *NVIDIA Q3 FY2027 Earnings: $115.8B Revenue and Guidance (summary of call)*, 2026-11-17. [Link](https://finance.biggo.com/news/US_NVDA_2026-11-17)
+- [**S91017**](../../sources/bibliography.md#s91017) NVIDIA Blog, *NVIDIA's Ian Buck: America's AI Factories Are Being Built at Home and Headed to Orbit*, 2026-12-01. [Link](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/)
+- [**S91018**](../../sources/bibliography.md#s91018) Yahoo Finance, *Nvidia debuts space-based AI server for orbital data centers designed with SpaceX*, 2026-12-01. [Link](https://finance.yahoo.com/technology/article/nvidia-debuts-space-based-ai-server-for-orbital-data-centers-at-gtc-dc-event-100000888.html)

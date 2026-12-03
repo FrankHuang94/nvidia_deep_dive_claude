@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/13-ecosystem-gtm-and-capital/developer-ecosystem-and-inception.md "English original")为准。
 
-<sub>第 13 层 · 生态、市场进入与资本 · 约 8 分钟阅读 · 最近核实：2026-11-05</sub>
+<sub>第 13 层 · 生态、市场进入与资本 · 约 8 分钟阅读 · 最近核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
@@ -36,7 +36,7 @@
 
 ## GTC 作为平台
 
-GTC 起初是一个 GPU 计算会议，如今已成为英伟达的年度路线图发布会、合作伙伴发布窗口和销售场所。春季主题演讲设定了供应链据以排产的节奏。GTC 2026 推出了 Vera Rubin [NVL72](../../glossary.md#nvl72)、Groq 3 LPX 机架和 Kyber 路线图 [[S90003]](../../../sources/bibliography.md#s90003)，发布了 [Dynamo](../../glossary.md#dynamo) 1.0，并点名 CoreWeave、Perplexity 和 PayPal 等采用者 [[S90066]](../../../sources/bibliography.md#s90066)，还把英伟达对截至 2027 年需求的表述从 $500B 上调到 $1 trillion [[S90001]](../../../sources/bibliography.md#s90001)。合作伙伴围绕主题演讲安排发布；区域性活动延展了这一形式，GTC DC 将于 2026 年 11 月 30 日至 12 月 3 日举行，晚于本资料库的截止日期 [[S90047]](../../../sources/bibliography.md#s90047)。
+GTC 起初是一个 GPU 计算会议，如今已成为英伟达的年度路线图发布会、合作伙伴发布窗口和销售场所。春季主题演讲设定了供应链据以排产的节奏。GTC 2026 推出了 Vera Rubin [NVL72](../../glossary.md#nvl72)、Groq 3 LPX 机架和 Kyber 路线图 [[S90003]](../../../sources/bibliography.md#s90003)，发布了 [Dynamo](../../glossary.md#dynamo) 1.0，并点名 CoreWeave、Perplexity 和 PayPal 等采用者 [[S90066]](../../../sources/bibliography.md#s90066)，还把英伟达对截至 2027 年需求的表述从 $500B 上调到 $1 trillion [[S90001]](../../../sources/bibliography.md#s90001)。合作伙伴围绕主题演讲安排发布；区域性活动延展了这一形式。在 GTC DC（2026 年 11 月 30 日至 12 月 3 日）上 [[S90047]](../../../sources/bibliography.md#s90047)，Ian Buck 代替黄仁勋发表主题演讲，英伟达展示了面向轨道数据中心的 Kyber Galaxy 机架（计划自 2027 年起发射 🔴）、Vera RTX PRO Server、与 Cerebras 的合作以及 Nemotron 4 开放模型 [[S91017]](../../../sources/bibliography.md#s91017)[[S91019]](../../../sources/bibliography.md#s91019)[[S91020]](../../../sources/bibliography.md#s91020)。
 
 ![英伟达春季 GTC 现场参会人数柱状图：2009 年首届 GTC 约 1,500 人，2024 年预计超过 16,000 人，2025 年英伟达估计约 25,000 人、另有约 300,000 人线上参与，2026 年预计超过 30,000 人、来自 190 多个国家和地区，议程列出 500+ 场。参会人数增长约 20 倍，使 GTC 不仅是英伟达、也是合作伙伴的发布平台。](../../../assets/charts/13-gtc-attendance.svg)
 
@@ -122,3 +122,6 @@ flowchart LR
 - [**S90067**](../../../sources/bibliography.md#s90067) DatacenterDynamics, *Nvidia to purchase unsold compute capacity from CoreWeave for $6.3bn*, 2025-09-16. [Link](https://www.datacenterdynamics.com/en/news/nvidia-to-purchase-unsold-compute-capacity-from-coreweave-for-63bn/)
 - [**S90068**](../../../sources/bibliography.md#s90068) Tom's Hardware, *Nvidia steps back from DGX Cloud — stops trying to compete with AWS and Azure*, 2025-09. [Link](https://www.tomshardware.com/tech-industry/nvidia-steps-back-from-dgx-cloud)
 - [**S90073**](../../../sources/bibliography.md#s90073) FourWeekMBA, *NVIDIA's $99 billion investment portfolio and the circular financing loop at the center of AI*, 2026-08. [Link](https://fourweekmba.com/ai-nvidia-99-billion-investment-portfolio-circular-financing-ai/)
+- [**S91017**](../../../sources/bibliography.md#s91017) NVIDIA Blog, *NVIDIA's Ian Buck: America's AI Factories Are Being Built at Home and Headed to Orbit*, 2026-12-01. [Link](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/)
+- [**S91019**](../../../sources/bibliography.md#s91019) AI Magazine, *NVIDIA GTC DC: Open Models, Cerebras and Agent Skills*, 2026-12-02. [Link](https://aimagazine.com/news/nvidia-gtc-dc-open-models-cerebras-and-agent-skills)
+- [**S91020**](../../../sources/bibliography.md#s91020) CNBC, *Huang jokes about his ouster on stage from GTC DC*, 2026-12-02. [Link](https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html)

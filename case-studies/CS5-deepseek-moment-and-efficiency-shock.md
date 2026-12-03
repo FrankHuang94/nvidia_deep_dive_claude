@@ -12,7 +12,7 @@
 - **But the mechanism has limits:** spend rises only if the [price elasticity](../glossary.md#price-elasticity) of token demand exceeds 1. A 10× cheaper token needs ≥ 10× more tokens just to keep spend flat (🔴 repo model).
 - **The export-control twist:** H800 limits pushed DeepSeek to efficiency. DeepSeek V4 (April 2026) was partly trained on Huawei Ascend, and DeepSeek cites compute constraints 🟢/🟡 [[S90079]](../sources/bibliography.md#s90079)[[S90080]](../sources/bibliography.md#s90080).
 
-![Bar chart of NVIDIA Data Center revenue by fiscal quarter from Q1FY24 to Q2FY27. Before the DeepSeek sell-off of 2025-01-27 revenue had climbed from $4.3B to $35.6B (Q4FY25); in the 6 quarters after it, revenue kept rising to $89.0B (Q2FY27), 2.5 times the pre-shock quarter. The efficiency shock did not dent reported demand.](../assets/charts/CS5-nvidia-dc-revenue-around-deepseek.svg)
+![Bar chart of NVIDIA Data Center revenue by fiscal quarter from Q1FY24 to Q3FY27. Before the DeepSeek sell-off of 2025-01-27 revenue had climbed from $4.3B to $35.6B (Q4FY25); in the 7 quarters after it, revenue kept rising to $107.6B (Q3FY27), 3.0 times the pre-shock quarter. The efficiency shock did not dent reported demand.](../assets/charts/CS5-nvidia-dc-revenue-around-deepseek.svg)
 
 ## 1. Context
 

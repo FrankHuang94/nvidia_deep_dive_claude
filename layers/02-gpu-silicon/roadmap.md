@@ -1,21 +1,21 @@
 # GPU silicon: Roadmap
 
-<sub>Layer 02 · GPU silicon · ~10 min read · Last verified: 2026-11-05</sub>
+<sub>Layer 02 · GPU silicon · ~10 min read · Last verified: 2026-12-03</sub>
 
 ## ⚡ The Executive Take
 
 - **Rubin is shipping; the next two steps are dated.** Production shipments began in August 2026, with volume in
-  Q4 [[S500]](../../sources/bibliography.md#s500)[[S90009]](../../sources/bibliography.md#s90009); 🟢 Rubin Ultra is officially due in H2 2027 and 🟢 Feynman in 2028 [[S35018]](../../sources/bibliography.md#s35018)[[S109]](../../sources/bibliography.md#s109).
+  Q4 [[S500]](../../sources/bibliography.md#s500)[[S90009]](../../sources/bibliography.md#s90009), and Rubin brought ~$20B in its first quarter of shipments [[S91004]](../../sources/bibliography.md#s91004); 🟢 Rubin Ultra is officially due in H2 2027 and 🟢 Feynman in 2028, restated on the Q3 FY2027 call [[S35018]](../../sources/bibliography.md#s35018)[[S109]](../../sources/bibliography.md#s109)[[S91004]](../../sources/bibliography.md#s91004).
 - **Rubin's specs were cut after launch:** per-GPU [HBM4](../../glossary.md#hbm4) bandwidth from 22 to 19.2 TB/s and [NVLink](../../glossary.md#nvlink) 6 from 3.6 to
   3.0 TB/s; capacity (288 GB) and compute are unchanged [[S90006]](../../sources/bibliography.md#s90006)[[S90007]](../../sources/bibliography.md#s90007). The cause is unresolved (🔴) [[S104]](../../sources/bibliography.md#s104).
 - **Two items moved.** 🟡 Rubin CPX left the GTC 2026 roadmap and is reported back as an HBM4 redesign for 1Q27
   [[S115]](../../sources/bibliography.md#s115)[[S117]](../../sources/bibliography.md#s117); 🟢 the Groq 3 LPU took the inference-accelerator slot [[S113]](../../sources/bibliography.md#s113)[[S506]](../../sources/bibliography.md#s506).
 - **Rubin Ultra is the biggest open question:** 🟡 reports of a two-die package, 768 GB instead of 1 TB and a
-  Kyber rack slip to 2028 [[S509]](../../sources/bibliography.md#s509)[[S111]](../../sources/bibliography.md#s111)[[S507]](../../sources/bibliography.md#s507), against NVIDIA's "roadmap intact" [[S508]](../../sources/bibliography.md#s508).
-- **Everyone is on an annual cadence:** 🟢 AMD MI500 (2027) and MI600 (2028) [[S538]](../../sources/bibliography.md#s538), 🟢 TPU 8t/8i (late 2026)
-  [[S550]](../../sources/bibliography.md#s550), 🟢 Trainium4 (AWS claims 3× FP8) [[S90034]](../../sources/bibliography.md#s90034), 🟡 Maia 300 (2027) [[S90046]](../../sources/bibliography.md#s90046), 🟢 Ascend 960/970 [[S90042]](../../sources/bibliography.md#s90042).
+  Kyber rack slip to 2028 [[S509]](../../sources/bibliography.md#s509)[[S111]](../../sources/bibliography.md#s111)[[S507]](../../sources/bibliography.md#s507), against NVIDIA's "roadmap intact" [[S508]](../../sources/bibliography.md#s508). GTC DC's Kyber Galaxy is an orbital Vera Rubin rack, not the 144-package Kyber, so it does not settle that timing [[S91017]](../../sources/bibliography.md#s91017)[[S91018]](../../sources/bibliography.md#s91018).
+- **Everyone is on an annual cadence:** 🟢 AMD MI500 (2027) and MI600 (2028) [[S538]](../../sources/bibliography.md#s538), 🟢 TPU 8t/8i plus 8tx and 8i Max (late 2026)
+  [[S550]](../../sources/bibliography.md#s550)[[S91085]](../../sources/bibliography.md#s91085), 🟢 Trainium4 (AWS now targets 10× compute, H2 2027) [[S90034]](../../sources/bibliography.md#s90034)[[S91077]](../../sources/bibliography.md#s91077), 🟡 Maia 300 (2027) [[S90046]](../../sources/bibliography.md#s90046), 🟢 Ascend 960/970 [[S90042]](../../sources/bibliography.md#s90042).
 - **Per chip, NVIDIA and AMD pull away from the ASICs:** Est. ~35 [PFLOPS](../../glossary.md#flops) [FP8](../../glossary.md#fp8) for Rubin Ultra vs ~7.6 for
-  Trainium4 and 2 for Ascend 960 (repo estimates from vendor multiples) [[S35018]](../../sources/bibliography.md#s35018)[[S90034]](../../sources/bibliography.md#s90034)[[S163]](../../sources/bibliography.md#s163).
+  Trainium4 and 2 for Ascend 960 (repo estimates from vendor multiples) [[S35018]](../../sources/bibliography.md#s35018)[[S90034]](../../sources/bibliography.md#s90034)[[S163]](../../sources/bibliography.md#s163). Trainium4's ~7.6 uses AWS's earlier 3× FP8 claim; its new 10× compute target has no stated basis (chip or rack) 🔴 [[S91077]](../../sources/bibliography.md#s91077).
 
 ![Log-scale line chart of flagship FP8 compute per chip by year: NVIDIA rises from 2.0 PFLOPS (H100, 2022) to 17.5 (Rubin, 2026) and an estimated ~35 for Rubin Ultra (2027); AMD from 2.6 (MI300X, 2023) to 20 (MI455X, 2026, basis not stated); Google Ironwood 4.6 (2025); AWS Trainium2 1.3, Trainium3 2.5 and an estimated ~7.6 for Trainium4; Microsoft Maia 200 5; Intel Gaudi 3 1.8; Huawei Ascend 950 1, 960 2 and 970 4 PFLOPS by 2028.](../../assets/charts/02-fp8-roadmap-by-vendor.svg)
 
@@ -46,11 +46,11 @@ gantt
     section Google
     🟢 Trillium v6e                      :done, g1, 2024-12-11, 2025-11-30
     🟢 Ironwood v7                       :done, g2, 2025-11-15, 2026-11-30
-    🟢 TPU 8t and 8i                     :g3, 2026-12-01, 2027-11-30
+    🟢 TPU 8t, 8i, 8tx and 8i Max        :g3, 2026-12-01, 2027-11-30
     section AWS
     🟢 Trainium2                         :done, w1, 2024-12-03, 2025-12-01
     🟢 Trainium3                         :active, w2, 2025-12-02, 2026-12-31
-    🟡 Trainium4 date not given          :w3, 2027-01-01, 2027-12-31
+    🟢 Trainium4 AWS target H2 2027      :w3, 2027-07-01, 2027-12-31
     section Microsoft and Meta
     🟢 Maia 200                          :active, m1, 2026-01-27, 2026-12-31
     🟡 Maia 300                          :m2, 2027-01-01, 2027-12-31
@@ -74,20 +74,20 @@ gantt
 
 | Item | Window | Status | Confidence | Source |
 |---|---|---|---|---|
-| NVIDIA Rubin GPU | 2026-Q3 → Q4 ramp | shipping; specs revised Sep–Oct 2026 | 🟢 | [[S500]](../../sources/bibliography.md#s500)[[S90009]](../../sources/bibliography.md#s90009)[[S90006]](../../sources/bibliography.md#s90006) |
+| NVIDIA Rubin GPU | 2026-Q3 → Q4 ramp | shipping; ~$20B in its first quarter; specs revised Sep–Oct 2026 | 🟢 | [[S500]](../../sources/bibliography.md#s500)[[S90009]](../../sources/bibliography.md#s90009)[[S90006]](../../sources/bibliography.md#s90006)[[S91004]](../../sources/bibliography.md#s91004) |
 | NVIDIA Rubin CPX | was end-2026; reported 1Q27 | delayed | 🟡 | [[S33023]](../../sources/bibliography.md#s33023)[[S115]](../../sources/bibliography.md#s115)[[S117]](../../sources/bibliography.md#s117) |
-| NVIDIA Groq 3 LPU (LP30) | 2026-Q3 | in production | 🟢 | [[S113]](../../sources/bibliography.md#s113)[[S506]](../../sources/bibliography.md#s506) |
-| NVIDIA Rubin Ultra | H2 2027 | roadmap; two-die and 768 GB reports | 🟢 date / 🟡 changes | [[S35018]](../../sources/bibliography.md#s35018)[[S509]](../../sources/bibliography.md#s509)[[S111]](../../sources/bibliography.md#s111) |
+| NVIDIA Groq 3 LPU (LP30) | 2026-Q3 | in production; Groq 3 LPX shown at GTC DC (Dec 2026) | 🟢 | [[S113]](../../sources/bibliography.md#s113)[[S506]](../../sources/bibliography.md#s506)[[S91017]](../../sources/bibliography.md#s91017) |
+| NVIDIA Rubin Ultra | H2 2027 | roadmap, restated Nov 2026; two-die and 768 GB reports | 🟢 date / 🟡 changes | [[S35018]](../../sources/bibliography.md#s35018)[[S509]](../../sources/bibliography.md#s509)[[S111]](../../sources/bibliography.md#s111)[[S91004]](../../sources/bibliography.md#s91004) |
 | NVIDIA Feynman, LP40, Rosa CPU | 2028 | roadmap | 🟢 name / 🟡 details | [[S109]](../../sources/bibliography.md#s109)[[S90004]](../../sources/bibliography.md#s90004) |
 | AMD MI455X (Helios) | end-Q3 2026, Q4 ramp | shipping | 🟢 | [[S538]](../../sources/bibliography.md#s538)[[S90020]](../../sources/bibliography.md#s90020)[[S90021]](../../sources/bibliography.md#s90021) |
 | AMD MI500 / MI600 | 2027 / 2028 | roadmap | 🟢 | [[S538]](../../sources/bibliography.md#s538)[[S90023]](../../sources/bibliography.md#s90023) |
-| Google TPU 8t / 8i | "later in 2026" | announced | 🟢 | [[S550]](../../sources/bibliography.md#s550)[[S552]](../../sources/bibliography.md#s552) |
-| AWS Trainium4 | no date (2027 Est.) | roadmap | 🟡 | [[S90034]](../../sources/bibliography.md#s90034)[[S518]](../../sources/bibliography.md#s518) |
-| Microsoft Maia 200 / 300 | Jan 2026 / 2027 | shipping / roadmap | 🟢 / 🟡 | [[S90044]](../../sources/bibliography.md#s90044)[[S90046]](../../sources/bibliography.md#s90046) |
+| Google TPU 8t / 8i / 8tx / 8i Max | "later in 2026" | announced; 8tx and 8i Max added 2026-11-09 | 🟢 | [[S550]](../../sources/bibliography.md#s550)[[S552]](../../sources/bibliography.md#s552)[[S91085]](../../sources/bibliography.md#s91085) |
+| AWS Trainium4 | H2 2027 (AWS target) | roadmap; 10× compute, 5× bandwidth, 2× capacity vs Trn3; press specs unconfirmed | 🟢 date / 🔴 specs | [[S90034]](../../sources/bibliography.md#s90034)[[S518]](../../sources/bibliography.md#s518)[[S91077]](../../sources/bibliography.md#s91077)[[S91078]](../../sources/bibliography.md#s91078) |
+| Microsoft Maia 200 / 300 | Jan 2026 / 2027 | shipping / roadmap (restated Nov 2026, no new specs) | 🟢 / 🟡 | [[S90044]](../../sources/bibliography.md#s90044)[[S90046]](../../sources/bibliography.md#s90046)[[S91091]](../../sources/bibliography.md#s91091) |
 | Meta MTIA 400 / 450 / 500 | 2026 / early 2027 / late 2027 | announced / roadmap | 🟡 | [[S561]](../../sources/bibliography.md#s561) |
-| Intel Crescent Island | sampling H2 2026 | announced | 🟢 | [[S162]](../../sources/bibliography.md#s162)[[S564]](../../sources/bibliography.md#s564) |
+| Intel Crescent Island (D270) | sampling; no GA date | 160 GB LPDDR5X, 1.5 TB/s, 1.3 PFLOPS FP8, 350 W | 🟢 spec / 🟡 timing | [[S162]](../../sources/bibliography.md#s162)[[S564]](../../sources/bibliography.md#s564)[[S91035]](../../sources/bibliography.md#s91035) |
 | Huawei Ascend 950DT / 960 / 970 | Q4 2026 / 2027 / 2028 | roadmap; SuperPoD shipments unconfirmed | 🟢 / 🔴 | [[S90042]](../../sources/bibliography.md#s90042)[[S567]](../../sources/bibliography.md#s567)[[S90043]](../../sources/bibliography.md#s90043) |
-| Qualcomm AI200 / AI250 | 2026 / 2027 | announced; no shipment confirmed | 🟢 / 🔴 | [[S173]](../../sources/bibliography.md#s173)[[S90028]](../../sources/bibliography.md#s90028) |
+| Qualcomm AI200 / AI250 | 2026 / 2027 | announced; AI200 rack in customer evaluation (Nov 2026); no shipment confirmed | 🟢 / 🔴 | [[S173]](../../sources/bibliography.md#s173)[[S90028]](../../sources/bibliography.md#s90028)[[S91039]](../../sources/bibliography.md#s91039) |
 
 ![Timeline of flagship accelerators: NVIDIA B200 (Q4 2024), B300 (Q3 2025), Rubin (Q3 2026), Rubin Ultra (2H 2027), Feynman (2028); AMD MI325X, MI355X and MI455X landed in the same quarters (3 of 3 years) with MI500 (2027) and MI600 (2028) planned; Google Trillium, Ironwood and TPU 8t/8i arrive each December–Q4; AWS Trn2 and Trn3 each December with Trn4 estimated for 2027.](../../assets/charts/17-competitor-roadmap-alignment.svg)
 
@@ -118,19 +118,19 @@ Feynman), plus LPUs for decode [[S109]](../../sources/bibliography.md#s109)[[S11
 - 🟡 **Rubin Ultra downgraded or late.** A two-die, 768 GB part or a 2028 Kyber rack [[S509]](../../sources/bibliography.md#s509)[[S111]](../../sources/bibliography.md#s111)[[S507]](../../sources/bibliography.md#s507) would let
   MI500 (2027) [[S538]](../../sources/bibliography.md#s538) lead on memory for a second year.
 - 🟡 **AMD's ramp slips.** A February 2026 report of MI455X rack delays was denied by AMD [[S2521]](../../sources/bibliography.md#s2521)[[S2524]](../../sources/bibliography.md#s2524); Helios
-  volume through H1 2027 is the test [[S90020]](../../sources/bibliography.md#s90020).
+  volume through H1 2027 is the test [[S90020]](../../sources/bibliography.md#s90020). AMD says five customers run workloads on first Helios racks; HPE says its Helios rack is available, while some coverage says it is not yet shipping [[S91030]](../../sources/bibliography.md#s91030)[[S91034]](../../sources/bibliography.md#s91034).
 - 🟡 **HBM4/HBM4E falls short.** SK hynix supplies over half of NVIDIA's 2026 HBM [[S90039]](../../sources/bibliography.md#s90039); a bandwidth-led
   roadmap is exposed first to pin-speed and yield problems.
 - 🟢 **TPUs become merchant silicon.** Meta's rental and purchase talks plus TPUs in Oracle's cloud from 2027 would
-  give buyers a second full-stack supplier [[S90025]](../../sources/bibliography.md#s90025)[[S552]](../../sources/bibliography.md#s552).
-- 🟢 **[NVLink Fusion](../../glossary.md#nvlink-fusion) inside rival chips.** Trainium4 is designed to support it [[S90034]](../../sources/bibliography.md#s90034): NVIDIA would earn from
+  give buyers a second full-stack supplier [[S90025]](../../sources/bibliography.md#s90025)[[S552]](../../sources/bibliography.md#s552). Meta is reportedly near an unsigned ~375 MW TPU lease from Crux AI 🟡 [[S91089]](../../sources/bibliography.md#s91089), and Amazon plans to sell Trainium outside AWS from late 2027 [[S91082]](../../sources/bibliography.md#s91082).
+- 🟢 **[NVLink Fusion](../../glossary.md#nvlink-fusion) inside rival chips.** Trainium4 is designed to support it [[S90034]](../../sources/bibliography.md#s90034) (one secondary summary says it mixes UALink and NVLink Fusion 🔴 [[S91078]](../../sources/bibliography.md#s91078)): NVIDIA would earn from
   custom silicon, not only compete with it.
 - 🟡 **OpenAI's own accelerator.** 10 GW of OpenAI–Broadcom racks from H2 2026 [[S174]](../../sources/bibliography.md#s174); SemiAnalysis credits the
   first chip with 13.4 PFLOPS MXFP4 on one die vs 17.5 per Rubin die [[S628]](../../sources/bibliography.md#s628).
-- 🔴 **China reopens or closes.** H200 sales are licensed with 25% of revenue to the US government [[S90032]](../../sources/bibliography.md#s90032);
+- 🔴 **China reopens or closes.** H200 sales were licensed with 25% of revenue to the US government [[S90032]](../../sources/bibliography.md#s90032); NVIDIA shipped $2.4B of licensed Hopper to China in Q3 FY2027, then stopped, and its Q4 guide assumes none [[S91002]](../../sources/bibliography.md#s91002)[[S91043]](../../sources/bibliography.md#s91043);
   Huawei pulled Ascend 960 forward to Q1 2027 [[S567]](../../sources/bibliography.md#s567).
 - 🟢 **Demand outruns supply.** Huang sized Blackwell plus Rubin demand at $1T through 2027 [[S90001]](../../sources/bibliography.md#s90001)[[S90002]](../../sources/bibliography.md#s90002); the
-  CFO called FY2028 supply-constrained [[S90012]](../../sources/bibliography.md#s90012). While that holds, spec slips cost little share.
+  CFO called FY2028 supply-constrained [[S90012]](../../sources/bibliography.md#s90012) and in November guided ~75% FY2028 revenue growth [[S91004]](../../sources/bibliography.md#s91004). While that holds, spec slips cost little share.
 
 > [!TIP]
 > **Worked example — the cost of the reported Rubin Ultra memory cut.** A 144-package Kyber rack at 1 TB per
@@ -220,3 +220,18 @@ Feynman), plus LPUs for decode [[S109]](../../sources/bibliography.md#s109)[[S11
 - [**S90044**](../../sources/bibliography.md#s90044) eWeek, *Microsoft introduces Maia 200, its most powerful AI chip yet*, 2026-01-27. [Link](https://www.eweek.com/news/microsoft-maia-200-ai-chip/)
 - [**S90046**](../../sources/bibliography.md#s90046) IT Brief UK, *Microsoft unveils Maia 300 for 2027 AI deployments*, 2026-10. [Link](https://itbrief.co.uk/story/microsoft-unveils-maia-300-for-2027-ai-deployments)
 - [**S90093**](../../sources/bibliography.md#s90093) Tom's Hardware, *AMD takes the wraps off its Instinct MI455X AI accelerator: CDNA 5 and Helios rack-scale architecture*, 2026. [Link](https://www.tomshardware.com/pc-components/gpus/amd-takes-the-wraps-off-its-instinct-mi455x-ai-accelerator-cdna-5-and-helios-rack-scale-architecture-combine-to-take-the-fight-to-nvidia-in-the-data-center)
+- [**S91002**](../../sources/bibliography.md#s91002) U.S. SEC (EDGAR), *NVIDIA Form 8-K exhibit: Q3 FY2027 press release*, 2026-11-17. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000088/q3fy27pr.htm)
+- [**S91004**](../../sources/bibliography.md#s91004) Yahoo Finance, *NVIDIA (NVDA) Q3 2027 Earnings Call Transcript*, 2026-11-18. [Link](https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-q3-2027-earnings-152811353.html)
+- [**S91017**](../../sources/bibliography.md#s91017) NVIDIA Blog, *NVIDIA's Ian Buck: America's AI Factories Are Being Built at Home and Headed to Orbit*, 2026-12-01. [Link](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/)
+- [**S91018**](../../sources/bibliography.md#s91018) Yahoo Finance, *Nvidia debuts space-based AI server for orbital data centers designed with SpaceX*, 2026-12-01. [Link](https://finance.yahoo.com/technology/article/nvidia-debuts-space-based-ai-server-for-orbital-data-centers-at-gtc-dc-event-100000888.html)
+- [**S91030**](../../sources/bibliography.md#s91030) AMD Newsroom, *AMD Reports Third Quarter 2026 Financial Results*, 2026-11-03. [Link](https://newsroom.amd.com/news/amd-reports-third-quarter-2026-earnings/)
+- [**S91034**](../../sources/bibliography.md#s91034) HPE Newsroom, *HPE and AMD accelerate open, at-scale AI infrastructure solutions*, 2026-12-02. [Link](https://hpe.com/us/en/newsroom/press-release/2026/12/hpe-and-amd-accelerate-open-at-scale-ai-infrastructure-solutions.html)
+- [**S91035**](../../sources/bibliography.md#s91035) Intel Newsroom, *The case for Intel GPU D270 in high-performance computing*, 2026-11-16. [Link](https://www.intel.com/content/www/us/en/newsroom/news/data-center/why-intel-gpu-d270-belongs-in-the-hpc-conversation.html)
+- [**S91039**](../../sources/bibliography.md#s91039) The Register, *Qualcomm offers test drive of its rack-scale Nvidia AI challenger*, 2026-11-17. [Link](https://www.theregister.com/systems/2026/11/19/qualcomm-offers-test-drive-of-its-rack-scale-nvidia-ai-challenger/5310966)
+- [**S91043**](../../sources/bibliography.md#s91043) The Motley Fool, *NVIDIA (NVDA) Q3 2027 Earnings Call Transcript*, 2026-11-17. [Link](https://www.fool.com/earnings/call-transcripts/2026/11/18/nvidia-nvda-q3-2027-earnings-call-transcript/)
+- [**S91077**](../../sources/bibliography.md#s91077) Amazon, *AWS Trainium3SR AI inference chip (re:Invent 2026 explainer)*, 2026-12-01. [Link](https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip)
+- [**S91078**](../../sources/bibliography.md#s91078) TechTimes, *Amazon Unveils Trainium3SR Inference Chip: 512 GB SRAM Per System…*, 2026-12-02. [Link](https://www.techtimes.com/articles/331998/20261202/amazon-unveils-trainium3sr-inference-chip-512-gb-sram-per-system-falls-short-ergo-model-weights.htm)
+- [**S91082**](../../sources/bibliography.md#s91082) TechTimes, *Amazon Commits to Selling Trainium Chips Outside AWS*, 2026-10-30. [Link](https://www.techtimes.com/articles/329735/20261030/amazon-commits-selling-trainium-chips-outside-aws-late-2027-target-set.htm)
+- [**S91085**](../../sources/bibliography.md#s91085) Google, *Introducing TPU 8tx and TPU 8i Max*, 2026-11-09. [Link](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/tpu-8i-max-and-8tx/)
+- [**S91089**](../../sources/bibliography.md#s91089) The Next Web, *Meta nears deals worth tens of billions to rent Google's AI chips*, 2026-12-02. [Link](https://thenextweb.com/news/meta-google-tpu-crux-ai-blackstone-lease-bloomberg)
+- [**S91091**](../../sources/bibliography.md#s91091) Microsoft (Official Blog), *Ignite 2026: Building the frontier ecosystem*, 2026-11-17. [Link](https://blogs.microsoft.com/blog/2026/11/17/ignite-2026-building-the-frontier-ecosystem/)

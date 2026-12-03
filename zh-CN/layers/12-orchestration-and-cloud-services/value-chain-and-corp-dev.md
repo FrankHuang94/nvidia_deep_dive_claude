@@ -3,14 +3,14 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/12-orchestration-and-cloud-services/value-chain-and-corp-dev.md "English original")为准。
 
-<sub>第 12 层 · 编排与云服务 · 约 15 分钟阅读 · 最后核实：2026-11-05</sub>
+<sub>第 12 层 · 编排与云服务 · 约 15 分钟阅读 · 最后核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
 - **GPU 云的每一美元大部分流回了英伟达。** 在一座约 $50–60B 的吉瓦级 AI 工厂中，英伟达产品约占 $35B；按约 75% 的毛利率计算，其中约 $26B 为英伟达的毛利（估计）[[S398]](../../../sources/bibliography.md#s398)[[S405]](../../../sources/bibliography.md#s405)。
 - **风险由新兴云服务商承担。** CoreWeave 计划的 2026 年资本开支约为其 2026 年收入的 2.9 倍，Nebius 约为 7 倍。CoreWeave 背负 $35.1B 债务，2026 年第二季度支付了 $640M 利息 [[S12500]](../../../sources/bibliography.md#s12500)[[S12503]](../../../sources/bibliography.md#s12503)[[S12501]](../../../sources/bibliography.md#s12501)。
 - **租赁价格是关键变量。** H100 租金从 2023 年下跌约 80%，于 2025 年 10 月触及 $1.70/小时的低点，随后到 2026 年 3 月上涨 38% 至 $2.35 [[S393]](../../../sources/bibliography.md#s393)[[S12516]](../../../sources/bibliography.md#s12516)。
-- **英伟达与其客户的关联敞口合计约 $189B：** 约 $99B 的股权、约 $25B 的进一步股权承诺、$36B 的 AI 云容量协议和 $29B 的云服务协议。FY2026 收入为 $216B [[S90072]](../../../sources/bibliography.md#s90072)[[S90069]](../../../sources/bibliography.md#s90069)[[S407]](../../../sources/bibliography.md#s407)[[S1]](../../../sources/bibliography.md#s1)。
+- **英伟达与其客户的关联敞口合计约 $189B：** 约 $99B 的股权、约 $25B 的进一步股权承诺、$36B 的 AI 云容量协议和 $29B 的云服务协议（2026 年 7 月）。FY2026 收入为 $216B [[S90072]](../../../sources/bibliography.md#s90072)[[S90069]](../../../sources/bibliography.md#s90069)[[S407]](../../../sources/bibliography.md#s407)[[S1]](../../../sources/bibliography.md#s1)。仅私募股权一项，到 2026 年 10 月底就已达到约 $65.5B 🟡 [[S91021]](../../../sources/bibliography.md#s91021)。
 - **关于[循环融资](../../glossary.md#circular-financing)的争论，正反双方都有道理。** H1 FY2027 的股权投资（$42.4B）约占上半年收入的 24%。然而，向五家客户承诺的约 $45B，仅约占其约 19 GW 规划中英伟达产品价值的 7% 🔴 [[S90072]](../../../sources/bibliography.md#s90072)[[S403]](../../../sources/bibliography.md#s403)[[S405]](../../../sources/bibliography.md#s405)[[S398]](../../../sources/bibliography.md#s398)。
 - **[Q8 · 价值池与并购机会]** 尚待争夺的价值池是融资、IPO 前的新兴云服务商股权以及利用率工具；单纯的编排软件已经商品化。
 
@@ -28,7 +28,7 @@ NVIDIA systems content,NVIDIA gross profit,26
 NVIDIA systems content,NVIDIA cost of goods,9
 ```
 
-<sub>单位为每吉瓦十亿美元，估计 🔴：$55B 中值与 $35B 英伟达产品价值量依据英伟达首席执行官的说法 [[S398]](../../../sources/bibliography.md#s398)；毛利按 Q2 FY2027 约 75% 的 GAAP 毛利率计算 [[S405]](../../../sources/bibliography.md#s405)。销货成本涵盖台积电、HBM 厂商和 ODM（[第 03 层](../03-memory-packaging-supply-chain/value-chain-and-corp-dev.md)）。</sub>
+<sub>单位为每吉瓦十亿美元，估计 🔴：$55B 中值与 $35B 英伟达产品价值量依据英伟达首席执行官的说法 [[S398]](../../../sources/bibliography.md#s398)；毛利按 Q3 FY2027 约 75% 的 GAAP 毛利率（74.8%）计算 [[S91001]](../../../sources/bibliography.md#s91001)。销货成本涵盖台积电、HBM 厂商和 ODM（[第 03 层](../03-memory-packaging-supply-chain/value-chain-and-corp-dev.md)）。</sub>
 
 ![2026 年指引分组柱状图：CoreWeave 收入 $12.4–13.2B，资本开支 $35–39B（每 1 美元收入约对应 2.9 美元资本开支），收入积压 $104.2B；Nebius 收入 $3.0–3.4B，资本开支 $20–25B（约 7.0 比 1）。缺口由债务、客户预付款和股权填补，因此融资条件决定了新兴云服务商的经济性。](../../../assets/charts/12-neocloud-capex-vs-revenue-2026.svg)
 
@@ -70,11 +70,11 @@ flowchart LR
 
 ![英伟达对客户投资的气泡图：OpenAI（2026 年约 $30B，此前曾签署与 10 GW 挂钩、最高 $100B 的意向书）、Anthropic（最多 $10B，最多 1 GW）、CoreWeave（$2.35B 股权，规划超过 5 GW）、xAI（最多 $2B，约 1 GW）和 Poolside（最多 $1B，2 GW）。合计约 $45B，对应约 19 GW，这正是循环融资争论的核心。](../../../assets/charts/12-investments-in-customers-bubble.svg)
 
-![英伟达无公开市场（私募）股权证券柱状图：2025 年 1 月底 $3.4B，2026 年 1 月底 $22.3B，2026 年 4 月 $42.3B，2026 年 7 月 $51.2B，18 个月内增长约 15 倍。最后一根堆叠柱再加上 $42.8B 有公开市场的股权和 $5.0B 处于锁定期的公开股权，2026 年 7 月合计约 $99B。H1 FY2027 股权投资为 $42.4B，而上年同期为 $1.2B；其余增长大多来自按市值计价的收益。](../../../assets/charts/13-equity-holdings-growth.svg)
+![英伟达无公开市场（私募）股权证券柱状图：2025 年 1 月底 $3.4B，2026 年 1 月 $22.3B，2026 年 4 月 $42.3B，2026 年 7 月 $51.2B，2026 年 10 月 $65.5B，21 个月内增长约 19 倍。最后一根堆叠柱再加上 $42.8B 有公开市场的股权和 $5.0B 处于锁定期的公开股权，2026 年 7 月（最近一个有此拆分的季度）合计约 $99B。H1 FY2027 股权投资为 $42.4B，而上年同期为 $1.2B；其余增长大多来自按市值计价的收益。](../../../assets/charts/13-equity-holdings-growth.svg)
 
 > [!WARNING]
 > **🐻 看空观点（最强版本）。**
-> 1. **规模。** 股权投资从 $1.2B（H1 FY2026）跃升至 $42.4B（H1 FY2027），约占 H1 FY2027 收入 $177.8B 的 24% [[S90072]](../../../sources/bibliography.md#s90072)[[S403]](../../../sources/bibliography.md#s403)[[S405]](../../../sources/bibliography.md#s405)。
+> 1. **规模。** 股权投资从 $1.2B（H1 FY2026）跃升至 $42.4B（H1 FY2027），约占 H1 FY2027 收入 $177.8B 的 24%，Q3 又投入了约 $16B 🟡 [[S90072]](../../../sources/bibliography.md#s90072)[[S403]](../../../sources/bibliography.md#s403)[[S405]](../../../sources/bibliography.md#s405)[[S91021]](../../../sources/bibliography.md#s91021)。
 > 2. **盈利质量。** Q1 FY2027 $58.3B 的净利润中包含约 $15.9B 的其他收益，主要是未实现的[按市值计价（mark-to-market）](../../glossary.md#mark-to-market)收益，在下行周期中会反转 [[S403]](../../../sources/bibliography.md#s403)。
 > 3. **容量回购。** 英伟达已同意购买 $36B 合作伙伴无法转售的 AI 云容量，外加 $29B 的云服务承诺 [[S407]](../../../sources/bibliography.md#s407)。其客户的利用率中有一部分来自英伟达自己。
 > 4. **集中度。** 三家直接客户分别占 H1 FY2027 收入的 16%、15% 和 13%，而 OpenAI、Anthropic 和 CoreWeave 等大买家同时也是被投资方 [[S90069]](../../../sources/bibliography.md#s90069)[[S90015]](../../../sources/bibliography.md#s90015)[[S90075]](../../../sources/bibliography.md#s90075)[[S472]](../../../sources/bibliography.md#s472)。
@@ -83,9 +83,9 @@ flowchart LR
 > [!NOTE]
 > **🐂 看多观点（最强版本）。**
 > 1. **相对于其撬动的规模而言很小。** 向五家客户承诺的约 $45B 支撑着约 19 GW 的规划。按每 GW 约 $35B 的英伟达产品价值计算，潜在产品价值约为 $665B，因此这些股权投资相当于约 7% 的“返利” 🔴 [[S398]](../../../sources/bibliography.md#s398)。
-> 2. **具有战略意义。** 非超大规模买方（ACIE）在 Q2 FY2027 数据中心收入中约占 $40.3B；支持它们可以降低对自研 ASIC 的超大规模云厂商的依赖 [[S406]](../../../sources/bibliography.md#s406)。
+> 2. **具有战略意义。** 非超大规模买方（ACIE）在 Q3 FY2027 数据中心收入中约占 $47.5B（44%）；支持它们可以降低对自研 ASIC 的超大规模云厂商的依赖 [[S91002]](../../../sources/bibliography.md#s91002)。
 > 3. **需求体现在价格上。** H100 租金在五个月内上涨 38%，容量已被预订至 2026 年 9 月，英伟达的展望是受供应约束 [[S12516]](../../../sources/bibliography.md#s12516)[[S90012]](../../../sources/bibliography.md#s90012)。
-> 4. **风险正在转移给第三方。** 融资平台的目标是从六家资产管理公司调动超过 $500B 资金，而非动用英伟达的资产负债表 🟡 [[S12528]](../../../sources/bibliography.md#s12528)。
+> 4. **风险正在转移给第三方。** 融资平台的目标是从六家资产管理公司调动超过 $500B 资金，而非动用英伟达的资产负债表 🟡 [[S12528]](../../../sources/bibliography.md#s12528)。阿波罗（Apollo）与高盛为 SpaceX 的 Vera Rubin GPU 定价发行约 $44B 票据，这是迄今规模最大的 GPU 融资 [[S91099]](../../../sources/bibliography.md#s91099)。
 > 5. **大家都在这么做。** 谷歌为 Fluidstack 的租约提供兜底；AMD 向 OpenAI 授予了最多 1.6 亿股的认股权证 [[S12525]](../../../sources/bibliography.md#s12525)[[S13506]](../../../sources/bibliography.md#s13506)。
 
 > [!TIP]
@@ -131,7 +131,7 @@ flowchart LR
 1. **为建设提供融资。** 新兴云服务商的资本开支是收入的 3–7 倍，因此谁能为 GPU 抵押信贷和兜底承诺定价，谁就能赚取利差。英伟达、谷歌和私募信贷已经入场 [[S12500]](../../../sources/bibliography.md#s12500)[[S12503]](../../../sources/bibliography.md#s12503)[[S12528]](../../../sources/bibliography.md#s12528)[[S12525]](../../../sources/bibliography.md#s12525)。
 2. **IPO 前的新兴云服务商股权。** Crusoe、Lambda 和 Nscale 正走向公开市场，按最近一轮计算合计估值约 $60B 🟡 [[S12522]](../../../sources/bibliography.md#s12522)[[S12521]](../../../sources/bibliography.md#s12521)[[S12520]](../../../sources/bibliography.md#s12520)。
 3. **利用率工具。** 调度器是免费的，但故障恢复、多云中介和推理端点仍能把闲置的 GPU 小时转化为收入（[竞争格局](competition.md)）。
-4. **硬件中立的容量。** 运行非英伟达加速器的新兴云服务商需要中立的软件（Kueue、Ray、SkyPilot，或可移植性软件栈，例如高通以约 $3.9B 收购、于 2026-07-29 完成交割的 Modular 平台 [[S9511]](../../../sources/bibliography.md#s9511)）[[S12533]](../../../sources/bibliography.md#s12533)[[S12535]](../../../sources/bibliography.md#s12535)[[S12534]](../../../sources/bibliography.md#s12534)[[S90057]](../../../sources/bibliography.md#s90057)。
+4. **硬件中立的容量。** 据报道，OpenAI 正与软银旗下的 SB Energy 洽谈租用约 300 MW 容量，用于其与博通共同设计的芯片 🟡 [[S91098]](../../../sources/bibliography.md#s91098)。运行非英伟达加速器的新兴云服务商需要中立的软件（Kueue、Ray、SkyPilot，或可移植性软件栈，例如高通以约 $3.9B 收购、于 2026-07-29 完成交割的 Modular 平台 [[S9511]](../../../sources/bibliography.md#s9511)）[[S12533]](../../../sources/bibliography.md#s12533)[[S12535]](../../../sources/bibliography.md#s12535)[[S12534]](../../../sources/bibliography.md#s12534)[[S90057]](../../../sources/bibliography.md#s90057)。
 
 ## 🎯 企业发展视角
 
@@ -153,7 +153,6 @@ flowchart LR
 - [**S398**](../../../sources/bibliography.md#s398) NVIDIA Investor Relations, *NVIDIA Q2 FY2026 earnings call (2025-08-27): AI factory economics commentary*, 2025-08-27. [Link](https://investor.nvidia.com/events-and-presentations/events-and-presentations/default.aspx)
 - [**S403**](../../../sources/bibliography.md#s403) NVIDIA Corporation via SEC EDGAR, *NVIDIA Announces Financial Results for First Quarter Fiscal 2027 (Form 8-K exhibit 99.1)*, 2026-05-20. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000051/q1fy27pr.htm)
 - [**S405**](../../../sources/bibliography.md#s405) NVIDIA Corporation via SEC EDGAR, *NVIDIA Announces Financial Results for Second Quarter Fiscal 2027 (Form 8-K exhibit 99.1)*, 2026-08-26. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000073/q2fy27pr.htm)
-- [**S406**](../../../sources/bibliography.md#s406) NVIDIA Corporation (Colette Kress), *CFO Commentary on Second Quarter Fiscal 2027 Results*, 2026-08-26. [Link](https://s201.q4cdn.com/141608511/files/doc_financials/2027/Q227/Q2FY27-CFO-Commentary.pdf)
 - [**S407**](../../../sources/bibliography.md#s407) NVIDIA Corporation via SEC EDGAR, *NVIDIA Corporation Form 10-Q for quarter ended July 26, 2026*, 2026-08-28. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm)
 - [**S472**](../../../sources/bibliography.md#s472) CoreWeave Newsroom, *CoreWeave and NVIDIA expand partnership; NVIDIA invests $2B in CoreWeave Class A stock*, 2026-01-26. [Link](https://www.coreweave.com/news)
 - [**S476**](../../../sources/bibliography.md#s476) NVIDIA Blog, *NVIDIA to Acquire GPU Orchestration Software Provider Run:ai*, 2024-04-24. [Link](https://blogs.nvidia.com/blog/runai/)
@@ -197,3 +196,8 @@ flowchart LR
 - [**S90072**](../../../sources/bibliography.md#s90072) Unite.AI, *Nvidia's AI sector equity stakes grow, SEC filing shows*, 2026-08. [Link](https://unite.ai/nvidias-ai-sector-equity-stakes-grow-sec-filing-shows)
 - [**S90074**](../../../sources/bibliography.md#s90074) Kavout, *Nvidia's AI dominance meets circular financing: a systemic risk underpriced?*, 2026. [Link](https://www.kavout.com/market-lens/nvidia-s-ai-dominance-meets-circular-financing-a-systemic-risk-underpriced)
 - [**S90075**](../../../sources/bibliography.md#s90075) Windows Central, *NVIDIA joins Microsoft's push on Claude — piling billions into Anthropic's future*, 2025-11-18. [Link](https://www.windowscentral.com/microsoft/nvidia-joins-microsofts-push-on-claude-piling-billions-into-anthropics-future)
+- [**S91001**](../../../sources/bibliography.md#s91001) NVIDIA Newsroom, *NVIDIA Announces Financial Results for Third Quarter Fiscal 2027*, 2026-11-17. [Link](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027)
+- [**S91002**](../../../sources/bibliography.md#s91002) U.S. SEC (EDGAR), *NVIDIA Form 8-K exhibit: Q3 FY2027 press release*, 2026-11-17. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000088/q3fy27pr.htm)
+- [**S91021**](../../../sources/bibliography.md#s91021) TechCrunch, *Nvidia's startup stakes ballooned to $65B but Huang's exit puts future deals in doubt*, 2026-11-17. [Link](https://techcrunch.com/2026/11/17/nvidias-startup-stakes-ballooned-to-65b-but-huangs-exit-puts-future-deals-in-doubt/)
+- [**S91098**](../../../sources/bibliography.md#s91098) Investing.com, *OpenAI in talks to place custom chips in SB Energy data center*, 2026-12-01. [Link](https://za.investing.com/news/stock-market-news/openai-in-talks-to-place-custom-chips-in-sb-energy-data-center-the-information-93CH-4604968)
+- [**S91099**](../../../sources/bibliography.md#s91099) Apollo, *Apollo and Goldman Sachs Announce Pricing of $44 Billion SpaceX GPU Financing*, 2026-11-20. [Link](https://www.apollo.com/insights-news/pressreleases/2026/11/apollo-and-goldman-sachs-announce-pricing-of-44-billion-spacex-gpu-financing-3407671)

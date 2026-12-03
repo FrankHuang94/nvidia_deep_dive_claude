@@ -1,6 +1,6 @@
 # Layer 03 — Memory, packaging and supply chain
 
-<sub>Layer 03 of 12 · HBM, CoWoS packaging and the supply commitments that turn them into shipped GPUs · ~7 min read · Last verified: 2026-11-05</sub>
+<sub>Layer 03 of 12 · HBM, CoWoS packaging and the supply commitments that turn them into shipped GPUs · ~7 min read · Last verified: 2026-12-03</sub>
 
 ## ⚡ The Executive Take
 
@@ -8,7 +8,7 @@
 - **HBM is the costliest part of a GPU:** ~45% of a B200's build cost (Est., Epoch AI) [[S35020]](../../sources/bibliography.md#s35020); memory rises from ~9% to ~26% of an [NVL72](../../glossary.md#nvl72) rack's cost from GB300 to Vera Rubin (Est.) [[S330]](../../sources/bibliography.md#s330)[[S332]](../../sources/bibliography.md#s332).
 - **[HBM4](../../glossary.md#hbm4) changes the product:** a 2,048-bit bus [[S369]](../../sources/bibliography.md#s369) and a logic-process base die, often made by TSMC [[S3007]](../../sources/bibliography.md#s3007)[[S3011]](../../sources/bibliography.md#s3011). 🟢 Rubin's HBM4 is listed at 19.2 TB/s, down from 22 [[S90006]](../../sources/bibliography.md#s90006)[[S33007]](../../sources/bibliography.md#s33007).
 - **Packaging is the second gate.** 🟡 TSMC's [CoWoS](../../glossary.md#cowos) capacity rose from ~15k to ~115k wafers a month, end-2023 to end-2026 (Est.), and NVIDIA booked ~60% of 2026 wafers [[S379]](../../sources/bibliography.md#s379).
-- **NVIDIA turns cash into allocation.** Supply and capacity commitments reached $279B at Q2 FY2027, up from $119B a quarter earlier, mostly memory and manufacturing [[S407]](../../sources/bibliography.md#s407)[[S404]](../../sources/bibliography.md#s404).
+- **NVIDIA turns cash into allocation.** Supply and capacity commitments reached $390B at Q3 FY2027, up from $279B a quarter earlier [[S407]](../../sources/bibliography.md#s407), mainly multiyear memory procurement 🟡 (call summaries; the 10-Q was not yet checked) [[S91005]](../../sources/bibliography.md#s91005)[[S91006]](../../sources/bibliography.md#s91006); inventory rose to $39.7B for the Rubin ramp [[S91027]](../../sources/bibliography.md#s91027).
 - **Biggest weakness:** NVIDIA buys HBM from the same three makers as rivals. AMD's MI455X carries 432 GB at 23.3 TB/s vs Rubin's 288 GB at 19.2, ~1.5× the capacity and ~1.2× the bandwidth [[S144]](../../sources/bibliography.md#s144)[[S90093]](../../sources/bibliography.md#s90093)[[S33007]](../../sources/bibliography.md#s33007). Fixed commitments also make NVIDIA the shock absorber, as the $4.5B H20 charge showed [[S414]](../../sources/bibliography.md#s414).
 
 ![Bar chart of HBM bandwidth per NVIDIA GPU: P100 0.73 TB/s, V100 0.9, A100 2.0, H100 3.35, H200 4.8, B200 and B300 8, Rubin 19.2 TB/s (cut from a 22 TB/s launch target in late 2026) and Rubin Ultra about 32 TB/s on the 2027 roadmap; a 26-fold rise from P100 to Rubin.](../../assets/charts/03-hbm-bandwidth-per-gpu.svg)
@@ -86,7 +86,7 @@ mindmap
 | [The memory wall](the-memory-wall.md) | Why bandwidth and capacity limit decode; decode ceilings by GPU |
 | [HBM explained](hbm-explained.md) | Stacks, TSVs, base dies, HBM2E → HBM4E, cost and yield |
 | [CoWoS and advanced packaging](cowos-and-advanced-packaging.md) | CoWoS-S/L/R, GPUs per wafer, TSMC capacity, alternatives |
-| [Supply chain as a weapon](supply-chain-as-a-weapon.md) | $279B of commitments, the ODM/OEM chain, allocation |
+| [Supply chain as a weapon](supply-chain-as-a-weapon.md) | $390B of commitments, the ODM/OEM chain, allocation |
 | [Memory tiering and Rubin CPX](memory-tiering-and-rubin-cpx.md) | HBM vs LPDDR vs GDDR7 vs NVMe; Rubin CPX; rival approaches |
 | [Competition](competition.md) | Challengers in memory and packaging |
 | [History and how NVIDIA built it](history-and-how-built.md) | Key supply decisions and replication cost |
@@ -95,7 +95,7 @@ mindmap
 
 ## 🎯 Corp Dev Lens
 
-1. **Memory is the new margin battleground.** HBM is ~45% of a B200's cost [[S35020]](../../sources/bibliography.md#s35020). Who holds pricing power in 2027 [HBM4E](../../glossary.md#hbm4e) contracts, and what does it do to NVIDIA's ~75% gross margin [[S405]](../../sources/bibliography.md#s405)?
+1. **Memory is the new margin battleground.** HBM is ~45% of a B200's cost [[S35020]](../../sources/bibliography.md#s35020). Who holds pricing power in 2027 [HBM4E](../../glossary.md#hbm4e) contracts, and what does it do to NVIDIA's ~75% gross margin [[S405]](../../sources/bibliography.md#s405), guided to 71–72% for Q4 FY2027 partly on memory costs [[S91001]](../../sources/bibliography.md#s91001)?
 2. **Allocation is an asset that never shows on the balance sheet.** Can a new entrant buy priority with prepayments, or only with years of volume?
 3. **Custom base dies open a seam.** Logic inside the HBM stack, made at TSMC [[S3007]](../../sources/bibliography.md#s3007)[[S3008]](../../sources/bibliography.md#s3008), needs interface and controller IP. Where could Qualcomm's IP fit?
 4. **Capacity-first inference is a real alternative.** AMD (432 GB, with no bandwidth penalty) and Qualcomm AI200 (768 GB [LPDDR](../../glossary.md#lpddr), trading bandwidth for capacity) bet on capacity [[S144]](../../sources/bibliography.md#s144)[[S173]](../../sources/bibliography.md#s173). Which workloads reward that?
@@ -112,7 +112,6 @@ mindmap
 - [**S332**](../../sources/bibliography.md#s332) Tiger Brokers (iTiger), *Morgan Stanley's BOM analysis of NVIDIA's Rubin: GPU share declines; PCB, MLCC and ABF substrate values soar*, 2026-05-20. [Link](https://www.itiger.com/news/1188068712)
 - [**S369**](../../sources/bibliography.md#s369) JEDEC, *JESD270-4: High Bandwidth Memory (HBM4) standard*, 2025-04-16. [Link](https://www.jedec.org/standards-documents/docs/jesd270-4)
 - [**S379**](../../sources/bibliography.md#s379) TrendForce News, *TSMC CoWoS capacity and customer allocation estimates (TrendForce / Morgan Stanley, as reported)*, 2025. [Link](https://www.trendforce.com/news/)
-- [**S404**](../../sources/bibliography.md#s404) NVIDIA Corporation via SEC EDGAR, *NVIDIA Corporation Form 10-Q for quarter ended April 26, 2026*, 2026-05-27. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000052/nvda-20260426.htm)
 - [**S405**](../../sources/bibliography.md#s405) NVIDIA Corporation via SEC EDGAR, *NVIDIA Announces Financial Results for Second Quarter Fiscal 2027 (Form 8-K exhibit 99.1)*, 2026-08-26. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000073/q2fy27pr.htm)
 - [**S407**](../../sources/bibliography.md#s407) NVIDIA Corporation via SEC EDGAR, *NVIDIA Corporation Form 10-Q for quarter ended July 26, 2026*, 2026-08-28. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm)
 - [**S414**](../../sources/bibliography.md#s414) NVIDIA Corporation via SEC EDGAR, *NVIDIA Corporation Form 10-Q for quarter ended April 27, 2025*, 2025-05-28. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581025000116/nvda-20250427.htm)
@@ -129,3 +128,7 @@ mindmap
 - [**S35020**](../../sources/bibliography.md#s35020) Epoch AI, *NVIDIA's B200 costs around $6,400 to produce, with memory accounting for half*, 2025-12. [Link](https://epoch.ai/data-insights/b200-cost-breakdown)
 - [**S90006**](../../sources/bibliography.md#s90006) TweakTown, *Nvidia cuts Vera Rubin's memory bandwidth by up to 26% and AMD's Helios now leads in memory bandwidth*, 2026-10. [Link](https://www.tweaktown.com/news/114304/nvidia-cuts-vera-rubins-memory-bandwidth-by-up-to-26-percent-and-amds-helios-now-leads-in-memory-bandwidth/index.html)
 - [**S90093**](../../sources/bibliography.md#s90093) Tom's Hardware, *AMD takes the wraps off its Instinct MI455X AI accelerator: CDNA 5 and Helios rack-scale architecture*, 2026. [Link](https://www.tomshardware.com/pc-components/gpus/amd-takes-the-wraps-off-its-instinct-mi455x-ai-accelerator-cdna-5-and-helios-rack-scale-architecture-combine-to-take-the-fight-to-nvidia-in-the-data-center)
+- [**S91001**](../../sources/bibliography.md#s91001) NVIDIA Newsroom, *NVIDIA Announces Financial Results for Third Quarter Fiscal 2027*, 2026-11-17. [Link](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027)
+- [**S91005**](../../sources/bibliography.md#s91005) Carrying Value (Substack), *Nvidia's Quarter: A First Read, While We Wait for the 10-Q*, 2026-11-18. [Link](https://carryingvalue.substack.com/p/nvidias-quarter-a-first-read-while)
+- [**S91006**](../../sources/bibliography.md#s91006) BigGo Finance, *NVIDIA Q3 FY2027 Earnings: $115.8B Revenue and Guidance (summary of call)*, 2026-11-17. [Link](https://finance.biggo.com/news/US_NVDA_2026-11-17)
+- [**S91027**](../../sources/bibliography.md#s91027) MarketScreener (copy of NVIDIA CFO commentary) (Colette Kress), *NVIDIA: Third Quarter 2027 CFO Commentary*, 2026-11-17. [Link](https://www.marketscreener.com/news/nvidia-third-quarter-2027-cfo-commentary-ce785edcdc81f420)

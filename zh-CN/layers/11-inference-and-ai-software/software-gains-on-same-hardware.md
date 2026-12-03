@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/11-inference-and-ai-software/software-gains-on-same-hardware.md "English original")为准。
 
-<sub>第 11 层 · 推理与 AI 软件 · 约 8 分钟阅读 · 最近核实：2026-11-05</sub>
+<sub>第 11 层 · 推理与 AI 软件 · 约 8 分钟阅读 · 最近核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
@@ -11,7 +11,7 @@
 - **新架构的提升空间最大。** 英伟达（NVIDIA）公布的 B200 运行 DeepSeek-R1 数据，在数月之内最低延迟速度提升 5.5×，峰值吞吐量提升 2.3× [[S645]](../../../sources/bibliography.md#s645)[[S646]](../../../sources/bibliography.md#s646)。稠密模型 Llama 70B 在四个 [TensorRT-LLM](../../glossary.md#tensorrt-llm) 版本中的变化幅度则保持在 ~8% 以内 [[S641]](../../../sources/bibliography.md#s641)[[S644]](../../../sources/bibliography.md#s644)。
 - **软件增益就是成本削减。** 在每 [GPU 小时](../../glossary.md#gpu-hour)所有者成本固定的前提下，估计每百万 token 成本在 GB300 上下降 65%（$0.22 → $0.08），在 B200 上下降 57%（$0.24 → $0.10）（估计）[[S622]](../../../sources/bibliography.md#s622)[[S603]](../../../sources/bibliography.md#s603)[[S646]](../../../sources/bibliography.md#s646)。
 - **对一个 1,008 块 GPU 的 GB300 机群而言，2.85× 的增益可避免 ~$100M 的资本开支**，相当于在旧软件下需额外购置的 ~1,865 块 GPU 的价格（估计）[[S332]](../../../sources/bibliography.md#s332)[[S11000]](../../../sources/bibliography.md#s11000)。
-- **这些增益并非英伟达独享。** 在独立的每晚测试中，B200 在 [SGLang](../../glossary.md#sglang) 上六个月内提升 34%，AMD 的 MI355X 提升 29% [[S621]](../../../sources/bibliography.md#s621)。AMD 报告其在 Qwen3.5 上三个月内最高提升 19× [[S632]](../../../sources/bibliography.md#s632)。
+- **这些增益并非英伟达独享。** 在独立的每晚测试中，B200 在 [SGLang](../../glossary.md#sglang) 上六个月内提升 34%，AMD 的 MI355X 提升 29% [[S621]](../../../sources/bibliography.md#s621)。AMD 报告其在 Qwen3.5 上三个月内最高提升 19× [[S632]](../../../sources/bibliography.md#s632)。在 Vera Rubin NVL72 预览中，软件修复在一周内使 InferenceX 结果变动 1.6–12.9× 🔴 [[S91072]](../../../sources/bibliography.md#s91072)[[S91073]](../../../sources/bibliography.md#s91073)。
 - **宣传数字往往混合了硬件与软件。** [Dynamo](../../glossary.md#dynamo) 的“每 GPU 7×”是拿使用 Dynamo 的 GB200 NVL72 与未使用 Dynamo 的 B200 相比 [[S11001]](../../../sources/bibliography.md#s11001)；仅更大的 [NVLink](../../glossary.md#nvlink) 域一项就贡献了 ~3.5×（🔴 粗略拆分）[[S621]](../../../sources/bibliography.md#s621)。
 
 ![对数坐标折线图：在硬件不变、每块 GPU 的所有者 TCO 固定的前提下（SemiAnalysis：GB300 $2.31、GB200 $1.86、B200 $1.73、H100 $1.17 每 GPU 小时），随着软件改进，英伟达硬件的估计每百万 token 成本变化。GB300 NVL72 · DeepSeek-R1（MLPerf Server）：$0.221 降至 $0.077（下降 65%，2025 年 9 月至 2026 年 9 月）；GB200 NVL72 · DeepSeek-R1（MLPerf Server）：$0.222 降至 $0.094（下降 58%，2025 年 9 月至 2026 年 9 月）；H100 · Llama 2 70B（MLPerf Server）：$0.126 降至 $0.084（下降 34%，2024 年 3 月至 2025 年 4 月）；B200 · DeepSeek-R1 最大吞吐量（TensorRT-LLM 博客）：$0.240 降至 $0.104（下降 57%，2025 年 2 月至 2025 年 5 月）；B200 · DeepSeek-R1，SGLang 并发 128（InferenceX）：$0.269 降至 $0.201（下降 25%，2025 年 12 月至 2026 年 5 月）。硬件账单没变，变的是每 GPU 吞吐量，因此每 token 成本下降。](../../../assets/charts/11-cost-per-m-tokens-software-releases.svg)
@@ -108,3 +108,5 @@ MLPerf Inference 的封闭组（closed division）固定模型和精度目标，
 - [**S646**](../../../sources/bibliography.md#s646) NVIDIA TensorRT-LLM team, *Optimizing DeepSeek R1 Throughput on NVIDIA Blackwell GPUs: A Deep Dive for Developers (TensorRT-LLM tech blog 3)*, 2025-05-30. [Link](https://github.com/NVIDIA/TensorRT-LLM/blob/main/docs/source/blogs/tech_blog/blog03_Optimizing_DeepSeek_R1_Throughput_on_NVIDIA_Blackwell_GPUs.md)
 - [**S11000**](../../../sources/bibliography.md#s11000) nvidia_deep_dive_claude repository, *Repo analysis: layer 11 inference models (disaggregation comparison, cost per million tokens across software releases, implied inference revenue, tokens per MW and per-request economics)*, 2026-11-05. [Link](https://github.com/FrankHuang94/nvidia_deep_dive_claude/blob/main/layers/11-inference-and-ai-software/index.md)
 - [**S11001**](../../../sources/bibliography.md#s11001) NVIDIA (GitHub), *NVIDIA Dynamo README (ai-dynamo/dynamo)*, 2026-11. [Link](https://github.com/ai-dynamo/dynamo/blob/main/README.md)
+- [**S91072**](../../../sources/bibliography.md#s91072) FourWeekMBA, *SemiAnalysis Preview Shows Nvidia Rubin Gains of Up to 12.9x*, 2026-11-01. [Link](https://fourweekmba.com/ai-semianalysis-preview-nvidia-rubin-sglang-gains-up-to-12-9x/)
+- [**S91073**](../../../sources/bibliography.md#s91073) SemiAnalysis, *InferenceX: open inference benchmark dashboard (Vera Rubin NVL72 preview results)*, 2026-11-01. [Link](https://inferencex.semianalysis.com/)

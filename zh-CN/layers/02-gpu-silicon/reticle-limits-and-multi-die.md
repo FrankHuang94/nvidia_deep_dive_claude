@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/02-gpu-silicon/reticle-limits-and-multi-die.md "English original")为准。
 
-<sub>第 02 层 · GPU 芯片 · 858 mm² 之墙、良率经济学、NV-HBI 与 AMD 的芯粒替代方案 · 约 7 分钟阅读 · 最后核实：2026-11-05</sub>
+<sub>第 02 层 · GPU 芯片 · 858 mm² 之墙、良率经济学、NV-HBI 与 AMD 的芯粒替代方案 · 约 7 分钟阅读 · 最后核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
@@ -71,8 +71,8 @@ Ultra 托盘，计划用于 2027 年下半年推出的、每机架 144 个 GPU �
 TrendForce 于 2026 年 4 月报道称，受先进封装产能限制，四裸片单封装设计未被
 采用；SemiAnalysis（2026 年 6 月）则描述了一个性能约为原方案一半的
 双裸片替代方案 🟡 [[S509]](../../../sources/bibliography.md#s509)[[S2018]](../../../sources/bibliography.md#s2018)。7 月，SemiAnalysis 还报道称，由于中板（midplane）
-可制造性问题，Kyber 推迟至 2028 年 🟡 [[S507]](../../../sources/bibliography.md#s507)；英伟达回应称其路线图不变 [[S508]](../../../sources/bibliography.md#s508)。GTC DC（2026 年 12 月 1 日）晚于
-本页的数据截止日期 [[S90047]](../../../sources/bibliography.md#s90047)。跟踪表见[路线图](roadmap.md)。
+可制造性问题，Kyber 推迟至 2028 年 🟡 [[S507]](../../../sources/bibliography.md#s507)；英伟达回应称其路线图不变 [[S508]](../../../sources/bibliography.md#s508)。在 GTC DC（2026 年 12 月 1 日）上，
+英伟达展示的 Kyber Galaxy 是轨道用 Vera Rubin 机架，而非 144 封装的 Kyber；Q3 财报电话会则重申 Rubin Ultra 定于 2027 年；两者都未回答裸片数量问题 [[S90047]](../../../sources/bibliography.md#s90047)[[S91017]](../../../sources/bibliography.md#s91017)[[S91018]](../../../sources/bibliography.md#s91018)[[S91004]](../../../sources/bibliography.md#s91004)。跟踪表见[路线图](roadmap.md)。
 
 </details>
 
@@ -117,3 +117,6 @@ TrendForce 于 2026 年 4 月报道称，受先进封装产能限制，四裸片
 - [**S35040**](../../../sources/bibliography.md#s35040) Silicon Analysts, *CoWoS packaging cost: chiplet vs monolithic (2026)*, 2026. [Link](https://siliconanalysts.com/analysis/cowos-packaging-cost-chiplet-vs-monolithic-2026)
 - [**S90003**](../../../sources/bibliography.md#s90003) eWeek, *Everything Nvidia Just Announced at GTC 2026: 7 Chips, 5 Racks, 1 Giant Bet on Agentic AI*, 2026-03-17. [Link](https://www.eweek.com/news/nvidia-gtc-2026-ai-inference-vera-rubin-neuron/)
 - [**S90047**](../../../sources/bibliography.md#s90047) NVIDIA, *NVIDIA GTC DC 2026 (November 30 – December 3, 2026)*, 2026. [Link](https://www.nvidia.com/en-us/gtc-dc/topics/ai-policy/)
+- [**S91004**](../../../sources/bibliography.md#s91004) Yahoo Finance, *NVIDIA (NVDA) Q3 2027 Earnings Call Transcript*, 2026-11-18. [Link](https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-q3-2027-earnings-152811353.html)
+- [**S91017**](../../../sources/bibliography.md#s91017) NVIDIA Blog, *NVIDIA's Ian Buck: America's AI Factories Are Being Built at Home and Headed to Orbit*, 2026-12-01. [Link](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/)
+- [**S91018**](../../../sources/bibliography.md#s91018) Yahoo Finance, *Nvidia debuts space-based AI server for orbital data centers designed with SpaceX*, 2026-12-01. [Link](https://finance.yahoo.com/technology/article/nvidia-debuts-space-based-ai-server-for-orbital-data-centers-at-gtc-dc-event-100000888.html)

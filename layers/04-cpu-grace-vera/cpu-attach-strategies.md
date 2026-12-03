@@ -1,6 +1,6 @@
 # CPU attach strategies across the industry
 
-<sub>Layer 04 · CPU (Grace, Vera) · ~10 min read · Last verified: 2026-11-05</sub>
+<sub>Layer 04 · CPU (Grace, Vera) · ~10 min read · Last verified: 2026-12-03</sub>
 
 ## ⚡ The Executive Take
 
@@ -70,8 +70,8 @@ Coherent superchips give the highest host bandwidth and one memory space ([Grace
 | NVIDIA HGX | Xeon 6 or EPYC | B200 / B300 | PCIe Gen5 | 1:4 | Shipping [[S319]](../../sources/bibliography.md#s319)[[S179]](../../sources/bibliography.md#s179) |
 | AMD | EPYC Venice, ≤256 cores | MI455X | PCIe (Gen6 claimed) | 1:4 | ~End Q3 2026 🟡 [[S538]](../../sources/bibliography.md#s538)[[S4028]](../../sources/bibliography.md#s4028)[[S90020]](../../sources/bibliography.md#s90020) |
 | AWS | Graviton5 fleet, 192 cores | Trainium2/3 | Not disclosed | 12–16 vCPUs | Graviton5 GA Jun 2026 [[S4022]](../../sources/bibliography.md#s4022)[[S4023]](../../sources/bibliography.md#s4023)[[S354]](../../sources/bibliography.md#s354) |
-| Google | Axion C4A / N4A | TPU Ironwood | Not disclosed | Not disclosed | N4A GA Jan 2026 [[S182]](../../sources/bibliography.md#s182)[[S4026]](../../sources/bibliography.md#s4026)[[S547]](../../sources/bibliography.md#s547) |
-| Microsoft | Cobalt 200, 132 cores | Maia 200 | Not disclosed | Not disclosed | GA 2026 [[S4024]](../../sources/bibliography.md#s4024)[[S4025]](../../sources/bibliography.md#s4025)[[S90044]](../../sources/bibliography.md#s90044) |
+| Google | Axion C4A / N4A | TPU Ironwood | Not disclosed | Not disclosed | N4A GA Jan 2026 [[S182]](../../sources/bibliography.md#s182)[[S4026]](../../sources/bibliography.md#s4026)[[S547]](../../sources/bibliography.md#s547); TPU 8tx (Nov 2026) runs on 5th-gen AMD EPYC hosts [[S91085]](../../sources/bibliography.md#s91085) |
+| Microsoft | Cobalt 200, 132 cores | Maia 200 | Not disclosed | Not disclosed | VMs GA 2026-11-17 [[S4024]](../../sources/bibliography.md#s4024)[[S4025]](../../sources/bibliography.md#s4025)[[S90044]](../../sources/bibliography.md#s90044)[[S91091]](../../sources/bibliography.md#s91091) |
 | Meta | x86; standalone Grace, Vera from 2027 | MTIA, NVIDIA | — | — | 🟡 [[S4006]](../../sources/bibliography.md#s4006)[[S4008]](../../sources/bibliography.md#s4008) |
 | Huawei | Kunpeng → 950 (≤192 cores) | Ascend 910C → 950 | Own fabric | 1:2 (CM384) | 950 due 2026 🟡 [[S340]](../../sources/bibliography.md#s340)[[S4031]](../../sources/bibliography.md#s4031) |
 | Qualcomm | Dragonfly C1000, ~250 cores | AI200 / AI250 | Fusion planned for NVIDIA GPUs | — | H2 2028 🟡 [[S4029]](../../sources/bibliography.md#s4029)[[S4030]](../../sources/bibliography.md#s4030)[[S131]](../../sources/bibliography.md#s131) |
@@ -153,3 +153,5 @@ Verdicts are repo judgements (🔴) on the public specifications cited above.
 - [**S90034**](../../sources/bibliography.md#s90034) NAND Research, *AWS releases Trainium3, teases Trainium4*, 2025-12. [Link](https://nand-research.com/research-note-aws-releases-trainium3-teases-trainium4/4/)
 - [**S90036**](../../sources/bibliography.md#s90036) Converge Digest, *Arm extends Neoverse with NVIDIA NVLink Fusion*, 2025-11. [Link](https://convergedigest.com/arm-extends-neoverse-with-nvidia-nvlink-fusion/)
 - [**S90044**](../../sources/bibliography.md#s90044) eWeek, *Microsoft introduces Maia 200, its most powerful AI chip yet*, 2026-01-27. [Link](https://www.eweek.com/news/microsoft-maia-200-ai-chip/)
+- [**S91085**](../../sources/bibliography.md#s91085) Google, *Introducing TPU 8tx and TPU 8i Max*, 2026-11-09. [Link](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/tpu-8i-max-and-8tx/)
+- [**S91091**](../../sources/bibliography.md#s91091) Microsoft (Official Blog), *Ignite 2026: Building the frontier ecosystem*, 2026-11-17. [Link](https://blogs.microsoft.com/blog/2026/11/17/ignite-2026-building-the-frontier-ecosystem/)

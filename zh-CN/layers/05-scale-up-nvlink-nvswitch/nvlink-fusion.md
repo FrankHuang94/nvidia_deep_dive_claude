@@ -3,16 +3,16 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/05-scale-up-nvlink-nvswitch/nvlink-fusion.md "English original")为准。
 
-<sub>第 05 层 · 纵向扩展（NVLink、NVSwitch）· 约 9 分钟阅读 · 最后核实：2026-11-05</sub>
+<sub>第 05 层 · 纵向扩展（NVLink、NVSwitch）· 约 9 分钟阅读 · 最后核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
 - **是什么：** [NVLink Fusion](../../glossary.md#nvlink-fusion) 于 2025-05-19 发布，以 IP 或[芯粒（chiplet）](../../glossary.md#chiplet)形式向第三方 CPU 与定制加速器授权 [NVLink](../../glossary.md#nvlink)，使其接入英伟达的机架级互连网络 [[S131]](../../../sources/bibliography.md#s131)[[S215]](../../../sources/bibliography.md#s215)。
-- **谁签了约：** 首发时包括联发科（MediaTek）、美满电子（Marvell）、世芯（Alchip）、Astera Labs、新思科技（Synopsys）、楷登电子（Cadence）、高通（Qualcomm）和富士通（Fujitsu）[[S131]](../../../sources/bibliography.md#s131)[[S90031]](../../../sources/bibliography.md#s90031)；随后加入的有英特尔 [x86](../../glossary.md#x86) [[S130]](../../../sources/bibliography.md#s130)、Arm Neoverse [[S90036]](../../../sources/bibliography.md#s90036) 以及 AWS Trainium4 [[S518]](../../../sources/bibliography.md#s518)[[S519]](../../../sources/bibliography.md#s519)。
+- **谁签了约：** 首发时包括联发科（MediaTek）、美满电子（Marvell）、世芯（Alchip）、Astera Labs、新思科技（Synopsys）、楷登电子（Cadence）、高通（Qualcomm）和富士通（Fujitsu）[[S131]](../../../sources/bibliography.md#s131)[[S90031]](../../../sources/bibliography.md#s90031)；随后加入的有英特尔 [x86](../../glossary.md#x86) [[S130]](../../../sources/bibliography.md#s130)、Arm Neoverse [[S90036]](../../../sources/bibliography.md#s90036) 以及 AWS Trainium4 [[S518]](../../../sources/bibliography.md#s518)[[S519]](../../../sources/bibliography.md#s519)；d-Matrix 称其 Raptor 推理芯片（2027 年 Q4 推出机架，厂商说法）通过 NVLink Fusion 挂接 🟡 [[S91059]](../../../sources/bibliography.md#s91059)。
 - **背后的资本：** 据报道，英伟达向美满电子投资 $2B（2026 年 3 月）以加深合作关系 🟡 [[S90037]](../../../sources/bibliography.md#s90037)；另据报道，光 I/O 初创公司 Ayar Labs 与 Lightmatter 于 2026 年 6 月加入 🟡 [[S5022]](../../../sources/bibliography.md#s5022)。
 - **开放，但按英伟达的条件：** 英伟达保留 NVLink 交换芯片，且每个 Fusion 平台都必须包含至少一颗英伟达芯片，因此无法用它把 AMD CPU 连接到 AMD GPU 🟡 [[S5018]](../../../sources/bibliography.md#s5018)[[S5020]](../../../sources/bibliography.md#s5020)。
-- **目标收益：** 让定制芯片留在英伟达的机架里。Trainium4 将采用 NVLink 6 和 [MGX](../../glossary.md#mgx) 机架 [[S518]](../../../sources/bibliography.md#s518)，因此即使英伟达丢掉了加速器订单，仍能卖出交换芯片。
-- **竞争路径：** [UALink](../../glossary.md#ualink)（2.0 版于 2026 年 4 月获批，产品 2027 年推出）[[S574]](../../../sources/bibliography.md#s574)[[S90051]](../../../sources/bibliography.md#s90051) 与 [ESUN](../../glossary.md#esun)（1.0 版于 2026 年 3 月发布）[[S576]](../../../sources/bibliography.md#s576)；英特尔与高通两边都有参与 [[S130]](../../../sources/bibliography.md#s130)[[S90060]](../../../sources/bibliography.md#s90060)。
+- **目标收益：** 让定制芯片留在英伟达的机架里。Trainium4（目标现为 2027 年下半年 [[S91077]](../../../sources/bibliography.md#s91077)）将采用 NVLink 6 和 [MGX](../../glossary.md#mgx) 机架 [[S518]](../../../sources/bibliography.md#s518)，因此即使英伟达丢掉了加速器订单，仍能卖出交换芯片。
+- **竞争路径：** [UALink](../../glossary.md#ualink)（2.0 版于 2026 年 4 月获批，产品 2027 年推出）[[S574]](../../../sources/bibliography.md#s574)[[S90051]](../../../sources/bibliography.md#s90051)——美满电子称专用 UALink 交换机“已不再有市场”，现改为基于以太网承载 UALink 🟡 [[S91074]](../../../sources/bibliography.md#s91074)——与 [ESUN](../../glossary.md#esun)（1.0 版于 2026 年 3 月发布）[[S576]](../../../sources/bibliography.md#s576)；英特尔与高通两边都有参与 [[S130]](../../../sources/bibliography.md#s130)[[S90060]](../../../sources/bibliography.md#s90060)。
 
 ![NVLink Fusion 合作伙伴时间线点图。2025 年 5 月 19 日首发时：联发科、美满电子和世芯（设计服务），新思科技和楷登电子（EDA），Astera Labs（互连），高通和富士通（CPU）。此后：英特尔 x86 CPU（2025 年 9 月），Arm Neoverse（2025 年 11 月），AWS Trainium4（2025 年 12 月，唯一的超大规模云厂商加速器），以及有报道但未经确认的 Ayar Labs 与 Lightmatter（光学，2026 年 6 月）。AMD、博通和谷歌缺席。](../../../assets/charts/05-nvlink-fusion-partner-timeline.svg)
 
@@ -71,7 +71,7 @@ flowchart LR
 | | NVLink Fusion | UALink | ESUN（以太网纵向扩展） |
 |---|---|---|---|
 | 治理方式 | 英伟达授权 | 联盟规范 [[S573]](../../../sources/bibliography.md#s573) | OCP 工作组 [[S576]](../../../sources/bibliography.md#s576) |
-| 现状（2026 年 11 月） | IP 已出货；Trainium4 已承诺采用 [[S518]](../../../sources/bibliography.md#s518) | 2.0 已获批；产品 2027 年推出 🟡 [[S574]](../../../sources/bibliography.md#s574)[[S90051]](../../../sources/bibliography.md#s90051) | 1.0 规范，2026 年 3 月 [[S576]](../../../sources/bibliography.md#s576) |
+| 现状（2026 年 12 月） | IP 已出货；Trainium4 已承诺采用 [[S518]](../../../sources/bibliography.md#s518) | 2.0 已获批；产品 2027 年推出 🟡 [[S574]](../../../sources/bibliography.md#s574)[[S90051]](../../../sources/bibliography.md#s90051)；正转向基于以太网的 UALink 🟡 | 1.0 规范，2026 年 3 月 [[S576]](../../../sources/bibliography.md#s576) |
 | 最大域规模 | 已出货 72，计划 144 [[S262]](../../../sources/bibliography.md#s262)[[S510]](../../../sources/bibliography.md#s510) | 1,024 个加速器 [[S573]](../../../sources/bibliography.md#s573) | 未固定 |
 | 交换芯片 | 仅限英伟达 [[S5018]](../../../sources/bibliography.md#s5018) | 任意 UALink 交换芯片厂商 | 商用以太网芯片（如博通）[[S90052]](../../../sources/bibliography.md#s90052) |
 | 主要支持者 | AWS、英特尔、高通、美满电子 [[S519]](../../../sources/bibliography.md#s519)[[S90037]](../../../sources/bibliography.md#s90037) | AMD 等；高通 AI300 [[S90060]](../../../sources/bibliography.md#s90060) | 12 家创始成员，包括英伟达、AMD、博通、Meta [[S576]](../../../sources/bibliography.md#s576) |
@@ -125,3 +125,6 @@ flowchart LR
 - [**S90051**](../../../sources/bibliography.md#s90051) SDxCentral, *UALink Consortium takes another swing at Nvidia's NVLink supremacy with specification 2.0*, 2026-04. [Link](https://www.sdxcentral.com/news/ualink-consortium-takes-another-swing-at-nvidias-nvlink-supremacy-with-specification-20/)
 - [**S90052**](../../../sources/bibliography.md#s90052) Synopsys, *Ethernet standards for scale-up AI: an overview of ESUN, SUE, and UALink*, 2025-11. [Link](https://www.synopsys.com/articles/ethernet-standards-scale-up-ai.html)
 - [**S90060**](../../../sources/bibliography.md#s90060) Qualcomm, *Qualcomm Dragonfly AI300 (product page)*, 2026-06. [Link](https://www.qualcomm.com/data-center/products/qualcomm-dragonfly-ai300)
+- [**S91059**](../../../sources/bibliography.md#s91059) SiliconANGLE, *Raptor chip stacks 3D DRAM to tackle inference memory limits*, 2026-11-19. [Link](https://siliconangle.com/2026/11/19/raptor-chip-stacks-3d-dram-tackle-inference-memory-limits-sc26/)
+- [**S91074**](../../../sources/bibliography.md#s91074) 24/7 Wall St., *Astera Labs Stock Sinks After Marvell's CEO Says There's "No Longer a Market" for UALink Switches*, 2026-12-01. [Link](https://247wallst.com/investing/2026/12/02/astera-labs-stock-sinks-after-marvells-ceo-says-theres-no-longer-a-market-for-ualink-switches/)
+- [**S91077**](../../../sources/bibliography.md#s91077) Amazon, *AWS Trainium3SR AI inference chip (re:Invent 2026 explainer)*, 2026-12-01. [Link](https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip)

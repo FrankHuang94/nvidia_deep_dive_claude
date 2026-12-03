@@ -1,6 +1,6 @@
 # Inference and AI software: Value chain and corp dev angles
 
-<sub>Layer 11 · Inference and AI software · ~12 min read · Last verified: 2026-11-05</sub>
+<sub>Layer 11 · Inference and AI software · ~12 min read · Last verified: 2026-12-03</sub>
 
 ## ⚡ The Executive Take
 
@@ -53,11 +53,12 @@ Inputs: OpenAI's ~70% compute margin [[S11537]](../../sources/bibliography.md#s1
 | Modal Labs | Serverless GPU compute | Talks at ~$2.5B (Feb 2026) 🟡 | Developer on-ramp [[S11519]](../../sources/bibliography.md#s11519) |
 | Inferact | Company behind vLLM | Seed $150M at $800M (Jan 2026) | Steers the most portable engine [[S11511]](../../sources/bibliography.md#s11511)[[S11540]](../../sources/bibliography.md#s11540) |
 | RadixArk | Company behind SGLang | Seed $100M at $400M (May 2026); NVIDIA, AMD reported in round | Engine behind many InferenceX frontiers [[S11513]](../../sources/bibliography.md#s11513) |
-| Cerebras (listed May 2026) | Wafer-scale systems and cloud | IPO raised $5.55B at ~$40B | OpenAI up to 750 MW [[S2505]](../../sources/bibliography.md#s2505)[[S11523]](../../sources/bibliography.md#s11523) |
-| Groq | GroqCloud API | ~$6.9B (Sep 2025), then ~$20B NVIDIA licence | Can a licensor keep competing? [[S90019]](../../sources/bibliography.md#s90019) |
-| Etched | Transformer-only ASIC | Series C $300M at $10.3B (Jul 2026) | Specialisation bet; ~$1B pre-orders reported [[S2507]](../../sources/bibliography.md#s2507) |
+| Cerebras (listed May 2026) | Wafer-scale systems and cloud | IPO raised $5.55B at ~$40B; FY2026 core revenue guide $940–960M, RPO $26.1B | OpenAI up to 750 MW; Microsoft a customer; NVIDIA partnership on disaggregated inference (GTC DC) [[S2505]](../../sources/bibliography.md#s2505)[[S11523]](../../sources/bibliography.md#s11523)[[S91055]](../../sources/bibliography.md#s91055)[[S91019]](../../sources/bibliography.md#s91019) |
+| Groq | GroqCloud API | ~$6.9B (Sep 2025), then ~$20B NVIDIA licence; reset to ~$3.5B (Aug 2026), seeking $8B pre-money 🟡 | Can a licensor keep competing? [[S90019]](../../sources/bibliography.md#s90019)[[S91056]](../../sources/bibliography.md#s91056) |
+| Etched | Transformer-only ASIC | Series D $700M at $21B (Aug 2026), after Series C at $10.3B (Jul) 🟡 | Specialisation bet; ~$1B pre-orders and Jane Street as first production customer reported [[S2507]](../../sources/bibliography.md#s2507)[[S91058]](../../sources/bibliography.md#s91058) |
 | Positron | Memory-first inference ASIC | Series C $875M at $5B (Sep 2026) | ~5× step-up since Feb 2026 [[S11521]](../../sources/bibliography.md#s11521)[[S11520]](../../sources/bibliography.md#s11520) |
-| d-Matrix | Digital in-memory compute | Series C $275M at $2B (Nov 2025) | SRAM decode without a wafer [[S2511]](../../sources/bibliography.md#s2511) |
+| d-Matrix | Digital in-memory compute | Series C $275M at $2B (Nov 2025) | SRAM decode without a wafer; Raptor (3D DRAM, racks Q4 2027) attaches via NVLink Fusion 🟡 [[S2511]](../../sources/bibliography.md#s2511)[[S91059]](../../sources/bibliography.md#s91059) |
+| Fractile | Inference chip with DRAM stacked on logic (UK) | Series C $720M at a reported ~$7B (Nov 2026) 🟡 | Priced before any chip ships; first chips 2027 [[S91057]](../../sources/bibliography.md#s91057) |
 | Tenstorrent | RISC-V AI chips, open stack | Series D $693M at ~$2.7B (Dec 2024) | Licensable IP [[S2509]](../../sources/bibliography.md#s2509) |
 | MatX | LLM accelerators | Series B $500M (Feb 2026); valuation undisclosed | Shipments planned 2027 [[S2508]](../../sources/bibliography.md#s2508) |
 | SambaNova | Dataflow chips and cloud | Intel talks at ~$1.6B incl. debt stalled | Possible distressed asset [[S2512]](../../sources/bibliography.md#s2512) |
@@ -65,7 +66,7 @@ Inputs: OpenAI's ~70% compute margin [[S11537]](../../sources/bibliography.md#s1
 
 <sub>Public information only; valuations are post-money unless marked as talks or offers.</sub>
 
-![Log-scale horizontal bar chart of inference start-up valuations. Inference clouds: Fireworks AI ~$15,000M (talks, May 2026), Together AI $8,300M (Jul 2026), Baseten $5,000M (Jan 2026), Modal ~$2,500M (talks). Serving software: Hugging Face $12,930M (NVIDIA acquisition announced Sep 2026, pending), Modular $3,900M (acquired by Qualcomm, 2026), Inferact (vLLM) $800M and RadixArk (SGLang) $400M seed valuations. Silicon: Cerebras ~$40,000M at its May 2026 IPO, Etched $10,300M, Groq $6,900M before its ~$20B NVIDIA licence, Positron $5,000M, Tenstorrent ~$2,700M, d-Matrix $2,000M, SambaNova ~$1,600M (Intel offer talks); MatX and FuriosaAI valuations undisclosed.](../../assets/charts/11-inference-startup-valuations.svg)
+![Log-scale horizontal bar chart of inference start-up valuations. Inference clouds: Fireworks AI ~$15,000M (talks, May 2026), Together AI $8,300M (Jul 2026), Baseten $5,000M (Jan 2026), Modal ~$2,500M (talks). Serving software: Hugging Face $12,930M (NVIDIA acquisition announced Sep 2026, pending), Modular $3,900M (acquired by Qualcomm, 2026), Inferact (vLLM) $800M and RadixArk (SGLang) $400M seed valuations. Silicon: Cerebras ~$40,000M at its May 2026 IPO, Etched $21,000M, Groq $6,900M before its ~$20B NVIDIA licence, Positron $5,000M, Tenstorrent ~$2,700M, d-Matrix $2,000M, SambaNova ~$1,600M (Intel offer talks); MatX and FuriosaAI valuations undisclosed.](../../assets/charts/11-inference-startup-valuations.svg)
 
 ### M&A history in the layer
 
@@ -154,3 +155,9 @@ The full deal chart is on [History and how NVIDIA built it](history-and-how-buil
 - [**S90030**](../../sources/bibliography.md#s90030) Morningstar, *Qualcomm: Humain deal provides some AI upside*, 2025-10. [Link](https://www.morningstar.com/stocks/qualcomm-humain-deal-provides-some-ai-upside)
 - [**S90057**](../../sources/bibliography.md#s90057) StorageReview, *Qualcomm unveils Dragonfly data center roadmap: C1000 CPU, AI300 accelerator and Modular acquisition*, 2026-06-24. [Link](https://www.storagereview.com/es/news/qualcomm-unveils-dragonfly-data-center-roadmap-c1000-cpu-ai300-accelerator-and-modular-acquisition)
 - [**S90066**](../../sources/bibliography.md#s90066) HPCwire (NVIDIA press release), *NVIDIA enters production with Dynamo, the broadly adopted inference operating system for AI factories*, 2026-03-17. [Link](https://www.hpcwire.com/aiwire/tag/dynamo-1-0/)
+- [**S91019**](../../sources/bibliography.md#s91019) AI Magazine, *NVIDIA GTC DC: Open Models, Cerebras and Agent Skills*, 2026-12-02. [Link](https://aimagazine.com/news/nvidia-gtc-dc-open-models-cerebras-and-agent-skills)
+- [**S91055**](../../sources/bibliography.md#s91055) U.S. SEC (EDGAR), *Cerebras Systems Form 8-K: third quarter 2026 financial results*, 2026-11-12. [Link](https://www.sec.gov/Archives/edgar/data/0002021728/000162828026073366/cbrsannouncesfinancialresu.htm)
+- [**S91056**](../../sources/bibliography.md#s91056) Bloomberg, *Neocloud Groq Aims to Double Value to $8 Billion Amid AI Selloff*, 2026-11-06. [Link](https://www.bloomberg.com/news/articles/2026-11-06/neocloud-groq-aims-to-double-value-to-8-billion-amid-ai-selloff)
+- [**S91057**](../../sources/bibliography.md#s91057) DatacenterDynamics, *UK chip startup Fractile valued at $7bn following $720m Series C funding round*, 2026-11-11. [Link](https://www.datacenterdynamics.com/en/news/uk-chip-startup-fractile-valued-at-7bn-following-720m-series-c-funding-round/)
+- [**S91058**](../../sources/bibliography.md#s91058) TechCrunch, *Etched's valuation doubles to $21B in a month*, 2026-08-18. [Link](https://techcrunch.com/2026/08/18/etcheds-valuation-doubles-to-21b-in-a-month/)
+- [**S91059**](../../sources/bibliography.md#s91059) SiliconANGLE, *Raptor chip stacks 3D DRAM to tackle inference memory limits*, 2026-11-19. [Link](https://siliconangle.com/2026/11/19/raptor-chip-stacks-3d-dram-tackle-inference-memory-limits-sc26/)

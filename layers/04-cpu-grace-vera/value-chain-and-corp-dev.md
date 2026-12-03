@@ -1,6 +1,6 @@
 # CPU (Grace, Vera): Value chain and corp dev angles
 
-<sub>Layer 04 · CPU (Grace, Vera) · ~10 min read · Last verified: 2026-11-05</sub>
+<sub>Layer 04 · CPU (Grace, Vera) · ~10 min read · Last verified: 2026-12-03</sub>
 
 ## ⚡ The Executive Take
 
@@ -72,6 +72,7 @@ An **[architecture licence](../../glossary.md#architecture-licence)** lets a com
 | Akeana | RISC-V core IP up to datacenter class | $100M+ at launch (2024) [[S4533]](../../sources/bibliography.md#s4533) | A licensable non-Arm core option |
 | Ventana (now Qualcomm) | RISC-V server CPU chiplets | Acquired Dec 2025, terms undisclosed [[S4512]](../../sources/bibliography.md#s4512) | RISC-V server teams are being absorbed |
 | Rivos (now Meta) | RISC-V CPU and accelerator team | Acquired 2025, undisclosed; had sought $500M at ~$2B [[S4518]](../../sources/bibliography.md#s4518) | Hyperscalers buy CPU talent directly |
+| Nuvacore | AI data-center CPU (ex-NUVIA founders; Arm a planned investor) | Raising >$200M at >$2.2B (Nov 2026) 🟡 [[S91060]](../../sources/bibliography.md#s91060) | Investors still fund new server-CPU teams |
 
 > [!TIP]
 > **Worked example — what a CPU program costs versus what start-ups raise.** Tenstorrent's $693M Series D plus a reported $1.5B round total ~$2.2B [[S4534]](../../sources/bibliography.md#s4534)[[S4535]](../../sources/bibliography.md#s4535), inside the ~$1.5–3B this repo estimates for a competitive custom core ([history page](history-and-how-built.md)). SiPearl's €130M Series A is an order of magnitude smaller, which is consistent with its use of licensed Neoverse V1 cores and a 2026 power-on [[S4531]](../../sources/bibliography.md#s4531)[[S4532]](../../sources/bibliography.md#s4532).
@@ -144,3 +145,4 @@ See also [systems and racks](../08-systems-racks-ai-factories/index.md), [scale-
 - [**S35003**](../../sources/bibliography.md#s35003) TechNode, *TSMC sets 2nm wafer price at $30,000, far below earlier 50% increase speculation*, 2025-10-09. [Link](https://technode.com/2025/10/09/tsmc-sets-2nm-wafer-price-at-30000-far-below-earlier-50-increase-speculation/)
 - [**S35006**](../../sources/bibliography.md#s35006) Silicon Analysts, *Semiconductor Wafer Pricing by Process Node (2026)*, 2026. [Link](https://siliconanalysts.com/data/wafer-pricing)
 - [**S90011**](../../sources/bibliography.md#s90011) Nasdaq (Zacks), *NVIDIA Q2 earnings beat on Blackwell Ultra and Data Center strength*, 2026-08-27. [Link](https://www.nasdaq.com/articles/nvidia-q2-earnings-beat-blackwell-ultra-data-center-strength)
+- [**S91060**](../../sources/bibliography.md#s91060) Bloomberg, *Nuvacore Raises $200 Million, Reaches $2.2 Billion Valuation*, 2026-11-30. [Link](https://www.bloomberg.com/news/articles/2026-11-30/chip-startup-nuvacore-valued-at-2-2-billion-in-fundraising-push)

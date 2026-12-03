@@ -3,14 +3,14 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../case-studies/CS3-google-tpu-the-credible-alternative.md "English original")为准。
 
-<sub>案例研究 · 阅读约 15 分钟 · 最后核实：2026-11-05</sub>
+<sub>案例研究 · 阅读约 15 分钟 · 最后核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
 - **TPU 起源于一项防御性的成本决策。** 谷歌（Google）预测，若每位用户每天在 CPU 上使用三分钟语音搜索，公司将不得不把数据中心规模翻倍 [[S23001]](../../sources/bibliography.md#s23001)。其第一代 [TPU](../glossary.md#tpu) 自 2015 年起投入生产，在谷歌的推理工作负载上，速度比当时的 CPU 和 GPU 快 15–30 倍，能效高 30–80 倍 [[S23001]](../../sources/bibliography.md#s23001)[[S23002]](../../sources/bibliography.md#s23002)。
-- **谷歌负责设计，合作伙伴负责实现。** 谷歌掌握架构；博通（Broadcom）长期担任其 [ASIC 设计合作伙伴](../glossary.md#asic-design-partner)，据报道联发科（MediaTek）也已加入，负责 v7e 和 v8e 型号（🟡）[[S23007]](../../sources/bibliography.md#s23007)[[S23008]](../../sources/bibliography.md#s23008)。
-- **七代产品持续复利。** Ironwood（v7，2025）单芯片提供 4,614 TFLOPS 的稠密 [FP8](../glossary.md#fp8) 算力和 192 GB [HBM3E](../glossary.md#hbm3e)，每个 pod 含 9,216 颗芯片（42.5 EF）[[S151]](../../sources/bibliography.md#s151)[[S650]](../../sources/bibliography.md#s650)。2026 年 4 月发布的 TPU 8t 达到 12.6 [PFLOPS](../glossary.md#flops) [FP4](../glossary.md#fp4)，每个 pod 含 9,600 颗芯片（🟢 已发布）[[S552]](../../sources/bibliography.md#s552)[[S239]](../../sources/bibliography.md#s239)。
-- **如今它已对谷歌以外的客户销售。** Anthropic 可使用多达 100 万颗 TPU，2026 年远超 1 GW [[S653]](../../sources/bibliography.md#s653)，2027 年起还将再增加数 GW [[S655]](../../sources/bibliography.md#s655)。Meta 租用 Ironwood 算力，并曾商讨为自有数据中心采购 TPU（🟡）[[S90025]](../../sources/bibliography.md#s90025)。甲骨文（Oracle）将从 2027 年起托管 TPU [[S552]](../../sources/bibliography.md#s552)。
+- **谷歌负责设计，合作伙伴负责实现。** 谷歌掌握架构；博通（Broadcom）长期担任其 [ASIC 设计合作伙伴](../glossary.md#asic-design-partner)，据报道联发科（MediaTek）也已加入，负责 v7e 和 v8e 型号（🟡）[[S23007]](../../sources/bibliography.md#s23007)[[S23008]](../../sources/bibliography.md#s23008)。在 TPU 8 上，博通 CEO 表示博通出货的是 8i，而郭明錤报告称谷歌将 2027 年博通设计的 TPU 出货量削减约 1M 颗，转而采用联发科的 8t（🔴）[[S91088]](../../sources/bibliography.md#s91088)[[S91087]](../../sources/bibliography.md#s91087)。
+- **七代产品持续复利。** Ironwood（v7，2025）单芯片提供 4,614 TFLOPS 的稠密 [FP8](../glossary.md#fp8) 算力和 192 GB [HBM3E](../glossary.md#hbm3e)，每个 pod 含 9,216 颗芯片（42.5 EF）[[S151]](../../sources/bibliography.md#s151)[[S650]](../../sources/bibliography.md#s650)。2026 年 4 月发布的 TPU 8t 达到 12.6 [PFLOPS](../glossary.md#flops) [FP4](../glossary.md#fp4)，每个 pod 含 9,600 颗芯片（🟢 已发布）[[S552]](../../sources/bibliography.md#s552)[[S239]](../../sources/bibliography.md#s239)。11 月，谷歌又推出 TPU 8tx 和双裸片的 TPU 8i Max，TPU 8 系统共计四款 [[S91085]](../../sources/bibliography.md#s91085)。
+- **如今它已对谷歌以外的客户销售。** Anthropic 可使用多达 100 万颗 TPU，2026 年远超 1 GW [[S653]](../../sources/bibliography.md#s653)，2027 年起还将再增加数 GW [[S655]](../../sources/bibliography.md#s655)。Anthropic 的 S-1/A 列有至少 $121.3B 的谷歌云承诺，以及 $161.2B 的博通 TPU 设备租赁 [[S91096]](../../sources/bibliography.md#s91096)。Meta 租用 Ironwood 算力，并曾商讨为自有数据中心采购 TPU（🟡）[[S90025]](../../sources/bibliography.md#s90025)。甲骨文（Oracle）将从 2027 年起托管 TPU [[S552]](../../sources/bibliography.md#s552)。谷歌称近 100 家客户在使用 TPU [[S91085]](../../sources/bibliography.md#s91085)。
 - **经济性才是威胁所在。** SemiAnalysis 估计，自有 Ironwood 每芯片小时成本约 $1.21，而 B200 约为 $1.73，GB300 约为 $2.31（估计）[[S622]](../../sources/bibliography.md#s622)。按每 token 计算差距较小：在某一 FP8 工作负载上比 B200 低约 18%（估计）[[S625]](../../sources/bibliography.md#s625)。
 - **局限性同样真实。** TPU 很少作为商用芯片出售；在框架支持上，TPU 技术栈得分为 36 分中的 14 分，而 [CUDA](../glossary.md#cuda) 为 36 分 [[S580]](../../sources/bibliography.md#s580)[[S577]](../../sources/bibliography.md#s577)；此外，谷歌在芯片、封装和供应上依赖博通。
 - **对英伟达而言，它限制的是定价权，而非出货量。** 本资料库估计，英伟达可以降价至与 TPU 每 token 成本持平，同时仍保持约 62% 的毛利率（🔴）[[S23010]](../../sources/bibliography.md#s23010)。
@@ -40,12 +40,12 @@ timeline
     2023 : TPU v5e 与 v5p : Gemini 1.0 在 TPU 上训练
     2024 : Trillium（v6e）
     2025 : Ironwood（v7） : Anthropic 最多 100 万颗 TPU
-    2026 : Meta 租用 TPU : TPU 8t 与 8i : TPU 进入甲骨文云
+    2026 : Meta 租用 TPU : TPU 8t 与 8i : TPU 进入甲骨文云 : TPU 8tx 与 8i Max
 ```
 
 ## 2. 决策
 
-在核心 AI 工作负载上，谷歌选择自建芯片而非采购英伟达（NVIDIA）GPU，并选择与设计服务公司合作而非单打独斗。这种分工是[自用芯片（captive silicon）](../glossary.md#captive-silicon)的典型模式：谷歌的工程师定义架构、编译器和系统；设计合作伙伴将其转化为可量产的芯片，提供高速 [SerDes](../glossary.md#serdes) 与封装经验，并管理台积电（TSMC）和内存供应。博通在大多数代际中承担这一角色；据报道，联发科负责某一 v7 型号的 I/O，并获得了 v7e 和 v8e 的订单（🟡）[[S23007]](../../sources/bibliography.md#s23007)[[S23008]](../../sources/bibliography.md#s23008)。
+在核心 AI 工作负载上，谷歌选择自建芯片而非采购英伟达（NVIDIA）GPU，并选择与设计服务公司合作而非单打独斗。这种分工是[自用芯片（captive silicon）](../glossary.md#captive-silicon)的典型模式：谷歌的工程师定义架构、编译器和系统；设计合作伙伴将其转化为可量产的芯片，提供高速 [SerDes](../glossary.md#serdes) 与封装经验，并管理台积电（TSMC）和内存供应。博通在大多数代际中承担这一角色；据报道，联发科负责某一 v7 型号的 I/O，并获得了 v7e 和 v8e 的订单（🟡）[[S23007]](../../sources/bibliography.md#s23007)[[S23008]](../../sources/bibliography.md#s23008)。在 TPU 8 上，据报道的分工是博通负责 8i、联发科负责 8t（🟡）[[S91088]](../../sources/bibliography.md#s91088)[[S91087]](../../sources/bibliography.md#s91087)。
 
 ```mermaid
 flowchart TD
@@ -78,12 +78,14 @@ flowchart TD
 | v7 Ironwood | 2025 | 推理优先 | 4,614 TFLOPS FP8 | 192 GB HBM3E，7.37 TB/s | 9,216 | [[S151]](../../sources/bibliography.md#s151)[[S650]](../../sources/bibliography.md#s650) |
 | 8t | 2026（🟢 已发布） | 训练 | 12.6 PFLOPS FP4 | 不适用 | 9,600 | [[S552]](../../sources/bibliography.md#s552)[[S239]](../../sources/bibliography.md#s239) |
 | 8i | 2026（🟢 已发布） | 推理 | SRAM 约为 Ironwood 的 3 倍 | 不适用 | 1,152（🟡） | [[S550]](../../sources/bibliography.md#s550)[[S239]](../../sources/bibliography.md#s239) |
+| 8tx | 2026（🟢 11 月发布） | 训练，机密计算 | 同 8t（相同芯片） | 不适用 | 不适用 | [[S91085]](../../sources/bibliography.md#s91085) |
+| 8i Max | 2026（🟢 11 月发布） | 推理 | 8i 的 2×（两颗裸片） | 约 17.2 TB/s（🟡）；容量数据说法不一 | 不适用 | [[S91085]](../../sources/bibliography.md#s91085)[[S91086]](../../sources/bibliography.md#s91086) |
 
 Ironwood 标志着重心的转移。谷歌称其为第一款“面向推理时代”的 TPU [[S151]](../../sources/bibliography.md#s151)。谷歌宣称其峰值算力是 v5p 的 10 倍，单芯片性能是 Trillium 的 4 倍以上，每瓦性能是 Trillium 的 2 倍 [[S547]](../../sources/bibliography.md#s547)[[S650]](../../sources/bibliography.md#s650)。一个完整的 superpod 拥有 1.77 PB 的[高带宽内存（HBM）](../glossary.md#hbm) [[S650]](../../sources/bibliography.md#s650)。2026 年这一代将产品线拆分为训练芯片（8t）和推理芯片（8i），后者拥有更多片上内存以容纳 [KV 缓存](../glossary.md#kv-cache) [[S550]](../../sources/bibliography.md#s550)。
 
 **内部成果。** 谷歌的前沿模型运行在 TPU 上。Gemini 1.0 技术报告描述了使用 [JAX](../glossary.md#jax) 在 TPU v4 和 v5e 集群上进行训练 [[S23005]](../../sources/bibliography.md#s23005)。据报道，Gemini 3（2025 年 11 月）也是在 TPU 上训练的（🟡）[[S23006]](../../sources/bibliography.md#s23006)。一周后，一则关于 Meta 正洽谈使用 TPU 的报道导致英伟达股价盘中最多下跌 7.1% [[S23009]](../../sources/bibliography.md#s23009)。
 
-**外部成果。** 多年来，TPU 只能以谷歌云租赁的形式获得。这一点在 2025–26 年发生了变化。Anthropic 签约使用多达 100 万颗 TPU，算力价值数百亿美元 [[S653]](../../sources/bibliography.md#s653)。据 SemiAnalysis 报道，其中约 400,000 颗为采购、600,000 颗为租赁（🟡）[[S625]](../../sources/bibliography.md#s625)。Meta 租用 Ironwood，并曾商讨为自有数据中心采购 TPU（🟡）[[S90025]](../../sources/bibliography.md#s90025)；据报道谷歌已向客户自有站点销售 TPU [[S90027]](../../sources/bibliography.md#s90027)。甲骨文将从 2027 年起托管 TPU [[S552]](../../sources/bibliography.md#s552)。
+**外部成果。** 多年来，TPU 只能以谷歌云租赁的形式获得。这一点在 2025–26 年发生了变化。Anthropic 签约使用多达 100 万颗 TPU，算力价值数百亿美元 [[S653]](../../sources/bibliography.md#s653)。据 SemiAnalysis 报道，其中约 400,000 颗为采购、600,000 颗为租赁（🟡）[[S625]](../../sources/bibliography.md#s625)。Anthropic 的 S-1/A 显示，其对谷歌云的承诺至少为 $121.3B（至 2033 年 7 月），另估计 2028–2031 年还有 $125–150B 的 TPU 算力 [[S91096]](../../sources/bibliography.md#s91096)。Meta 租用 Ironwood，并曾商讨为自有数据中心采购 TPU（🟡）[[S90025]](../../sources/bibliography.md#s90025)；据报道，它目前已接近与 Crux AI 签订为期五年、约 375 MW 的租约（Crux AI 是谷歌与黑石的 TPU 合资企业，获得 $22B 银行贷款，用于 2027 年上线 500 MW），另有一笔规模相近的谷歌云交易，均未签署（🟡）[[S91089]](../../sources/bibliography.md#s91089)[[S91090]](../../sources/bibliography.md#s91090)；据报道谷歌已向客户自有站点销售 TPU [[S90027]](../../sources/bibliography.md#s90027)。甲骨文将从 2027 年起托管 TPU [[S552]](../../sources/bibliography.md#s552)。
 
 ![纵向扩展域规模对数坐标水平条形图：英伟达 NVL72 目前为 72 个 GPU，Kyber NVL144 与 NVL576 在 2027 年、NVL1152 在 2028 年（路线图）；AMD Helios 72；AWS Trn3 UltraServer 144；华为 CloudMatrix 384 与 Atlas 950 8,192（2026 年第四季度）；谷歌 Ironwood 9,216 颗、TPU 8t 9,600 颗芯片，但 TPU pod 是多跳环面拓扑，而非交换式全互连；UALink 1.0 支持 1,024。](../../assets/charts/05-scale-up-domain-size-by-vendor.svg)
 
@@ -111,14 +113,14 @@ Ironwood 标志着重心的转移。谷歌称其为第一款“面向推理时�
 | 维度 | TPU（Ironwood / 8t）vs 英伟达（Rubin） | 来源 |
 |---|---|---|
 | 单芯片算力 | 🟥 4.6 PFLOPS FP8 vs 17.5 | [[S151]](../../sources/bibliography.md#s151)[[S33004]](../../sources/bibliography.md#s33004) |
-| 单芯片内存带宽 | 🟥 7.37 TB/s vs 19.2 TB/s | [[S151]](../../sources/bibliography.md#s151)[[S90006]](../../sources/bibliography.md#s90006) |
+| 单芯片内存带宽 | 🟥 7.37 TB/s vs 19.2 TB/s；8i Max 约 17.2 TB/s（🟡） | [[S151]](../../sources/bibliography.md#s151)[[S90006]](../../sources/bibliography.md#s90006)[[S91086]](../../sources/bibliography.md#s91086) |
 | 纵向扩展域 | 🟦 9,216 芯片环面 vs 72 GPU 交换式 NVL72 | [[S650]](../../sources/bibliography.md#s650)[[S33004]](../../sources/bibliography.md#s33004) |
 | 每 token 成本（单一工作负载） | 🟩 比 B200 低约 18%（估计） | [[S625]](../../sources/bibliography.md#s625) |
 | 谷歌以外的软件生态 | 🟥 框架支持 14/36 vs 36/36 | [[S580]](../../sources/bibliography.md#s580)[[S577]](../../sources/bibliography.md#s577)[[S595]](../../sources/bibliography.md#s595) |
 | 可获得性 | 🟥 云服务及部分直销交易 vs 商用芯片随处可得 | [[S653]](../../sources/bibliography.md#s653)[[S90027]](../../sources/bibliography.md#s90027) |
-| 公开基准测试 | 🟥 Ironwood 未参加 MLPerf Inference 6.0 | [[S613]](../../sources/bibliography.md#s613) |
+| 公开基准测试 | 🟥 Ironwood 未参加 MLPerf Inference 6.0；首次 Training 结果见于 v6.1（2026 年 11 月） | [[S613]](../../sources/bibliography.md#s613)[[S91068]](../../sources/bibliography.md#s91068) |
 
-**局限性。** 其一，可获得性：大多数买家只能在谷歌云内租用 TPU，在那里训练的模型更难迁移。其二，谷歌以外的软件：[PyTorch](../glossary.md#pytorch) 在 TPU 上曾依赖 PyTorch/XLA，现已被弃用，转而采用 2026 年 10 月与 Meta 共同开源的 TorchTPU [[S595]](../../sources/bibliography.md#s595)[[S553]](../../sources/bibliography.md#s553)。其三，对博通的依赖：设计合作伙伴的利润包含在 TPU 成本之中，而博通同时也在为 OpenAI 打造定制加速器 [[S174]](../../sources/bibliography.md#s174)。其四，透明度：由于缺少 MLPerf 结果，买家只能依赖谷歌和分析师的数据 [[S613]](../../sources/bibliography.md#s613)。其五，时机（🔴 分析）：谷歌在十年间基本将 TPU 限于内部使用。对外推广直到 2025–26 年才开始，而此时 CUDA 已成为大多数买家的默认选择；更早推行商用芯片战略或许能建立更大的外部生态，但代价是要向竞争对手供货。
+**局限性。** 其一，可获得性：大多数买家只能在谷歌云内租用 TPU，在那里训练的模型更难迁移。其二，谷歌以外的软件：[PyTorch](../glossary.md#pytorch) 在 TPU 上曾依赖 PyTorch/XLA，现已被弃用，转而采用 2026 年 10 月与 Meta 共同开源的 TorchTPU [[S595]](../../sources/bibliography.md#s595)[[S553]](../../sources/bibliography.md#s553)。其三，对博通的依赖：设计合作伙伴的利润包含在 TPU 成本之中，而博通同时也在为 OpenAI 打造定制加速器 [[S174]](../../sources/bibliography.md#s174)。其四，透明度：自 v5.0 以来没有 MLPerf Inference 结果，Training 也仅有 v6.1 一轮，买家只能依赖谷歌和分析师的数据 [[S613]](../../sources/bibliography.md#s613)[[S91068]](../../sources/bibliography.md#s91068)。其五，时机（🔴 分析）：谷歌在十年间基本将 TPU 限于内部使用。对外推广直到 2025–26 年才开始，而此时 CUDA 已成为大多数买家的默认选择；更早推行商用芯片战略或许能建立更大的外部生态，但代价是要向竞争对手供货。
 
 ### 对英伟达定价权的影响
 
@@ -132,10 +134,10 @@ Ironwood 标志着重心的转移。谷歌称其为第一款“面向推理时�
 > **请谨慎解读这些数字。** 两个面板使用的模型、精度和交互速度目标各不相同，因此不能合并比较。TPU 的对比仅限 FP8；英伟达在 FP4 和机架级系统（GB300 NVL72）上的优势并未体现。所有数据均为 SemiAnalysis 基于同一套基准测试框架的估计，且会随软件成熟度逐月变化 [[S625]](../../sources/bibliography.md#s625)[[S621]](../../sources/bibliography.md#s621)。
 
 > [!TIP]
-> **算例 —— 英伟达需要降价多少才能持平？** 要与 Ironwood 每百万 token $0.181 的成本持平，B200 所有者的成本必须从 $0.222 下降 18.5% [[S625]](../../sources/bibliography.md#s625)。假设英伟达的发票金额约占买家全口径小时成本的 55%（🔴：折旧是最大的成本项，而系统的大部分由英伟达销售）。那么英伟达的价格需要下降约 34%（18.5% ÷ 55%）。在 75% 的毛利率下，单位成本为原价格的 25%；降价 34% 后，毛利率为 (66 − 25) ÷ 66 ≈ **62%**（🔴 本资料库测算）[[S23010]](../../sources/bibliography.md#s23010)。英伟达能够打赢这样的价格战，但每一个拥有可信 TPU 选项的大买家，都能从这约 13 个百分点的利润缓冲中分走一部分。
+> **算例 —— 英伟达需要降价多少才能持平？** 要与 Ironwood 每百万 token $0.181 的成本持平，B200 所有者的成本必须从 $0.222 下降 18.5% [[S625]](../../sources/bibliography.md#s625)。假设英伟达的发票金额约占买家全口径小时成本的 55%（🔴：折旧是最大的成本项，而系统的大部分由英伟达销售）。那么英伟达的价格需要下降约 34%（18.5% ÷ 55%）。在 75% 的毛利率下（Q3 FY2027 为 74.8% [[S91001]](../../sources/bibliography.md#s91001)），单位成本为原价格的 25%；降价 34% 后，毛利率为 (66 − 25) ÷ 66 ≈ **62%**（🔴 本资料库测算）[[S23010]](../../sources/bibliography.md#s23010)。英伟达能够打赢这样的价格战，但每一个拥有可信 TPU 选项的大买家，都能从这约 13 个百分点的利润缓冲中分走一部分。
 
 > [!NOTE]
-> **🐂 看多观点（对谷歌而言）：** TPU 是唯一一个拥有完整技术栈、十年量产经验、有前沿模型在其上训练，且拥有吉瓦级外部客户的替代方案 [[S653]](../../sources/bibliography.md#s653)[[S23005]](../../sources/bibliography.md#s23005)。
+> **🐂 看多观点（对谷歌而言）：** TPU 是唯一一个拥有完整技术栈、十年量产经验、有前沿模型在其上训练，且拥有吉瓦级外部客户的替代方案；谷歌称近 100 家客户在使用 TPU，据报道 8i Max 的带宽约为 Rubin 的 90%（🟡）[[S653]](../../sources/bibliography.md#s653)[[S23005]](../../sources/bibliography.md#s23005)[[S91085]](../../sources/bibliography.md#s91085)[[S91086]](../../sources/bibliography.md#s91086)。
 
 > [!WARNING]
 > **🐻 看空观点（对谷歌而言）：** 按单芯片计算，Ironwood 的 FP8 算力约为 Rubin 的四分之一，内存带宽约为其 40% [[S151]](../../sources/bibliography.md#s151)[[S33004]](../../sources/bibliography.md#s33004)[[S90006]](../../sources/bibliography.md#s90006)。在谷歌之外，其软件路径尚不成熟，商用 GPU 仍是大多数买家的默认选择。
@@ -152,7 +154,7 @@ Ironwood 标志着重心的转移。谷歌称其为第一款“面向推理时�
 
 1. 盈亏平衡测算表明，一个完整的自研项目每代约需 130,000 颗芯片（🔴）。哪些买家能越过这一门槛？哪些买家更愿意授权一套设计或与合作伙伴共同开发？
 2. 设计服务公司（博通、联发科、美满电子、世芯（Alchip））无需拥有模型或云即可获取价值。哪些能力（SerDes、封装、HBM 供应）让设计服务公司不可或缺？其中哪些可以自建或收购？
-3. 谷歌如今向 Anthropic 和 Meta 等竞争对手出售 TPU 算力 [[S653]](../../sources/bibliography.md#s653)[[S90025]](../../sources/bibliography.md#s90025)。商用 TPU 业务是否会改变超大规模云厂商对自有芯片项目的估值，以及它们与英伟达的议价方式？
+3. 谷歌如今向 Anthropic 和 Meta 等竞争对手出售 TPU 算力，而 Crux AI 又增加了一条以债务融资的租赁渠道 [[S653]](../../sources/bibliography.md#s653)[[S90025]](../../sources/bibliography.md#s90025)[[S91090]](../../sources/bibliography.md#s91090)。商用 TPU 业务是否会改变超大规模云厂商对自有芯片项目的估值，以及它们与英伟达的议价方式？
 4. 高通（Qualcomm）公开的 AI200/AI250 和 Dragonfly AI300 计划瞄准推理成本 [[S90028]](../../sources/bibliography.md#s90028)[[S90056]](../../sources/bibliography.md#s90056)。挑战者需要在框架支持、公开基准测试和锚定客户方面做到什么程度，其每 token 成本主张才能像如今的 TPU 一样被市场采信？
 5. 如果 TPU 级替代方案压缩了英伟达在最大买家处的利润率，释放出的预算会流向哪里：更多算力、网络还是软件？
 
@@ -209,3 +211,12 @@ Ironwood 标志着重心的转移。谷歌称其为第一款“面向推理时�
 - [**S90027**](../../sources/bibliography.md#s90027) The Next Web, *Google is building a four-partner chip supply chain to challenge Nvidia in AI inference*, 2026. [Link](https://thenextweb.com/news/google-inference-chips-nvidia-challenge-supply-chain)
 - [**S90028**](../../sources/bibliography.md#s90028) TechRepublic, *Qualcomm unveils AI chips to rival Nvidia, AMD*, 2025-10-27. [Link](https://techrepublic.com/article/news-qualcomm-unveils-ai-chips-to-rival-nvidia-amd)
 - [**S90056**](../../sources/bibliography.md#s90056) HPCwire (Qualcomm press release), *Qualcomm unveils data center roadmap for the agentic AI era with new Dragonfly portfolio*, 2026-06-24. [Link](https://www.hpcwire.com/off-the-wire/qualcomm-unveils-data-center-roadmap-for-the-agentic-ai-era-with-new-dragonfly-portfolio/)
+- [**S91001**](../../sources/bibliography.md#s91001) NVIDIA Newsroom, *NVIDIA Announces Financial Results for Third Quarter Fiscal 2027*, 2026-11-17. [Link](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027)
+- [**S91068**](../../sources/bibliography.md#s91068) MLCommons, *MLPerf Training v6.1 Results: Record Participation*, 2026-11-16. [Link](https://mlcommons.org/2026/11/mlperf-training-v6-1-results/)
+- [**S91085**](../../sources/bibliography.md#s91085) Google, *Introducing TPU 8tx and TPU 8i Max*, 2026-11-09. [Link](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/tpu-8i-max-and-8tx/)
+- [**S91086**](../../sources/bibliography.md#s91086) TrendForce, *Google Marks First 4-TPU Year with 8tx and 8i Max…*, 2026-11-10. [Link](https://www.trendforce.com/news/2026/11/10/news-google-marks-first-ever-4-tpu-year-with-8tx-and-8i-max-as-8i-max-doubles-hbm-bandwidth-to-tackle-memory-wall/)
+- [**S91087**](../../sources/bibliography.md#s91087) Investing.com (via Yahoo Finance), *Google reportedly cuts Broadcom-designed TPU plans, eyes more MediaTek chips*, 2026-11-20. [Link](https://finance.yahoo.com/technology/ai/articles/google-reportedly-cuts-broadcom-designed-165518878.html)
+- [**S91088**](../../sources/bibliography.md#s91088) StockAnalysis, *Broadcom falls 11% after an analyst says Google cut 2027 orders for its TPU 8i chips*, 2026-11-20. [Link](https://stockanalysis.com/news/broadcom-falls-google-tpu-cut-mediatek/)
+- [**S91089**](../../sources/bibliography.md#s91089) The Next Web, *Meta nears deals worth tens of billions to rent Google's AI chips*, 2026-12-02. [Link](https://thenextweb.com/news/meta-google-tpu-crux-ai-blackstone-lease-bloomberg)
+- [**S91090**](../../sources/bibliography.md#s91090) TipRanks, *Alphabet and Blackstone secure $22B for Crux AI Google TPU buildout*, 2026-12-02. [Link](https://www.tipranks.com/news/alphabet-googl-and-blackstone-bx-secure-22b-for-crux-ai-google-tpu-buildout)
+- [**S91096**](../../sources/bibliography.md#s91096) U.S. SEC (EDGAR), *Anthropic, PBC Form S-1/A (Amendment No. 3)*, 2026-11-17. [Link](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm)

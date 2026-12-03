@@ -1,6 +1,6 @@
 # Scale-up vs scale-out: one giant GPU or many GPUs on a network
 
-<sub>Layer 05 · Scale-up (NVLink, NVSwitch) · ~9 min read · Last verified: 2026-11-05</sub>
+<sub>Layer 05 · Scale-up (NVLink, NVSwitch) · ~9 min read · Last verified: 2026-12-03</sub>
 
 ## ⚡ The Executive Take
 
@@ -90,7 +90,7 @@ NVLink 5's "1.8 TB/s" counts both directions (900 GB/s each way); an "800 Gb/s" 
 ## 🎯 Corp Dev Lens
 
 1. **Value follows the fast wire.** Parallelism that cannot leave the NVLink domain ties model architecture to NVIDIA rack design. Which workloads would run as well on a smaller or open domain?
-2. **The NIC is the commodity side.** Scale-up is where NVIDIA bundles switch silicon, copper spine and software; how durable is that bundle once UALink products ship in 2027 🟡 [[S90051]](../../sources/bibliography.md#s90051)?
+2. **The NIC is the commodity side.** Scale-up is where NVIDIA bundles switch silicon, copper spine and software; how durable is that bundle once UALink products ship in 2027 🟡 [[S90051]](../../sources/bibliography.md#s90051), now that Marvell steers UALink onto Ethernet switches 🟡 [[S91074]](../../sources/bibliography.md#s91074)?
 3. **Export-limited data mislead.** DeepSeek's 3× gap on H800 understates the ~9× on current parts [[S5005]](../../sources/bibliography.md#s5005)[[S200]](../../sources/bibliography.md#s200); ask which interconnect any MoE efficiency claim was measured on.
 4. **Qualcomm question (public information only):** AI200/AI250 racks use PCIe scale-up and Ethernet scale-out [[S90029]](../../sources/bibliography.md#s90029); at what model size does a memory-semantic domain become necessary, and is Fusion, UALink or ESUN the cheaper fix ([NVLink Fusion](nvlink-fusion.md))?
 
@@ -118,3 +118,4 @@ NVLink 5's "1.8 TB/s" counts both directions (900 GB/s each way); an "800 Gb/s" 
 - [**S90050**](../../sources/bibliography.md#s90050) HPCwire, *UALink Consortium publishes 4 specifications defining in-network compute, chiplets, manageability and 200G performance*, 2026-04-07. [Link](https://www.hpcwire.com/off-the-wire/ualink-consortium-publishes-4-specifications-defining-in-network-compute-chiplets-manageability-and-200g-performance/)
 - [**S90051**](../../sources/bibliography.md#s90051) SDxCentral, *UALink Consortium takes another swing at Nvidia's NVLink supremacy with specification 2.0*, 2026-04. [Link](https://www.sdxcentral.com/news/ualink-consortium-takes-another-swing-at-nvidias-nvlink-supremacy-with-specification-20/)
 - [**S90052**](../../sources/bibliography.md#s90052) Synopsys, *Ethernet standards for scale-up AI: an overview of ESUN, SUE, and UALink*, 2025-11. [Link](https://www.synopsys.com/articles/ethernet-standards-scale-up-ai.html)
+- [**S91074**](../../sources/bibliography.md#s91074) 24/7 Wall St., *Astera Labs Stock Sinks After Marvell's CEO Says There's "No Longer a Market" for UALink Switches*, 2026-12-01. [Link](https://247wallst.com/investing/2026/12/02/astera-labs-stock-sinks-after-marvells-ceo-says-theres-no-longer-a-market-for-ualink-switches/)

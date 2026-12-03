@@ -1,13 +1,13 @@
 # Orchestration and cloud services: Competition
 
-<sub>Layer 12 · Orchestration and cloud services · ~13 min read · Last verified: 2026-11-05</sub>
+<sub>Layer 12 · Orchestration and cloud services · ~13 min read · Last verified: 2026-12-03</sub>
 
 ## ⚡ The Executive Take
 
 - **NVIDIA competes here without owning a cloud.** It refocused [DGX Cloud](../../glossary.md#dgx-cloud) inward in 2025; [DGX Cloud Lepton](../../glossary.md#dgx-cloud-lepton) routes developers to partner GPUs 🟡 [[S90068]](../../sources/bibliography.md#s90068)[[S12009]](../../sources/bibliography.md#s12009).
 - **It gives the software away and keeps the GPU margin:** [KAI Scheduler](../../glossary.md#kai-scheduler) (2025) and the whole [Run:ai](../../glossary.md#run-ai) platform (October 2026) are open source, and [Slurm](../../glossary.md#slurm) stays vendor-neutral under NVIDIA [[S12509]](../../sources/bibliography.md#s12509)[[S12510]](../../sources/bibliography.md#s12510)[[S12000]](../../sources/bibliography.md#s12000).
-- **[Q5 · Strongest challenger]** The [hyperscalers](../../glossary.md#hyperscaler)' vertically integrated clouds own the customer, the capacity and a second accelerator: Anthropic has up to 1M Google TPUs and ~500k Trainium2 in Project Rainier [[S90026]](../../sources/bibliography.md#s90026)[[S90034]](../../sources/bibliography.md#s90034).
-- **Even rivals buy NVIDIA capacity:** Microsoft's Maia 200 is small, and it has signed >$60B of rentals with NVIDIA-only [neoclouds](../../glossary.md#neocloud) 🟡 [[S90044]](../../sources/bibliography.md#s90044)[[S12526]](../../sources/bibliography.md#s12526).
+- **[Q5 · Strongest challenger]** The [hyperscalers](../../glossary.md#hyperscaler)' vertically integrated clouds own the customer, the capacity and a second accelerator: Anthropic has up to 1M Google TPUs, and Claude now runs on >1M Trainium2, up from ~500k in Project Rainier [[S90026]](../../sources/bibliography.md#s90026)[[S90034]](../../sources/bibliography.md#s90034)[[S91077]](../../sources/bibliography.md#s91077).
+- **Even rivals buy NVIDIA capacity:** Microsoft's Maia 200 is small, and it has signed >$60B of rentals with NVIDIA-only [neoclouds](../../glossary.md#neocloud), though it now plans to use fewer of them 🟡 [[S90044]](../../sources/bibliography.md#s90044)[[S12526]](../../sources/bibliography.md#s12526)[[S91093]](../../sources/bibliography.md#s91093).
 - **CoreWeave is the strongest independent stack:** a $104.2B [revenue backlog](../../glossary.md#revenue-backlog) and Weights & Biases (~$1.7B). But its fleet is NVIDIA-only and NVIDIA backstops it [[S12500]](../../sources/bibliography.md#s12500)[[S12507]](../../sources/bibliography.md#s12507)[[S90067]](../../sources/bibliography.md#s90067).
 - **Bear case:** if hyperscalers steer workloads to their own chips, NVIDIA's levers (allocation, equity, marketplace) cannot win the customer back.
 
@@ -29,7 +29,7 @@ Layer 12 turns racks into capacity a customer can rent and keep busy. Think of a
 <sub>Verdicts are this repo's judgement 🔴; the heatmap above holds all nine rivals with sources in `data/l12_competitor_verdicts.csv`.</sub>
 
 > [!TIP]
-> **Worked example — the rival that is also the biggest neocloud customer.** By November 2025 Microsoft had signed >$60B of multi-year neocloud rentals: Nscale ~$23B for ~200,000 GB300 GPUs, Nebius $17.4B (up to $19.4B) and IREN $9.7B 🟡 [[S12526]](../../sources/bibliography.md#s12526). Spread over several years, that still equals about a third of Microsoft's ~$175B calendar-2026 capex guide 🟡 [[S12518]](../../sources/bibliography.md#s12518). The capacity is NVIDIA-based. A hyperscaler can compete with NVIDIA in silicon (Maia) while being one of its largest indirect buyers.
+> **Worked example — the rival that is also the biggest neocloud customer.** By November 2025 Microsoft had signed >$60B of multi-year neocloud rentals: Nscale ~$23B for ~200,000 GB300 GPUs, Nebius $17.4B (up to $19.4B) and IREN $9.7B 🟡 [[S12526]](../../sources/bibliography.md#s12526). Spread over several years, that still equals about a third of Microsoft's calendar-2026 capex (~$175B in July, ~$170B in October) 🟡 [[S12518]](../../sources/bibliography.md#s12518)[[S12519]](../../sources/bibliography.md#s12519). In November 2026 CNBC reported that Microsoft plans to use fewer neoclouds 🟡 [[S91093]](../../sources/bibliography.md#s91093). The capacity is NVIDIA-based. A hyperscaler can compete with NVIDIA in silicon (Maia) while being one of its largest indirect buyers.
 
 <details>
 <summary>🔧 Under the hood: what a GPU scheduler actually decides</summary>
@@ -42,11 +42,11 @@ A 1,024-GPU job must start on all GPUs at once ([gang scheduling](../../glossary
 
 ### Hyperscalers' vertically integrated clouds: the strongest challenger
 
-**[Q5 · Strongest challenger]** AWS, Google and Microsoft are NVIDIA's largest customers (hyperscale was ~$48.7B of $89.0B Q2 FY2027 Data Center revenue 🟡) and its most complete rivals [[S406]](../../sources/bibliography.md#s406)[[S405]](../../sources/bibliography.md#s405):
+**[Q5 · Strongest challenger]** AWS, Google and Microsoft are NVIDIA's largest customers (hyperscale was ~$60.1B of $107.6B Q3 FY2027 Data Center revenue) and its most complete rivals [[S91002]](../../sources/bibliography.md#s91002):
 
-- **AWS:** Trainium3 GA (December 2025); Trainium4 will support [NVLink](../../glossary.md#nvlink) Fusion; ~500k Trainium2 in Project Rainier [[S90034]](../../sources/bibliography.md#s90034)[[S90035]](../../sources/bibliography.md#s90035).
-- **Google:** up to 1M TPUs (>1 GW in 2026) for Anthropic, a TPU rental to Meta, and TPUs sold into customer data centers 🟡 [[S90026]](../../sources/bibliography.md#s90026)[[S90025]](../../sources/bibliography.md#s90025)[[S90027]](../../sources/bibliography.md#s90027).
-- **Microsoft:** Maia 200 runs Copilot; Maia 300 and multi-gigawatt plans from 2027 🟡 [[S90044]](../../sources/bibliography.md#s90044)[[S90046]](../../sources/bibliography.md#s90046)[[S90045]](../../sources/bibliography.md#s90045).
+- **AWS:** Trainium3 GA (December 2025); Trainium4 will support [NVLink](../../glossary.md#nvlink) Fusion and AWS now targets 10× Trainium3's compute for it in H2 2027; Claude runs on >1M Trainium2; Amazon plans to sell Trainium outside AWS from late 2027 [[S90034]](../../sources/bibliography.md#s90034)[[S90035]](../../sources/bibliography.md#s90035)[[S91077]](../../sources/bibliography.md#s91077)[[S91082]](../../sources/bibliography.md#s91082). AWS also made its first Vera Rubin instances (P7) generally available on 2026-12-01 [[S91079]](../../sources/bibliography.md#s91079).
+- **Google:** up to 1M TPUs (>1 GW in 2026) for Anthropic, a TPU rental to Meta, and TPUs sold into customer data centers 🟡 [[S90026]](../../sources/bibliography.md#s90026)[[S90025]](../../sources/bibliography.md#s90025)[[S90027]](../../sources/bibliography.md#s90027). Meta is reportedly near a ~375 MW TPU lease from Crux AI, a Google–Blackstone venture (unsigned) 🟡 [[S91089]](../../sources/bibliography.md#s91089)[[S91090]](../../sources/bibliography.md#s91090).
+- **Microsoft:** Maia 200 runs Copilot; Maia 300 and multi-gigawatt plans from 2027 🟡 [[S90044]](../../sources/bibliography.md#s90044)[[S90046]](../../sources/bibliography.md#s90046)[[S90045]](../../sources/bibliography.md#s90045). Ignite (2026-11-17) gave no new Maia specs, and Microsoft energised its first AMD Helios rack in a lab for validation [[S91091]](../../sources/bibliography.md#s91091)[[S91092]](../../sources/bibliography.md#s91092).
 
 **Their best argument:** the cloud owns the bill. Behind Bedrock, Vertex AI or Foundry the provider chooses the chip, and no NVIDIA lever reaches that choice.
 
@@ -97,10 +97,10 @@ quadrantChart
 <sub>Placement is this repo's judgement 🔴. NVIDIA is a "demand router": it steers workloads (allocation, Lepton, financing) without owning much capacity.</sub>
 
 > [!NOTE]
-> **🐂 Bull view.** NVIDIA need not win layer 12 outright. Non-hyperscale buyers (neoclouds, sovereign, enterprise) were ~$40.3B of Q2 FY2027 Data Center revenue, and regional neoclouds grew more than 3× y/y 🟡 [[S406]](../../sources/bibliography.md#s406)[[S90071]](../../sources/bibliography.md#s90071). Open-sourcing the orchestration stack makes every cloud easier to run on NVIDIA.
+> **🐂 Bull view.** NVIDIA need not win layer 12 outright. Non-hyperscale buyers (neoclouds, sovereign, enterprise) were ~$47.5B (44%) of Q3 FY2027 Data Center revenue, and regional neoclouds grew more than 3× y/y in Q2 🟡 [[S91002]](../../sources/bibliography.md#s91002)[[S406]](../../sources/bibliography.md#s406)[[S90071]](../../sources/bibliography.md#s90071). Open-sourcing the orchestration stack makes every cloud easier to run on NVIDIA.
 
 > [!WARNING]
-> **🐻 Bear view.** Customer ownership is the scarce asset here, and NVIDIA has the least of it. TPUs are now sold beyond Google, Trainium4 will speak [NVLink Fusion](../../glossary.md#nvlink-fusion), and hyperscalers decide which chip sits behind an API [[S90027]](../../sources/bibliography.md#s90027)[[S90034]](../../sources/bibliography.md#s90034). If neocloud financing tightens, NVIDIA's remaining channel narrows to the very buyers building alternatives.
+> **🐻 Bear view.** Customer ownership is the scarce asset here, and NVIDIA has the least of it. TPUs are now sold beyond Google, Amazon plans to sell Trainium outside AWS from late 2027, Trainium4 will speak [NVLink Fusion](../../glossary.md#nvlink-fusion), and hyperscalers decide which chip sits behind an API [[S90027]](../../sources/bibliography.md#s90027)[[S91082]](../../sources/bibliography.md#s91082)[[S90034]](../../sources/bibliography.md#s90034). If neocloud financing tightens, NVIDIA's remaining channel narrows to the very buyers building alternatives.
 
 ## 🎯 Corp Dev Lens
 
@@ -113,7 +113,6 @@ quadrantChart
 
 <!-- Auto-generated from the [S…] citations on this page by `make build`. Edit sources/registry/*.csv, not this list. -->
 
-- [**S405**](../../sources/bibliography.md#s405) NVIDIA Corporation via SEC EDGAR, *NVIDIA Announces Financial Results for Second Quarter Fiscal 2027 (Form 8-K exhibit 99.1)*, 2026-08-26. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000073/q2fy27pr.htm)
 - [**S406**](../../sources/bibliography.md#s406) NVIDIA Corporation (Colette Kress), *CFO Commentary on Second Quarter Fiscal 2027 Results*, 2026-08-26. [Link](https://s201.q4cdn.com/141608511/files/doc_financials/2027/Q227/Q2FY27-CFO-Commentary.pdf)
 - [**S476**](../../sources/bibliography.md#s476) NVIDIA Blog, *NVIDIA to Acquire GPU Orchestration Software Provider Run:ai*, 2024-04-24. [Link](https://blogs.nvidia.com/blog/runai/)
 - [**S12000**](../../sources/bibliography.md#s12000) NVIDIA Blog, *NVIDIA Acquires Open-Source Workload Management Provider SchedMD*, 2025-12-15. [Link](https://blogs.nvidia.com/blog/nvidia-acquires-schedmd)
@@ -133,6 +132,7 @@ quadrantChart
 - [**S12512**](../../sources/bibliography.md#s12512) Techstrong.ai, *NVIDIA hands Run:ai to the open source community*, 2026-10. [Link](https://techstrong.ai/articles/nvidia-hands-runai-to-the-open-source-community/)
 - [**S12517**](../../sources/bibliography.md#s12517) Silicon Data, *H100 price spike (Silicon Data H100 rental index)*, 2026-01. [Link](https://www.silicondata.com/blog/h100-price-spike)
 - [**S12518**](../../sources/bibliography.md#s12518) Datacentres.com, *Hyperscaler capex trends: over $700 billion for 2026*, 2026-08. [Link](https://www.datacentres.com/guides/hyperscaler-capex-trends)
+- [**S12519**](../../sources/bibliography.md#s12519) Hargreaves Lansdown, *AI hyperscalers are expected to finish the year spending a whopping $828 billion on capex*, 2026-10. [Link](https://www.hl.co.uk/news/ai-hyperscalers-are-expected-to-finish-the-year-spending-a-whopping-828-billion-on-capex)
 - [**S12526**](../../sources/bibliography.md#s12526) Introl, *Microsoft's $60B neocloud bet: buying time in the AI capacity crisis*, 2025-12. [Link](https://introl.com/blog/microsoft-60-billion-neocloud-spending-2025)
 - [**S12530**](../../sources/bibliography.md#s12530) CoreWeave Blog, *New CoreWeave SUNK capabilities help teams build modern AI research clusters*, 2025. [Link](https://coreweave.com/blog/new-coreweave-sunk-capabilities-help-teams-build-modern-ai-research-clusters)
 - [**S12533**](../../sources/bibliography.md#s12533) Kubernetes SIGs on GitHub, *Kueue (README)*, 2026. [Link](https://github.com/kubernetes-sigs/kueue)
@@ -149,3 +149,12 @@ quadrantChart
 - [**S90067**](../../sources/bibliography.md#s90067) DatacenterDynamics, *Nvidia to purchase unsold compute capacity from CoreWeave for $6.3bn*, 2025-09-16. [Link](https://www.datacenterdynamics.com/en/news/nvidia-to-purchase-unsold-compute-capacity-from-coreweave-for-63bn/)
 - [**S90068**](../../sources/bibliography.md#s90068) Tom's Hardware, *Nvidia steps back from DGX Cloud — stops trying to compete with AWS and Azure*, 2025-09. [Link](https://www.tomshardware.com/tech-industry/nvidia-steps-back-from-dgx-cloud)
 - [**S90071**](../../sources/bibliography.md#s90071) Crypto Briefing, *Nvidia CFO emphasizes neutral partnership with AI customers as company diversifies beyond hyperscalers*, 2026. [Link](https://cryptobriefing.com/nvidia-cfo-neutral-ai-partnership/)
+- [**S91002**](../../sources/bibliography.md#s91002) U.S. SEC (EDGAR), *NVIDIA Form 8-K exhibit: Q3 FY2027 press release*, 2026-11-17. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000088/q3fy27pr.htm)
+- [**S91077**](../../sources/bibliography.md#s91077) Amazon, *AWS Trainium3SR AI inference chip (re:Invent 2026 explainer)*, 2026-12-01. [Link](https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip)
+- [**S91079**](../../sources/bibliography.md#s91079) AWS What's New, *Amazon EC2 P7-VeraRubin and P7-Rubin now available*, 2026-12-01. [Link](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/)
+- [**S91082**](../../sources/bibliography.md#s91082) TechTimes, *Amazon Commits to Selling Trainium Chips Outside AWS*, 2026-10-30. [Link](https://www.techtimes.com/articles/329735/20261030/amazon-commits-selling-trainium-chips-outside-aws-late-2027-target-set.htm)
+- [**S91089**](../../sources/bibliography.md#s91089) The Next Web, *Meta nears deals worth tens of billions to rent Google's AI chips*, 2026-12-02. [Link](https://thenextweb.com/news/meta-google-tpu-crux-ai-blackstone-lease-bloomberg)
+- [**S91090**](../../sources/bibliography.md#s91090) TipRanks, *Alphabet and Blackstone secure $22B for Crux AI Google TPU buildout*, 2026-12-02. [Link](https://www.tipranks.com/news/alphabet-googl-and-blackstone-bx-secure-22b-for-crux-ai-google-tpu-buildout)
+- [**S91091**](../../sources/bibliography.md#s91091) Microsoft (Official Blog), *Ignite 2026: Building the frontier ecosystem*, 2026-11-17. [Link](https://blogs.microsoft.com/blog/2026/11/17/ignite-2026-building-the-frontier-ecosystem/)
+- [**S91092**](../../sources/bibliography.md#s91092) AMD Newsroom, *Microsoft Running Workload Validation with AMD Helios Rackscale Solution*, 2026-11-23. [Link](https://newsroom.amd.com/news/microsoft-running-workload-validation-amd-helios-rackscale-solution/)
+- [**S91093**](../../sources/bibliography.md#s91093) CNBC, *Microsoft plans to use fewer neoclouds as AI buildout shows signs of strain*, 2026-11-06. [Link](https://www.cnbc.com/2026/11/06/microsoft-moves-to-consolidate-its-relationships-with-neoclouds-in-ai.html)

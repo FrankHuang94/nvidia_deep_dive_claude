@@ -1,17 +1,17 @@
 # Orchestration and cloud services: Roadmap
 
-<sub>Layer 12 · Orchestration and cloud services · ~11 min read · Last verified: 2026-11-05</sub>
+<sub>Layer 12 · Orchestration and cloud services · ~11 min read · Last verified: 2026-12-03</sub>
 
 ## ⚡ The Executive Take
 
 - **NVIDIA's software roadmap is now open by default:** Mission Control (2025), [DSX OS](../../glossary.md#dsx-os) (GTC Taipei, 2026), [Dynamo](../../glossary.md#dynamo) 1.0 (March 2026) and an Apache-licensed Run:ai (October 2026) [[S12005]](../../sources/bibliography.md#s12005)[[S12513]](../../sources/bibliography.md#s12513)[[S90066]](../../sources/bibliography.md#s90066)[[S12510]](../../sources/bibliography.md#s12510).
-- **The demand roadmap is set by [hyperscaler](../../glossary.md#hyperscaler) capex.** Alphabet, Amazon and Meta raised 2026 guides from ~$505B to ~$558B (midpoints); Microsoft adds ~$170–175B 🟡 [[S460]](../../sources/bibliography.md#s460)[[S461]](../../sources/bibliography.md#s461)[[S462]](../../sources/bibliography.md#s462)[[S12518]](../../sources/bibliography.md#s12518)[[S12519]](../../sources/bibliography.md#s12519).
+- **The demand roadmap is set by [hyperscaler](../../glossary.md#hyperscaler) capex.** Alphabet, Amazon and Meta raised 2026 guides from ~$505B to ~$560B (midpoints; Meta narrowed to $135–145B in October); Microsoft adds ~$170–175B 🟡 [[S460]](../../sources/bibliography.md#s460)[[S461]](../../sources/bibliography.md#s461)[[S462]](../../sources/bibliography.md#s462)[[S12518]](../../sources/bibliography.md#s12518)[[S12519]](../../sources/bibliography.md#s12519)[[S91094]](../../sources/bibliography.md#s91094). Amazon expects to spend "meaningfully more" in 2027 [[S91104]](../../sources/bibliography.md#s91104).
 - **[Neoclouds](../../glossary.md#neocloud) are building ahead of revenue:** CoreWeave targets >1.85 GW live by end-2026 against ~4.2 GW contracted. Nebius expects ~5 GW contracted by end-2026, with 0.8–1 GW connected [[S12500]](../../sources/bibliography.md#s12500)[[S12010]](../../sources/bibliography.md#s12010)[[S12503]](../../sources/bibliography.md#s12503).
 - **Backlog is the bridge:** CoreWeave's [revenue backlog](../../glossary.md#revenue-backlog) rose 3.5× in a year to $104.2B, about 8× its 2026 revenue guide [[S12500]](../../sources/bibliography.md#s12500).
 - **Capital is the next product:** NVIDIA's August 2026 financing platforms with Apollo, BlackRock, Blackstone, Brookfield, Goldman Sachs and KKR aim to mobilize >$500B of third-party capital, but they are MOUs subject to final agreements 🟡 [[S12528]](../../sources/bibliography.md#s12528).
 - **[Q7 · Roadmap & what changes the picture]** Three things would change the picture: a hyperscaler capex pause, a renewed GPU-rental price collapse, or credit stress at leveraged neoclouds. Interest is already ~26% of CoreWeave's guided Q3 2026 revenue [[S12502]](../../sources/bibliography.md#s12502).
 
-![Line chart of 2026 capex guidance midpoints: Alphabet rose from $180B (Feb 2026) to $185B (Apr) and $200B (Jul); Amazon from about $200B to about $220B; Meta from $125B (Jan) to about $137.5B (Jul); Microsoft's calendar-2026 figure was about $175B in July and about $170B in October. Combined, the big three rose from about $505B to $558B and the big four total about $728B; other tallies on different bases reach $803-828B.](../../assets/charts/12-hyperscaler-capex-guidance-drift.svg)
+![Line chart of 2026 capex guidance midpoints: Alphabet rose from $180B (Feb 2026) to $185B (Apr) and $200B (Jul); Amazon from about $200B to about $220B; Meta from $125B (Jan) to about $137.5B (Jul); Microsoft's calendar-2026 figure was about $175B in July and about $170B in October. Combined, the big three rose from about $505B to $560B and the big four total about $730B; other tallies on different bases reach $803-828B.](../../assets/charts/12-hyperscaler-capex-guidance-drift.svg)
 
 ## The 2024–2028 roadmap
 
@@ -41,13 +41,13 @@ gantt
     Fluidstack sites for Anthropic 🟡      :2026-01, 2028-06
     section Hyperscalers
     Trainium3 UltraServers 🟢              :2025-12, 2027-12
-    Trainium4 with NVLink Fusion 🔴        :2027-06, 2028-12
+    Trainium4 with NVLink Fusion 🟢        :2027-07, 2028-12
     Ironwood TPU and external TPU sales 🟡 :2025-11, 2028-06
     Maia 200 🟢                            :2026-01, 2027-06
     Maia 300 multi-GW 🟡                   :2027-01, 2028-12
 ```
 
-<sub>Bars show availability or build windows; open-ended items run to the chart edge. Trainium4 timing is not disclosed 🔴. Sources per row in the table below; bars not in it: Run:ai [[S476]](../../sources/bibliography.md#s476), SchedMD/Slurm [[S12000]](../../sources/bibliography.md#s12000), Trainium3 UltraServers [[S90035]](../../sources/bibliography.md#s90035).</sub>
+<sub>Bars show availability or build windows; open-ended items run to the chart edge. AWS now targets Trainium4 for H2 2027 [[S91077]](../../sources/bibliography.md#s91077). Sources per row in the table below; bars not in it: Run:ai [[S476]](../../sources/bibliography.md#s476), SchedMD/Slurm [[S12000]](../../sources/bibliography.md#s12000), Trainium3 UltraServers [[S90035]](../../sources/bibliography.md#s90035).</sub>
 
 | Item | Window | Status | Confidence | Source |
 |---|---|---|---|---|
@@ -60,17 +60,19 @@ gantt
 | Nebius ~5 GW contracted, 0.8–1 GW connected by end-2026 | 2026 → 2029 | guidance | 🟡 | [[S12503]](../../sources/bibliography.md#s12503) |
 | Crusoe ~4.9 GW contracted, ~0.2 GW energized | 2026 → | secondary data | 🟡 | [[S12013]](../../sources/bibliography.md#s12013) |
 | Anthropic $50B US data centers with Fluidstack | 2026 → | announced | 🟢 | [[S12524]](../../sources/bibliography.md#s12524) |
-| Trainium4 (NVLink Fusion support) | not dated by AWS (announced 2025-12; chart placeholder 2027–28) | announced | 🟢 product / 🔴 timing | [[S90034]](../../sources/bibliography.md#s90034) |
+| Trainium4 (NVLink Fusion support) | H2 2027 (AWS target, set 2026-12-01) | announced; 10× Trainium3 compute targeted, per-chip vs per-rack not stated | 🟢 | [[S90034]](../../sources/bibliography.md#s90034)[[S91077]](../../sources/bibliography.md#s91077) |
+| AWS P7-VeraRubin (72 GPUs) and P7-Rubin (8 GPUs) instances | 2026-12 → | generally available; ~2M more NVIDIA GPUs planned with AWS over 2027–2028 | 🟢 | [[S91079]](../../sources/bibliography.md#s91079)[[S91080]](../../sources/bibliography.md#s91080) |
+| Trainium sold outside AWS | late 2027 → | intent stated; complete systems first | 🟢 / 🟡 | [[S91082]](../../sources/bibliography.md#s91082)[[S91083]](../../sources/bibliography.md#s91083) |
 | Maia 300; multi-GW Maia from 2027 | 2027 → | announced / reported | 🟡 | [[S90046]](../../sources/bibliography.md#s90046)[[S90045]](../../sources/bibliography.md#s90045) |
 
 > [!TIP]
-> **Worked example — how much of hyperscaler capex can reach NVIDIA.** NVIDIA's CEO put a 1 GW AI factory at ~$50–60B all-in, with ~$35B of NVIDIA content (58–70%) [[S398]](../../sources/bibliography.md#s398). Apply that ratio to the big four's ~$728B of 2026 guidance (repo sum of latest midpoints 🟡) [[S12518]](../../sources/bibliography.md#s12518)[[S12519]](../../sources/bibliography.md#s12519). The upper bound is ~$420–510B of NVIDIA-addressable spend. That compares with ~$432B a year at NVIDIA's $108B Q3 FY2027 guide [[S3]](../../sources/bibliography.md#s3). It is only an upper bound: hyperscaler capex also buys land, buildings, CPUs and their own TPUs, Trainium and Maia 🔴.
+> **Worked example — how much of hyperscaler capex can reach NVIDIA.** NVIDIA's CEO put a 1 GW AI factory at ~$50–60B all-in, with ~$35B of NVIDIA content (58–70%) [[S398]](../../sources/bibliography.md#s398). Apply that ratio to the big four's ~$730B of 2026 guidance (repo sum of latest midpoints 🟡) [[S12518]](../../sources/bibliography.md#s12518)[[S12519]](../../sources/bibliography.md#s12519)[[S91094]](../../sources/bibliography.md#s91094). The upper bound is ~$420–510B of NVIDIA-addressable spend. That compares with ~$520B a year at NVIDIA's $130B Q4 FY2027 guide [[S91001]](../../sources/bibliography.md#s91001), so even the big four's upper bound now sits below NVIDIA's run rate; non-hyperscale buyers took ~44% of Q3 FY2027 Data Center revenue [[S91002]](../../sources/bibliography.md#s91002). It is only an upper bound: hyperscaler capex also buys land, buildings, CPUs and their own TPUs, Trainium and Maia 🔴.
 
 ## Capacity and backlog progression
 
-![Line chart of hyperscaler capital expenditure 2022–2026: Alphabet, Amazon and Meta together rise from $127B in 2022 to about $505B in their first 2026 guides (Amazon ~$200B, Alphabet ~$180B midpoint, Meta ~$125B midpoint), since raised to about $558B by October 2026; Microsoft reached $65B in FY2025 and Oracle guided about $50B for FY2026.](../../assets/charts/18-hyperscaler-capex-trend.svg)
+![Line chart of hyperscaler capital expenditure 2022–2026: Alphabet, Amazon and Meta together rise from $127B in 2022 to about $505B in their first 2026 guides (Amazon ~$200B, Alphabet ~$180B midpoint, Meta ~$125B midpoint), since raised to about $560B by October 2026; Microsoft reached $65B in FY2025 and Oracle guided about $50B for FY2026.](../../assets/charts/18-hyperscaler-capex-trend.svg)
 
-These February guides (~$505B for the big three) have since risen; Alphabet moved to $195–205B in July and expects 2027 capex to rise again 🟡 [[S12518]](../../sources/bibliography.md#s12518).
+These February guides (~$505B for the big three) have since risen to ~$560B; Alphabet moved to $195–205B in July and expects 2027 capex to rise again 🟡 [[S12518]](../../sources/bibliography.md#s12518), Meta narrowed to $135–145B in October, and Amazon kept ~$220B with "meaningfully more" in 2027 [[S91094]](../../sources/bibliography.md#s91094)[[S91104]](../../sources/bibliography.md#s91104).
 
 ![Bar chart of CoreWeave's revenue backlog: about $30.1B at June 2025 (derived from the reported 246% growth), $55.6B at September 2025, $66.8B at December 2025 and $104.2B at June 2026, with more than $25B of new commitments signed after quarter end; the June 2026 backlog equals about 8 years of its 2026 revenue guidance of $12.4-13.2B. Customers include OpenAI, Meta and Microsoft.](../../assets/charts/12-coreweave-backlog-growth.svg)
 
@@ -88,11 +90,11 @@ These February guides (~$505B for the big three) have since risen; Alphabet move
 
 **[Q7 · Roadmap & what changes the picture]** NVIDIA's own layer-12 roadmap (open software, a marketplace, financing vehicles) is low-risk; the risk sits with its buyers. Signals to watch:
 
-- **Capex pause.** Microsoft already trimmed its calendar-2026 figure from ~$175B to ~$170B because third-party capacity arrived late 🟡 [[S12518]](../../sources/bibliography.md#s12518)[[S12519]](../../sources/bibliography.md#s12519). A guide cut by two of the big four for 2027 would hit neocloud rentals first, because hyperscalers use them as overflow [[S12526]](../../sources/bibliography.md#s12526).
+- **Capex pause.** Microsoft already trimmed its calendar-2026 figure from ~$175B to ~$170B because third-party capacity arrived late 🟡 [[S12518]](../../sources/bibliography.md#s12518)[[S12519]](../../sources/bibliography.md#s12519). A guide cut by two of the big four for 2027 would hit neocloud rentals first, because hyperscalers use them as overflow [[S12526]](../../sources/bibliography.md#s12526); Microsoft already plans to use fewer neoclouds 🟡 [[S91093]](../../sources/bibliography.md#s91093).
 - **GPU-rental price collapse.** H100 rentals fell from ~$8 (2023) to below $2 on marketplaces (late 2024), then rebounded 38% to $2.35 by March 2026 [[S393]](../../sources/bibliography.md#s393)[[S12516]](../../sources/bibliography.md#s12516). A fall back below the $1.70 low as Rubin ramps would cut the collateral value behind [GPU-backed loans](../../glossary.md#gpu-backed-loan) (see [value chain](value-chain-and-corp-dev.md)).
-- **Neocloud credit stress.** CoreWeave's net interest was $640M in Q2 2026 on $35.1B of debt, and it guided $860–940M for Q3 [[S12501]](../../sources/bibliography.md#s12501)[[S12502]](../../sources/bibliography.md#s12502). CoreWeave reports Q3 on 2026-11-16, after this page's as-of date [[S12500]](../../sources/bibliography.md#s12500).
-- **Hyperscaler silicon ramps.** Maia 300 (2027), Trainium4 and external TPU sales shift demand without touching NVIDIA's layer-12 levers [[S90046]](../../sources/bibliography.md#s90046)[[S90034]](../../sources/bibliography.md#s90034)[[S90027]](../../sources/bibliography.md#s90027).
-- **Financing platforms close or stall.** If the >$500B MOUs become signed funds, neocloud cost of capital falls; if not, the [circular-financing](../../glossary.md#circular-financing) critique sharpens [[S12528]](../../sources/bibliography.md#s12528).
+- **Neocloud credit stress.** CoreWeave's net interest was $640M in Q2 2026 on $35.1B of debt, and it guided $860–940M for Q3 [[S12501]](../../sources/bibliography.md#s12501)[[S12502]](../../sources/bibliography.md#s12502). CoreWeave's Q3 report (scheduled for 2026-11-16) is not yet reflected here [[S12500]](../../sources/bibliography.md#s12500).
+- **Hyperscaler silicon ramps.** Maia 300 (2027), Trainium4 (H2 2027 target), Trainium sales outside AWS (from late 2027) and external TPU sales shift demand without touching NVIDIA's layer-12 levers [[S90046]](../../sources/bibliography.md#s90046)[[S90034]](../../sources/bibliography.md#s90034)[[S91077]](../../sources/bibliography.md#s91077)[[S91082]](../../sources/bibliography.md#s91082)[[S90027]](../../sources/bibliography.md#s90027).
+- **Financing platforms close or stall.** If the >$500B MOUs become signed funds, neocloud cost of capital falls; if not, the [circular-financing](../../glossary.md#circular-financing) critique sharpens [[S12528]](../../sources/bibliography.md#s12528). Private credit is already moving: Apollo and Goldman Sachs priced ~$44B of notes funding Vera Rubin GPUs for SpaceX, the largest GPU financing to date [[S91099]](../../sources/bibliography.md#s91099).
 
 > [!TIP]
 > **Worked example — interest coverage as an early-warning gauge.** CoreWeave guided Q3 2026 revenue of $3.45–3.6B and interest expense of $860–940M [[S12502]](../../sources/bibliography.md#s12502). Interest would absorb ~24–27% of revenue, up from ~25% in Q2 ($640M on $2.58B) [[S12501]](../../sources/bibliography.md#s12501)[[S12500]](../../sources/bibliography.md#s12500). If a 20% rental-price decline hit uncontracted capacity while debt kept growing, that share could pass 30% 🔴. That is the region where lenders reprice and backstops start to matter.
@@ -108,7 +110,6 @@ These February guides (~$505B for the big three) have since risen; Alphabet move
 
 <!-- Auto-generated from the [S…] citations on this page by `make build`. Edit sources/registry/*.csv, not this list. -->
 
-- [**S3**](../../sources/bibliography.md#s3) StorageNewsletter, *NVIDIA Q2 Fiscal 2027 results coverage: revenue $96.2B*, 2026-08-27. [Link](https://www.storagenewsletter.com/2026/08/27/nvidia-fiscal-2q27-financial-results/)
 - [**S393**](../../sources/bibliography.md#s393) Latent Space (Eugene Cheah), *$2 H100s: how the GPU bubble burst*, 2024-10. [Link](https://www.latent.space/p/gpu-bubble)
 - [**S398**](../../sources/bibliography.md#s398) NVIDIA Investor Relations, *NVIDIA Q2 FY2026 earnings call (2025-08-27): AI factory economics commentary*, 2025-08-27. [Link](https://investor.nvidia.com/events-and-presentations/events-and-presentations/default.aspx)
 - [**S460**](../../sources/bibliography.md#s460) Alphabet Investor Relations, *Alphabet Q4 and fiscal year 2025 results and 2026 capex outlook*, 2026-02. [Link](https://abc.xyz/investor/)
@@ -144,3 +145,14 @@ These February guides (~$505B for the big three) have since risen; Alphabet move
 - [**S90045**](../../sources/bibliography.md#s90045) Pulse 2.0, *Microsoft to expand Azure Maia AI infrastructure to multi-gigawatt deployments starting in 2027*, 2026-10. [Link](https://pulse2.com/microsoft-to-expand-azure-maia-ai-infrastructure/)
 - [**S90046**](../../sources/bibliography.md#s90046) IT Brief UK, *Microsoft unveils Maia 300 for 2027 AI deployments*, 2026-10. [Link](https://itbrief.co.uk/story/microsoft-unveils-maia-300-for-2027-ai-deployments)
 - [**S90066**](../../sources/bibliography.md#s90066) HPCwire (NVIDIA press release), *NVIDIA enters production with Dynamo, the broadly adopted inference operating system for AI factories*, 2026-03-17. [Link](https://www.hpcwire.com/aiwire/tag/dynamo-1-0/)
+- [**S91001**](../../sources/bibliography.md#s91001) NVIDIA Newsroom, *NVIDIA Announces Financial Results for Third Quarter Fiscal 2027*, 2026-11-17. [Link](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027)
+- [**S91002**](../../sources/bibliography.md#s91002) U.S. SEC (EDGAR), *NVIDIA Form 8-K exhibit: Q3 FY2027 press release*, 2026-11-17. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000088/q3fy27pr.htm)
+- [**S91077**](../../sources/bibliography.md#s91077) Amazon, *AWS Trainium3SR AI inference chip (re:Invent 2026 explainer)*, 2026-12-01. [Link](https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip)
+- [**S91079**](../../sources/bibliography.md#s91079) AWS What's New, *Amazon EC2 P7-VeraRubin and P7-Rubin now available*, 2026-12-01. [Link](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/)
+- [**S91080**](../../sources/bibliography.md#s91080) NVIDIA Newsroom, *AWS and NVIDIA to deliver 2 million additional GPUs…*, 2026-08-26. [Link](https://nvidianews.nvidia.com/news/aws-and-nvidia-to-deliver-2-million-additional-gpus-and-next-generation-infrastructure-for-agentic-and-physical-ai)
+- [**S91082**](../../sources/bibliography.md#s91082) TechTimes, *Amazon Commits to Selling Trainium Chips Outside AWS*, 2026-10-30. [Link](https://www.techtimes.com/articles/329735/20261030/amazon-commits-selling-trainium-chips-outside-aws-late-2027-target-set.htm)
+- [**S91083**](../../sources/bibliography.md#s91083) The Decoder, *Amazon plans to sell its Trainium AI chips directly to outside data centers starting in late 2027*, 2026-11-29. [Link](https://the-decoder.com/amazon-plans-to-sell-its-trainium-ai-chips-directly-to-outside-data-centers-starting-in-late-2027/)
+- [**S91093**](../../sources/bibliography.md#s91093) CNBC, *Microsoft plans to use fewer neoclouds as AI buildout shows signs of strain*, 2026-11-06. [Link](https://www.cnbc.com/2026/11/06/microsoft-moves-to-consolidate-its-relationships-with-neoclouds-in-ai.html)
+- [**S91094**](../../sources/bibliography.md#s91094) U.S. SEC (EDGAR), *Meta Q3 2026 results (8-K Ex. 99.1)*, 2026-10-29. [Link](https://www.sec.gov/Archives/edgar/data/0001326801/000162828026066700/meta-09302026xexhibit991.htm)
+- [**S91099**](../../sources/bibliography.md#s91099) Apollo, *Apollo and Goldman Sachs Announce Pricing of $44 Billion SpaceX GPU Financing*, 2026-11-20. [Link](https://www.apollo.com/insights-news/pressreleases/2026/11/apollo-and-goldman-sachs-announce-pricing-of-44-billion-spacex-gpu-financing-3407671)
+- [**S91104**](../../sources/bibliography.md#s91104) U.S. SEC (EDGAR), *Amazon Q3 2026 results (8-K Ex. 99.1)*, 2026-10-29. [Link](https://www.sec.gov/Archives/edgar/data/0001018724/000101872426000038/amzn-20260930xex991.htm)

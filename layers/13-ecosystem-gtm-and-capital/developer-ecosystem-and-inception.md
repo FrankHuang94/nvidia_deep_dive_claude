@@ -1,6 +1,6 @@
 # Developer ecosystem and Inception
 
-<sub>Layer 13 · Ecosystem, go-to-market and capital · ~8 min read · Last verified: 2026-11-05</sub>
+<sub>Layer 13 · Ecosystem, go-to-market and capital · ~8 min read · Last verified: 2026-12-03</sub>
 
 ## ⚡ The Executive Take
 
@@ -33,7 +33,7 @@ Think of CUDA as an operating system that happens to sell hardware. Developers p
 
 ## GTC as a platform
 
-GTC began as a GPU-computing conference and now works as NVIDIA's annual roadmap event, partner launch window and sales floor. The spring keynote sets the cadence the supply chain plans around. GTC 2026 introduced Vera Rubin [NVL72](../../glossary.md#nvl72), the Groq 3 LPX rack and the Kyber roadmap [[S90003]](../../sources/bibliography.md#s90003), released [Dynamo](../../glossary.md#dynamo) 1.0 with named adopters such as CoreWeave, Perplexity and PayPal [[S90066]](../../sources/bibliography.md#s90066), and raised NVIDIA's demand claim from $500B to $1 trillion through 2027 [[S90001]](../../sources/bibliography.md#s90001). Partners time launches to the keynote; regional events extend the format, and GTC DC runs Nov 30 – Dec 3, 2026, after this repo's as-of date [[S90047]](../../sources/bibliography.md#s90047).
+GTC began as a GPU-computing conference and now works as NVIDIA's annual roadmap event, partner launch window and sales floor. The spring keynote sets the cadence the supply chain plans around. GTC 2026 introduced Vera Rubin [NVL72](../../glossary.md#nvl72), the Groq 3 LPX rack and the Kyber roadmap [[S90003]](../../sources/bibliography.md#s90003), released [Dynamo](../../glossary.md#dynamo) 1.0 with named adopters such as CoreWeave, Perplexity and PayPal [[S90066]](../../sources/bibliography.md#s90066), and raised NVIDIA's demand claim from $500B to $1 trillion through 2027 [[S90001]](../../sources/bibliography.md#s90001). Partners time launches to the keynote; regional events extend the format. At GTC DC (Nov 30 – Dec 3, 2026) [[S90047]](../../sources/bibliography.md#s90047) Ian Buck gave the keynote in Huang's place, and NVIDIA showed the Kyber Galaxy orbital rack (launches planned from 2027 🔴), the Vera RTX PRO Server, a Cerebras partnership and the Nemotron 4 open models [[S91017]](../../sources/bibliography.md#s91017)[[S91019]](../../sources/bibliography.md#s91019)[[S91020]](../../sources/bibliography.md#s91020).
 
 ![Bar chart of in-person attendance at NVIDIA's spring GTC: about 1,500 at the first GTC in 2009, more than 16,000 projected for 2024, about 25,000 estimated by NVIDIA for 2025 with about 300,000 online, and more than 30,000 from over 190 countries expected for 2026, when the agenda listed 500+ sessions. Attendance grew about 20-fold, making GTC a launch platform for partners as well as NVIDIA.](../../assets/charts/13-gtc-attendance.svg)
 
@@ -119,3 +119,6 @@ The funnel ends with renting before owning. DGX Cloud Lepton routes developers t
 - [**S90067**](../../sources/bibliography.md#s90067) DatacenterDynamics, *Nvidia to purchase unsold compute capacity from CoreWeave for $6.3bn*, 2025-09-16. [Link](https://www.datacenterdynamics.com/en/news/nvidia-to-purchase-unsold-compute-capacity-from-coreweave-for-63bn/)
 - [**S90068**](../../sources/bibliography.md#s90068) Tom's Hardware, *Nvidia steps back from DGX Cloud — stops trying to compete with AWS and Azure*, 2025-09. [Link](https://www.tomshardware.com/tech-industry/nvidia-steps-back-from-dgx-cloud)
 - [**S90073**](../../sources/bibliography.md#s90073) FourWeekMBA, *NVIDIA's $99 billion investment portfolio and the circular financing loop at the center of AI*, 2026-08. [Link](https://fourweekmba.com/ai-nvidia-99-billion-investment-portfolio-circular-financing-ai/)
+- [**S91017**](../../sources/bibliography.md#s91017) NVIDIA Blog, *NVIDIA's Ian Buck: America's AI Factories Are Being Built at Home and Headed to Orbit*, 2026-12-01. [Link](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/)
+- [**S91019**](../../sources/bibliography.md#s91019) AI Magazine, *NVIDIA GTC DC: Open Models, Cerebras and Agent Skills*, 2026-12-02. [Link](https://aimagazine.com/news/nvidia-gtc-dc-open-models-cerebras-and-agent-skills)
+- [**S91020**](../../sources/bibliography.md#s91020) CNBC, *Huang jokes about his ouster on stage from GTC DC*, 2026-12-02. [Link](https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html)

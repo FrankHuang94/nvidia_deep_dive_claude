@@ -1,13 +1,13 @@
 # CoWoS and advanced packaging
 
-<sub>Layer 03 · Memory, packaging and supply chain · ~9 min read · Last verified: 2026-11-05</sub>
+<sub>Layer 03 · Memory, packaging and supply chain · ~9 min read · Last verified: 2026-12-03</sub>
 
 ## ⚡ The Executive Take
 
 - **An AI GPU is a package, not a chip.** No die can exceed the ~858 mm² [reticle limit](../../glossary.md#reticle-limit), and [HBM](../../glossary.md#hbm) must sit millimetres from the GPU [[S380]](../../sources/bibliography.md#s380). TSMC's [CoWoS](../../glossary.md#cowos) places dies and HBM side by side on a silicon [interposer](../../glossary.md#interposer) or bridges: [2.5D packaging](../../glossary.md#advanced-packaging).
 - **Three flavours.** [CoWoS-S](../../glossary.md#cowos-s) uses one silicon interposer up to ~3.3× the reticle (H100). [CoWoS-L](../../glossary.md#cowos-l) embeds small silicon bridges in organic layers, targeting ~5.5× in 2026 and ~9.5× in 2027 (B200 onward). [CoWoS-R](../../glossary.md#cowos-r) drops silicon for cheaper wiring [[S380]](../../sources/bibliography.md#s380)[[S358]](../../sources/bibliography.md#s358).
 - **Packages grow faster than capacity.** A 300-mm wafer holds ~28 interposers at 2× reticle but ~4 at 9.5× (Est.) [[S3000]](../../sources/bibliography.md#s3000). H100- to Rubin-class roughly halves GPUs per wafer.
-- 🟡 **Capacity is growing but short.** Estimates run from ~15k wafers a month (end-2023) to ~115–130k (end-2026) and ~260k (end-2028) [[S379]](../../sources/bibliography.md#s379)[[S3002]](../../sources/bibliography.md#s3002), with a ~20% gap reported for 2026 [[S3003]](../../sources/bibliography.md#s3003).
+- 🟡 **Capacity is growing but short.** Estimates run from ~15k wafers a month (end-2023) to ~115–130k (end-2026) and ~260k (end-2028) [[S379]](../../sources/bibliography.md#s379)[[S3002]](../../sources/bibliography.md#s3002), with a ~20% gap reported for 2026 [[S3003]](../../sources/bibliography.md#s3003); 2027 estimates have risen to ~190–230k [[S91067]](../../sources/bibliography.md#s91067).
 - 🟡 **NVIDIA holds the largest allocation:** ~60% of 2026 bookings (~595k of ~1.0M wafers, Morgan Stanley via press) [[S379]](../../sources/bibliography.md#s379), or ~800–850k wafers in later reports [[S3003]](../../sources/bibliography.md#s3003).
 
 ![Two-panel chart of estimates. Left: TSMC CoWoS capacity about 15k wafers per month at end-2023, 35k in 2024, 75k in 2025 and about 115k in 2026, roughly 8 times higher. Right: of about 1,000k wafers of 2026 CoWoS demand, NVIDIA about 595k (60%), Broadcom 150k, AMD 105k and others about 150k.](../../assets/charts/03-cowos-capacity-and-nvidia-share.svg)
@@ -39,7 +39,7 @@ flowchart LR
 | **CoWoS-L** | Organic layers with embedded [local silicon bridges](../../glossary.md#local-silicon-interconnect) | ~5.5× (2026), ~9.5× (2027) [[S380]](../../sources/bibliography.md#s380) | Scales larger; harder assembly and warpage | B200, B300, Rubin [[S358]](../../sources/bibliography.md#s358)[[S35014]](../../sources/bibliography.md#s35014) |
 | **CoWoS-R** | Organic [redistribution layers](../../glossary.md#redistribution-layer) only | — | Cheaper; coarser wiring | Not used for NVIDIA flagships |
 
-🟡 Analysts put CoWoS-S at ~$750 per H100 and CoWoS-L at ~$1,100–1,500 per B200 (Est.) [[S35040]](../../sources/bibliography.md#s35040)[[S35020]](../../sources/bibliography.md#s35020), small next to ~$2,900 of HBM [[S35020]](../../sources/bibliography.md#s35020). The constraint is availability, not price.
+🟡 Analysts put CoWoS-S at ~$750 per H100 and CoWoS-L at ~$1,100–1,500 per B200 (Est.) [[S35040]](../../sources/bibliography.md#s35040)[[S35020]](../../sources/bibliography.md#s35020), small next to ~$2,900 of HBM [[S35020]](../../sources/bibliography.md#s35020). The constraint is availability, not price, though TSMC is reportedly weighing CoWoS price rises of up to 20% 🟡 [[S91067]](../../sources/bibliography.md#s91067).
 
 <details>
 <summary>🔧 Under the hood: why CoWoS-L, and why warpage matters</summary>
@@ -59,7 +59,7 @@ Each GPU package uses one interposer, so **packages per wafer** falls as interpo
 >
 > - **10k wafers a month** of B300-class ≈ 10,000 × 12 × 16 × 0.9 ≈ **1.7M GPUs a year**.
 > - **NVIDIA's ~595k 2026 wafers** [[S379]](../../sources/bibliography.md#s379) ≈ 6.4–8.6M packages; at ~800–850k [[S3003]](../../sources/bibliography.md#s3003), ≈ 8.6–12.2M.
-> - **Cross-check:** ~$71.5B of Q2 FY2027 data-center compute revenue (Est.) [[S405]](../../sources/bibliography.md#s405)[[S408]](../../sources/bibliography.md#s408) at $30–40k per GPU [[S35026]](../../sources/bibliography.md#s35026) is ~7–10M GPUs a year.
+> - **Cross-check:** ~$86.6B of Q3 FY2027 data-center compute revenue (Est.: $107.6B Data Center less ~$21B networking) [[S91001]](../../sources/bibliography.md#s91001)[[S91004]](../../sources/bibliography.md#s91004) at $30–40k per GPU [[S35026]](../../sources/bibliography.md#s35026) is ~9–12M GPUs a year.
 >
 > **Business reading:** one wafer gates ~$0.5–0.6M of GPU revenue, yet its CoWoS-L packaging costs ~$18–24k [[S35040]](../../sources/bibliography.md#s35040)[[S35020]](../../sources/bibliography.md#s35020), ~3–4%. TSMC charges little for the bottleneck it controls, so allocation, not price, is the currency.
 
@@ -73,10 +73,10 @@ Each GPU package uses one interposer, so **packages per wafer** falls as interpo
 | 2024 | ~32–40; TSMC said it more than doubled | [[S379]](../../sources/bibliography.md#s379)[[S378]](../../sources/bibliography.md#s378) |
 | 2025 | ~65–80 | [[S90039]](../../sources/bibliography.md#s90039) |
 | 2026 | ~105–130 | [[S90039]](../../sources/bibliography.md#s90039)[[S3002]](../../sources/bibliography.md#s3002) |
-| 2027 | 🟡 ~170 (KGI) | [[S3001]](../../sources/bibliography.md#s3001) |
+| 2027 | 🟡 ~170 (KGI); later estimates ~190–230 (Mizuho, Goldman) | [[S3001]](../../sources/bibliography.md#s3001)[[S91067]](../../sources/bibliography.md#s91067) |
 | 2028 | 🟡 ~260 (Economic Daily News) | [[S3002]](../../sources/bibliography.md#s3002) |
 
-🟡 Morgan Stanley (via press) splits ~1.0M 2026 wafers as NVIDIA ~595k, Broadcom ~150k, AMD ~105k, others ~150k [[S379]](../../sources/bibliography.md#s379); later reports say NVIDIA reserved ~800–850k [[S3003]](../../sources/bibliography.md#s3003), and KGI sees NVIDIA and Broadcom each gaining ~100k in 2027 [[S3001]](../../sources/bibliography.md#s3001).
+🟡 Morgan Stanley (via press) splits ~1.0M 2026 wafers as NVIDIA ~595k, Broadcom ~150k, AMD ~105k, others ~150k [[S379]](../../sources/bibliography.md#s379); later reports say NVIDIA reserved ~800–850k [[S3003]](../../sources/bibliography.md#s3003), and KGI sees NVIDIA and Broadcom each gaining ~100k in 2027 [[S3001]](../../sources/bibliography.md#s3001). Newer reports put NVIDIA at ~50–60% of 2027 allocation; TSMC has confirmed none of these figures 🔴 [[S91067]](../../sources/bibliography.md#s91067).
 
 > [!WARNING]
 > **Myth vs. reality:** "CoWoS doubles, so GPU supply doubles." Packages grow too: ~16 per wafer (B300-class) to ~12 (Rubin) and ~4–6 (four-die Rubin Ultra) (Est.) [[S3000]](../../sources/bibliography.md#s3000).
@@ -109,8 +109,6 @@ Each GPU package uses one interposer, so **packages per wafer** falls as interpo
 - [**S378**](../../sources/bibliography.md#s378) TSMC Investor Relations, *TSMC quarterly earnings conference calls (CoWoS capacity commentary)*, 2025. [Link](https://investor.tsmc.com/english/quarterly-results)
 - [**S379**](../../sources/bibliography.md#s379) TrendForce News, *TSMC CoWoS capacity and customer allocation estimates (TrendForce / Morgan Stanley, as reported)*, 2025. [Link](https://www.trendforce.com/news/)
 - [**S380**](../../sources/bibliography.md#s380) TSMC, *TSMC 3DFabric: CoWoS-S, CoWoS-R and CoWoS-L technology overview and roadmap*, 2025. [Link](https://3dfabric.tsmc.com/english/dedicatedFoundry/technology/cowos.htm)
-- [**S405**](../../sources/bibliography.md#s405) NVIDIA Corporation via SEC EDGAR, *NVIDIA Announces Financial Results for Second Quarter Fiscal 2027 (Form 8-K exhibit 99.1)*, 2026-08-26. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000073/q2fy27pr.htm)
-- [**S408**](../../sources/bibliography.md#s408) NVIDIA Corporation, *NVIDIA Corp. (NVDA) Q2 Fiscal 2027 earnings call transcript (26 August 2026)*, 2026-08-26. [Link](https://s201.q4cdn.com/141608511/files/content_files/TRANSCRIPT_-NVIDIA-Corp-NVDA-US-Q2-2027-Earnings-Call-26-August-2026-5_00-PM-ET.pdf)
 - [**S509**](../../sources/bibliography.md#s509) TrendForce, *NVIDIA Rubin Ultra four-die single-package design not adopted amid advanced-packaging constraints*, 2026-04-01. [Link](https://www.trendforce.com/news/?p=55442)
 - [**S3000**](../../sources/bibliography.md#s3000) nvidia_deep_dive_claude repository, *Repo analysis: layer 03 memory, packaging and supply-chain models (decode ceilings, HBM sizing, CoWoS packages per wafer)*, 2026-11-05. [Link](https://github.com/FrankHuang94/nvidia_deep_dive_claude/blob/main/layers/03-memory-packaging-supply-chain/index.md)
 - [**S3001**](../../sources/bibliography.md#s3001) KGI Securities, *TSMC (2330 TT) research note: CoWoS expansion forecast raised*, 2026-03-09. [Link](https://www.kgi.com.hk/en/-/media/files/kgishk/research-reports/tw-reports/tsmc_2330-tt_09032026e.pdf)
@@ -123,3 +121,6 @@ Each GPU package uses one interposer, so **packages per wafer** falls as interpo
 - [**S35026**](../../sources/bibliography.md#s35026) Tom's Hardware, *Nvidia's Jensen Huang says Blackwell GPU to cost $30,000-$40,000, later clarifies that pricing will vary as they won't sell just the chip*, 2024-03-19. [Link](https://www.tomshardware.com/pc-components/gpus/nvidias-jensen-huang-says-blackwell-gpu-to-cost-dollar30000-dollar40000-later-clarifies-that-pricing-will-vary-as-they-wont-sell-just-the-chip)
 - [**S35040**](../../sources/bibliography.md#s35040) Silicon Analysts, *CoWoS packaging cost: chiplet vs monolithic (2026)*, 2026. [Link](https://siliconanalysts.com/analysis/cowos-packaging-cost-chiplet-vs-monolithic-2026)
 - [**S90039**](../../sources/bibliography.md#s90039) TrendForce, *Samsung, SK hynix reportedly tapped as NVIDIA Rubin HBM4 suppliers; shipments could start in March*, 2026-03-09. [Link](https://www.trendforce.com/news/2026/03/09/news-samsung-sk%E2%80%AFhynix-reportedly-tapped-as-nvidia-rubin-hbm4-suppliers-shipments-could-start-in-march/)
+- [**S91001**](../../sources/bibliography.md#s91001) NVIDIA Newsroom, *NVIDIA Announces Financial Results for Third Quarter Fiscal 2027*, 2026-11-17. [Link](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027)
+- [**S91004**](../../sources/bibliography.md#s91004) Yahoo Finance, *NVIDIA (NVDA) Q3 2027 Earnings Call Transcript*, 2026-11-18. [Link](https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-q3-2027-earnings-152811353.html)
+- [**S91067**](../../sources/bibliography.md#s91067) TrendForce, *TSMC Reportedly Eyes 20% CoWoS Price Hike…*, 2026-10-27. [Link](https://www.trendforce.com/news/2026/10/27/news-tsmc-reportedly-eyes-20-cowos-price-hike-skips-equipment-price-renegotiations-amid-ai-demand-surge/)

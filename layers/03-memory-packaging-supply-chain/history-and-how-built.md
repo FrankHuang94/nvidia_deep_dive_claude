@@ -1,18 +1,18 @@
 # Memory, packaging and supply chain: History and how NVIDIA built it
 
-<sub>Layer 03 · Memory, packaging and supply chain · ~12 min read · Last verified: 2026-11-05</sub>
+<sub>Layer 03 · Memory, packaging and supply chain · ~12 min read · Last verified: 2026-12-03</sub>
 
 ## ⚡ The Executive Take
 
 - **NVIDIA did not invent stacked memory; AMD shipped the first [HBM](../../glossary.md#hbm) product in 2015** [[S370]](../../sources/bibliography.md#s370). NVIDIA's first was the 2016 P100: four HBM2 stacks, 16 GB and 732 GB/s on TSMC's [CoWoS](../../glossary.md#cowos) [[S125]](../../sources/bibliography.md#s125).
-- **The advantage was built with the balance sheet.** NVIDIA's [purchase obligations](../../glossary.md#purchase-obligations) rose from $4.9B in January 2023 to $279B in July 2026, mostly memory and manufacturing capacity [[S419]](../../sources/bibliography.md#s419)[[S407]](../../sources/bibliography.md#s407); the disclosed line was broadened in 2026, so the multiple is indicative [[S90092]](../../sources/bibliography.md#s90092).
+- **The advantage was built with the balance sheet.** NVIDIA's [purchase obligations](../../glossary.md#purchase-obligations) rose from $4.9B in January 2023 to $279B in July 2026 [[S419]](../../sources/bibliography.md#s419)[[S407]](../../sources/bibliography.md#s407) and a reported $390B in October 2026 🟡 [[S91005]](../../sources/bibliography.md#s91005), mostly memory and manufacturing capacity; the disclosed line was broadened in 2026, so the multiple is indicative [[S90092]](../../sources/bibliography.md#s90092).
 - **It was not free.** The FY2023 downturn brought ~$2.17B of inventory provisions [[S418]](../../sources/bibliography.md#s418) and a ~$348M charge for commitments above demand [[S421]](../../sources/bibliography.md#s421), after $3.45B of supplier [prepayments](../../glossary.md#prepayment) [[S419]](../../sources/bibliography.md#s419).
-- **Commitments now outrun physical capacity.** Since end-2023 they grew 17× against 4.4× for quarterly revenue and ~8× for estimated CoWoS capacity [[S407]](../../sources/bibliography.md#s407)[[S379]](../../sources/bibliography.md#s379), because they now include multi-year memory contracts at supercycle prices.
+- **Commitments now outrun physical capacity.** Since end-2023 they grew 24× against 5.2× for quarterly revenue and ~8× for estimated CoWoS capacity [[S91005]](../../sources/bibliography.md#s91005)[[S91001]](../../sources/bibliography.md#s91001)[[S379]](../../sources/bibliography.md#s379), because they now include multi-year memory contracts at supercycle prices.
 - **Supplier qualification is a weapon and a risk.** Samsung needed ~19 months to pass NVIDIA's [HBM3E](../../glossary.md#hbm3e) tests (Sep 2025) [[S3514]](../../sources/bibliography.md#s3514); once in, its HBM share rose from 17% to 33% in a year [[S3500]](../../sources/bibliography.md#s3500).
 - **[Q4 · Source of advantage]** Mostly scale, purchasing power and timing, not memory engineering: AMD out-specs Rubin on capacity and bandwidth [[S144]](../../sources/bibliography.md#s144)[[S90093]](../../sources/bibliography.md#s90093), while NVIDIA holds an estimated ~60% of CoWoS [[S379]](../../sources/bibliography.md#s379).
 - **[Q6 · Replication cost]** Est. 3–5 years and $100–300B of multi-year commitments to match NVIDIA's supply position, but only a few hundred specialist engineers (🔴 repo estimate).
 
-![Log-scale index chart from end-2023 = 1. NVIDIA's purchase and supply commitments rose from $16.1B (January 2024) to $279B (July 2026), 17 times; quarterly revenue rose from $22.1B to $96.2B, 4.4 times; estimated TSMC CoWoS capacity rose from about 15k to 115k wafers per month by end-2026, about 8 times. Commitments outgrew physical packaging capacity because they now include multi-year memory and capacity contracts at much higher memory prices.](../../assets/charts/03-commitments-vs-cowos-and-revenue.svg)
+![Log-scale index chart from end-2023 = 1. NVIDIA's purchase and supply commitments rose from $16.1B (January 2024) to $390B (October 2026), 24 times; quarterly revenue rose from $22.1B to $115.8B, 5.2 times; estimated TSMC CoWoS capacity rose from about 15k to 115k wafers per month by end-2026, about 8 times. Commitments outgrew physical packaging capacity because they now include multi-year memory and capacity contracts at much higher memory prices.](../../assets/charts/03-commitments-vs-cowos-and-revenue.svg)
 
 ## From GDDR boards to a supply-chain weapon
 
@@ -26,7 +26,7 @@ timeline
   2023 : CoWoS shortage : commitments 3.5x in 3 quarters
   2024 : H200 HBM3E : B200 on CoWoS-L
   2025 : Samsung HBM3E 12-high qualifies : HBM4 pin-speed push
-  2026 : Rubin HBM4 : commitments $279B : bandwidth spec cut
+  2026 : Rubin HBM4 : commitments $390B : bandwidth spec cut
 ```
 
 Before P100, NVIDIA's data-center boards used [GDDR](../../glossary.md#gddr), graphics memory soldered around the chip [[S125]](../../sources/bibliography.md#s125). HBM changed the physics: stacks of DRAM dies sit millimetres from the GPU on a silicon [interposer](../../glossary.md#interposer), so bandwidth jumps but the GPU, memory and packaging must be assembled together. That turned memory from a board-level purchase into a three-party manufacturing dependency on TSMC and the HBM makers.
@@ -39,10 +39,11 @@ Before P100, NVIDIA's data-center boards used [GDDR](../../glossary.md#gddr), gr
 | 2024 | B200 on CoWoS-L (two dies) | First NVIDIA package on TSMC's bridge-based [CoWoS-L](../../glossary.md#cowos-l); two reticle-sized dies | [[S358]](../../sources/bibliography.md#s358) |
 | 2024–25 | Multi-source HBM (Micron for H200; Samsung later) | More supply and bargaining power | [[S371]](../../sources/bibliography.md#s371)[[S3514]](../../sources/bibliography.md#s3514) |
 | 2025 | Push HBM4 beyond JEDEC speeds | Aimed to beat AMD on bandwidth; cut in 2026, Rubin now trails MI455X (19.2 vs 23.3 TB/s) | [[S90041]](../../sources/bibliography.md#s90041)[[S103]](../../sources/bibliography.md#s103)[[S90093]](../../sources/bibliography.md#s90093) |
-| 2026 | Commitments to $279B | Locks 2027+ supply at high memory prices | [[S407]](../../sources/bibliography.md#s407) |
+| 2026 | Commitments to $279B (Q2), then $390B (Q3, 🟡) | Locks 2027+ supply at high memory prices | [[S407]](../../sources/bibliography.md#s407)[[S91005]](../../sources/bibliography.md#s91005) |
+| 2026-11 | Fund SPIL packaging and Kinsus substrate expansions | Extends allocation beyond CoWoS and HBM to OSAT and ABF capacity (Kinsus >3.5×; SPIL ~3× by mid-2029) | [[S91062]](../../sources/bibliography.md#s91062) |
 
 > [!TIP]
-> **Worked example — how big is the downside?** At the FY2023 peak, commitments were $9.6B, ~1.2–1.4× quarterly revenue [[S420]](../../sources/bibliography.md#s420); the bust cost ~$2.17B of provisions [[S418]](../../sources/bibliography.md#s418), about 23% of that peak. Today's $279B is 2.9× quarterly revenue of $96.2B [[S407]](../../sources/bibliography.md#s407)[[S405]](../../sources/bibliography.md#s405). The same 23% hit would be ~$63B (🔴 illustrative). Memory and capacity would find other buyers in a shortage, so real exposure is likely lower, but no longer immaterial.
+> **Worked example — how big is the downside?** At the FY2023 peak, commitments were $9.6B, ~1.2–1.4× quarterly revenue [[S420]](../../sources/bibliography.md#s420); the bust cost ~$2.17B of provisions [[S418]](../../sources/bibliography.md#s418), about 23% of that peak. Today's $390B (🟡) is 3.4× quarterly revenue of $115.8B [[S91005]](../../sources/bibliography.md#s91005)[[S91001]](../../sources/bibliography.md#s91001). The same 23% hit would be ~$90B (🔴 illustrative). Memory and capacity would find other buyers in a shortage, so real exposure is likely lower, but no longer immaterial.
 
 ## The qualification battle: why supplier count matters
 
@@ -64,7 +65,7 @@ An HBM maker cannot simply sell to NVIDIA. Each stack generation goes through [H
 | Ingredient | Estimate | Reasoning |
 |---|---|---|
 | Time | 3–5 years | CoWoS reportedly sold out to 2027 [[S3507]](../../sources/bibliography.md#s3507); SK hynix reports 14 [long-term agreements](../../glossary.md#long-term-agreement) with supply booked to 2029 [[S3503]](../../sources/bibliography.md#s3503); Micron has contracted most of its 2027 HBM [[S3534]](../../sources/bibliography.md#s3534); a new supplier qualification can take ~19 months [[S3514]](../../sources/bibliography.md#s3514) |
-| Dollars | $100–300B of multi-year commitments | NVIDIA carries $279B [[S407]](../../sources/bibliography.md#s407), ~42× AMD's quarterly data-center revenue of $6.7B [[S543]](../../sources/bibliography.md#s543); a challenger also needs equity to absorb a ~20% write-down |
+| Dollars | $100–300B of multi-year commitments | NVIDIA carries ~$390B 🟡 [[S91005]](../../sources/bibliography.md#s91005), ~46× AMD's Q3 2026 data-center revenue of $8.5B [[S91030]](../../sources/bibliography.md#s91030); a challenger also needs equity to absorb a ~20% write-down |
 | Talent | A few hundred specialists | Packaging, signal and power integrity, thermal and supplier-quality engineers; scarce but hireable, not the binding constraint |
 | Demand proof | Anchor customers | AMD used OpenAI, Oracle and Anthropic commitments [[S546]](../../sources/bibliography.md#s546)[[S90022]](../../sources/bibliography.md#s90022)[[S538]](../../sources/bibliography.md#s538); OpenAI signed letters of intent for up to ~900k DRAM wafers a month (units reported inconsistently) [[S3535]](../../sources/bibliography.md#s3535)[[S3536]](../../sources/bibliography.md#s3536), close to Samsung's and SK hynix's combined ~1.1M [[S3537]](../../sources/bibliography.md#s3537) |
 
@@ -74,7 +75,7 @@ An HBM maker cannot simply sell to NVIDIA. Each stack generation goes through [H
 <details>
 <summary>🔧 Under the hood: why commitments grew faster than CoWoS</summary>
 
-CoWoS wafers count packaging slots; commitments count dollars. Between end-2023 and mid-2026 the dollar value per slot rose because each Rubin package carries more expensive HBM4, memory prices surged (DRAM industry revenue +81% q/q in Q1 2026) [[S3518]](../../sources/bibliography.md#s3518), and contracts lengthened to multi-year terms.
+CoWoS wafers count packaging slots; commitments count dollars. Between end-2023 and late 2026 the dollar value per slot rose because each Rubin package carries more expensive HBM4, memory prices surged (DRAM industry revenue +81% q/q in Q1 2026 [[S3518]](../../sources/bibliography.md#s3518); conventional DRAM contract prices another +10–15% q/q in Q4 2026 🟡 [[S91066]](../../sources/bibliography.md#s91066)), and contracts lengthened to multi-year terms.
 
 </details>
 
@@ -89,7 +90,7 @@ CoWoS wafers count packaging slots; commitments count dollars. Between end-2023 
 ## 🎯 Corp Dev Lens
 
 1. Which supply contracts would a new entrant need signed before launch, and could equity stakes or prepayments to memory makers substitute for NVIDIA-scale volume?
-2. How much write-down risk sits in $279B of commitments if 2027 demand slows, and what do disclosures say about cancellability?
+2. How much write-down risk sits in $390B of commitments if 2027 demand slows, and what do disclosures say about cancellability?
 3. Does Samsung's late qualification make it the natural partner for challengers seeking priority supply?
 4. Could a consortium of buyers (labs, [hyperscalers](../../glossary.md#hyperscaler)) contract memory directly, as OpenAI's letters of intent suggest, and bypass chip vendors' allocation power?
 
@@ -110,7 +111,6 @@ CoWoS wafers count packaging slots; commitments count dollars. Between end-2023 
 - [**S377**](../../sources/bibliography.md#s377) Counterpoint Research, *Counterpoint Research DRAM/HBM market trackers (Q1-Q3 2025 HBM shares)*, 2025. [Link](https://www.counterpointresearch.com/insights)
 - [**S379**](../../sources/bibliography.md#s379) TrendForce News, *TSMC CoWoS capacity and customer allocation estimates (TrendForce / Morgan Stanley, as reported)*, 2025. [Link](https://www.trendforce.com/news/)
 - [**S399**](../../sources/bibliography.md#s399) Micron Technology, *Micron fiscal Q1 2026 earnings (HBM total addressable market outlook)*, 2025-12-17. [Link](https://investors.micron.com/)
-- [**S405**](../../sources/bibliography.md#s405) NVIDIA Corporation via SEC EDGAR, *NVIDIA Announces Financial Results for Second Quarter Fiscal 2027 (Form 8-K exhibit 99.1)*, 2026-08-26. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000073/q2fy27pr.htm)
 - [**S407**](../../sources/bibliography.md#s407) NVIDIA Corporation via SEC EDGAR, *NVIDIA Corporation Form 10-Q for quarter ended July 26, 2026*, 2026-08-28. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm)
 - [**S418**](../../sources/bibliography.md#s418) NVIDIA Corporation via SEC EDGAR, *NVIDIA Corporation Form 10-K for fiscal year ended January 29, 2023*, 2023-02-24. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581023000017/nvda-20230129.htm)
 - [**S419**](../../sources/bibliography.md#s419) NVIDIA Corporation via SEC EDGAR (Colette Kress), *CFO Commentary on Fourth Quarter and Fiscal 2023 Results (Form 8-K exhibit 99.2)*, 2023-02-22. [Link](https://sec.gov/Archives/edgar/data/1045810/000104581023000014/q4fy23cfocommentary.htm)
@@ -118,7 +118,6 @@ CoWoS wafers count packaging slots; commitments count dollars. Between end-2023 
 - [**S421**](../../sources/bibliography.md#s421) NVIDIA Corporation (via CapEdge mirror of Form 8-K) (Colette Kress), *CFO Commentary on Third Quarter Fiscal 2023 Results*, 2022-11-16. [Link](https://capedge.com/filing/1045810/0001045810-22-000163/NVDA-8K/file/3)
 - [**S424**](../../sources/bibliography.md#s424) NVIDIA Corporation via SEC EDGAR, *NVIDIA Corporation Form 10-Q for quarter ended October 29, 2023*, 2023-11-21. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581023000227/nvda-20231029.htm)
 - [**S538**](../../sources/bibliography.md#s538) AMD Investor Relations, *AAI 2026: AMD Delivers Full-Stack Compute for the Agentic AI Era*, 2026-07-23. [Link](https://ir.amd.com/news-events/press-releases/detail/1294/aai-2026-amd-delivers-full-stack-compute-for-the-agentic-ai-era)
-- [**S543**](../../sources/bibliography.md#s543) AMD via SEC EDGAR, *AMD Q2 2026 earnings slides (Form 8-K)*, 2026-08-04. [Link](https://www.sec.gov/Archives/edgar/data/0000002488/000000248826000121/amdq22026earningsslidesf.htm)
 - [**S546**](../../sources/bibliography.md#s546) TechWire Asia, *AMD Advancing AI 2026: Helios, OpenAI, Meta, Anthropic*, 2026-07. [Link](https://techwireasia.com/2026/07/amd-advancing-ai-2026-helios-openai-meta-anthropic/)
 - [**S3000**](../../sources/bibliography.md#s3000) nvidia_deep_dive_claude repository, *Repo analysis: layer 03 memory, packaging and supply-chain models (decode ceilings, HBM sizing, CoWoS packages per wafer)*, 2026-11-05. [Link](https://github.com/FrankHuang94/nvidia_deep_dive_claude/blob/main/layers/03-memory-packaging-supply-chain/index.md)
 - [**S3002**](../../sources/bibliography.md#s3002) TrendForce, *TSMC reportedly targets 22% 2nm, 16% 3nm capacity boost by mid-2027; CoWoS to double by 2028*, 2026-09-14. [Link](https://www.trendforce.com/news/2026/09/14/news-tsmc-reportedly-targets-22-2nm-16-3nm-capacity-boost-by-mid-2027-cowos-to-double-by-2028/)
@@ -140,3 +139,8 @@ CoWoS wafers count packaging slots; commitments count dollars. Between end-2023 
 - [**S90092**](../../sources/bibliography.md#s90092) Nasdaq (Motley Fool), *Nvidia's supply commitments more than doubled to $279 billion: here's what it does to the stock*, 2026-09. [Link](https://www.nasdaq.com/articles/nvidias-supply-commitments-more-doubled-279-billion-heres-what-it-does-stock)
 - [**S90093**](../../sources/bibliography.md#s90093) Tom's Hardware, *AMD takes the wraps off its Instinct MI455X AI accelerator: CDNA 5 and Helios rack-scale architecture*, 2026. [Link](https://www.tomshardware.com/pc-components/gpus/amd-takes-the-wraps-off-its-instinct-mi455x-ai-accelerator-cdna-5-and-helios-rack-scale-architecture-combine-to-take-the-fight-to-nvidia-in-the-data-center)
 - [**S90094**](../../sources/bibliography.md#s90094) ServeTheHome, *AMD Instinct MI455X deep dive: CDNA 5 marks the next era of Instinct*, 2026. [Link](https://www.servethehome.com/amd-instinct-mi455x-deep-dive-cdna-5-marks-the-next-era-of-instinct/5/)
+- [**S91001**](../../sources/bibliography.md#s91001) NVIDIA Newsroom, *NVIDIA Announces Financial Results for Third Quarter Fiscal 2027*, 2026-11-17. [Link](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027)
+- [**S91005**](../../sources/bibliography.md#s91005) Carrying Value (Substack), *Nvidia's Quarter: A First Read, While We Wait for the 10-Q*, 2026-11-18. [Link](https://carryingvalue.substack.com/p/nvidias-quarter-a-first-read-while)
+- [**S91030**](../../sources/bibliography.md#s91030) AMD Newsroom, *AMD Reports Third Quarter 2026 Financial Results*, 2026-11-03. [Link](https://newsroom.amd.com/news/amd-reports-third-quarter-2026-earnings/)
+- [**S91062**](../../sources/bibliography.md#s91062) NVIDIA Newsroom, *NVIDIA Expands Commitments With Supply Chain Partners to Support AI Infrastructure Buildout*, 2026-11-17. [Link](https://nvidianews.nvidia.com/news/nvidia-expands-commitments-with-supply-chain-partners-to-support-ai-infrastructure-buildout)
+- [**S91066**](../../sources/bibliography.md#s91066) TechRadar, *Memory price skyrockets as demand for AI data centers drives 369% year-over-year surge*, 2026-11. [Link](https://www.techradar.com/pro/memory-price-skyrockets-as-demand-for-ai-data-centers-drives-369-percent-year-over-year-surge)

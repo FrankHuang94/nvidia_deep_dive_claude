@@ -1,14 +1,14 @@
 # Scale-out and scale-across networking: Value chain and corp dev angles
 
-<sub>Layer 06 · Scale-out and scale-across networking · ~10 min read · Last verified: 2026-11-05</sub>
+<sub>Layer 06 · Scale-out and scale-across networking · ~10 min read · Last verified: 2026-12-03</sub>
 
 ## ⚡ The Executive Take
 
 - **The network is a fifth of the cluster.** Estimates put networking at ~17–21% of AI cluster hardware capex; SemiAnalysis's all-in GB200 [NVL72](../../glossary.md#nvl72) cost implies ~20.5% for networking plus storage [[S6026]](../../sources/bibliography.md#s6026)[[S324]](../../sources/bibliography.md#s324).
-- **NVIDIA takes the biggest single pool.** Its FY2026 networking revenue (~$31.4B, including [NVLink](../../glossary.md#nvlink) switches) is ~6× Innolight's 2025 revenue and ~9× Arista's 2026 AI target [[S402]](../../sources/bibliography.md#s402)[[S6513]](../../sources/bibliography.md#s6513)[[S6500]](../../sources/bibliography.md#s6500).
+- **NVIDIA takes the biggest single pool.** Its FY2026 networking revenue (~$31.4B, including [NVLink](../../glossary.md#nvlink) switches) is ~6× Innolight's 2025 revenue and ~9× Arista's 2026 AI target [[S402]](../../sources/bibliography.md#s402)[[S6513]](../../sources/bibliography.md#s6513)[[S6500]](../../sources/bibliography.md#s6500); it booked above $21B in Q3 FY2027 alone [[S91004]](../../sources/bibliography.md#s91004).
 - **Optics is the fastest-growing and scarcest link.** Innolight grew 61% and Eoptolink 189% in 2025 [[S6513]](../../sources/bibliography.md#s6513); Credo grew 206% in fiscal 2026 [[S6515]](../../sources/bibliography.md#s6515). Coherent says data-center orders exceed 4× its current throughput [[S6512]](../../sources/bibliography.md#s6512).
-- **NVIDIA is buying supply security.** It put $2B each into Lumentum and Coherent in March 2026, tied to purchase commitments for co-packaged-optics lasers [[S6511]](../../sources/bibliography.md#s6511).
-- **The layer's M&A sets the price of entry.** Mellanox ($6.9B), AMD–Pensando ($1.9B), Marvell–Celestial AI (~$3.25B), Qualcomm–Alphawave (~$2.4B) and HPE–Juniper ($14B) [[S464]](../../sources/bibliography.md#s464)[[S6521]](../../sources/bibliography.md#s6521)[[S2513]](../../sources/bibliography.md#s2513)[[S4514]](../../sources/bibliography.md#s4514)[[S6522]](../../sources/bibliography.md#s6522).
+- **NVIDIA is buying supply security.** It put $2B each into Lumentum and Coherent in March 2026, tied to purchase commitments for co-packaged-optics lasers [[S6511]](../../sources/bibliography.md#s6511). If Marvell's pending all-stock bid for Lumentum closes (expected H1 2028), that stake converts into Marvell shares [[S91076]](../../sources/bibliography.md#s91076).
+- **The layer's M&A sets the price of entry.** Marvell–Lumentum (~$115B EV, announced November 2026, pending) [[S91076]](../../sources/bibliography.md#s91076) now dwarfs Mellanox ($6.9B), AMD–Pensando ($1.9B), Marvell–Celestial AI (~$3.25B), Qualcomm–Alphawave (~$2.4B) and HPE–Juniper ($14B) [[S464]](../../sources/bibliography.md#s464)[[S6521]](../../sources/bibliography.md#s6521)[[S2513]](../../sources/bibliography.md#s2513)[[S4514]](../../sources/bibliography.md#s4514)[[S6522]](../../sources/bibliography.md#s6522).
 - **Private optics and networking start-ups are richly valued:** Ayar Labs ~$3.75B, Lightmatter $4.4B, Nexthop AI $4.2B, Upscale AI ~$2B [[S6519]](../../sources/bibliography.md#s6519)[[S2510]](../../sources/bibliography.md#s2510)[[S6517]](../../sources/bibliography.md#s6517)[[S6518]](../../sources/bibliography.md#s6518).
 - **[Q8 · Value pools & M&A angles]** The open seats are the [scale-out](../../glossary.md#scale-out) [NIC](../../glossary.md#nic) for non-NVIDIA accelerators and the optics supply chain. NVIDIA has already locked up the latter with stakes.
 
@@ -40,13 +40,13 @@ flowchart LR
 | Switch silicon | Broadcom, NVIDIA, Cisco, Marvell | Broadcom AI networking >2.5× y/y [[S6505]](../../sources/bibliography.md#s6505) | Few suppliers at 102.4T [[S274]](../../sources/bibliography.md#s274)[[S6503]](../../sources/bibliography.md#s6503) | In-house Spectrum and Quantum |
 | NICs | NVIDIA, Broadcom, AMD | One NIC per GPU (NVIDIA) or three (AMD) [[S33004]](../../sources/bibliography.md#s33004)[[S228]](../../sources/bibliography.md#s228) | NVIDIA's company gross margin ~75% [[S405]](../../sources/bibliography.md#s405) | Leads at 1.6 Tb/s |
 | Optical transceivers | Innolight, Eoptolink, Coherent | $5.3B and $3.5B 2025 revenue [[S6513]](../../sources/bibliography.md#s6513) | Supply-constrained [[S6512]](../../sources/bibliography.md#s6512) | Buyer; CPO moves value into the switch |
-| Lasers and photonics | Lumentum, Coherent, TSMC | NVIDIA $2B stakes each [[S6511]](../../sources/bibliography.md#s6511) | Scarce; gates CPO ramp [[S6507]](../../sources/bibliography.md#s6507) | Stakes + purchase commitments |
+| Lasers and photonics | Lumentum, Coherent, TSMC | NVIDIA $2B stakes each [[S6511]](../../sources/bibliography.md#s6511); Marvell bidding ~$115B EV for Lumentum [[S91076]](../../sources/bibliography.md#s91076) | Scarce; gates CPO ramp [[S6507]](../../sources/bibliography.md#s6507) | Stakes + purchase commitments |
 | Copper cables and DSPs | Credo, Marvell, Broadcom | Credo $1.34B (+206%) [[S6515]](../../sources/bibliography.md#s6515) | Credo non-GAAP net income >$660M 🟡 [[S6515]](../../sources/bibliography.md#s6515) | Buyer |
 
 > [!TIP]
 > **Worked example — optics in a 100,000-GPU cluster.** Jensen Huang put it at about six transceivers per GPU, ~$1,000 and ~30 W each [[S6016]](../../sources/bibliography.md#s6016). That is ~$6,000 of optics per GPU, or ~$600M and ~18 MW of optics for 100,000 GPUs. One such cluster equals ~11% of Innolight's 2025 revenue [[S6513]](../../sources/bibliography.md#s6513). Co-packaged optics would move much of that value from module makers into the switch package, where NVIDIA and Broadcom sell. Hence NVIDIA bought laser capacity, not modules.
 
-![Log-scale horizontal bar chart of networking deals: HPE-Juniper $14B (2024 announced), NVIDIA-Mellanox $6.9B (2019), Marvell-Celestial AI ~$3.25B upfront (2025), Qualcomm-Alphawave ~$2.4B (2025), NVIDIA's $2B stakes in each of Lumentum, Coherent and Marvell (2026), AMD-Pensando $1.9B (2022) and NVIDIA's ~$0.9B Enfabrica acquihire (2025); NVIDIA-Cumulus (2020) and Marvell-Innovium (2021) terms are not in the repo's sources.](../../assets/charts/06-networking-deal-values.svg)
+![Log-scale horizontal bar chart of networking deals: Marvell's all-stock bid for Lumentum at ~$115B enterprise value (announced November 2026, pending, close expected H1 2028), HPE-Juniper $14B (2024 announced), NVIDIA-Mellanox $6.9B (2019), Marvell-Celestial AI ~$3.25B upfront (2025), Qualcomm-Alphawave ~$2.4B (2025), NVIDIA's $2B stakes in each of Lumentum, Coherent and Marvell (2026), AMD-Pensando $1.9B (2022) and NVIDIA's ~$0.9B Enfabrica acquihire (2025); NVIDIA-Cumulus (2020) and Marvell-Innovium (2021) terms are not in the repo's sources.](../../assets/charts/06-networking-deal-values.svg)
 
 ## M&A history in the layer
 
@@ -59,6 +59,7 @@ flowchart LR
 | 2022-04 | AMD–Pensando | ~$1.9B | DPU/AI-NIC team behind Pollara and Vulcano | [[S6521]](../../sources/bibliography.md#s6521) |
 | 2026-02 | Marvell–Celestial AI (closed) | ~$3.25B upfront | Photonic fabric for memory and compute | [[S2513]](../../sources/bibliography.md#s2513) |
 | 2025-12 | Qualcomm–Alphawave (closed) | ~$2.4B | SerDes and connectivity IP | [[S4513]](../../sources/bibliography.md#s4513)[[S4514]](../../sources/bibliography.md#s4514) |
+| 2026-11 | Marvell–Lumentum (announced, pending; close expected H1 2028) | ~$115B EV, all stock | Lasers and photonics; NVIDIA's stake would become Marvell shares | [[S91076]](../../sources/bibliography.md#s91076) |
 
 > [!TIP]
 > **Worked example — what supply security costs NVIDIA.** The $4B of laser stakes [[S6511]](../../sources/bibliography.md#s6511) equals ~13% of FY2026 networking revenue (~$31.4B) [[S402]](../../sources/bibliography.md#s402). It is below 1% of the $1 trillion of Blackwell and Vera Rubin demand Huang cited through 2027 [[S90001]](../../sources/bibliography.md#s90001). Non-exclusive stakes buy priority, not a lock-out. This is the same playbook as its [HBM](../../glossary.md#hbm) and [CoWoS](../../glossary.md#cowos) commitments ([layer 03](../03-memory-packaging-supply-chain/value-chain-and-corp-dev.md)).
@@ -71,7 +72,7 @@ flowchart LR
 | Lightmatter | Photonic interconnect (Passage) | $400M Series D at $4.4B (Oct 2024) [[S2510]](../../sources/bibliography.md#s2510) | Photonic fabric rival to Celestial AI |
 | Xscape Photonics | Multi-wavelength lasers for optical links | ~$81M Series A after a $37M extension (Mar 2026); NVentures investor [[S6520]](../../sources/bibliography.md#s6520) | Laser supply for CPO |
 | Nexthop AI | AI switches and software for hyperscalers | $500M Series B at $4.2B (Mar 2026) [[S6517]](../../sources/bibliography.md#s6517) | White-box-plus-software challenger |
-| Upscale AI | Open-standard scale-up and scale-out switching | ~$500M raised, ~$2B valuation (2026) [[S6518]](../../sources/bibliography.md#s6518) | UALink/ESUN merchant alternative |
+| Upscale AI | Open-standard scale-up and scale-out switching | ~$500M raised, ~$2B valuation (2026) [[S6518]](../../sources/bibliography.md#s6518) | UALink/ESUN merchant alternative; Marvell now says dedicated UALink switches have no market 🟡 [[S91074]](../../sources/bibliography.md#s91074) |
 | Eridu | High-radix AI networking silicon | $200M Series A, ~$230M total (Mar 2026) [[S6516]](../../sources/bibliography.md#s6516) | New switch-radix entrant |
 | Celestial AI | Photonic fabric | Acquired by Marvell (closed Feb 2026) [[S2513]](../../sources/bibliography.md#s2513) | Benchmark price for photonics |
 | Enfabrica | SuperNIC and memory fabric | Team and licence to NVIDIA (Sep 2025) [[S475]](../../sources/bibliography.md#s475) | Benchmark price for a NIC team |
@@ -79,7 +80,7 @@ flowchart LR
 <sub>Public information only; funding figures are as reported and not independently verified.</sub>
 
 > [!TIP]
-> **Worked example — what a $4.2B valuation asks for.** Assume, for illustration only 🔴, that investors pay ~10× forward sales. Nexthop AI's $4.2B [[S6517]](../../sources/bibliography.md#s6517) then implies ~$420M of annual revenue, about 0.6% of NVIDIA's ~$70B networking run-rate [[S408]](../../sources/bibliography.md#s408). Start-ups need one [hyperscaler](../../glossary.md#hyperscaler) design win, not victory over NVIDIA, which is why their rounds are large and early.
+> **Worked example — what a $4.2B valuation asks for.** Assume, for illustration only 🔴, that investors pay ~10× forward sales. Nexthop AI's $4.2B [[S6517]](../../sources/bibliography.md#s6517) then implies ~$420M of annual revenue, about 0.5% of NVIDIA's ~$84B networking run-rate (Q3 FY2027) [[S91004]](../../sources/bibliography.md#s91004). Start-ups need one [hyperscaler](../../glossary.md#hyperscaler) design win, not victory over NVIDIA, which is why their rounds are large and early.
 
 <details>
 <summary>🔧 Under the hood: why CPO shifts margin from module makers to chip vendors</summary>
@@ -96,7 +97,7 @@ A pluggable [optical transceiver](../../glossary.md#pluggable-transceiver) bundl
 
 ## 🎯 Corp Dev Lens
 
-1. NVIDIA's stakes in Lumentum and Coherent are non-exclusive [[S6511]](../../sources/bibliography.md#s6511). How much laser capacity is left for other CPO buyers in 2027, and at what price?
+1. NVIDIA's stakes in Lumentum and Coherent are non-exclusive [[S6511]](../../sources/bibliography.md#s6511). How much laser capacity is left for other CPO buyers in 2027, and at what price? Does NVIDIA's priority survive if Lumentum becomes part of Marvell, a switch and custom-silicon rival [[S91076]](../../sources/bibliography.md#s91076)?
 2. A UEC NIC is the missing piece in most non-NVIDIA racks. Is a NIC team (Enfabrica cost ~$900M [[S475]](../../sources/bibliography.md#s475)) or a [SerDes](../../glossary.md#serdes) asset (Alphawave [[S4513]](../../sources/bibliography.md#s4513)) the better starting point for an accelerator vendor?
 3. Start-up valuations ($2–4B before volume revenue) [[S6517]](../../sources/bibliography.md#s6517)[[S6518]](../../sources/bibliography.md#s6518)[[S6519]](../../sources/bibliography.md#s6519) exceed Mellanox's 2019 multiple of ~5× sales [[S464]](../../sources/bibliography.md#s464)[[S6510]](../../sources/bibliography.md#s6510). Is a minority stake plus commercial agreement a better way in than control?
 4. CPO moves value from module makers into switch packages. Which optics suppliers (Innolight, Eoptolink, Coherent) are most exposed, and which gain as laser suppliers?
@@ -117,7 +118,6 @@ A pluggable [optical transceiver](../../glossary.md#pluggable-transceiver) bundl
 - [**S324**](../../sources/bibliography.md#s324) fal.ai, *NVIDIA GB200 price in 2026: what a GPU, a tray and an NVL72 rack cost*, 2026. [Link](https://fal.ai/learn/serverless/nvidia-gb200-price)
 - [**S402**](../../sources/bibliography.md#s402) NVIDIA Corporation via SEC EDGAR (Colette Kress), *CFO Commentary on Fourth Quarter and Fiscal 2026 Results (Form 8-K exhibit 99.2)*, 2026-02-25. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000019/q4fy26cfocommentary.htm)
 - [**S405**](../../sources/bibliography.md#s405) NVIDIA Corporation via SEC EDGAR, *NVIDIA Announces Financial Results for Second Quarter Fiscal 2027 (Form 8-K exhibit 99.1)*, 2026-08-26. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000073/q2fy27pr.htm)
-- [**S408**](../../sources/bibliography.md#s408) NVIDIA Corporation, *NVIDIA Corp. (NVDA) Q2 Fiscal 2027 earnings call transcript (26 August 2026)*, 2026-08-26. [Link](https://s201.q4cdn.com/141608511/files/content_files/TRANSCRIPT_-NVIDIA-Corp-NVDA-US-Q2-2027-Earnings-Call-26-August-2026-5_00-PM-ET.pdf)
 - [**S464**](../../sources/bibliography.md#s464) NVIDIA Newsroom, *NVIDIA to Acquire Mellanox for $6.9 Billion*, 2019-03-11. [Link](https://nvidianews.nvidia.com/news/nvidia-to-acquire-mellanox-for-6-9-billion)
 - [**S475**](../../sources/bibliography.md#s475) CNBC, *Nvidia spends over $900 million on Enfabrica CEO, AI startup technology*, 2025-09-18. [Link](https://www.cnbc.com/technology/)
 - [**S478**](../../sources/bibliography.md#s478) NVIDIA, *NVIDIA Blog and Newsroom acquisition announcements (Cumulus, SwiftStack, DeepMap, Bright Computing, Excelero, Shoreline, Brev.dev, OctoAI, VinBrain, Gretel, Lepton AI, CentML, SchedMD)*, 2025-12. [Link](https://blogs.nvidia.com/)
@@ -146,3 +146,6 @@ A pluggable [optical transceiver](../../glossary.md#pluggable-transceiver) bundl
 - [**S6523**](../../sources/bibliography.md#s6523) Dell'Oro Group, *AI back-end networks switch sales surpass front-end networks for the first time in 2Q2026*, 2026-08. [Link](https://www.delloro.com/news/ai-back-end-networks-switch-sales-surpass-front-end-networks-for-the-first-time-in-2q2026/)
 - [**S33004**](../../sources/bibliography.md#s33004) NVIDIA Newsroom, *NVIDIA Kicks Off the Next Generation of AI With Rubin — Six New Chips; One Incredible AI Supercomputer*, 2026-01-05. [Link](https://nvidianews.nvidia.com/news/rubin-platform-ai-supercomputer)
 - [**S90001**](../../sources/bibliography.md#s90001) The Star (Reuters), *Nvidia bets on AI inference as chip revenue opportunity hits $1 trillion (Reuters)*, 2026-03-17. [Link](https://www.thestar.com.my/tech/tech-news/2026/03/17/nvidia-bets-on-ai-inference-as-chip-revenue-opportunity-hits-1-trillion)
+- [**S91004**](../../sources/bibliography.md#s91004) Yahoo Finance, *NVIDIA (NVDA) Q3 2027 Earnings Call Transcript*, 2026-11-18. [Link](https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-q3-2027-earnings-152811353.html)
+- [**S91074**](../../sources/bibliography.md#s91074) 24/7 Wall St., *Astera Labs Stock Sinks After Marvell's CEO Says There's "No Longer a Market" for UALink Switches*, 2026-12-01. [Link](https://247wallst.com/investing/2026/12/02/astera-labs-stock-sinks-after-marvells-ceo-says-theres-no-longer-a-market-for-ualink-switches/)
+- [**S91076**](../../sources/bibliography.md#s91076) U.S. SEC (EDGAR), *Lumentum Form 8-K exhibit 99.1: Marvell to acquire Lumentum (joint press release)*, 2026-11-02. [Link](https://www.sec.gov/Archives/edgar/data/0001633978/000119312526442758/d163169dex991.htm)

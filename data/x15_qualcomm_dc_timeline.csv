@@ -14,7 +14,7 @@ date,lane,label,status,label_dy,confidence,source_id,notes
 2026-06-24,Customers & partners,Meta: multi-gen\nC1000 deal,signed,12,confirmed,S90058,"Production deployments from H2 2028"
 2026-07-29,Connectivity & software,Modular closed\n($3.9B; Mojo/MAX),closed,-12,confirmed,S9511;S9512,"Mojo open-sourced Aug 2026"
 2026-09-03,Customers & partners,AWS: custom inference\nsilicon + 1.6T optics,signed,-12,confirmed,S15510;S15509,"Warrant for up to 25M shares vesting on up to $60B of purchases"
-2026-12,AI accelerators,AI200 (2026 target;\nno volume seen),roadmap,12,speculative,S173;S90028,"No shipment confirmation found by 2026-11-05"
+2026-11-17,AI accelerators,AI200 on Cirrascale\n(evaluation; no volume),announced,12,confirmed,S91039;S173,"Dragonfly AI200 rack opened for customer evaluation on Cirrascale; no performance data, volumes or dates; no volume shipment found by 2026-12-03"
 2027-07,AI accelerators,AI250\n(2027),roadmap,-12,confirmed,S173,"Near-memory compute; >10x effective bandwidth claimed"
 2028-06,AI accelerators,AI300\n(2028),roadmap,12,confirmed,S90060,"54x AI200 bandwidth (vendor claim)"
 2028-09,Server CPUs,C1000 deployments\n(H2 2028),roadmap,12,confirmed,S90058,"Meta first customer"

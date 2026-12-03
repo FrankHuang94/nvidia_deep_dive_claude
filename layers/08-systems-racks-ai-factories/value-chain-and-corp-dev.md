@@ -1,13 +1,13 @@
 # Systems, racks and AI factories: Value chain and corp dev angles
 
-<sub>Layer 08 · Systems, racks and AI factories · ~12 min read · Last verified: 2026-11-05</sub>
+<sub>Layer 08 · Systems, racks and AI factories · ~12 min read · Last verified: 2026-12-03</sub>
 
 ## ⚡ The Executive Take
 
 - **NVIDIA keeps most of a rack.** Of an estimated $3.99M GB300 [NVL72](../../glossary.md#nvl72), ~$2.27M (~57%) is NVIDIA's gross profit on the GPUs. The [ODM](../../glossary.md#odm) keeps ~$108K (2.7%) and liquid cooling costs ~$50K (Est., Morgan Stanley) [[S332]](../../sources/bibliography.md#s332)[[S334]](../../sources/bibliography.md#s334).
 - **Integrators run on thin margins.** ODM gross margin falls to ~1.9% on a Vera Rubin rack (Est.) [[S332]](../../sources/bibliography.md#s332). Quanta's GB rack servers earn ~5% gross (KGI) [[S8529]](../../sources/bibliography.md#s8529)[[S8530]](../../sources/bibliography.md#s8530); Dell targets mid-single-digit operating margins on AI servers [[S8502]](../../sources/bibliography.md#s8502)[[S8503]](../../sources/bibliography.md#s8503).
 - **Value moved from OEMs to NVIDIA.** NVIDIA content rose from ~50–75% of an HGX server to ~71–84% of an NVL72 rack (🔴 repo estimate from analyst [bills of materials](../../glossary.md#bill-of-materials)).
-- **Memory is the new claimant.** Memory rises from ~9% (GB300) to ~26% (Vera Rubin) of the rack bill (Est., Morgan Stanley) [[S332]](../../sources/bibliography.md#s332)[[S331]](../../sources/bibliography.md#s331).
+- **Memory is the new claimant.** Memory rises from ~9% (GB300) to ~26% (Vera Rubin) of the rack bill (Est., Morgan Stanley) [[S332]](../../sources/bibliography.md#s332)[[S331]](../../sources/bibliography.md#s331). NVIDIA's own Q4 FY2027 gross-margin guide of 71–72% cites the initial Rubin ramp and memory costs [[S91001]](../../sources/bibliography.md#s91001), and server makers reportedly sought 25–45% above contract prices at delivery 🟡 [[S91065]](../../sources/bibliography.md#s91065).
 - **Power and cooling are the high-margin infrastructure pool.** Vertiv grew sales 61% with a 25.2% adjusted operating margin in Q3 2026 [[S8507]](../../sources/bibliography.md#s8507). Eaton (Boyd Thermal, $9.5B), Schneider (Motivair) and Vertiv (PurgeRite) are consolidating [[S8508]](../../sources/bibliography.md#s8508)[[S8513]](../../sources/bibliography.md#s8513)[[S8510]](../../sources/bibliography.md#s8510).
 - **[Q8 · Value pools & M&A angles]** Three assets trade at a premium: rack-design teams (ZT, ~$2B net to AMD), thermal and power franchises, and datacenter shells (Aligned, $40B) [[S5527]](../../sources/bibliography.md#s5527)[[S8521]](../../sources/bibliography.md#s8521).
 
@@ -34,7 +34,7 @@ flowchart LR
 
 | Value pool (GB300 NVL72, Est.) | Who | $ per rack | Share | Margin of the leader |
 |---|---|---|---|---|
-| GPU gross profit | NVIDIA | ~$2.27M | ~57% | 75.0% gross [[S405]](../../sources/bibliography.md#s405) |
+| GPU gross profit | NVIDIA | ~$2.27M | ~57% | 74.8% gross, Q3 FY2027 [[S91001]](../../sources/bibliography.md#s91001) |
 | GPU dies, CoWoS-L, test | TSMC, OSATs | ~$0.25M | ~6% | TSMC 66.4% gross [[S3538]](../../sources/bibliography.md#s3538) |
 | HBM3E + LPDDR5X | SK hynix, Samsung, Micron | ~$0.37M | ~9% (→ ~26% on Vera Rubin) | Micron 86.8% gross [[S3533]](../../sources/bibliography.md#s3533) |
 | Other content (Grace, switch trays, NICs, PCB, power shelves, cables) | NVIDIA, Amphenol, Delta and others | ~$0.94M | ~24% | Amphenol sales +65% y/y [[S5503]](../../sources/bibliography.md#s5503) |
@@ -146,3 +146,5 @@ The pattern: chip vendors buy design teams and sell factories (AMD, ZT, Sanmina)
 - [**S8529**](../../sources/bibliography.md#s8529) KGI Securities, *Quanta Computer (2382 TT) company update*, 2026-02-26. [Link](https://www.kgi.com.hk/en/-/media/files/kgishk/research-reports/tw-reports/quanta-computer_2382-tt_26022026.pdf)
 - [**S8530**](../../sources/bibliography.md#s8530) DIGITIMES Asia, *Quanta posts record Q1 2026 results as AI server shift squeezes gross margin*, 2026-05-14. [Link](https://apps.digitimes.com/news/a20260514PD244.html)
 - [**S90030**](../../sources/bibliography.md#s90030) Morningstar, *Qualcomm: Humain deal provides some AI upside*, 2025-10. [Link](https://www.morningstar.com/stocks/qualcomm-humain-deal-provides-some-ai-upside)
+- [**S91001**](../../sources/bibliography.md#s91001) NVIDIA Newsroom, *NVIDIA Announces Financial Results for Third Quarter Fiscal 2027*, 2026-11-17. [Link](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027)
+- [**S91065**](../../sources/bibliography.md#s91065) Korea JoongAng Daily, *AI server buyers face surprise price hikes after signing contracts as chip prices rise*, 2026-11-25. [Link](https://www.koreajoongangdaily.com/business/ai-server-buyers-face-surprise-price-hikes-after-signing-contracts-as-chip-prices-rise/12986598)

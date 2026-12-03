@@ -1,6 +1,6 @@
 # CPU (Grace, Vera): Roadmap
 
-<sub>Layer 04 · CPU (Grace, Vera) · ~9 min read · Last verified: 2026-11-05</sub>
+<sub>Layer 04 · CPU (Grace, Vera) · ~9 min read · Last verified: 2026-12-03</sub>
 
 ## ⚡ The Executive Take
 
@@ -38,7 +38,7 @@ gantt
     section Hyperscalers
     Graviton4 🟢                       :2024-07, 2026-06
     Graviton5 🟢                       :2026-06, 2028-06
-    Cobalt 200 🟡                      :2026-01, 2027-12
+    Cobalt 200 🟢                      :2026-11, 2027-12
     section Others
     Arm AGI CPU 🟢                     :2026-03, 2027-12
     Kunpeng 950 🟡                     :2026-10, 2027-12
@@ -52,7 +52,7 @@ gantt
 | Item | Window | Status | Confidence | Source |
 |---|---|---|---|---|
 | NVIDIA Vera (88 Olympus cores, 1.8 TB/s C2C) | 2026-Q3 → | shipping | 🟢 | [[S100]](../../sources/bibliography.md#s100)[[S500]](../../sources/bibliography.md#s500) |
-| NVIDIA standalone Vera | 2026–2027 | announced; Meta runs standalone Grace now, Vera next | 🟢 product / 🟡 timing | [[S90003]](../../sources/bibliography.md#s90003)[[S4519]](../../sources/bibliography.md#s4519) |
+| NVIDIA standalone Vera | 2026–2027 | announced; Meta runs standalone Grace now, Vera next; Vera RTX PRO Server for agent tools and data added at GTC DC (Dec 2026) | 🟢 product / 🟡 timing | [[S90003]](../../sources/bibliography.md#s90003)[[S4519]](../../sources/bibliography.md#s4519)[[S91017]](../../sources/bibliography.md#s91017) |
 | NVIDIA Rosa (Feynman era) | 2028 | roadmap, no specs | 🟡 | [[S90004]](../../sources/bibliography.md#s90004)[[S109]](../../sources/bibliography.md#s109) |
 | Intel custom x86 with NVLink | not disclosed (deal announced 2025-09-18) | announced | 🔴 timing | [[S468]](../../sources/bibliography.md#s468) |
 | AMD EPYC Venice (256 cores, 1.6 TB/s) | 2026-Q3 → | shipping, volume Q4 2026 | 🟢 | [[S538]](../../sources/bibliography.md#s538)[[S542]](../../sources/bibliography.md#s542) |
@@ -61,7 +61,7 @@ gantt
 | Intel Xeon 7 Diamond Rapids | mid-2027 (slipped) | roadmap | 🟡 | [[S4524]](../../sources/bibliography.md#s4524)[[S4525]](../../sources/bibliography.md#s4525) |
 | Intel Coral Rapids | 2028 | leak | 🔴 | [[S4524]](../../sources/bibliography.md#s4524) |
 | AWS Graviton5 (192 cores) | GA 2026-06-10 | shipping | 🟢 | [[S4526]](../../sources/bibliography.md#s4526) |
-| Microsoft Cobalt 200 (132 cores) | 2026 | preview mid-2026 | 🟡 | [[S184]](../../sources/bibliography.md#s184)[[S4526]](../../sources/bibliography.md#s4526) |
+| Microsoft Cobalt 200 (132 cores) | 2026 | VMs GA 2026-11-17 | 🟢 | [[S184]](../../sources/bibliography.md#s184)[[S4526]](../../sources/bibliography.md#s4526)[[S91091]](../../sources/bibliography.md#s91091) |
 | Arm AGI CPU (136 cores) | 2026 | announced, Meta first customer | 🟢 | [[S4510]](../../sources/bibliography.md#s4510) |
 | Huawei Kunpeng 950 / 960 | Q4 2026 / Q1 2028 | roadmap | 🟡 | [[S4528]](../../sources/bibliography.md#s4528) |
 | Fujitsu MONAKA (144 cores) | FY2027 | roadmap | 🟡 | [[S187]](../../sources/bibliography.md#s187) |
@@ -146,3 +146,5 @@ Peak memory bandwidth = channels × transfer rate × 8 bytes. Twelve channels of
 - [**S90036**](../../sources/bibliography.md#s90036) Converge Digest, *Arm extends Neoverse with NVIDIA NVLink Fusion*, 2025-11. [Link](https://convergedigest.com/arm-extends-neoverse-with-nvidia-nvlink-fusion/)
 - [**S90056**](../../sources/bibliography.md#s90056) HPCwire (Qualcomm press release), *Qualcomm unveils data center roadmap for the agentic AI era with new Dragonfly portfolio*, 2026-06-24. [Link](https://www.hpcwire.com/off-the-wire/qualcomm-unveils-data-center-roadmap-for-the-agentic-ai-era-with-new-dragonfly-portfolio/)
 - [**S90058**](../../sources/bibliography.md#s90058) Constellation Research, *Qualcomm outlines new CPU, AI accelerator roadmap, inks deal with Meta*, 2026-06-24. [Link](https://www.constellationr.com/insights/news/qualcomm-outlines-new-cpu-ai-accelerator-roadmap-inks-deal-meta)
+- [**S91017**](../../sources/bibliography.md#s91017) NVIDIA Blog, *NVIDIA's Ian Buck: America's AI Factories Are Being Built at Home and Headed to Orbit*, 2026-12-01. [Link](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/)
+- [**S91091**](../../sources/bibliography.md#s91091) Microsoft (Official Blog), *Ignite 2026: Building the frontier ecosystem*, 2026-11-17. [Link](https://blogs.microsoft.com/blog/2026/11/17/ignite-2026-building-the-frontier-ecosystem/)

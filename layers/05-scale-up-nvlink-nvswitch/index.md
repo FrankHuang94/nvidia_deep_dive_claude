@@ -1,14 +1,14 @@
 # Layer 05 — Scale-up (NVLink, NVSwitch)
 
-<sub>Layer 05 of 12 · NVLink links, NVSwitch chips and the rack-scale domains they build · ~6 min read · Last verified: 2026-11-05</sub>
+<sub>Layer 05 of 12 · NVLink links, NVSwitch chips and the rack-scale domains they build · ~6 min read · Last verified: 2026-12-03</sub>
 
 ## ⚡ The Executive Take
 
 - **[Scale-up](../../glossary.md#scale-up) makes many GPUs act as one.** [NVLink](../../glossary.md#nvlink) 5 gives each Blackwell GPU 900 GB/s each way, ~9× its 800G network card, with direct memory access between GPUs [[S200]](../../sources/bibliography.md#s200)[[S264]](../../sources/bibliography.md#s264).
-- **The NVL72 is the signature product:** 72 GPUs, 18 NVLink switch chips and ~5,000 copper cables deliver 130 TB/s in one rack [[S262]](../../sources/bibliography.md#s262)[[S5000]](../../sources/bibliography.md#s5000); [Vera Rubin NVL72](../../glossary.md#nvl72) reaches 216 TB/s after a 2026 cut from 260 TB/s [[S200]](../../sources/bibliography.md#s200)[[S201]](../../sources/bibliography.md#s201).
+- **The NVL72 is the signature product:** 72 GPUs, 18 NVLink switch chips and ~5,000 copper cables deliver 130 TB/s in one rack [[S262]](../../sources/bibliography.md#s262)[[S5000]](../../sources/bibliography.md#s5000); [Vera Rubin NVL72](../../glossary.md#nvl72) reaches 216 TB/s after a 2026 cut from 260 TB/s [[S200]](../../sources/bibliography.md#s200)[[S201]](../../sources/bibliography.md#s201) and began production shipments in Q3 FY2027 [[S91001]](../../sources/bibliography.md#s91001).
 - **Why it matters now:** [mixture-of-experts](../../glossary.md#mixture-of-experts) and reasoning models make every layer an [all-to-all](../../glossary.md#all-to-all). NVIDIA claims ~10× on MoE inference versus [HGX](../../glossary.md#hgx) H200 [[S5002]](../../sources/bibliography.md#s5002); same-silicon data show ~3× at throughput-heavy points [[S630]](../../sources/bibliography.md#s630).
 - **Copper is the quiet moat:** it avoids ~19 kW and ~$0.7M of optics per rack (Est.) [[S5000]](../../sources/bibliography.md#s5000)[[S5016]](../../sources/bibliography.md#s5016), but 200G copper reaches only ~1 m [[S5010]](../../sources/bibliography.md#s5010), so the domain ends at the rack until co-packaged optics arrive with Feynman 🟢 [[S109]](../../sources/bibliography.md#s109).
-- **Weakness and strongest challengers:** 72 GPUs trails Google's 9,216-chip TPU pod [[S232]](../../sources/bibliography.md#s232); AMD's Helios claims 260 TB/s, above Rubin's revised 216 [[S226]](../../sources/bibliography.md#s226); [UALink](../../glossary.md#ualink) and [ESUN](../../glossary.md#esun) aim to make the layer open [[S574]](../../sources/bibliography.md#s574)[[S576]](../../sources/bibliography.md#s576).
+- **Weakness and strongest challengers:** 72 GPUs trails Google's 9,216-chip TPU pod [[S232]](../../sources/bibliography.md#s232); AMD's Helios claims 260 TB/s, above Rubin's revised 216 [[S226]](../../sources/bibliography.md#s226); [UALink](../../glossary.md#ualink) and [ESUN](../../glossary.md#esun) aim to make the layer open [[S574]](../../sources/bibliography.md#s574)[[S576]](../../sources/bibliography.md#s576), though Marvell now says dedicated UALink switches have no market and is moving customers to UALink-over-Ethernet 🟡 [[S91074]](../../sources/bibliography.md#s91074).
 - **[NVLink Fusion](../../glossary.md#nvlink-fusion) opens the link but not the switch:** 13 partners including Qualcomm, Fujitsu, Intel and AWS Trainium4, with NVIDIA silicon required in every system 🟡 [[S131]](../../sources/bibliography.md#s131)[[S518]](../../sources/bibliography.md#s518)[[S5018]](../../sources/bibliography.md#s5018).
 
 ![Log-scale bar chart of aggregate NVLink bandwidth per scale-up domain: DGX-1 P100 1.28 TB/s (8 GPUs), DGX-1 V100 2.4, DGX-2 4.8 (16), HGX A100 4.8, HGX H100 7.2, HGX B200 14.4, GB200 and GB300 NVL72 about 130 TB/s (72 GPUs), Vera Rubin NVL72 216 TB/s on the revised production spec (launch spec 259), and Kyber NVL144 about 518 TB/s on the 2027 roadmap (144 GPUs). DGX GH200 reached 230 TB/s across 256 GPUs but saw limited deployment.](../../assets/charts/05-nvlink-domain-bandwidth-by-system.svg)
@@ -78,7 +78,7 @@ mindmap
 | Q4 | Source of advantage? | Co-design of SerDes, switch silicon, rack and collective software, changed together every year | [History and how built](history-and-how-built.md) |
 | Q5 | Strongest challenger? | AMD Helios (72 GPUs, 260 TB/s over UALink on Ethernet); Google TPU pods on domain size | [Competition](competition.md) |
 | Q6 | Replication cost? | Repo estimate: 4–5 years, $3–6B and ~1,000 specialists 🔴 | [History and how built](history-and-how-built.md) |
-| Q7 | Roadmap? | Kyber NVL144 (2027, slip reported), multi-rack NVL576/NVL1152 with optics; UALink products 2027 | [Roadmap](roadmap.md) |
+| Q7 | Roadmap? | Kyber NVL144 (2027, slip reported), multi-rack NVL576/NVL1152 with optics; UALink products 2027, increasingly over Ethernet 🟡 | [Roadmap](roadmap.md) |
 | Q8 | Value pools and M&A? | Switch silicon, SerDes IP, copper interconnect and optical I/O | [Value chain and corp dev](value-chain-and-corp-dev.md) |
 
 ## Pages in this layer
@@ -105,7 +105,7 @@ NVIDIA quotes NVLink both ways combined (1.8 TB/s = 900 GB/s each way) while [NI
 ## 🎯 Corp Dev Lens
 
 1. **The rack is the product.** If most traffic stays inside the NVLink domain, value accrues to whoever owns the switch, spine and software; does NVIDIA's lead here outlast its GPU lead?
-2. **Open fabrics are two years behind.** UALink products are expected in 2027 [[S90051]](../../sources/bibliography.md#s90051), so the window for NVLink Fusion licences is now.
+2. **Open fabrics are two years behind.** UALink products are expected in 2027 [[S90051]](../../sources/bibliography.md#s90051), so the window for NVLink Fusion licences is now; Marvell's exit from dedicated UALink switches 🟡 [[S91074]](../../sources/bibliography.md#s91074) suggests open scale-up will ride on Ethernet switches.
 3. **Qualcomm question (public information only):** Qualcomm is a Fusion CPU partner [[S131]](../../sources/bibliography.md#s131) while its Dragonfly AI300 accelerator plans UALink and ESUN [[S90060]](../../sources/bibliography.md#s90060). Which scale-up path best fits its inference racks, and what would each cost in time-to-market?
 
 ## 📚 Sources
@@ -132,3 +132,5 @@ NVIDIA quotes NVLink both ways combined (1.8 TB/s = 900 GB/s each way) while [NI
 - [**S33004**](../../sources/bibliography.md#s33004) NVIDIA Newsroom, *NVIDIA Kicks Off the Next Generation of AI With Rubin — Six New Chips; One Incredible AI Supercomputer*, 2026-01-05. [Link](https://nvidianews.nvidia.com/news/rubin-platform-ai-supercomputer)
 - [**S90051**](../../sources/bibliography.md#s90051) SDxCentral, *UALink Consortium takes another swing at Nvidia's NVLink supremacy with specification 2.0*, 2026-04. [Link](https://www.sdxcentral.com/news/ualink-consortium-takes-another-swing-at-nvidias-nvlink-supremacy-with-specification-20/)
 - [**S90060**](../../sources/bibliography.md#s90060) Qualcomm, *Qualcomm Dragonfly AI300 (product page)*, 2026-06. [Link](https://www.qualcomm.com/data-center/products/qualcomm-dragonfly-ai300)
+- [**S91001**](../../sources/bibliography.md#s91001) NVIDIA Newsroom, *NVIDIA Announces Financial Results for Third Quarter Fiscal 2027*, 2026-11-17. [Link](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027)
+- [**S91074**](../../sources/bibliography.md#s91074) 24/7 Wall St., *Astera Labs Stock Sinks After Marvell's CEO Says There's "No Longer a Market" for UALink Switches*, 2026-12-01. [Link](https://247wallst.com/investing/2026/12/02/astera-labs-stock-sinks-after-marvells-ceo-says-theres-no-longer-a-market-for-ualink-switches/)

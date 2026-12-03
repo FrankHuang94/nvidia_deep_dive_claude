@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/05-scale-up-nvlink-nvswitch/nvlink-and-nvswitch-generations.md "English original")为准。
 
-<sub>第 05 层 · 纵向扩展（NVLink、NVSwitch）· 约 10 分钟阅读 · 最后核实：2026-11-05</sub>
+<sub>第 05 层 · 纵向扩展（NVLink、NVSwitch）· 约 10 分钟阅读 · 最后核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
@@ -11,7 +11,7 @@
 - **靠更快的线，而非更多的线。** 自 Hopper 起，每颗 GPU 都使用 72 对线；每对线的速率从 100 提升至 200 Gb/s，而在 Rubin 上则实现了约 200 Gb/s 的同时双向传输（本资料库据 [[S205]](../../../sources/bibliography.md#s205)[[S263]](../../../sources/bibliography.md#s263)[[S203]](../../../sources/bibliography.md#s203) 计算）。
 - **[NVSwitch](../../glossary.md#nvswitch) 把板级网格变成了机架级互连网络：** DGX-2（2018 年）用 12 颗芯片连接 16 颗 V100 [[S206]](../../../sources/bibliography.md#s206)；GB200 [NVL72](../../glossary.md#nvl72) 用 18 颗 NVLink 5 Switch 芯片连接 72 颗 GPU（130 TB/s）[[S262]](../../../sources/bibliography.md#s262)[[S207]](../../../sources/bibliography.md#s207)；Vera Rubin NVL72 使用 36 颗 [[S203]](../../../sources/bibliography.md#s203)。
 - **2026 年的规格下调：** NVLink 6 每 GPU 带宽由 3.6 下调至 3.0 TB/s（每机架由 260 → 216 TB/s）；英伟达称发布时的数字为初步目标 [[S200]](../../../sources/bibliography.md#s200)[[S201]](../../../sources/bibliography.md#s201)[[S202]](../../../sources/bibliography.md#s202)。纸面上，AMD 的 Helios（260 TB/s）如今领先 [[S226]](../../../sources/bibliography.md#s226)。
-- **命名两度变更：** Vera Rubin NVL72 最初以“NVL144”（按裸片计数）发布 [[S90009]](../../../sources/bibliography.md#s90009)；Kyber NVL144 指 144 个 Rubin Ultra *封装* 🟢 2027 年下半年，另有推迟至 2028 年的报道但存在争议 🟡 [[S510]](../../../sources/bibliography.md#s510)[[S507]](../../../sources/bibliography.md#s507)[[S508]](../../../sources/bibliography.md#s508)；“NVL576”如今常指八个 72 GPU 机架 🟡 [[S214]](../../../sources/bibliography.md#s214)[[S120]](../../../sources/bibliography.md#s120)。
+- **命名两度变更：** Vera Rubin NVL72 最初以“NVL144”（按裸片计数）发布 [[S90009]](../../../sources/bibliography.md#s90009)；Kyber NVL144 指 144 个 Rubin Ultra *封装* 🟢 2027 年下半年，另有推迟至 2028 年的报道但存在争议 🟡 [[S510]](../../../sources/bibliography.md#s510)[[S507]](../../../sources/bibliography.md#s507)[[S508]](../../../sources/bibliography.md#s508)；“NVL576”如今常指八个 72 GPU 机架 🟡 [[S214]](../../../sources/bibliography.md#s214)[[S120]](../../../sources/bibliography.md#s120)；而“Kyber Galaxy”（GTC DC，2026 年 12 月）是面向轨道数据中心的小型 Vera Rubin NVL72 级机架，并非 Kyber NVL144 [[S91017]](../../../sources/bibliography.md#s91017)[[S91018]](../../../sources/bibliography.md#s91018)。
 
 ![NVLink 第 1 至 7 代的双面板柱状图：每 GPU 带宽为 160、300、600、900、1,800、3,000、3,600 GB/s；每 GPU 链路数为 4、6、12、18、18 和 36（NVLink 6 链路数翻倍，Rubin 量产规格由 3.6 下调至 3.0 TB/s）；NVLink 7（Rubin Ultra，2027 年）的 3.6 TB/s 为有报道的路线图数字。](../../../assets/charts/05-nvlink-generations.svg)
 
@@ -124,3 +124,5 @@ DGX GH200 于 2023 年尝试通过光学 NVLink 连接 256 颗 GPU，但部署�
 - [**S5010**](../../../sources/bibliography.md#s5010) IEEE 802.3, *IEEE P802.3dj adopted objectives (200 Gb/s per lane electrical and optical signaling)*, 2024-03-14. [Link](https://grouper.ieee.org/groups/802/3/dj/projdoc/objectives_P802d3dj_240314.pdf)
 - [**S33004**](../../../sources/bibliography.md#s33004) NVIDIA Newsroom, *NVIDIA Kicks Off the Next Generation of AI With Rubin — Six New Chips; One Incredible AI Supercomputer*, 2026-01-05. [Link](https://nvidianews.nvidia.com/news/rubin-platform-ai-supercomputer)
 - [**S90009**](../../../sources/bibliography.md#s90009) GamesBeat, *Nvidia Vera Rubin ramps into full production for fall launch*, 2026. [Link](https://gamesbeat.com/nvidia-vera-rubin-ramps-into-full-production-for-fall-launch-again/)
+- [**S91017**](../../../sources/bibliography.md#s91017) NVIDIA Blog, *NVIDIA's Ian Buck: America's AI Factories Are Being Built at Home and Headed to Orbit*, 2026-12-01. [Link](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/)
+- [**S91018**](../../../sources/bibliography.md#s91018) Yahoo Finance, *Nvidia debuts space-based AI server for orbital data centers designed with SpaceX*, 2026-12-01. [Link](https://finance.yahoo.com/technology/article/nvidia-debuts-space-based-ai-server-for-orbital-data-centers-at-gtc-dc-event-100000888.html)

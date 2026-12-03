@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/06-scale-out-scale-across-networking/competition.md "English original")为准。
 
-<sub>第 06 层 · 横向扩展与跨数据中心网络 · 约 11 分钟阅读 · 最后核实：2026-11-05</sub>
+<sub>第 06 层 · 横向扩展与跨数据中心网络 · 约 11 分钟阅读 · 最后核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
@@ -11,7 +11,7 @@
 - **英伟达依然保住了席位。** Dell'Oro 在以太网 AI 后端交换机中将 Celestica 排在第一，英伟达以微弱差距位居第二，Arista 第三（1Q26、2Q26）[[S90054]](../../../sources/bibliography.md#s90054)[[S6523]](../../../sources/bibliography.md#s6523)。IDC 则将英伟达列为 1Q26 全部数据中心以太网交换机收入第一（约 $2.1B）[[S6028]](../../../sources/bibliography.md#s6028)。
 - **[Q5 · 最强挑战者]** 以博通（Broadcom）为核心的商用以太网：Tomahawk 6 交付 102.4 Tb/s，比英伟达 Spectrum-6 送达合作伙伴早约 12 个月 [[S274]](../../../sources/bibliography.md#s274)[[S6019]](../../../sources/bibliography.md#s6019)。Arista、白牌 ODM 以及 [Ultra Ethernet 联盟（UEC）](../../glossary.md#ultra-ethernet)将其推向市场。
 - **英伟达的领先优势已转移到[网卡（NIC）](../../glossary.md#nic)。** 每颗 Vera Rubin GPU 都配一块 1.6 Tb/s 的 ConnectX-9 [SuperNIC](../../glossary.md#supernic) [[S33004]](../../../sources/bibliography.md#s33004)。博通的 Thor Ultra 为 800G [[S280]](../../../sources/bibliography.md#s280)；AMD 只有靠装配三块 800G UEC 网卡，才能获得更高的每 GPU 带宽（2.4 Tb/s）[[S228]](../../../sources/bibliography.md#s228)。
-- **挑战者从较小的基数出发，增长更快。** 博通 AI 网络收入同比增长超过 2.5 倍 [[S6505]](../../../sources/bibliography.md#s6505)，Arista 目标 2026 年 AI 收入 ≥$3.6B [[S6500]](../../../sources/bibliography.md#s6500)。英伟达单季度网络收入约 $17.5B（环比 +18%）[[S408]](../../../sources/bibliography.md#s408)。
+- **挑战者从较小的基数出发，增长更快。** 博通 AI 网络收入同比增长超过 2.5 倍 [[S6505]](../../../sources/bibliography.md#s6505)，Arista 目标 2026 年 AI 收入 ≥$3.6B [[S6500]](../../../sources/bibliography.md#s6500)。英伟达仅 Q3 FY2027 一个季度的网络收入就超过 $21B [[S91004]](../../../sources/bibliography.md#s91004)。
 - **[超大规模云厂商](../../glossary.md#hyperscaler)的自研网络限制了市场空间。** 谷歌（Google）在其自有的 Virgo 网络上每个站点运行多达 80,000 颗 Vera Rubin GPU [[S554]](../../../sources/bibliography.md#s554)；AWS 使用自有的 EFA [[S292]](../../../sources/bibliography.md#s292)。
 
 ![8 家横向扩展网络竞争对手在六个维度上与英伟达对比的热力图。仅博通在交换机端口数与带宽上领先（Tomahawk 6 于 2025 年达到 102.4 Tb/s，比 Spectrum-6 早约一年）；6 家对手在开放性上领先（商用芯片、UEC、SONiC）；在网卡协同设计上无一领先，博通 800G 的 Thor Ultra 落后于 1.6 Tb/s 的 ConnectX-9，AMD 的 UEC 网卡要每颗 GPU 用三块才能持平；以 Celestica 为首的白牌 ODM 在以太网 AI 后端交换机销售份额上领先；谷歌和 AWS 运行自用、路线不同的网络。](../../../assets/charts/06-scale-out-competitor-heatmap.svg)
@@ -63,14 +63,14 @@
 
 **Arista。** 它基于博通芯片构建设备，并加上 EOS 软件 [[S288]](../../../sources/bibliography.md#s288)。2026 年第三季度收入约 $3.66B（+58.5%）[[S6502]](../../../sources/bibliography.md#s6502)，管理层预计约 30% 的 AI 收入将来自跨数据中心扩展 [[S6500]](../../../sources/bibliography.md#s6500)。
 
-**思科与美满电子。** 思科的 G300（102.4 Tb/s，2026 年 2 月发布）与 Spectrum-6 在同一时间窗口出货，并宣称[作业完成时间](../../glossary.md#job-completion-time)缩短 28% [[S6503]](../../../sources/bibliography.md#s6503)。美满电子的交换芯片停留在 51.2T 的 Teralynx 10 [[S284]](../../../sources/bibliography.md#s284)。它通过光学 DSP 以及 Celestial AI 的光子互连（约 $3.25B）参与竞争 [[S2513]](../../../sources/bibliography.md#s2513)。
+**思科与美满电子。** 思科的 G300（102.4 Tb/s，2026 年 2 月发布）与 Spectrum-6 在同一时间窗口出货，并宣称[作业完成时间](../../glossary.md#job-completion-time)缩短 28% [[S6503]](../../../sources/bibliography.md#s6503)。美满电子的交换芯片停留在 51.2T 的 Teralynx 10 [[S284]](../../../sources/bibliography.md#s284)。它通过光学 DSP 以及 Celestial AI 的光子互连（约 $3.25B）参与竞争 [[S2513]](../../../sources/bibliography.md#s2513)，并于 2026 年 11 月同意以全股票方式收购 Lumentum（企业价值约 $115B，尚待完成，预计 2028 年上半年交割），以补齐激光器与光子器件 [[S91076]](../../../sources/bibliography.md#s91076)。其截至 10 月的季度数据中心收入为 $2.65B（同比 +75%）[[S91075]](../../../sources/bibliography.md#s91075)；其 CEO 称专用 UALink 交换机“已不再有市场”，正把客户转向基于以太网的 UALink 🟡 [[S91074]](../../../sources/bibliography.md#s91074)。
 
 **UEC 与 AMD。** UEC 1.0（2025 年 6 月）为所有非英伟达加速器提供了开放的传输协议 [[S257]](../../../sources/bibliography.md#s257)。AMD 的 Helios 搭配 Pensando Vulcano 网卡采用该协议，首批出货约在 2026 年第三季度末 [[S290]](../../../sources/bibliography.md#s290)[[S90020]](../../../sources/bibliography.md#s90020)。
 
 **谷歌与 AWS。** 谷歌的 Virgo 借助[光路交换机（OCS）](../../glossary.md#optical-circuit-switch)以 47 Pb/s 连接超过 134,000 颗 TPU 8t 芯片 [[S241]](../../../sources/bibliography.md#s241)[[S293]](../../../sources/bibliography.md#s293)。AWS 使用自有的 [EFA](../../glossary.md#efa) [[S292]](../../../sources/bibliography.md#s292)。
 
 > [!TIP]
-> **算例 —— 增长快，基数小。** Arista 2026 年第三季度的全部收入约为 $3.66B [[S6502]](../../../sources/bibliography.md#s6502)。英伟达在 Q2 FY2027 单季度网络收入约 $17.5B [[S408]](../../../sources/bibliography.md#s408)，约为前者的 4.8 倍。Arista 的 2026 年 AI 目标（每年 ≥$3.6B）[[S6500]](../../../sources/bibliography.md#s6500) 约相当于英伟达约 $70B 年化网络收入运行率的 5%。即使每年翻一番，Arista 也需要约 4 年才能追上英伟达当前的网络规模；真正的挑战在于博通芯片分散于众多厂商之中。
+> **算例 —— 增长快，基数小。** Arista 2026 年第三季度的全部收入约为 $3.66B [[S6502]](../../../sources/bibliography.md#s6502)。英伟达在 Q3 FY2027 单季度网络收入超过 $21B [[S91004]](../../../sources/bibliography.md#s91004)，约为前者的 5.7 倍。Arista 的 2026 年 AI 目标（每年 ≥$3.6B）[[S6500]](../../../sources/bibliography.md#s6500) 约相当于英伟达约 $84B 年化网络收入运行率的 4%。即使每年翻一番，Arista 也需要约 4–5 年才能追上英伟达当前的网络规模；真正的挑战在于博通芯片分散于众多厂商之中。
 
 ```mermaid
 quadrantChart
@@ -148,3 +148,7 @@ quadrantChart
 - [**S90053**](../../../sources/bibliography.md#s90053) Dell'Oro Group, *Ethernet more than doubles size of InfiniBand as the leading fabric for AI scale-out networks in 2025*, 2026. [Link](https://www.delloro.com/news/ethernet-more-than-doubles-size-of-infiniband-as-the-leading-fabric-for-ai-scale-out-networks-in-2025/)
 - [**S90054**](../../../sources/bibliography.md#s90054) Dell'Oro Group, *Ethernet extends lead in AI scale-out networks despite strong InfiniBand rebound*, 2026. [Link](https://www.delloro.com/news/ethernet-extends-lead-in-ai-scale-out-networks-despite-strong-infiniband-rebound/)
 - [**S90060**](../../../sources/bibliography.md#s90060) Qualcomm, *Qualcomm Dragonfly AI300 (product page)*, 2026-06. [Link](https://www.qualcomm.com/data-center/products/qualcomm-dragonfly-ai300)
+- [**S91004**](../../../sources/bibliography.md#s91004) Yahoo Finance, *NVIDIA (NVDA) Q3 2027 Earnings Call Transcript*, 2026-11-18. [Link](https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-q3-2027-earnings-152811353.html)
+- [**S91074**](../../../sources/bibliography.md#s91074) 24/7 Wall St., *Astera Labs Stock Sinks After Marvell's CEO Says There's "No Longer a Market" for UALink Switches*, 2026-12-01. [Link](https://247wallst.com/investing/2026/12/02/astera-labs-stock-sinks-after-marvells-ceo-says-theres-no-longer-a-market-for-ualink-switches/)
+- [**S91075**](../../../sources/bibliography.md#s91075) Marvell IR, *Marvell Technology, Inc. Reports Third Quarter of Fiscal Year 2027 Financial Results…*, 2026-12-01. [Link](https://investor.marvell.com/news-events/press-releases/detail/1045/marvell-technology-inc-reports-third-quarter-of-fiscal-year-2027-financial-results-and-provides-update-on-lumentum-transaction)
+- [**S91076**](../../../sources/bibliography.md#s91076) U.S. SEC (EDGAR), *Lumentum Form 8-K exhibit 99.1: Marvell to acquire Lumentum (joint press release)*, 2026-11-02. [Link](https://www.sec.gov/Archives/edgar/data/0001633978/000119312526442758/d163169dex991.htm)

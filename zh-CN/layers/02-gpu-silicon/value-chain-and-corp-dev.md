@@ -3,24 +3,24 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/02-gpu-silicon/value-chain-and-corp-dev.md "English original")为准。
 
-<sub>第 02 层 · GPU 芯片 · 约 11 分钟阅读 · 最后核实：2026-11-05</sub>
+<sub>第 02 层 · GPU 芯片 · 约 11 分钟阅读 · 最后核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
 - **每一美元 GPU 收入，英伟达（NVIDIA）留下了大部分。** Epoch AI 估计，一颗 B200 的制造成本约为 $6.4K，售价为 $30–40K：
   芯片级[毛利率](../../glossary.md#gross-margin)接近 80%（估计）[[S35020]](../../../sources/bibliography.md#s35020)[[S35026]](../../../sources/bibliography.md#s35026)。公司层面 GAAP
-  毛利率在 Q2 FY2027 为 75.0% [[S405]](../../../sources/bibliography.md#s405)。
+  毛利率在 Q2 FY2027 为 75.0%，Q3 为 74.8%，随着内存成本上升，Q4 指引为 71–72% [[S405]](../../../sources/bibliography.md#s405)[[S91001]](../../../sources/bibliography.md#s91001)[[S91004]](../../../sources/bibliography.md#s91004)。
 - **内存是最大的供应商份额，且仍在扩大：** [HBM](../../glossary.md#hbm) 约占 B200 制造成本的 45%（估计）[[S35020]](../../../sources/bibliography.md#s35020)；
-  Bernstein 预计 2027 年 [HBM4](../../glossary.md#hbm4) 价格约为 $53/GB，约为 B200 所假设的约 $15/GB 的 3.5 倍 [[S333]](../../../sources/bibliography.md#s333)[[S35020]](../../../sources/bibliography.md#s35020)。
+  Bernstein 预计 2027 年 [HBM4](../../glossary.md#hbm4) 价格约为 $53/GB，约为 B200 所假设的约 $15/GB 的 3.5 倍 [[S333]](../../../sources/bibliography.md#s333)[[S35020]](../../../sources/bibliography.md#s35020)；TrendForce 预测为 $3.00–5.50/Gb（约 $24–44/GB），低于该值 🟡 [[S91063]](../../../sources/bibliography.md#s91063)。
 - **台积电（TSMC）从每块 GPU 上拿到的钱不多，却掌握着最稀缺的产能：** 每颗 B200 的逻辑裸片和 CoWoS-L 约 $1.95K，
-  另有约 $1K 的部件在封装中报废（估计）[[S35022]](../../../sources/bibliography.md#s35022)[[S35039]](../../../sources/bibliography.md#s35039)；英伟达预订了 2026 年约 60% 的 CoWoS 产能（估计）[[S379]](../../../sources/bibliography.md#s379)。
+  另有约 $1K 的部件在封装中报废（估计）[[S35022]](../../../sources/bibliography.md#s35022)[[S35039]](../../../sources/bibliography.md#s35039)；英伟达预订了 2026 年约 60% 的 CoWoS 产能（估计）[[S379]](../../../sources/bibliography.md#s379)，据报道台积电正考虑将 CoWoS 价格上调最多 20% 🔴 [[S91067]](../../../sources/bibliography.md#s91067)。
 - **增长最快的价值池是定制芯片：** 截至 2026 年 8 月的季度，博通（Broadcom）AI 收入达 $16.7B（同比 +221%）
-  [[S2516]](../../../sources/bibliography.md#s2516)；据报道，联发科 2026 年 AI ASIC 收入目标为 $2B（🟡）[[S2518]](../../../sources/bibliography.md#s2518)。
+  [[S2516]](../../../sources/bibliography.md#s2516)；据报道，联发科 2026 年 AI ASIC 收入目标为 $2B（🟡）[[S2518]](../../../sources/bibliography.md#s2518)；美满电子（Marvell）截至 10 月的季度数据中心收入增长 75%，达 $2.65B [[S91075]](../../../sources/bibliography.md#s91075)。
 - **英伟达通过授权和参股、而非大型并购来获取能力：** Groq（约 $20B 的授权及团队交易，价格为 🟡）
   [[S90019]](../../../sources/bibliography.md#s90019)，入股英特尔（Intel）$5B [[S468]](../../../sources/bibliography.md#s468)、新思科技（Synopsys）$2B [[S471]](../../../sources/bibliography.md#s471)，据报道入股美满电子（Marvell）$2B [[S90037]](../../../sources/bibliography.md#s90037)；$40B 收购 Arm 的交易
   则被否决 [[S466]](../../../sources/bibliography.md#s466)。
 - **初创公司估值两极分化：** Cerebras 于 2026 年 5 月 IPO 募资 $5.55B [[S2504]](../../../sources/bibliography.md#s2504)，据报道 Etched 估值达
-  $10.3B（🟡）[[S2507]](../../../sources/bibliography.md#s2507)；而 SambaNova 洽谈的估值约为 $1.6B（含债务），2021 年则为 $5B [[S2512]](../../../sources/bibliography.md#s2512)。
+  $21B（🟡）[[S2507]](../../../sources/bibliography.md#s2507)[[S91058]](../../../sources/bibliography.md#s91058)；而 SambaNova 洽谈的估值约为 $1.6B（含债务），2021 年则为 $5B [[S2512]](../../../sources/bibliography.md#s2512)。
 
 ![瀑布图：B200 成本构成估计：逻辑裸片约 $850，HBM3E 约 $2,880，CoWoS-L 封装约 $1,100，封装良率损失约 $1,000，其他约 $570，合计约 $6,400；对比约 $35,000 的售价，意味着芯片级毛利率接近 82%。](../../../assets/charts/P5-gpu-cost-build-up-waterfall.svg)
 
@@ -46,7 +46,7 @@ B200 price,Substrate test and other,570
 > 成本后剩余约 82% [[S35020]](../../../sources/bibliography.md#s35020)。英伟达报告的毛利率更低，因为它还销售含较低毛利成分的主板和机架，
 > 并计提存货减值：$4.5B 的 H20 减值使 Q1 FY2026 的 GAAP 毛利率降至 60.5% [[S444]](../../../sources/bibliography.md#s444)[[S414]](../../../sources/bibliography.md#s414)。
 
-![折线图：英伟达季度毛利率：GAAP 毛利率在 Q2FY23 触底至 43.5%（游戏业务存货减值），在 Hopper 放量期间升至 75% 以上，Q1 FY2026 因 $4.5B 的 H20 出口管制减值降至 60.5%（剔除该项后的 non-GAAP 为 71.3%），Q2FY27 约为 75%。](../../../assets/charts/13-gross-margin-trend.svg)
+![英伟达季度毛利率折线图：GAAP 毛利率在 Q2FY23 触底于 43.5%（游戏库存费用），在 Hopper 爬坡期间升至 75% 以上，Q1 FY2026 因 $4.5B 的 H20 出口管制费用降至 60.5%（剔除该项的非 GAAP 毛利率为 71.3%），Q3FY27 约为 75%。](../../../assets/charts/13-gross-margin-trend.svg)
 
 > [!TIP]
 > **算例 —— 内存厂商分得的份额不断上升。** B200：192 GB × 约 $15/GB ≈ $2.9K 的 HBM [[S35020]](../../../sources/bibliography.md#s35020)。Rubin：288 GB
@@ -59,7 +59,7 @@ B200 price,Substrate test and other,570
 | 环节 | 参与者 | 获取的价值或提供的服务 | 为何重要 | 来源 |
 |---|---|---|---|---|
 | 晶圆代工 | 台积电 | 每颗 B200 约 $850 的逻辑裸片（估计） | 占全球前十大晶圆代工厂收入的 72.5% | [[S35022]](../../../sources/bibliography.md#s35022)[[S35035]](../../../sources/bibliography.md#s35035) |
-| 封装 | 台积电 CoWoS-L | 约 $1.1K，另加约 $1K 良率损失（估计） | 英伟达约占 2026 年预订量的 60%（估计） | [[S35040]](../../../sources/bibliography.md#s35040)[[S35039]](../../../sources/bibliography.md#s35039)[[S379]](../../../sources/bibliography.md#s379) |
+| 封装 | 台积电 CoWoS-L | 约 $1.1K，另加约 $1K 良率损失（估计） | 英伟达约占 2026 年预订量的 60%（估计）；据报道约占 2027 年的 50–60% 🔴 | [[S35040]](../../../sources/bibliography.md#s35040)[[S35039]](../../../sources/bibliography.md#s35039)[[S379]](../../../sources/bibliography.md#s379)[[S91067]](../../../sources/bibliography.md#s91067) |
 | 内存 | SK 海力士、三星、美光 | 每颗 B200 约 $2.9K 的 HBM3E（估计） | SK 海力士供应英伟达 2026 年 HBM 的 50% 以上 | [[S35020]](../../../sources/bibliography.md#s35020)[[S90039]](../../../sources/bibliography.md#s90039) |
 | [EDA](../../glossary.md#eda) 与 IP | 新思科技、Cadence、Arm | 设计工具、接口 IP、CPU 核心 | 英伟达持有新思科技 $2B 股份；三家均支持 NVLink Fusion | [[S471]](../../../sources/bibliography.md#s471)[[S90031]](../../../sources/bibliography.md#s90031)[[S90036]](../../../sources/bibliography.md#s90036) |
 | 设计服务 | 博通、美满电子、联发科、世芯（Alchip）、创意电子（GUC） | 把超大规模云厂商的设计转化为定制 [XPU](../../glossary.md#xpu) | 对手的赋能者；据报道英伟达向美满电子投资 $2B | [[S2516]](../../../sources/bibliography.md#s2516)[[S2517]](../../../sources/bibliography.md#s2517)[[S90037]](../../../sources/bibliography.md#s90037) |
@@ -96,21 +96,23 @@ flowchart LR
 
 | 公司 | 业务 | 阶段 / 最近一次公开融资 | 为何重要 | 来源 |
 |---|---|---|---|---|
-| Cerebras | [晶圆级](../../glossary.md#wafer-scale)引擎，44 GB SRAM | 2026 年 5 月 IPO，募资 $5.55B；据报道估值约 $40–56B | 一种成功上市的非 GPU 架构 | [[S2504]](../../../sources/bibliography.md#s2504)[[S2505]](../../../sources/bibliography.md#s2505)[[S166]](../../../sources/bibliography.md#s166) |
-| Groq | 基于 SRAM 的 [LPU](../../glossary.md#lpu) | 英伟达授权及团队交易，约 $20B（2025 年 12 月）；上一轮估值约 $6.9B | 在位者付出约 3 倍溢价将其吸纳 | [[S90018]](../../../sources/bibliography.md#s90018)[[S90019]](../../../sources/bibliography.md#s90019) |
-| Etched | 仅支持 Transformer 的 ASIC（Sohu） | $300M C 轮，估值 $10.3B（2026 年 7 月，🟡） | 极致专用化 | [[S2507]](../../../sources/bibliography.md#s2507)[[S171]](../../../sources/bibliography.md#s171) |
+| Cerebras | [晶圆级](../../glossary.md#wafer-scale)引擎，44 GB SRAM | 2026 年 5 月 IPO，募资 $5.55B；据报道估值约 $40–56B；剩余履约义务（RPO）$26.1B（2026 年第三季度）[[S91055]](../../../sources/bibliography.md#s91055) | 一种成功上市的非 GPU 架构 | [[S2504]](../../../sources/bibliography.md#s2504)[[S2505]](../../../sources/bibliography.md#s2505)[[S166]](../../../sources/bibliography.md#s166) |
+| Groq | 基于 SRAM 的 [LPU](../../glossary.md#lpu) | 英伟达授权及团队交易，约 $20B（2025 年 12 月）；上一轮估值约 $6.9B；2026 年 8 月重置为投后约 $3.5B，现寻求 $8B 投前估值 🟡 [[S91056]](../../../sources/bibliography.md#s91056) | 在位者付出约 3 倍溢价将其吸纳 | [[S90018]](../../../sources/bibliography.md#s90018)[[S90019]](../../../sources/bibliography.md#s90019) |
+| Etched | 仅支持 Transformer 的 ASIC（Sohu） | $300M C 轮，估值 $10.3B（2026 年 7 月），随后 $700M D 轮，估值 $21B（2026 年 8 月，🟡）；据报道 Jane Street 为首个量产客户 | 极致专用化 | [[S2507]](../../../sources/bibliography.md#s2507)[[S171]](../../../sources/bibliography.md#s171)[[S91058]](../../../sources/bibliography.md#s91058) |
 | MatX | 专注 LLM 的加速器 | $500M B 轮（2026 年 2 月，🟡）；2027 年出货 | 在台积电投片、资金充裕的新进入者 | [[S2508]](../../../sources/bibliography.md#s2508) |
 | Tenstorrent | RISC-V AI 芯片及可授权 IP | $693M D 轮，投前估值 $2B（2024 年 12 月） | 开放 IP 模式，而不只是卖芯片 | [[S2509]](../../../sources/bibliography.md#s2509)[[S169]](../../../sources/bibliography.md#s169) |
-| d-Matrix | 数字存内计算 | $275M C 轮，估值 $2B（2025 年 11 月） | 攻克内存墙 | [[S2511]](../../../sources/bibliography.md#s2511)[[S170]](../../../sources/bibliography.md#s170) |
+| d-Matrix | 数字存内计算 | $275M C 轮，估值 $2B（2025 年 11 月）；Raptor（2027 年第四季度推出机架）通过 NVLink Fusion 接入 🟡 | 攻克内存墙 | [[S2511]](../../../sources/bibliography.md#s2511)[[S170]](../../../sources/bibliography.md#s170)[[S91059]](../../../sources/bibliography.md#s91059) |
+| Fractile | 逻辑芯片上堆叠 DRAM | $720M C 轮，估值约 $7B（2026 年 11 月，🟡）；首批芯片 2027 年 | 尚未出货即获定价 | [[S91057]](../../../sources/bibliography.md#s91057) |
 | Lightmatter | 光子互连 | $400M D 轮，估值 $4.4B（2024 年 10 月） | 光学纵向扩展链路 | [[S2510]](../../../sources/bibliography.md#s2510) |
-| SambaNova | 可重构数据流芯片 | $5B（2021）；与英特尔洽谈约 $1.6B（含债务），已停滞 | 估值下调（down-round）的参照 | [[S2512]](../../../sources/bibliography.md#s2512) |
+| SambaNova | 可重构数据流芯片 | $5B（2021）；与英特尔洽谈约 $1.6B（含债务），已停滞；SN50 将搭载于 Supermicro 系统出货 | 估值下调（down-round）的参照 | [[S2512]](../../../sources/bibliography.md#s2512)[[S91061]](../../../sources/bibliography.md#s91061) |
 
 > [!TIP]
 > **算例 —— 如何解读一轮融资。** Tenstorrent 以 $2B 的*投前*估值融资约 $693M [[S2509]](../../../sources/bibliography.md#s2509)，因此
 > 投后估值约为 $2.7B，新投资者持股约 26%（0.693 ÷ 2.693）。据报道，Etched 的估值从 >$5B（2026 年 1 月）
-> 升至 $10.3B（2026 年 7 月），六个月内翻倍，依据的是预订单而非实际出货量 [[S2506]](../../../sources/bibliography.md#s2506)[[S2507]](../../../sources/bibliography.md#s2507)。
+> 升至 $10.3B（2026 年 7 月），六个月内翻倍，依据的是预订单而非实际出货量 [[S2506]](../../../sources/bibliography.md#s2506)[[S2507]](../../../sources/bibliography.md#s2507)；
+> 一个月后又升至 $21B（🟡），再次翻倍 [[S91058]](../../../sources/bibliography.md#s91058)。
 
-![水平条形图：AI 芯片初创公司估值：Cerebras 在 2026 年 5 月 IPO 时约 $40B（据报道完全稀释后最高约 $56B）；Groq 与英伟达的授权及团队交易约 $20B（2025 年 12 月）；Etched $10.3B（C 轮，2026 年 7 月，据报道）；Lightmatter $4.4B（2024 年 10 月）；Celestial AI 获美满电子预付 $3.25B（2026 年 2 月）；Tenstorrent 投后约 $2.7B（2024 年 12 月）；d-Matrix $2.0B（2025 年 11 月）；SambaNova 在已停滞的英特尔谈判中约 $1.6B，而 2021 年为 $5B。](../../../assets/charts/02-chip-startup-valuations.svg)
+![AI 芯片初创企业估值横向柱状图：Cerebras 在 2026 年 5 月 IPO 时约 $40B（有报道称完全稀释后最高约 $56B）；Etched $21B（D 轮，2026 年 8 月，有报道）；Groq 与英伟达约 $20B 的授权与团队交易（2025 年 12 月）；Lightmatter $4.4B（2024 年 10 月）；Celestial AI 获美满电子 $3.25B 预付对价（2026 年 2 月）；Tenstorrent 投后估值约 $2.7B（2024 年 12 月）；d-Matrix $2.0B（2025 年 11 月）；SambaNova 在停滞的英特尔谈判中约 $1.6B，而 2021 年为 $5B。](../../../assets/charts/02-chip-startup-valuations.svg)
 
 ## 本层的并购历史
 
@@ -128,7 +130,7 @@ flowchart LR
 > [!TIP]
 > **算例 —— 以英伟达自己的“货币”衡量它为 Groq 付出的代价。** 约 $20B（🟡 据报道）约为 Groq 上一轮私募
 > 估值（约 $6.9B）的 2.9 倍 [[S90019]](../../../sources/bibliography.md#s90019)，约相当于英伟达 Q2 FY2027 数据中心收入的 **3 周**（$89.0B ÷ 13 周
-> ≈ 每周 $6.8B）[[S405]](../../../sources/bibliography.md#s405)。“授权 + [收购式招聘（acquihire）](../../glossary.md#acquihire)”的结构规避了并购审查，但
+> ≈ 每周 $6.8B）[[S405]](../../../sources/bibliography.md#s405)，按 Q3 的 $107.6B 计约为 2.4 周 [[S91001]](../../../sources/bibliography.md#s91001)。“授权 + [收购式招聘（acquihire）](../../glossary.md#acquihire)”的结构规避了并购审查，但
 > Groq 前员工已起诉其董事会 [[S118]](../../../sources/bibliography.md#s118)。
 
 **[Q8 · 价值池与并购机会]** 最大的价值池仍是英伟达约 75–80% 的芯片毛利
@@ -152,7 +154,7 @@ flowchart LR
 1. 高通（Qualcomm）是服务器 CPU 领域的 NVLink Fusion 合作伙伴 [[S90031]](../../../sources/bibliography.md#s90031)，同时销售 AI200/AI250 推理产品线
    [[S173]](../../../sources/bibliography.md#s173)。这两项押注各自瞄准哪个价值池：英伟达的生态，还是定制与推理价值池？
 2. 博通 AI 收入约为英伟达数据中心收入的 19%，据报道联发科 2026 年目标为 $2B
-   [[S2516]](../../../sources/bibliography.md#s2516)[[S2518]](../../../sources/bibliography.md#s2518)。一家移动 SoC 公司的 SerDes、封装和能效能力能否迁移到设计
+   [[S2516]](../../../sources/bibliography.md#s2516)[[S2518]](../../../sources/bibliography.md#s2518)；另据报道，联发科是 TPU 8t 的设计方，郭明錤称其从博通手中获得了 2027 年的部分出货量 🔴 [[S91087]](../../../sources/bibliography.md#s91087)[[S91088]](../../../sources/bibliography.md#s91088)。一家移动 SoC 公司的 SerDes、封装和能效能力能否迁移到设计
    服务上？哪些锚定客户仍未敲定合作方？
 3. Groq 以约为上一轮估值 3 倍的价格出售，而 SambaNova 洽谈的估值仅为其 2021 年估值的零头。哪些尽调
    信号（量产客户、软件、团队留存）把两者区分开来？
@@ -215,3 +217,16 @@ flowchart LR
 - [**S90036**](../../../sources/bibliography.md#s90036) Converge Digest, *Arm extends Neoverse with NVIDIA NVLink Fusion*, 2025-11. [Link](https://convergedigest.com/arm-extends-neoverse-with-nvidia-nvlink-fusion/)
 - [**S90037**](../../../sources/bibliography.md#s90037) Converge Digest, *NVIDIA invests $2B in Marvell to extend NVLink Fusion AI ecosystem*, 2026-03. [Link](https://convergedigest.com/nvidia-invests-2b-in-marvell-to-extend-nvlink-fusion-ai-ecosystem/)
 - [**S90039**](../../../sources/bibliography.md#s90039) TrendForce, *Samsung, SK hynix reportedly tapped as NVIDIA Rubin HBM4 suppliers; shipments could start in March*, 2026-03-09. [Link](https://www.trendforce.com/news/2026/03/09/news-samsung-sk%E2%80%AFhynix-reportedly-tapped-as-nvidia-rubin-hbm4-suppliers-shipments-could-start-in-march/)
+- [**S91001**](../../../sources/bibliography.md#s91001) NVIDIA Newsroom, *NVIDIA Announces Financial Results for Third Quarter Fiscal 2027*, 2026-11-17. [Link](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027)
+- [**S91004**](../../../sources/bibliography.md#s91004) Yahoo Finance, *NVIDIA (NVDA) Q3 2027 Earnings Call Transcript*, 2026-11-18. [Link](https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-q3-2027-earnings-152811353.html)
+- [**S91055**](../../../sources/bibliography.md#s91055) U.S. SEC (EDGAR), *Cerebras Systems Form 8-K: third quarter 2026 financial results*, 2026-11-12. [Link](https://www.sec.gov/Archives/edgar/data/0002021728/000162828026073366/cbrsannouncesfinancialresu.htm)
+- [**S91056**](../../../sources/bibliography.md#s91056) Bloomberg, *Neocloud Groq Aims to Double Value to $8 Billion Amid AI Selloff*, 2026-11-06. [Link](https://www.bloomberg.com/news/articles/2026-11-06/neocloud-groq-aims-to-double-value-to-8-billion-amid-ai-selloff)
+- [**S91057**](../../../sources/bibliography.md#s91057) DatacenterDynamics, *UK chip startup Fractile valued at $7bn following $720m Series C funding round*, 2026-11-11. [Link](https://www.datacenterdynamics.com/en/news/uk-chip-startup-fractile-valued-at-7bn-following-720m-series-c-funding-round/)
+- [**S91058**](../../../sources/bibliography.md#s91058) TechCrunch, *Etched's valuation doubles to $21B in a month*, 2026-08-18. [Link](https://techcrunch.com/2026/08/18/etcheds-valuation-doubles-to-21b-in-a-month/)
+- [**S91059**](../../../sources/bibliography.md#s91059) SiliconANGLE, *Raptor chip stacks 3D DRAM to tackle inference memory limits*, 2026-11-19. [Link](https://siliconangle.com/2026/11/19/raptor-chip-stacks-3d-dram-tackle-inference-memory-limits-sc26/)
+- [**S91061**](../../../sources/bibliography.md#s91061) DatacenterDynamics, *SambaNova partners with Supermicro for SN50 RDU deployments*, 2026-11-03. [Link](https://www.datacenterdynamics.com/en/news/sambanova-partners-with-supermicro-for-sn50-rdu-deployments/)
+- [**S91063**](../../../sources/bibliography.md#s91063) Tech Times, *HBM4 Memory Price Forecast: TrendForce Sees $3 to $5.50 Per Gigabit Next Year*, 2026-11-18. [Link](https://www.techtimes.com/articles/331031/20261118/hbm4-memory-price-forecast-trendforce-sees-3-550-per-gigabit-next-year-205-now.htm)
+- [**S91067**](../../../sources/bibliography.md#s91067) TrendForce, *TSMC Reportedly Eyes 20% CoWoS Price Hike…*, 2026-10-27. [Link](https://www.trendforce.com/news/2026/10/27/news-tsmc-reportedly-eyes-20-cowos-price-hike-skips-equipment-price-renegotiations-amid-ai-demand-surge/)
+- [**S91075**](../../../sources/bibliography.md#s91075) Marvell IR, *Marvell Technology, Inc. Reports Third Quarter of Fiscal Year 2027 Financial Results…*, 2026-12-01. [Link](https://investor.marvell.com/news-events/press-releases/detail/1045/marvell-technology-inc-reports-third-quarter-of-fiscal-year-2027-financial-results-and-provides-update-on-lumentum-transaction)
+- [**S91087**](../../../sources/bibliography.md#s91087) Investing.com (via Yahoo Finance), *Google reportedly cuts Broadcom-designed TPU plans, eyes more MediaTek chips*, 2026-11-20. [Link](https://finance.yahoo.com/technology/ai/articles/google-reportedly-cuts-broadcom-designed-165518878.html)
+- [**S91088**](../../../sources/bibliography.md#s91088) StockAnalysis, *Broadcom falls 11% after an analyst says Google cut 2027 orders for its TPU 8i chips*, 2026-11-20. [Link](https://stockanalysis.com/news/broadcom-falls-google-tpu-cut-mediatek/)

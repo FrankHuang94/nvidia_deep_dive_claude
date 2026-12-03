@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/12-orchestration-and-cloud-services/index.md "English original")为准。
 
-<sub>第 12 层（共 12 层）· 调度器、AI 工厂运营软件，以及出租英伟达系统的 GPU 云 · 约 6 分钟阅读 · 最后核实：2026-11-05</sub>
+<sub>第 12 层（共 12 层）· 调度器、AI 工厂运营软件，以及出租英伟达系统的 GPU 云 · 约 6 分钟阅读 · 最后核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
@@ -11,7 +11,7 @@
 - **损失规模大且可量化。** 阿里巴巴借助碎片感知调度器，将其 155,410 颗 GPU 机群的[分配率](../../glossary.md#allocation-ratio)从 68% 提升至 93% [[S12015]](../../../sources/bibliography.md#s12015)；Meta 的 Llama 3 训练在 54 天内记录了 419 次意外中断，[模型算力利用率（MFU）](../../glossary.md#mfu)为 38–41% [[S34006]](../../../sources/bibliography.md#s34006)。
 - **英伟达买下了控制平面：** Bright Computing（2022 年）、Run:ai（约 $700M，2024 年）、[Slurm](../../glossary.md#slurm) 的开发商 SchedMD（2025 年 12 月）[[S478]](../../../sources/bibliography.md#s478)[[S476]](../../../sources/bibliography.md#s476)[[S12000]](../../../sources/bibliography.md#s12000)，并将其打包为 [Mission Control](../../glossary.md#mission-control) [[S12005]](../../../sources/bibliography.md#s12005) 及模块化的 [DSX OS](../../glossary.md#dsx-os)（2026 年）[[S12513]](../../../sources/bibliography.md#s12513)。它先开源了 [KAI Scheduler](../../glossary.md#kai-scheduler)，随后又开源了 Run:ai 本身 [[S12003]](../../../sources/bibliography.md#s12003)[[S12510]](../../../sources/bibliography.md#s12510)。
 - 🟡 **英伟达自有云转向内部：** [DGX Cloud](../../glossary.md#dgx-cloud)（2023 年）已调整为主要服务内部研究 [[S90068]](../../../sources/bibliography.md#s90068)，而 [DGX Cloud Lepton](../../glossary.md#dgx-cloud-lepton) 则把开发者导流至合作伙伴云 [[S598]](../../../sources/bibliography.md#s598)。英伟达仍持有 $29B 的云服务协议，外加 $36B 的 AI 云容量协议（2026 年 7 月）[[S407]](../../../sources/bibliography.md#s407)。
-- **买方正在多元化，但并不均衡：** Q2 FY2027 数据中心收入中，超大规模云厂商约占 55% [[S90011]](../../../sources/bibliography.md#s90011)[[S90013]](../../../sources/bibliography.md#s90013)；Q1 中 [ACIE](../../glossary.md#acie) 与超大规模云厂商大致持平，Q2 区域性[新兴云服务商（neocloud）](../../glossary.md#neocloud)环比增长 35% [[S90071]](../../../sources/bibliography.md#s90071)。仅 CoreWeave 一家就运营约 1.5 GW [[S12010]](../../../sources/bibliography.md#s12010)。
+- **买方正在多元化，但并不均衡：** Q3 FY2027 数据中心收入中，超大规模云厂商约占 56%（$107.6B 中的 $60.1B），高于 Q2 的约 55% [[S91002]](../../../sources/bibliography.md#s91002)[[S90011]](../../../sources/bibliography.md#s90011)[[S90013]](../../../sources/bibliography.md#s90013)；Q1 中 [ACIE](../../glossary.md#acie) 与超大规模云厂商大致持平，Q2 区域性[新兴云服务商（neocloud）](../../glossary.md#neocloud)环比增长 35% [[S90071]](../../../sources/bibliography.md#s90071)。仅 CoreWeave 一家就运营约 1.5 GW [[S12010]](../../../sources/bibliography.md#s12010)。
 - **弱点与最强挑战者：** [超大规模云厂商](../../glossary.md#hyperscaler)掌握客户、云控制平面以及自研芯片（TPU、Trainium、Maia）[[S90026]](../../../sources/bibliography.md#s90026)[[S90035]](../../../sources/bibliography.md#s90035)[[S90044]](../../../sources/bibliography.md#s90044)。编排软件免费或开源，英伟达只能间接从中获益，而其兜底承诺又将自身与新兴云服务商的利用率绑在一起。
 
 ![每有效 GPU 小时估计成本随利用率变化的折线图。一颗 GB300 NVL72 GPU 每个已安装小时约 $1.50（资本开支 $70K，含网络与存储，6 年寿命，电力 $0.17/h），因此利用率 30% 时每有效小时 $5.00，60% 时 $2.50，90% 时 $1.67；若按 5 年寿命则为 $5.88、$2.94 和 $1.96。Vera Rubin NVL72（每已安装小时约 $2.89）分别为 $9.65、$4.82 和 $3.22；DGX H200 每已安装小时约 $1.54。每有效小时成本与 1/利用率成正比。](../../../assets/charts/12-cost-per-useful-gpu-hour.svg)
@@ -147,3 +147,4 @@ mindmap
 - [**S90044**](../../../sources/bibliography.md#s90044) eWeek, *Microsoft introduces Maia 200, its most powerful AI chip yet*, 2026-01-27. [Link](https://www.eweek.com/news/microsoft-maia-200-ai-chip/)
 - [**S90068**](../../../sources/bibliography.md#s90068) Tom's Hardware, *Nvidia steps back from DGX Cloud — stops trying to compete with AWS and Azure*, 2025-09. [Link](https://www.tomshardware.com/tech-industry/nvidia-steps-back-from-dgx-cloud)
 - [**S90071**](../../../sources/bibliography.md#s90071) Crypto Briefing, *Nvidia CFO emphasizes neutral partnership with AI customers as company diversifies beyond hyperscalers*, 2026. [Link](https://cryptobriefing.com/nvidia-cfo-neutral-ai-partnership/)
+- [**S91002**](../../../sources/bibliography.md#s91002) U.S. SEC (EDGAR), *NVIDIA Form 8-K exhibit: Q3 FY2027 press release*, 2026-11-17. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000088/q3fy27pr.htm)

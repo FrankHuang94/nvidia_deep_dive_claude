@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/05-scale-up-nvlink-nvswitch/scale-up-vs-scale-out.md "English original")为准。
 
-<sub>第 05 层 · 纵向扩展（NVLink、NVSwitch）· 约 9 分钟阅读 · 最后核实：2026-11-05</sub>
+<sub>第 05 层 · 纵向扩展（NVLink、NVSwitch）· 约 9 分钟阅读 · 最后核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
@@ -93,7 +93,7 @@ NVLink 5 的“1.8 TB/s”是双向合计（单向 900 GB/s）；“800 Gb/s”�
 ## 🎯 企业发展视角
 
 1. **价值追随最快的连线。** 无法离开 NVLink 域的并行方式，把模型架构与英伟达机架设计绑定在一起。哪些工作负载在更小或开放的域上也能运行得同样好？
-2. **网卡是商品化的一侧。** 纵向扩展正是英伟达捆绑交换芯片、铜缆背板与软件的环节；一旦 UALink 产品于 2027 年出货，这一捆绑能维持多久 🟡 [[S90051]](../../../sources/bibliography.md#s90051)？
+2. **网卡是商品化的一侧。** 纵向扩展正是英伟达捆绑交换芯片、铜缆背板与软件的环节；一旦 UALink 产品于 2027 年出货，而美满电子又正把 UALink 引向以太网交换机 🟡 [[S91074]](../../../sources/bibliography.md#s91074)，这一捆绑能维持多久 🟡 [[S90051]](../../../sources/bibliography.md#s90051)？
 3. **受出口管制的数据具有误导性。** DeepSeek 在 H800 上测得的 3 倍差距，低估了当前产品上约 9 倍的差距 [[S5005]](../../../sources/bibliography.md#s5005)[[S200]](../../../sources/bibliography.md#s200)；对任何 MoE 效率宣称，都应追问其是在哪种互连上测得的。
 4. **高通问题（仅基于公开信息）：** AI200/AI250 机架采用 PCIe 纵向扩展与以太网横向扩展 [[S90029]](../../../sources/bibliography.md#s90029)；模型规模达到多大时，内存语义域会变得必不可少？届时 Fusion、UALink 与 ESUN 哪个是更便宜的解决方案（见 [NVLink Fusion](nvlink-fusion.md)）？
 
@@ -121,3 +121,4 @@ NVLink 5 的“1.8 TB/s”是双向合计（单向 900 GB/s）；“800 Gb/s”�
 - [**S90050**](../../../sources/bibliography.md#s90050) HPCwire, *UALink Consortium publishes 4 specifications defining in-network compute, chiplets, manageability and 200G performance*, 2026-04-07. [Link](https://www.hpcwire.com/off-the-wire/ualink-consortium-publishes-4-specifications-defining-in-network-compute-chiplets-manageability-and-200g-performance/)
 - [**S90051**](../../../sources/bibliography.md#s90051) SDxCentral, *UALink Consortium takes another swing at Nvidia's NVLink supremacy with specification 2.0*, 2026-04. [Link](https://www.sdxcentral.com/news/ualink-consortium-takes-another-swing-at-nvidias-nvlink-supremacy-with-specification-20/)
 - [**S90052**](../../../sources/bibliography.md#s90052) Synopsys, *Ethernet standards for scale-up AI: an overview of ESUN, SUE, and UALink*, 2025-11. [Link](https://www.synopsys.com/articles/ethernet-standards-scale-up-ai.html)
+- [**S91074**](../../../sources/bibliography.md#s91074) 24/7 Wall St., *Astera Labs Stock Sinks After Marvell's CEO Says There's "No Longer a Market" for UALink Switches*, 2026-12-01. [Link](https://247wallst.com/investing/2026/12/02/astera-labs-stock-sinks-after-marvells-ceo-says-theres-no-longer-a-market-for-ualink-switches/)

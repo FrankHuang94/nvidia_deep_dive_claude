@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/02-gpu-silicon/generations-volta-to-feynman.md "English original")为准。
 
-<sub>第 02 层 · GPU 芯片 · 每一代新增了什么、今昔对比，以及 2026 年 Rubin 的规格调整 · 约 7 分钟阅读 · 最后核实：2026-11-05</sub>
+<sub>第 02 层 · GPU 芯片 · 每一代新增了什么、今昔对比，以及 2026 年 Rubin 的规格调整 · 约 7 分钟阅读 · 最后核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
@@ -12,7 +12,7 @@
 - **从 V100 到 Rubin，单 GPU 晶体管数增长了 16 倍**（21.1B → 336B），其中最后的 4 倍来自增加第二颗裸片 [[S126]](../../../sources/bibliography.md#s126)[[S100]](../../../sources/bibliography.md#s100)。
 - **功耗增长约 7.7 倍**，从 300 W（V100）增至 Rubin 据报道的 Max-P 配置下约 2,300 W [[S33010]](../../../sources/bibliography.md#s33010)[[S106]](../../../sources/bibliography.md#s106)。
 - **2026 年出现了英伟达（NVIDIA）首次公开可见的规格回调：** Rubin 的单 GPU [HBM4](../../glossary.md#hbm4) 带宽从 22 TB/s 降至 19.2 TB/s，NVLink 6 从 3.6 TB/s 降至 3.0 TB/s 🟢；原因尚未证实 🔴 [[S90006]](../../../sources/bibliography.md#s90006)[[S90007]](../../../sources/bibliography.md#s90007)[[S90008]](../../../sources/bibliography.md#s90008)。
-- **路线图正变得更加异构：** Rubin CPX 从 GTC 2026 路线图中消失 🟡 [[S115]](../../../sources/bibliography.md#s115)，源自 Groq 的 [LPU](../../glossary.md#lpu) 如今与 Rubin 并列 [[S114]](../../../sources/bibliography.md#s114)，另据报道 Feynman 将搭配 LP40 LPU 和 Rosa CPU 🟡 [[S90004]](../../../sources/bibliography.md#s90004)。
+- **路线图正变得更加异构：** Rubin CPX 从 GTC 2026 路线图中消失 🟡 [[S115]](../../../sources/bibliography.md#s115)，源自 Groq 的 [LPU](../../glossary.md#lpu) 如今与 Rubin 并列 [[S114]](../../../sources/bibliography.md#s114)，GTC DC（2026 年 12 月）又宣布与 Cerebras 合作开展解耦推理 [[S91017]](../../../sources/bibliography.md#s91017)[[S91019]](../../../sources/bibliography.md#s91019)，另据报道 Feynman 将搭配 LP40 LPU 和 Rosa CPU 🟡 [[S90004]](../../../sources/bibliography.md#s90004)。
 
 ![柱状图：英伟达数据中心 GPU 的单卡晶体管数：P100 15.3B（2016），V100 21.1B，A100 54.2B，H100 80B，B200 208B（双裸片），Rubin 336B（双裸片），增长 22 倍；自 Blackwell 起，增长来自增加第二颗光罩尺寸的裸片。](../../../assets/charts/02-transistor-count-by-generation.svg)
 
@@ -81,7 +81,7 @@ timeline
   该产品被推迟，以便集中精力发展 LPU 解码 🟡 [[S115]](../../../sources/bibliography.md#s115)[[S116]](../../../sources/bibliography.md#s116)；一位分析师报道称，它将改用 HBM4 重新设计，定于 1Q27 推出
   🔴 [[S117]](../../../sources/bibliography.md#s117)。
 - **Groq 3 LPU（LP30）**：单芯片约 500 MB [SRAM](../../glossary.md#sram)，带宽约 150 TB/s，FP8 算力约 1.2 PFLOPS；每个 LPX 机架 256 颗，
-  与 Vera Rubin 搭配出货 [[S114]](../../../sources/bibliography.md#s114)[[S90003]](../../../sources/bibliography.md#s90003)。
+  与 Vera Rubin 搭配出货 [[S114]](../../../sources/bibliography.md#s114)[[S90003]](../../../sources/bibliography.md#s90003)；在 GTC DC 上，英伟达将 Groq 3 LPX 定位于实时智能体安全 [[S91017]](../../../sources/bibliography.md#s91017)。
 - **Feynman（2028）**：裸片堆叠与定制 HBM，采用铜缆与共封装光学的 Kyber NVL1152 机架
   🟡 [[S502]](../../../sources/bibliography.md#s502)[[S108]](../../../sources/bibliography.md#s108)；据报道采用台积电（TSMC）A16 制程 🔴 [[S119]](../../../sources/bibliography.md#s119)。尚未公布任何算力或内存数据。
 
@@ -135,3 +135,5 @@ timeline
 - [**S90007**](../../../sources/bibliography.md#s90007) TechRadar Pro, *Nvidia forced to dial back key bandwidth targets on Vera Rubin*, 2026-10. [Link](https://techradar.com/pro/nvidia-forced-to-dial-back-key-bandwidth-targets-on-vera-rubin-hardware-tweaks-will-affect-target-specifications-for-memory-and-interconnect-fabric)
 - [**S90008**](../../../sources/bibliography.md#s90008) XenoSpectrum, *Nvidia Rubin bandwidth specification (HGX vs NVL72)*, 2026-10. [Link](https://xenospectrum.com/en/nvidia-rubin-bandwidth-specification-hgx-nvl72/)
 - [**S90009**](../../../sources/bibliography.md#s90009) GamesBeat, *Nvidia Vera Rubin ramps into full production for fall launch*, 2026. [Link](https://gamesbeat.com/nvidia-vera-rubin-ramps-into-full-production-for-fall-launch-again/)
+- [**S91017**](../../../sources/bibliography.md#s91017) NVIDIA Blog, *NVIDIA's Ian Buck: America's AI Factories Are Being Built at Home and Headed to Orbit*, 2026-12-01. [Link](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/)
+- [**S91019**](../../../sources/bibliography.md#s91019) AI Magazine, *NVIDIA GTC DC: Open Models, Cerebras and Agent Skills*, 2026-12-02. [Link](https://aimagazine.com/news/nvidia-gtc-dc-open-models-cerebras-and-agent-skills)

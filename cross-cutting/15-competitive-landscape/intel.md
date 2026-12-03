@@ -1,6 +1,6 @@
 # Intel: competitor, supplier and partner at once
 
-<sub>Cross-cutting 15 · Competitive landscape · ~13 min read · Last verified: 2026-11-05</sub>
+<sub>Cross-cutting 15 · Competitive landscape · ~13 min read · Last verified: 2026-12-03</sub>
 
 ## ⚡ The Executive Take
 
@@ -8,22 +8,23 @@
   missed its $500M Gaudi revenue goal for 2024 [[S668]](../../sources/bibliography.md#s668) and cancelled Falcon Shores as a product in January 2025
   [[S15546]](../../sources/bibliography.md#s15546)[[S564]](../../sources/bibliography.md#s564).
 - **The reset is an inference GPU first, a rack later.** Crescent Island (Xe3P, 160 GB of [LPDDR5X](../../glossary.md#lpddr5x),
-  air-cooled) samples in H2 2026 and was renamed GPU D-Series at OCP 2026; rack-scale Jaguar Shores (SK hynix [HBM4](../../glossary.md#hbm4),
+  air-cooled) samples in H2 2026 and was renamed GPU D-Series at OCP 2026; the first part, GPU D270, lists 1.5 TB/s and 1.3 PFLOPS
+  peak FP8 in a 350 W card, with no price or GA date [[S91035]](../../sources/bibliography.md#s91035); rack-scale Jaguar Shores (SK hynix [HBM4](../../glossary.md#hbm4),
   silicon photonics) has no confirmed date and is unlikely before 2027 🟡 [[S162]](../../sources/bibliography.md#s162)[[S15543]](../../sources/bibliography.md#s15543)[[S15544]](../../sources/bibliography.md#s15544)[[S15545]](../../sources/bibliography.md#s15545).
 - **Its data-center business is a CPU business, and it is growing again.** The Data Center and AI segment booked ~$7.3B in
-  Q3 2026 (+78% y/y), about 8% of NVIDIA's latest data-center quarter [[S15543]](../../sources/bibliography.md#s15543)[[S405]](../../sources/bibliography.md#s405). Intel still ships 54.9% of server
+  Q3 2026 (+78% y/y), about 7% of NVIDIA's latest data-center quarter ($107.6B) [[S15543]](../../sources/bibliography.md#s15543)[[S91002]](../../sources/bibliography.md#s91002). Intel still ships 54.9% of server
   CPU units, but AMD holds ~46% of [x86](../../glossary.md#x86) server revenue [[S4503]](../../sources/bibliography.md#s4503)[[S4505]](../../sources/bibliography.md#s4505).
 - **NVIDIA owns ~4% of it.** NVIDIA's $5B purchase (~214.7M shares at $23.28) closed on 2025-12-26 and funds custom x86
   CPUs that attach over [NVLink](../../glossary.md#nvlink), plus x86 RTX PC chips; no data-center product date is public 🔴 [[S4009]](../../sources/bibliography.md#s4009)[[S15547]](../../sources/bibliography.md#s15547)[[S130]](../../sources/bibliography.md#s130).
 - **The supplier angle is packaging.** Intel's [EMIB](../../glossary.md#emib)-T is the main non-TSMC route for large AI packages;
-  Google and Amazon are reported in talks 🟡, and estimates put EMIB-T at ~15–20k CoWoS-equivalent wafers a month in 2027
+  Microsoft became the first public EMIB customer in November 2026 [[S91036]](../../sources/bibliography.md#s91036), Google and Amazon are reported in talks 🟡, and estimates put EMIB-T at ~15–20k CoWoS-equivalent wafers a month in 2027
   against TSMC's ~130k CoWoS at end-2026 (Est.) [[S3532]](../../sources/bibliography.md#s3532)[[S3002]](../../sources/bibliography.md#s3002).
 - **Intel sits on both sides of the [scale-up](../../glossary.md#scale-up) war:** a [UALink](../../glossary.md#ualink) board member and an NVLink-attached x86
   partner [[S573]](../../sources/bibliography.md#s573)[[S130]](../../sources/bibliography.md#s130). The US government (9.9%), SoftBank ($2B) and NVIDIA are now shareholders [[S15550]](../../sources/bibliography.md#s15550)[[S15547]](../../sources/bibliography.md#s15547).
 - **Repo verdict 🔴:** low threat as an accelerator vendor; rising relevance as NVIDIA's x86 partner and as the only
   Western second source for advanced packaging.
 
-![Horizontal bar chart of the latest reported quarter: NVIDIA data center $89.0B (Q2 FY2027, to July 2026); Broadcom AI semiconductors $16.7B (Q3 FY2026, to August 2026); Intel Data Center and AI segment $7.3B (Q3 2026, to September 2026, mostly Xeon CPUs, +78% y/y); AMD data center $6.7B (Q2 2026, EPYC plus Instinct); Marvell data center $2.2B (Q2 FY2027). Intel's segment is about 8% of NVIDIA's.](../../assets/charts/15-latest-quarter-dc-revenue.svg)
+![Horizontal bar chart of the latest reported quarter: NVIDIA data center $107.6B (Q3 FY2027 (to 2026-10-25)); Broadcom AI semiconductors $16.7B (Q3 FY2026 (to 2026-08-02)); Intel Data Center and AI segment $7.3B (Q3 2026 (to 2026-09-26), mostly Xeon CPUs); AMD data center $8.5B (Q3 2026 (to 2026-09-26), EPYC plus Instinct); Marvell data center $2.6B (Q3 FY2027 (to 2026-10-31)). Intel's segment is about 7% of NVIDIA's.](../../assets/charts/15-latest-quarter-dc-revenue.svg)
 
 ## Three roles in one company
 
@@ -81,7 +82,7 @@ Falcon Shores, then Jaguar Shores) [[S2515]](../../sources/bibliography.md#s2515
 |---|---|---|---|---|---|---|---|
 | Intel Gaudi 2 | 2022 | 96 GB HBM2E | 2.45 TB/s | 865 TFLOPS | 24 × 100 GbE, 8 chips | shipping | [[S161]](../../sources/bibliography.md#s161) |
 | Intel Gaudi 3 | 2024 | 128 GB HBM2e | 3.7 TB/s | 1,835 TFLOPS | 24 × 200 GbE, 8 chips | shipping | [[S161]](../../sources/bibliography.md#s161)[[S296]](../../sources/bibliography.md#s296) |
-| Intel GPU D-Series (Crescent Island) | 2026 | 160 GB LPDDR5X | not disclosed | not disclosed | not disclosed | sampling H2 2026 | [[S162]](../../sources/bibliography.md#s162)[[S15543]](../../sources/bibliography.md#s15543) |
+| Intel GPU D270 (Crescent Island) | 2026 | 160 GB LPDDR5X | 1.5 TB/s | 1,300 TFLOPS (peak) | PCIe card, 350 W | sampling; no price or GA date | [[S162]](../../sources/bibliography.md#s162)[[S15543]](../../sources/bibliography.md#s15543)[[S91035]](../../sources/bibliography.md#s91035) |
 | Intel Jaguar Shores | 2027+ | HBM4 (SK hynix) | not disclosed | not disclosed | rack-scale, photonics | 🟡 no date | [[S15544]](../../sources/bibliography.md#s15544)[[S564]](../../sources/bibliography.md#s564) |
 | NVIDIA H100 | 2022 | 80 GB HBM3 | 3.35 TB/s | 1,979 TFLOPS | NVLink 4, 8 GPUs | shipping | [[S33002]](../../sources/bibliography.md#s33002) |
 | NVIDIA Rubin | 2026 | 288 GB HBM4 | 19.2 TB/s | 17,500 TFLOPS | NVLink 6, 72 packages | ramping | [[S90006]](../../sources/bibliography.md#s90006)[[S90009]](../../sources/bibliography.md#s90009) |
@@ -94,7 +95,8 @@ Falcon Shores, then Jaguar Shores) [[S2515]](../../sources/bibliography.md#s2515
 > not the chip, sets throughput ([why domain size matters](../../layers/05-scale-up-nvlink-nvswitch/why-domain-size-matters.md)).
 > Specs got Intel into evaluations; the system and software gap kept it out of deployments.
 
-The 2026 plan narrows the target. Crescent Island is an air-cooled inference card with 160 GB of LPDDR5X [[S162]](../../sources/bibliography.md#s162): the same
+The 2026 plan narrows the target. Crescent Island is an air-cooled inference card with 160 GB of LPDDR5X [[S162]](../../sources/bibliography.md#s162); as the 350 W GPU D270 it lists
+1.5 TB/s, about 8% of Rubin's bandwidth, and 1.3 PFLOPS peak FP8 [[S91035]](../../sources/bibliography.md#s91035). That is the same
 capacity-over-bandwidth trade Qualcomm makes with 768 GB of [LPDDR](../../glossary.md#lpddr) per AI200 card ([Qualcomm](qualcomm.md)).
 It aims at enterprise inference servers where liquid cooling and [HBM](../../glossary.md#hbm) costs are barriers, not at frontier training.
 
@@ -150,10 +152,12 @@ minimal redesign, so TSMC could still make the compute dies [[S15548]](../../sou
 > by end-2028 (Est.) [[S3002]](../../sources/bibliography.md#s3002). At the 2027 midpoint, 17.5k ÷ 130k ≈ 13% of TSMC's end-2026 base. That is enough to rescue
 > an [ASIC](../../glossary.md#asic) program stuck behind NVIDIA's ~60% CoWoS allocation [[S379]](../../sources/bibliography.md#s379), not enough to change NVIDIA's own supply position.
 
-Customers are the open question. Google and Amazon are reported in packaging talks; Intel's CEO said customers are
+Customers are now partly answered. Microsoft became the first company to publicly commit to EMIB (2026-11-18), for
+Azure first-party silicon; chips and terms are undisclosed [[S91036]](../../sources/bibliography.md#s91036). Google and Amazon are reported in packaging talks; Intel's CEO said customers are
 willing to help prepay substrate suppliers 🟡 [[S3532]](../../sources/bibliography.md#s3532). DIGITIMES lists NVIDIA among reported order sources (unconfirmed
 🔴) and expects EMIB customer revenue from H2 2026 [[S15549]](../../sources/bibliography.md#s15549). On wafers, Intel 18A is in production (Clearwater Forest
-Xeon, 288 E-cores) [[S4525]](../../sources/bibliography.md#s4525); for 14A it reports two prospective customers with decisions due H2 2026 to early 2027
+Xeon, 288 E-cores) [[S4525]](../../sources/bibliography.md#s4525), and Intel says it signed a first, unnamed external 18A-P wafer customer, with yields
+reported at ~70% 🟡 [[S91037]](../../sources/bibliography.md#s91037); for 14A it reports two prospective customers with decisions due H2 2026 to early 2027
 [[S13531]](../../sources/bibliography.md#s13531). Intel Foundry revenue was ~$6.7B in Q3 2026, mostly from Intel itself [[S15543]](../../sources/bibliography.md#s15543).
 
 ## Verdict by layer: Intel vs NVIDIA
@@ -161,7 +165,7 @@ Xeon, 288 E-cores) [[S4525]](../../sources/bibliography.md#s4525); for 14A it re
 | Layer | Verdict | Why |
 |---|---|---|
 | 02 Accelerator silicon | 🟥 Behind | Gaudi 3 (1.8 PFLOPS FP8) missed targets; D-Series is inference-only [[S161]](../../sources/bibliography.md#s161)[[S668]](../../sources/bibliography.md#s668) |
-| 03 Memory, packaging, supply | 🟦 Different | Own fabs and EMIB/Foveros: a possible CoWoS second source [[S3002]](../../sources/bibliography.md#s3002) |
+| 03 Memory, packaging, supply | 🟦 Different | Own fabs and EMIB/Foveros: a possible CoWoS second source; Microsoft is the first public EMIB customer [[S3002]](../../sources/bibliography.md#s3002)[[S91036]](../../sources/bibliography.md#s91036) |
 | 04 CPU | 🟨 Parity | Xeon remains a leading AI host; NVLink x86 deal [[S468]](../../sources/bibliography.md#s468)[[S4503]](../../sources/bibliography.md#s4503) |
 | 05 Scale-up fabric | 🟥 Behind | 8-chip Ethernet nodes today; UALink products 2027 [[S296]](../../sources/bibliography.md#s296)[[S90051]](../../sources/bibliography.md#s90051) |
 | 06–07 Networking, DPU | 🟥 Behind | NICs and IPUs; no AI switch franchise [[S452]](../../sources/bibliography.md#s452) |
@@ -180,7 +184,7 @@ source, and NVIDIA has paid $5B to keep it close [[S15547]](../../sources/biblio
 
 **How much the gap has closed:** as an accelerator vendor, not at all; Intel's MLPerf presence in 2026 is Arc Pro
 workstation cards [[S602]](../../sources/bibliography.md#s602). As a CPU vendor, its data-center segment is growing again (+78% y/y) [[S15543]](../../sources/bibliography.md#s15543). As a packaging
-supplier, it is pre-revenue with named-but-unconfirmed customers [[S15549]](../../sources/bibliography.md#s15549).
+supplier, it has one public customer commitment (Microsoft) but no disclosed revenue [[S15549]](../../sources/bibliography.md#s15549)[[S91036]](../../sources/bibliography.md#s91036).
 
 > [!NOTE]
 > **🐂 Bull view (for NVIDIA).** Intel is now more partner than rival: NVIDIA holds ~4% of it, x86 hosts will attach over
@@ -215,7 +219,6 @@ supplier, it is pre-revenue with named-but-unconfirmed customers [[S15549]](../.
 - [**S162**](../../sources/bibliography.md#s162) Intel Newsroom, *Intel to Expand AI Accelerator Portfolio with New GPU (Crescent Island)*, 2025-10-14. [Link](https://newsroom.intel.com/artificial-intelligence/intel-to-expand-ai-accelerator-portfolio-with-new-gpu)
 - [**S296**](../../sources/bibliography.md#s296) Intel, *Intel Gaudi 3 AI Accelerator white paper*, 2024-04. [Link](https://www.intel.com/content/www/us/en/content-details/817486/intel-gaudi-3-ai-accelerator-white-paper.html)
 - [**S379**](../../sources/bibliography.md#s379) TrendForce News, *TSMC CoWoS capacity and customer allocation estimates (TrendForce / Morgan Stanley, as reported)*, 2025. [Link](https://www.trendforce.com/news/)
-- [**S405**](../../sources/bibliography.md#s405) NVIDIA Corporation via SEC EDGAR, *NVIDIA Announces Financial Results for Second Quarter Fiscal 2027 (Form 8-K exhibit 99.1)*, 2026-08-26. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000073/q2fy27pr.htm)
 - [**S416**](../../sources/bibliography.md#s416) NVIDIA Corporation via SEC EDGAR, *NVIDIA Corporation Form 10-K for fiscal year ended January 26, 2025*, 2025-02-26. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm)
 - [**S452**](../../sources/bibliography.md#s452) U.S. Securities and Exchange Commission (EDGAR), *Intel Corporation Form 10-K filings (EDGAR index)*, 2025-01-31. [Link](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000050863&type=10-K&dateb=&owner=include&count=40)
 - [**S468**](../../sources/bibliography.md#s468) NVIDIA Newsroom, *NVIDIA and Intel to Develop AI Infrastructure and Personal Computing Products*, 2025-09-18. [Link](https://nvidianews.nvidia.com/news/nvidia-and-intel-to-develop-ai-infrastructure-and-personal-computing-products)
@@ -250,3 +253,7 @@ supplier, it is pre-revenue with named-but-unconfirmed customers [[S15549]](../.
 - [**S90009**](../../sources/bibliography.md#s90009) GamesBeat, *Nvidia Vera Rubin ramps into full production for fall launch*, 2026. [Link](https://gamesbeat.com/nvidia-vera-rubin-ramps-into-full-production-for-fall-launch-again/)
 - [**S90031**](../../sources/bibliography.md#s90031) ServeTheHome, *NVIDIA announces NVLink Fusion bringing NVLink to third-party CPUs and accelerators*, 2025-05-19. [Link](https://www.servethehome.com/nvidia-announces-nvlink-fusion-bringing-nvlink-to-third-party-cpus-and-accelerators/nvlink-fusion-partners/)
 - [**S90051**](../../sources/bibliography.md#s90051) SDxCentral, *UALink Consortium takes another swing at Nvidia's NVLink supremacy with specification 2.0*, 2026-04. [Link](https://www.sdxcentral.com/news/ualink-consortium-takes-another-swing-at-nvidias-nvlink-supremacy-with-specification-20/)
+- [**S91002**](../../sources/bibliography.md#s91002) U.S. SEC (EDGAR), *NVIDIA Form 8-K exhibit: Q3 FY2027 press release*, 2026-11-17. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000088/q3fy27pr.htm)
+- [**S91035**](../../sources/bibliography.md#s91035) Intel Newsroom, *The case for Intel GPU D270 in high-performance computing*, 2026-11-16. [Link](https://www.intel.com/content/www/us/en/newsroom/news/data-center/why-intel-gpu-d270-belongs-in-the-hpc-conversation.html)
+- [**S91036**](../../sources/bibliography.md#s91036) Microsoft Source, *Microsoft and Intel deepen collaboration to deliver differentiated Azure infrastructure*, 2026-11-18. [Link](https://news.microsoft.com/source/2026/11/18/microsoft-and-intel-deepen-collaboration-to-deliver-differentiated-azure-infrastructure/)
+- [**S91037**](../../sources/bibliography.md#s91037) Tom's Hardware, *Intel 18A yields hit 70% as company signs Microsoft as EMIB customer*, 2026-11-18. [Link](https://www.tomshardware.com/tech-industry/semiconductors/intel-18a-yields-hit-70-percent-as-company-signs-microsoft-as-emib-customer-the-first-company-to-publicly-commit-to-intels-new-packaging-technology)

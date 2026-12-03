@@ -1,6 +1,6 @@
 # Orchestration and cloud services: History and how NVIDIA built it
 
-<sub>Layer 12 · Orchestration and cloud services · ~11 min read · Last verified: 2026-11-05</sub>
+<sub>Layer 12 · Orchestration and cloud services · ~11 min read · Last verified: 2026-12-03</sub>
 
 ## ⚡ The Executive Take
 
@@ -40,13 +40,13 @@ NVIDIA's first orchestration software ran customers' own DGX SuperPODs; Bright C
 | 2026-10 | Open-source the full Run:ai platform | Commoditizes orchestration; Crusoe and Nebius adopt it | [[S12510]](../../sources/bibliography.md#s12510)[[S12512]](../../sources/bibliography.md#s12512) |
 
 > [!TIP]
-> **Worked example — why NVIDIA stopped selling DGX Cloud head-on.** The launch price of $36,999 per 8-GPU instance-month is ~$6.33 per [GPU-hour](../../glossary.md#gpu-hour) [[S12007]](../../sources/bibliography.md#s12007). NVIDIA rented that capacity from Oracle, Microsoft and Google and resold it against them. [Hyperscalers](../../glossary.md#hyperscaler) bought ~$48.7B of NVIDIA's $89.0B Q2 FY2027 Data Center revenue 🟡 [[S406]](../../sources/bibliography.md#s406)[[S405]](../../sources/bibliography.md#s405). Competing with buyers of more than half your core revenue is a poor trade, so DGX Cloud became an internal resource and Lepton a traffic router 🟡 [[S90068]](../../sources/bibliography.md#s90068).
+> **Worked example — why NVIDIA stopped selling DGX Cloud head-on.** The launch price of $36,999 per 8-GPU instance-month is ~$6.33 per [GPU-hour](../../glossary.md#gpu-hour) [[S12007]](../../sources/bibliography.md#s12007). NVIDIA rented that capacity from Oracle, Microsoft and Google and resold it against them. [Hyperscalers](../../glossary.md#hyperscaler) bought ~$60.1B of NVIDIA's $107.6B Q3 FY2027 Data Center revenue [[S91002]](../../sources/bibliography.md#s91002). Competing with buyers of more than half your core revenue is a poor trade, so DGX Cloud became an internal resource and Lepton a traffic router 🟡 [[S90068]](../../sources/bibliography.md#s90068).
 
 ## The CoreWeave relationship (2020 → 2026)
 
 CoreWeave pivoted from crypto mining to GPU cloud with early access to new NVIDIA generations. By end-2024 it had >250,000 GPUs, >360 MW active power and ~1.3 GW contracted, with Microsoft at 62% of 2024 revenue [[S12011]](../../sources/bibliography.md#s12011)[[S386]](../../sources/bibliography.md#s386). NVIDIA supported every funding step, and by June 2026 CoreWeave held a $104.2B revenue backlog [[S12500]](../../sources/bibliography.md#s12500). Capital commitments, not software, now make up most of NVIDIA's deal dollars:
 
-![Stacked bar chart of NVIDIA deal dollars by year 2019–2026: Mellanox ($6.9B) dominates 2019, small software tuck-ins follow, then ~$51B in 2025 (Groq licence ~$20B, Anthropic up to $10B, CoreWeave $6.3B backstop, Intel $5B, Synopsys $2B, xAI up to $2B, Nokia $1B) and ~$51B in 2026 (OpenAI ~$30B, CoreWeave $2B); all pre-2025 deals total about $10B.](../../assets/charts/13-investment-dollars-by-year.svg)
+![Stacked bar chart of NVIDIA deal dollars by year 2019–2026: Mellanox ($6.9B) dominates 2019, small software tuck-ins follow, then ~$51B in 2025 (Groq licence ~$20B, Anthropic up to $10B, CoreWeave $6.3B backstop, Intel $5B, Synopsys $2B, xAI up to $2B, Nokia $1B) and ~$52B in 2026 (OpenAI ~$30B, CoreWeave $2B); all pre-2025 deals total about $10B.](../../assets/charts/13-investment-dollars-by-year.svg)
 
 > [!TIP]
 > **Worked example — what a backstop costs the giver vs the receiver.** The $6.3B backstop obliges NVIDIA to buy CoreWeave capacity left unsold until 2032-04-13 [[S90067]](../../sources/bibliography.md#s90067). That is ≤$1B a year over ~6.5 years, and ~10% of one quarter's operating income ($63.7B in Q2 FY2027) [[S405]](../../sources/bibliography.md#s405). CoreWeave's lenders can treat that capacity as partly pre-sold and lend cheaper. Cheap for the giver, valuable for the receiver: that asymmetry is the moat.
@@ -92,8 +92,8 @@ flowchart LR
 
 ## Counterfactuals — what if NVIDIA hadn't…
 
-- 🔴 **…retreated from DGX Cloud and become a full public cloud?** A 1 GW AI factory costs ~$50–60B all-in, ~$35B of it NVIDIA content [[S398]](../../sources/bibliography.md#s398). NVIDIA would have financed that capex itself, diluted its ~75% gross margin and competed with buyers of ~55% of its Data Center output [[S405]](../../sources/bibliography.md#s405)[[S406]](../../sources/bibliography.md#s406). Likely result: faster hyperscaler [ASIC](../../glossary.md#asic) adoption.
-- 🔴 **…not backed neoclouds?** The non-hyperscale ACIE segment (~$40.3B in Q2 FY2027) would be smaller and hyperscaler bargaining power larger [[S406]](../../sources/bibliography.md#s406). CoreWeave's debt would cost more and it would grow more slowly.
+- 🔴 **…retreated from DGX Cloud and become a full public cloud?** A 1 GW AI factory costs ~$50–60B all-in, ~$35B of it NVIDIA content [[S398]](../../sources/bibliography.md#s398). NVIDIA would have financed that capex itself, diluted its ~75% gross margin and competed with buyers of ~56% of its Data Center output [[S405]](../../sources/bibliography.md#s405)[[S91002]](../../sources/bibliography.md#s91002). Likely result: faster hyperscaler [ASIC](../../glossary.md#asic) adoption.
+- 🔴 **…not backed neoclouds?** The non-hyperscale ACIE segment (~$47.5B in Q3 FY2027) would be smaller and hyperscaler bargaining power larger [[S91002]](../../sources/bibliography.md#s91002). CoreWeave's debt would cost more and it would grow more slowly.
 - 🔴 **…let a hyperscaler buy SchedMD or Run:ai?** The default training job queue would favour that owner's chips [[S12000]](../../sources/bibliography.md#s12000)[[S476]](../../sources/bibliography.md#s476).
 
 <details>
@@ -120,7 +120,6 @@ Run:ai pools GPUs: fractional GPUs, quotas and pre-emption that raise utilizatio
 - [**S398**](../../sources/bibliography.md#s398) NVIDIA Investor Relations, *NVIDIA Q2 FY2026 earnings call (2025-08-27): AI factory economics commentary*, 2025-08-27. [Link](https://investor.nvidia.com/events-and-presentations/events-and-presentations/default.aspx)
 - [**S403**](../../sources/bibliography.md#s403) NVIDIA Corporation via SEC EDGAR, *NVIDIA Announces Financial Results for First Quarter Fiscal 2027 (Form 8-K exhibit 99.1)*, 2026-05-20. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000051/q1fy27pr.htm)
 - [**S405**](../../sources/bibliography.md#s405) NVIDIA Corporation via SEC EDGAR, *NVIDIA Announces Financial Results for Second Quarter Fiscal 2027 (Form 8-K exhibit 99.1)*, 2026-08-26. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000073/q2fy27pr.htm)
-- [**S406**](../../sources/bibliography.md#s406) NVIDIA Corporation (Colette Kress), *CFO Commentary on Second Quarter Fiscal 2027 Results*, 2026-08-26. [Link](https://s201.q4cdn.com/141608511/files/doc_financials/2027/Q227/Q2FY27-CFO-Commentary.pdf)
 - [**S407**](../../sources/bibliography.md#s407) NVIDIA Corporation via SEC EDGAR, *NVIDIA Corporation Form 10-Q for quarter ended July 26, 2026*, 2026-08-28. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm)
 - [**S472**](../../sources/bibliography.md#s472) CoreWeave Newsroom, *CoreWeave and NVIDIA expand partnership; NVIDIA invests $2B in CoreWeave Class A stock*, 2026-01-26. [Link](https://www.coreweave.com/news)
 - [**S473**](../../sources/bibliography.md#s473) U.S. Securities and Exchange Commission (EDGAR), *CoreWeave Inc. Form 8-K / S-1 filings (EDGAR index): NVIDIA capacity agreement and IPO participation*, 2025-09-15. [Link](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001769628&type=8-K&dateb=&owner=include&count=40)
@@ -153,3 +152,4 @@ Run:ai pools GPUs: fractional GPUs, quotas and pre-emption that raise utilizatio
 - [**S90066**](../../sources/bibliography.md#s90066) HPCwire (NVIDIA press release), *NVIDIA enters production with Dynamo, the broadly adopted inference operating system for AI factories*, 2026-03-17. [Link](https://www.hpcwire.com/aiwire/tag/dynamo-1-0/)
 - [**S90067**](../../sources/bibliography.md#s90067) DatacenterDynamics, *Nvidia to purchase unsold compute capacity from CoreWeave for $6.3bn*, 2025-09-16. [Link](https://www.datacenterdynamics.com/en/news/nvidia-to-purchase-unsold-compute-capacity-from-coreweave-for-63bn/)
 - [**S90068**](../../sources/bibliography.md#s90068) Tom's Hardware, *Nvidia steps back from DGX Cloud — stops trying to compete with AWS and Azure*, 2025-09. [Link](https://www.tomshardware.com/tech-industry/nvidia-steps-back-from-dgx-cloud)
+- [**S91002**](../../sources/bibliography.md#s91002) U.S. SEC (EDGAR), *NVIDIA Form 8-K exhibit: Q3 FY2027 press release*, 2026-11-17. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000088/q3fy27pr.htm)

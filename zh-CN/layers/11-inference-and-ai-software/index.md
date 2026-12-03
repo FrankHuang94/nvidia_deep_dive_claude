@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/11-inference-and-ai-software/index.md "English original")为准。
 
-<sub>第 11 层（共 12 层）· 把 GPU 转化为可交付 token 的软件：TensorRT-LLM、Dynamo、NIM、NeMo、Nemotron 与 AI Enterprise · 约 6 分钟阅读 · 最近核实：2026-11-05</sub>
+<sub>第 11 层（共 12 层）· 把 GPU 转化为可交付 token 的软件：TensorRT-LLM、Dynamo、NIM、NeMo、Nemotron 与 AI Enterprise · 约 6 分钟阅读 · 最近核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
@@ -84,7 +84,7 @@ mindmap
 | Q4 | 优势来源？ | 软件与机架级硬件（NVL72、NVFP4）协同设计，并针对每个新模型做性能调优。 | [发展历程与构建方式](history-and-how-built.md) |
 | Q5 | 最强挑战者？ | 硬件中立的开源引擎（vLLM、SGLang），以及在每 token 成本上具备优势的谷歌 TPU [[S625]](../../../sources/bibliography.md#s625)。 | [竞争](competition.md) |
 | Q6 | 复制成本？ | 引擎可以复制；但与机架级硬件绑定、针对每个模型持续调优的“跑步机”难以复制。 | [发展历程与构建方式](history-and-how-built.md) |
-| Q7 | 路线图？ | 🟢 Dynamo 上 Vera Rubin；🟡 Groq LPX 解码机架（宣称每瓦 token 数提升 35×）[[S113]](../../../sources/bibliography.md#s113)[[S90003]](../../../sources/bibliography.md#s90003)；🟡 Nemotron 4 通过联盟开发 [[S11022]](../../../sources/bibliography.md#s11022)。 | [路线图](roadmap.md) |
+| Q7 | 路线图？ | 🟢 Dynamo 上 Vera Rubin；🟡 Groq LPX 解码机架（宣称每瓦 token 数提升 35×）[[S113]](../../../sources/bibliography.md#s113)[[S90003]](../../../sources/bibliography.md#s90003)；🟢 Nemotron 4 已于 GTC DC 发布，Super 版将率先于 2027 年第一季度推出 [[S11022]](../../../sources/bibliography.md#s11022)[[S91019]](../../../sources/bibliography.md#s91019)。 | [路线图](roadmap.md) |
 | Q8 | 价值池？ | 直接软件收入 ~$2B/年 [[S11011]](../../../sources/bibliography.md#s11011)；真正的价值池在于对硬件的带动。交易：Groq 授权、🟡 Hugging Face [[S90019]](../../../sources/bibliography.md#s90019)[[S11026]](../../../sources/bibliography.md#s11026)。 | [价值链与企业发展](value-chain-and-corp-dev.md) |
 
 ## 本层各页
@@ -144,3 +144,4 @@ mindmap
 - [**S90003**](../../../sources/bibliography.md#s90003) eWeek, *Everything Nvidia Just Announced at GTC 2026: 7 Chips, 5 Racks, 1 Giant Bet on Agentic AI*, 2026-03-17. [Link](https://www.eweek.com/news/nvidia-gtc-2026-ai-inference-vera-rubin-neuron/)
 - [**S90019**](../../../sources/bibliography.md#s90019) TechSpot, *Nvidia's $20 billion Groq deal looks a lot like an acquisition*, 2025-12. [Link](https://www.techspot.com/news/110723-nvidia-20-billion-groq-deal-looks-lot-like.html)
 - [**S90066**](../../../sources/bibliography.md#s90066) HPCwire (NVIDIA press release), *NVIDIA enters production with Dynamo, the broadly adopted inference operating system for AI factories*, 2026-03-17. [Link](https://www.hpcwire.com/aiwire/tag/dynamo-1-0/)
+- [**S91019**](../../../sources/bibliography.md#s91019) AI Magazine, *NVIDIA GTC DC: Open Models, Cerebras and Agent Skills*, 2026-12-02. [Link](https://aimagazine.com/news/nvidia-gtc-dc-open-models-cerebras-and-agent-skills)

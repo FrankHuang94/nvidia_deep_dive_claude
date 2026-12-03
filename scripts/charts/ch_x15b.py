@@ -57,7 +57,7 @@ def broadcom_ai_revenue_guidance():
              f"${b['FY2024']:.1f}B (FY2024), ${b['FY2025']:.1f}B (FY2025), about ${b['FY2026']:.0f}B in FY2026 (Q4 guided), "
              f"a management target of about ${b['FY2027']:.0f}B for FY2027 and a 'line of sight' to about ${b['FY2028']:.0f}B in FY2028 (hatched). "
              f"NVIDIA data-center revenue: ${n['FY2024']:.1f}B (FY2024), ${n['FY2025']:.1f}B (FY2025) and ${n['FY2026']:.1f}B (FY2026); "
-             f"NVIDIA booked ${n['H1 FY2027']:.0f}B in the first half of FY2027 alone. Broadcom's FY2027 target equals about {ratio:.0%} of NVIDIA's FY2026 data-center revenue."),
+             f"NVIDIA booked ${n['9M FY2027']:.0f}B in the first nine months of FY2027 alone. Broadcom's FY2027 target equals about {ratio:.0%} of NVIDIA's FY2026 data-center revenue."),
         data=["x15_custom_silicon_scale.csv"], chapters=CH + ["02", "18"],
         source="Broadcom and NVIDIA filings and calls", source_ids=sources_of(d),
         note="Hatched = management target / aspiration, not reported revenue",
@@ -83,7 +83,7 @@ def broadcom_ai_revenue_guidance():
     for i, p in enumerate(nb.patches):
         ax.annotate(f"{nfy[i]}\n${nv[i]:.0f}B", (p.get_x() + p.get_width() / 2, nv[i]), xytext=(0, 3),
                     textcoords="offset points", ha="center", va="bottom", fontsize=8, color=NV_TXT)
-    ax.annotate(f"NVIDIA booked ${n['H1 FY2027']:.0f}B of\ndata-center revenue in\nH1 FY2027 alone", (x[3], 150),
+    ax.annotate(f"NVIDIA booked ${n['9M FY2027']:.0f}B of\ndata-center revenue in\n9M FY2027 alone", (x[3], 150),
                 ha="center", va="bottom", fontsize=8, color=NV_TXT, style="italic")
     ax.set_xticks(x)
     ax.set_xticklabels(years)

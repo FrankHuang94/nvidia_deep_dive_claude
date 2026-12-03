@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/06-scale-out-scale-across-networking/co-packaged-optics.md "English original")为准。
 
-<sub>第 06 层 · 横向扩展与跨数据中心网络 · 约 7 分钟阅读 · 最后核实：2026-11-05</sub>
+<sub>第 06 层 · 横向扩展与跨数据中心网络 · 约 7 分钟阅读 · 最后核实：2026-12-03</sub>
 
 ## ⚡ 要点速览
 
@@ -83,7 +83,7 @@ flowchart LR
 ## 🎯 企业发展视角
 
 1. **价值从模块厂商转向交换机封装。** 如果 CPO 胜出，每颗 GPU 约 $6,000 的可插拔光学器件价值 [[S6016]](../../../sources/bibliography.md#s6016) 中有一部分将转移给交换机厂商及其光子供应商 [[S90049]](../../../sources/bibliography.md#s90049)；可插拔模块厂商面临产品结构风险。
-2. **激光器是新的卡脖子环节：** 它是可更换、易失效且供应受限的部件；谁拥有磷化铟激光器产能？
+2. **激光器是新的卡脖子环节：** 它是可更换、易失效且供应受限的部件；谁拥有磷化铟激光器产能？美满电子（Marvell）以约 $115B、全股票方式收购 Lumentum 的交易（2026 年 11 月宣布，尚待完成）给出了一种答案 [[S91076]](../../../sources/bibliography.md#s91076)。
 3. **博通也在出货 CPO** [[S282]](../../../sources/bibliography.md#s282)[[S281]](../../../sources/bibliography.md#s281)，因此 CPO 本身并不构成英伟达的护城河；其优势在于与自家交换机加网卡平台的集成，以及与 Vera Rubin 的节奏配合。
 4. **高通的问题（仅基于公开信息）：** 英伟达自己也在投资 Ayar Labs 等光 I/O 初创公司 [[S482]](../../../sources/bibliography.md#s482)；对于数据中心市场的新进入者而言，光子领域是否更适合以合作或少数股权投资这种更低成本的方式保持技术跟进？
 
@@ -109,3 +109,4 @@ flowchart LR
 - [**S33020**](../../../sources/bibliography.md#s33020) NVIDIA (Jensen Huang), *NVIDIA GTC 2025 keynote (Jensen Huang)*, 2025-03-18. [Link](https://www.nvidia.com/gtc/keynote/)
 - [**S90048**](../../../sources/bibliography.md#s90048) Converge Digest, *NVIDIA debuts Spectrum-X and Quantum-X Photonics switches*, 2025-03-18. [Link](https://convergedigest.com/nvidia-debuts-spectrum-x-and-quantum-x-photonics-switches/)
 - [**S90049**](../../../sources/bibliography.md#s90049) Tom's Hardware, *Nvidia outlines plans for using light for communication between AI GPUs by 2026*, 2025-03. [Link](https://www.tomshardware.com/networking/nvidia-outlines-plans-for-using-light-for-communication-between-ai-gpus-by-2026-silicon-photonics-and-co-packaged-optics-may-become-mandatory-for-next-gen-ai-data-centers)
+- [**S91076**](../../../sources/bibliography.md#s91076) U.S. SEC (EDGAR), *Lumentum Form 8-K exhibit 99.1: Marvell to acquire Lumentum (joint press release)*, 2026-11-02. [Link](https://www.sec.gov/Archives/edgar/data/0001633978/000119312526442758/d163169dex991.htm)
