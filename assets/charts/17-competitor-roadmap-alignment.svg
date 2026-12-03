@@ -37,8 +37,8 @@ z
 " style="fill: #ffffff"/>
    </g>
    <g id="line2d_1">
-    <path d="M 467.607425 338.256 
-L 467.607425 66.096 
+    <path d="M 478.293191 338.256 
+L 478.293191 66.096 
 " clip-path="url(#p191fa189c6)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #52514e"/>
    </g>
    <g id="matplotlib.axis_1">
@@ -684,7 +684,7 @@ L 454.608 233.103273
    <g id="line2d_21">
     <path d="M 199.890825 294.957818 
 L 338.519556 294.957818 
-L 489.456 294.957818 
+L 559.152 294.957818 
 " clip-path="url(#p191fa189c6)" style="fill: none; stroke: #c98500; stroke-opacity: 0.5; stroke-width: 1.6; stroke-linecap: square"/>
    </g>
    <g id="patch_3">
@@ -1573,7 +1573,7 @@ z
    </g>
    <g id="text_26">
     <!-- Trn4 (est.) -->
-    <g style="fill: #0b0b0b" transform="translate(468.155438 279.331849) scale(0.084 -0.084)">
+    <g style="fill: #0b0b0b" transform="translate(537.851438 279.331849) scale(0.084 -0.084)">
      <defs>
       <path id="DejaVuSans-b" d="M 1984 4856 
 Q 1566 4138 1362 3434 
@@ -1859,7 +1859,7 @@ z
 " style="stroke: #c98500; stroke-width: 2"/>
     </defs>
     <g clip-path="url(#p191fa189c6)">
-     <use xlink:href="#ma42a2580ae" x="489.456" y="294.957818" style="fill: #ffffff; stroke: #c98500; stroke-width: 2"/>
+     <use xlink:href="#ma42a2580ae" x="559.152" y="294.957818" style="fill: #ffffff; stroke: #c98500; stroke-width: 2"/>
     </g>
    </g>
   </g>
@@ -2527,7 +2527,7 @@ z
    </g>
   </g>
   <g id="text_29">
-   <!-- Source: data from Company announcements [S35014] [S121] [S32004] [S123] [S33020] [S554] …; chart by repo · As of 2026-11-05 -->
+   <!-- Source: data from Company announcements [S35014] [S121] [S32004] [S123] [S33020] [S554] …; chart by repo · As of 2026-12-03 -->
    <g style="fill: #898781" transform="translate(9.504 382.164478) scale(0.082 -0.082)">
     <defs>
      <path id="DejaVuSans-1d" d="M 750 794 
@@ -2753,10 +2753,10 @@ z
     <use xlink:href="#DejaVuSans-19" transform="translate(6246.078125 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(6309.703125 0)"/>
     <use xlink:href="#DejaVuSans-14" transform="translate(6345.78125 0)"/>
-    <use xlink:href="#DejaVuSans-14" transform="translate(6409.40625 0)"/>
+    <use xlink:href="#DejaVuSans-15" transform="translate(6409.40625 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(6473.03125 0)"/>
     <use xlink:href="#DejaVuSans-13" transform="translate(6509.109375 0)"/>
-    <use xlink:href="#DejaVuSans-18" transform="translate(6572.734375 0)"/>
+    <use xlink:href="#DejaVuSans-16" transform="translate(6572.734375 0)"/>
    </g>
   </g>
   <g id="text_30">

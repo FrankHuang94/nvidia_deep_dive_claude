@@ -310,26 +310,33 @@ def l13_inception_members():
 def l13_equity_holdings_growth():
     d = load(EQ)
     nm = d[d.metric == "non_marketable_equity"].reset_index(drop=True)
-    last = d[d.period == "Q2FY27"].set_index("metric").value
+    nm["date"] = pd.to_datetime(nm.period_end)
+    tot_p = "Q2FY27"  # latest quarter with the marketable and locked-up split
+    last = d[d.period == tot_p].set_index("metric").value
     total = last["non_marketable_equity"] + last["marketable_equity"] + last["lockedup_public_equity"]
     buys = d[d.metric == "equity_purchases_half_year"].set_index("period").value
+    months = round((nm.date.iloc[-1] - nm.date.iloc[0]).days / 30.44)
+    mult = nm.value.iloc[-1] / nm.value.iloc[0]
+    lbl = {"FY2025": "(FY2025 end)", "FY2026": "(FY2026 end)"}
+    labels = [f"{dt:%b %Y}\n{lbl.get(p, '(' + p[:2] + ' ' + p[2:].replace('FY', 'FY20') + ')')}"
+              for dt, p in zip(nm.date, nm.period)]
+    steps = ", ".join(f"${v:.1f}B in {dt:%B %Y}" for dt, v in zip(nm.date.iloc[1:], nm.value.iloc[1:]))
     c = Chart(
         id="13-equity-holdings-growth",
-        title=(f"NVIDIA's private stakes grew {nm.value.iloc[-1] / nm.value.iloc[0]:.0f}× in 18 months to "
-               f"${nm.value.iloc[-1]:.0f}B; all stakes ~${total:.0f}B"),
-        subtitle="Carrying value of equity securities, US$ B, Jan 2025 - Jul 2026; hatched = secondary reading of the 10-Q",
+        title=(f"NVIDIA's private stakes grew {mult:.0f}× in {months} months to ${nm.value.iloc[-1]:.0f}B; "
+               f"all stakes were ~${total:.0f}B in July 2026"),
+        subtitle=(f"Carrying value of equity securities, US$ B, {nm.date.iloc[0]:%b %Y} - {nm.date.iloc[-1]:%b %Y}; "
+                  "hatched = secondary reading of the 10-Q"),
         alt=(f"Bar chart of NVIDIA's non-marketable (private) equity securities: ${nm.value.iloc[0]:.1f}B at end-January "
-             f"2025, ${nm.value.iloc[1]:.1f}B at end-January 2026, ${nm.value.iloc[2]:.1f}B in April 2026 and "
-             f"${nm.value.iloc[3]:.1f}B in July 2026, about 15 times in 18 months. A final stacked bar adds "
+             f"2025, then {steps}, about {mult:.0f} times in {months} months. A final stacked bar adds "
              f"${last['marketable_equity']:.1f}B of marketable equity and ${last['lockedup_public_equity']:.1f}B of "
-             f"locked-up public equity for about ${total:.0f}B in July 2026. Equity purchases were "
-             f"${buys['H1FY27']:.1f}B in H1 FY2027 versus ${buys['H1FY26']:.1f}B a year earlier; much of the rest is "
-             "mark-to-market gains."),
+             f"locked-up public equity for about ${total:.0f}B in July 2026, the latest quarter with that split. Equity "
+             f"purchases were ${buys['H1FY27']:.1f}B in H1 FY2027 versus ${buys['H1FY26']:.1f}B a year earlier; much of "
+             "the rest is mark-to-market gains."),
         data=[EQ], chapters=CH + ["12", "18"],
         source="NVIDIA 10-K/10-Q and secondary readings", source_ids=sources_of(d),
     )
-    fig, ax = c.figure(width=10.5, height=5.8)
-    labels = ["Jan 2025\n(FY2025 end)", "Jan 2026\n(FY2026 end)", "Apr 2026\n(Q1 FY2027)", "Jul 2026\n(Q2 FY2027)"]
+    fig, ax = c.figure(width=11.0, height=5.8)
     x = np.arange(len(nm))
     bars = ax.bar(x, nm.value, color=NV, edgecolor=NV_DARK, linewidth=0.6, width=0.6, label="Non-marketable (private) equity")
     for b, conf in zip(bars.patches, nm.confidence):
@@ -347,7 +354,7 @@ def l13_equity_holdings_growth():
     ax.text(xt, total + 1.2, f"~${total:.0f}B", ha="center", va="bottom", fontsize=11, fontweight="bold")
     ax.text(xt + 0.34, b0 + last["marketable_equity"] / 2, f"${last['marketable_equity']:.1f}B", va="center", fontsize=9)
     ax.set_xticks(list(x) + [xt], labels + ["Jul 2026\nall equity stakes"], fontsize=9)
-    ax.set_ylim(0, total * 1.15)
+    ax.set_ylim(0, max(total, nm.value.max()) * 1.15)
     ax.set_axisbelow(True)
     ax.set_xlim(-0.6, xt + 0.9)
     ax.grid(axis="y", color=INK["grid"], lw=0.6)
@@ -363,37 +370,46 @@ def l13_equity_holdings_growth():
 @register
 def l13_dc_revenue_by_customer_type():
     f = load(FIN)
-    rows = f[f.metric.isin(["revenue_dc_hyperscale", "revenue_dc_acie"]) & f.period.isin(["Q1FY27", "Q2FY27"])]
-    p = rows.pivot(index="period", columns="metric", values="value").loc[["Q1FY27", "Q2FY27"]]
+    rows = f[f.metric.isin(["revenue_dc_hyperscale", "revenue_dc_acie"]) & f.period.str.match(r"Q\dFY2[7-9]")]
+    p = rows.pivot(index="period", columns="metric", values="value")
+    ends = rows.groupby("period").period_end.first()
+    p = p.loc[sorted(p.index, key=lambda q: ends[q])]
     share = p.revenue_dc_acie / (p.revenue_dc_acie + p.revenue_dc_hyperscale)
+    est = set(rows[rows.confidence.eq("estimate")].period)
+    name = {q: f"{q[:2]} {q[2:].replace('FY', 'FY20')}" for q in p.index}
+    parts = "; ".join(f"{name[q]} hyperscale about ${p.revenue_dc_hyperscale[q]:.1f}B and ACIE about "
+                      f"${p.revenue_dc_acie[q]:.1f}B ({share[q]:.0%})" for q in p.index)
     c = Chart(
         id="13-dc-revenue-by-customer-type",
         title=(f"Non-hyperscale buyers took ~${p.revenue_dc_acie.iloc[-1]:.0f}B, {share.iloc[-1]:.0%} of "
-               f"Q2 FY2027 Data Center revenue"),
-        subtitle="NVIDIA Data Center revenue by customer type, US$ B per quarter (new split from Q1 FY2027; rounded, per CFO commentary)",
-        alt=(f"Stacked bar chart of NVIDIA Data Center revenue by customer type: Q1 FY2027 hyperscale about "
-             f"${p.revenue_dc_hyperscale.iloc[0]:.0f}B and AI clouds, industrial and enterprise (ACIE) about "
-             f"${p.revenue_dc_acie.iloc[0]:.0f}B ({share.iloc[0]:.0%}); Q2 FY2027 hyperscale about "
-             f"${p.revenue_dc_hyperscale.iloc[1]:.1f}B and ACIE about ${p.revenue_dc_acie.iloc[1]:.1f}B "
-             f"({share.iloc[1]:.0%}). Non-hyperscale buyers reached through partners and neoclouds are nearly half of "
-             "Data Center demand."),
+               f"{name[p.index[-1]]} Data Center revenue"),
+        subtitle=("NVIDIA Data Center revenue by customer type, US$ B per quarter (new split from Q1 FY2027; rounded, "
+                  "per CFO commentary; hatched = ACIE by difference)"),
+        alt=(f"Stacked bar chart of NVIDIA Data Center revenue by customer type (hyperscale vs AI clouds, industrial "
+             f"and enterprise, ACIE): {parts}. Non-hyperscale buyers reached through partners and neoclouds are "
+             "close to half of Data Center demand."),
         data=[FIN], chapters=CH + ["12", "18"],
-        source="NVIDIA Q1/Q2 FY2027 results and CFO commentary", source_ids=sources_of(rows),
+        source="NVIDIA FY2027 quarterly results and CFO commentary", source_ids=sources_of(rows),
     )
     fig, ax = c.figure(width=10.5, height=5.8)
     x = np.arange(len(p))
-    b1 = ax.bar(x, p.revenue_dc_hyperscale, color=GEN_PAST, edgecolor=NV_DARK, width=0.55, label="Hyperscale")
+    ax.bar(x, p.revenue_dc_hyperscale, color=GEN_PAST, edgecolor=NV_DARK, width=0.55, label="Hyperscale")
     b2 = ax.bar(x, p.revenue_dc_acie, bottom=p.revenue_dc_hyperscale, color=NV, edgecolor=NV_DARK, width=0.55,
                 label="AI clouds, industrial and enterprise (ACIE)")
+    for b, q in zip(b2.patches, p.index):
+        if q in est:
+            b.set_hatch("///")
     for xi, h, a, s in zip(x, p.revenue_dc_hyperscale, p.revenue_dc_acie, share):
         ax.text(xi, h / 2, f"${h:.1f}B", ha="center", va="center", fontsize=10, color=INK["title"])
         ax.text(xi, h + a / 2, f"${a:.1f}B\n({s:.0%})", ha="center", va="center", fontsize=10, color="white",
-                fontweight="bold")
+                fontweight="bold", bbox=dict(boxstyle="round,pad=0.25", fc=NV, ec="none"))
         ax.text(xi, h + a + 1.5, f"${h + a:.0f}B", ha="center", va="bottom", fontsize=10, fontweight="bold")
-    ax.set_xticks(x, ["Q1 FY2027\n(Feb-Apr 2026)", "Q2 FY2027\n(May-Jul 2026)"])
-    ax.set_ylim(0, 105)
+    months = {q: (pd.Timestamp(ends[q]) - pd.DateOffset(months=3) + pd.Timedelta(days=5), pd.Timestamp(ends[q]))
+              for q in p.index}
+    ax.set_xticks(x, [f"{name[q]}\n({months[q][0]:%b}-{months[q][1]:%b %Y})" for q in p.index])
+    ax.set_ylim(0, (p.revenue_dc_hyperscale + p.revenue_dc_acie).max() * 1.15)
     ax.set_axisbelow(True)
-    ax.set_xlim(-0.7, 1.7)
+    ax.set_xlim(-0.7, len(p) - 0.3)
     ax.grid(axis="y", color=INK["grid"], lw=0.6)
     ax.grid(axis="x", visible=False)
     _clean(ax)

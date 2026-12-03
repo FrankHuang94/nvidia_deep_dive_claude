@@ -74,7 +74,9 @@ def amd_vs_nvidia_dc_revenue():
         subtitle=("Quarterly data-center revenue (US$ B) and NVIDIA ÷ AMD; AMD's segment includes EPYC CPUs; "
                   "calendar quarters"),
         alt=(f"Two-panel chart, calendar 2023-Q1 to {last.period}. Left: AMD's Data Center segment revenue rose from "
-             f"${first.amd:.1f}B to ${last.amd:.1f}B a quarter ({last.period} is a repo estimate from AMD's +97% y/y), about "
+             f"${first.amd:.1f}B to ${last.amd:.1f}B a quarter"
+             + (f" ({last.period} is a repo estimate)" if last.confidence == "estimate" else f" ({last.period} as reported)")
+             + ", about "
              f"{growth_amd:.1f} times, while NVIDIA's Data Center revenue rose from ${first.nv:.1f}B to ${lastb.nv:.1f}B "
              f"({lastb.period}). Right: NVIDIA's data-center revenue was {ratio.iloc[0]:.1f} times AMD's in 2023-Q1, "
              f"{ratio.iloc[len(ratio)//2]:.1f} times in {both.period.iloc[len(ratio)//2]} and {ratio.iloc[-1]:.1f} times in "

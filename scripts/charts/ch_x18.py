@@ -268,15 +268,15 @@ def x18_implied_pe_scenarios():
     ref = df[df.kind == "reference"].iloc[0]
     c = Chart(
         id="18-implied-pe-scenarios",
-        title="At ~$5.5T NVIDIA trades near 14× guided FY2028 earnings; only a stall or a 2001-style reset makes it look expensive",
+        title="At ~$3.8T NVIDIA trades near 9× guided FY2028 earnings; the price already assumes profits shrink after FY2028",
         subtitle="Market cap ÷ FY2028 net income under four revenue and margin paths (repo arithmetic, speculative; label = "
                  "revenue · gross margin · net income · growth the price implies after FY2028)",
-        alt=("Bar chart of NVIDIA's price-to-earnings multiple on FY2028 net income at a market value of about $5.5 "
-             "trillion. Guide delivered (+70% revenue to about $697B, 72.5% gross margin, about $390B net income): 14.1 "
-             "times. Pre-guide consensus (+45%, $594B, $333B): 16.5 times. Growth stalls (flat at $410B, 65% gross "
-             "margin, $197B): 27.9 times. A 2001-style reset (revenue down 40% to $246B, 55% gross margin, $81B): 67.8 "
-             "times. The S&P 500 traded near 21 times forward earnings in April 2026. At the guided path the price "
-             "implies only about 2% annual growth after FY2028."),
+        alt=("Bar chart of NVIDIA's price-to-earnings multiple on FY2028 net income at a market value of about $3.8 "
+             "trillion (1 December 2026 close). Guide delivered (+75% revenue to about $741B, 72.5% gross margin, about "
+             "$415B net income): 9.2 times. Growth haircut (+45%, $614B, $344B): 11.0 times. Growth stalls (flat at "
+             "$424B, 65% gross margin, $203B): 18.7 times. A 2001-style reset (revenue down 40% to $254B, 55% gross "
+             "margin, $84B): 45.3 times. The S&P 500 traded near 21 times forward earnings in April 2026. On the guided "
+             "path the price implies earnings falling about 2% a year after FY2028."),
         data=["x18_valuation_scenarios.csv"],
         chapters=["18"],
         source="NVIDIA results and guidance, market reports, repo scenarios",

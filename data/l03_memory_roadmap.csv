@@ -16,4 +16,4 @@ Google,TPU v6e Trillium,2024,shipping,32,1.64,base,confirmed,S150,
 Google,TPU7x Ironwood,2025,shipping,192,7.37,base,confirmed,S151,HBM3E.
 AWS,Trainium2,2024,shipping,96,2.9,base,confirmed,S154,HBM3.
 AWS,Trainium3,2025,shipping,144,4.9,base,confirmed,S155;S353,HBM3E.
-AWS,Trainium4 (Est.),2027,roadmap,288,19.6,base,estimate,S156;S90034,"Repo Est. from AWS multipliers (2x capacity, 4x bandwidth vs Trainium3); timing not given."
+AWS,Trainium4 (Est.),2027,roadmap,288,24.5,base,estimate,S91077;S156;S90034,"Repo Est. from AWS multipliers (2x capacity, 5x bandwidth vs Trainium3, re:Invent 2026); H2 2027 target."

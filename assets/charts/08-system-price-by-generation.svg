@@ -3097,7 +3097,7 @@ z
    </g>
   </g>
   <g id="text_30">
-   <!-- Source: data from AnandTech, TweakTown, resellers, HSBC, Morgan Stanley [S310] [S311] [S125] [S312] [S126] [S313] …; chart by repo · As of 2026-11-05 -->
+   <!-- Source: data from AnandTech, TweakTown, resellers, HSBC, Morgan Stanley [S310] [S311] [S125] [S312] [S126] [S313] …; chart by repo · As of 2026-12-03 -->
    <g style="fill: #898781" transform="translate(9.072 417.732478) scale(0.082 -0.082)">
     <defs>
      <path id="DejaVuSans-1d" d="M 750 794 
@@ -3369,10 +3369,10 @@ z
     <use xlink:href="#DejaVuSans-19" transform="translate(7388.65625 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(7452.28125 0)"/>
     <use xlink:href="#DejaVuSans-14" transform="translate(7488.359375 0)"/>
-    <use xlink:href="#DejaVuSans-14" transform="translate(7551.984375 0)"/>
+    <use xlink:href="#DejaVuSans-15" transform="translate(7551.984375 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(7615.609375 0)"/>
     <use xlink:href="#DejaVuSans-13" transform="translate(7651.6875 0)"/>
-    <use xlink:href="#DejaVuSans-18" transform="translate(7715.3125 0)"/>
+    <use xlink:href="#DejaVuSans-16" transform="translate(7715.3125 0)"/>
    </g>
   </g>
  </g>

@@ -6,7 +6,7 @@ Meta,CY2026,capex_guidance_mid,137.5,USD_B,reported,S12518,"Midpoint of $130-145
 NVIDIA,H1 FY2027 annualized,dc_hyperscale_revenue_annualized,173.4,USD_B,estimate,S403;S406;S90011,"Repo calc: (Q1 FY2027 ~$38.0B + Q2 FY2027 ~$48.7B) x 2; NVIDIA's 'hyperscale' category is not identical to the four companies above"
 Broadcom,Q3 FY2026 annualized,ai_semiconductor_revenue_annualized,66.8,USD_B,estimate,S2516,"Repo calc: $16.7B x 4; includes AI Ethernet networking and custom-XPU customers outside the big four (e.g. OpenAI, Anthropic)"
 Amazon,Q1 2026,custom_silicon_run_rate,20,USD_B,reported,S15000,"Graviton + Trainium + Nitro passed a $20B annual revenue run rate (Q1 2026 call); ~$50B if sold as a standalone business (Jassy, hypothetical)"
-AMD,Q3 2026 annualized,dc_segment_revenue_annualized,34.2,USD_B,estimate,S542;S450,"Repo calc: Q3 2026 Data Center ~$8.55B (from +97% y/y on $4.341B) x 4; includes EPYC CPUs"
+AMD,Q3 2026 annualized,dc_segment_revenue_annualized,34.2,USD_B,estimate,S91030,"Repo calc: Q3 2026 Data Center $8.546B (reported) x 4; includes EPYC CPUs"
 OpenAI,2025-10-06,amd_gw_commitment,6,GW,confirmed,S24000,"Multi-generation; first 1 GW of MI450 in H2 2026; warrant for up to 160M AMD shares"
 Meta,2026-02-24,amd_gw_commitment,6,GW,confirmed,S24004,"Custom MI450-based part first; same 160M-share warrant structure"
 Anthropic,2026-07,amd_gw_commitment,2,GW,reported,S538;S9538,"Up to 2 GW of MI450-class Helios; AMD to invest up to $5B"

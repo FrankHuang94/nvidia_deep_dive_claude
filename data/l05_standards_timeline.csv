@@ -4,7 +4,7 @@ NVLink 5 / NVL72,NVIDIA,proprietary,First volume shipments,first_product,2024-12
 NVLink 6 / Vera Rubin,NVIDIA,proprietary,Vera Rubin roadmap shown (GTC 2025),announce,2025-03-18,done,confirmed,S33020,
 NVLink 6 / Vera Rubin,NVIDIA,proprietary,Production shipments begin,first_product,2026-08-01,done,confirmed,S500;S90009,Early August 2026; volume ramp Q4 2026
 NVLink Fusion,NVIDIA (licensed),licensed,NVLink Fusion launched (Computex 2025),announce,2025-05-19,done,confirmed,S217,
-NVLink Fusion,NVIDIA (licensed),licensed,First third-party accelerator (AWS Trainium4),first_product,2027-07-01,expected,estimate,S518;S519,AWS gave no date; 2027 is an analyst estimate (data/roadmap.csv); mid-year placeholder
+NVLink Fusion,NVIDIA (licensed),licensed,First third-party accelerator (AWS Trainium4),first_product,2027-07-01,expected,estimate,S518;S519;S91077,AWS targets H2 2027 for Trainium4 (re:Invent 2026); start of H2 used as the placeholder
 UALink,Consortium,open standard,Promoter group formed,formation,2024-05-30,done,confirmed,S5519,
 UALink,Consortium,open standard,UALink 200G 1.0 specification,spec,2025-04-08,done,confirmed,S573,
 UALink,Consortium,open standard,UALink 2.0 specification suite,spec,2026-04-07,done,confirmed,S574,

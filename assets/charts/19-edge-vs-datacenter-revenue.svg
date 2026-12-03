@@ -2829,7 +2829,7 @@ z
    </g>
   </g>
   <g id="text_29">
-   <!-- Source: data from Qualcomm and NVIDIA quarterly results [S19002] [S405] [S90011] [S15512] [S15513]; chart by repo · As of 2026-11-05 -->
+   <!-- Source: data from Qualcomm and NVIDIA quarterly results [S19002] [S405] [S90011] [S15512] [S15513]; chart by repo · As of 2026-12-03 -->
    <g style="fill: #898781" transform="translate(10.368 353.710078) scale(0.082 -0.082)">
     <defs>
      <path id="DejaVuSans-49" d="M 2375 4863 
@@ -3071,10 +3071,10 @@ z
     <use xlink:href="#DejaVuSans-19" transform="translate(6561.828125 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(6625.453125 0)"/>
     <use xlink:href="#DejaVuSans-14" transform="translate(6661.53125 0)"/>
-    <use xlink:href="#DejaVuSans-14" transform="translate(6725.15625 0)"/>
+    <use xlink:href="#DejaVuSans-15" transform="translate(6725.15625 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(6788.78125 0)"/>
     <use xlink:href="#DejaVuSans-13" transform="translate(6824.859375 0)"/>
-    <use xlink:href="#DejaVuSans-18" transform="translate(6888.484375 0)"/>
+    <use xlink:href="#DejaVuSans-16" transform="translate(6888.484375 0)"/>
    </g>
   </g>
   <g id="text_30">

@@ -12,7 +12,7 @@ Google TPU (+Broadcom),CoWoS / HBM allocation,behind,~150k wafers (Broadcom),Bro
 Google TPU (+Broadcom),Supplier relationships,different,multi-partner,Broadcom and MediaTek design partners; Google building a four-partner supply chain,reported,S90027;S2517,
 Google TPU (+Broadcom),Independence from CoWoS+HBM,parity,same dependency,Still HBM on CoWoS; reported talks with Intel on EMIB packaging,reported,S3532,
 AWS Trainium,Memory per accelerator,behind,144 GB (Trn3),Trainium3 144 GB HBM3E; Trainium4 ~288 GB (repo Est. from AWS 2x claim),confirmed,S155;S156,
-AWS Trainium,Bandwidth per accelerator,behind,4.9 TB/s (Trn3),Trainium3 4.9 TB/s; AWS claims 4x for Trainium4 (~19.6 TB/s Est.),confirmed,S353;S156,
+AWS Trainium,Bandwidth per accelerator,behind,4.9 TB/s (Trn3),Trainium3 4.9 TB/s; AWS now targets 5x for Trainium4 (~24.5 TB/s Est.; was 4x),confirmed,S353;S156;S91077,
 AWS Trainium,Rack HBM bandwidth,behind,706 TB/s,Trn3 UltraServer (144 chips) 706 TB/s vs 1.4 PB/s,confirmed,S353,
 AWS Trainium,CoWoS / HBM allocation,behind,via Alchip/Marvell,Design partners compete for CoWoS behind NVIDIA and Broadcom,reported,S2517;S379,
 AWS Trainium,Supplier relationships,different,design partners,Annapurna in-house design with Alchip / Marvell,reported,S2517,

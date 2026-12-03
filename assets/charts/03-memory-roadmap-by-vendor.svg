@@ -2497,41 +2497,36 @@ z
    <g id="line2d_45">
     <path d="M 550.131074 362.8364 
 L 613.264079 345.2284 
-L 739.530089 215.8096 
+L 739.530089 172.67 
 " clip-path="url(#pbdbbeb2f17)" style="fill: none; stroke: #c98500; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="text_36">
-    <!-- AWS Trainium 19.6 -->
-    <g style="fill: #c98500" transform="translate(746.530089 228.04392) scale(0.086 -0.086)">
+    <!-- AWS Trainium 24.5 -->
+    <g style="fill: #c98500" transform="translate(746.530089 184.90432) scale(0.086 -0.086)">
      <defs>
-      <path id="DejaVuSans-Bold-19" d="M 2316 2303 
-Q 2000 2303 1842 2098 
-Q 1684 1894 1684 1484 
-Q 1684 1075 1842 870 
-Q 2000 666 2316 666 
-Q 2634 666 2792 870 
-Q 2950 1075 2950 1484 
-Q 2950 1894 2792 2098 
-Q 2634 2303 2316 2303 
-z
-M 3803 4544 
-L 3803 3681 
-Q 3506 3822 3243 3889 
-Q 2981 3956 2731 3956 
-Q 2194 3956 1894 3657 
-Q 1594 3359 1544 2772 
-Q 1750 2925 1990 3001 
-Q 2231 3078 2516 3078 
-Q 3231 3078 3670 2659 
-Q 4109 2241 4109 1563 
-Q 4109 813 3618 361 
-Q 3128 -91 2303 -91 
-Q 1394 -91 895 523 
-Q 397 1138 397 2266 
-Q 397 3422 980 4083 
-Q 1563 4744 2578 4744 
-Q 2900 4744 3203 4694 
-Q 3506 4644 3803 4544 
+      <path id="DejaVuSans-Bold-18" d="M 678 4666 
+L 3669 4666 
+L 3669 3781 
+L 1638 3781 
+L 1638 3059 
+Q 1775 3097 1914 3117 
+Q 2053 3138 2203 3138 
+Q 3056 3138 3531 2711 
+Q 4006 2284 4006 1522 
+Q 4006 766 3489 337 
+Q 2972 -91 2053 -91 
+Q 1656 -91 1267 -14 
+Q 878 63 494 219 
+L 494 1166 
+Q 875 947 1217 837 
+Q 1559 728 1863 728 
+Q 2300 728 2551 942 
+Q 2803 1156 2803 1522 
+Q 2803 1891 2551 2103 
+Q 2300 2316 1863 2316 
+Q 1603 2316 1309 2248 
+Q 1016 2181 678 2041 
+L 678 4666 
 z
 " transform="scale(0.015625)"/>
      </defs>
@@ -2548,10 +2543,10 @@ z
      <use xlink:href="#DejaVuSans-Bold-58" transform="translate(603.8125 0)"/>
      <use xlink:href="#DejaVuSans-Bold-50" transform="translate(675 0)"/>
      <use xlink:href="#DejaVuSans-Bold-3" transform="translate(779.203125 0)"/>
-     <use xlink:href="#DejaVuSans-Bold-14" transform="translate(814.015625 0)"/>
-     <use xlink:href="#DejaVuSans-Bold-1c" transform="translate(883.59375 0)"/>
+     <use xlink:href="#DejaVuSans-Bold-15" transform="translate(814.015625 0)"/>
+     <use xlink:href="#DejaVuSans-Bold-17" transform="translate(883.59375 0)"/>
      <use xlink:href="#DejaVuSans-Bold-11" transform="translate(953.171875 0)"/>
-     <use xlink:href="#DejaVuSans-Bold-19" transform="translate(991.15625 0)"/>
+     <use xlink:href="#DejaVuSans-Bold-18" transform="translate(991.15625 0)"/>
     </g>
    </g>
    <g id="line2d_46">
@@ -2754,7 +2749,7 @@ L 739.530089 106.64
    </g>
    <g id="PathCollection_24">
     <g clip-path="url(#pbdbbeb2f17)">
-     <use xlink:href="#m61ea79123c" x="739.530089" y="215.8096" style="fill: #ffffff; stroke: #c98500; stroke-width: 2"/>
+     <use xlink:href="#m61ea79123c" x="739.530089" y="172.67" style="fill: #ffffff; stroke: #c98500; stroke-width: 2"/>
     </g>
    </g>
    <g id="PathCollection_25">
@@ -2820,31 +2815,6 @@ z
    <!-- MI455X leads 2026 on bandwidth (23.3 vs Rubin's 19.2 TB/s); Rubin Ultra (1 TB HBM4E) targets the capacity lead in 2027 -->
    <g style="fill: #0b0b0b" transform="translate(11.0592 16.615696) scale(0.130549 -0.130549)">
     <defs>
-     <path id="DejaVuSans-Bold-18" d="M 678 4666 
-L 3669 4666 
-L 3669 3781 
-L 1638 3781 
-L 1638 3059 
-Q 1775 3097 1914 3117 
-Q 2053 3138 2203 3138 
-Q 3056 3138 3531 2711 
-Q 4006 2284 4006 1522 
-Q 4006 766 3489 337 
-Q 2972 -91 2053 -91 
-Q 1656 -91 1267 -14 
-Q 878 63 494 219 
-L 494 1166 
-Q 875 947 1217 837 
-Q 1559 728 1863 728 
-Q 2300 728 2551 942 
-Q 2803 1156 2803 1522 
-Q 2803 1891 2551 2103 
-Q 2300 2316 1863 2316 
-Q 1603 2316 1309 2248 
-Q 1016 2181 678 2041 
-L 678 4666 
-z
-" transform="scale(0.015625)"/>
      <path id="DejaVuSans-Bold-3b" d="M 3188 2381 
 L 4806 0 
 L 3553 0 
@@ -2858,6 +2828,36 @@ L 2463 3163
 L 3481 4666 
 L 4744 4666 
 L 3188 2381 
+z
+" transform="scale(0.015625)"/>
+     <path id="DejaVuSans-Bold-19" d="M 2316 2303 
+Q 2000 2303 1842 2098 
+Q 1684 1894 1684 1484 
+Q 1684 1075 1842 870 
+Q 2000 666 2316 666 
+Q 2634 666 2792 870 
+Q 2950 1075 2950 1484 
+Q 2950 1894 2792 2098 
+Q 2634 2303 2316 2303 
+z
+M 3803 4544 
+L 3803 3681 
+Q 3506 3822 3243 3889 
+Q 2981 3956 2731 3956 
+Q 2194 3956 1894 3657 
+Q 1594 3359 1544 2772 
+Q 1750 2925 1990 3001 
+Q 2231 3078 2516 3078 
+Q 3231 3078 3670 2659 
+Q 4109 2241 4109 1563 
+Q 4109 813 3618 361 
+Q 3128 -91 2303 -91 
+Q 1394 -91 895 523 
+Q 397 1138 397 2266 
+Q 397 3422 980 4083 
+Q 1563 4744 2578 4744 
+Q 2900 4744 3203 4694 
+Q 3506 4644 3803 4544 
 z
 " transform="scale(0.015625)"/>
      <path id="DejaVuSans-Bold-45" d="M 2400 722 
@@ -3422,7 +3422,7 @@ z
    </g>
   </g>
   <g id="text_43">
-   <!-- Source: data from vendor roadmaps; Trainium4 = repo Est. [S33003] [S101] [S123] [S102] [S103] [S104] …; chart by repo · As of 2026-11-05 -->
+   <!-- Source: data from vendor roadmaps; Trainium4 = repo Est. [S33003] [S101] [S123] [S102] [S103] [S104] …; chart by repo · As of 2026-12-03 -->
    <g style="fill: #898781" transform="translate(11.0592 439.073278) scale(0.082 -0.082)">
     <defs>
      <path id="DejaVuSans-36" d="M 3425 4513 
@@ -3682,10 +3682,10 @@ z
     <use xlink:href="#DejaVuSans-19" transform="translate(6706.828125 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(6770.453125 0)"/>
     <use xlink:href="#DejaVuSans-14" transform="translate(6806.53125 0)"/>
-    <use xlink:href="#DejaVuSans-14" transform="translate(6870.15625 0)"/>
+    <use xlink:href="#DejaVuSans-15" transform="translate(6870.15625 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(6933.78125 0)"/>
     <use xlink:href="#DejaVuSans-13" transform="translate(6969.859375 0)"/>
-    <use xlink:href="#DejaVuSans-18" transform="translate(7033.484375 0)"/>
+    <use xlink:href="#DejaVuSans-16" transform="translate(7033.484375 0)"/>
    </g>
   </g>
  </g>

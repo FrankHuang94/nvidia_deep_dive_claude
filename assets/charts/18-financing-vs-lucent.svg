@@ -2788,7 +2788,7 @@ z
    </g>
   </g>
   <g id="text_21">
-   <!-- Source: data from Tunguz (Lucent), NVIDIA 10-Q readings, repo calculation [S18007] [S90072] [S403] [S405] [S90073] [S446] …; chart by repo · As of 2026-11-05 -->
+   <!-- Source: data from Tunguz (Lucent), NVIDIA 10-Q readings, repo calculation [S18007] [S90072] [S403] [S405] [S90073] [S446] …; chart by repo · As of 2026-12-03 -->
    <g style="fill: #898781" transform="translate(9.504 396.391678) scale(0.082 -0.082)">
     <defs>
      <path id="DejaVuSans-36" d="M 3425 4513 
@@ -3063,10 +3063,10 @@ z
     <use xlink:href="#DejaVuSans-19" transform="translate(7746.546875 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(7810.171875 0)"/>
     <use xlink:href="#DejaVuSans-14" transform="translate(7846.25 0)"/>
-    <use xlink:href="#DejaVuSans-14" transform="translate(7909.875 0)"/>
+    <use xlink:href="#DejaVuSans-15" transform="translate(7909.875 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(7973.5 0)"/>
     <use xlink:href="#DejaVuSans-13" transform="translate(8009.578125 0)"/>
-    <use xlink:href="#DejaVuSans-18" transform="translate(8073.203125 0)"/>
+    <use xlink:href="#DejaVuSans-16" transform="translate(8073.203125 0)"/>
    </g>
   </g>
   <g id="text_22">

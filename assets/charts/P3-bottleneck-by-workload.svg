@@ -2759,7 +2759,7 @@ z
    </g>
   </g>
   <g id="text_58">
-   <!-- Source: data from repo analysis drawing on Llama 3, DeepSeek-V3, Pope et al., IEA [S34006] [S33001] [S34004] [S34001] [S34002] [S33015] …; chart by repo · As of 2026-11-05 -->
+   <!-- Source: data from repo analysis drawing on Llama 3, DeepSeek-V3, Pope et al., IEA [S34006] [S33001] [S34004] [S34001] [S34002] [S33015] …; chart by repo · As of 2026-12-03 -->
    <g style="fill: #898781" transform="translate(9.072 425.062078) scale(0.073009 -0.073009)">
     <defs>
      <path id="DejaVuSans-1d" d="M 750 794 
@@ -3194,10 +3194,10 @@ z
     <use xlink:href="#DejaVuSans-19" transform="translate(8547.15625 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(8610.78125 0)"/>
     <use xlink:href="#DejaVuSans-14" transform="translate(8646.859375 0)"/>
-    <use xlink:href="#DejaVuSans-14" transform="translate(8710.484375 0)"/>
+    <use xlink:href="#DejaVuSans-15" transform="translate(8710.484375 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(8774.109375 0)"/>
     <use xlink:href="#DejaVuSans-13" transform="translate(8810.1875 0)"/>
-    <use xlink:href="#DejaVuSans-18" transform="translate(8873.8125 0)"/>
+    <use xlink:href="#DejaVuSans-16" transform="translate(8873.8125 0)"/>
    </g>
   </g>
  </g>

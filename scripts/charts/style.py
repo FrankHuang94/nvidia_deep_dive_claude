@@ -47,7 +47,7 @@ OUT_SVG = REPO / "assets" / "charts"
 OUT_HTML = REPO / "assets" / "interactive"
 
 # The "as of" date stamped on every chart. Bump it on a data refresh (or set CHART_ASOF).
-AS_OF = os.environ.get("CHART_ASOF", "2026-11-05")
+AS_OF = os.environ.get("CHART_ASOF", "2026-12-03")
 
 # --------------------------------------------------------------------------------------
 # Palette (fixed per entity; validated - see docs/STYLE_GUIDE.md section 5)

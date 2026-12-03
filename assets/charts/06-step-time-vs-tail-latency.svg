@@ -2879,7 +2879,7 @@ z
    </g>
   </g>
   <g id="text_25">
-   <!-- Source: data from repo model; straggler evidence from ByteDance/NYU (OSDI '25) [S34012] [S6029] [S294] [S393]; chart by repo · As of 2026-11-05 -->
+   <!-- Source: data from repo model; straggler evidence from ByteDance/NYU (OSDI '25) [S34012] [S6029] [S294] [S393]; chart by repo · As of 2026-12-03 -->
    <g style="fill: #898781" transform="translate(9.072 424.846078) scale(0.082 -0.082)">
     <defs>
      <path id="DejaVuSans-25" d="M 1259 2228 
@@ -3295,10 +3295,10 @@ z
     <use xlink:href="#DejaVuSans-19" transform="translate(7082.234375 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(7145.859375 0)"/>
     <use xlink:href="#DejaVuSans-14" transform="translate(7181.9375 0)"/>
-    <use xlink:href="#DejaVuSans-14" transform="translate(7245.5625 0)"/>
+    <use xlink:href="#DejaVuSans-15" transform="translate(7245.5625 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(7309.1875 0)"/>
     <use xlink:href="#DejaVuSans-13" transform="translate(7345.265625 0)"/>
-    <use xlink:href="#DejaVuSans-18" transform="translate(7408.890625 0)"/>
+    <use xlink:href="#DejaVuSans-16" transform="translate(7408.890625 0)"/>
    </g>
   </g>
   <g id="text_26">

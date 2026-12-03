@@ -2800,7 +2800,7 @@ z
    </g>
   </g>
   <g id="text_25">
-   <!-- Source: data from NVIDIA 10-K and 10-Q filings [S418] [S414] [S401] [S404] [S407]; chart by repo · As of 2026-11-05 -->
+   <!-- Source: data from NVIDIA 10-K and 10-Q filings [S418] [S414] [S401] [S404] [S407]; chart by repo · As of 2026-12-03 -->
    <g style="fill: #898781" transform="translate(9.504 410.618878) scale(0.082 -0.082)">
     <defs>
      <path id="DejaVuSans-3e" d="M 550 4863 
@@ -3042,10 +3042,10 @@ z
     <use xlink:href="#DejaVuSans-19" transform="translate(5489.75 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(5553.375 0)"/>
     <use xlink:href="#DejaVuSans-14" transform="translate(5589.453125 0)"/>
-    <use xlink:href="#DejaVuSans-14" transform="translate(5653.078125 0)"/>
+    <use xlink:href="#DejaVuSans-15" transform="translate(5653.078125 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(5716.703125 0)"/>
     <use xlink:href="#DejaVuSans-13" transform="translate(5752.78125 0)"/>
-    <use xlink:href="#DejaVuSans-18" transform="translate(5816.40625 0)"/>
+    <use xlink:href="#DejaVuSans-16" transform="translate(5816.40625 0)"/>
    </g>
   </g>
  </g>

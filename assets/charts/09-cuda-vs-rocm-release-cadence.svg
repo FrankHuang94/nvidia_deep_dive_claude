@@ -2676,7 +2676,7 @@ z
    </g>
   </g>
   <g id="text_55">
-   <!-- Source: data from NVIDIA CUDA archive and PyPI; AMD ROCm release history [S525] [S526] [S524] [S523] [S527] [S586]; chart by repo · As of 2026-11-05 -->
+   <!-- Source: data from NVIDIA CUDA archive and PyPI; AMD ROCm release history [S525] [S526] [S524] [S523] [S527] [S586]; chart by repo · As of 2026-12-03 -->
    <g style="fill: #898781" transform="translate(9.936 382.164478) scale(0.082 -0.082)">
     <defs>
      <path id="DejaVuSans-36" d="M 3425 4513 
@@ -2999,10 +2999,10 @@ z
     <use xlink:href="#DejaVuSans-19" transform="translate(7361.34375 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(7424.96875 0)"/>
     <use xlink:href="#DejaVuSans-14" transform="translate(7461.046875 0)"/>
-    <use xlink:href="#DejaVuSans-14" transform="translate(7524.671875 0)"/>
+    <use xlink:href="#DejaVuSans-15" transform="translate(7524.671875 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(7588.296875 0)"/>
     <use xlink:href="#DejaVuSans-13" transform="translate(7624.375 0)"/>
-    <use xlink:href="#DejaVuSans-18" transform="translate(7688 0)"/>
+    <use xlink:href="#DejaVuSans-16" transform="translate(7688 0)"/>
    </g>
   </g>
   <g id="text_56">

@@ -3662,7 +3662,7 @@ z
    </g>
   </g>
   <g id="text_57">
-   <!-- Source: data from Huawei Connect 2025 roadmap, NVIDIA specs, SemiAnalysis H20 leak [S163] [S164] [S26003] [S32002] [S90006] [S90042]; chart by repo · As of 2026-11-05 -->
+   <!-- Source: data from Huawei Connect 2025 roadmap, NVIDIA specs, SemiAnalysis H20 leak [S163] [S164] [S26003] [S32002] [S90006] [S90042]; chart by repo · As of 2026-12-03 -->
    <g style="fill: #898781" transform="translate(10.8 439.073278) scale(0.082 -0.082)">
     <defs>
      <path id="DejaVuSans-49" d="M 2375 4863 
@@ -3885,10 +3885,10 @@ z
     <use xlink:href="#DejaVuSans-19" transform="translate(8436.671875 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(8500.296875 0)"/>
     <use xlink:href="#DejaVuSans-14" transform="translate(8536.375 0)"/>
-    <use xlink:href="#DejaVuSans-14" transform="translate(8600 0)"/>
+    <use xlink:href="#DejaVuSans-15" transform="translate(8600 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(8663.625 0)"/>
     <use xlink:href="#DejaVuSans-13" transform="translate(8699.703125 0)"/>
-    <use xlink:href="#DejaVuSans-18" transform="translate(8763.328125 0)"/>
+    <use xlink:href="#DejaVuSans-16" transform="translate(8763.328125 0)"/>
    </g>
   </g>
   <g id="text_58">

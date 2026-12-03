@@ -3149,7 +3149,7 @@ z
    </g>
   </g>
   <g id="text_32">
-   <!-- Source: data from repo estimate (method in data/network_topology_estimates.csv); NVIDIA; SemiAnalysis [S266] [S267] [S294] [S33020] [S265] [S264]; chart by repo · As of 2026-11-05 -->
+   <!-- Source: data from repo estimate (method in data/network_topology_estimates.csv); NVIDIA; SemiAnalysis [S266] [S267] [S294] [S33020] [S265] [S264]; chart by repo · As of 2026-12-03 -->
    <g style="fill: #898781" transform="translate(10.8 446.186878) scale(0.082 -0.082)">
     <defs>
      <path id="DejaVuSans-1d" d="M 750 794 
@@ -3454,10 +3454,10 @@ z
     <use xlink:href="#DejaVuSans-19" transform="translate(8926.484375 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(8990.109375 0)"/>
     <use xlink:href="#DejaVuSans-14" transform="translate(9026.1875 0)"/>
-    <use xlink:href="#DejaVuSans-14" transform="translate(9089.8125 0)"/>
+    <use xlink:href="#DejaVuSans-15" transform="translate(9089.8125 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(9153.4375 0)"/>
     <use xlink:href="#DejaVuSans-13" transform="translate(9189.515625 0)"/>
-    <use xlink:href="#DejaVuSans-18" transform="translate(9253.140625 0)"/>
+    <use xlink:href="#DejaVuSans-16" transform="translate(9253.140625 0)"/>
    </g>
   </g>
  </g>

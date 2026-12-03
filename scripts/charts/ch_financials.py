@@ -521,6 +521,7 @@ def quarterly_revenue_and_guidance():
     periods, actual, guide = _guidance_frame(df)
     i0 = int(np.nanargmin(actual))
     nxt = periods[-1]
+    band = {"Q4FY27": "±3%"}.get(nxt, "±2%")  # NVIDIA widened the band to ±3% for Q4 FY2027 (S91001)
     c = Chart(
         id="00-quarterly-revenue-and-guidance",
         title=(f"Quarterly revenue rose from ${actual[i0]:.1f}B to ${np.nanmax(actual):.1f}B in "
@@ -528,7 +529,7 @@ def quarterly_revenue_and_guidance():
         subtitle="NVIDIA revenue per fiscal quarter (bars) and the guidance midpoint issued one quarter earlier (markers), US$ B",
         alt=(f"Bar chart of NVIDIA quarterly revenue from {periods[0]} to {periods[-2]} with guidance markers: revenue fell to "
              f"${actual[i0]:.1f}B in {periods[i0]} and then rose to ${np.nanmax(actual):.1f}B; actual revenue landed above "
-             f"the guidance midpoint in every quarter since Q1 FY2024, and the outlook for {nxt} is ${guide[-1]:.0f}B ±2%."),
+             f"the guidance midpoint in every quarter since Q1 FY2024, and the outlook for {nxt} is ${guide[-1]:.0f}B {band}."),
         data=[FIN], chapters=["00", "13"],
         source="NVIDIA 8-K releases",
         source_ids=sources_of(_rows(df, "Q", ["revenue_total", "guidance_next_q_revenue"])),

@@ -3200,7 +3200,7 @@ z
    </g>
   </g>
   <g id="text_28">
-   <!-- Source: data from Broadcom, NVIDIA, Cisco, Marvell announcements [S283] [S278] [S277] [S274] [S273] [S267] …; chart by repo · As of 2026-11-05 -->
+   <!-- Source: data from Broadcom, NVIDIA, Cisco, Marvell announcements [S283] [S278] [S277] [S274] [S273] [S267] …; chart by repo · As of 2026-12-03 -->
    <g style="fill: #898781" transform="translate(10.5408 453.300478) scale(0.082 -0.082)">
     <defs>
      <path id="DejaVuSans-3e" d="M 550 4863 
@@ -3400,10 +3400,10 @@ z
     <use xlink:href="#DejaVuSans-19" transform="translate(7064.765625 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(7128.390625 0)"/>
     <use xlink:href="#DejaVuSans-14" transform="translate(7164.46875 0)"/>
-    <use xlink:href="#DejaVuSans-14" transform="translate(7228.09375 0)"/>
+    <use xlink:href="#DejaVuSans-15" transform="translate(7228.09375 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(7291.71875 0)"/>
     <use xlink:href="#DejaVuSans-13" transform="translate(7327.796875 0)"/>
-    <use xlink:href="#DejaVuSans-18" transform="translate(7391.421875 0)"/>
+    <use xlink:href="#DejaVuSans-16" transform="translate(7391.421875 0)"/>
    </g>
   </g>
  </g>

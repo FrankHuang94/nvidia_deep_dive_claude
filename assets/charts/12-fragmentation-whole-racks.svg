@@ -2860,7 +2860,7 @@ z
    </g>
   </g>
   <g id="text_29">
-   <!-- Source: data from repo model (hypergeometric placement); NVL72 rack size from NVIDIA [S102] [S12015] [S12017]; chart by repo · As of 2026-11-05 -->
+   <!-- Source: data from repo model (hypergeometric placement); NVL72 rack size from NVIDIA [S102] [S12015] [S12017]; chart by repo · As of 2026-12-03 -->
    <g style="fill: #898781" transform="translate(9.936 424.846078) scale(0.082 -0.082)">
     <defs>
      <path id="DejaVuSans-1d" d="M 750 794 
@@ -3166,10 +3166,10 @@ z
     <use xlink:href="#DejaVuSans-19" transform="translate(7124.796875 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(7188.421875 0)"/>
     <use xlink:href="#DejaVuSans-14" transform="translate(7224.5 0)"/>
-    <use xlink:href="#DejaVuSans-14" transform="translate(7288.125 0)"/>
+    <use xlink:href="#DejaVuSans-15" transform="translate(7288.125 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(7351.75 0)"/>
     <use xlink:href="#DejaVuSans-13" transform="translate(7387.828125 0)"/>
-    <use xlink:href="#DejaVuSans-18" transform="translate(7451.453125 0)"/>
+    <use xlink:href="#DejaVuSans-16" transform="translate(7451.453125 0)"/>
    </g>
   </g>
   <g id="text_30">

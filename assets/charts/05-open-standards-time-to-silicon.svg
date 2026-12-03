@@ -83,7 +83,7 @@ L 562.251829 339.328
    </g>
    <g id="line2d_9">
     <path d="M 565.128093 379.221333 
-L 712.39284 379.221333 
+L 720.446381 379.221333 
 " clip-path="url(#p9d97d09978)" style="fill: none; stroke-dasharray: 2,4; stroke-dashoffset: 0; stroke: #c3c2b7; stroke-width: 2"/>
    </g>
    <g id="line2d_10">
@@ -1242,8 +1242,8 @@ L 780.847938 219.648
 " clip-path="url(#p9d97d09978)" style="fill: none; stroke-dasharray: 4.4,4.4; stroke-dashoffset: 0; stroke: #c3c2b7; stroke-width: 2.2"/>
    </g>
    <g id="line2d_36">
-    <path d="M 712.39284 399.168 
-L 712.39284 76.032 
+    <path d="M 720.446381 399.168 
+L 720.446381 76.032 
 " clip-path="url(#p9d97d09978)" style="fill: none; stroke-dasharray: 1,1.65; stroke-dashoffset: 0; stroke: #898781"/>
    </g>
    <g id="patch_3">
@@ -1726,8 +1726,8 @@ z
     </g>
    </g>
    <g id="text_24">
-    <!-- 17 mo, no GPU product yet -->
-    <g style="fill: #52514e" transform="translate(721.39284 381.455654) scale(0.086 -0.086)">
+    <!-- 18 mo, no GPU product yet -->
+    <g style="fill: #52514e" transform="translate(729.446381 381.455654) scale(0.086 -0.086)">
      <defs>
       <path id="DejaVuSans-f" d="M 750 794 
 L 1409 794 
@@ -1808,7 +1808,7 @@ z
 " transform="scale(0.015625)"/>
      </defs>
      <use xlink:href="#DejaVuSans-14"/>
-     <use xlink:href="#DejaVuSans-1a" transform="translate(63.625 0)"/>
+     <use xlink:href="#DejaVuSans-1b" transform="translate(63.625 0)"/>
      <use xlink:href="#DejaVuSans-3" transform="translate(127.25 0)"/>
      <use xlink:href="#DejaVuSans-50" transform="translate(159.03125 0)"/>
      <use xlink:href="#DejaVuSans-52" transform="translate(256.4375 0)"/>
@@ -1835,8 +1835,8 @@ z
     </g>
    </g>
    <g id="text_25">
-    <!-- as of 2026-11-05 -->
-    <g style="fill: #898781" transform="translate(716.707237 84.094438) scale(0.08 -0.08)">
+    <!-- as of 2026-12-03 -->
+    <g style="fill: #898781" transform="translate(724.760778 84.094438) scale(0.08 -0.08)">
      <defs>
       <path id="DejaVuSans-49" d="M 2375 4863 
 L 2375 4384 
@@ -1872,10 +1872,10 @@ z
      <use xlink:href="#DejaVuSans-19" transform="translate(464.203125 0)"/>
      <use xlink:href="#DejaVuSans-10" transform="translate(527.828125 0)"/>
      <use xlink:href="#DejaVuSans-14" transform="translate(563.90625 0)"/>
-     <use xlink:href="#DejaVuSans-14" transform="translate(627.53125 0)"/>
+     <use xlink:href="#DejaVuSans-15" transform="translate(627.53125 0)"/>
      <use xlink:href="#DejaVuSans-10" transform="translate(691.15625 0)"/>
      <use xlink:href="#DejaVuSans-13" transform="translate(727.234375 0)"/>
-     <use xlink:href="#DejaVuSans-18" transform="translate(790.859375 0)"/>
+     <use xlink:href="#DejaVuSans-16" transform="translate(790.859375 0)"/>
     </g>
    </g>
    <g id="legend_1">
@@ -3011,7 +3011,7 @@ z
    </g>
   </g>
   <g id="text_34">
-   <!-- Source: data from consortium and vendor releases, trade press [S396] [S121] [S1] [S33020] [S500] [S90009] …; chart by repo · As of 2026-11-05 -->
+   <!-- Source: data from consortium and vendor releases, trade press [S396] [S121] [S1] [S33020] [S500] [S90009] …; chart by repo · As of 2026-12-03 -->
    <g style="fill: #898781" transform="translate(10.368 467.527678) scale(0.082 -0.082)">
     <defs>
      <path id="DejaVuSans-1d" d="M 750 794 
@@ -3253,10 +3253,10 @@ z
     <use xlink:href="#DejaVuSans-19" transform="translate(6919.828125 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(6983.453125 0)"/>
     <use xlink:href="#DejaVuSans-14" transform="translate(7019.53125 0)"/>
-    <use xlink:href="#DejaVuSans-14" transform="translate(7083.15625 0)"/>
+    <use xlink:href="#DejaVuSans-15" transform="translate(7083.15625 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(7146.78125 0)"/>
     <use xlink:href="#DejaVuSans-13" transform="translate(7182.859375 0)"/>
-    <use xlink:href="#DejaVuSans-18" transform="translate(7246.484375 0)"/>
+    <use xlink:href="#DejaVuSans-16" transform="translate(7246.484375 0)"/>
    </g>
   </g>
   <g id="text_35">

@@ -177,13 +177,16 @@ def commitments_vs_cowos_and_revenue():
     po_x = po.value.iloc[-1] / po.value.iloc[0]
     rev_x = rev.value.iloc[-1] / rev.value.iloc[0]
     cw_x = cw.value.iloc[-1] / cw.value.iloc[0]
+    po_p = po.period.iloc[-1]
+    po_lbl = f"{po_p[:2]} {po_p[2:].replace('FY', 'FY20')}"
+    po_month = po.date.iloc[-1].strftime("%B %Y")
     c = Chart(
         id="03-commitments-vs-cowos-and-revenue",
         title=(f"NVIDIA's supply commitments grew {po_x:.0f}x since end-2023, vs {rev_x:.1f}x for revenue "
                f"and ~{cw_x:.0f}x for CoWoS"),
         subtitle="Index, end-2023 = 1: NVIDIA commitments and quarterly revenue (filings); CoWoS year-end capacity (dashed, Est.)",
         alt=(f"Log-scale index chart from end-2023 = 1. NVIDIA's purchase and supply commitments rose from ${po.value.iloc[0]:.1f}B "
-             f"(January 2024) to ${po.value.iloc[-1]:.0f}B (July 2026), {po_x:.0f} times; quarterly revenue rose from "
+             f"(January 2024) to ${po.value.iloc[-1]:.0f}B ({po_month}), {po_x:.0f} times; quarterly revenue rose from "
              f"${rev.value.iloc[0]:.1f}B to ${rev.value.iloc[-1]:.1f}B, {rev_x:.1f} times; estimated TSMC CoWoS capacity rose from "
              f"about {cw.value.iloc[0]:.0f}k to {cw.value.iloc[-1]:.0f}k wafers per month by end-2026, about {cw_x:.0f} times. "
              "Commitments outgrew physical packaging capacity because they now include multi-year memory and capacity contracts "
@@ -197,7 +200,7 @@ def commitments_vs_cowos_and_revenue():
     ax.plot(rev.date, rev.value / rev.value.iloc[0], color=INK["text"], lw=2.0, marker="s", markersize=5.5, zorder=3)
     ax.plot(cw.date, cw.value / cw.value.iloc[0], color="#256ABF", lw=2.0, ls="--", marker="D", markersize=6,
             markerfacecolor="white", zorder=3)
-    ax.annotate(f"Supply commitments {po_x:.1f}x\n(${po.value.iloc[-1]:.0f}B, Q2 FY2027)",
+    ax.annotate(f"Supply commitments {po_x:.1f}x\n(${po.value.iloc[-1]:.0f}B, {po_lbl})",
                 (po.date.iloc[-1], po_x), xytext=(8, -2), textcoords="offset points", fontsize=9, color=NV_DARK,
                 fontweight="bold", va="center")
     ax.annotate(f"CoWoS capacity {cw_x:.1f}x\n(~{cw.value.iloc[-1]:.0f}k wafers/month, Est.)",

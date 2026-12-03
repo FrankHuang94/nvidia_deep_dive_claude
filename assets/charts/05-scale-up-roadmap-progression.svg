@@ -4022,7 +4022,7 @@ z
    </g>
   </g>
   <g id="text_49">
-   <!-- Source: data from vendor specs compiled in interconnect_specs.csv [S259] [S200] [S260] [S261] [S205] [S262] …; chart by repo · As of 2026-11-05 -->
+   <!-- Source: data from vendor specs compiled in interconnect_specs.csv [S259] [S200] [S260] [S261] [S205] [S262] …; chart by repo · As of 2026-12-03 -->
    <g style="fill: #898781" transform="translate(11.232 446.186878) scale(0.082 -0.082)">
     <defs>
      <path id="DejaVuSans-59" d="M 191 3500 
@@ -4308,10 +4308,10 @@ z
     <use xlink:href="#DejaVuSans-19" transform="translate(7022.359375 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(7085.984375 0)"/>
     <use xlink:href="#DejaVuSans-14" transform="translate(7122.0625 0)"/>
-    <use xlink:href="#DejaVuSans-14" transform="translate(7185.6875 0)"/>
+    <use xlink:href="#DejaVuSans-15" transform="translate(7185.6875 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(7249.3125 0)"/>
     <use xlink:href="#DejaVuSans-13" transform="translate(7285.390625 0)"/>
-    <use xlink:href="#DejaVuSans-18" transform="translate(7349.015625 0)"/>
+    <use xlink:href="#DejaVuSans-16" transform="translate(7349.015625 0)"/>
    </g>
   </g>
   <g id="text_50">

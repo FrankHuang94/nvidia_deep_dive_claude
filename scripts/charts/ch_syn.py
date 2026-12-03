@@ -216,50 +216,51 @@ def syn_gross_margin_path_and_guide():
     g = f[(f.metric == "gross_margin_gaap_pct") & (f.period_type == "Q")].sort_values("period_end")
     g = g[g.period.str.match(r"Q\dFY(2[5-7])")]
     gd = load("x00_guidance.csv")
-    q3 = gd[(gd.period == "Q3FY27") & (gd.metric == "gross_margin_gaap_pct")].iloc[0]
     q4 = gd[(gd.period == "Q4FY27") & (gd.metric == "gross_margin_pct")].iloc[0]
     fy = gd[(gd.period == "FY2028") & (gd.metric == "gross_margin_pct")].iloc[0]
     actual = list(g.period)
-    labels = actual + ["Q3FY27", "Q4FY27", "Q1FY28", "Q2FY28", "Q3FY28", "Q4FY28"]
+    last = actual[-1]
+    last_lbl = f"{last[:2]} {last[2:].replace('FY', 'FY20')}"
+    labels = actual + ["Q4FY27", "Q1FY28", "Q2FY28", "Q3FY28", "Q4FY28"]
     x = np.arange(len(labels))
     xa = x[: len(actual)]
     c = Chart(
         id="00-gross-margin-path-and-guide",
-        title=(f"Gross margin is guided from {g.value.iloc[-1]:.0f}% to a {q4.low:.0f}–{q4.high:.0f}% trough in "
+        title=(f"Gross margin is guided from {g.value.iloc[-1]:.1f}% to a {q4.low:.0f}–{q4.high:.0f}% trough in "
                f"Q4 FY2027, then {fy.low:.0f}–{fy.high:.0f}% in FY2028"),
-        subtitle=("NVIDIA GAAP gross margin by fiscal quarter, % of revenue (Q1 FY2025–Q2 FY2027), with management's "
-                  "guidance range for Q3 FY2027 and outlook for Q4 FY2027 and FY2028"),
-        alt=("Line chart of NVIDIA's quarterly GAAP gross margin from Q1 FY2025 (78.4%) through the H20-charge "
-             "quarter Q1 FY2026 (60.5%) back to 75.0% in Q2 FY2027, followed by management guidance: 74% plus or "
-             "minus 0.5 points for Q3 FY2027, a 71-72% trough in Q4 FY2027 because memory costs run above plan, and "
-             "72-73% for FY2028 as price increases take effect. A dashed reference line at 65% marks chapter 18's "
-             "most probable bear outcome, a drift toward the mid-60s."),
+        subtitle=(f"NVIDIA GAAP gross margin by fiscal quarter, % of revenue (Q1 FY2025–{last_lbl}), with management's "
+                  "guidance range for Q4 FY2027 and outlook for FY2028"),
+        alt=(f"Line chart of NVIDIA's quarterly GAAP gross margin from Q1 FY2025 (78.4%) through the H20-charge "
+             f"quarter Q1 FY2026 (60.5%) back to {g.value.iloc[-1]:.1f}% in {last_lbl}, followed by management "
+             f"guidance: a {q4.low:.0f}-{q4.high:.0f}% trough in Q4 FY2027 because of the initial Rubin ramp and memory "
+             f"costs, and {fy.low:.0f}-{fy.high:.0f}% for FY2028 as price increases take effect. A dashed reference "
+             "line at 65% marks chapter 18's most probable bear outcome, a drift toward the mid-60s."),
         data=["financials.csv", "x00_guidance.csv"],
         chapters=CH + ["18"],
-        source="NVIDIA 8-Ks; Q2 FY2027 call as reported",
-        source_ids=sources_of(g) + ["S90085", "S18000", "S18027"],
+        source="NVIDIA 8-Ks; Q3 FY2027 release and call as reported",
+        source_ids=sources_of(g) + sources_of(gd[gd.period.isin(["Q4FY27", "FY2028"])]) + ["S18027"],
         note="Hatched = guidance/outlook; axis starts at 55% (break marked)",
     )
     fig, ax = c.figure(width=11.0, height=6.0)
     ax.plot(xa, g.value.values, color=NV, lw=2.2, marker="o", ms=6, zorder=4, label="Reported GAAP gross margin")
     for xi, v, p in zip(xa, g.value.values, actual):
-        if p in ("Q1FY25", "Q1FY26", "Q2FY27"):
+        if p in ("Q1FY25", "Q1FY26", last):
             ax.annotate(f"{v:.1f}%", (xi, v), xytext=(0, 9 if p != "Q1FY26" else -15), textcoords="offset points",
                         ha="center", fontsize=9, color=NV_DARK, fontweight="bold")
     ax.annotate("Q1 FY2026: $4.5B H20\nexport-licence charge", (xa[actual.index("Q1FY26")], 60.5),
                 xytext=(xa[actual.index("Q1FY26")] + 0.6, 57.2), fontsize=8.5, color=INK["text"])
-    i3, i4 = len(actual), len(actual) + 1
-    # Q3 guide: range bar + midpoint; Q4: range bar; FY2028: band over four quarters
-    for xi, lo, hi in ((i3, q3.low, q3.high), (i4, q4.low, q4.high)):
-        ax.bar(xi, hi - lo, bottom=lo, width=0.5, color=NV, alpha=0.55, hatch="///", edgecolor="#FFFFFF", zorder=3)
-    ax.plot([xa[-1], i3, i4], [g.value.iloc[-1], (q3.low + q3.high) / 2, (q4.low + q4.high) / 2], color=NV, lw=1.6,
-            ls=(0, (4, 3)), zorder=3, label="Guidance / outlook (midpoint)")
+    i4 = len(actual)
+    # Q4 guide: range bar; FY2028: band over four quarters
+    ax.bar(i4, q4.high - q4.low, bottom=q4.low, width=0.5, color=NV, alpha=0.55, hatch="///", edgecolor="#FFFFFF",
+           zorder=3)
+    ax.plot([xa[-1], i4], [g.value.iloc[-1], (q4.low + q4.high) / 2], color=NV, lw=1.6, ls=(0, (4, 3)), zorder=3,
+            label="Guidance / outlook (midpoint)")
     ax.fill_between([i4 + 0.6, x[-1] + 0.4], fy.low, fy.high, color=NV, alpha=0.35, hatch="///", edgecolor="#FFFFFF",
                     lw=0, zorder=2)
-    ax.text(i3, q3.high + 0.6, "Q3 guide\n74% ± 0.5", ha="center", va="bottom", fontsize=8.5, color=NV_DARK)
-    ax.text(i4, q4.low - 0.6, "Q4 trough\n71–72%", ha="center", va="top", fontsize=8.5, color=NV_DARK)
-    ax.text((i4 + 0.6 + x[-1] + 0.4) / 2, fy.high + 0.6, "FY2028 outlook 72–73%", ha="center", va="bottom",
-            fontsize=8.5, color=NV_DARK)
+    ax.text(i4, q4.low - 0.6, f"Q4 guide\n{q4.low:.0f}–{q4.high:.0f}%", ha="center", va="top", fontsize=8.5,
+            color=NV_DARK)
+    ax.text((i4 + 0.6 + x[-1] + 0.4) / 2, fy.high + 0.6, f"FY2028 outlook {fy.low:.0f}–{fy.high:.0f}%", ha="center",
+            va="bottom", fontsize=8.5, color=NV_DARK)
     ax.axhline(65, color=entity_color("AMD"), lw=1.2, ls=(0, (5, 4)), zorder=2)
     ax.text(5.3, 65.5, "Ch. 18 most probable bear outcome: drift toward the mid-60s (repo view)", fontsize=8.5,
             color=entity_color("AMD"), va="bottom")
@@ -275,16 +276,19 @@ def syn_gross_margin_path_and_guide():
 @register
 def syn_thesis_in_five_numbers():
     t = load("x00_thesis_metrics.csv").sort_values("thesis_no")
+    r3, r4 = (t[t.thesis_no == n].iloc[0] for n in (3, 4))
     c = Chart(
         id="00-thesis-in-five-numbers",
-        title=("The thesis in five numbers: 20× rack throughput, 2.3× from software alone, $279B of supply, "
-               "15× more stakes, and rivals still gaining"),
+        title=(f"The thesis in five numbers: 20× rack throughput, 2.3× from software alone, ${r3.after_value:.0f}B of "
+               f"supply, {r4.after_value / r4.before_value:.0f}× more stakes, and rivals still gaining"),
         subtitle="One then-vs-now pair per thesis point; each panel has its own units and scale",
         alt=("Five small bar-chart panels, one per thesis point. 1: DeepSeek-R1 tokens per second per GPU at 50 "
              "tokens/s per user rise from about 308 on H200 to about 6,261 on a GB300 NVL72 rack, about 20 times. "
              "2: software alone lifted a B200 from about 2,000 to 4,600 tokens/s per GPU between February and May "
-             "2025, 2.3 times. 3: supply and capacity commitments rose from $119B to $279B in one quarter. 4: NVIDIA's "
-             "private equity stakes rose from $3.4B (January 2025) to $51.2B (July 2026), about 15 times. 5: "
+             f"2025, 2.3 times. 3: supply and capacity commitments rose from ${r3.before_value:.0f}B ({r3.before_label}) "
+             f"to ${r3.after_value:.0f}B ({r3.after_label}). 4: NVIDIA's private equity stakes rose from "
+             f"${r4.before_value:.1f}B ({r4.before_label}) to ${r4.after_value:.1f}B ({r4.after_label}), about "
+             f"{r4.after_value / r4.before_value:.0f} times. 5: "
              "Broadcom's AI revenue rose from about 12% of NVIDIA's data-center revenue (2024-25 average) to about "
              "19% in calendar Q3 2026."),
         data=["x00_thesis_metrics.csv"],

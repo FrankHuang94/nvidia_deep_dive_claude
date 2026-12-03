@@ -1,5 +1,9 @@
 # 2026 fact sheet (orchestrator research, verified by web search on 2026-11-05)
 
+> **Superseded in part (2026-12-03).** The December refresh fact sheet, [2026-12-refresh.md](2026-12-refresh.md),
+> wins wherever the two disagree (latest quarter, guidance, supply commitments, equity stakes, valuation,
+> governance, China export status and competitor news). This file is kept as the 2026-11-05 baseline.
+
 Shared baseline of the most volatile 2026 facts for all chapter authors. Cite the `S9xxxx` ids (registered in
 `sources/registry/S90000-orchestrator-research.csv`). Confidence tags follow the style guide:
 🟢 company-confirmed · 🟡 credible reporting · 🔴 speculative / unresolved. Where sources conflict, the conflict

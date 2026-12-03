@@ -3026,7 +3026,7 @@ z
    </g>
   </g>
   <g id="text_60">
-   <!-- Source: data from DeepSeek DeepEP README v1.2.1 (GitHub) [S5005]; chart by repo · As of 2026-11-05 -->
+   <!-- Source: data from DeepSeek DeepEP README v1.2.1 (GitHub) [S5005]; chart by repo · As of 2026-12-03 -->
    <g style="fill: #898781" transform="translate(9.504 367.937278) scale(0.082 -0.082)">
     <defs>
      <path id="DejaVuSans-36" d="M 3425 4513 
@@ -3216,10 +3216,10 @@ z
     <use xlink:href="#DejaVuSans-19" transform="translate(4849.578125 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(4913.203125 0)"/>
     <use xlink:href="#DejaVuSans-14" transform="translate(4949.28125 0)"/>
-    <use xlink:href="#DejaVuSans-14" transform="translate(5012.90625 0)"/>
+    <use xlink:href="#DejaVuSans-15" transform="translate(5012.90625 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(5076.53125 0)"/>
     <use xlink:href="#DejaVuSans-13" transform="translate(5112.609375 0)"/>
-    <use xlink:href="#DejaVuSans-18" transform="translate(5176.234375 0)"/>
+    <use xlink:href="#DejaVuSans-16" transform="translate(5176.234375 0)"/>
    </g>
   </g>
  </g>

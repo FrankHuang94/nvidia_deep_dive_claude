@@ -3086,7 +3086,7 @@ z
    </g>
   </g>
   <g id="text_23">
-   <!-- Source: data from DeepSeek-V3 config and DeepEP (GitHub); NVIDIA specs; repo model [S5006] [S34007] [S5004] [S32009] [S5005] [S205] …; chart by repo · As of 2026-11-05 -->
+   <!-- Source: data from DeepSeek-V3 config and DeepEP (GitHub); NVIDIA specs; repo model [S5006] [S34007] [S5004] [S32009] [S5005] [S205] …; chart by repo · As of 2026-12-03 -->
    <g style="fill: #898781" transform="translate(9.504 375.139348) scale(0.078317 -0.078317)">
     <defs>
      <path id="DejaVuSans-13af" d="M 3431 3500 
@@ -3375,10 +3375,10 @@ z
     <use xlink:href="#DejaVuSans-19" transform="translate(8462.015625 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(8525.640625 0)"/>
     <use xlink:href="#DejaVuSans-14" transform="translate(8561.71875 0)"/>
-    <use xlink:href="#DejaVuSans-14" transform="translate(8625.34375 0)"/>
+    <use xlink:href="#DejaVuSans-15" transform="translate(8625.34375 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(8688.96875 0)"/>
     <use xlink:href="#DejaVuSans-13" transform="translate(8725.046875 0)"/>
-    <use xlink:href="#DejaVuSans-18" transform="translate(8788.671875 0)"/>
+    <use xlink:href="#DejaVuSans-16" transform="translate(8788.671875 0)"/>
    </g>
   </g>
  </g>

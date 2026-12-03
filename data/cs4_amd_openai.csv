@@ -1,7 +1,7 @@
 record_type,period,entity,metric,value,unit,confidence,source_id,notes
 dc_revenue,2026-Q1,AMD,revenue_data_center,5.78,USD_B,confirmed,S24009,Quarter ended 2026-03-28; +57% y/y; extends the AMD rows in peer_financials.csv (2023-Q1 to 2025-Q4)
 dc_revenue,2026-Q2,AMD,revenue_data_center,6.7,USD_B,confirmed,S543,Quarter ended 2026-06-27; +107% y/y
-dc_revenue,2026-Q3,AMD,revenue_data_center,8.55,USD_B,estimate,S542;S450,Repo calc: AMD reported +97% y/y on Q3 2025's $4.341B; the dollar figure was not in the snippets seen
+dc_revenue,2026-Q3,AMD,revenue_data_center,8.546,USD_B,confirmed,S91030,AMD Q3 2026 release (+97% y/y); refresh 2026-12
 share_price,2025-10-03,AMD,close_usd,164.67,USD_per_share,confirmed,S24001,Last close before the OpenAI announcement; market cap $267.23B
 share_price,2025-10-06,AMD,close_usd,203.70,USD_per_share,estimate,S24001;S24002,Repo calc: $164.67 x 1.237 (reported +23.7% close on announcement day)
 share_price,2026-09-21,AMD,close_usd,612.46,USD_per_share,reported,S24005,First close above the $600 hurdle reported; market value above $1T

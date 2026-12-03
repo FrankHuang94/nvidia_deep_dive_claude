@@ -10,6 +10,7 @@ import matplotlib.pyplot as plt
 from matplotlib.colors import to_rgba
 from matplotlib.lines import Line2D
 
+from style import AS_OF  # noqa: E402
 from style import (Chart, GEN_PAST, INK, NV, NV_DARK, entity_color, load, register,
                    sources_of)
 
@@ -85,7 +86,7 @@ def _year_axis(ax, x0=2024, x1=2029):
     ax.set_xticks(range(x0, x1 + 1))
     ax.grid(axis="x", color=INK["grid"], linewidth=0.7)
     ax.grid(axis="y", visible=False)
-    ax.axvline(when("2026-11-05"), color=INK["text"], lw=1.0, ls="--", zorder=1)
+    ax.axvline(when(AS_OF), color=INK["text"], lw=1.0, ls="--", zorder=1)
 
 
 def _find(df, vendor, product_prefix):
@@ -210,7 +211,7 @@ def roadmap_gantt_nvidia():
     ax.set_yticklabels(list(reversed(labels)), fontsize=8.8)
     ax.set_ylim(-0.75, nrow - 0.35)
     _year_axis(ax)
-    ax.text(when("2026-11-05") + 0.03, nrow - 0.5, "today", fontsize=7.5, color=INK["text"])
+    ax.text(when(AS_OF) + 0.03, nrow - 0.5, "today", fontsize=7.5, color=INK["text"])
     handles = [mpatches.Patch(facecolor=v["fc"], edgecolor=v["ec"], hatch=v["hatch"], label=v["label"])
                for k, v in STATUS_STYLE.items() if k != "cancelled"]
     handles += [Line2D([], [], marker="o", ls="", color=CONF_DOT[k], label=CONF_TXT[k])
@@ -245,7 +246,7 @@ def _gantt_plotly(c, rows, x_end):
             seen.add(rec.status)
     fig.update_layout(barmode="overlay", xaxis=dict(range=[2024, 2029], dtick=1, title="Year"),
                       yaxis=dict(autorange="reversed"), legend=dict(orientation="h", y=-0.15))
-    fig.add_vline(x=when("2026-11-05"), line_dash="dash", line_color=INK["text"])
+    fig.add_vline(x=when(AS_OF), line_dash="dash", line_color=INK["text"])
     c.save_plotly(fig, height=640)
 
 
@@ -333,7 +334,7 @@ def roadmap_by_layer_small_multiples():
          Line2D([], [], marker="o", ls="", mfc="white", mec=NV, mew=1.6, ms=8, label="Roadmap"),
          Line2D([], [], marker="X", ls="", mfc=NV, mec=NV, ms=9, label="Delayed (reported)"),
          Line2D([], [], marker="x", ls="", mfc=NV, mec=NV, ms=8, label="Cancelled"),
-         Line2D([], [], color=INK["text"], ls="--", label="Today (2026-11-05)")]
+         Line2D([], [], color=INK["text"], ls="--", label=f"Today ({AS_OF})")]
     lax.legend(handles=h, loc="center left", fontsize=9.5, frameon=False, title="Marker = status; colour = vendor",
                title_fontsize=9.5)
     fig.subplots_adjust(hspace=0.55, wspace=0.18)

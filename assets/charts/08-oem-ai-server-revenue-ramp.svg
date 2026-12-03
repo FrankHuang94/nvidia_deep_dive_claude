@@ -3059,7 +3059,7 @@ z
    </g>
   </g>
   <g id="text_26">
-   <!-- Source: data from Dell and Supermicro results as reported [S8502] [S8503] [S8500] [S8504]; chart by repo · As of 2026-11-05 -->
+   <!-- Source: data from Dell and Supermicro results as reported [S8502] [S8503] [S8500] [S8504]; chart by repo · As of 2026-12-03 -->
    <g style="fill: #898781" transform="translate(9.504 396.391678) scale(0.082 -0.082)">
     <defs>
      <path id="DejaVuSans-1d" d="M 750 794 
@@ -3245,10 +3245,10 @@ z
     <use xlink:href="#DejaVuSans-19" transform="translate(5936.515625 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(6000.140625 0)"/>
     <use xlink:href="#DejaVuSans-14" transform="translate(6036.21875 0)"/>
-    <use xlink:href="#DejaVuSans-14" transform="translate(6099.84375 0)"/>
+    <use xlink:href="#DejaVuSans-15" transform="translate(6099.84375 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(6163.46875 0)"/>
     <use xlink:href="#DejaVuSans-13" transform="translate(6199.546875 0)"/>
-    <use xlink:href="#DejaVuSans-18" transform="translate(6263.171875 0)"/>
+    <use xlink:href="#DejaVuSans-16" transform="translate(6263.171875 0)"/>
    </g>
   </g>
   <g id="text_27">

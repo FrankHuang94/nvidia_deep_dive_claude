@@ -2938,7 +2938,7 @@ z
    </g>
   </g>
   <g id="text_32">
-   <!-- Source: data from SemiAnalysis InferenceX public-API history snapshot [S621] [S622]; chart by repo · As of 2026-11-05 -->
+   <!-- Source: data from SemiAnalysis InferenceX public-API history snapshot [S621] [S622]; chart by repo · As of 2026-12-03 -->
    <g style="fill: #898781" transform="translate(9.504 424.846078) scale(0.082 -0.082)">
     <defs>
      <path id="DejaVuSans-1d" d="M 750 794 
@@ -3132,10 +3132,10 @@ z
     <use xlink:href="#DejaVuSans-19" transform="translate(5583 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(5646.625 0)"/>
     <use xlink:href="#DejaVuSans-14" transform="translate(5682.703125 0)"/>
-    <use xlink:href="#DejaVuSans-14" transform="translate(5746.328125 0)"/>
+    <use xlink:href="#DejaVuSans-15" transform="translate(5746.328125 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(5809.953125 0)"/>
     <use xlink:href="#DejaVuSans-13" transform="translate(5846.03125 0)"/>
-    <use xlink:href="#DejaVuSans-18" transform="translate(5909.65625 0)"/>
+    <use xlink:href="#DejaVuSans-16" transform="translate(5909.65625 0)"/>
    </g>
   </g>
  </g>

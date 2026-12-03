@@ -9,7 +9,7 @@ broadcom_trajectory,NVIDIA,FY2024,data_center_revenue,47.525,reported,confirmed,
 broadcom_trajectory,NVIDIA,FY2025,data_center_revenue,115.186,reported,confirmed,S416;S2,"Fiscal year to late January 2025 (financials.csv)"
 broadcom_trajectory,NVIDIA,FY2026,data_center_revenue,193.7,reported,confirmed,S1;S402,"Fiscal year to 2026-01-25 (financials.csv)"
 field_scale,Broadcom,FY2026,ai_semiconductor_revenue,58.0,management estimate (Q4 guided),reported,S15501,"Custom XPUs (~73% of AI revenue in Q3 FY2026) plus AI networking"
-field_scale,Marvell,Q2FY2027 x4,data_center_revenue_annualised,8.68,repo annualisation,estimate,S15504,"Q2 FY2027 data-center revenue ~$2.17B x 4; includes optics DSPs, switching and storage as well as custom XPUs"
+field_scale,Marvell,Q3FY2027 x4,data_center_revenue_annualised,10.6,repo annualisation,estimate,S91075,"Q3 FY2027 data-center revenue $2.65B x 4 (refresh 2026-12); includes optics DSPs, switching and storage as well as custom XPUs"
 field_scale,MediaTek,CY2026,ai_asic_revenue_target,2.0,company target (reported),reported,S2518,"Raised from $1B (Feb 2026) to $2B (Apr 2026); customer widely reported as Google (TPU)"
 field_scale,GUC,CY2025,total_revenue,1.07,repo conversion,estimate,S15508,"NT$34.14B converted at ~32 NT$/US$ (repo assumption); all products, not only AI"
 field_scale,Alchip,CY2025,total_revenue,0.99,reported,reported,S15506,"FY2025 revenue ~$992M vs ~$1.6B in 2024; HPC/AI ~83%"

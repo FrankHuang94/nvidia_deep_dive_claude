@@ -18,3 +18,6 @@ Lightmatter,2024-10-16,4.4,private round,photonic interconnect,,confirmed,S2510,
 Graphcore,2020-12,2.77,private round,IPU (bulk-synchronous),,reported,S15519,"2020 valuation"
 Graphcore,2024-07-12,0.6,acquisition,IPU (bulk-synchronous),SoftBank,reported,S15519,"~$600M reported; below the ~$700M raised"
 Celestial AI,2026-02-02,3.25,acquisition,photonic memory fabric,Marvell,confirmed,S2513,"Upfront consideration; plus earn-outs"
+Etched,2026-08-18,21.0,private round,transformer-only ASIC,,reported,S91058,Series D $700M led by Jane Street (TechCrunch); refresh 2026-12
+Groq,2026-08,3.5,private round,SRAM LPU,,reported,S91056,~$3.15B pre / ~$3.5B post on a $350M Series A after the NVIDIA licence deal; seeking $8B pre-money in Nov 2026 (not closed)
+Fractile,2026-11-11,7.0,private round,DRAM stacked on logic,,reported,S91057,$720M Series C at a reported ~$7B; no chip shipped yet

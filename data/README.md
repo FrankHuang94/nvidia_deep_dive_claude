@@ -996,7 +996,7 @@ figures), `inception` (`inception_members`; the 2025 row is a secondary, PitchBo
 `period,period_end,metric,value,unit,confidence,source_id,notes`
 
 NVIDIA's equity securities in US$ B: `non_marketable_equity` (FY2025 and FY2026 from the FY2026 10-K roll-forward;
-Q1/Q2 FY2027 from 10-Q readings), `marketable_equity`, `lockedup_public_equity`, `equity_purchases_half_year`,
+Q1/Q2 FY2027 from 10-Q readings; Q3 FY2027 ~$65.5B as reported by the press, refresh 2026-12), `marketable_equity`, `lockedup_public_equity`, `equity_purchases_half_year`,
 `net_equity_gains_quarter`, `further_equity_commitments`. The ~$99B total is a press aggregation of three balance-sheet lines.
 
 ### l13_ai_factory_model.csv (scenario inputs)
@@ -1290,9 +1290,9 @@ cap (`estimate`). Used by `18-pjm-capacity-price`.
 ### x18_valuation_scenarios.csv (one row per scenario, plus one reference row)
 `scenario,order,kind,fy2028_revenue_usd_b,gross_margin_pct,net_margin_pct,net_income_usd_b,market_cap_usd_t,pe,implied_perpetual_growth_pct,confidence,source_id,notes`
 
-Repo arithmetic (`speculative`): FY2027E revenue $410B (Q1 + Q2 reported, Q3 guide, Q4E $124B); FY2028 revenue under
-four paths; net income = revenue × net margin; P/E = market cap ($5.5T, midpoint of late-August and early-October 2026
-reports) ÷ net income; implied perpetual growth = 9 % cost of equity − 1/(P/E). `kind = reference` holds the S&P 500
+Repo arithmetic (`speculative`): FY2027E revenue $424B (Q1–Q3 reported plus the $130B Q4 guide, refresh 2026-12);
+FY2028 revenue under four paths (guide delivered = the ~75 % preliminary outlook from the Q3 FY2027 call); net income =
+revenue × net margin; P/E = market cap (~$3.8T at the 2026-12-01 close, ~24.0B shares) ÷ net income; implied perpetual growth = 9 % cost of equity − 1/(P/E). `kind = reference` holds the S&P 500
 forward P/E (April 2026). Used by `18-implied-pe-scenarios`.
 
 ## Chapter 15 part B — custom-ASIC houses, Intel, Qualcomm, inference start-ups, China (`x15_*.csv` below; charts in `scripts/charts/ch_x15b.py`; sources S15500–S15550)
@@ -1399,9 +1399,9 @@ cannot drift from them (InferenceX throughput, TensorRT-LLM release gains, 10-Q 
 Broadcom-to-NVIDIA revenue ratio computed as in chart `02-broadcom-ai-vs-nvidia-dc`).
 
 ### x00_guidance.csv (one row per guided or outlook item)
-`period,period_type,metric,low,high,unit,kind,confidence,source_id,notes` — management guidance from the Q2 FY2027 report and
-call: Q3 FY2027 revenue and gross margin (`guidance`), the Q4 FY2027 gross-margin trough and FY2028 gross margin and revenue
-growth (`outlook`, as reported). `low`/`high` bound the stated range; a point outlook has `low = high`. GAAP and non-GAAP gross
+`period,period_type,metric,low,high,unit,kind,confidence,source_id,notes` — management guidance: Q3 FY2027 revenue and gross
+margin from the Q2 FY2027 report (kept as history), Q4 FY2027 revenue and gross margin from the Q3 FY2027 report
+(`guidance`), and FY2028 gross margin and revenue growth from the Q3 FY2027 call (`outlook`, as reported). `low`/`high` bound the stated range; a point outlook has `low = high`. GAAP and non-GAAP gross
 margin differ by about 0.1 point since Q1 FY2027, so `gross_margin_pct` rows are comparable with GAAP history.
 
 ## Chapter 19 — implications for Qualcomm (`x19_*.csv`, charts in `scripts/charts/ch_x19.py`; sources S19001–S19005 plus reused ids; public information only)

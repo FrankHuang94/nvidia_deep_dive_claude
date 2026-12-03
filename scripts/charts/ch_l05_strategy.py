@@ -11,6 +11,7 @@ import pandas as pd
 from matplotlib.lines import Line2D
 from matplotlib.patches import Patch, Rectangle
 
+from style import AS_OF  # noqa: E402
 from style import (Chart, GEN_PAST, INK, NV, VERDICT_COLORS, entity_color, hatch_future, load, register,
                    sources_of)
 
@@ -241,7 +242,7 @@ def open_standards_time_to_silicon():
             ax.scatter([r.t], [i], marker=mk, s=95, facecolor="white" if hollow else col, edgecolor=col,
                        linewidth=2, zorder=3)
         # duration label
-        asof = pd.Timestamp("2026-11-05")
+        asof = pd.Timestamp(AS_OF)
         if len(sub) == 1:
             ax.plot([sub.t.iloc[0], asof], [i, i], color=INK["base"], lw=2, ls=(0, (1, 2)), zorder=1)
             span = (asof - sub.t.iloc[0]).days / 30.44
@@ -255,8 +256,8 @@ def open_standards_time_to_silicon():
     ax.set_yticklabels(tracks, fontsize=9.2)
     ax.set_ylim(len(tracks) - 0.5, -0.6)
     ax.set_xlim(pd.Timestamp("2021-10-01"), pd.Timestamp("2028-01-31"))
-    ax.axvline(pd.Timestamp("2026-11-05"), color=INK["muted"], lw=1, ls=":")
-    ax.text(pd.Timestamp("2026-11-20"), -0.45, "as of 2026-11-05", fontsize=8, color=INK["muted"], va="center")
+    ax.axvline(pd.Timestamp(AS_OF), color=INK["muted"], lw=1, ls=":")
+    ax.text(pd.Timestamp(AS_OF) + pd.Timedelta(days=15), -0.45, f"as of {AS_OF}", fontsize=8, color=INK["muted"], va="center")
     ax.grid(axis="x", color=INK["grid"], lw=0.8)
     ax.grid(axis="y", visible=False)
     handles = [Line2D([0], [0], marker=v[0], color="none", markerfacecolor=v[1], markeredgecolor=v[1], markersize=8,

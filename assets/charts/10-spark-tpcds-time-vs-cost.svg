@@ -2919,7 +2919,7 @@ z
    </g>
   </g>
   <g id="text_36">
-   <!-- Source: data from AWS Labs data-on-eks benchmark [S10020]; chart by repo · As of 2026-11-05 -->
+   <!-- Source: data from AWS Labs data-on-eks benchmark [S10020]; chart by repo · As of 2026-12-03 -->
    <g style="fill: #898781" transform="translate(9.3312 382.164478) scale(0.082 -0.082)">
     <defs>
      <path id="DejaVuSans-3e" d="M 550 4863 
@@ -3056,10 +3056,10 @@ z
     <use xlink:href="#DejaVuSans-19" transform="translate(4438.34375 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(4501.96875 0)"/>
     <use xlink:href="#DejaVuSans-14" transform="translate(4538.046875 0)"/>
-    <use xlink:href="#DejaVuSans-14" transform="translate(4601.671875 0)"/>
+    <use xlink:href="#DejaVuSans-15" transform="translate(4601.671875 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(4665.296875 0)"/>
     <use xlink:href="#DejaVuSans-13" transform="translate(4701.375 0)"/>
-    <use xlink:href="#DejaVuSans-18" transform="translate(4765 0)"/>
+    <use xlink:href="#DejaVuSans-16" transform="translate(4765 0)"/>
    </g>
   </g>
   <g id="text_37">

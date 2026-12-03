@@ -3463,7 +3463,7 @@ z
    </g>
   </g>
   <g id="text_28">
-   <!-- Source: data from repo model (Est.) on Primer P2 inputs [S3000] [S32006] [S32002] [S33003] [S32004] [S33007]; chart by repo · As of 2026-11-05 -->
+   <!-- Source: data from repo model (Est.) on Primer P2 inputs [S3000] [S32006] [S32002] [S33003] [S32004] [S33007]; chart by repo · As of 2026-12-03 -->
    <g style="fill: #898781" transform="translate(9.072 424.846078) scale(0.082 -0.082)">
     <defs>
      <path id="DejaVuSans-36" d="M 3425 4513 
@@ -3704,10 +3704,10 @@ z
     <use xlink:href="#DejaVuSans-19" transform="translate(6995.5625 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(7059.1875 0)"/>
     <use xlink:href="#DejaVuSans-14" transform="translate(7095.265625 0)"/>
-    <use xlink:href="#DejaVuSans-14" transform="translate(7158.890625 0)"/>
+    <use xlink:href="#DejaVuSans-15" transform="translate(7158.890625 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(7222.515625 0)"/>
     <use xlink:href="#DejaVuSans-13" transform="translate(7258.59375 0)"/>
-    <use xlink:href="#DejaVuSans-18" transform="translate(7322.21875 0)"/>
+    <use xlink:href="#DejaVuSans-16" transform="translate(7322.21875 0)"/>
    </g>
   </g>
   <g id="text_29">

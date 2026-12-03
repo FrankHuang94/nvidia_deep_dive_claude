@@ -12,6 +12,7 @@ import pandas as pd
 from matplotlib.lines import Line2D
 from matplotlib.patches import Patch, Rectangle
 
+from style import AS_OF  # noqa: E402
 from style import Chart, INK, NV, VERDICT_COLORS, entity_color, load, register, sources_of
 
 VERD = "l06_competitor_verdicts.csv"
@@ -154,8 +155,8 @@ def switch_generation_race():
     ax.set_yticks(yticks, ylabels, fontsize=8.8)
     ax.set_ylim(y - 0.4, -0.7)
     ax.set_xlim(pd.Timestamp("2021-10-01"), pd.Timestamp("2028-03-31"))
-    ax.axvline(pd.Timestamp("2026-11-05"), color=INK["base"], lw=1, ls=":")
-    ax.text(pd.Timestamp("2026-11-20"), -0.45, "as of\n2026-11-05", fontsize=8, color=INK["muted"], va="top")
+    ax.axvline(pd.Timestamp(AS_OF), color=INK["base"], lw=1, ls=":")
+    ax.text(pd.Timestamp(AS_OF) + pd.Timedelta(days=15), -0.45, f"as of\n{AS_OF}", fontsize=8, color=INK["muted"], va="top")
     ax.grid(axis="x")
     ax.grid(axis="y", visible=False)
     handles = [Line2D([], [], marker="o", ls="", markerfacecolor="white", markeredgecolor=INK["text"], markersize=8,
@@ -190,8 +191,8 @@ def networking_attach_per_compute():
         subtitle="Data Center networking ÷ compute revenue by fiscal quarter (US$ per US$; networking incl. NVLink switches); hatched = estimate",
         alt=(f"Bar chart of NVIDIA networking revenue per dollar of compute revenue by quarter: about ${first.attach:.2f} in "
              f"{first.period} (estimate), falling to ${lo.attach:.2f} in {lo.period} as Blackwell compute ramped ahead of its "
-             f"networking, then recovering to ${last.attach:.2f} in {last.period} (estimate: $17.5B networking vs $71.5B "
-             "compute) as NVLink switch trays, Spectrum-X Ethernet and 800G InfiniBand shipped with GB200/GB300 racks. "
+             f"networking, then recovering to ${last.attach:.2f} in {last.period} (estimate: ${last.revenue_dc_networking:.1f}B "
+             f"networking vs ${last.revenue_dc_compute:.1f}B compute) as NVLink switch trays, Spectrum-X Ethernet and 800G InfiniBand shipped with GB200/GB300 racks. "
              "Networking includes NVLink scale-up switches, so this is not a pure scale-out attach rate."),
         data=[FIN], chapters=["06", "13"], source="NVIDIA CFO commentary and filings; repo calculation",
         source_ids=sources_of(fin[fin.period.isin(w.period) & fin.metric.isin(["revenue_dc_networking",
@@ -335,11 +336,14 @@ def networking_deal_values():
     mel = d[d.target.eq("Mellanox")].value_usd_m.item()
     jun = d[d.target.eq("Juniper Networks")].value_usd_m.item()
     optics = d[d.acquirer.eq("NVIDIA") & d.target.str.contains("Lumentum|Coherent")].value_usd_m.sum()
+    lum = d[d.acquirer.eq("Marvell") & d.target.eq("Lumentum")].value_usd_m.item()
     c = Chart(
         id="06-networking-deal-values",
-        title=(f"Mellanox (${mel/1000:.1f}B) built NVIDIA's network franchise; its 2026 laser stakes add ${optics/1000:.0f}B"),
-        subtitle="Disclosed or reported deal value, US$ millions (log scale), networking, optics and interconnect deals 2019–2026",
-        alt=(f"Log-scale horizontal bar chart of networking deals: HPE-Juniper ${jun/1000:.0f}B (2024 announced), "
+        title=(f"Marvell's ~${lum/1000:.0f}B Lumentum bid dwarfs Mellanox (${mel/1000:.1f}B); NVIDIA's own laser stakes total ${optics/1000:.0f}B"),
+        subtitle="Disclosed or reported deal value, US$ millions (log scale), networking, optics and interconnect deals 2019–2026 (Marvell–Lumentum is pending)",
+        alt=(f"Log-scale horizontal bar chart of networking deals: Marvell's all-stock bid for Lumentum at ~${lum/1000:.0f}B "
+             "enterprise value (announced November 2026, pending, close expected H1 2028), "
+             f"HPE-Juniper ${jun/1000:.0f}B (2024 announced), "
              f"NVIDIA-Mellanox ${mel/1000:.1f}B (2019), Marvell-Celestial AI ~$3.25B upfront (2025), Qualcomm-Alphawave "
              f"~$2.4B (2025), NVIDIA's $2B stakes in each of Lumentum, Coherent and Marvell (2026), AMD-Pensando $1.9B "
              "(2022) and NVIDIA's ~$0.9B Enfabrica acquihire (2025); NVIDIA-Cumulus (2020) and Marvell-Innovium (2021) "
@@ -363,11 +367,17 @@ def networking_deal_values():
             if r.value_usd_m >= 1000 else f"~${r.value_usd_m:,.0f}M"
         if stake:
             txt += " stake"
-        ax.text(r.value_usd_m * 1.12, yi, txt, va="center", fontsize=9, color=INK["title"])
+        if r.status == "pending":
+            txt += " EV, pending"
+        if r.value_usd_m > 50000:  # too long for the axis: label inside the bar
+            ax.text(r.value_usd_m / 1.15, yi, txt, va="center", ha="right", fontsize=9, color=INK["title"],
+                    bbox=dict(boxstyle="round,pad=0.2", fc="white", ec="none"))
+        else:
+            ax.text(r.value_usd_m * 1.12, yi, txt, va="center", fontsize=9, color=INK["title"])
     ax.set_yticks(y, d.label, fontsize=8.8)
     ax.set_ylim(-0.7, len(d) - 0.4)
     ax.set_xscale("log")
-    ax.set_xlim(100, 60000)
+    ax.set_xlim(100, max(60000, d.value_usd_m.max() * 1.6))
     ax.grid(axis="x")
     ax.grid(axis="y", visible=False)
     handles = [Patch(color=NV, label="NVIDIA"), Patch(color=entity_color("amd"), label="AMD"),

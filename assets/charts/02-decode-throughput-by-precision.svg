@@ -2520,7 +2520,7 @@ z
    </g>
   </g>
   <g id="text_35">
-   <!-- Source: data from repo roofline model [S2021] [S32006] [S32025] [S33013] [S33002] [S35011] …; chart by repo · As of 2026-11-05 -->
+   <!-- Source: data from repo roofline model [S2021] [S32006] [S32025] [S33013] [S33002] [S35011] …; chart by repo · As of 2026-12-03 -->
    <g style="fill: #898781" transform="translate(9.072 417.732478) scale(0.082 -0.082)">
     <defs>
      <path id="DejaVuSans-36" d="M 3425 4513 
@@ -2780,10 +2780,10 @@ z
     <use xlink:href="#DejaVuSans-19" transform="translate(6227.59375 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(6291.21875 0)"/>
     <use xlink:href="#DejaVuSans-14" transform="translate(6327.296875 0)"/>
-    <use xlink:href="#DejaVuSans-14" transform="translate(6390.921875 0)"/>
+    <use xlink:href="#DejaVuSans-15" transform="translate(6390.921875 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(6454.546875 0)"/>
     <use xlink:href="#DejaVuSans-13" transform="translate(6490.625 0)"/>
-    <use xlink:href="#DejaVuSans-18" transform="translate(6554.25 0)"/>
+    <use xlink:href="#DejaVuSans-16" transform="translate(6554.25 0)"/>
    </g>
   </g>
   <g id="text_36">

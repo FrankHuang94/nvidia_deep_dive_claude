@@ -1884,7 +1884,7 @@ z
    </g>
   </g>
   <g id="text_22">
-   <!-- Alphabet, Amazon and Meta first guided ~$505B of 2026 capex, 4.0× their $127B in 2022; guides have since risen to ~$558B -->
+   <!-- Alphabet, Amazon and Meta first guided ~$505B of 2026 capex, 4.0× their $127B in 2022; guides have since risen to ~$560B -->
    <g style="fill: #0b0b0b" transform="translate(8.64 13.8846) scale(0.100292 -0.100292)">
     <defs>
      <path id="DejaVuSans-Bold-f" d="M 653 1209 
@@ -2237,8 +2237,8 @@ z
     <use xlink:href="#DejaVuSans-Bold-61" transform="translate(6647.703125 0)"/>
     <use xlink:href="#DejaVuSans-Bold-7" transform="translate(6731.5 0)"/>
     <use xlink:href="#DejaVuSans-Bold-18" transform="translate(6801.078125 0)"/>
-    <use xlink:href="#DejaVuSans-Bold-18" transform="translate(6870.65625 0)"/>
-    <use xlink:href="#DejaVuSans-Bold-1b" transform="translate(6940.234375 0)"/>
+    <use xlink:href="#DejaVuSans-Bold-19" transform="translate(6870.65625 0)"/>
+    <use xlink:href="#DejaVuSans-Bold-13" transform="translate(6940.234375 0)"/>
     <use xlink:href="#DejaVuSans-Bold-25" transform="translate(7009.8125 0)"/>
    </g>
   </g>
@@ -2694,7 +2694,7 @@ z
    </g>
   </g>
   <g id="text_24">
-   <!-- Source: data from company 10-Ks and outlooks [S455] [S460] [S456] [S461] [S457] [S462] …; chart by repo · As of 2026-11-05 -->
+   <!-- Source: data from company 10-Ks and outlooks [S455] [S460] [S456] [S461] [S457] [S462] …; chart by repo · As of 2026-12-03 -->
    <g style="fill: #898781" transform="translate(8.64 410.618878) scale(0.082 -0.082)">
     <defs>
      <path id="DejaVuSans-1d" d="M 750 794 
@@ -2958,14 +2958,14 @@ z
     <use xlink:href="#DejaVuSans-19" transform="translate(6000.015625 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(6063.640625 0)"/>
     <use xlink:href="#DejaVuSans-14" transform="translate(6099.71875 0)"/>
-    <use xlink:href="#DejaVuSans-14" transform="translate(6163.34375 0)"/>
+    <use xlink:href="#DejaVuSans-15" transform="translate(6163.34375 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(6226.96875 0)"/>
     <use xlink:href="#DejaVuSans-13" transform="translate(6263.046875 0)"/>
-    <use xlink:href="#DejaVuSans-18" transform="translate(6326.671875 0)"/>
+    <use xlink:href="#DejaVuSans-16" transform="translate(6326.671875 0)"/>
    </g>
   </g>
   <g id="text_25">
-   <!-- Latest 2026 guide midpoints (Jul–Oct 2026): Big 3 ~$558B -->
+   <!-- Latest 2026 guide midpoints (Jul–Oct 2026): Big 3 ~$560B -->
    <g style="fill: #898781" transform="translate(470.819406 398.926078) scale(0.082 -0.082)">
     <defs>
      <path id="DejaVuSans-Oblique-2f" d="M 1075 4666 
@@ -3689,45 +3689,6 @@ L 1209 4666
 L 3719 4666 
 z
 " transform="scale(0.015625)"/>
-     <path id="DejaVuSans-Oblique-1b" d="M 2847 1416 
-Q 2847 1769 2600 1992 
-Q 2353 2216 1953 2216 
-Q 1466 2216 1148 1923 
-Q 831 1631 831 1184 
-Q 831 828 1073 618 
-Q 1316 409 1728 409 
-Q 2219 409 2533 693 
-Q 2847 978 2847 1416 
-z
-M 3169 3591 
-Q 3169 3888 2950 4069 
-Q 2731 4250 2369 4250 
-Q 1941 4250 1664 4009 
-Q 1388 3769 1388 3406 
-Q 1388 3094 1605 2903 
-Q 1822 2713 2181 2713 
-Q 2613 2713 2891 2961 
-Q 3169 3209 3169 3591 
-z
-M 2741 2456 
-Q 3094 2322 3281 2050 
-Q 3469 1778 3469 1394 
-Q 3469 747 2969 328 
-Q 2469 -91 1678 -91 
-Q 1006 -91 609 239 
-Q 213 569 213 1119 
-Q 213 1619 553 2008 
-Q 894 2397 1441 2503 
-Q 1113 2616 941 2852 
-Q 769 3088 769 3425 
-Q 769 3991 1239 4370 
-Q 1709 4750 2431 4750 
-Q 3034 4750 3414 4442 
-Q 3794 4134 3794 3659 
-Q 3794 3247 3511 2923 
-Q 3228 2600 2741 2456 
-z
-" transform="scale(0.015625)"/>
     </defs>
     <use xlink:href="#DejaVuSans-Oblique-2f"/>
     <use xlink:href="#DejaVuSans-Oblique-44" transform="translate(55.71875 0)"/>
@@ -3782,8 +3743,8 @@ z
     <use xlink:href="#DejaVuSans-Oblique-61" transform="translate(2526.515625 0)"/>
     <use xlink:href="#DejaVuSans-Oblique-7" transform="translate(2610.3125 0)"/>
     <use xlink:href="#DejaVuSans-Oblique-18" transform="translate(2673.9375 0)"/>
-    <use xlink:href="#DejaVuSans-Oblique-18" transform="translate(2737.5625 0)"/>
-    <use xlink:href="#DejaVuSans-Oblique-1b" transform="translate(2801.1875 0)"/>
+    <use xlink:href="#DejaVuSans-Oblique-19" transform="translate(2737.5625 0)"/>
+    <use xlink:href="#DejaVuSans-Oblique-13" transform="translate(2801.1875 0)"/>
     <use xlink:href="#DejaVuSans-Oblique-25" transform="translate(2864.8125 0)"/>
    </g>
   </g>
