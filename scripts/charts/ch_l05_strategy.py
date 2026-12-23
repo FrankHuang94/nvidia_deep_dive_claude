@@ -59,7 +59,7 @@ def scale_up_competitor_heatmap():
                "3.0 TB/s per GPU"),
         subtitle="Repo verdict for each scale-up rival vs NVIDIA Vera Rubin NVL72 (NVLink 6) on five dimensions; cell = verdict letter + key fact",
         alt=(f"Heatmap of six scale-up rivals against NVIDIA's Vera Rubin NVL72 on five dimensions. On domain size "
-             f"{lead['Domain size']} of {n} lead (Google TPU pods 9,216-9,600 chips, Huawei 384 to 8,192, AWS 144, UALink spec "
+             f"{lead['Domain size']} of {n} lead (Google TPU pods 9,216-9,600 chips, Huawei 384 to an announced 8,192, AWS 144, UALink spec "
              "1,024, Ethernet 512) while AMD Helios ties at 72. On bandwidth per accelerator only AMD Helios leads (3.6 vs "
              "3.0 TB/s); Google, AWS and Huawei trail. UALink, Ethernet scale-up and AMD lead on openness. On maturity "
              "UALink, Huawei's Atlas 950 and Helios trail, while Google's optical-switched pods have run since 2021."),
@@ -146,7 +146,7 @@ def scale_up_domain_vs_bandwidth():
         alt=(f"Scatter plot of scale-up domains. Switched all-to-all designs sit at 72-384 accelerators: NVIDIA GB200 NVL72 "
              f"(1.8 TB/s), Vera Rubin NVL72 ({vr.bw:.1f} TB/s), AMD Helios (3.6 TB/s), AWS Trn3 (144 chips, 2.0 TB/s), Huawei "
              f"CloudMatrix 384 (0.78 TB/s) and the roadmap Kyber NVL144 (3.6 TB/s). Torus designs reach 9,216 chips (Google "
-             f"Ironwood, {tpu.bw:.1f} TB/s) and 9,600 (TPU 8t, 2.4 TB/s), and Huawei's Atlas 950 targets 8,192 at 2.0 TB/s. "
+             f"Ironwood, {tpu.bw:.1f} TB/s) and 9,600 (TPU 8t, 2.4 TB/s), and Huawei's Atlas 950 was announced at 8,192 (its product page lists up to 1,024) at 2.0 TB/s. "
              "Eight-device meshes (MI355X, Gaudi 3) sit at 1.1-1.2 TB/s."),
         data=[IC], chapters=["05", "15"], source="vendor specs compiled in interconnect_specs.csv",
         source_ids=sources_of(d), note="Hollow = announced / roadmap",

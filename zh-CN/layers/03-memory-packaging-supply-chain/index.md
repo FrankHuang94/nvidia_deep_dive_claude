@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/03-memory-packaging-supply-chain/index.md "English original")为准。
 
-<sub>共 12 层中的第 03 层 · 高带宽内存（HBM）、CoWoS 封装，以及把二者转化为可交付 GPU 的供应承诺 · 约 7 分钟阅读 · 最近核实：2026-12-03</sub>
+<sub>共 12 层中的第 03 层 · 高带宽内存（HBM）、CoWoS 封装，以及把二者转化为可交付 GPU 的供应承诺 · 约 7 分钟阅读 · 最近核实：2026-12-23</sub>
 
 ## ⚡ 要点速览
 
@@ -11,7 +11,7 @@
 - **HBM 是 GPU 中最昂贵的部件：** 约占 B200 制造成本的 45%（估计，Epoch AI）[[S35020]](../../../sources/bibliography.md#s35020)；从 GB300 到 Vera Rubin，内存占 [NVL72](../../glossary.md#nvl72) 机架成本的比重由约 9% 升至约 26%（估计）[[S330]](../../../sources/bibliography.md#s330)[[S332]](../../../sources/bibliography.md#s332)。
 - **[HBM4](../../glossary.md#hbm4) 改变了产品形态：** 2,048 位总线 [[S369]](../../../sources/bibliography.md#s369)，以及采用逻辑工艺、通常由台积电（TSMC）制造的基础裸片（base die）[[S3007]](../../../sources/bibliography.md#s3007)[[S3011]](../../../sources/bibliography.md#s3011)。🟢 Rubin 的 HBM4 标称带宽为 19.2 TB/s，低于此前的 22 [[S90006]](../../../sources/bibliography.md#s90006)[[S33007]](../../../sources/bibliography.md#s33007)。
 - **封装是第二道关口。** 🟡 从 2023 年底到 2026 年底，台积电 [CoWoS](../../glossary.md#cowos) 产能由每月约 15k 片晶圆增至约 115k 片（估计），英伟达（NVIDIA）预订了 2026 年约 60% 的晶圆 [[S379]](../../../sources/bibliography.md#s379)。
-- **英伟达把现金转化为配额。** 截至 Q3 FY2027，供应与产能承诺达到 $390B，较上一季度的 $279B [[S407]](../../../sources/bibliography.md#s407) 大幅上升，主要为多年期内存采购 🟡（依据电话会摘要；10-Q 尚未核对）[[S91005]](../../../sources/bibliography.md#s91005)[[S91006]](../../../sources/bibliography.md#s91006)；为配合 Rubin 量产爬坡，库存升至 $39.7B [[S91027]](../../../sources/bibliography.md#s91027)。
+- **英伟达把现金转化为配额。** 截至 Q3 FY2027，供应与产能承诺达到 $390B，较上一季度的 $279B [[S407]](../../../sources/bibliography.md#s407) 大幅上升，主要用于内存与制造，其中 $203B 于 FY2028 到期 🟢（10-Q）[[S92002]](../../../sources/bibliography.md#s92002)[[S92003]](../../../sources/bibliography.md#s92003)；为配合 Rubin 量产爬坡，库存升至 $39.7B [[S91027]](../../../sources/bibliography.md#s91027)。
 - **最大弱点：** 英伟达与竞争对手向同样的三家厂商采购 HBM。AMD 的 MI455X 搭载 432 GB、23.3 TB/s，而 Rubin 为 288 GB、19.2 TB/s，容量约为其 1.5 倍、带宽约为其 1.2 倍 [[S144]](../../../sources/bibliography.md#s144)[[S90093]](../../../sources/bibliography.md#s90093)[[S33007]](../../../sources/bibliography.md#s33007)。固定承诺也使英伟达成为冲击的缓冲垫，$4.5B 的 H20 减值即为例证 [[S414]](../../../sources/bibliography.md#s414)。
 
 ![英伟达各代 GPU 的 HBM 带宽柱状图：P100 0.73 TB/s、V100 0.9、A100 2.0、H100 3.35、H200 4.8、B200 与 B300 均为 8、Rubin 19.2 TB/s（2026 年末由 22 TB/s 的发布目标下调），2027 年路线图上的 Rubin Ultra 约 32 TB/s；从 P100 到 Rubin 增长 26 倍。](../../../assets/charts/03-hbm-bandwidth-per-gpu.svg)
@@ -132,6 +132,6 @@ mindmap
 - [**S90006**](../../../sources/bibliography.md#s90006) TweakTown, *Nvidia cuts Vera Rubin's memory bandwidth by up to 26% and AMD's Helios now leads in memory bandwidth*, 2026-10. [Link](https://www.tweaktown.com/news/114304/nvidia-cuts-vera-rubins-memory-bandwidth-by-up-to-26-percent-and-amds-helios-now-leads-in-memory-bandwidth/index.html)
 - [**S90093**](../../../sources/bibliography.md#s90093) Tom's Hardware, *AMD takes the wraps off its Instinct MI455X AI accelerator: CDNA 5 and Helios rack-scale architecture*, 2026. [Link](https://www.tomshardware.com/pc-components/gpus/amd-takes-the-wraps-off-its-instinct-mi455x-ai-accelerator-cdna-5-and-helios-rack-scale-architecture-combine-to-take-the-fight-to-nvidia-in-the-data-center)
 - [**S91001**](../../../sources/bibliography.md#s91001) NVIDIA Newsroom, *NVIDIA Announces Financial Results for Third Quarter Fiscal 2027*, 2026-11-17. [Link](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027)
-- [**S91005**](../../../sources/bibliography.md#s91005) Carrying Value (Substack), *Nvidia's Quarter: A First Read, While We Wait for the 10-Q*, 2026-11-18. [Link](https://carryingvalue.substack.com/p/nvidias-quarter-a-first-read-while)
-- [**S91006**](../../../sources/bibliography.md#s91006) BigGo Finance, *NVIDIA Q3 FY2027 Earnings: $115.8B Revenue and Guidance (summary of call)*, 2026-11-17. [Link](https://finance.biggo.com/news/US_NVDA_2026-11-17)
 - [**S91027**](../../../sources/bibliography.md#s91027) MarketScreener (copy of NVIDIA CFO commentary) (Colette Kress), *NVIDIA: Third Quarter 2027 CFO Commentary*, 2026-11-17. [Link](https://www.marketscreener.com/news/nvidia-third-quarter-2027-cfo-commentary-ce785edcdc81f420)
+- [**S92002**](../../../sources/bibliography.md#s92002) U.S. SEC (EDGAR), *NVIDIA Form 10-Q for the quarter ended October 25, 2026 (Q3 FY2027)*, 2026-12-09. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm)
+- [**S92003**](../../../sources/bibliography.md#s92003) U.S. SEC (EDGAR), *NVIDIA 10-Q Q3 FY2027 - Note: Commitments and Contingencies (XBRL page R17)*, 2026-12-09. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/R17.htm)

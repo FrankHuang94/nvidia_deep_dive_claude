@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../case-studies/CS4-amd-openai-and-the-second-source.md "English original")为准。
 
-<sub>案例研究 · 阅读约 14 分钟 · 最后核实：2026-12-03</sub>
+<sub>案例研究 · 阅读约 14 分钟 · 最后核实：2026-12-23</sub>
 
 ## ⚡ 要点速览
 
@@ -12,8 +12,8 @@
 - **市场认为交易具有增值效应：** AMD 股价在公告当天收涨约 23.7 % [[S24002]](../../sources/bibliography.md#s24002)，在 $267B 市值基础上增加约 $63B（本资料库计算）。按交易前股价计算，该认股权证价值约 $26B，对应 AMD 约 9.9 % 的股份 [[S24001]](../../sources/bibliography.md#s24001)。
 - **折扣是或有的，且具有反身性：** 按报道的最后一批 $600 股价门槛计算，全部归属的认股权证价值约 $96B，与 OpenAI 6 GW AMD 硬件账单的估计值大致相当（估计约 $90B，🔴 本资料库情景）。AMD 股价于 2026-09-21 首次收于 $600 以上 [[S24005]](../../sources/bibliography.md#s24005)[[S13507]](../../sources/bibliography.md#s13507)。
 - **OpenAI 构建的是一个供应商组合，而非单一的第二供应商：** 与博通（Broadcom）合作的 10 GW 定制加速器 [[S174]](../../sources/bibliography.md#s174)、来自 Cerebras 的最多 750 MW [[S11523]](../../sources/bibliography.md#s11523)、自 2025 年起租用并据报道将采购的谷歌（Google）TPU 🟡 [[S24007]](../../sources/bibliography.md#s24007)[[S24008]](../../sources/bibliography.md#s24008)、自 2027 年起约 2 GW 的 AWS Trainium [[S91081]](../../sources/bibliography.md#s91081)，而英伟达仍是压舱石。
-- **已被证实的（2026 年 12 月）：** AMD 的 [Helios](../glossary.md#amd-helios) 机架已投产，首批出货约在 2026 年第三季度末 [[S90020]](../../sources/bibliography.md#s90020)。AMD 与 Meta 签订了相同结构的协议 [[S24004]](../../sources/bibliography.md#s24004)。AMD 数据中心收入在 2026 年第三季度同比增长 97 %，达到创纪录的 $8.5B [[S542]](../../sources/bibliography.md#s542)[[S91030]](../../sources/bibliography.md#s91030)。AMD 表示，OpenAI 和另外四家客户已在首批 Helios 机架上运行工作负载 [[S91030]](../../sources/bibliography.md#s91030)；TensorWave 已签约自 2027 年上半年起为 OpenAI 提供 457 MW 的 MI455X 算力 [[S91032]](../../sources/bibliography.md#s91032)。
-- **尚未被证实的：** OpenAI 的大规模 MI450 部署直到 2026 年第四季度才开始 🟢 [[S90021]](../../sources/bibliography.md#s90021)。没有任何一批认股权证公开归属 [[S24005]](../../sources/bibliography.md#s24005)。2023 年初至 2026 年第三季度，英伟达数据中心收入相对 AMD 的领先倍数从 3.3 倍扩大到约 12.6 倍（本资料库根据财报计算）[[S450]](../../sources/bibliography.md#s450)[[S91030]](../../sources/bibliography.md#s91030)[[S91002]](../../sources/bibliography.md#s91002)。
+- **已被证实的（2026 年 12 月）：** AMD 的 [Helios](../glossary.md#amd-helios) 机架已投产；AMD 首席财务官称，MI450 系列已于 2026 年第三季度开始量产出货，第四季度将大幅爬坡 🟡 [[S90020]](../../sources/bibliography.md#s90020)[[S92155]](../../sources/bibliography.md#s92155)。AMD 与 Meta 签订了相同结构的协议 [[S24004]](../../sources/bibliography.md#s24004)。AMD 数据中心收入在 2026 年第三季度同比增长 97 %，达到创纪录的 $8.5B [[S542]](../../sources/bibliography.md#s542)[[S91030]](../../sources/bibliography.md#s91030)。AMD 表示，OpenAI 和另外四家客户已在首批 Helios 机架上运行工作负载 [[S91030]](../../sources/bibliography.md#s91030)；TensorWave 已签约自 2027 年上半年起为 OpenAI 提供 457 MW 的 MI455X 算力 [[S91032]](../../sources/bibliography.md#s91032)。
+- **尚未被证实的：** OpenAI 的大规模 MI450 部署直到 2026 年第四季度才开始 🟢 [[S90021]](../../sources/bibliography.md#s90021)，截至 2026-12-23 其首个吉瓦仍未确认完成部署。没有任何一批认股权证公开归属 [[S24005]](../../sources/bibliography.md#s24005)。2023 年初至 2026 年第三季度，英伟达数据中心收入相对 AMD 的领先倍数从 3.3 倍扩大到约 12.6 倍（本资料库根据财报计算）[[S450]](../../sources/bibliography.md#s450)[[S91030]](../../sources/bibliography.md#s91030)[[S91002]](../../sources/bibliography.md#s91002)。
 
 ![折线图：行权价 $0.01、对应 1.6 亿股 AMD 股票的认股权证，按交易前股价 $164.67（2025-10-03）计算价值约 $26B，首日上涨约 24% 后为 $33B，按报道的最后一批 $600 门槛计算为 $96B，按 2026-09-21 收盘价 $612.46 计算为 $98B。阴影带表示本资料库对 OpenAI 6 GW AMD 硬件支出的假设：$60B 至 $120B（基准 $90B）。股价超过约 $562 时，全部归属的认股权证价值将与基准情景的硬件账单相当；归属还需要全部 6 GW 完成部署。](../../assets/charts/CS4-warrant-value-vs-hardware-spend.svg)
 
@@ -52,14 +52,14 @@ timeline
 
 **交易条款。** OpenAI 承诺在多代产品上部署最多 6 GW 的 AMD Instinct GPU，首批为 2026 年下半年的 1 GW MI450 [[S24000]](../../sources/bibliography.md#s24000)。作为回报，AMD 发行一份认股权证，可按每股 $0.01 认购最多 1.6 亿股 AMD 股票，期限五年 [[S24003]](../../sources/bibliography.md#s24003)。这约占 AMD 交易前约 16.23 亿股的 9.9 %（本资料库根据 $164.67 股价对应的 $267.23B 市值计算 [[S24001]](../../sources/bibliography.md#s24001)）。第一批随首个吉瓦部署而归属。后续各批需要更多吉瓦完成部署、AMD 股价达到逐级提高的目标（据报道最后一批为 $600），以及 OpenAI 的技术和商业里程碑 [[S13507]](../../sources/bibliography.md#s13507)[[S24003]](../../sources/bibliography.md#s24003)。AMD CFO 表示，该交易将带来“数百亿美元”的收入，并将显著增厚非 GAAP 每股收益 [[S24000]](../../sources/bibliography.md#s24000)。媒体估计在数年内最高可达 $100B [[S24010]](../../sources/bibliography.md#s24010)。就连英伟达 CEO 也称这一结构“很聪明” [[S24011]](../../sources/bibliography.md#s24011)。
 
-这是一种[以股权换产能（equity-for-capacity）](../glossary.md#equity-for-capacity)的结构，而且与英伟达的结构正好相反。英伟达是*买入客户的股权*：它向 OpenAI 提供现金，而在批评者看来，这些现金又以 GPU 订单的形式回流（[循环融资](../glossary.md#circular-financing)）。AMD 则是*把自己的股权给客户*：OpenAI 按全价购买芯片，但若其大规模部署且 AMD 股价上涨，即可获得 AMD 股票。一周后宣布的博通 10 GW 项目则完全没有披露任何厂商出资。OpenAI 设计芯片，博通负责联合开发并供应机架 [[S174]](../../sources/bibliography.md#s174)。
+这是一种[以股权换产能（equity-for-capacity）](../glossary.md#equity-for-capacity)的结构，而且与英伟达的结构正好相反。英伟达是*买入客户的股权*：它向 OpenAI 提供现金，而在批评者看来，这些现金又以 GPU 订单的形式回流（[循环融资](../glossary.md#circular-financing)）。AMD 则是*把自己的股权给客户*：OpenAI 按全价购买芯片，但若其大规模部署且 AMD 股价上涨，即可获得 AMD 股票。一周后宣布的博通 10 GW 项目在宣布时没有披露任何厂商出资，不过《金融时报》如今报道称博通将为这些芯片的融资兜底 🟡 [[S92153]](../../sources/bibliography.md#s92153)。OpenAI 设计芯片，博通负责联合开发并供应机架 [[S174]](../../sources/bibliography.md#s174)。
 
 | 交易（日期） | 产能 | 厂商出资 | 是否与部署挂钩？ | 状态（2026 年 12 月） |
 |---|---|---|---|---|
 | 英伟达意向书（2025-09-22） | 10 GW | 最多 $100B，逐步支付 | 是，按 GW | 🟡 2026 年 2 月搁置 [[S90016]](../../sources/bibliography.md#s90016) |
 | 英伟达股权投资（2026 年 2 月） | — | 在 OpenAI 融资轮中投资约 $30B | 否 | 🟡 据报道已达成 [[S90015]](../../sources/bibliography.md#s90015)[[S13526]](../../sources/bibliography.md#s13526) |
-| AMD 认股权证（2025-10-06） | 6 GW | 1.6 亿股 AMD 股票，行权价 $0.01 | 是，另附股价门槛 | 🟢 生效中；首个 GW 于 2026 年下半年 [[S24000]](../../sources/bibliography.md#s24000) |
-| 博通（2025-10-13） | 10 GW | 未披露 | — | 🟢 2026 年下半年至 2029 年部署 [[S174]](../../sources/bibliography.md#s174)；OpenAI 正洽谈向 SB Energy 租用约 300 MW 用于部署这些芯片 🟡 [[S91098]](../../sources/bibliography.md#s91098) |
+| AMD 认股权证（2025-10-06） | 6 GW | 1.6 亿股 AMD 股票，行权价 $0.01 | 是，另附股价门槛 | 🟢 生效中；首个 GW 应于 2026 年下半年部署 [[S24000]](../../sources/bibliography.md#s24000)，尚未确认完成 |
+| 博通（2025-10-13） | 10 GW | 签约时未披露；《金融时报》报道称将提供融资兜底 🟡 [[S92153]](../../sources/bibliography.md#s92153) | — | 🟢 2026 年下半年至 2029 年部署 [[S174]](../../sources/bibliography.md#s174)；OpenAI 正洽谈向 SB Energy 租用约 300 MW 用于部署这些芯片 🟡 [[S91098]](../../sources/bibliography.md#s91098) |
 | Cerebras（2026-01-14） | 最多 750 MW | 无（约 $10B 采购） | — | 🟡 有报道 [[S11523]](../../sources/bibliography.md#s11523) |
 | AMD 向 Meta 发行的认股权证（2026-02-24） | 6 GW | 1.6 亿股 AMD 股票，行权价 $0.01 | 是，另附 $600 门槛 | 🟢 首个 GW 于 2026 年下半年 [[S24004]](../../sources/bibliography.md#s24004) |
 
@@ -107,17 +107,17 @@ flowchart TD
 
 ## 3. 结果（用数据说话）
 
-截至 2026-12-03，即签约约 14 个月后，这个第二供应商**已经建成，但尚未在 OpenAI 的规模上得到验证**。
+截至 2026-12-23，即签约 14 个多月后，这个第二供应商**已经建成，但尚未在 OpenAI 的规模上得到验证**。
 
 | 事项 | 状态 | 来源 |
 |---|---|---|
 | Helios（72 × MI455X、EPYC Venice、Pensando 网卡）于 2026-07-23 发布 | 🟢 已确认 | [[S538]](../../sources/bibliography.md#s538)[[S539]](../../sources/bibliography.md#s539) |
-| Helios 已投产；首批出货约在 2026 年第三季度末；AMD 称 Anthropic、Meta、微软、OpenAI 和 OCI 已在首批机架上运行工作负载 | 🟢/🟡 | [[S90020]](../../sources/bibliography.md#s90020)[[S90021]](../../sources/bibliography.md#s90021)[[S91030]](../../sources/bibliography.md#s91030) |
+| Helios 已投产；MI450 系列自 2026 年第三季度起量产出货；AMD 称 Anthropic、Meta、微软、OpenAI 和 OCI 已在首批机架上运行工作负载 | 🟢/🟡 | [[S90020]](../../sources/bibliography.md#s90020)[[S90021]](../../sources/bibliography.md#s90021)[[S91030]](../../sources/bibliography.md#s91030)[[S92155]](../../sources/bibliography.md#s92155) |
 | AMD 数据中心收入：2026 年第一季度 $5.8B（+57 %），第二季度 $6.7B（+107 %），第三季度 $8.546B（+97 %）；第四季度收入指引约 $17B ± 3 % | 🟢 已确认 | [[S24009]](../../sources/bibliography.md#s24009)[[S543]](../../sources/bibliography.md#s543)[[S542]](../../sources/bibliography.md#s542)[[S91030]](../../sources/bibliography.md#s91030) |
 | 与 Meta 签订相同的认股权证结构（6 GW） | 🟢 已确认 | [[S24004]](../../sources/bibliography.md#s24004) |
 | Anthropic：最多 2 GW 的 MI450 级 Helios；AMD 拟投资最多 $5B；Anthropic 的 S-1 列有 Helios 供货，但无固定金额 | 🟢/🟡 | [[S538]](../../sources/bibliography.md#s538)[[S9538]](../../sources/bibliography.md#s9538)[[S91096]](../../sources/bibliography.md#s91096) |
 | AMD 股价突破 $600 门槛（2026-09-21 收盘价 $612.46；市值超过 $1T） | 🟡 有报道 | [[S24005]](../../sources/bibliography.md#s24005) |
-| OpenAI 大规模部署 MI450，2026 年第四季度延续至 2027 年 | 🟡 待定 | [[S90021]](../../sources/bibliography.md#s90021) |
+| OpenAI 大规模部署 MI450，2026 年第四季度延续至 2027 年；首个 1 GW 未确认完成部署 | 🟡 待定 | [[S90021]](../../sources/bibliography.md#s90021)[[S92155]](../../sources/bibliography.md#s92155) |
 | TensorWave–OpenAI：为期六年、457 MW 的 MI455X/Helios 算力，2027 年上半年首批交付（该合作框架下首家公开的新兴云服务商；未说明是否计入 6 GW） | 🟢 2026-11-16 签约 | [[S91032]](../../sources/bibliography.md#s91032) |
 | 任何一批认股权证已归属或行权 | 🔴 未披露 | [[S24005]](../../sources/bibliography.md#s24005) |
 | Azure：首个 Helios 机架已在实验室通电，用于验证（2026-11-23）；计划规模化部署，但无数量或日期 | 🟢 验证阶段 | [[S90024]](../../sources/bibliography.md#s90024)[[S91092]](../../sources/bibliography.md#s91092) |
@@ -183,7 +183,7 @@ quadrantChart
 1. **以股权换产能有两种方向。** 厂商可以买入客户的股权（英伟达 → OpenAI、Anthropic），也可以把自己的股权给客户（AMD → OpenAI、Meta）。前者动用现金并增加资产负债表风险。后者以稀释为代价，且只有在发行方股票是一种强势“货币”时才奏效：AMD 股价在交易第一年内从约 $165 涨至约 $612 [[S24001]](../../sources/bibliography.md#s24001)[[S24005]](../../sources/bibliography.md#s24005)。股价门槛让发行方在其股东获益最多时付出最多。
 2. **将价值与部署而非签约挂钩。** 英伟达最初的意向书和 AMD 的认股权证都按已部署的吉瓦付酬。这使激励保持一致，但也让标题数字（最多 $100B；最多 1.6 亿股）成为上限而非期望值。应为每一批次的概率建模。
 3. **第二供应商的硬约束依次是软件、机架和迭代节奏。** AMD 的芯片在纸面上与英伟达旗鼓相当。其差距在于首日模型支持和机架级现场经验。能够弥补这些差距的资产，例如可移植编译器和运行时，或机架集成团队（ZT Systems，$4.9B [[S8527]](../../sources/bibliography.md#s8527)），对挑战者而言可能比再多一款芯片更有价值。
-4. **客户集中是一把双刃剑。** OpenAI、Meta 和 Anthropic 合计可能吸收 AMD 最多 14 GW 的产能 [[S24000]](../../sources/bibliography.md#s24000)[[S24004]](../../sources/bibliography.md#s24004)[[S538]](../../sources/bibliography.md#s538)。这证明了 AMD 的实力，但也将 AMD 2027–2028 年的收入与三家买家的融资状况绑在一起。
+4. **客户集中是一把双刃剑。** OpenAI、Meta 和 Anthropic 合计可能吸收 AMD 最多 14 GW 的产能 [[S24000]](../../sources/bibliography.md#s24000)[[S24004]](../../sources/bibliography.md#s24004)[[S538]](../../sources/bibliography.md#s538)。这证明了 AMD 的实力，但也将 AMD 2027–2028 年的收入与三家买家的融资状况绑在一起，而 OpenAI 已在 12 月将最新一轮融资缩减至最多 $20B 🟡 [[S92243]](../../sources/bibliography.md#s92243)。
 
 ## 🎯 企业发展视角
 
@@ -272,3 +272,6 @@ quadrantChart
 - [**S91092**](../../sources/bibliography.md#s91092) AMD Newsroom, *Microsoft Running Workload Validation with AMD Helios Rackscale Solution*, 2026-11-23. [Link](https://newsroom.amd.com/news/microsoft-running-workload-validation-amd-helios-rackscale-solution/)
 - [**S91096**](../../sources/bibliography.md#s91096) U.S. SEC (EDGAR), *Anthropic, PBC Form S-1/A (Amendment No. 3)*, 2026-11-17. [Link](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm)
 - [**S91098**](../../sources/bibliography.md#s91098) Investing.com, *OpenAI in talks to place custom chips in SB Energy data center*, 2026-12-01. [Link](https://za.investing.com/news/stock-market-news/openai-in-talks-to-place-custom-chips-in-sb-energy-data-center-the-information-93CH-4604968)
+- [**S92153**](../../sources/bibliography.md#s92153) 24/7 Wall St., *Broadcom Is Reportedly Co-Signing OpenAI's Chip Bill*, 2026-12-21. [Link](https://247wallst.com/investing/2026/12/21/broadcom-is-reportedly-co-signing-openais-chip-bill/)
+- [**S92155**](../../sources/bibliography.md#s92155) Investing.com, *AMD at Barclays tech conference: AI demand outruns supply*, 2026-12-09. [Link](https://www.investing.com/news/transcripts/amd-at-barclays-tech-conference-ai-demand-outruns-supply-93CH-5077160)
+- [**S92243**](../../sources/bibliography.md#s92243) Fortune, *OpenAI struggles to close funding round*, 2026-12-16. [Link](https://fortune.com/2026/12/16/openai-struggles-to-close-funding-round-investors-anthropic-ipo/)

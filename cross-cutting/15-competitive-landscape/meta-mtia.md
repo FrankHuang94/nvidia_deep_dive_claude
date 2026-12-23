@@ -1,13 +1,13 @@
 # Meta MTIA — the in-house hedge of NVIDIA's biggest self-builder
 
-<sub>Cross-cutting 15 · Competitive landscape · MTIA v1 to MTIA 500, Rivos, Meta's AMD, TPU and NVIDIA deals · ~13 min read · Last verified: 2026-12-03</sub>
+<sub>Cross-cutting 15 · Competitive landscape · MTIA v1 to MTIA 500, Rivos, Meta's AMD, TPU and NVIDIA deals · ~13 min read · Last verified: 2026-12-23</sub>
 
 ## ⚡ The Executive Take
 
 - **MTIA began as a recommendation chip.** [MTIA](../../glossary.md#mtia) v1 (2023) and v2 (2024) were small, low-power chips with LPDDR5 memory, built to rank ads and feeds: v2 delivered 177 TFLOPS [BF16](../../glossary.md#bf16) at 90 W with 128 GB at ~0.2 TB/s [[S159]](../../sources/bibliography.md#s159)[[S160]](../../sources/bibliography.md#s160).
 - **2026 turned it into an HBM-class inference line.** Meta announced four generations on a ~six-month cadence: MTIA 300 (in production), 400, 450 and 500 (2027). MTIA 500 lists up to 27.6 TB/s of [HBM](../../glossary.md#hbm) and 10 [PFLOPS](../../glossary.md#flops) [FP8](../../glossary.md#fp8) (🟢 announced; 🟡 press spec tables) [[S15003]](../../sources/bibliography.md#s15003)[[S15002]](../../sources/bibliography.md#s15002)[[S561]](../../sources/bibliography.md#s561). Broadcom's MTIA partnership was extended through 2029, starting at more than 1 GW [[S91095]](../../sources/bibliography.md#s91095).
 - **Meta is buying silicon talent.** It acquired RISC-V start-up Rivos (October 2025, terms undisclosed, ~$2B value reported) to speed up MTIA (🟡) [[S15004]](../../sources/bibliography.md#s15004)[[S4518]](../../sources/bibliography.md#s4518).
-- **Meta is also a top buyer of everyone else.** In 2026 it committed to "millions" of NVIDIA Blackwell and Rubin GPUs plus Grace CPUs [[S4006]](../../sources/bibliography.md#s4006), up to 6 GW of AMD Instinct with a 160M-share warrant [[S24004]](../../sources/bibliography.md#s24004), and a multibillion-dollar rental of Google TPUs (🟡) [[S90025]](../../sources/bibliography.md#s90025); it is now reported near a five-year ~375 MW TPU lease from Crux AI plus a similar Google Cloud deal, unsigned (🟡) [[S91089]](../../sources/bibliography.md#s91089). Its 2026 capex guide, narrowed in October, is $135–145B [[S12518]](../../sources/bibliography.md#s12518)[[S91094]](../../sources/bibliography.md#s91094).
+- **Meta is also a top buyer of everyone else.** In 2026 it committed to "millions" of NVIDIA Blackwell and Rubin GPUs plus Grace CPUs [[S4006]](../../sources/bibliography.md#s4006), up to 6 GW of AMD Instinct with a 160M-share warrant [[S24004]](../../sources/bibliography.md#s24004), and a multibillion-dollar rental of Google TPUs (🟡) [[S90025]](../../sources/bibliography.md#s90025); it is now reported near a five-year ~375 MW TPU lease from Crux AI plus a similar Google Cloud deal, still unsigned on 2026-12-23 (🟡) [[S91089]](../../sources/bibliography.md#s91089)[[S92183]](../../sources/bibliography.md#s92183). Its 2026 capex guide, narrowed in October, is $135–145B [[S12518]](../../sources/bibliography.md#s12518)[[S91094]](../../sources/bibliography.md#s91094).
 - **It owns the software layer others lack.** Meta created [PyTorch](../../glossary.md#pytorch); MTIA's compiler is built on TorchInductor, [Triton](../../glossary.md#triton) and MLIR, and Meta co-developed TorchTPU with Google [[S9028]](../../sources/bibliography.md#s9028)[[S553]](../../sources/bibliography.md#s553).
 - **Weakness:** MTIA is internal only and still small next to Meta's GPU fleet; MTIA 300 has ~32% of Rubin's memory bandwidth and ~7% of its dense FP8 (repo calculation) [[S15014]](../../sources/bibliography.md#s15014).
 
@@ -81,7 +81,7 @@ flowchart LR
 |---|---|---|---|
 | NVIDIA | Multiyear: millions of Blackwell and Rubin GPUs; standalone Grace CPUs at scale, Vera to follow; Spectrum-X Ethernet | 🟢 | [[S4006]](../../sources/bibliography.md#s4006)[[S4519]](../../sources/bibliography.md#s4519)[[S6009]](../../sources/bibliography.md#s6009) |
 | AMD | Up to 6 GW of Instinct, custom MI450-based part first; warrant for up to 160M shares | 🟢 | [[S24004]](../../sources/bibliography.md#s24004) |
-| Google | Multibillion-dollar Ironwood rental; talks to buy TPUs for its own sites; near a five-year ~375 MW lease from Crux AI (Google–Blackstone) plus a similar Google Cloud deal, unsigned | 🟡 | [[S90025]](../../sources/bibliography.md#s90025)[[S91089]](../../sources/bibliography.md#s91089) |
+| Google | Multibillion-dollar Ironwood rental; talks to buy TPUs for its own sites; near a five-year ~375 MW lease from Crux AI (Google–Blackstone) plus a similar Google Cloud deal, still unsigned | 🟡 | [[S90025]](../../sources/bibliography.md#s90025)[[S91089]](../../sources/bibliography.md#s91089)[[S92183]](../../sources/bibliography.md#s92183) |
 | CoreWeave | $14.2B of capacity through 2031 | 🟢 | [[S12527]](../../sources/bibliography.md#s12527) |
 | Arm | First customer for Arm's own AGI CPU | 🟢 | [[S4510]](../../sources/bibliography.md#s4510) |
 | Qualcomm (public information) | First named customer for the Dragonfly C1000 server CPU, production from H2 2028 | 🟢 | [[S90058]](../../sources/bibliography.md#s90058) |
@@ -133,7 +133,7 @@ flowchart LR
 > **🐂 Bull view (for Meta).** MTIA 500's paper specs approach Rubin on bandwidth and capacity within two years of MTIA v2. A PyTorch-native stack, a fixed rack and the Rivos team could make Meta self-sufficient for inference, its largest AI workload [[S15002]](../../sources/bibliography.md#s15002)[[S9028]](../../sources/bibliography.md#s9028)[[S15004]](../../sources/bibliography.md#s15004).
 
 > [!WARNING]
-> **🐻 Bear view (for Meta).** Meta keeps signing record deals with NVIDIA and AMD and renting TPUs, now reportedly including a ~375 MW Crux AI lease (🟡): the clearest sign MTIA cannot yet carry frontier work [[S4006]](../../sources/bibliography.md#s4006)[[S24004]](../../sources/bibliography.md#s24004)[[S90025]](../../sources/bibliography.md#s90025)[[S91089]](../../sources/bibliography.md#s91089). Its newest chips are paper specs, Rivos integration is unconfirmed, and a six-month cadence multiplies execution risk.
+> **🐻 Bear view (for Meta).** Meta keeps signing record deals with NVIDIA and AMD and renting TPUs, and is reported to be negotiating a ~375 MW Crux AI lease (🟡): the clearest sign MTIA cannot yet carry frontier work [[S4006]](../../sources/bibliography.md#s4006)[[S24004]](../../sources/bibliography.md#s24004)[[S90025]](../../sources/bibliography.md#s90025)[[S91089]](../../sources/bibliography.md#s91089). Its newest chips are paper specs, Rivos integration is unconfirmed, and a six-month cadence multiplies execution risk.
 
 ## 🎯 Corp Dev Lens
 
@@ -178,3 +178,4 @@ flowchart LR
 - [**S91089**](../../sources/bibliography.md#s91089) The Next Web, *Meta nears deals worth tens of billions to rent Google's AI chips*, 2026-12-02. [Link](https://thenextweb.com/news/meta-google-tpu-crux-ai-blackstone-lease-bloomberg)
 - [**S91094**](../../sources/bibliography.md#s91094) U.S. SEC (EDGAR), *Meta Q3 2026 results (8-K Ex. 99.1)*, 2026-10-29. [Link](https://www.sec.gov/Archives/edgar/data/0001326801/000162828026066700/meta-09302026xexhibit991.htm)
 - [**S91095**](../../sources/bibliography.md#s91095) Broadcom IR, *Broadcom Announces Extended Partnership with Meta…*, 2026-04-14. [Link](https://investors.broadcom.com/node/64236/pdf)
+- [**S92183**](../../sources/bibliography.md#s92183) N Global News, *Google expects to sign more partners to sell its homegrown AI chip, the TPU*, 2026-12-03. [Link](https://nglobenews.com/en/article/us-google-tpu-more-partners-distribution-2026-12-03)

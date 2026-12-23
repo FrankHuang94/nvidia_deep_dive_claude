@@ -38,7 +38,7 @@ This brief is for anyone updating pages in the **refresh-2026-12-23** pass (as-o
 2. **Charts.** Prose that quotes a chart must match `assets/charts/CATALOG.md`. Chart messages that changed:
    - Ch. 05: 15 NVLink Fusion partners; NVIDIA networking ≥$21.0B a quarter, ~5× three suppliers together.
    - Ch. 08: NVIDIA's quarterly profit is 6–7× four system vendors together; Dell AI servers $78B guide, $22.0B in Q3,
-     backlog $132.3B; Supermicro $72–82B; cooling and rack deals ~$26.1B.
+     backlog $132.3B; Supermicro $72–82B; cooling and rack-hardware deals ~$32.8B.
    - Ch. 11: Baseten $30B vs Etched $21B; Data Center revenue over four quarters $334.1B.
    - Ch. 12: CoreWeave backlog 4.4× in 15 months; capex ÷ revenue 2.9 and 8.4; cloud commitments $28B; NVIDIA's
      stakes, pledges and guarantees up to ~$312B = 86 % of four-quarter revenue (now **includes guarantees**, so it

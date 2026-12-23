@@ -1,24 +1,27 @@
 # Custom-ASIC houses: Broadcom, Marvell, Alchip, GUC and MediaTek
 
-<sub>Cross-cutting 15 · Competitive landscape · ~16 min read · Last verified: 2026-12-03</sub>
+<sub>Cross-cutting 15 · Competitive landscape · ~16 min read · Last verified: 2026-12-23</sub>
 
 ## ⚡ The Executive Take
 
-- **Broadcom is now the largest seller of AI silicon after NVIDIA.** Its AI semiconductor revenue reached $16.7B in the
-  quarter to 2026-08-02 (+221% y/y), about 19% of NVIDIA's $89.0B data-center quarter to July 2026; NVIDIA then booked $107.6B in the quarter to October [[S2516]](../../sources/bibliography.md#s2516)[[S405]](../../sources/bibliography.md#s405)[[S91002]](../../sources/bibliography.md#s91002). Management put FY2026
-  at ~$58B, up from $20.2B in FY2025 [[S15501]](../../sources/bibliography.md#s15501)[[S661]](../../sources/bibliography.md#s661).
-- **The forward claim is bigger still.** Broadcom says it has secured supply to reach ~$115B of AI revenue in FY2027 and
-  has "line of sight" to ~$230B in FY2028 (🟡 management targets, not contracted revenue) [[S15501]](../../sources/bibliography.md#s15501).
+- **Broadcom is now the largest seller of AI silicon after NVIDIA.** Its AI semiconductor revenue reached $22.3B in the
+  quarter to 2026-11-01 (+245% y/y), about 21% of NVIDIA's $107.6B data-center quarter to October 2026 [[S92150]](../../sources/bibliography.md#s92150)[[S91002]](../../sources/bibliography.md#s91002). FY2026
+  came to ~$58B, up from $20.2B in FY2025 [[S92151]](../../sources/bibliography.md#s92151)[[S661]](../../sources/bibliography.md#s661).
+- **The forward claim is bigger still.** On 2026-12-09 Broadcom raised its FY2027 AI outlook to $125B from $115B and guided the
+  next quarter to $26.0B. It did not reaffirm its earlier "line of sight" to ~$230B in FY2028 (🟡 management targets, not
+  contracted revenue) [[S92150]](../../sources/bibliography.md#s92150)[[S92151]](../../sources/bibliography.md#s92151)[[S92152]](../../sources/bibliography.md#s92152)[[S15501]](../../sources/bibliography.md#s15501).
 - **The customer list is the frontier.** Google's TPU, Meta's MTIA, OpenAI's 10 GW program (H2 2026–2029) and Anthropic
   ($10B, then a further $11B of TPU-based racks; its S-1 now shows $161.2B of Broadcom TPU equipment leases and a $42.0B
   Broadcom convertible-note facility) all run through Broadcom [[S15552]](../../sources/bibliography.md#s15552)[[S174]](../../sources/bibliography.md#s174)[[S15500]](../../sources/bibliography.md#s15500)[[S91096]](../../sources/bibliography.md#s91096). Anthropic is expected to
-  become its largest [XPU](../../glossary.md#xpu) customer in 2027 🟡 [[S15501]](../../sources/bibliography.md#s15501).
+  become its largest [XPU](../../glossary.md#xpu) customer in 2027 🟡 [[S15501]](../../sources/bibliography.md#s15501). Broadcom is also becoming a financier: its 10-K shows
+  lease guarantees capped at $43B and $29B and a $15.7B undrawn customer loan [[S92204]](../../sources/bibliography.md#s92204).
 - **Marvell is the distant second.** Data-center revenue was $2.65B in its Q3 FY2027 quarter (+75%), ~$10.6B annualised
   and about a fifth of Broadcom's ~$58B AI year [[S15504]](../../sources/bibliography.md#s15504)[[S91075]](../../sources/bibliography.md#s91075). It now guides FY2028 revenue above $22B and agreed to
   buy Lumentum for ~$115B EV in stock [[S91101]](../../sources/bibliography.md#s91101)[[S91076]](../../sources/bibliography.md#s91076). NVIDIA reportedly put $2B into Marvell in March 2026 to tie it to
   [NVLink Fusion](../../glossary.md#nvlink-fusion) 🟡 [[S90037]](../../sources/bibliography.md#s90037).
-- **A Taiwanese second tier is growing around TSMC.** Alchip (AWS Trainium3 at 3 nm), GUC and MediaTek (a $2B 2026
-  AI-ASIC target; reported designer of Google's TPU 8t 🟡) each sit near $1–2B a year [[S2517]](../../sources/bibliography.md#s2517)[[S15506]](../../sources/bibliography.md#s15506)[[S15508]](../../sources/bibliography.md#s15508)[[S2518]](../../sources/bibliography.md#s2518)[[S23008]](../../sources/bibliography.md#s23008).
+- **A Taiwanese second tier is growing around TSMC.** Alchip (AWS Trainium3 at 3 nm) and GUC each sit near $1B a year.
+  MediaTek, the reported designer of Google's TPU 8t, expects ~$2.5B of AI-ASIC revenue in Q4 2026 alone and the upper end
+  of a ~$16B target for 2027 🟡 [[S2517]](../../sources/bibliography.md#s2517)[[S15506]](../../sources/bibliography.md#s15506)[[S15508]](../../sources/bibliography.md#s15508)[[S92177]](../../sources/bibliography.md#s92177)[[S92178]](../../sources/bibliography.md#s92178)[[S23008]](../../sources/bibliography.md#s23008).
 - **The economics only work at hyperscale.** A repo model puts break-even at ~87k GPU-equivalents of capacity per program,
   and ~237k if the chip delivers half a GPU's useful work (🔴 Est.) [[S2501]](../../sources/bibliography.md#s2501)[[S35026]](../../sources/bibliography.md#s35026).
 - **What it means for NVIDIA:** custom silicon held ~10% of AI accelerator *revenue* in 2025 at design-partner prices (Est.) [[S416]](../../sources/bibliography.md#s416)[[S661]](../../sources/bibliography.md#s661), but
@@ -63,9 +66,9 @@ H2 2026 through 2029 [[S174]](../../sources/bibliography.md#s174); its first chi
 buyers now run overlapping generations: Meta has four MTIA generations planned through 2027 on a ~6-month cadence [[S561]](../../sources/bibliography.md#s561).
 
 > [!TIP]
-> **Worked example — what Broadcom's quarter says about volume.** Broadcom booked $16.7B of AI revenue in Q3 FY2026 and
-> said XPUs were 73% of it, so ~$12.2B of custom accelerators in one quarter (repo arithmetic) [[S2516]](../../sources/bibliography.md#s2516)[[S15501]](../../sources/bibliography.md#s15501). If an
-> XPU sells for ~$10–15K (🔴 assumption, below a merchant GPU's $30–40K [[S35026]](../../sources/bibliography.md#s35026)), that is ~0.8–1.2M chips a quarter.
+> **Worked example — what Broadcom's quarter says about volume.** Broadcom booked $22.3B of AI revenue in Q4 FY2026 and
+> said XPUs were ~75% of it, so ~$16.7B of custom accelerators in one quarter (repo arithmetic) [[S92150]](../../sources/bibliography.md#s92150)[[S92151]](../../sources/bibliography.md#s92151). If an
+> XPU sells for ~$10–15K (🔴 assumption, below a merchant GPU's $30–40K [[S35026]](../../sources/bibliography.md#s35026)), that is ~1.1–1.7M chips a quarter.
 > For scale, Anthropic alone plans to use up to 1M TPUs [[S653]](../../sources/bibliography.md#s653). Custom silicon is a volume business on a lower price
 > per unit, which is why revenue share understates unit share.
 
@@ -91,7 +94,7 @@ customers.
 |---|---|---|---|---|
 | Google TPU (Ironwood, TPU 8) | Broadcom (TPU 8i in production shipments) | MediaTek reported as TPU 8t designer 🟡; Kuo says Google shifted ~1M 2027 units toward it 🔴 | Shipping; Anthropic buys, Meta rents and is near a Crux AI lease 🟡 | [[S15552]](../../sources/bibliography.md#s15552)[[S23008]](../../sources/bibliography.md#s23008)[[S90025]](../../sources/bibliography.md#s90025)[[S91088]](../../sources/bibliography.md#s91088)[[S91087]](../../sources/bibliography.md#s91087)[[S91089]](../../sources/bibliography.md#s91089) |
 | Meta MTIA | Broadcom | — | Shipping; 4 generations through 2027; partnership extended through 2029 (>1 GW initial) | [[S15551]](../../sources/bibliography.md#s15551)[[S561]](../../sources/bibliography.md#s561)[[S91095]](../../sources/bibliography.md#s91095) |
-| OpenAI "Jalapeño" (10 GW) | Broadcom (chip + Ethernet racks) | — | First shipments Q3 FY2026 🟡; OpenAI in talks to lease ~300 MW at SB Energy for the chips 🟡 | [[S174]](../../sources/bibliography.md#s174)[[S15552]](../../sources/bibliography.md#s15552)[[S91098]](../../sources/bibliography.md#s91098) |
+| OpenAI "Jalapeño" (10 GW) | Broadcom (chip + Ethernet racks) | — | First shipments Q3 FY2026 🟡; OpenAI in talks to lease ~300 MW at SB Energy for the chips 🟡; FT: Broadcom would backstop their financing 🟡 | [[S174]](../../sources/bibliography.md#s174)[[S15552]](../../sources/bibliography.md#s15552)[[S91098]](../../sources/bibliography.md#s91098)[[S92153]](../../sources/bibliography.md#s92153) |
 | Anthropic (TPU racks) | Broadcom (system sale) | Google (TPU design) | $10B + $11B orders; S-1: $161.2B of TPU equipment leases and a $42.0B Broadcom convertible-note facility | [[S15500]](../../sources/bibliography.md#s15500)[[S655]](../../sources/bibliography.md#s655)[[S91096]](../../sources/bibliography.md#s91096) |
 | AWS Trainium | In-house (Annapurna) | Marvell (earlier gens), Alchip (Trainium3) 🟡 | Trn3 mass production from Q2 2026 | [[S2517]](../../sources/bibliography.md#s2517)[[S90034]](../../sources/bibliography.md#s90034) |
 | Microsoft Maia | In-house | Marvell 🟡; access to OpenAI's Broadcom-built chip IP | Maia 200 deployed; Maia 300 in 2027 | [[S15008]](../../sources/bibliography.md#s15008)[[S662]](../../sources/bibliography.md#s662)[[S90044]](../../sources/bibliography.md#s90044)[[S90046]](../../sources/bibliography.md#s90046) |
@@ -105,28 +108,29 @@ The [AWS Trainium](aws-trainium.md),
 
 ## Broadcom: the scale player
 
-Broadcom's case rests on three numbers. Revenue: ~$58B of AI semiconductors in FY2026, after a Q3 of $29.6B total revenue
-(+86%) of which $16.7B was AI [[S15501]](../../sources/bibliography.md#s15501)[[S15502]](../../sources/bibliography.md#s15502). Concentration of the
+Broadcom's case rests on three numbers. Revenue: ~$58B of AI semiconductors in FY2026, after a Q4 of $35.4B total revenue
+(+97%) of which $22.3B was AI [[S92150]](../../sources/bibliography.md#s92150)[[S92151]](../../sources/bibliography.md#s92151). Concentration of the
 frontier: Google, Meta, OpenAI and Anthropic are all named customers, out of six XPU customers in total [[S15551]](../../sources/bibliography.md#s15551)[[S15552]](../../sources/bibliography.md#s15552).
-Backlog: Tan says the FY2027 doubling to ~$115B has secured supply, and expects OpenAI to deploy more than 5 GW of
-Jalapeño and its successor 🟡 [[S15501]](../../sources/bibliography.md#s15501). The main new risk is mix within Google: Kuo (2026-11-20) says Google cut
+Backlog: contracted backlog is $186.0B across all products [[S92204]](../../sources/bibliography.md#s92204); the FY2027 AI outlook is now $125B [[S92151]](../../sources/bibliography.md#s92151), and Tan expects
+OpenAI to deploy more than 5 GW of Jalapeño and its successor 🟡 [[S15501]](../../sources/bibliography.md#s15501). One new risk is mix within Google: Kuo (2026-11-20) says Google cut
 ~1M units of 2027 Broadcom-designed TPU volume in favour of MediaTek's 8t, and Broadcom shares fell ~9–11% that day
-(🔴 single analyst; sources differ on the drop) [[S91087]](../../sources/bibliography.md#s91087)[[S91088]](../../sources/bibliography.md#s91088).
+(🔴 single analyst; sources differ on the drop) [[S91087]](../../sources/bibliography.md#s91087)[[S91088]](../../sources/bibliography.md#s91088). The other is credit: Broadcom now guarantees customer
+leases (caps of $43B and $29B), and the FT reports it would backstop financing for OpenAI's Jalapeño chips 🟡 [[S92204]](../../sources/bibliography.md#s92204)[[S92153]](../../sources/bibliography.md#s92153).
 
 ![Bar chart: Broadcom's quarterly AI semiconductor revenue held at about 11-14% of NVIDIA's data-center revenue from 2024-Q1 to 2026-Q1, then rose to 14% in 2026-Q2 (derived), 19% in 2026-Q3 and 21% in 2026-Q4, when Broadcom booked $22.3B against NVIDIA's $107.6B. Broadcom guides $26.0B for its next quarter.](../../assets/charts/02-broadcom-ai-vs-nvidia-dc.svg)
 
 The ratio in that chart is the cleanest single gauge of custom silicon against NVIDIA. It sat at 11–14% for two years
-and jumped to 19% in calendar Q3 2026 [[S2516]](../../sources/bibliography.md#s2516)[[S405]](../../sources/bibliography.md#s405). An earlier repo scenario of ~$45B for Broadcom's FY2026 proved too low: guidance plus the reported
-quarters now sum to ~$57B, which the chart below uses, and Broadcom's CEO cited ~$58B [[S2516]](../../sources/bibliography.md#s2516)[[S15501]](../../sources/bibliography.md#s15501)
+then jumped to 19% in calendar Q3 2026 and 21% in Q4 [[S2516]](../../sources/bibliography.md#s2516)[[S405]](../../sources/bibliography.md#s405)[[S92150]](../../sources/bibliography.md#s92150)[[S91002]](../../sources/bibliography.md#s91002). An earlier repo scenario of ~$45B for Broadcom's FY2026 proved too low:
+the reported year came to ~$58B, which the chart below uses [[S92151]](../../sources/bibliography.md#s92151)
 ([GPU silicon competition](../../layers/02-gpu-silicon/competition.md)).
 
 ![Two panels. Left: Broadcom quarterly AI semiconductor revenue climbs from $2.3B in fiscal Q1 2024 to $22.3B in fiscal Q4 2026; Q1 2026 ($8.2B, guidance) and Q2 2026 (derived) are hatched. Right: annual AI revenue, Broadcom about $3.8B (2023), $12.2B (2024), $20.2B (2025) and ~$58B in FY2026 (stated on the December 2026 call) vs Marvell $0.55B, $1.5B, $2.5B, ~$3.5B (2026E). Broadcom's figure includes AI Ethernet networking as well as custom XPUs such as Google's TPU.](../../assets/charts/15-custom-asic-revenue-trend.svg)
 
 > [!TIP]
-> **Worked example — reading the FY2027 target against NVIDIA.** Broadcom's ~$115B FY2027 goal is ~59% of NVIDIA's
-> FY2026 data-center revenue of $193.7B [[S15501]](../../sources/bibliography.md#s15501)[[S1]](../../sources/bibliography.md#s1). But NVIDIA booked $164.2B of data-center revenue in the first
+> **Worked example — reading the FY2027 target against NVIDIA.** Broadcom's $125B FY2027 goal is ~65% of NVIDIA's
+> FY2026 data-center revenue of $193.7B [[S92151]](../../sources/bibliography.md#s92151)[[S1]](../../sources/bibliography.md#s1). But NVIDIA booked $164.2B of data-center revenue in the first
 > half of FY2027 and $107.6B in Q3 alone [[S403]](../../sources/bibliography.md#s403)[[S405]](../../sources/bibliography.md#s405)[[S91002]](../../sources/bibliography.md#s91002), an annualised ~$430B on the latest quarter. Against that pace,
-> Broadcom's target is ~27%. The direction is clear;
+> Broadcom's target is ~29%. The direction is clear;
 > the "custom overtakes merchant" story is not yet in the numbers.
 
 ## Marvell, Alchip, GUC and MediaTek: the second tier
@@ -140,7 +144,8 @@ above $22B, with data center up ~100%, and expects custom revenue to more than d
 [[S2517]](../../sources/bibliography.md#s2517). NVIDIA's reported $2B stake (March 2026) makes Marvell the most NVIDIA-aligned house: it is an NVLink Fusion
 design partner, so a Marvell-built XPU can sit inside an NVIDIA rack [[S90037]](../../sources/bibliography.md#s90037)[[S131]](../../sources/bibliography.md#s131). Marvell also bought Celestial AI
 (photonic memory fabric) for $3.25B upfront in February 2026 [[S2513]](../../sources/bibliography.md#s2513). In November it agreed to buy Lumentum in an all-stock deal at ~$115B EV,
-closing in H1 2028; NVIDIA's reported Lumentum stake would convert into Marvell shares [[S91076]](../../sources/bibliography.md#s91076). Its CEO also said there is
+with a closing goal of end-2027. The FTC issued a second request on 2026-12-21, holders vote on 2027-02-09, and NVIDIA, which holds all
+Lumentum Series A preferred, may elect Marvell preferred [[S91076]](../../sources/bibliography.md#s91076)[[S92169]](../../sources/bibliography.md#s92169)[[S92168]](../../sources/bibliography.md#s92168). Its CEO also said there is
 "no longer a market" for dedicated UALink switches; Marvell is moving those customers to UALink over Ethernet 🟡 [[S91074]](../../sources/bibliography.md#s91074).
 
 **Alchip and GUC** are Taiwanese design-service houses tied to TSMC's ecosystem. Alchip's 2025 revenue fell to ~$992M
@@ -150,14 +155,14 @@ less customer lock-in. Both face reported 2027 foundry price rises of 10% to mor
 margins 🟡 [[S91102]](../../sources/bibliography.md#s91102); GUC reportedly won Tesla's AI5 [[S91103]](../../sources/bibliography.md#s91103).
 
 **MediaTek** brings a mobile-SoC company's skills (power efficiency, SerDes, high-volume execution). It raised its 2026
-AI-ASIC target from $1B to $2B and reportedly won Google TPU v7e/v8e work, possibly the [I/O die](../../glossary.md#io-die)
+AI-ASIC target from $1B to $2B, now expects ~$2.5B in Q4 alone [[S92177]](../../sources/bibliography.md#s92177)[[S92178]](../../sources/bibliography.md#s92178), and reportedly won Google TPU v7e/v8e work, possibly the [I/O die](../../glossary.md#io-die)
 rather than the compute die 🟡 [[S15503]](../../sources/bibliography.md#s15503)[[S2518]](../../sources/bibliography.md#s2518)[[S23008]](../../sources/bibliography.md#s23008). Reports now name it as the designer of the TPU 8t
 training chip, and Kuo says Google is shifting 2027 volume toward it (🔴 single analyst) [[S91087]](../../sources/bibliography.md#s91087). It is also an [NVLink](../../glossary.md#nvlink) Fusion launch partner [[S90031]](../../sources/bibliography.md#s90031).
 
 > [!TIP]
 > **Worked example — the gap inside the custom pool.** Broadcom's ~$58B FY2026 AI revenue is ~5.5× Marvell's annualised
-> $10.6B data-center run-rate (Q3 FY2027) and ~59× Alchip's 2025 revenue [[S15501]](../../sources/bibliography.md#s15501)[[S91075]](../../sources/bibliography.md#s91075)[[S15506]](../../sources/bibliography.md#s15506). Even if MediaTek's Google work
-> grows tenfold from its $2B target, it would still be a third of Broadcom's FY2026. Custom silicon is not a fragmented
+> $10.6B data-center run-rate (Q3 FY2027) and ~59× Alchip's 2025 revenue [[S92151]](../../sources/bibliography.md#s92151)[[S91075]](../../sources/bibliography.md#s91075)[[S15506]](../../sources/bibliography.md#s15506). Even at its ~$16B 2027
+> target [[S92177]](../../sources/bibliography.md#s92177), MediaTek would be ~13% of Broadcom's $125B FY2027 outlook. Custom silicon is not a fragmented
 > market; it is Broadcom plus a tail.
 
 ## Why hyperscalers use them, and what it costs
@@ -191,7 +196,7 @@ chip-hours rather than faster silicon [[S625]](../../sources/bibliography.md#s62
 | 06 Scale-out networking | 🟩 Leads | Tomahawk 6 first to 102.4 Tb/s; Ethernet ~two-thirds of AI back-end switching [[S274]](../../sources/bibliography.md#s274)[[S90054]](../../sources/bibliography.md#s90054) |
 | 08 Systems & racks | 🟦 Different | Racks only for select customers (OpenAI, Anthropic) [[S174]](../../sources/bibliography.md#s174)[[S15500]](../../sources/bibliography.md#s15500) |
 | 09–11 Software | 🟦 Different | Customer-owned stacks (JAX/XLA, PyTorch backends) |
-| 13 Ecosystem & capital | 🟥 Behind | Six XPU customers vs NVIDIA's broad channel; one vendor-financing line now disclosed ($42.0B convertible-note facility for Anthropic) [[S15551]](../../sources/bibliography.md#s15551)[[S91096]](../../sources/bibliography.md#s91096) |
+| 13 Ecosystem & capital | 🟥 Behind | Six XPU customers vs NVIDIA's broad channel; vendor financing now disclosed ($42.0B convertible-note facility for Anthropic; lease guarantees capped at $43B and $29B) [[S15551]](../../sources/bibliography.md#s15551)[[S91096]](../../sources/bibliography.md#s91096)[[S92204]](../../sources/bibliography.md#s92204) |
 
 The repo-wide scores are in the [competitive landscape index](index.md).
 
@@ -203,9 +208,10 @@ not sell, and the GW pipelines show it: of OpenAI's 26 announced GW, 10 are Broa
 
 ![Stacked horizontal bar chart of announced compute programmes in gigawatts. OpenAI 26 GW: NVIDIA 10 (September 2025 letter of intent, since restructured), Broadcom custom accelerators 10 and AMD 6. Anthropic 4 GW: AMD Helios up to 2 (with an up-to-$5B AMD investment), NVIDIA up to 1 and Google TPUs over 1 GW in 2026 (a further multi-GW TPU expansion from 2027 is unquantified). HUMAIN: NVIDIA up to 0.5 GW, AMD 0.5 GW and Qualcomm 0.2 GW. xAI: about 1 GW on NVIDIA (company claim, contested). NVIDIA's share across these programmes is about 39%.](../../assets/charts/13-gw-pipeline-by-supplier.svg)
 
-**How much the gap has closed:** on revenue, from ~8% of the AI silicon pool in 2023 to ~11% in the repo's 2026
-estimate (likely low given Broadcom's run-rate) [[S660]](../../sources/bibliography.md#s660)[[S661]](../../sources/bibliography.md#s661); on Broadcom vs NVIDIA data center, from ~12% to ~19% of a
-quarter [[S2516]](../../sources/bibliography.md#s2516)[[S405]](../../sources/bibliography.md#s405); on units, much further (27.8% of 2026 AI servers) [[S2517]](../../sources/bibliography.md#s2517).
+**How much the gap has closed:** on revenue, from ~8% of the AI silicon pool in 2023 to ~13% in the repo's 2026
+estimate [[S660]](../../sources/bibliography.md#s660)[[S661]](../../sources/bibliography.md#s661)[[S92151]](../../sources/bibliography.md#s92151); on Broadcom vs NVIDIA data center, from ~12% to ~21% of a
+quarter [[S92150]](../../sources/bibliography.md#s92150)[[S91002]](../../sources/bibliography.md#s91002); on units, much further (27.8% of 2026 AI servers) [[S2517]](../../sources/bibliography.md#s2517). DIGITIMES forecasts that custom ASICs will
+outship GPUs for the first time in 2027, at ~59–61% of ~26M units 🟡 [[S92179]](../../sources/bibliography.md#s92179)[[S92180]](../../sources/bibliography.md#s92180).
 
 ![Slope chart: merchant GPUs and accelerators fall from 92% to about 87% of AI data-center silicon revenue between 2023 and 2026E while custom ASICs rise from 8% to about 13%. On a unit basis, TrendForce-type estimates put ASIC-based servers near 28% of 2026 AI server shipments, because custom chips are far cheaper per unit.](../../assets/charts/15-merchant-vs-custom-asic-share.svg)
 
@@ -216,7 +222,7 @@ quarter [[S2516]](../../sources/bibliography.md#s2516)[[S405]](../../sources/bib
 > [[S403]](../../sources/bibliography.md#s403)[[S405]](../../sources/bibliography.md#s405).
 
 > [!WARNING]
-> **🐻 Bear view (for NVIDIA).** Broadcom's FY2027 target alone is ~$115B [[S15501]](../../sources/bibliography.md#s15501), and its biggest customers are labs
+> **🐻 Bear view (for NVIDIA).** Broadcom's FY2027 outlook alone is $125B [[S92151]](../../sources/bibliography.md#s92151), and its biggest customers are labs
 > NVIDIA also counts on. If Anthropic, OpenAI, Google and Meta route even half their 2027–28 growth to custom silicon,
 > NVIDIA's hyperscale segment (~$60B a quarter in Q3 FY2027) faces a volume ceiling well before demand peaks [[S91002]](../../sources/bibliography.md#s91002).
 
@@ -225,12 +231,12 @@ quarter [[S2516]](../../sources/bibliography.md#s2516)[[S405]](../../sources/bib
 NVIDIA's defence is threefold: annual cadence (a custom chip designed in 2024 meets Rubin in 2026), rack-scale systems
 the partners only sell to a few customers, and co-option through NVLink Fusion ([NVLink Fusion](../../layers/05-scale-up-nvlink-nvswitch/nvlink-fusion.md)).
 The risk is concentrated: the buyers able to clear the break-even above are exactly NVIDIA's largest direct customers,
-three of which were 16%, 15% and 13% of H1 FY2027 revenue [[S90069]](../../sources/bibliography.md#s90069).
+three of which were 14%, 11% and 11% of Q3 FY2027 revenue [[S92002]](../../sources/bibliography.md#s92002).
 
 > [!TIP]
-> **Worked example — what a shift at the top three would mean.** Three direct customers were 16%, 15% and 13% of H1
-> FY2027 revenue, 44% together [[S90069]](../../sources/bibliography.md#s90069). If those three moved ten percentage points of their NVIDIA spend to custom
-> silicon, NVIDIA would lose ~4.4% of revenue (🔴 repo arithmetic) — less than one quarter's sequential growth in Q3
+> **Worked example — what a shift at the top three would mean.** Three direct customers were 14%, 11% and 11% of Q3
+> FY2027 revenue, 36% together [[S92002]](../../sources/bibliography.md#s92002). If those three moved ten percentage points of their NVIDIA spend to custom
+> silicon, NVIDIA would lose ~3.6% of revenue (🔴 repo arithmetic) — less than one quarter's sequential growth in Q3
 > FY2027 (+20% q/q) [[S91001]](../../sources/bibliography.md#s91001). The threat is to the growth rate and to pricing power, not to the revenue base in 2026.
 
 ## 🎯 Corp Dev Lens
@@ -242,7 +248,7 @@ three of which were 16%, 15% and 13% of H1 FY2027 revenue [[S90069]](../../sourc
    uncommitted after Broadcom's six?
 3. NVIDIA's $2B Marvell stake and Fusion licences turn rivals into suppliers. Is "custom accelerator inside an NVIDIA
    rack" a durable middle ground, or a transition state before [UALink](../../glossary.md#ualink)/ESUN racks mature in 2027?
-4. Revenue share (~11%) and unit share (~28%) tell different stories. Which metric should a corp dev model use to size
+4. Revenue share (~13%) and unit share (~28%) tell different stories. Which metric should a corp dev model use to size
    the custom pool, and how sensitive is it to XPU pricing?
 5. The break-even favours buyers at hundreds of thousands of units. Is there a market for "custom-lite" (shared base die,
    customer-specific chiplets) that lowers the bar for tier-2 clouds and sovereign buyers?
@@ -279,7 +285,6 @@ three of which were 16%, 15% and 13% of H1 FY2027 revenue [[S90069]](../../sourc
 - [**S15008**](../../sources/bibliography.md#s15008) DatacenterDynamics, *Microsoft says it has access to the IP of OpenAI's custom AI chips*, 2025-11. [Link](https://www.datacenterdynamics.com/en/news/microsoft-says-it-has-access-to-the-ip-of-openais-custom-ai-chips/)
 - [**S15500**](../../sources/bibliography.md#s15500) DatacenterDynamics, *Broadcom bulges with Anthropic AI orders*, 2025-12. [Link](https://www.datacenterdynamics.com/en/news/broadcom-bulges-with-anthropic-ai-orders/)
 - [**S15501**](../../sources/bibliography.md#s15501) DatacenterDynamics, *Broadcom slams AI silicon-fuelled Q3, promises double-double on the way*, 2026-09-03. [Link](https://www.datacenterdynamics.com/en/news/broadcom-slams-ai-silicon-fueled-q3-promises-double-double-on-the-way/)
-- [**S15502**](../../sources/bibliography.md#s15502) ChannelWeb (CRN UK), *Broadcom Q3 results: CEO Tan forecasts surging AI infrastructure buildout*, 2026-09. [Link](https://www.channelweb.co.uk/news-network/2026/broadcom-q3-results-ceo-tan-forecasts-surging-ai-infrastructure-buildout)
 - [**S15503**](../../sources/bibliography.md#s15503) TrendForce, *MediaTek forecasts $1B in ASIC sales for 2026; custom AI chips set for 20% revenue share in 2027*, 2026-02-05. [Link](https://www.trendforce.com/news/2026/02/05/news-mediatek-forecasts-1b-in-asic-sales-for-2026-custom-ai-chips-set-for-20-revenue-share-in-2027/)
 - [**S15504**](../../sources/bibliography.md#s15504) Futurum Group, *Marvell Q2 FY 2027: connectivity and custom silicon fuel AI growth*, 2026-08. [Link](https://futurumgroup.com/insights/marvell-q2-fy-2027-connectivity-and-custom-silicon-fuel-ai-growth/)
 - [**S15505**](../../sources/bibliography.md#s15505) Zacks, *MRVL Q2 earnings beat on data center strength, outlook raised*, 2026-08. [Link](https://www.zacks.com/stock/news/2981826/mrvl-q2-earnings-beat-on-data-center-strength-outlook-raised)
@@ -302,7 +307,6 @@ three of which were 16%, 15% and 13% of H1 FY2027 revenue [[S90069]](../../sourc
 - [**S90046**](../../sources/bibliography.md#s90046) IT Brief UK, *Microsoft unveils Maia 300 for 2027 AI deployments*, 2026-10. [Link](https://itbrief.co.uk/story/microsoft-unveils-maia-300-for-2027-ai-deployments)
 - [**S90052**](../../sources/bibliography.md#s90052) Synopsys, *Ethernet standards for scale-up AI: an overview of ESUN, SUE, and UALink*, 2025-11. [Link](https://www.synopsys.com/articles/ethernet-standards-scale-up-ai.html)
 - [**S90054**](../../sources/bibliography.md#s90054) Dell'Oro Group, *Ethernet extends lead in AI scale-out networks despite strong InfiniBand rebound*, 2026. [Link](https://www.delloro.com/news/ethernet-extends-lead-in-ai-scale-out-networks-despite-strong-infiniband-rebound/)
-- [**S90069**](../../sources/bibliography.md#s90069) NVIDIA Corporation via SEC EDGAR, *NVIDIA Form 10-Q for the quarter ended July 26, 2026 (Q2 FY2027)*, 2026-08. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000075/nvda-20260726.htm)
 - [**S91001**](../../sources/bibliography.md#s91001) NVIDIA Newsroom, *NVIDIA Announces Financial Results for Third Quarter Fiscal 2027*, 2026-11-17. [Link](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027)
 - [**S91002**](../../sources/bibliography.md#s91002) U.S. SEC (EDGAR), *NVIDIA Form 8-K exhibit: Q3 FY2027 press release*, 2026-11-17. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000088/q3fy27pr.htm)
 - [**S91074**](../../sources/bibliography.md#s91074) 24/7 Wall St., *Astera Labs Stock Sinks After Marvell's CEO Says There's "No Longer a Market" for UALink Switches*, 2026-12-01. [Link](https://247wallst.com/investing/2026/12/02/astera-labs-stock-sinks-after-marvells-ceo-says-theres-no-longer-a-market-for-ualink-switches/)
@@ -317,3 +321,15 @@ three of which were 16%, 15% and 13% of H1 FY2027 revenue [[S90069]](../../sourc
 - [**S91101**](../../sources/bibliography.md#s91101) Motley Fool, *Marvell (MRVL) Q3 2027 Earnings Call Transcript*, 2026-12-01. [Link](https://www.fool.com/earnings/call-transcripts/2026/12/02/marvell-mrvl-q3-2027-earnings-call-transcript/)
 - [**S91102**](../../sources/bibliography.md#s91102) TrendForce, *Foundry Price Hikes of 10% to Over 20% Reportedly Loom in 2027…*, 2026-11-17. [Link](https://www.trendforce.com/news/2026/11/17/news-foundry-price-hikes-of-10-to-over-20-reportedly-loom-in-2027-asic-firms-face-margin-pressure/)
 - [**S91103**](../../sources/bibliography.md#s91103) TrendForce, *TSMC Affiliate GUC Reportedly Lands Tesla AI5 ASIC Project…*, 2026-11-27. [Link](https://www.trendforce.com/news/2026/11/27/news-tsmc-affiliate-guc-reportedly-lands-tesla-ai5-asic-project-but-tight-3nm-supply-could-limit-near-term-ramp-up)
+- [**S92002**](../../sources/bibliography.md#s92002) U.S. SEC (EDGAR), *NVIDIA Form 10-Q for the quarter ended October 25, 2026 (Q3 FY2027)*, 2026-12-09. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm)
+- [**S92150**](../../sources/bibliography.md#s92150) U.S. SEC (EDGAR), *Broadcom Form 8-K exhibit 99.1: fourth quarter and fiscal year 2026 results*, 2026-12-09. [Link](https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm)
+- [**S92151**](../../sources/bibliography.md#s92151) Motley Fool (via Yahoo Finance), *Broadcom (AVGO) Q4 2026 Earnings Call Transcript*, 2026-12-09. [Link](https://finance.yahoo.com/markets/stocks/articles/broadcom-avgo-q4-2026-earnings-153026247.html)
+- [**S92152**](../../sources/bibliography.md#s92152) Investing.com, *Earnings call transcript: Broadcom tops Q4 2026 forecasts, lifts AI outlook*, 2026-12-10. [Link](https://in.investing.com/news/stock-market-news/earnings-call-transcript-broadcom-tops-q4-2026-forecasts-lifts-ai-outlook-93CH-5749875)
+- [**S92153**](../../sources/bibliography.md#s92153) 24/7 Wall St., *Broadcom Is Reportedly Co-Signing OpenAI's Chip Bill*, 2026-12-21. [Link](https://247wallst.com/investing/2026/12/21/broadcom-is-reportedly-co-signing-openais-chip-bill/)
+- [**S92168**](../../sources/bibliography.md#s92168) U.S. SEC (EDGAR), *Marvell Technology Form S-4/A: proposed merger with Lumentum*, 2026-12-17. [Link](https://www.sec.gov/Archives/edgar/data/1835632/000110465926138474/tm2630233-6_s4a.htm)
+- [**S92169**](../../sources/bibliography.md#s92169) U.S. SEC (EDGAR), *Lumentum Form DEFM14A: joint proxy statement for the Marvell merger*, 2026-12-22. [Link](https://www.sec.gov/Archives/edgar/data/0001633978/000110465926140133/tm2632407-1_defm14a.htm)
+- [**S92177**](../../sources/bibliography.md#s92177) TrendForce, *MediaTek Confirms Second AI ASIC Customer for 2028 Production; First ASIC Shipments Begin in Sept.*, 2026-10-30. [Link](https://www.trendforce.com/news/2026/10/30/news-mediatek-confirms-second-ai-asic-customer-for-2028-production-first-asic-shipments-begin-in-sept/)
+- [**S92178**](../../sources/bibliography.md#s92178) Investing.com, *Earnings call transcript: MediaTek tops Q3 2026 estimates as stock falls*, 2026-10-30. [Link](https://www.investing.com/news/transcripts/earnings-call-transcript-mediatek-tops-q3-2026-estimates-as-stock-falls-93CH-4989438)
+- [**S92179**](../../sources/bibliography.md#s92179) Dataconomy, *Custom AI Chips Set To Outsell GPUs In 2027*, 2026-12-23. [Link](https://dataconomy.com/2026/12/23/custom-ai-chips-set-to-outsell-gpus-in-2027-digitimes-says/)
+- [**S92180**](../../sources/bibliography.md#s92180) BigGo Finance, *AI Chip Landscape Set for Shakeup: Research Firm Forecasts ASIC Shipments to Surpass GPUs for First Time in 2027*, 2026-12. [Link](https://finance.biggo.com/news/fc88455b-8899-4a8f-b01b-70715901c3b4)
+- [**S92204**](../../sources/bibliography.md#s92204) U.S. SEC (EDGAR), *Broadcom Form 10-K for fiscal year 2026*, 2026-12-16. [Link](https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm)

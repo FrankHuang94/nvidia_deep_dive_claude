@@ -3,18 +3,18 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/13-ecosystem-gtm-and-capital/developer-ecosystem-and-inception.md "English original")为准。
 
-<sub>第 13 层 · 生态、市场进入与资本 · 约 8 分钟阅读 · 最近核实：2026-12-03</sub>
+<sub>第 13 层 · 生态、市场进入与资本 · 约 8 分钟阅读 · 最近核实：2026-12-23</sub>
 
 ## ⚡ 要点速览
 
-- **[CUDA](../../glossary.md#cuda) 开发者数量增至三倍，随后标题数字不再变化。** 英伟达 2020 年统计的注册开发者为 2M，GTC 2025 时为 ~6M，GTC 2026 时引用的仍是 ~6M [[S529]](../../../sources/bibliography.md#s529)[[S536]](../../../sources/bibliography.md#s536)[[S528]](../../../sources/bibliography.md#s528)。
+- **[CUDA](../../glossary.md#cuda) 开发者数量增至三倍后停滞，随后因新的统计数字而跃升。** 英伟达 2020 年统计的注册开发者为 2M，GTC 2025 和 GTC 2026 时均为 ~6M [[S529]](../../../sources/bibliography.md#s529)[[S536]](../../../sources/bibliography.md#s536)[[S528]](../../../sources/bibliography.md#s528)。2026 年 12 月，英伟达称有 11M CUDA 开发者和 >900M 次下载，但未说明口径是否改变 [[S91017]](../../../sources/bibliography.md#s91017)。
 - **[GTC](../../glossary.md#gtc) 已成为行业展会。** 参会人数从首届 GTC（2009 年）的 ~1,500 人 [[S13024]](../../../sources/bibliography.md#s13024)，增至 2025 年的 ~25,000 人现场加 ~300,000 人线上 [[S13020]](../../../sources/bibliography.md#s13020)，2026 年预计 >30,000 人、来自 >190 个国家和地区 [[S13533]](../../../sources/bibliography.md#s13533)，议程超过 500 场 [[S13023]](../../../sources/bibliography.md#s13023)。
 - **培训是引流渠道，而非一门生意。** [深度学习学院（Deep Learning Institute）](../../glossary.md#deep-learning-institute)在 2017 年提出培训 100,000 名开发者的目标 [[S13031]](../../../sources/bibliography.md#s13031)，到 ~2020 年已培训 >200,000 人，并拥有 >550 名认证讲师 [[S13032]](../../../sources/bibliography.md#s13032)。
 - **Inception 免费且覆盖面广：**2017 年 2,000 家初创企业 [[S13027]](../../../sources/bibliography.md#s13027)，2021 年 8,500 家、累计融资 >$60B [[S13026]](../../../sources/bibliography.md#s13026)，到 2022 年 ~10,000 家 [[S531]](../../../sources/bibliography.md#s531)；二手资料称 2025 年已 >22,000 家 [[S13536]](../../../sources/bibliography.md#s13536)。
-- **NVentures 是股权投资臂膀，且明显提速：**2025 年 ~30 笔交易，而 2022 年仅 1 笔；英伟达整体在 2025 年参与了 ~67 轮风险投资，2024 年为 54 轮（PitchBook 数据，经媒体转引）🟡 [[S13029]](../../../sources/bibliography.md#s13029)。
+- **NVentures 是股权投资臂膀，且明显提速：**2025 年 ~30 笔交易，而 2022 年仅 1 笔；英伟达整体在 2025 年参与了 ~67 轮风险投资，2024 年为 54 轮（PitchBook 数据，经媒体转引）🟡 [[S13029]](../../../sources/bibliography.md#s13029)。CNBC/Dealroom 另一项统计显示 2026 年为 148 轮 🟡 [[S92037]](../../../sources/bibliography.md#s92037)。
 - **看空情景：**[PyTorch](../../glossary.md#pytorch)、[Triton](../../glossary.md#triton) 和 Mojo 等框架将 CUDA 抽象掉。高通于 2026 年 7 月完成对 Modular 约 ~$3.9B 的全股票收购，以掌控这样一套技术栈 [[S9511]](../../../sources/bibliography.md#s9511)[[S90057]](../../../sources/bibliography.md#s90057)。
 
-![英伟达公布的 CUDA 开发者数量折线图：2018 年前后约 1M（估计），2020 年 2M，2022 年 3 月 3M，2023 年 5 月 4M，2024 年 6 月 5M，2025 年 2 月 5.9M，GTC 2025 与 GTC 2026 均约为 6M——取整后的标题数字已进入平台期。](../../../assets/charts/09-cuda-developers-over-time.svg)
+![英伟达公布的 CUDA 开发者数量折线图：2018 年前后约 1M（估计），2020 年 2M，2022 年 3 月 3M，2023 年 5 月 4M，2024 年 6 月 5M，2025 年 2 月 5.9M，GTC 2025 与 2026 年 3 月的 GTC 均约为 6M，随后在 2026 年 12 月的 GTC DC 上为 11M。英伟达未说明定义是否有变。](../../../assets/charts/09-cuda-developers-over-time.svg)
 
 ## 开发者飞轮如何运转
 
@@ -23,20 +23,21 @@
 > [!TIP]
 > **算例 —— 英伟达在每位开发者身上的投入与回报。** FY2026 研发支出为 $18.5B [[S401]](../../../sources/bibliography.md#s401)。摊到 ~6M 注册开发者 [[S528]](../../../sources/bibliography.md#s528) 身上，即**每位开发者每年 ~$3,100 研发投入**。数据中心收入为 $193.7B [[S1]](../../../sources/bibliography.md#s1)，即**每位开发者 ~$32,000**。开发者是由买方买单的成本中心：人均收入与研发投入 10:1 的比例，只有在这些开发者持续选择 CUDA 时才能成立。
 
-**[Q3 · 代际进步]** 漏斗顶部持续扩大，但开发者数量没有同步增长。从 2024 年年中到 2026 年年初，GTC 现场参会人数从 >16,000 人增至预计 >30,000 人（+~90%）[[S13021]](../../../sources/bibliography.md#s13021)[[S13533]](../../../sources/bibliography.md#s13533)，而注册开发者仅从 5.0M 增至 ~6.0M（+20%）[[S534]](../../../sources/bibliography.md#s534)[[S528]](../../../sources/bibliography.md#s528)。GTC 的受众正从程序员转向买方、合作伙伴和投资者。
+**[Q3 · 代际进步]** 漏斗顶部持续扩大，但开发者数量没有同步增长。从 2024 年年中到 2026 年年初，GTC 现场参会人数从 >16,000 人增至预计 >30,000 人（+~90%）[[S13021]](../../../sources/bibliography.md#s13021)[[S13533]](../../../sources/bibliography.md#s13533)，而注册开发者仅从 5.0M 增至 ~6.0M（+20%）[[S534]](../../../sources/bibliography.md#s534)[[S528]](../../../sources/bibliography.md#s528)。2026 年 12 月的 11M [[S91017]](../../../sources/bibliography.md#s91017) 不应视为同一序列上的增长。GTC 的受众正从程序员转向买方、合作伙伴和投资者。
 
 <details>
 <summary>🔧 技术细节：“600 万”为何停滞</summary>
 
-- 该数字统计的是英伟达开发者计划的注册数，并在主题演讲中取整。大多数 PyTorch 用户从不注册，因此这个数字衡量的是核心忠实用户，而非实际使用量。
+- ~6M 这一数字统计的是英伟达开发者计划的注册数，并在主题演讲中取整。大多数 PyTorch 用户从不注册，因此这个数字衡量的是核心忠实用户，而非实际使用量。
 - 2020 年英伟达统计到每月 438,000 次 CUDA 下载，对应 ~39,000 个新注册 [[S529]](../../../sources/bibliography.md#s529)，约每十一次下载产生一个注册。
-- 数字持平既可能意味着专业人才池已经饱和，也可能意味着开发者转向了隐藏 CUDA 的更高层工具。两种解读在 [CUDA 章节](../09-cuda-and-system-software/index.md)中均有讨论。
+- 后来的 11M [[S91017]](../../../sources/bibliography.md#s91017) 没有给出定义；它可能包含从未注册的用户 🔴。
+- 注册数持平既可能意味着专业人才池已经饱和，也可能意味着开发者转向了隐藏 CUDA 的更高层工具。两种解读在 [CUDA 章节](../09-cuda-and-system-software/index.md)中均有讨论。
 
 </details>
 
 ## GTC 作为平台
 
-GTC 起初是一个 GPU 计算会议，如今已成为英伟达的年度路线图发布会、合作伙伴发布窗口和销售场所。春季主题演讲设定了供应链据以排产的节奏。GTC 2026 推出了 Vera Rubin [NVL72](../../glossary.md#nvl72)、Groq 3 LPX 机架和 Kyber 路线图 [[S90003]](../../../sources/bibliography.md#s90003)，发布了 [Dynamo](../../glossary.md#dynamo) 1.0，并点名 CoreWeave、Perplexity 和 PayPal 等采用者 [[S90066]](../../../sources/bibliography.md#s90066)，还把英伟达对截至 2027 年需求的表述从 $500B 上调到 $1 trillion [[S90001]](../../../sources/bibliography.md#s90001)。合作伙伴围绕主题演讲安排发布；区域性活动延展了这一形式。在 GTC DC（2026 年 11 月 30 日至 12 月 3 日）上 [[S90047]](../../../sources/bibliography.md#s90047)，Ian Buck 代替黄仁勋发表主题演讲，英伟达展示了面向轨道数据中心的 Kyber Galaxy 机架（计划自 2027 年起发射 🔴）、Vera RTX PRO Server、与 Cerebras 的合作以及 Nemotron 4 开放模型 [[S91017]](../../../sources/bibliography.md#s91017)[[S91019]](../../../sources/bibliography.md#s91019)[[S91020]](../../../sources/bibliography.md#s91020)。
+GTC 起初是一个 GPU 计算会议，如今已成为英伟达的年度路线图发布会、合作伙伴发布窗口和销售场所。春季主题演讲设定了供应链据以排产的节奏。GTC 2026 推出了 Vera Rubin [NVL72](../../glossary.md#nvl72)、Groq 3 LPX 机架和 Kyber 路线图 [[S90003]](../../../sources/bibliography.md#s90003)，发布了 [Dynamo](../../glossary.md#dynamo) 1.0，并点名 CoreWeave、Perplexity 和 PayPal 等采用者 [[S90066]](../../../sources/bibliography.md#s90066)，还把英伟达对截至 2027 年需求的表述从 $500B 上调到 $1 trillion [[S90001]](../../../sources/bibliography.md#s90001)。合作伙伴围绕主题演讲安排发布；区域性活动延展了这一形式。在 GTC DC（2026 年 11 月 30 日至 12 月 3 日）上 [[S90047]](../../../sources/bibliography.md#s90047)，Ian Buck 代替黄仁勋发表主题演讲，英伟达展示了面向轨道数据中心的 Kyber Galaxy 机架（计划自 2027 年起发射 🔴）、Vera RTX PRO Server、与 Cerebras 的合作以及 Nemotron 4 开放模型 [[S91017]](../../../sources/bibliography.md#s91017)[[S91019]](../../../sources/bibliography.md#s91019)[[S91020]](../../../sources/bibliography.md#s91020)。GTC 2027 定于 3 月 15–18 日在圣何塞举行 [[S92043]](../../../sources/bibliography.md#s92043)。
 
 ![英伟达春季 GTC 现场参会人数柱状图：2009 年首届 GTC 约 1,500 人，2024 年预计超过 16,000 人，2025 年英伟达估计约 25,000 人、另有约 300,000 人线上参与，2026 年预计超过 30,000 人、来自 190 多个国家和地区，议程列出 500+ 场。参会人数增长约 20 倍，使 GTC 不仅是英伟达、也是合作伙伴的发布平台。](../../../assets/charts/13-gtc-attendance.svg)
 
@@ -50,7 +51,7 @@ GTC 起初是一个 GPU 计算会议，如今已成为英伟达的年度路线�
 | | NVIDIA Inception | NVentures | 公司层面的战略性持股 |
 |---|---|---|---|
 | 提供什么 | 技术支持、DLI 培训、合作伙伴与投资者对接；免费加入 [[S13536]](../../../sources/bibliography.md#s13536) | 风险投资轮次中的少数股权 | 大额股权、兜底承诺、授权 |
-| 规模 | ~10,000 家会员（2022 年）[[S531]](../../../sources/bibliography.md#s531)；2025 年据称 >22,000 家 🟡 [[S13536]](../../../sources/bibliography.md#s13536) | 2025 年 ~30 笔交易，2022 年为 1 笔 🟡 [[S13029]](../../../sources/bibliography.md#s13029) | 持有股权 ~$99B（2026 年 7 月）[[S90073]](../../../sources/bibliography.md#s90073) |
+| 规模 | ~10,000 家会员（2022 年）[[S531]](../../../sources/bibliography.md#s531)；2025 年据称 >22,000 家 🟡 [[S13536]](../../../sources/bibliography.md#s13536) | 2025 年 ~30 笔交易，2022 年为 1 笔 🟡 [[S13029]](../../../sources/bibliography.md#s13029) | 持有股权 ~$114B（2026 年 10 月）[[S92002]](../../../sources/bibliography.md#s92002) |
 | 英伟达获得什么 | 早期设计导入（design-in），以及未来 GPU 租用者的来源 | 信息权与生态影响力 | 来自实验室、云厂商和供应商的锚定需求 |
 
 ![NVIDIA Inception 会员数量折线图：2017 年 2,000 家初创企业（距 2016 年启动不到 18 个月），2020 年 12 月 7,000 家（一年增长 25%），2021 年 8 月 8,500 家、来自 90 个国家且累计融资超过 $60B，2021 年末 9,000 家（按 PitchBook 统计约占全球 AI 初创企业的三分之二），2022 年 3 月约 10,000 家。虚线段显示的是基于 PitchBook 的二手估计，即 2025 年活跃会员超过 22,000 家；英伟达近年未公布官方数字。](../../../assets/charts/13-inception-members.svg)
@@ -121,7 +122,9 @@ flowchart LR
 - [**S90066**](../../../sources/bibliography.md#s90066) HPCwire (NVIDIA press release), *NVIDIA enters production with Dynamo, the broadly adopted inference operating system for AI factories*, 2026-03-17. [Link](https://www.hpcwire.com/aiwire/tag/dynamo-1-0/)
 - [**S90067**](../../../sources/bibliography.md#s90067) DatacenterDynamics, *Nvidia to purchase unsold compute capacity from CoreWeave for $6.3bn*, 2025-09-16. [Link](https://www.datacenterdynamics.com/en/news/nvidia-to-purchase-unsold-compute-capacity-from-coreweave-for-63bn/)
 - [**S90068**](../../../sources/bibliography.md#s90068) Tom's Hardware, *Nvidia steps back from DGX Cloud — stops trying to compete with AWS and Azure*, 2025-09. [Link](https://www.tomshardware.com/tech-industry/nvidia-steps-back-from-dgx-cloud)
-- [**S90073**](../../../sources/bibliography.md#s90073) FourWeekMBA, *NVIDIA's $99 billion investment portfolio and the circular financing loop at the center of AI*, 2026-08. [Link](https://fourweekmba.com/ai-nvidia-99-billion-investment-portfolio-circular-financing-ai/)
 - [**S91017**](../../../sources/bibliography.md#s91017) NVIDIA Blog, *NVIDIA's Ian Buck: America's AI Factories Are Being Built at Home and Headed to Orbit*, 2026-12-01. [Link](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/)
 - [**S91019**](../../../sources/bibliography.md#s91019) AI Magazine, *NVIDIA GTC DC: Open Models, Cerebras and Agent Skills*, 2026-12-02. [Link](https://aimagazine.com/news/nvidia-gtc-dc-open-models-cerebras-and-agent-skills)
 - [**S91020**](../../../sources/bibliography.md#s91020) CNBC, *Huang jokes about his ouster on stage from GTC DC*, 2026-12-02. [Link](https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html)
+- [**S92002**](../../../sources/bibliography.md#s92002) U.S. SEC (EDGAR), *NVIDIA Form 10-Q for the quarter ended October 25, 2026 (Q3 FY2027)*, 2026-12-09. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm)
+- [**S92037**](../../../sources/bibliography.md#s92037) CNBC, *Nvidia's $70 billion investment spree in 2026 deepens AI companies' reliance on chipmaker*, 2026-12-23. [Link](https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html)
+- [**S92043**](../../../sources/bibliography.md#s92043) NVIDIA, *NVIDIA GTC 2027 (event page)*, 2026-12. [Link](https://www.nvidia.com/gtc/)

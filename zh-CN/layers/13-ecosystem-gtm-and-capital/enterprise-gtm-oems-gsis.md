@@ -3,11 +3,11 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/13-ecosystem-gtm-and-capital/enterprise-gtm-oems-gsis.md "English original")为准。
 
-<sub>第 13 层 · 生态、市场进入与资本 · 约 7 分钟阅读 · 最近核实：2026-12-03</sub>
+<sub>第 13 层 · 生态、市场进入与资本 · 约 7 分钟阅读 · 最近核实：2026-12-23</sub>
 
 ## ⚡ 要点速览
 
-- **英伟达通过少数几家大型渠道商销售。** 其直接客户主要是为他人构建系统的 [OEM](../../glossary.md#oem) 和 [ODM](../../glossary.md#odm)。其中三家合计占 H1 FY2027 收入的 44%，一家占 Q2 FY2027 收入的 16% [[S90069]](../../../sources/bibliography.md#s90069)。
+- **英伟达通过少数几家大型渠道商销售。** 其直接客户主要是为他人构建系统的 [OEM](../../glossary.md#oem) 和 [ODM](../../glossary.md#odm)。其中三家合计占 Q3 FY2027 收入的 36%，最大一家占 14% [[S92004]](../../../sources/bibliography.md#s92004)；H1 前三大客户合计占 44% [[S90069]](../../../sources/bibliography.md#s90069)。
 - **非超大规模需求已接近数据中心收入的一半。** AI 云、工业与企业买方在 Q1 FY2027 约为 ~$37B（49%），在 Q2 约为 ~$40.3B（45%），在 Q3 FY2027 约为 ~$47.5B（44%）[[S403]](../../../sources/bibliography.md#s403)[[S406]](../../../sources/bibliography.md#s406)[[S91002]](../../../sources/bibliography.md#s91002)。
 - **面向企业的方案是一套打包的“AI 工厂”。** [RTX PRO 服务器](../../glossary.md#rtx-pro-server)由思科（Cisco）、戴尔（Dell）、HPE、联想（Lenovo）和 Supermicro 供货 [[S13034]](../../../sources/bibliography.md#s13034)。一套经验证的设计将其与 [Spectrum-X](../../glossary.md#spectrum-x) 网络、[BlueField](../../glossary.md#bluefield) DPU、认证存储以及 [NVIDIA AI Enterprise](../../glossary.md#nvidia-ai-enterprise) 软件捆绑在一起 [[S13033]](../../../sources/bibliography.md#s13033)[[S13034]](../../../sources/bibliography.md#s13034)。
 - **集成商提供人力。** 埃森哲（Accenture）成立了英伟达业务事业部，计划让 ~30,000 名专业人员接受英伟达技术栈培训 [[S13042]](../../../sources/bibliography.md#s13042)。
@@ -18,7 +18,7 @@
 
 ## 渠道：究竟是谁在向英伟达采购
 
-英伟达很少把成品服务器直接交付给终端用户。富士康、广达和纬创等 ODM 为[超大规模云厂商](../../glossary.md#hyperscaler)组装机架；品牌 OEM（戴尔、HPE、联想、Supermicro、思科）凭借自身的服务和融资能力向企业、政府和[新兴云服务商（neocloud）](../../glossary.md#neocloud)销售；[全球系统集成商（GSI）](../../glossary.md#gsi)负责项目实施；软件厂商则将英伟达模型嵌入其产品中。在 10-Q 中，这些体现为少数几家大型[直接客户](../../glossary.md#indirect-customer)，而英伟达会另行估算其背后的云厂商和实验室 [[S90069]](../../../sources/bibliography.md#s90069)。渠道也负责执行出口规则：据报道，2026 年 11 月下旬，英伟达要求戴尔、Supermicro 等暂停向马来西亚、新加坡、泰国和印度尼西亚发运 AI 服务器，以便核查合作伙伴的合规情况 🟡 [[S91047]](../../../sources/bibliography.md#s91047)。
+英伟达很少把成品服务器直接交付给终端用户。富士康、广达和纬创等 ODM 为[超大规模云厂商](../../glossary.md#hyperscaler)组装机架；品牌 OEM（戴尔、HPE、联想、Supermicro、思科）凭借自身的服务和融资能力向企业、政府和[新兴云服务商（neocloud）](../../glossary.md#neocloud)销售；[全球系统集成商（GSI）](../../glossary.md#gsi)负责项目实施；软件厂商则将英伟达模型嵌入其产品中。在 10-Q 中，这些体现为少数几家大型[直接客户](../../glossary.md#indirect-customer)，而英伟达会另行估算其背后的云厂商和实验室 [[S90069]](../../../sources/bibliography.md#s90069)。渠道也负责执行出口规则：据报道，2026 年 11 月下旬，英伟达要求戴尔、Supermicro 等暂停向马来西亚、新加坡、泰国和印度尼西亚发运 AI 服务器，以便核查合作伙伴的合规情况 🟡 [[S91047]](../../../sources/bibliography.md#s91047)；截至 2026-12-23 未见恢复发运的报道。渠道体量巨大：戴尔在 2026 年 11 月公布的季度中实现 $22.0B 的 AI 服务器收入，AI 服务器积压订单为 $132.3B，并将其 FY2027 指引定为 $78B [[S92271]](../../../sources/bibliography.md#s92271)；Supermicro 的总销售额指引为 $72–82B [[S92273]](../../../sources/bibliography.md#s92273)。
 
 ```mermaid
 flowchart LR
@@ -35,7 +35,7 @@ flowchart LR
 ```
 
 > [!TIP]
-> **算例 —— 单一合作伙伴承载了多少。** 一家直接客户占 Q2 FY2027 收入的 16% [[S90069]](../../../sources/bibliography.md#s90069)。以 $96.2B [[S405]](../../../sources/bibliography.md#s405) 计算，即**单季度约 ~$15.4B** 流经一家组装商。在 H1 FY2027，三家直接客户的占比分别为 16%、15% 和 13% [[S90069]](../../../sources/bibliography.md#s90069)。英伟达 FY2026 全部 SG&A 支出约 ~$4.6B（估计）[[S401]](../../../sources/bibliography.md#s401)。正是依靠渠道，一家经营利润率约 60% [[S1]](../../../sources/bibliography.md#s1) 的公司才得以无需组建庞大的直销团队。
+> **算例 —— 单一合作伙伴承载了多少。** 一家直接客户占 Q3 FY2027 收入的 14% [[S92004]](../../../sources/bibliography.md#s92004)。以 $115.8B [[S91001]](../../../sources/bibliography.md#s91001) 计算，即**单季度约 ~$16B** 流经一家组装商。在 FY2027 前九个月，四家直接客户的占比分别为 13%、12%、12% 和 11% [[S92004]](../../../sources/bibliography.md#s92004)。英伟达 FY2026 全部 SG&A 支出约 ~$4.6B（估计）[[S401]](../../../sources/bibliography.md#s401)。正是依靠渠道，一家经营利润率约 60% [[S1]](../../../sources/bibliography.md#s1) 的公司才得以无需组建庞大的直销团队。
 
 **[Q2 · 关键指标]** 对于企业渠道，应跟踪 ACIE 占数据中心收入的比重（Q3 FY2027 为 44%）[[S91002]](../../../sources/bibliography.md#s91002)、拥有英伟达认证设计的 OEM 和集成商数量，以及软件附着率（已授权 GPU ÷ 已部署 GPU）。
 
@@ -90,7 +90,6 @@ flowchart LR
 - [**S337**](../../../sources/bibliography.md#s337) Spheron, *NVIDIA GB300 (rental and specifications)*, 2026. [Link](https://spheron.network/gpu-rental/gb300/)
 - [**S401**](../../../sources/bibliography.md#s401) NVIDIA Corporation via SEC EDGAR, *NVIDIA Corporation Form 10-K for fiscal year ended January 25, 2026*, 2026-02-25. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm)
 - [**S403**](../../../sources/bibliography.md#s403) NVIDIA Corporation via SEC EDGAR, *NVIDIA Announces Financial Results for First Quarter Fiscal 2027 (Form 8-K exhibit 99.1)*, 2026-05-20. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000051/q1fy27pr.htm)
-- [**S405**](../../../sources/bibliography.md#s405) NVIDIA Corporation via SEC EDGAR, *NVIDIA Announces Financial Results for Second Quarter Fiscal 2027 (Form 8-K exhibit 99.1)*, 2026-08-26. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000073/q2fy27pr.htm)
 - [**S406**](../../../sources/bibliography.md#s406) NVIDIA Corporation (Colette Kress), *CFO Commentary on Second Quarter Fiscal 2027 Results*, 2026-08-26. [Link](https://s201.q4cdn.com/141608511/files/doc_financials/2027/Q227/Q2FY27-CFO-Commentary.pdf)
 - [**S9511**](../../../sources/bibliography.md#s9511) Nasdaq (Qualcomm press release), *Qualcomm Completes Acquisition of Modular*, 2026-07-29. [Link](https://www.nasdaq.com/press-release/qualcomm-completes-acquisition-modular-2026-07-29)
 - [**S13010**](../../../sources/bibliography.md#s13010) ITPro, *UK to host largest European GPU cluster under GBP 11 billion Nvidia investment plans*, 2025-09. [Link](https://www.itpro.com/infrastructure/uk-to-host-largest-european-gpu-cluster-under-gbp11-billion-nvidia-investment-plans)
@@ -106,8 +105,12 @@ flowchart LR
 - [**S13042**](../../../sources/bibliography.md#s13042) HPCwire / AIwire, *Accenture and NVIDIA strengthen partnership to accelerate deployment and scaling of AI-driven solutions*, 2024-10-09. [Link](https://www.hpcwire.com/aiwire/2024/10/09/accenture-and-nvidia-strengthen-partnership-to-accelerate-deployment-and-scaling-of-ai-driven-solutions/)
 - [**S90020**](../../../sources/bibliography.md#s90020) Shacknews, *AMD Helios AI rack system on track for initial shipments in Q3 2026*, 2026. [Link](https://www.shacknews.com/article/150249/amd-helios-ai-system-shipping-q3-2026)
 - [**S90069**](../../../sources/bibliography.md#s90069) NVIDIA Corporation via SEC EDGAR, *NVIDIA Form 10-Q for the quarter ended July 26, 2026 (Q2 FY2027)*, 2026-08. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000075/nvda-20260726.htm)
+- [**S91001**](../../../sources/bibliography.md#s91001) NVIDIA Newsroom, *NVIDIA Announces Financial Results for Third Quarter Fiscal 2027*, 2026-11-17. [Link](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027)
 - [**S91002**](../../../sources/bibliography.md#s91002) U.S. SEC (EDGAR), *NVIDIA Form 8-K exhibit: Q3 FY2027 press release*, 2026-11-17. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000088/q3fy27pr.htm)
 - [**S91017**](../../../sources/bibliography.md#s91017) NVIDIA Blog, *NVIDIA's Ian Buck: America's AI Factories Are Being Built at Home and Headed to Orbit*, 2026-12-01. [Link](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/)
 - [**S91034**](../../../sources/bibliography.md#s91034) HPE Newsroom, *HPE and AMD accelerate open, at-scale AI infrastructure solutions*, 2026-12-02. [Link](https://hpe.com/us/en/newsroom/press-release/2026/12/hpe-and-amd-accelerate-open-at-scale-ai-infrastructure-solutions.html)
 - [**S91047**](../../../sources/bibliography.md#s91047) TechCrunch, *Nvidia hits pause on chip shipments to Southeast Asia*, 2026-11-26. [Link](https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia)
 - [**S91065**](../../../sources/bibliography.md#s91065) Korea JoongAng Daily, *AI server buyers face surprise price hikes after signing contracts as chip prices rise*, 2026-11-25. [Link](https://www.koreajoongangdaily.com/business/ai-server-buyers-face-surprise-price-hikes-after-signing-contracts-as-chip-prices-rise/12986598)
+- [**S92004**](../../../sources/bibliography.md#s92004) U.S. SEC (EDGAR), *NVIDIA 10-Q Q3 FY2027 - Note: Segment Information (XBRL page R20)*, 2026-12-09. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/R20.htm)
+- [**S92271**](../../../sources/bibliography.md#s92271) U.S. SEC (EDGAR), *Dell Technologies Form 8-K exhibit: Q3 FY2027 results*, 2026-11-24. [Link](https://www.sec.gov/Archives/edgar/data/0001571996/000157199626000050/exhibit991earnings8kq3fy27.htm)
+- [**S92273**](../../../sources/bibliography.md#s92273) Supermicro, *Supermicro Announces First Quarter Fiscal Year 2027 Financial Results*, 2026-11-03. [Link](https://www.supermicro.com/en/pressreleases/supermicro-announces-first-quarter-fiscal-year-2027-financial-results)

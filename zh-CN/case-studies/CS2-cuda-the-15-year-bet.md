@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../case-studies/CS2-cuda-the-15-year-bet.md "English original")为准。
 
-<sub>案例研究 · 阅读约 15 分钟 · 最后核实：2026-12-03</sub>
+<sub>案例研究 · 阅读约 15 分钟 · 最后核实：2026-12-23</sub>
 
 ## ⚡ 要点速览
 
@@ -11,7 +11,7 @@
 - **这一赌注恰逢毛利率崩塌。** 毛利率从 FY2008 的 45.6% 降至 FY2009 的 34.3% 和 FY2010 的 35.4% [[S22000]](../../sources/bibliography.md#s22000)。一笔 $196M 的封装缺陷费用和 2008 年经济衰退可以解释其中一部分 [[S22000]](../../sources/bibliography.md#s22000)。黄仁勋曾回忆，在英伟达毛利率约 35% 时，CUDA 使成本上升约 50%（🟡 有报道）[[S22005]](../../sources/bibliography.md#s22005)[[S22006]](../../sources/bibliography.md#s22006)。
 - **英伟达在低谷期持续投入。** 研发支出占收入的比重从 FY2008 的 17% 升至 FY2009–FY2015 的 24–32%，而同期收入一直停留在 $3.3–4.7B [[S22001]](../../sources/bibliography.md#s22001)[[S22003]](../../sources/bibliography.md#s22003)。
 - **回报来自英伟达计划之外。** 2012 年，[AlexNet](../glossary.md#alexnet) 在两张 GTX 580 游戏显卡上完成训练 [[S9530]](../../sources/bibliography.md#s9530)。英伟达随后推出 cuDNN（2014）和 DGX-1（2016）[[S9531]](../../sources/bibliography.md#s9531)[[S310]](../../sources/bibliography.md#s310)。数据中心收入在 FY2018 首次超过研发总支出，直到 FY2022 才突破每年 $10B，距 CUDA 1.0 约 15 年 [[S400]](../../sources/bibliography.md#s400)[[S2]](../../sources/bibliography.md#s2)。
-- **如今，生态就是护城河。** 英伟达称拥有约 600 万开发者 [[S528]](../../sources/bibliography.md#s528)；在本资料库的支持矩阵中，CUDA 是唯一在全部 12 个主流 AI 框架中均获原生支持的技术栈（36/36）[[S587]](../../sources/bibliography.md#s587)[[S577]](../../sources/bibliography.md#s577)[[S580]](../../sources/bibliography.md#s580)。每位开发者目前每年“承载”约 $32K 的数据中心收入，约为 FY2021 的 10 倍（🔴 本资料库指标）[[S22009]](../../sources/bibliography.md#s22009)。
+- **如今，生态就是护城河。** 英伟达于 2026 年 12 月宣称拥有 1,100 万 CUDA 开发者，而 3 月时为约 600 万；公司未说明统计口径是否改变 [[S91017]](../../sources/bibliography.md#s91017)[[S528]](../../sources/bibliography.md#s528)。在本资料库的支持矩阵中，CUDA 是唯一在全部 12 个主流 AI 框架中均获原生支持的技术栈（36/36）[[S587]](../../sources/bibliography.md#s587)[[S577]](../../sources/bibliography.md#s577)[[S580]](../../sources/bibliography.md#s580)。按约 600 万的口径，每位开发者在 FY2026“承载”约 $32K 的数据中心收入，约为 FY2021 的 10 倍（🔴 本资料库指标）[[S22009]](../../sources/bibliography.md#s22009)。
 - **护城河正在边缘处受到侵蚀。** [PyTorch](../glossary.md#pytorch) 编译器、[Triton](../glossary.md#triton)、JAX/XLA 以及 Modular 的 [Mojo](../glossary.md#mojo) 让代码可以面向多家厂商的硬件 [[S9021]](../../sources/bibliography.md#s9021)[[S578]](../../sources/bibliography.md#s578)[[S9023]](../../sources/bibliography.md#s9023)。AMD [ROCm](../glossary.md#rocm) 对新模型的支持滞后已缩短至 26 天 [[S633]](../../sources/bibliography.md#s633)。高通（Qualcomm）于 2026 年 6 月同意以 $3.9B 收购 Modular，并于 2026-07-29 完成交易 [[S90057]](../../sources/bibliography.md#s90057)[[S9511]](../../sources/bibliography.md#s9511)。
 
 ![双面板折线图，FY2007 至 FY2026。上：英伟达 GAAP 毛利率 FY2007 为 42.4%，FY2008（CUDA 1.0 发布当年）为 45.6%，随后 FY2009 降至 34.3%（含 $196M 封装缺陷费用及经济衰退影响），FY2010 为 35.4%，直到 FY2012（51.4%）才恢复到 FY2008 水平，FY2025 达到 75.0%。下：研发支出占收入比重从 FY2008 的 17% 升至 FY2010 的 27%，并在 FY2014 达到 32% 的峰值，随后由于收入增速超过支出增速，FY2026 降至 9%。标注的里程碑：CUDA 1.0（FY2008）、AlexNet（FY2013）、cuDNN（FY2015）、DGX-1（FY2017）。](../../assets/charts/CS2-margin-and-rd-through-cuda-years.svg)
@@ -36,7 +36,7 @@ timeline
     2014 : cuDNN 发布
     2016 : DGX-1 售价 $129,000，首台交付 OpenAI
     2021 : OpenAI Triton 1.0
-    2026 : 约 600 万开发者 : 高通同意收购 Modular
+    2026 : 高通同意收购 Modular : 英伟达宣称拥有 1,100 万开发者（12 月）
 ```
 
 ## 2. 决策
@@ -78,9 +78,9 @@ CUDA 代码被编译为 [PTX](../glossary.md#ptx)，一种虚拟指令集。驱�
 > [!TIP]
 > **算例 —— 为什么是“15 年”。** FY2008 至 FY2016，英伟达在所有产品上的研发投入约 $9.5B [[S22001]](../../sources/bibliography.md#s22001)[[S22003]](../../sources/bibliography.md#s22003)[[S400]](../../sources/bibliography.md#s400)。FY2016 的数据中心收入仍仅为 $0.34B [[S400]](../../sources/bibliography.md#s400)。它在 FY2018 首次超过研发总支出（$1.93B 对 $1.80B），距 CUDA 1.0 约十年；在 FY2022 首次突破每年 $10B（$10.6B），距 CUDA 1.0 约 14.5 年 [[S400]](../../sources/bibliography.md#s400)[[S2]](../../sources/bibliography.md#s2)。到 FY2026 达到 $193.7B，约为 $18.5B 研发支出的 10 倍 [[S402]](../../sources/bibliography.md#s402)[[S401]](../../sources/bibliography.md#s401)。
 
-**今天的生态。** 英伟达的[注册开发者](../glossary.md#registered-developer)数量从 2020 年的 200 万增至 2025 年的约 600 万，增长两倍，而在 GTC 2026 上仍引用约 600 万这一数字 [[S529]](../../sources/bibliography.md#s529)[[S528]](../../sources/bibliography.md#s528)。这一取整数字的停滞值得注意。
+**今天的生态。** 英伟达的[注册开发者](../glossary.md#registered-developer)数量从 2020 年的 200 万增至 2025 年的约 600 万，增长两倍，而在 GTC 2026 上仍引用约 600 万这一数字 [[S529]](../../sources/bibliography.md#s529)[[S528]](../../sources/bibliography.md#s528)。2026 年 12 月，英伟达宣称该数字为 1,100 万，下载量超过 9 亿次 [[S91017]](../../sources/bibliography.md#s91017)。公司没有说明这两个数字的定义，因此在约 600 万停留一年之后的这次跃升不应被解读为增长。
 
-![英伟达公布的 CUDA 开发者数量折线图：2018 年前后约 100 万（估计），2020 年 200 万，2022 年 3 月 300 万，2023 年 5 月 400 万，2024 年 6 月 500 万，2025 年 2 月 590 万，GTC 2025 及 GTC 2026 均约 600 万——取整后的标题数字出现停滞。](../../assets/charts/09-cuda-developers-over-time.svg)
+![英伟达公布的 CUDA 开发者数量折线图：2018 年前后约 1M（估计），2020 年 2M，2022 年 3 月 3M，2023 年 5 月 4M，2024 年 6 月 5M，2025 年 2 月 5.9M，GTC 2025 与 2026 年 3 月的 GTC 均约为 6M，随后在 2026 年 12 月的 GTC DC 上为 11M。英伟达未说明定义是否有变。](../../assets/charts/09-cuda-developers-over-time.svg)
 
 收入增速远超开发者增速。以数据中心收入除以开发者数量，可以粗略衡量有多少支出依附于该生态。
 
@@ -96,8 +96,8 @@ CUDA 代码被编译为 [PTX](../glossary.md#ptx)，一种虚拟指令集。驱�
 
 | | 2007（CUDA 1.0） | 2026 |
 |---|---|---|
-| 开发者 | 一个研究社区 | 约 600 万注册开发者 [[S528]](../../sources/bibliography.md#s528) |
-| 版本 | 1.0 | 13.x，小版本大约每季度发布一次 [[S523]](../../sources/bibliography.md#s523) |
+| 开发者 | 一个研究社区 | 2026 年 12 月宣称 1,100 万；3 月为约 600 万（口径可能不同）[[S91017]](../../sources/bibliography.md#s91017)[[S528]](../../sources/bibliography.md#s528) |
+| 版本 | 1.0 | 13.5.1（2026 年 12 月）；小版本大约每季度发布一次 [[S523]](../../sources/bibliography.md#s523)[[S92060]](../../sources/bibliography.md#s92060) |
 | 框架支持 | 无 | 12 个中 12 个原生支持 [[S586]](../../sources/bibliography.md#s586) |
 | 英伟达毛利率 | 45.6%（FY2008）[[S22000]](../../sources/bibliography.md#s22000) | 75.0%（FY2025），71.1%（FY2026，含 H20 费用）[[S416]](../../sources/bibliography.md#s416)[[S402]](../../sources/bibliography.md#s402) |
 | 数据中心收入 | 未单独披露 | $193.7B（FY2026）[[S402]](../../sources/bibliography.md#s402) |
@@ -131,10 +131,10 @@ CUDA 代码被编译为 [PTX](../glossary.md#ptx)，一种虚拟指令集。驱�
 > **算例 —— 差距缩小得有多快。** AMD 的平台比 CUDA 1.0 晚约 3,227 天；[FP4](../glossary.md#fp4) 支持比英伟达晚 236 天；DeepSeek-V4-Pro 的可用推理服务比 CUDA 的首日方案晚 26 天 [[S525]](../../sources/bibliography.md#s525)[[S586]](../../sources/bibliography.md#s586)[[S633]](../../sources/bibliography.md#s633)。每次差距大约缩短为前一次的十分之一。如果一个前沿模型的商业价值集中在发布后的前 3 个月，26 天的滞后仍会让挑战者损失这一窗口期的约 30%；若滞后缩短到 3 天，损失约为 3%（🔴 本资料库测算）。
 
 > [!NOTE]
-> **🐂 看多观点：** 各类抽象层仍以 CUDA 作为参考目标 [[S587]](../../sources/bibliography.md#s587)[[S578]](../../sources/bibliography.md#s578)。每位开发者对应约 $32K 的数据中心收入，说明客户仍在为默认路径付费 [[S22009]](../../sources/bibliography.md#s22009)。
+> **🐂 看多观点：** 各类抽象层仍以 CUDA 作为参考目标 [[S587]](../../sources/bibliography.md#s587)[[S578]](../../sources/bibliography.md#s578)。每位开发者在 FY2026 对应约 $32K 的数据中心收入（按约 600 万口径），说明客户仍在为默认路径付费 [[S22009]](../../sources/bibliography.md#s22009)。
 
 > [!WARNING]
-> **🐻 看空观点：** 自 2025 年以来，开发者数量一直停留在约 600 万 [[S528]](../../sources/bibliography.md#s528)。超大规模云厂商、AI 实验室以及归属高通的 Modular 都在为可移植性投入资金，美国和中国监管机构也在审查英伟达的行为 [[S9503]](../../sources/bibliography.md#s9503)[[S9505]](../../sources/bibliography.md#s9505)。护城河可能会从“只有 CUDA 能用”转变为“CUDA 最先能用”。
+> **🐻 看空观点：** 从 2025 年到 2026 年 3 月，开发者数量一直停留在约 600 万，而 12 月宣称的 1,100 万没有给出定义 [[S528]](../../sources/bibliography.md#s528)[[S91017]](../../sources/bibliography.md#s91017)。超大规模云厂商、AI 实验室以及归属高通的 Modular 都在为可移植性投入资金，美国和中国监管机构也在审查英伟达的行为 [[S9503]](../../sources/bibliography.md#s9503)[[S9505]](../../sources/bibliography.md#s9505)。护城河可能会从“只有 CUDA 能用”转变为“CUDA 最先能用”。
 
 ## 5. 对企业发展（corp dev）的启示
 
@@ -147,14 +147,14 @@ CUDA 代码被编译为 [PTX](../glossary.md#ptx)，一种虚拟指令集。驱�
 
 | 信号 | CUDA 现状 | 说明什么 | 注意事项 |
 |---|---|---|---|
-| 注册开发者 | 约 600 万，自 2025 年以来持平 [[S528]](../../sources/bibliography.md#s528) | 覆盖面 | 累计数，企业自报 |
+| 注册开发者 | 2026 年 12 月宣称 1,100 万；2025 年及 2026 年 3 月为约 600 万 [[S91017]](../../sources/bibliography.md#s91017)[[S528]](../../sources/bibliography.md#s528) | 覆盖面 | 累计数，企业自报；口径可能已改变 |
 | 框架覆盖 | 本资料库矩阵中 36/36 [[S587]](../../sources/bibliography.md#s587)[[S580]](../../sources/bibliography.md#s580) | 默认路径的广度 | 衡量的是支持情况，而非速度 |
 | 首日模型支持 | DeepSeek-V4 当天即有部署方案 [[S633]](../../sources/bibliography.md#s633) | 对研究的吸引力 | 一次只能看一个模型 |
-| 每位开发者对应收入 | 每年约 $32K（🔴）[[S22009]](../../sources/bibliography.md#s22009) | 依附于生态的支出 | 指标，而非因果 |
+| 每位开发者对应收入 | FY2026 约 $32K，按约 600 万口径（🔴）[[S22009]](../../sources/bibliography.md#s22009) | 依附于生态的支出 | 指标，而非因果 |
 | 竞争对手的滞后 | 新模型滞后 26 天 [[S633]](../../sources/bibliography.md#s633) | 侵蚀速度 | 因模型和格式而异 |
 
 > [!TIP]
-> **算例 —— 解读 Modular 的价格。** Modular 于 2025 年 9 月融资 $380M，估值 $1.6B [[S9510]](../../sources/bibliography.md#s9510)。高通于 2026 年 6 月同意支付约 $3.9B [[S90057]](../../sources/bibliography.md#s90057)：约为上一轮私募估值的 2.4 倍、累计融资额的约 10 倍。按英伟达每位开发者约 $32K 的数据中心收入计算（🔴）[[S22009]](../../sources/bibliography.md#s22009)，$3.9B 相当于约 120,000 名 CUDA 开发者一年所对应的收入，约为英伟达约 600 万开发者的 2%。对任何买家而言，问题在于这项资产能撬动多少开发者，以及多少硬件收入。
+> **算例 —— 解读 Modular 的价格。** Modular 于 2025 年 9 月融资 $380M，估值 $1.6B [[S9510]](../../sources/bibliography.md#s9510)。高通于 2026 年 6 月同意支付约 $3.9B [[S90057]](../../sources/bibliography.md#s90057)：约为上一轮私募估值的 2.4 倍、累计融资额的约 10 倍。按英伟达每位开发者约 $32K 的数据中心收入计算（🔴）[[S22009]](../../sources/bibliography.md#s22009)，$3.9B 相当于约 120,000 名 CUDA 开发者一年所对应的收入，约为该比率所用约 600 万开发者的 2%。对任何买家而言，问题在于这项资产能撬动多少开发者，以及多少硬件收入。
 
 **软件领域的自建与收购。** 英伟达用 20 年时间自建 CUDA，并围绕它进行收购（PGI 编译器、约 $700M 收购 Run:ai）[[S484]](../../sources/bibliography.md#s484)[[S479]](../../sources/bibliography.md#s479)。挑战者则在用钱买时间：AMD 以 $665M 收购了 Silo AI [[S9506]](../../sources/bibliography.md#s9506)。完整的分层视角参见[第 09 层发展历程](../layers/09-cuda-and-system-software/history-and-how-built.md)与[第 09 层竞争格局](../layers/09-cuda-and-system-software/competition.md)。
 
@@ -163,7 +163,7 @@ CUDA 代码被编译为 [PTX](../glossary.md#ptx)，一种虚拟指令集。驱�
 1. CUDA 之所以能回本，只是因为一项能产生现金的游戏业务支撑了它十年。对于挑战者的软件平台而言，与之对应的“承载”业务是什么？它能为亏损提供多长时间的资金？
 2. 开发者生态估值应以哪个指标为锚：注册开发者、框架覆盖、首日模型支持，还是每位开发者对应收入？每个指标都会指向不同的价格。
 3. 护城河正在向编译器（Triton、[XLA](../glossary.md#xla)、Mojo）转移。2028 年谁将掌握这些层？掌握其中一层能否转化为硬件份额，还是只能转化为惠及所有芯片厂商的可移植性？
-4. 高通已达成协议收购 Modular，这是对可移植 AI 软件的一次公开押注 [[S90057]](../../sources/bibliography.md#s90057)。哪些整合里程碑（框架上游合并、首日支持、第三方采用）能够表明它是否改变了转换成本？
+4. 高通收购 Modular，是对可移植 AI 软件的一次公开押注 [[S90057]](../../sources/bibliography.md#s90057)。哪些整合里程碑（框架上游合并、首日支持、第三方采用）能够表明它是否改变了转换成本？
 5. 英伟达在 2008 年以低成本培育了学术界 [[S9529]](../../sources/bibliography.md#s9529)。如今哪些渠道的培育成本较低：开源模型实验室、智能体框架，还是 AI 编程工具？
 
 ## 📚 来源（Sources）
@@ -223,4 +223,6 @@ CUDA 代码被编译为 [PTX](../glossary.md#ptx)，一种虚拟指令集。驱�
 - [**S22009**](../../sources/bibliography.md#s22009) nvidia_deep_dive_claude repository, *Repo analysis: CS2 CUDA payback (gross-margin trough, R&D intensity, Data Center revenue per registered CUDA developer)*, 2026-11-05. [Link](https://github.com/FrankHuang94/nvidia_deep_dive_claude/blob/main/case-studies/CS2-cuda-the-15-year-bet.md)
 - [**S90057**](../../sources/bibliography.md#s90057) StorageReview, *Qualcomm unveils Dragonfly data center roadmap: C1000 CPU, AI300 accelerator and Modular acquisition*, 2026-06-24. [Link](https://www.storagereview.com/es/news/qualcomm-unveils-dragonfly-data-center-roadmap-c1000-cpu-ai300-accelerator-and-modular-acquisition)
 - [**S90065**](../../sources/bibliography.md#s90065) Spheron, *CUDA news today: NVIDIA toolkit, AMD ROCm and AI frameworks 2026*, 2026. [Link](https://www.spheron.network/blog/cuda-news-today-nvidia-toolkit-amd-rocm-ai-frameworks-2026/)
+- [**S91017**](../../sources/bibliography.md#s91017) NVIDIA Blog, *NVIDIA's Ian Buck: America's AI Factories Are Being Built at Home and Headed to Orbit*, 2026-12-01. [Link](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/)
 - [**S91033**](../../sources/bibliography.md#s91033) AMD (ROCm documentation), *ROCm release history*, 2026-11-18. [Link](https://rocm.docs.amd.com/en/latest/release/versions.html)
+- [**S92060**](../../sources/bibliography.md#s92060) NVIDIA Documentation, *CUDA Toolkit 13.5 Update 1 release notes*, 2026-12. [Link](https://docs.nvidia.com/cuda/cuda-toolkit-release-notes/index.html)

@@ -1,6 +1,6 @@
 # Memory, packaging and supply chain: Competition
 
-<sub>Layer 03 · Memory, packaging and supply chain · ~12 min read · Last verified: 2026-12-03</sub>
+<sub>Layer 03 · Memory, packaging and supply chain · ~12 min read · Last verified: 2026-12-23</sub>
 
 ## ⚡ The Executive Take
 
@@ -25,7 +25,7 @@ Verdicts below are the **challenger's position versus NVIDIA's 2026 flagship** (
 | AMD MI455X / Helios | 🟩 432 vs 288 GB [[S144]](../../sources/bibliography.md#s144) | 🟩 23.3 vs 19.2 TB/s [[S90093]](../../sources/bibliography.md#s90093)[[S103]](../../sources/bibliography.md#s103) | 🟥 ~105k vs ~595k wafers (Est.) [[S379]](../../sources/bibliography.md#s379) | 🟨 Samsung named primary HBM4 supplier [[S3511]](../../sources/bibliography.md#s3511) | 🟨 same CoWoS dependency |
 | Google TPU (+Broadcom) | 🟥 192 GB [[S151]](../../sources/bibliography.md#s151) | 🟥 7.37 TB/s [[S151]](../../sources/bibliography.md#s151) | 🟥 ~150k wafers shared with other ASICs (Est.) [[S379]](../../sources/bibliography.md#s379) | 🟦 Broadcom + MediaTek, four-partner chain [[S90027]](../../sources/bibliography.md#s90027) | 🟦 reported Intel EMIB talks [[S3532]](../../sources/bibliography.md#s3532) |
 | AWS Trainium | 🟥 144 GB (Trn3) [[S353]](../../sources/bibliography.md#s353) | 🟥 4.9 TB/s; 4× claimed for Trn4 [[S156]](../../sources/bibliography.md#s156) | 🟥 via Alchip / Marvell [[S2517]](../../sources/bibliography.md#s2517) | 🟦 in-house + design partners | 🟦 reported Intel EMIB talks [[S3532]](../../sources/bibliography.md#s3532) |
-| Huawei Ascend | 🟥 144 GB (950DT) [[S163]](../../sources/bibliography.md#s163) | 🟥 4.0 TB/s [[S163]](../../sources/bibliography.md#s163) | 🟥 export-controlled [[S90042]](../../sources/bibliography.md#s90042) | 🟦 in-house HBM; CXMT [[S3516]](../../sources/bibliography.md#s3516) | 🟦 domestic by necessity |
+| Huawei Ascend | 🟥 950DT: 144 GB announced, 96 GB listed [[S163]](../../sources/bibliography.md#s163)[[S92123]](../../sources/bibliography.md#s92123) | 🟥 4.0 TB/s [[S163]](../../sources/bibliography.md#s163) | 🟥 export-controlled [[S90042]](../../sources/bibliography.md#s90042) | 🟦 in-house HBM; CXMT [[S3516]](../../sources/bibliography.md#s3516) | 🟦 domestic by necessity |
 | Qualcomm AI200 / AI250 | 🟩 768 GB LPDDR [[S173]](../../sources/bibliography.md#s173) | 🟥 LPDDR, figure not published | 🟦 not needed | 🟦 mobile DRAM chain | 🟩 no CoWoS or HBM |
 | SRAM start-ups | 🟥 44 GB SRAM (WSE-3) [[S166]](../../sources/bibliography.md#s166) | 🟩 21 PB/s on-wafer [[S166]](../../sources/bibliography.md#s166) | 🟦 not needed | 🟦 logic wafers only | 🟩 no CoWoS or HBM |
 
@@ -70,7 +70,7 @@ AWS says Trainium4 will have 4× Trainium3's memory bandwidth and 2× its capaci
 
 ### Huawei — self-sufficiency under export controls
 
-Cut off from leading-edge HBM, Huawei announced in-house HBM: 128 GB at 1.6 TB/s for the 950PR and 144 GB at 4 TB/s for the 950DT [[S163]](../../sources/bibliography.md#s163). China's CXMT began small-scale [HBM3E](../../glossary.md#hbm3e) production in 2026 [[S3516]](../../sources/bibliography.md#s3516). Huawei compensates with scale: CloudMatrix 384 spreads 49 TB over 16 racks [[S340]](../../sources/bibliography.md#s340).
+Cut off from leading-edge HBM, Huawei announced in-house HBM: 128 GB at 1.6 TB/s for the 950PR and 144 GB at 4 TB/s for the 950DT [[S163]](../../sources/bibliography.md#s163); its product page now lists 96 GB for the 950DT [[S92123]](../../sources/bibliography.md#s92123). China's CXMT reportedly began [HBM3E](../../glossary.md#hbm3e) production in November at ~40% yield (an earlier report said 20–30%) 🟡 [[S92130]](../../sources/bibliography.md#s92130). Huawei compensates with scale: CloudMatrix 384 spreads 49 TB over 16 racks [[S340]](../../sources/bibliography.md#s340).
 
 ### Qualcomm (public information only) — the LPDDR bet
 
@@ -95,10 +95,10 @@ NVIDIA lists 1,400 TB/s for Vera Rubin NVL72 but 72 × 19.2 TB/s is 1,382 TB/s, 
 </details>
 
 > [!NOTE]
-> **🐂 Bull view.** Memory specs are table stakes that any HBM buyer can match; what cannot be matched quickly is ~60% of CoWoS, first claim on all three HBM makers (SK hynix alone is expected to supply >50% of NVIDIA's 2026 HBM) [[S90039]](../../sources/bibliography.md#s90039) and $390B of commitments at Q3 FY2027 🟡 [[S407]](../../sources/bibliography.md#s407)[[S91005]](../../sources/bibliography.md#s91005). Rubin Ultra's 1 TB [HBM4E](../../glossary.md#hbm4e) retakes the capacity lead in 2027 [[S110]](../../sources/bibliography.md#s110).
+> **🐂 Bull view.** Memory specs are table stakes that any HBM buyer can match; what cannot be matched quickly is ~60% of CoWoS, first claim on all three HBM makers (SK hynix alone is expected to supply >50% of NVIDIA's 2026 HBM) [[S90039]](../../sources/bibliography.md#s90039) and $390B of commitments at Q3 FY2027 [[S92002]](../../sources/bibliography.md#s92002). Rubin Ultra's 1 TB [HBM4E](../../glossary.md#hbm4e) retakes the capacity lead in 2027 [[S110]](../../sources/bibliography.md#s110).
 
 > [!WARNING]
-> **🐻 Bear view.** NVIDIA had to cut a launched spec while AMD did not [[S90006]](../../sources/bibliography.md#s90006); Samsung, the fastest-growing HBM supplier, is prioritising AMD [[S3512]](../../sources/bibliography.md#s3512); and CoWoS capacity may double by 2028 [[S3002]](../../sources/bibliography.md#s3002), eroding allocation as a moat just as Rubin Ultra reportedly shrinks to two dies [[S509]](../../sources/bibliography.md#s509).
+> **🐻 Bear view.** NVIDIA had to cut a launched spec while AMD did not [[S90006]](../../sources/bibliography.md#s90006); Samsung, the fastest-growing HBM supplier, is prioritising AMD [[S3512]](../../sources/bibliography.md#s3512); and CoWoS capacity may nearly double by 2028 [[S3002]](../../sources/bibliography.md#s3002)[[S92262]](../../sources/bibliography.md#s92262), eroding allocation as a moat just as Rubin Ultra reportedly shrinks to two dies [[S509]](../../sources/bibliography.md#s509). DIGITIMES sees NVIDIA's share of HBM bits falling from 59.7% to 38.6% in 2027 as custom chips grow 🟡 (forecast) [[S92180]](../../sources/bibliography.md#s92180).
 
 ## 🎯 Corp Dev Lens
 
@@ -132,7 +132,6 @@ NVIDIA lists 1,400 TB/s for Vera Rubin NVL72 but 72 × 19.2 TB/s is 1,382 TB/s, 
 - [**S344**](../../sources/bibliography.md#s344) AMD, *AMD Helios rack-scale AI infrastructure (product page)*, 2026. [Link](https://www.amd.com/ja/products/rackscale-solutions/helios.html)
 - [**S353**](../../sources/bibliography.md#s353) AWS, *Announcing Amazon EC2 Trn3 UltraServers for faster, lower-cost generative AI training*, 2025-12-02. [Link](https://aws.amazon.com/about-aws/whats-new/2025/12/amazon-ec2-trn3-ultraservers/)
 - [**S379**](../../sources/bibliography.md#s379) TrendForce News, *TSMC CoWoS capacity and customer allocation estimates (TrendForce / Morgan Stanley, as reported)*, 2025. [Link](https://www.trendforce.com/news/)
-- [**S407**](../../sources/bibliography.md#s407) NVIDIA Corporation via SEC EDGAR, *NVIDIA Corporation Form 10-Q for quarter ended July 26, 2026*, 2026-08-28. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm)
 - [**S509**](../../sources/bibliography.md#s509) TrendForce, *NVIDIA Rubin Ultra four-die single-package design not adopted amid advanced-packaging constraints*, 2026-04-01. [Link](https://www.trendforce.com/news/?p=55442)
 - [**S538**](../../sources/bibliography.md#s538) AMD Investor Relations, *AAI 2026: AMD Delivers Full-Stack Compute for the Agentic AI Era*, 2026-07-23. [Link](https://ir.amd.com/news-events/press-releases/detail/1294/aai-2026-amd-delivers-full-stack-compute-for-the-agentic-ai-era)
 - [**S546**](../../sources/bibliography.md#s546) TechWire Asia, *AMD Advancing AI 2026: Helios, OpenAI, Meta, Anthropic*, 2026-07. [Link](https://techwireasia.com/2026/07/amd-advancing-ai-2026-helios-openai-meta-anthropic/)
@@ -153,6 +152,10 @@ NVIDIA lists 1,400 TB/s for Vera Rubin NVL72 but 72 × 19.2 TB/s is 1,382 TB/s, 
 - [**S90039**](../../sources/bibliography.md#s90039) TrendForce, *Samsung, SK hynix reportedly tapped as NVIDIA Rubin HBM4 suppliers; shipments could start in March*, 2026-03-09. [Link](https://www.trendforce.com/news/2026/03/09/news-samsung-sk%E2%80%AFhynix-reportedly-tapped-as-nvidia-rubin-hbm4-suppliers-shipments-could-start-in-march/)
 - [**S90042**](../../sources/bibliography.md#s90042) TrendForce, *Huawei unveils Ascend 950 with in-house HBM in 2026, touts SuperPoD to rival NVIDIA*, 2025-09-18. [Link](https://www.trendforce.com/news/2025/09/18/news-huawei-unveils-ascend-950-with-in-house-hbm-in-2026-touts-superpod-to-rival-nvidia/)
 - [**S90093**](../../sources/bibliography.md#s90093) Tom's Hardware, *AMD takes the wraps off its Instinct MI455X AI accelerator: CDNA 5 and Helios rack-scale architecture*, 2026. [Link](https://www.tomshardware.com/pc-components/gpus/amd-takes-the-wraps-off-its-instinct-mi455x-ai-accelerator-cdna-5-and-helios-rack-scale-architecture-combine-to-take-the-fight-to-nvidia-in-the-data-center)
-- [**S91005**](../../sources/bibliography.md#s91005) Carrying Value (Substack), *Nvidia's Quarter: A First Read, While We Wait for the 10-Q*, 2026-11-18. [Link](https://carryingvalue.substack.com/p/nvidias-quarter-a-first-read-while)
 - [**S91085**](../../sources/bibliography.md#s91085) Google, *Introducing TPU 8tx and TPU 8i Max*, 2026-11-09. [Link](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/tpu-8i-max-and-8tx/)
 - [**S91086**](../../sources/bibliography.md#s91086) TrendForce, *Google Marks First 4-TPU Year with 8tx and 8i Max…*, 2026-11-10. [Link](https://www.trendforce.com/news/2026/11/10/news-google-marks-first-ever-4-tpu-year-with-8tx-and-8i-max-as-8i-max-doubles-hbm-bandwidth-to-tackle-memory-wall/)
+- [**S92002**](../../sources/bibliography.md#s92002) U.S. SEC (EDGAR), *NVIDIA Form 10-Q for the quarter ended October 25, 2026 (Q3 FY2027)*, 2026-12-09. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm)
+- [**S92123**](../../sources/bibliography.md#s92123) Huawei Ascend (hiascend.com), *Atlas 950 SuperPoD product page*, 2026-12. [Link](https://www.hiascend.com/en/hardware/cluster?tag=950)
+- [**S92130**](../../sources/bibliography.md#s92130) NeoTeo (DIGITIMES, Morgan Stanley, Reuters), *CXMT reportedly began HBM3E production in November at a 40% initial yield*, 2026-12-07. [Link](https://www.neoteo.com/en/cxmt-reportedly-began-hbm3e-production-in-november-at-a-40-initial-yield)
+- [**S92180**](../../sources/bibliography.md#s92180) BigGo Finance, *AI Chip Landscape Set for Shakeup: Research Firm Forecasts ASIC Shipments to Surpass GPUs for First Time in 2027*, 2026-12. [Link](https://finance.biggo.com/news/fc88455b-8899-4a8f-b01b-70715901c3b4)
+- [**S92262**](../../sources/bibliography.md#s92262) vlsi.kr, *JPMorgan cuts CoWoS demand estimates through 2028 (summary)*, 2026-12. [Link](https://www.vlsi.kr/en/jpmorgan-cowos-demand-cut-2028-en/)

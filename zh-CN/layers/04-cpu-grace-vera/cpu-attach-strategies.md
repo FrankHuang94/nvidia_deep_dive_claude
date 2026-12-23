@@ -3,13 +3,13 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/04-cpu-grace-vera/cpu-attach-strategies.md "English original")为准。
 
-<sub>第 04 层 · CPU（Grace、Vera）· 阅读约 10 分钟 · 最近核实：2026-12-03</sub>
+<sub>第 04 层 · CPU（Grace、Vera）· 阅读约 10 分钟 · 最近核实：2026-12-23</sub>
 
 ## ⚡ 要点速览
 
 - **主机 CPU 与加速器的搭配有四种模式：**缓存一致的超级芯片（英伟达（NVIDIA）Grace 与 Vera）；经 [PCIe](../../glossary.md#pcie) 连接的 [x86](../../glossary.md#x86) 主机（英伟达 [HGX](../../glossary.md#hgx)、AMD Helios）；自研 CPU 加自研加速器（AWS、谷歌（Google）、微软（Microsoft）、华为）；以及经 [NVLink Fusion](../../glossary.md#nvlink-fusion) 接入的合作伙伴 CPU（已官宣：高通（Qualcomm）、富士通，以及英特尔（Intel）的一款定制 Xeon——尽管英特尔同时也支持与之竞争的 [UALink](../../glossary.md#ualink)）[[S90031]](../../../sources/bibliography.md#s90031)[[S130]](../../../sources/bibliography.md#s130)。
 - **只有英伟达在机架规模上出货缓存一致的 CPU–GPU 链路：**NVLink-C2C 为每 GPU 约 450–900 GB/s，而 PCIe Gen5–Gen6 x16 链路为 128–256 GB/s [[S4019]](../../../sources/bibliography.md#s4019)[[S100]](../../../sources/bibliography.md#s100)[[S222]](../../../sources/bibliography.md#s222)。
-- **AMD 拼的是核心数，而非缓存一致性。** Helios 以 18 颗 EPYC Venice CPU（每颗最多 256 个 Zen 6 核心）搭配 72 块 MI455X GPU，配比 1:4 [[S538]](../../../sources/bibliography.md#s538)[[S4028]](../../../sources/bibliography.md#s4028)；据报道首批出货在 2026 年第三季度末前后 🟡 [[S90020]](../../../sources/bibliography.md#s90020)。
+- **AMD 拼的是核心数，而非缓存一致性。** Helios 以 18 颗 EPYC Venice CPU（每颗最多 256 个 Zen 6 核心）搭配 72 块 MI455X GPU，配比 1:4 [[S538]](../../../sources/bibliography.md#s538)[[S4028]](../../../sources/bibliography.md#s4028)；AMD 称量产出货始于 2026 年第三季度，第四季度大幅爬坡 🟡 [[S92155]](../../../sources/bibliography.md#s92155)。
 - **[超大规模云厂商](../../glossary.md#hyperscaler)让主机保持精简，CPU 集群则单独部署。** AWS 为每颗 Trainium3 仅配 16 个主机 vCPU [[S354]](../../../sources/bibliography.md#s354)，同时销售 192 核的 Graviton5 实例 [[S4022]](../../../sources/bibliography.md#s4022)[[S4023]](../../../sources/bibliography.md#s4023)；谷歌将 TPU 与 Axion 虚拟机及 Titanium 卸载搭配 [[S4026]](../../../sources/bibliography.md#s4026)[[S4027]](../../../sources/bibliography.md#s4027)；微软在 Maia 200 旁部署 132 核的 Cobalt 200 [[S4024]](../../../sources/bibliography.md#s4024)[[S90044]](../../../sources/bibliography.md#s90044)。
 - **挂接正在变成一种授权。** 高通与富士通于 2025 年 5 月签约成为 Fusion CPU 合作伙伴，Arm 在 Neoverse 中加入了 Fusion 支持，AWS 表示 Trainium4 将支持 Fusion [[S90031]](../../../sources/bibliography.md#s90031)[[S90036]](../../../sources/bibliography.md#s90036)[[S90034]](../../../sources/bibliography.md#s90034)。
 - **高通（仅基于公开信息）：**其已发布的、基于 Oryon 的 Dragonfly C1000（约 250 核、PCIe Gen7、CXL）瞄准 2028 年下半年的 AI 头节点 🟡 [[S4029]](../../../sources/bibliography.md#s4029)[[S4030]](../../../sources/bibliography.md#s4030)；在本资料库查阅的材料中，高通尚未公布 AI200 机架所用的主机 CPU [[S173]](../../../sources/bibliography.md#s173)。
@@ -67,11 +67,11 @@ flowchart TB
 
 ## 2. 逐家厂商分析
 
-| 厂商 | 主机 CPU | 加速器 | CPU↔加速器链路 | 配比或每芯片主机资源 | 状态（2026-11） |
+| 厂商 | 主机 CPU | 加速器 | CPU↔加速器链路 | 配比或每芯片主机资源 | 状态（2026-12） |
 |---|---|---|---|---|---|
 | 英伟达机架 | Grace → Vera | Blackwell → Rubin | NVLink-C2C，缓存一致 | 1:2 | Vera 2026 年下半年 [[S396]](../../../sources/bibliography.md#s396)[[S4000]](../../../sources/bibliography.md#s4000)[[S90009]](../../../sources/bibliography.md#s90009) |
 | 英伟达 HGX | Xeon 6 或 EPYC | B200 / B300 | PCIe Gen5 | 1:4 | 已出货 [[S319]](../../../sources/bibliography.md#s319)[[S179]](../../../sources/bibliography.md#s179) |
-| AMD | EPYC Venice，≤256 核 | MI455X | PCIe（宣称 Gen6） | 1:4 | 约 2026 年第三季度末 🟡 [[S538]](../../../sources/bibliography.md#s538)[[S4028]](../../../sources/bibliography.md#s4028)[[S90020]](../../../sources/bibliography.md#s90020) |
+| AMD | EPYC Venice，≤256 核 | MI455X | PCIe（宣称 Gen6） | 1:4 | 2026 年第三季度起量产出货 🟡 [[S538]](../../../sources/bibliography.md#s538)[[S4028]](../../../sources/bibliography.md#s4028)[[S92155]](../../../sources/bibliography.md#s92155) |
 | AWS | Graviton5 集群，192 核 | Trainium2/3 | 未披露 | 12–16 个 vCPU | Graviton5 于 2026 年 6 月全面上市 [[S4022]](../../../sources/bibliography.md#s4022)[[S4023]](../../../sources/bibliography.md#s4023)[[S354]](../../../sources/bibliography.md#s354) |
 | 谷歌 | Axion C4A / N4A | TPU Ironwood | 未披露 | 未披露 | N4A 于 2026 年 1 月全面上市 [[S182]](../../../sources/bibliography.md#s182)[[S4026]](../../../sources/bibliography.md#s4026)[[S547]](../../../sources/bibliography.md#s547)；TPU 8tx（2026 年 11 月）采用第五代 AMD EPYC 主机 [[S91085]](../../../sources/bibliography.md#s91085) |
 | 微软 | Cobalt 200，132 核 | Maia 200 | 未披露 | 未披露 | 虚拟机于 2026-11-17 全面上市 [[S4024]](../../../sources/bibliography.md#s4024)[[S4025]](../../../sources/bibliography.md#s4025)[[S90044]](../../../sources/bibliography.md#s90044)[[S91091]](../../../sources/bibliography.md#s91091) |
@@ -150,7 +150,6 @@ flowchart TB
 - [**S4030**](../../../sources/bibliography.md#s4030) Counterpoint Research, *Qualcomm unveils data center roadmap at Investor Day 2026*, 2026-06. [Link](https://counterpointresearch.com/cn/reports/qualcomm-unveils-data-center-roadmap-at-investor-day-2026)
 - [**S4031**](../../../sources/bibliography.md#s4031) Wccftech, *Huawei next-gen Kunpeng chips: 950 series up to 192 cores, 960 series over 256 cores*, 2025-09. [Link](https://wccftech.com/huawei-next-gen-kungpeng-chips-950-series-up-to-192-cores-q4-2026-960-series-over-256-cores-q1-2028/)
 - [**S90009**](../../../sources/bibliography.md#s90009) GamesBeat, *Nvidia Vera Rubin ramps into full production for fall launch*, 2026. [Link](https://gamesbeat.com/nvidia-vera-rubin-ramps-into-full-production-for-fall-launch-again/)
-- [**S90020**](../../../sources/bibliography.md#s90020) Shacknews, *AMD Helios AI rack system on track for initial shipments in Q3 2026*, 2026. [Link](https://www.shacknews.com/article/150249/amd-helios-ai-system-shipping-q3-2026)
 - [**S90028**](../../../sources/bibliography.md#s90028) TechRepublic, *Qualcomm unveils AI chips to rival Nvidia, AMD*, 2025-10-27. [Link](https://techrepublic.com/article/news-qualcomm-unveils-ai-chips-to-rival-nvidia-amd)
 - [**S90031**](../../../sources/bibliography.md#s90031) ServeTheHome, *NVIDIA announces NVLink Fusion bringing NVLink to third-party CPUs and accelerators*, 2025-05-19. [Link](https://www.servethehome.com/nvidia-announces-nvlink-fusion-bringing-nvlink-to-third-party-cpus-and-accelerators/nvlink-fusion-partners/)
 - [**S90034**](../../../sources/bibliography.md#s90034) NAND Research, *AWS releases Trainium3, teases Trainium4*, 2025-12. [Link](https://nand-research.com/research-note-aws-releases-trainium3-teases-trainium4/4/)
@@ -158,3 +157,4 @@ flowchart TB
 - [**S90044**](../../../sources/bibliography.md#s90044) eWeek, *Microsoft introduces Maia 200, its most powerful AI chip yet*, 2026-01-27. [Link](https://www.eweek.com/news/microsoft-maia-200-ai-chip/)
 - [**S91085**](../../../sources/bibliography.md#s91085) Google, *Introducing TPU 8tx and TPU 8i Max*, 2026-11-09. [Link](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/tpu-8i-max-and-8tx/)
 - [**S91091**](../../../sources/bibliography.md#s91091) Microsoft (Official Blog), *Ignite 2026: Building the frontier ecosystem*, 2026-11-17. [Link](https://blogs.microsoft.com/blog/2026/11/17/ignite-2026-building-the-frontier-ecosystem/)
+- [**S92155**](../../../sources/bibliography.md#s92155) Investing.com, *AMD at Barclays tech conference: AI demand outruns supply*, 2026-12-09. [Link](https://www.investing.com/news/transcripts/amd-at-barclays-tech-conference-ai-demand-outruns-supply-93CH-5077160)

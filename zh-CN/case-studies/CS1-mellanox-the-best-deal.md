@@ -3,15 +3,15 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../case-studies/CS1-mellanox-the-best-deal.md "English original")为准。
 
-<sub>案例研究 · 阅读约 14 分钟 · 最后核实：2026-12-03</sub>
+<sub>案例研究 · 阅读约 14 分钟 · 最后核实：2026-12-23</sub>
 
 ## ⚡ 要点速览
 
 - **英伟达（NVIDIA）买下了紧邻自己的瓶颈。** Mellanox 是一家以色列 [InfiniBand](../glossary.md#infiniband) 与以太网芯片厂商，2019 年收入 $1.33B，毛利率 65.1% [[S21000]](../../sources/bibliography.md#s21000)。英伟达于 2019-03-11 宣布以全现金 $6.9B（每股 $125）收购 [[S464]](../../sources/bibliography.md#s464)。
 - **这是一场激烈竞购的胜出。** [激进投资者](../glossary.md#activist-investor) Starboard 在 2018 年迫使董事会就范 [[S21006]](../../sources/bibliography.md#s21006)。随后共有七家竞购方参与，据报道英特尔（Intel）出价约 $6B [[S6508]](../../sources/bibliography.md#s6508)[[S6509]](../../sources/bibliography.md#s6509)。
 - **中国险些让交易搁浅。** 中国[国家市场监督管理总局（SAMR）](../glossary.md#samr)于 2020-04-16 附条件批准后，交易于 2020-04-27 完成交割，距宣布已过去 413 天 [[S21002]](../../sources/bibliography.md#s21002)[[S21003]](../../sources/bibliography.md#s21003)[[S21005]](../../sources/bibliography.md#s21005)。
-- **回报远超收购价。** 英伟达网络业务 FY2026 收入约 $31.4B，约为 Mellanox 2019 年收入的 24 倍；仅 Q3 FY2027 一个季度就超过 $21B [[S402]](../../sources/bibliography.md#s402)[[S21008]](../../sources/bibliography.md#s21008)[[S91004]](../../sources/bibliography.md#s91004)。该业务线目前还包括 Mellanox 从未销售过的 NVLink 交换机。
-- **即便采用严苛假设，回本也很快。** 若只把一半网络业务归功于 Mellanox，并按其自身 65% 的毛利率计算，累计毛利在 FY2025 即超过收购价，到 2026 年年中达到约 $30B（🔴 本资料库模型）[[S21014]](../../sources/bibliography.md#s21014)。
+- **回报远超收购价。** 英伟达网络业务 FY2026 收入约 $31.4B，约为 Mellanox 2019 年收入的 24 倍；FY2027 前九个月约为 $53.3B，其中 Q3 超过 $21B [[S402]](../../sources/bibliography.md#s402)[[S21008]](../../sources/bibliography.md#s21008)[[S21009]](../../sources/bibliography.md#s21009)[[S91004]](../../sources/bibliography.md#s91004)。该业务线目前还包括 Mellanox 从未销售过的 NVLink 交换机。
+- **即便采用严苛假设，回本也很快。** 若只把一半网络业务归功于 Mellanox，并按其自身 65% 的毛利率计算，累计毛利在 FY2025 即超过收购价，到 2026 年 10 月达到约 $37B（🔴 本资料库模型）[[S21014]](../../sources/bibliography.md#s21014)。
 - **风险真实存在，部分至今仍在。** 市场已从 InfiniBand 转向以太网（2026 年第一季度以太网约占 AI 后端交换机销售额的三分之二）[[S90054]](../../sources/bibliography.md#s90054)。英伟达在以色列有 5,000 余名员工，是其美国以外最大的研发基地 [[S21011]](../../sources/bibliography.md#s21011)。SAMR 于 2025 年 9 月初步认定英伟达违反了 2020 年的附加条件 [[S9505]](../../sources/bibliography.md#s9505)。
 
 ![双面板图。左：英伟达季度网络收入从 Q1FY24 的 $0.9B（估计）增至 Q3FY27 的约 $21.0B，为 Q1FY25 的 6.6 倍。右：网络业务占数据中心收入的比例在 Blackwell 算力产品爬坡期间降至 8%，随后随 NVLink、Spectrum-X 与 InfiniBand 放量升至约 20%。](../../assets/charts/06-networking-revenue-and-share.svg)
@@ -80,21 +80,21 @@ SAMR 的条件属于行为性而非结构性救济。英伟达保留了全部资
 
 ## 3. 结果（用数据说话）
 
-英伟达并不单独披露“Mellanox”业务线。公司表示，Mellanox 约占 FY2021 收入的 10%，即在被收购后的九个月内贡献约 $1.7B [[S418]](../../sources/bibliography.md#s418)[[S2]](../../sources/bibliography.md#s2)。英伟达未披露 FY2022–FY2023 的网络收入。从 FY2024 起，数据中心网络业务线开始可见：约 $8.6B（估计）、$13.0B，然后是 FY2026 的约 $31.4B [[S416]](../../sources/bibliography.md#s416)[[S402]](../../sources/bibliography.md#s402)。仅 FY2027 上半年就带来约 $32.3B [[S21009]](../../sources/bibliography.md#s21009)，Q3 FY2027 又超过 $21B [[S91004]](../../sources/bibliography.md#s91004)。
+英伟达并不单独披露“Mellanox”业务线。公司表示，Mellanox 约占 FY2021 收入的 10%，即在被收购后的九个月内贡献约 $1.7B [[S418]](../../sources/bibliography.md#s418)[[S2]](../../sources/bibliography.md#s2)。英伟达未披露 FY2022–FY2023 的网络收入。从 FY2024 起，数据中心网络业务线开始可见：约 $8.6B（估计）、$13.0B，然后是 FY2026 的约 $31.4B [[S416]](../../sources/bibliography.md#s416)[[S402]](../../sources/bibliography.md#s402)。FY2027 上半年带来约 $32.3B [[S21009]](../../sources/bibliography.md#s21009)，Q3 FY2027 又超过 $21B [[S91004]](../../sources/bibliography.md#s91004)，九个月合计约 $53.3B。
 
-![网络收入柱状图。Mellanox 独立运营时 2018 年收入 $1.09B，2019 年 $1.33B。2020 年 4 月交割后，英伟达网络业务 FY2021 约 $1.67B（估计：约 9 个月、约占收入 10%），FY2022-FY2023 未披露，随后 FY2024 约 $8.6B（估计）、FY2025 $13.0B、FY2026 约 $31.4B，约为 Mellanox 2019 年收入的 24 倍；仅 FY2027 上半年就带来约 $32.3B。该业务线目前还包括 Mellanox 从未销售过的 NVLink 交换机。](../../assets/charts/CS1-networking-before-after.svg)
+![网络业务收入条形图。Mellanox 单独在 2018 年收入 $1.09B，2019 年 $1.33B。2020 年 4 月交易完成后，英伟达网络业务在 FY2021 约为 $1.67B（估计：约 9 个月、约占营收 10%），FY2022-FY2023 未披露，随后在 FY2024 达到约 $8.6B（估计），FY2025 为 $13.0B，FY2026 约为 $31.4B，约为 Mellanox 2019 年收入的 24 倍；FY2027 前九个月带来约 $53.3B。该业务线如今还包括 Mellanox 从未销售过的 NVLink 交换机。](../../assets/charts/CS1-networking-before-after.svg)
 
 对任何回本测算而言，有一项保留意见最为关键。网络业务线包含 GB200 与 GB300 机架所用的 NVLink 交换托盘 [[S402]](../../sources/bibliography.md#s402)。这是英伟达自有的[纵向扩展（scale-up）](../glossary.md#scale-up)技术，而非 Mellanox 的技术。据 Calcalist 估计，英伟达约 70% 的互连业务依赖 Mellanox 及其以色列研发中心 [[S21009]](../../sources/bibliography.md#s21009)。因此，下文模型分别按 50%、70% 和 100% 将该业务线归功于 Mellanox。
 
 > [!TIP]
-> **算例 —— 交易回本，三种算法。** 以网络收入为起点：FY2021 约 $1.67B [[S418]](../../sources/bibliography.md#s418)；FY2022–FY2023 按每年 $2.2B 的下限设定（未披露，🔴）；随后为 $8.57B、$13.0B、$31.4B，以及 FY2027 上半年的 $32.3B [[S416]](../../sources/bibliography.md#s416)[[S402]](../../sources/bibliography.md#s402)[[S21009]](../../sources/bibliography.md#s21009)。
-> - **看空情景（50% 源自 Mellanox × 65.1% 毛利率）：** 归于该交易的毛利在 FY2025 超过 $6.9B 的收购价，到 2026 年 7 月达到约 $30B，为收购价的 **4.3 倍**。
-> - **基准情景（70% × 65.1%）：** 约 $42B，约 6 倍。
-> - **看多情景（100% × 75%）：** 在 FY2024 超过收购价，达到约 $68B，约 10 倍。
+> **算例 —— 交易回本，三种算法。** 以网络收入为起点：FY2021 约 $1.67B [[S418]](../../sources/bibliography.md#s418)；FY2022–FY2023 按每年 $2.2B 的下限设定（未披露，🔴）；随后为 $8.57B、$13.0B、$31.4B，以及 FY2027 前九个月的约 $53.3B [[S416]](../../sources/bibliography.md#s416)[[S402]](../../sources/bibliography.md#s402)[[S21009]](../../sources/bibliography.md#s21009)[[S91004]](../../sources/bibliography.md#s91004)。
+> - **看空情景（50% 源自 Mellanox × 65.1% 毛利率）：** 归于该交易的毛利在 FY2025 超过 $6.9B 的收购价，到 2026 年 10 月达到约 $37B，为收购价的 **5.3 倍**。
+> - **基准情景（70% × 65.1%）：** 约 $51B，约 7 倍。
+> - **看多情景（100% × 75%）：** 在 FY2024 超过收购价，达到约 $84B，约 12 倍。
 >
 > 若将收购价按每年 9% 复利计算，看空情景在 FY2026 越过这一门槛，约为交割后第六年（🔴 本资料库模型）[[S21014]](../../sources/bibliography.md#s21014)。毛利不等于现金流：网络业务的研发和销售费用未计入。即便如此，看空情景仅 FY2026 一年就计入约 $10B 毛利，超过英伟达 FY2026 全部研发预算 $18.5B 的一半 [[S401]](../../sources/bibliography.md#s401)。
 
-![折线图：在本资料库三种情景下，FY2021 至 FY2027 上半年归于 Mellanox 交易的累计网络业务毛利，对比 $6.9B 收购价及按每年 9% 复利计算的收购价。看多情景（网络业务 100%、毛利率 75%）在 FY2024 超过收购价，达到约 $68B；基准情景（70%、65%）达到约 $42B；看空情景（50%、65%）在 FY2025 超过收购价，在 FY2026 越过复利门槛，达到约 $30B，为收购价的 4.3 倍。FY2022-FY2023 网络收入未披露，按每年 $2.2B 的保守下限设定；毛利不等于现金流，因为未计入网络业务的研发及销售、一般和管理费用（SG&A）。](../../assets/charts/CS1-payback-scenarios.svg)
+![折线图：在本资料库三种情景下，FY2021 至 FY2027 前九个月归于 Mellanox 交易的累计网络业务毛利，对比 $6.9B 收购价及按每年 9% 复利计算的收购价。看多情景（网络业务 100%、毛利率 75%）在 FY2024 超过收购价，达到约 $84B；基准情景（70%、65%）达到约 $51B；看空情景（50%、65%）在 FY2025 超过收购价，在 FY2026 越过复利门槛，达到约 $37B，为收购价的 5.3 倍。FY2022-FY2023 网络收入未披露，按每年 $2.2B 的保守下限设定；毛利不等于现金流，因为未计入网络业务的研发及销售、一般和管理费用（SG&A）。](../../assets/charts/CS1-payback-scenarios.svg)
 
 | 交易经济性指标 | 数值 | 依据 |
 |---|---|---|

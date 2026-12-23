@@ -1,14 +1,14 @@
 # CS1 · Mellanox: the best deal
 
-<sub>Case study · ~14 min read · Last verified: 2026-12-03</sub>
+<sub>Case study · ~14 min read · Last verified: 2026-12-23</sub>
 
 ## ⚡ The Executive Take
 
 - **NVIDIA bought the bottleneck next door.** Mellanox, an Israeli maker of [InfiniBand](../glossary.md#infiniband) and Ethernet chips, earned $1.33B in 2019 at a 65.1% gross margin [[S21000]](../sources/bibliography.md#s21000). NVIDIA paid $6.9B in cash, $125 a share, announced 2019-03-11 [[S464]](../sources/bibliography.md#s464).
 - **It won a contested auction.** An [activist investor](../glossary.md#activist-investor), Starboard, had forced the board's hand in 2018 [[S21006]](../sources/bibliography.md#s21006). Seven bidders followed, and Intel reportedly offered about $6B [[S6508]](../sources/bibliography.md#s6508)[[S6509]](../sources/bibliography.md#s6509).
 - **China nearly held it up.** The deal closed on 2020-04-27, 413 days after announcement, once China's [SAMR](../glossary.md#samr) approved it with conditions on 2020-04-16 [[S21002]](../sources/bibliography.md#s21002)[[S21003]](../sources/bibliography.md#s21003)[[S21005]](../sources/bibliography.md#s21005).
-- **The payoff dwarfs the price.** NVIDIA's networking line reached ~$31.4B in FY2026, ~24× Mellanox's 2019 revenue, and more than $21B in Q3 FY2027 alone [[S402]](../sources/bibliography.md#s402)[[S21008]](../sources/bibliography.md#s21008)[[S91004]](../sources/bibliography.md#s91004). The line now includes NVLink switches, which Mellanox never sold.
-- **Even on harsh assumptions it paid back fast.** If only half of networking is credited to Mellanox at its own 65% margin, cumulative gross profit passed the price in FY2025 and reached ~$30B by mid-2026 (🔴 repo model) [[S21014]](../sources/bibliography.md#s21014).
+- **The payoff dwarfs the price.** NVIDIA's networking line reached ~$31.4B in FY2026, ~24× Mellanox's 2019 revenue, and ~$53.3B in the first nine months of FY2027, more than $21B of it in Q3 [[S402]](../sources/bibliography.md#s402)[[S21008]](../sources/bibliography.md#s21008)[[S21009]](../sources/bibliography.md#s21009)[[S91004]](../sources/bibliography.md#s91004). The line now includes NVLink switches, which Mellanox never sold.
+- **Even on harsh assumptions it paid back fast.** If only half of networking is credited to Mellanox at its own 65% margin, cumulative gross profit passed the price in FY2025 and reached ~$37B by October 2026 (🔴 repo model) [[S21014]](../sources/bibliography.md#s21014).
 - **The risks were real, and some remain.** The market moved from InfiniBand to Ethernet (~two-thirds of AI back-end switch sales in 1Q 2026) [[S90054]](../sources/bibliography.md#s90054). Over 5,000 staff in Israel are NVIDIA's largest R&D base outside the US [[S21011]](../sources/bibliography.md#s21011). SAMR found preliminary breaches of its 2020 conditions in September 2025 [[S9505]](../sources/bibliography.md#s9505).
 
 ![Two-panel chart. Left: NVIDIA quarterly networking revenue from $0.9B (est.) in Q1FY24 to about $21.0B in Q3FY27, 6.6 times Q1FY25. Right: networking share of Data Center fell to 8% during the Blackwell compute ramp then rose to about 20% as NVLink, Spectrum-X and InfiniBand scaled.](../assets/charts/06-networking-revenue-and-share.svg)
@@ -77,21 +77,21 @@ SAMR's conditions were behavioural, not structural. NVIDIA kept every asset but 
 
 ## 3. The outcome (with numbers)
 
-NVIDIA does not publish a "Mellanox" line. It said Mellanox was ~10% of FY2021 revenue, about $1.7B for nine months of ownership [[S418]](../sources/bibliography.md#s418)[[S2]](../sources/bibliography.md#s2). NVIDIA did not disclose networking revenue for FY2022–FY2023. From FY2024 the data center networking line is visible: ~$8.6B (Est.), $13.0B and then ~$31.4B in FY2026 [[S416]](../sources/bibliography.md#s416)[[S402]](../sources/bibliography.md#s402). The first half of FY2027 alone brought ~$32.3B [[S21009]](../sources/bibliography.md#s21009), and Q3 FY2027 more than $21B [[S91004]](../sources/bibliography.md#s91004).
+NVIDIA does not publish a "Mellanox" line. It said Mellanox was ~10% of FY2021 revenue, about $1.7B for nine months of ownership [[S418]](../sources/bibliography.md#s418)[[S2]](../sources/bibliography.md#s2). NVIDIA did not disclose networking revenue for FY2022–FY2023. From FY2024 the data center networking line is visible: ~$8.6B (Est.), $13.0B and then ~$31.4B in FY2026 [[S416]](../sources/bibliography.md#s416)[[S402]](../sources/bibliography.md#s402). The first half of FY2027 brought ~$32.3B [[S21009]](../sources/bibliography.md#s21009) and Q3 FY2027 more than $21B [[S91004]](../sources/bibliography.md#s91004), ~$53.3B in nine months.
 
 ![Bar chart of networking revenue. Mellanox alone earned $1.09B in 2018 and $1.33B in 2019. After the April 2020 close NVIDIA's networking line was about $1.67B in FY2021 (estimate: ~10% of revenue for ~9 months), was not disclosed for FY2022-FY2023, then reached about $8.6B in FY2024 (estimate), $13.0B in FY2025 and about $31.4B in FY2026, roughly 24 times Mellanox's 2019 revenue; the first nine months of FY2027 brought about $53.3B. The line now also includes NVLink switches, which Mellanox never sold.](../assets/charts/CS1-networking-before-after.svg)
 
 One caveat matters most for any payback claim. The networking line includes NVLink switch trays for GB200 and GB300 racks [[S402]](../sources/bibliography.md#s402). That is NVIDIA's own [scale-up](../glossary.md#scale-up) technology, not Mellanox's. Calcalist estimates ~70% of NVIDIA's connectivity business relies on Mellanox and its Israeli centres [[S21009]](../sources/bibliography.md#s21009). The model below therefore credits Mellanox with 50%, 70% or 100% of the line.
 
 > [!TIP]
-> **Worked example — deal payback, three ways.** Start from networking revenue: FY2021 ~$1.67B [[S418]](../sources/bibliography.md#s418); FY2022–FY2023 set to a floor of $2.2B a year (not disclosed, 🔴); then $8.57B, $13.0B, $31.4B and $32.3B in H1 FY2027 [[S416]](../sources/bibliography.md#s416)[[S402]](../sources/bibliography.md#s402)[[S21009]](../sources/bibliography.md#s21009).
-> - **Bear (50% heritage × 65.1% margin):** gross profit credited to the deal passes the $6.9B price in FY2025 and reaches ~$30B by July 2026, **4.3×** the price.
-> - **Base (70% × 65.1%):** ~$42B, ~6×.
-> - **Bull (100% × 75%):** passes the price in FY2024 and reaches ~$68B, ~10×.
+> **Worked example — deal payback, three ways.** Start from networking revenue: FY2021 ~$1.67B [[S418]](../sources/bibliography.md#s418); FY2022–FY2023 set to a floor of $2.2B a year (not disclosed, 🔴); then $8.57B, $13.0B, $31.4B and ~$53.3B in the first nine months of FY2027 [[S416]](../sources/bibliography.md#s416)[[S402]](../sources/bibliography.md#s402)[[S21009]](../sources/bibliography.md#s21009)[[S91004]](../sources/bibliography.md#s91004).
+> - **Bear (50% heritage × 65.1% margin):** gross profit credited to the deal passes the $6.9B price in FY2025 and reaches ~$37B by October 2026, **5.3×** the price.
+> - **Base (70% × 65.1%):** ~$51B, ~7×.
+> - **Bull (100% × 75%):** passes the price in FY2024 and reaches ~$84B, ~12×.
 >
 > Compound the price at 9% a year and the bear case clears that hurdle in FY2026, roughly six years after closing (🔴 repo model) [[S21014]](../sources/bibliography.md#s21014). Gross profit is not cash flow: networking R&D and sales costs are excluded. Even so, the bear case credits ~$10B of gross profit in FY2026 alone, more than half of NVIDIA's entire FY2026 R&D budget of $18.5B [[S401]](../sources/bibliography.md#s401).
 
-![Line chart of cumulative networking gross profit attributed to the Mellanox deal from FY2021 to the first half of FY2027 under three repo scenarios, against the $6.9B price and the price compounded at 9% a year. Bull (100% of networking at 75% gross margin) passes the price in FY2024 and reaches about $84B; base (70% at 65%) reaches about $51B; bear (50% at 65%) passes the price in FY2025, clears the compounded hurdle in FY2026 and reaches about $37B, 5.3 times the price. FY2022-FY2023 networking revenue is not disclosed and is set to a conservative floor of $2.2B a year; gross profit is not cash flow, since networking R&D and SG&A are excluded.](../assets/charts/CS1-payback-scenarios.svg)
+![Line chart of cumulative networking gross profit attributed to the Mellanox deal from FY2021 to the first nine months of FY2027 under three repo scenarios, against the $6.9B price and the price compounded at 9% a year. Bull (100% of networking at 75% gross margin) passes the price in FY2024 and reaches about $84B; base (70% at 65%) reaches about $51B; bear (50% at 65%) passes the price in FY2025, clears the compounded hurdle in FY2026 and reaches about $37B, 5.3 times the price. FY2022-FY2023 networking revenue is not disclosed and is set to a conservative floor of $2.2B a year; gross profit is not cash flow, since networking R&D and SG&A are excluded.](../assets/charts/CS1-payback-scenarios.svg)
 
 | Deal-economics metric | Value | Basis |
 |---|---|---|

@@ -462,7 +462,7 @@ def value_capture_by_generation():
 # --------------------------------------------------------------------------------------
 CAT_COLORS = {"datacenter developer": "#104281", "systems vendor buys networking": "#52514E",
               "rack-scale design team": entity_color("AMD"), "rack manufacturing": "#E3A0AC",
-              "liquid cooling": "#3987E5", "liquid-cooling services": "#86B6EF", "racks and enclosures": "#9EC5F4"}
+              "liquid cooling": "#3987E5", "liquid-cooling services": "#86B6EF", "cooling": "#0F9FB0", "racks and enclosures": "#9EC5F4"}
 
 
 @register
@@ -473,7 +473,7 @@ def infra_deal_values():
     d["label"] = d.apply(lambda r: f"{short.get(r.target, r.target)} ← {short.get(r.acquirer, r.acquirer)} "
                                    f"({str(r.announce_date)[:4]})", axis=1)
     d = d.sort_values("value_usd_m").reset_index(drop=True)
-    pc = d[d.category.isin(["liquid cooling", "liquid-cooling services", "racks and enclosures"])].value_usd_m.sum() / 1000
+    pc = d[d.category.isin(["liquid cooling", "liquid-cooling services", "cooling", "racks and enclosures"])].value_usd_m.sum() / 1000
     top = d.iloc[-1]
     c = Chart(
         id="08-infra-deal-values",

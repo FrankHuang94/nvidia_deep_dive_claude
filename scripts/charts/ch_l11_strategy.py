@@ -326,6 +326,7 @@ def inference_deal_values():
     groq = d[d.target.str.startswith("Groq")].value_usd_m.item()
     hf = d[d.target.eq("Hugging Face")].value_usd_m.item()
     mod = d[d.target.eq("Modular")].value_usd_m.item()
+    pool = d[d.target.str.startswith("Poolside")].value_usd_m.item()
     silo = d[d.target.eq("Silo AI")].value_usd_m.item()
     n_und = int(d.value_usd_m.isna().sum())
     c = Chart(
@@ -335,6 +336,7 @@ def inference_deal_values():
         subtitle="Disclosed or reported deal value, US$ millions (log scale), inference software and silicon deals 2023–2026",
         alt=(f"Log-scale horizontal bar chart of inference-related deals. NVIDIA: Groq licence and team (~${groq:,.0f}M "
              f"reported, Dec 2025), Hugging Face (${hf:,.0f}M announced Sep 2026, pending, close expected H1 2027), "
+             f"Poolside licence and team (${pool:,.0f}M, Aug 2026), "
              "Run:ai (~$700M, 2024), CentML (up to ~$400M incl. earn-outs, 2025), Deci (~$300M, 2024), "
              f"OctoAI (~$250M, 2024). Qualcomm: Modular (${mod:,.0f}M, 2026). AMD: Silo AI (${silo:,.0f}M, 2024) plus "
              "undisclosed Nod.ai, Brium, the Untether AI team and MK1. Intel's ~$1.6B SambaNova talks did not complete; "
@@ -342,7 +344,7 @@ def inference_deal_values():
         data=[DEALS], chapters=["11", "13", "09"], source="releases and press", source_ids=sources_of(d),
         note="Hatched = reported / pending",
     )
-    fig, ax = c.figure(width=10.8, height=6.6)
+    fig, ax = c.figure(width=10.8, height=7.0)
     y = np.arange(len(d))
     for yi, r in zip(y, d.itertuples()):
         col = _vcolor(r.acquirer)

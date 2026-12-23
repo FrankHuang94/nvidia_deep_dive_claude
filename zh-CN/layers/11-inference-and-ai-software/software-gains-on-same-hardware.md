@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/11-inference-and-ai-software/software-gains-on-same-hardware.md "English original")为准。
 
-<sub>第 11 层 · 推理与 AI 软件 · 约 8 分钟阅读 · 最近核实：2026-12-03</sub>
+<sub>第 11 层 · 推理与 AI 软件 · 约 8 分钟阅读 · 最近核实：2026-12-23</sub>
 
 ## ⚡ 要点速览
 
@@ -57,7 +57,7 @@ MLPerf Inference 的封闭组（closed division）固定模型和精度目标，
 有两股力量限制了客户的意外之财。其一，随着所有人的软件都在进步，token 价格随之下降，增益被传导给终端用户。其二，许多增益来自竞争对手同样在用的开源引擎（SGLang、[vLLM](../../glossary.md#vllm)）[[S621]](../../../sources/bibliography.md#s621)[[S580]](../../../sources/bibliography.md#s580)[[S582]](../../../sources/bibliography.md#s582)。英伟达的持久收益更为微妙：每一次提升，都会抬高竞争芯片在每 token 成本上必须跨越的门槛。
 
 > [!WARNING]
-> **误区与事实：**“软件增益本身就是英伟达的护城河。”AMD 同样能获得这些增益：MI355X 在 SGLang 上六个月内提升 29% [[S621]](../../../sources/bibliography.md#s621)，在 Qwen3.5 397B 上三个月内最高提升 19× [[S632]](../../../sources/bibliography.md#s632)。英伟达的优势在于，它的增益通常最先到来，在新模型发布的第 0 天就已就绪（[第 09 层](../09-cuda-and-system-software/index.md)）。
+> **误区与事实：**“软件增益本身就是英伟达的护城河。”AMD 同样能获得这些增益：MI355X 在 SGLang 上六个月内提升 29% [[S621]](../../../sources/bibliography.md#s621)，在 Qwen3.5 397B 上三个月内最高提升 19× [[S632]](../../../sources/bibliography.md#s632)，此后的 ROCm 更新又使其在 DeepSeek V4.1 Flash 上达到 Blackwell 的水平区间 🟡 [[S92163]](../../../sources/bibliography.md#s92163)。英伟达的优势在于，它的增益通常最先到来，在新模型发布的第 0 天就已就绪（[第 09 层](../09-cuda-and-system-software/index.md)）。
 
 ![折线图：2025 年 12 月至 2026 年 6 月，InferenceX 在硬件和设置均不变情况下的每晚测试结果。B200 · SGLang FP4（并发 128）+34%；B200 · TensorRT-LLM FP4（并发 256）+17%；H200 · SGLang FP8（并发 64）+7%；MI355X · SGLang FP4（并发 64）+29%；MI300X · SGLang FP8（并发 64）+1%。开源引擎更新（SGLang、TensorRT-LLM、ROCm/AITER）在两家厂商的固定芯片上都带来了两位数的增益，而较老的 CDNA 3 产品曾出现性能回退，之后才恢复。](../../../assets/charts/11-inferencex-same-hardware-history.svg)
 
@@ -110,3 +110,4 @@ MLPerf Inference 的封闭组（closed division）固定模型和精度目标，
 - [**S11001**](../../../sources/bibliography.md#s11001) NVIDIA (GitHub), *NVIDIA Dynamo README (ai-dynamo/dynamo)*, 2026-11. [Link](https://github.com/ai-dynamo/dynamo/blob/main/README.md)
 - [**S91072**](../../../sources/bibliography.md#s91072) FourWeekMBA, *SemiAnalysis Preview Shows Nvidia Rubin Gains of Up to 12.9x*, 2026-11-01. [Link](https://fourweekmba.com/ai-semianalysis-preview-nvidia-rubin-sglang-gains-up-to-12-9x/)
 - [**S91073**](../../../sources/bibliography.md#s91073) SemiAnalysis, *InferenceX: open inference benchmark dashboard (Vera Rubin NVL72 preview results)*, 2026-11-01. [Link](https://inferencex.semianalysis.com/)
+- [**S92163**](../../../sources/bibliography.md#s92163) KuCoin News, *AMD MI355X Efficiency Surpasses 2.6x in 2 Months on AA-AgentPerf*, 2026-12. [Link](https://www.kucoin.com/news/flash/amd-mi355x-efficiency-surpasses-2-6x-in-2-months-on-aa-agentperf)

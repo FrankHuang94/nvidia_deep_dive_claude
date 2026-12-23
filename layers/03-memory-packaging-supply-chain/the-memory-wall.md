@@ -1,6 +1,6 @@
 # The memory wall
 
-<sub>Layer 03 · Memory, packaging and supply chain · ~9 min read · Last verified: 2026-12-03</sub>
+<sub>Layer 03 · Memory, packaging and supply chain · ~9 min read · Last verified: 2026-12-23</sub>
 
 ## ⚡ The Executive Take
 
@@ -43,7 +43,7 @@
 | HBM GB per GPU | Sets users per GPU, GPUs per model | 80 → 288 [[S33005]](../../sources/bibliography.md#s33005) | MI455X 432; AI200 768 LPDDR [[S173]](../../sources/bibliography.md#s173) |
 | Bytes per token | The denominator | 70B FP8: ~70 GB + ~0.16 MB per context token [[S32006]](../../sources/bibliography.md#s32006) | Latent attention cuts KV ~93% [[S32026]](../../sources/bibliography.md#s32026) |
 | CoWoS wafers × packages per wafer | Converts designs into shipments | [CoWoS](cowos-and-advanced-packaging.md) | — |
-| Commitments ÷ quarterly revenue | Supply locked in | 3.4× at Q3 FY2027 🟡 [[S91005]](../../sources/bibliography.md#s91005)[[S91001]](../../sources/bibliography.md#s91001) | — |
+| Commitments ÷ quarterly revenue | Supply locked in | 3.4× at Q3 FY2027 [[S92002]](../../sources/bibliography.md#s92002)[[S91001]](../../sources/bibliography.md#s91001) | — |
 
 <details>
 <summary>🔧 Under the hood: batching helps weights, not the KV cache</summary>
@@ -118,4 +118,4 @@ NVIDIA's answer is more capacity per GPU (1 TB planned for Rubin Ultra; reports 
 - [**S90040**](../../sources/bibliography.md#s90040) Tom's Hardware, *HBM4 mass production delayed as Nvidia pushes memory specs higher*, 2025. [Link](https://www.tomshardware.com/tech-industry/hbm4-mass-production-delayed-as-nvidia-pushes-memory-specs-higher)
 - [**S90093**](../../sources/bibliography.md#s90093) Tom's Hardware, *AMD takes the wraps off its Instinct MI455X AI accelerator: CDNA 5 and Helios rack-scale architecture*, 2026. [Link](https://www.tomshardware.com/pc-components/gpus/amd-takes-the-wraps-off-its-instinct-mi455x-ai-accelerator-cdna-5-and-helios-rack-scale-architecture-combine-to-take-the-fight-to-nvidia-in-the-data-center)
 - [**S91001**](../../sources/bibliography.md#s91001) NVIDIA Newsroom, *NVIDIA Announces Financial Results for Third Quarter Fiscal 2027*, 2026-11-17. [Link](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027)
-- [**S91005**](../../sources/bibliography.md#s91005) Carrying Value (Substack), *Nvidia's Quarter: A First Read, While We Wait for the 10-Q*, 2026-11-18. [Link](https://carryingvalue.substack.com/p/nvidias-quarter-a-first-read-while)
+- [**S92002**](../../sources/bibliography.md#s92002) U.S. SEC (EDGAR), *NVIDIA Form 10-Q for the quarter ended October 25, 2026 (Q3 FY2027)*, 2026-12-09. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm)

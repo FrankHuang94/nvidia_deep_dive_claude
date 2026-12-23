@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/08-systems-racks-ai-factories/hgx-dgx-mgx-nvl.md "English original")为准。
 
-<sub>第 08 层 · 系统、机架与 AI 工厂 · 约 10 分钟阅读 · 最后核实：2026-11-05</sub>
+<sub>第 08 层 · 系统、机架与 AI 工厂 · 约 10 分钟阅读 · 最后核实：2026-12-23</sub>
 
 ## ⚡ 要点速览
 
@@ -63,7 +63,7 @@ flowchart LR
 
 原因在于纵向扩展带宽。混合专家模型（MoE）把专家分布在许多 GPU 上，每个 token 都会在它们之间产生流量，而这种流量只有在同一个 NVLink 域内才廉价（[为何域规模至关重要](../05-scale-up-nvlink-nvswitch/why-domain-size-matters.md)）。要让 72 颗 GPU 像一台机器那样工作，就必须把背板、交换托盘、信号完整性、供电和散热作为一个整体设计来掌控 [[S5000]](../../../sources/bibliography.md#s5000)[[S5001]](../../../sources/bibliography.md#s5001)。如今英伟达交给合作伙伴的是一份近乎完整的物料清单：带有两块[超级芯片](../../glossary.md#superchip)板以及[网卡](../../glossary.md#nic)和 [DPU](../../glossary.md#dpu) 插槽的计算托盘 [[S8000]](../../../sources/bibliography.md#s8000)[[S8001]](../../../sources/bibliography.md#s8001)；交换托盘（GB300 机架有 18 颗 NVLink 交换芯片，Vera Rubin 为 36 颗）[[S332]](../../../sources/bibliography.md#s332)；约 5,000 根线缆的背板 [[S5000]](../../../sources/bibliography.md#s5000)；电源架、母排以及即将到来的 800 V 直流接口 [[S90063]](../../../sources/bibliography.md#s90063)；还有冷板、分液歧管和冷却液温度 [[S8002]](../../../sources/bibliography.md#s8002)。
 
-就 Vera Rubin 而言，摩根大通报告称，英伟达将交付完全组装好的 [L10](../../glossary.md#l6-l10-l11) 计算托盘，约占服务器成本的 90%，ODM 主要只剩机架集成工作（🟡 有报道）[[S8022]](../../../sources/bibliography.md#s8022)[[S329]](../../../sources/bibliography.md#s329)。
+就 Vera Rubin 而言，摩根大通报告称，英伟达将交付完全组装好的 [L10](../../glossary.md#l6-l10-l11) 计算托盘，约占服务器成本的 90%，ODM 主要只剩机架集成工作（🟡 有报道）[[S8022]](../../../sources/bibliography.md#s8022)[[S329]](../../../sources/bibliography.md#s329)。部分买家甚至不再购买机架：自 2026-12-10 起，英伟达仅以整套系统租赁的方式向“区域性云服务商”提供 Vera Rubin，所有权归英伟达；“区域性”的定义未予说明，适用范围尚不清楚 [[S92017]](../../../sources/bibliography.md#s92017)[[S92052]](../../../sources/bibliography.md#s92052)。
 
 > [!WARNING]
 > **误区与事实：**“机架级意味着英伟达自己造机架。”并非如此。富士康称其占全球 AI 服务器市场约 40% [[S3014]](../../../sources/bibliography.md#s3014)，其余由广达、纬创等厂商制造。英伟达设计机架并出售芯片；ODM 负责运营托盘和机架产线、泄漏测试与老化测试（burn-in），利润率约 2–3%，不过随着机架价格翻倍，其以美元计的增值额也在上升 [[S332]](../../../sources/bibliography.md#s332)。
@@ -136,3 +136,5 @@ HGX 让买家自行选择 CPU、网卡和机箱，并能在约 14 kW 的风冷�
 - [**S90020**](../../../sources/bibliography.md#s90020) Shacknews, *AMD Helios AI rack system on track for initial shipments in Q3 2026*, 2026. [Link](https://www.shacknews.com/article/150249/amd-helios-ai-system-shipping-q3-2026)
 - [**S90063**](../../../sources/bibliography.md#s90063) Converge Digest, *The megawatt shift: NVIDIA's 800 VDC strategy*, 2026. [Link](https://convergedigest.com/the-megawatt-shift-nvidias-800-vdc-strategy/)
 - [**S90069**](../../../sources/bibliography.md#s90069) NVIDIA Corporation via SEC EDGAR, *NVIDIA Form 10-Q for the quarter ended July 26, 2026 (Q2 FY2027)*, 2026-08. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000075/nvda-20260726.htm)
+- [**S92017**](../../../sources/bibliography.md#s92017) GSM Global News, *Full text of Huang's statement to the House Intelligence Committee (headline shortened)*, 2026-12-10. [Link](https://gsmglobalnews.com/article/d20261210-huangintel2.html)
+- [**S92052**](../../../sources/bibliography.md#s92052) TrendForce, *NVIDIA Eyes Shift to AI Hardware Rentals for Regional Clouds: What's at Stake for Neoclouds*, 2026-12-11. [Link](https://www.trendforce.com/news/2026/12/11/news-nvidia-eyes-shift-to-ai-hardware-rentals-for-regional-clouds-whats-at-stake-for-neoclouds-and-team-green/)

@@ -1,5 +1,38 @@
 # Changelog
 
+## refresh-2026-12-23 — 2026-12-23
+
+Second December refresh. As-of date for data, charts and the pages listed below moves from 2026-12-03 to
+**2026-12-23**. New facts are in [`docs/research/2026-12-23-refresh.md`](docs/research/2026-12-23-refresh.md) (which wins
+over the earlier fact sheets where they differ) and cite 274 new sources in the `S92xxx` range
+(`sources/registry/S92000-refresh-2026-12-23.csv`).
+
+- **NVIDIA's late 10-Q (filed 2026-12-09):** supply commitments of $390B confirmed (🟡 → 🟢), total future commitments
+  $518B, guarantees up to $118B, net income $65.3B, China 9.5 % of Q3 revenue. Disclosure controls were not effective
+  (four material weaknesses); no restatement. US agencies are investigating; no findings are published.
+- **Policy:** S. 6088 (export controls) passed both chambers and was unsigned on 2026-12-23; the BIS remote-access rule
+  took effect 2026-11-19, which settles last month's date conflict; 47 Entity List additions on 2026-12-18; the
+  2026-12-03 Senate hearing is now covered.
+- **Products and prices:** regional clouds can get Vera Rubin only as NVIDIA-owned rentals (2026-12-10; scope unclear);
+  first Rubin rental prices; CUDA 13.5.1, Dynamo 1.8.0 and SGLang 1.0; 11M CUDA developers stated.
+- **Market and rivals:** market value ~$3.38T; S&P rating cut to AA−; Broadcom AI revenue $22.3B in the quarter and
+  ~$58B for FY2026; Micron's HBM sold out for 2027; TrendForce cut its 2027 AI-server growth forecast to 28–29 %.
+- **Data:** 58 data files updated. The deal log is now one file: `l13_strat_deals_2026_additions.csv` was merged into
+  `acquisitions_investments.csv`, so the three layer-13 charts agree (71 deals since 2023, 87 in total). This closes the
+  72 / 67 / 83 mismatch noted last month.
+- **Charts:** all rebuilt as of 2026-12-23; more than 70 changed in content. Fixed: the supply-chain Sankey title, which had
+  been rendering its dollar signs as mathematics; clipped titles and labels; margin charts sorted by value. The cooling-deal total now
+  includes Trane–Baltimore Aircoil (~$32.8B), and the customer-concentration chart runs to Q3 FY2027.
+- **Definition change:** the "customer support ties" chart now includes maximum guarantees (~$312B, 86 % of four-quarter
+  revenue), so it is not comparable with the earlier 62 %.
+- **Build fix:** `sync_alt.py` now also updates HTML `<img>` thumbnails (README, cheat sheet), which had kept old descriptions.
+- **Sources:** one news source whose headline gave personal-life details was replaced by the company filing.
+- **Pages:** 103 of 143 content pages updated and dated 2026-12-23: the executive summary, flywheel, README and cheat sheet;
+  chapters 14 and 16–19; nine competitor pages in chapter 15 (including its index); all seven case studies; and 78 pages in layers 02–13. The other
+  40 were reviewed or searched, had nothing stale, and keep their earlier dates (the five primers among them).
+- **Chinese mirror:** every edited page mirrored in `zh-CN/`; Chinese descriptions updated for the 61 charts whose
+  English description changed; the five PDF volumes rebuilt.
+
 ## refresh-2026-12 — 2026-12-03
 
 Monthly refresh. As-of date for data, charts and the pages listed below moves from 2026-11-05 to **2026-12-03**.

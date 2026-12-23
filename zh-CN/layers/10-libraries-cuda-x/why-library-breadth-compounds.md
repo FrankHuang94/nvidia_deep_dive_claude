@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/10-libraries-cuda-x/why-library-breadth-compounds.md "English original")为准。
 
-<sub>第 10 层 · 软件库（CUDA-X） · 约 11 分钟阅读 · 最近核实：2026-11-05</sub>
+<sub>第 10 层 · 软件库（CUDA-X） · 约 11 分钟阅读 · 最近核实：2026-12-23</sub>
 
 ## ⚡ 要点速览
 
@@ -11,7 +11,7 @@
 - **Spark 的例子表明，成本优势胜过速度优势。** 在 AWS 运行的一项基于 [TPC-DS](../../glossary.md#tpc-ds) 衍生负载的 1 TB 测试中，英伟达（NVIDIA）面向 [Apache Spark](../../glossary.md#apache-spark) 的 cuDF 插件仅比原生 Spark 快 1.06 倍，且慢于向量化 CPU 引擎；但作业成本仍下降约 80%，从 $31.28 降至 $6.27 [[S10020]](../../../sources/bibliography.md#s10020)。🟡 据第三方的会议回顾，FINRA 报告 GPU Spark 运行速度快 14 倍、节省 90% [[S10021]](../../../sources/bibliography.md#s10021)。
 - **需求如今来自 AI 之外。** 客户包括台积电（TSMC）（cuLitho 已投入量产）[[S10031]](../../../sources/bibliography.md#s10031)、Meta（Faiss 内置 cuVS）[[S10025]](../../../sources/bibliography.md#s10025)、基因组学实验室（一项同行评审研究中 Parabricks 最高提速 65 倍）[[S10033]](../../../sources/bibliography.md#s10033)，以及物流规划方（cuOpt，已与 COIN-OR 一同开源）[[S10027]](../../../sources/bibliography.md#s10027)。
 - **集成胜于发明。** pandas、scikit-learn、Polars、Spark 和 Faiss 的用户如今无需重写代码即可切换到 GPU [[S10013]](../../../sources/bibliography.md#s10013)[[S10015]](../../../sources/bibliography.md#s10015)[[S10017]](../../../sources/bibliography.md#s10017)[[S10019]](../../../sources/bibliography.md#s10019)[[S10025]](../../../sources/bibliography.md#s10025)。CPU 回退机制消除了采用风险。
-- **英伟达自己公布的数字先升后停。** GPU 加速应用从 2,000 个（2021 年）增至 3,000 个（2023 年）[[S537]](../../../sources/bibliography.md#s537)[[S533]](../../../sources/bibliography.md#s533)，英伟达如今称其拥有“数以百计”的 [CUDA-X](../../glossary.md#cuda-x) 软件库 [[S10047]](../../../sources/bibliography.md#s10047)，但开发者数量自 2025 年以来一直持平于约 6M [[S528]](../../../sources/bibliography.md#s528)。
+- **英伟达自己公布的数字持续上升，但口径宽松。** GPU 加速应用从 2,000 个（2021 年）增至 3,000 个（2023 年）[[S537]](../../../sources/bibliography.md#s537)[[S533]](../../../sources/bibliography.md#s533)，英伟达如今称其拥有“数以百计”的 [CUDA-X](../../glossary.md#cuda-x) 软件库 [[S10047]](../../../sources/bibliography.md#s10047)，但开发者数量从 2025 年起一直停在约 6M，直到 2026 年 12 月英伟达称达到 11M，却未说明统计口径 [[S528]](../../../sources/bibliography.md#s528)[[S91017]](../../../sources/bibliography.md#s91017)。
 - **看空情景：**广度只能在边际上增加需求；推动收入的是 AI 算力，而在 AI 之外，GPU 能否胜出取决于价格与工作负载形态（I/O 密集型查询获益甚微）[[S10017]](../../../sources/bibliography.md#s10017)。
 
 ![AWS 运行的 Spark 基准测试（TPC-DS 衍生负载，1 TB）双面板条形图。运行时间：8 个 c5d.12xlarge CPU 节点上的原生 Spark 为 1.7 小时，Gluten 加 Velox 向量化 CPU 为 1.0 小时，4 个各配一块 L4 GPU 的 g6.2xlarge 节点上运行英伟达 cuDF 插件为 1.6 小时。作业成本：$31.28、$18.40 和 $6.27。GPU 运行仅比原生 Spark 快 1.06 倍，且慢于 Velox，但比原生 Spark 便宜约 80%，比 Velox 便宜 66%。](../../../assets/charts/10-spark-tpcds-time-vs-cost.svg)
@@ -86,9 +86,9 @@ flowchart LR
 ![按首次公开发布年份统计的 29 个主要 CUDA-X 软件库样本的堆叠阶梯图。2007 至 2017 年出现 11 个（cuBLAS、cuFFT、cuSPARSE、cuRAND、cuDNN、NCCL、TensorRT、CUTLASS 等），2018 至 2025 年出现 18 个，其中 12 个面向数据分析、优化、向量检索、仿真、光刻、气候或量子计算，而非 AI 模型。2020 至 2025 年间出现了 5 项零代码修改集成（Spark、pandas、Polars、scikit-learn、Faiss）。英伟达自称拥有数以百计的软件库；此处为经年份考证的样本。](../../../assets/charts/10-cuda-x-library-timeline.svg)
 
 > [!TIP]
-> **算例 —— 解读样本。** 样本从 2007 年的 2 个软件库（cuBLAS、cuFFT）增长到 2017 年的 11 个，再到 2025 年的 29 个。2018 年之前，11 个中有 10 个是数学、AI 或通信软件库；2018 年以来，18 个中有 12 个（67%）服务于其他市场。**结论：**英伟达的软件库投入已从“让 GPU 可用”转向“让 GPU 在新行业中不可或缺”，而公布的注册开发者基数仍维持在约 6M [[S528]](../../../sources/bibliography.md#s528)。
+> **算例 —— 解读样本。** 样本从 2007 年的 2 个软件库（cuBLAS、cuFFT）增长到 2017 年的 11 个，再到 2025 年的 29 个。2018 年之前，11 个中有 10 个是数学、AI 或通信软件库；2018 年以来，18 个中有 12 个（67%）服务于其他市场。**结论：**英伟达的软件库投入已从“让 GPU 可用”转向“让 GPU 在新行业中不可或缺”，而公布的开发者基数一直停在约 6M，直到 2026 年 12 月英伟达称达到 11M，但未说明口径 [[S528]](../../../sources/bibliography.md#s528)[[S91017]](../../../sources/bibliography.md#s91017)。
 
-![英伟达公布的 CUDA 开发者数量折线图：2020 年 200 万，2022 年初 300 万，2023 年年中 400 万，2024 年年中 500 万，2025 年 3 月约 600 万，2026 年 3 月再次引用的仍是约 600 万；截至 2023 年 CUDA 累计下载量约 4,000 万次。](../../../assets/charts/01-cuda-developers.svg)
+![折线图：英伟达公布的 CUDA 开发者数量：2020 年 2M，2022 年初 3M，2023 年年中 4M，2024 年年中 5M，2025 年 3 月约 6M，2026 年 3 月再次引用的仍是约 6M，随后 2026 年 12 月为 11M，但未说明定义；CUDA 累计下载量到 2023 年约为 40M 次，到 2026 年 12 月超过 900M 次，后者的统计口径可能不同。](../../../assets/charts/01-cuda-developers.svg)
 
 > [!NOTE]
 > **🐂 看多观点：**相对于其所撬动的 GPU 需求，每个软件库的成本都很低；竞争对手必须在数十个领域追平英伟达；而光刻、基因组学和数据分析的预算并不跟随 AI 支出周期波动。
@@ -137,3 +137,4 @@ flowchart LR
 - [**S10036**](../../../sources/bibliography.md#s10036) NVIDIA (GitHub: NVIDIA/earth2studio), *NVIDIA Earth2Studio README*, 2026-11. [Link](https://github.com/NVIDIA/earth2studio/blob/main/README.md)
 - [**S10046**](../../../sources/bibliography.md#s10046) Daily Dose of Data Science, *NVIDIA's latest update can make your pandas workflow 150x faster*, 2023-11. [Link](https://blog.dailydoseofds.com/p/nvidias-latest-update-can-make-your)
 - [**S10047**](../../../sources/bibliography.md#s10047) NVIDIA Developer, *NVIDIA CUDA-X Libraries (developer page)*, 2026. [Link](https://developer.nvidia.com/cuda/cuda-x-libraries)
+- [**S91017**](../../../sources/bibliography.md#s91017) NVIDIA Blog, *NVIDIA's Ian Buck: America's AI Factories Are Being Built at Home and Headed to Orbit*, 2026-12-01. [Link](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/)

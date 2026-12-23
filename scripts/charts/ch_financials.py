@@ -12,6 +12,7 @@ from style import (Chart, GEN_PAST, INK, NV, NV_DARK, SEQ_BLUE, axis_break, enti
                    register, sources_of)
 
 FIN = "financials.csv"
+CONC = "x18_customer_concentration.csv"
 PEER = "peer_financials.csv"
 GRAY_GAMING = "#7A7A7A"
 GRAY_OTHER = "#C3C2B7"
@@ -460,22 +461,28 @@ def customer_concentration_over_time():
     df = _fin()
     mets = [f"customer_{k}_pct_revenue" for k in "abcd"]
     d = df[df.metric.isin(mets)].copy()
+    new = load(CONC)
+    new = new[new.period_type.eq("Q")].copy()  # half-year rows overlap the quarters
+    new["metric"] = "customer_" + new.customer.str[-1].str.lower() + "_pct_revenue"
+    new["value"] = new.pct_revenue.astype(float)
+    new["period_end"] = pd.to_datetime(new.period_end) if str(d.period_end.dtype).startswith("datetime") else new.period_end
+    d = pd.concat([d, new[["period", "period_type", "period_end", "metric", "value", "source_id"]]], ignore_index=True)
     w = d.pivot_table(index=["period", "period_type", "period_end"], columns="metric", values="value").reset_index()
     w = w.sort_values(["period_end", "period_type"]).reset_index(drop=True)
     w["label"] = [f"{p} (full year)" if t == "FY" else p for p, t in zip(w.period, w.period_type)]
     w["total"] = w[mets].sum(axis=1)
     w["n"] = w[mets].notna().sum(axis=1)
-    first, last = w.iloc[0], w.iloc[-1]
+    first, last, peak = w.iloc[0], w.iloc[-1], w.loc[w.total.idxmax()]
     c = Chart(
         id="13-customer-concentration-over-time",
-        title=(f"Customers at ≥10% of revenue rose from {first.n} ({first.total:.0f}%) in {first.period} to "
-               f"{last.n} ({last.total:.0f}%) in {last.period}"),
+        title=(f"Customers at ≥10% of revenue peaked at {peak.total:.0f}% ({peak.period}); "
+               f"now {last.n} hold {last.total:.0f}%"),
         subtitle="Share of revenue per disclosed direct customer, %; letters are not the same company across periods; mostly OEMs/ODMs",
         alt=(f"Stacked bar chart of NVIDIA's disclosed direct customers above 10% of revenue: {first.n} customer at "
              f"{first.total:.0f}% in {first.period}, {int(w.loc[w.period == 'FY2025', 'n'].iloc[0])} customers at "
-             f"{w.loc[w.period == 'FY2025', 'total'].iloc[0]:.0f}% in FY2025, and {last.n} customers totalling "
-             f"{last.total:.0f}% in {last.period}; most are OEMs/ODMs building for hyperscalers."),
-        data=[FIN], chapters=["13", "18"],
+             f"{w.loc[w.period == 'FY2025', 'total'].iloc[0]:.0f}% in FY2025, a peak of {peak.n} customers at {peak.total:.0f}% in "
+             f"{peak.period}, one customer at 16% in Q2FY27 and {last.n} customers totalling {last.total:.0f}% in {last.period}; most are OEMs/ODMs building for hyperscalers."),
+        data=[FIN, CONC], chapters=["13", "18"],
         source="NVIDIA 10-K/10-Q", source_ids=sources_of(d),
     )
     fig, ax = c.figure(width=10, height=5.8)

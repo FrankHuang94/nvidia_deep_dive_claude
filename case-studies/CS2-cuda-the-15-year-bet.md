@@ -1,6 +1,6 @@
 # CS2 · CUDA: the 15-year bet
 
-<sub>Case study · ~15 min read · Last verified: 2026-12-03</sub>
+<sub>Case study · ~15 min read · Last verified: 2026-12-23</sub>
 
 ## ⚡ The Executive Take
 
@@ -8,7 +8,7 @@
 - **The bet coincided with a margin collapse.** Gross margin fell from 45.6% in FY2008 to 34.3% in FY2009 and 35.4% in FY2010 [[S22000]](../sources/bibliography.md#s22000). A $196M packaging charge and the 2008 recession explain part of it [[S22000]](../sources/bibliography.md#s22000). Huang has recalled that CUDA raised costs ~50% when NVIDIA was a ~35%-margin company (🟡 reported) [[S22005]](../sources/bibliography.md#s22005)[[S22006]](../sources/bibliography.md#s22006).
 - **NVIDIA kept spending through the trough.** R&D rose from 17% of revenue in FY2008 to 24–32% in FY2009–FY2015, while revenue stayed at $3.3–4.7B [[S22001]](../sources/bibliography.md#s22001)[[S22003]](../sources/bibliography.md#s22003).
 - **The payoff came from outside NVIDIA's plan.** [AlexNet](../glossary.md#alexnet) trained on two GTX 580 gaming cards in 2012 [[S9530]](../sources/bibliography.md#s9530). NVIDIA followed with cuDNN (2014) and the DGX-1 (2016) [[S9531]](../sources/bibliography.md#s9531)[[S310]](../sources/bibliography.md#s310). Data Center revenue first exceeded total R&D in FY2018, and passed $10B a year only in FY2022, ~15 years after CUDA 1.0 [[S400]](../sources/bibliography.md#s400)[[S2]](../sources/bibliography.md#s2).
-- **Today the ecosystem is the moat.** NVIDIA cites ~6M developers [[S528]](../sources/bibliography.md#s528); CUDA is the only stack native in all 12 major AI frameworks in the repo's matrix (36/36) [[S587]](../sources/bibliography.md#s587)[[S577]](../sources/bibliography.md#s577)[[S580]](../sources/bibliography.md#s580). Each developer now "carries" ~$32K of Data Center revenue a year, ~10× FY2021 (🔴 repo indicator) [[S22009]](../sources/bibliography.md#s22009).
+- **Today the ecosystem is the moat.** NVIDIA stated 11M CUDA developers in December 2026, against ~6M in March; it did not say whether the definition changed [[S91017]](../sources/bibliography.md#s91017)[[S528]](../sources/bibliography.md#s528). CUDA is the only stack native in all 12 major AI frameworks in the repo's matrix (36/36) [[S587]](../sources/bibliography.md#s587)[[S577]](../sources/bibliography.md#s577)[[S580]](../sources/bibliography.md#s580). On the ~6M count, each developer "carried" ~$32K of Data Center revenue in FY2026, ~10× FY2021 (🔴 repo indicator) [[S22009]](../sources/bibliography.md#s22009).
 - **The moat is eroding at the edges.** [PyTorch](../glossary.md#pytorch) compilers, [Triton](../glossary.md#triton), JAX/XLA and Modular's [Mojo](../glossary.md#mojo) let code target several vendors [[S9021]](../sources/bibliography.md#s9021)[[S578]](../sources/bibliography.md#s578)[[S9023]](../sources/bibliography.md#s9023). AMD's [ROCm](../glossary.md#rocm) lag on a new model fell to 26 days [[S633]](../sources/bibliography.md#s633). Qualcomm agreed in June 2026 to acquire Modular for $3.9B and closed the deal on 2026-07-29 [[S90057]](../sources/bibliography.md#s90057)[[S9511]](../sources/bibliography.md#s9511).
 
 ![Two-panel line chart, FY2007 to FY2026. Top: NVIDIA's GAAP gross margin was 42.4% in FY2007 and 45.6% in FY2008, the year CUDA 1.0 shipped, then fell to 34.3% in FY2009 (including a $196M packaging-defect charge and the recession) and 35.4% in FY2010, regained the FY2008 level only in FY2012 (51.4%), and reached 75.0% in FY2025. Bottom: R&D rose from 17% of revenue in FY2008 to 27% in FY2010 and a peak of 32% in FY2014, then fell to 9% in FY2026 as revenue outgrew spending. Milestones marked: CUDA 1.0 (FY2008), AlexNet (FY2013), cuDNN (FY2015), DGX-1 (FY2017).](../assets/charts/CS2-margin-and-rd-through-cuda-years.svg)
@@ -33,7 +33,7 @@ timeline
     2014 : cuDNN released
     2016 : DGX-1 at $129,000, first unit to OpenAI
     2021 : OpenAI Triton 1.0
-    2026 : ~6M developers : Qualcomm agrees to buy Modular
+    2026 : Qualcomm agrees to buy Modular : NVIDIA states 11M developers (Dec)
 ```
 
 ## 2. The decision
@@ -75,7 +75,7 @@ CUDA code compiles to [PTX](../glossary.md#ptx), a virtual instruction set. The 
 > [!TIP]
 > **Worked example — why "15 years".** From FY2008 to FY2016 NVIDIA spent ~$9.5B on R&D across all products [[S22001]](../sources/bibliography.md#s22001)[[S22003]](../sources/bibliography.md#s22003)[[S400]](../sources/bibliography.md#s400). In FY2016 Data Center revenue was still only $0.34B [[S400]](../sources/bibliography.md#s400). It first exceeded total R&D in FY2018 ($1.93B vs $1.80B), about a decade after CUDA 1.0, and first passed $10B a year in FY2022 ($10.6B), about 14.5 years after it [[S400]](../sources/bibliography.md#s400)[[S2]](../sources/bibliography.md#s2). By FY2026 it was $193.7B, ~10× R&D of $18.5B [[S402]](../sources/bibliography.md#s402)[[S401]](../sources/bibliography.md#s401).
 
-**The ecosystem today.** NVIDIA's [registered developer](../glossary.md#registered-developer) count tripled from 2M in 2020 to ~6M in 2025, and it still cited ~6M at GTC 2026 [[S529]](../sources/bibliography.md#s529)[[S528]](../sources/bibliography.md#s528). The plateau in the rounded figure is worth noting.
+**The ecosystem today.** NVIDIA's [registered developer](../glossary.md#registered-developer) count tripled from 2M in 2020 to ~6M in 2025, and it still cited ~6M at GTC 2026 [[S529]](../sources/bibliography.md#s529)[[S528]](../sources/bibliography.md#s528). In December 2026 it stated 11M, with more than 900M downloads [[S91017]](../sources/bibliography.md#s91017). It gave no definition for either figure, so the jump after a year at ~6M should not be read as growth.
 
 ![Line chart of NVIDIA-stated CUDA developers: about 1M around 2018 (estimate), 2M in 2020, 3M in March 2022, 4M in May 2023, 5M in June 2024, 5.9M in February 2025 and about 6M at GTC 2025 and again at GTC in March 2026, then 11M at GTC DC in December 2026. NVIDIA did not say whether the definition changed.](../assets/charts/09-cuda-developers-over-time.svg)
 
@@ -93,8 +93,8 @@ Breadth is the clearest outcome. In the repo's support matrix, CUDA is native in
 
 | | 2007 (CUDA 1.0) | 2026 |
 |---|---|---|
-| Developers | A research community | ~6M registered [[S528]](../sources/bibliography.md#s528) |
-| Releases | 1.0 | 13.x, minor releases roughly quarterly [[S523]](../sources/bibliography.md#s523) |
+| Developers | A research community | 11M stated in Dec 2026; ~6M in March (definitions may differ) [[S91017]](../sources/bibliography.md#s91017)[[S528]](../sources/bibliography.md#s528) |
+| Releases | 1.0 | 13.5.1 (Dec 2026); minor releases roughly quarterly [[S523]](../sources/bibliography.md#s523)[[S92060]](../sources/bibliography.md#s92060) |
 | Framework support | None | Native in 12 of 12 [[S586]](../sources/bibliography.md#s586) |
 | NVIDIA gross margin | 45.6% (FY2008) [[S22000]](../sources/bibliography.md#s22000) | 75.0% (FY2025), 71.1% (FY2026, H20 charge) [[S416]](../sources/bibliography.md#s416)[[S402]](../sources/bibliography.md#s402) |
 | Data Center revenue | Not reported | $193.7B (FY2026) [[S402]](../sources/bibliography.md#s402) |
@@ -128,10 +128,10 @@ Breadth is the clearest outcome. In the repo's support matrix, CUDA is native in
 > **Worked example — how fast the gap is closing.** AMD's platform arrived ~3,227 days after CUDA 1.0; [FP4](../glossary.md#fp4) support arrived 236 days after NVIDIA's; usable serving of DeepSeek-V4-Pro came 26 days after CUDA's day-0 recipes [[S525]](../sources/bibliography.md#s525)[[S586]](../sources/bibliography.md#s586)[[S633]](../sources/bibliography.md#s633). Each gap is roughly 10× shorter than the one before. If a frontier model's commercial value is concentrated in its first 3 months, a 26-day lag still costs a challenger ~30% of that window. At a 3-day lag it would cost ~3% (🔴 repo arithmetic).
 
 > [!NOTE]
-> **🐂 Bull view:** Abstraction layers still treat CUDA as the reference target [[S587]](../sources/bibliography.md#s587)[[S578]](../sources/bibliography.md#s578). The ~$32K of Data Center revenue per developer shows customers keep paying for the default path [[S22009]](../sources/bibliography.md#s22009).
+> **🐂 Bull view:** Abstraction layers still treat CUDA as the reference target [[S587]](../sources/bibliography.md#s587)[[S578]](../sources/bibliography.md#s578). The ~$32K of FY2026 Data Center revenue per developer (~6M count) shows customers keep paying for the default path [[S22009]](../sources/bibliography.md#s22009).
 
 > [!WARNING]
-> **🐻 Bear view:** The developer count has been flat at ~6M since 2025 [[S528]](../sources/bibliography.md#s528). Hyperscalers, labs and a Qualcomm-owned Modular all fund portability, and US and Chinese regulators examine NVIDIA's conduct [[S9503]](../sources/bibliography.md#s9503)[[S9505]](../sources/bibliography.md#s9505). The moat may shift from "only CUDA works" to "CUDA works first".
+> **🐻 Bear view:** The developer count sat at ~6M from 2025 to March 2026, and the 11M stated in December came without a definition [[S528]](../sources/bibliography.md#s528)[[S91017]](../sources/bibliography.md#s91017). Hyperscalers, labs and a Qualcomm-owned Modular all fund portability, and US and Chinese regulators examine NVIDIA's conduct [[S9503]](../sources/bibliography.md#s9503)[[S9505]](../sources/bibliography.md#s9505). The moat may shift from "only CUDA works" to "CUDA works first".
 
 ## 5. Lessons for corp dev
 
@@ -144,14 +144,14 @@ Breadth is the clearest outcome. In the repo's support matrix, CUDA is native in
 
 | Signal | CUDA today | What it tells you | Caveat |
 |---|---|---|---|
-| Registered developers | ~6M, flat since 2025 [[S528]](../sources/bibliography.md#s528) | Reach | Cumulative, self-reported |
+| Registered developers | 11M stated in Dec 2026; ~6M in 2025 and March 2026 [[S91017]](../sources/bibliography.md#s91017)[[S528]](../sources/bibliography.md#s528) | Reach | Cumulative, self-reported; definition may have changed |
 | Framework coverage | 36/36 in the repo matrix [[S587]](../sources/bibliography.md#s587)[[S580]](../sources/bibliography.md#s580) | Breadth of the default path | Measures support, not speed |
 | Day-0 model support | Same-day recipes for DeepSeek-V4 [[S633]](../sources/bibliography.md#s633) | Research gravity | One model at a time |
-| Revenue per developer | ~$32K a year (🔴) [[S22009]](../sources/bibliography.md#s22009) | Spend riding on the ecosystem | Indicator, not causal |
+| Revenue per developer | ~$32K in FY2026 on the ~6M count (🔴) [[S22009]](../sources/bibliography.md#s22009) | Spend riding on the ecosystem | Indicator, not causal |
 | Rival's lag | 26 days on a new model [[S633]](../sources/bibliography.md#s633) | Speed of erosion | Varies by model and format |
 
 > [!TIP]
-> **Worked example — reading the Modular price.** Modular raised $380M and was valued at $1.6B in September 2025 [[S9510]](../sources/bibliography.md#s9510). Qualcomm agreed to pay ~$3.9B in June 2026 [[S90057]](../sources/bibliography.md#s90057): ~2.4× the last private mark and ~10× capital raised. At NVIDIA's ~$32K of Data Center revenue per developer (🔴) [[S22009]](../sources/bibliography.md#s22009), $3.9B equals one year of the revenue associated with ~120,000 CUDA developers, about 2% of NVIDIA's ~6M. The question for any buyer is how many developers, and how much hardware revenue, the asset can move.
+> **Worked example — reading the Modular price.** Modular raised $380M and was valued at $1.6B in September 2025 [[S9510]](../sources/bibliography.md#s9510). Qualcomm agreed to pay ~$3.9B in June 2026 [[S90057]](../sources/bibliography.md#s90057): ~2.4× the last private mark and ~10× capital raised. At NVIDIA's ~$32K of Data Center revenue per developer (🔴) [[S22009]](../sources/bibliography.md#s22009), $3.9B equals one year of the revenue associated with ~120,000 CUDA developers, about 2% of the ~6M behind that ratio. The question for any buyer is how many developers, and how much hardware revenue, the asset can move.
 
 **Build vs buy in software.** NVIDIA built CUDA over 20 years and bought around it (PGI compilers, Run:ai for ~$700M) [[S484]](../sources/bibliography.md#s484)[[S479]](../sources/bibliography.md#s479). Challengers are buying time: AMD bought Silo AI for $665M [[S9506]](../sources/bibliography.md#s9506). See [Layer 09 history](../layers/09-cuda-and-system-software/history-and-how-built.md) and [Layer 09 competition](../layers/09-cuda-and-system-software/competition.md) for the full layer view.
 
@@ -160,7 +160,7 @@ Breadth is the clearest outcome. In the repo's support matrix, CUDA is native in
 1. CUDA paid back only because a cash-generating gaming business carried it for a decade. What is the equivalent "carrier" business for a challenger's software platform, and how long can it fund losses?
 2. Which metric should anchor a developer-ecosystem valuation: registered developers, framework coverage, day-0 model support or revenue per developer? Each points to a different price.
 3. The moat is moving to compilers (Triton, [XLA](../glossary.md#xla), Mojo). Who owns those layers in 2028, and does owning one convert into hardware share, or only into portability that benefits every chip vendor?
-4. Qualcomm's agreed acquisition of Modular is a public bet on portable AI software [[S90057]](../sources/bibliography.md#s90057). What integration milestones (framework upstreaming, day-0 support, third-party adoption) would show whether it changes switching costs?
+4. Qualcomm's acquisition of Modular is a public bet on portable AI software [[S90057]](../sources/bibliography.md#s90057). What integration milestones (framework upstreaming, day-0 support, third-party adoption) would show whether it changes switching costs?
 5. NVIDIA seeded academia cheaply in 2008 [[S9529]](../sources/bibliography.md#s9529). Which channels are cheap to seed now: open-model labs, agent frameworks or AI-coding tools?
 
 ## 📚 Sources
@@ -220,4 +220,6 @@ Breadth is the clearest outcome. In the repo's support matrix, CUDA is native in
 - [**S22009**](../sources/bibliography.md#s22009) nvidia_deep_dive_claude repository, *Repo analysis: CS2 CUDA payback (gross-margin trough, R&D intensity, Data Center revenue per registered CUDA developer)*, 2026-11-05. [Link](https://github.com/FrankHuang94/nvidia_deep_dive_claude/blob/main/case-studies/CS2-cuda-the-15-year-bet.md)
 - [**S90057**](../sources/bibliography.md#s90057) StorageReview, *Qualcomm unveils Dragonfly data center roadmap: C1000 CPU, AI300 accelerator and Modular acquisition*, 2026-06-24. [Link](https://www.storagereview.com/es/news/qualcomm-unveils-dragonfly-data-center-roadmap-c1000-cpu-ai300-accelerator-and-modular-acquisition)
 - [**S90065**](../sources/bibliography.md#s90065) Spheron, *CUDA news today: NVIDIA toolkit, AMD ROCm and AI frameworks 2026*, 2026. [Link](https://www.spheron.network/blog/cuda-news-today-nvidia-toolkit-amd-rocm-ai-frameworks-2026/)
+- [**S91017**](../sources/bibliography.md#s91017) NVIDIA Blog, *NVIDIA's Ian Buck: America's AI Factories Are Being Built at Home and Headed to Orbit*, 2026-12-01. [Link](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/)
 - [**S91033**](../sources/bibliography.md#s91033) AMD (ROCm documentation), *ROCm release history*, 2026-11-18. [Link](https://rocm.docs.amd.com/en/latest/release/versions.html)
+- [**S92060**](../sources/bibliography.md#s92060) NVIDIA Documentation, *CUDA Toolkit 13.5 Update 1 release notes*, 2026-12. [Link](https://docs.nvidia.com/cuda/cuda-toolkit-release-notes/index.html)

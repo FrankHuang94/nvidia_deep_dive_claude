@@ -1,34 +1,40 @@
 # China: Huawei Ascend, Cambricon and a protected domestic market
 
-<sub>Cross-cutting 15 · Competitive landscape · ~16 min read · Last verified: 2026-12-03</sub>
+<sub>Cross-cutting 15 · Competitive landscape · ~16 min read · Last verified: 2026-12-23</sub>
 
 ## ⚡ The Executive Take
 
 - **China is now a separate market for NVIDIA.** China fell from 26.4% of NVIDIA's revenue in FY2022 to 9.1% in FY2026
-  and 5.6–8.2% in Q1–Q2 FY2027; H200 sales under the 25%-levy licence were reported below 1% of Q2 FY2027
+  and 5.6–9.5% in Q1–Q3 FY2027 ($11.05B in Q3) [[S92002]](../../sources/bibliography.md#s92002); H200 sales under the 25%-levy licence were reported below 1% of Q2 FY2027
   data-center revenue 🟡 [[S2]](../../sources/bibliography.md#s2)[[S401]](../../sources/bibliography.md#s401)[[S90070]](../../sources/bibliography.md#s90070)[[S90069]](../../sources/bibliography.md#s90069)[[S90032]](../../sources/bibliography.md#s90032)[[S26009]](../../sources/bibliography.md#s26009). In Q3 FY2027 NVIDIA booked $2.4B of
-  licensed Hopper data-center sales to China (~2.2% of data-center revenue), then stopped shipping; the Q4 guide assumes no
-  China data-center compute [[S91002]](../../sources/bibliography.md#s91002)[[S91043]](../../sources/bibliography.md#s91043)[[S91001]](../../sources/bibliography.md#s91001).
-- **Washington tightened again in November 2026.** A BIS rule now covers remote access to large compute by China-headquartered
+  licensed Hopper data-center sales to China (~2.2% of data-center revenue) and absorbed a 25% import tariff on the H200s.
+  Shipments ended in November, no successor licence is being sought, and the Q4 guide assumes no China data-center compute
+  [[S91002]](../../sources/bibliography.md#s91002)[[S91043]](../../sources/bibliography.md#s91043)[[S92002]](../../sources/bibliography.md#s92002)[[S91001]](../../sources/bibliography.md#s91001).
+- **Washington tightened twice in late 2026.** A BIS rule in force since 2026-11-19 covers remote access to large compute by China-headquartered
   firms and makes foundries presume chips are controlled, and Reuters reports TSMC told Chinese designers to halt orders at
-  16 nm and below without licences 🟡 [[S91041]](../../sources/bibliography.md#s91041)[[S91044]](../../sources/bibliography.md#s91044). Blackwell remains unlicensed; the President said sales
+  16 nm and below without licences 🟡 [[S91041]](../../sources/bibliography.md#s91041)[[S92107]](../../sources/bibliography.md#s92107)[[S91044]](../../sources/bibliography.md#s91044). S. 6088 (Export Controls Modernization Act), passed by Congress but unsigned on 2026-12-23, would
+  bar the most powerful chips from China by law [[S92025]](../../sources/bibliography.md#s92025)[[S92142]](../../sources/bibliography.md#s92142). Blackwell remains unlicensed; the President said sales
   might be allowed in two or three years 🟡 [[S91048]](../../sources/bibliography.md#s91048).
 - **Huawei is the main beneficiary.** It expects ~$12B of AI-chip revenue in 2026, up ~60% from ~$7.5B in 2025, and
-  targets ~750k Ascend 950PR chips this year 🟡 [[S15527]](../../sources/bibliography.md#s15527). UBS forecasts domestic suppliers at 83% of China's AI-chip
-  market in 2027 and 88% in 2028, and China Mobile's first supernode tender (20,480 cards) went to Huawei partners 🟡 [[S91051]](../../sources/bibliography.md#s91051)[[S91052]](../../sources/bibliography.md#s91052).
+  targets ~750k Ascend 950PR chips this year 🟡 [[S15527]](../../sources/bibliography.md#s15527). It now says 2026 Ascend shipments exceed 1 million, without defining
+  the unit 🟡 [[S92122]](../../sources/bibliography.md#s92122)[[S92148]](../../sources/bibliography.md#s92148). Nomura puts domestic suppliers at 64% of China's AI-chip market in 2026E and NVIDIA at 34%; UBS
+  forecasts 83% domestic in 2027 and 88% in 2028 🟡 [[S92129]](../../sources/bibliography.md#s92129)[[S91051]](../../sources/bibliography.md#s91051). China Mobile's first two supernode tenders (20,480 and
+  52,160 cards) went to Huawei partners 🟡 [[S91052]](../../sources/bibliography.md#s91052)[[S92128]](../../sources/bibliography.md#s92128).
 - **Per chip, Huawei still trails.** Ascend 950 lists 1 [PFLOPS](../../glossary.md#flops) [FP8](../../glossary.md#fp8), ~3.4× the H20 that China could buy, but about half a
   licensed H200; even the 2028 Ascend 970 (4 PFLOPS) trails 2026's Rubin (17.5) ~4.4× [[S163]](../../sources/bibliography.md#s163)[[S26003]](../../sources/bibliography.md#s26003)[[S90006]](../../sources/bibliography.md#s90006).
 - **It answers with scale and power.** CloudMatrix 384 delivers ~300 PF of dense [BF16](../../glossary.md#bf16) vs ~180 PF for a GB200 [NVL72](../../glossary.md#nvl72), at
-  559 kW vs 145 kW (Est., SemiAnalysis) [[S340]](../../sources/bibliography.md#s340); the 8,192-chip Atlas 950 SuperPoD (8 EF FP8) is due Q4 2026 and Huawei
-  says it is in large-scale commercial use; independent confirmation is missing 🔴 [[S341]](../../sources/bibliography.md#s341)[[S567]](../../sources/bibliography.md#s567)[[S90042]](../../sources/bibliography.md#s90042).
+  559 kW vs 145 kW (Est., SemiAnalysis) [[S340]](../../sources/bibliography.md#s340); the Atlas 950 SuperPoD was announced for Q4 2026 at 8,192 chips (8 EF
+  FP8), but Huawei's product page lists at most 1,024 (0.9 EF) [[S341]](../../sources/bibliography.md#s341)[[S90042]](../../sources/bibliography.md#s90042)[[S92123]](../../sources/bibliography.md#s92123). Huawei says it is in large-scale
+  commercial use; independent confirmation is missing 🔴 [[S567]](../../sources/bibliography.md#s567).
 - **Supply is the binding constraint.** SMIC's 7 nm-class capacity is estimated at ~45–60k wafers a month (SemiAnalysis),
   output at under 20k (Nikkei), and domestic [HBM](../../glossary.md#hbm) (CXMT [HBM3E](../../glossary.md#hbm3e)) is only at small scale, with a ramp targeted for 2027
-  [[S15528]](../../sources/bibliography.md#s15528)[[S15529]](../../sources/bibliography.md#s15529)[[S3516]](../../sources/bibliography.md#s3516).
+  [[S15528]](../../sources/bibliography.md#s15528)[[S15529]](../../sources/bibliography.md#s15529)[[S3516]](../../sources/bibliography.md#s3516). CXMT reportedly began HBM3E output in November at ~40% yield 🟡 [[S92130]](../../sources/bibliography.md#s92130).
 - **A listed domestic field is growing fast.** In H1 2026 Cambricon's revenue rose 108% to 6.0B yuan, Moore Threads' 147%
   to 1.7B yuan and Hygon's 67% to 9.1B yuan (CPUs included); Biren, MetaX and Moore Threads listed in 2025–26 and
   Baidu's Kunlunxin is preparing an IPO [[S15522]](../../sources/bibliography.md#s15522)[[S15523]](../../sources/bibliography.md#s15523)[[S15525]](../../sources/bibliography.md#s15525)[[S15541]](../../sources/bibliography.md#s15541)[[S15540]](../../sources/bibliography.md#s15540)[[S15537]](../../sources/bibliography.md#s15537).
 - **Software is forming around Ascend:** DeepSeek V4 (April 2026) used Ascend for part of V4-Flash training and adapted
-  Ascend SuperNodes for inference [[S90079]](../../sources/bibliography.md#s90079)[[S90080]](../../sources/bibliography.md#s90080); Huawei open-sourced [CANN](../../glossary.md#cann) in August 2025 [[S10537]](../../sources/bibliography.md#s10537).
+  Ascend SuperNodes for inference [[S90079]](../../sources/bibliography.md#s90079)[[S90080]](../../sources/bibliography.md#s90080), and V4.1-Flash-1214 (December) was trained on NVIDIA and Ascend 950DT
+  chips [[S92126]](../../sources/bibliography.md#s92126)[[S92127]](../../sources/bibliography.md#s92127); Huawei open-sourced [CANN](../../glossary.md#cann) in August 2025 [[S10537]](../../sources/bibliography.md#s10537).
 
 ![Three-panel bar chart comparing Huawei Ascend chips with the NVIDIA parts China can or could buy. Dense compute: H20 296 TFLOPS FP8, H200 1979, Ascend 910B 320 FP16, 910C 800 FP16, 950PR and 950DT 1000 FP8, 960 2000, 970 4000 (2028) and Rubin 17500. Memory bandwidth: H20 4.0 TB/s, H200 4.8, 910C 3.2, 950PR 1.6, 950DT 4.0, 960 9.6, 970 14.4, Rubin 19.2. Capacity: H20 96 GB, H200 141, 950PR 128, 950DT 144, 960 and 970 288, Rubin 288. Huawei's roadmap closes the capacity gap by 2027 but not the compute or bandwidth gap.](../../assets/charts/15-ascend-vs-nvidia-china-parts.svg)
 
@@ -37,12 +43,17 @@
 Two governments built the wall. Washington set [TPP](../../glossary.md#tpp) thresholds that capped what NVIDIA may sell, and
 Beijing steered buyers to domestic chips once the capped parts arrived. The full history, with NVIDIA's revenue
 consequences, is in [CS6 · China export controls](../../case-studies/CS6-china-export-controls-h20-and-beyond.md).
-In November 2026 Washington extended the wall. A BIS interim final rule requires licences when overseas data centres serve
+In November 2026 Washington extended the wall. A BIS interim final rule, in force since 2026-11-19 [[S92107]](../../sources/bibliography.md#s92107), requires licences when overseas data centres serve
 China-headquartered firms above 12M aggregate TPP, adds licence requirements for Indonesia, Malaysia, Singapore, Thailand
 and Brazil, and makes foundries presume chips are controlled unless the designer is approved, which China-headquartered
 designers cannot be [[S91041]](../../sources/bibliography.md#s91041); China's commerce ministry threatened countermeasures [[S91042]](../../sources/bibliography.md#s91042). Commerce then added a Singapore-based cloud firm US officials suspect of diversion to the
 [Entity List](../../glossary.md#entity-list) [[S91046]](../../sources/bibliography.md#s91046), and NVIDIA reportedly paused AI-server shipments to four Southeast Asian
-countries 🟡 [[S91047]](../../sources/bibliography.md#s91047). Commerce records show 21 licences covering >879,000 NVIDIA and AMD AI chips for China [[S91016]](../../sources/bibliography.md#s91016).
+countries 🟡 [[S91047]](../../sources/bibliography.md#s91047). Commerce records show 21 licences covering >879,000 NVIDIA and AMD AI chips for China [[S91016]](../../sources/bibliography.md#s91016);
+about 127,000–130,000 H200s were sold under licence [[S92020]](../../sources/bibliography.md#s92020). In December Commerce listed 47 more entities, about 43 tied to
+alleged chip or server diversion [[S92108]](../../sources/bibliography.md#s92108), and Congress passed S. 6088, which the President had not signed by 2026-12-23 [[S92142]](../../sources/bibliography.md#s92142).
+NVIDIA also reportedly paused its export-compliant parts for China 🟡 [[S92115]](../../sources/bibliography.md#s92115). That leaves room for others: ByteDance, Alibaba,
+Tencent and more reportedly made non-binding commitments for over 2 million Intel Crescent Island chips ($16–22B). Sources
+disagree on whether firm orders exist, and the bill's effect on that chip is unclear 🟡 [[S92116]](../../sources/bibliography.md#s92116)[[S92202]](../../sources/bibliography.md#s92202)[[S92205]](../../sources/bibliography.md#s92205).
 
 ```mermaid
 timeline
@@ -54,7 +65,7 @@ timeline
     Sep 2025 : China regulators tell buyers to avoid NVIDIA parts
     Nov 2025 : State-funded data centers must use domestic chips
     Dec 2025 : H200 allowed with 25% to the US government
-    2026 : Small H200 licences, POs received : H200 below 1% of Q2 FY2027 DC revenue : $2.4B Hopper in Q3 FY2027 then halted : Nov remote-access rule
+    2026 : Small H200 licences, POs received : H200 below 1% of Q2 FY2027 DC revenue : $2.4B Hopper in Q3 FY2027 then halted : Nov remote-access rule : Dec S. 6088 passes Congress, unsigned
 ```
 
 ![Horizontal bar chart of TPP, the US export-control metric, per accelerator with a dashed line at the 4,800 licence threshold. NVIDIA B200 36,000; H200 15,832; H800 15,832 (NVLink cut to 400 GB/s); H100 15,832; A800 4,992 (NVLink 400 GB/s); A100 4,992; H20 2,368 with 96 GB and 4.0 TB/s of HBM; Huawei Ascend 910C about 12,800 on paper (FP16) and Ascend 950PR about 8,000 (FP8). The H20 sits far below the line on compute while keeping more memory bandwidth than an H100.](../../assets/charts/CS6-china-parts-tpp.svg)
@@ -62,8 +73,8 @@ timeline
 > [!TIP]
 > **Worked example — a Chinese buyer's choice in 2026.** The licensed H200 has 1,979 TFLOPS of dense FP8 and 4.8 TB/s of
 > HBM3E [[S32002]](../../sources/bibliography.md#s32002); an Ascend 950PR has ~1,000 TFLOPS of FP8 (dense vs sparse not stated) and 1.6 TB/s [[S163]](../../sources/bibliography.md#s163). Per chip the
-> H200 is ~2× on compute and ~3× on bandwidth. But the H200 carries a 25% revenue share to the US government [[S90032]](../../sources/bibliography.md#s90032),
-> state-funded projects must use domestic chips [[S26007]](../../sources/bibliography.md#s26007), and supply can be cut again by either side. For a buyer who
+> H200 is ~2× on compute and ~3× on bandwidth. But the H200 carried a 25% charge to the US government [[S90032]](../../sources/bibliography.md#s90032),
+> state-funded projects must use domestic chips [[S26007]](../../sources/bibliography.md#s26007), and either side can cut supply: licensed shipments ended in November [[S92002]](../../sources/bibliography.md#s92002). For a buyer who
 > values continuity over peak speed, two Ascend chips per H200 can be the rational choice, and Huawei's SuperPoDs make
 > "more chips" an architecture rather than a penalty.
 
@@ -81,8 +92,8 @@ whole stack: [NPU](../../glossary.md#npu), Kunpeng CPUs, in-house HBM, switches,
 | Ascend 910C | 2025 | chip (2 dies) | ~800 TFLOPS FP16 | 128 GB, 3.2 TB/s | UB (CloudMatrix) | shipping | [[S163]](../../sources/bibliography.md#s163)[[S164]](../../sources/bibliography.md#s164) |
 | CloudMatrix 384 | Apr 2025 | 384 × 910C | ~300 PF BF16 | 49.2 TB HBM | optical UB | shipping | [[S340]](../../sources/bibliography.md#s340)[[S248]](../../sources/bibliography.md#s248) |
 | Ascend 950PR | Q1 2026 | chip | 1 PF FP8, 2 PF FP4 | 128 GB HiBL 1.0, 1.6 TB/s | UB, 2 TB/s | mass production reported 🟡 | [[S163]](../../sources/bibliography.md#s163)[[S15527]](../../sources/bibliography.md#s15527) |
-| Ascend 950DT | Q4 2026 | chip | 1 PF FP8 | 144 GB HiZQ 2.0, 4.0 TB/s | UB, 2 TB/s | announced | [[S163]](../../sources/bibliography.md#s163)[[S90042]](../../sources/bibliography.md#s90042) |
-| Atlas 950 SuperPoD | Q4 2026 | 8,192 × 950DT | 8 EF FP8 / 16 EF FP4 | — | all-optical UB 2.0 | 🔴 shipments unconfirmed | [[S341]](../../sources/bibliography.md#s341)[[S250]](../../sources/bibliography.md#s250)[[S567]](../../sources/bibliography.md#s567) |
+| Ascend 950DT | Q4 2026 | chip | 1 PF FP8 | 144 GB HiZQ 2.0 announced, 96 GB listed; 4.0 TB/s | UB, 2 TB/s | in use for DeepSeek V4.1-Flash training | [[S163]](../../sources/bibliography.md#s163)[[S90042]](../../sources/bibliography.md#s90042)[[S92123]](../../sources/bibliography.md#s92123)[[S92126]](../../sources/bibliography.md#s92126) |
+| Atlas 950 SuperPoD | Q4 2026 | 8,192 × 950DT announced; up to 1,024 listed | 8 EF FP8 / 16 EF FP4 announced; 0.9 EF FP8 listed | — | all-optical UB 2.0 | 🔴 shipments unconfirmed; 8,192-chip version may be dropped or later | [[S341]](../../sources/bibliography.md#s341)[[S250]](../../sources/bibliography.md#s250)[[S567]](../../sources/bibliography.md#s567)[[S92123]](../../sources/bibliography.md#s92123) |
 | Ascend 960 / 960DT | Q4 2027 → Q1 2027 | chip | 2 PF FP8 | 288 GB, 9.6 TB/s | UB, 2.2 TB/s | pulled in by 3 quarters 🟡 | [[S163]](../../sources/bibliography.md#s163)[[S567]](../../sources/bibliography.md#s567) |
 | Atlas 960 SuperPoD | Q4 2027 | 15,488 chips | 30 EF FP8 / 60 EF FP4 | 4,460 TB | UB | roadmap | [[S342]](../../sources/bibliography.md#s342) |
 | Ascend 970 | Q4 2028 | chip | 4 PF FP8 | 288 GB, 14.4 TB/s | UB, 4 TB/s | roadmap | [[S163]](../../sources/bibliography.md#s163) |
@@ -95,7 +106,7 @@ whole stack: [NPU](../../glossary.md#npu), Kunpeng CPUs, in-house HBM, switches,
 > ~414 kW running all year costs ~$0.29M per system per year: material, but small next to hardware cost. Power is
 > Huawei's cheapest input; leading-edge wafers and HBM are its scarcest.
 
-![Horizontal log-scale bar chart of scale-up domain sizes: NVIDIA NVL72 72 GPUs today, Kyber NVL144 and NVL576 in 2027 and NVL1152 in 2028 (roadmap); AMD Helios 72; AWS Trn3 UltraServer 144; Huawei CloudMatrix 384 and Atlas 950 8,192 (Q4 2026); Google Ironwood 9,216 and TPU 8t 9,600 chips, though TPU pods are multi-hop tori rather than switched all-to-all; UALink 1.0 allows 1,024.](../../assets/charts/05-scale-up-domain-size-by-vendor.svg)
+![Horizontal log-scale bar chart of scale-up domain sizes: NVIDIA NVL72 72 GPUs today, Kyber NVL144 and NVL576 in 2027 and NVL1152 in 2028 (roadmap); AMD Helios 72; AWS Trn3 UltraServer 144; Huawei CloudMatrix 384 and Atlas 950 8,192 (announced, Q4 2026; its product page lists up to 1,024); Google Ironwood 9,216 and TPU 8t 9,600 chips, though TPU pods are multi-hop tori rather than switched all-to-all; UALink 1.0 allows 1,024.](../../assets/charts/05-scale-up-domain-size-by-vendor.svg)
 
 <details>
 <summary>🔧 Under the hood: making 7 nm-class chips without EUV</summary>
@@ -104,7 +115,7 @@ SMIC cannot buy EUV scanners, so it prints 7 nm-class layers with deep-ultraviol
 ([DUV multi-patterning](../../glossary.md#duv-multipatterning)). Each extra exposure adds steps, cycle time and defect risk, so yields
 on large AI dies trail TSMC's [[S15531]](../../sources/bibliography.md#s15531). The Ascend 950PR is reported on SMIC's N+3 process [[S15531]](../../sources/bibliography.md#s15531), and Morgan Stanley
 cut its estimate of SMIC's Huawei AI revenue sharply on yields [[S15530]](../../sources/bibliography.md#s15530). Huawei's in-house HBM (HiBL 1.0, HiZQ 2.0)
-replaces stacks it can no longer import [[S163]](../../sources/bibliography.md#s163); China's CXMT began small-scale HBM3E production in 2026 [[S3516]](../../sources/bibliography.md#s3516). Huawei,
+replaces stacks it can no longer import [[S163]](../../sources/bibliography.md#s163); China's CXMT began small-scale HBM3E production in 2026 [[S3516]](../../sources/bibliography.md#s3516), with yields put at 20–30% in October and ~40% in November 🟡 [[S92130]](../../sources/bibliography.md#s92130). Huawei,
 SMIC and several GPU designers are on the US [Entity List](../../glossary.md#entity-list), which blocks US tools and IP; the
 October 2023 rule also added Chinese GPU developers [[S26001]](../../sources/bibliography.md#s26001).
 
@@ -118,7 +129,7 @@ October 2023 rule also added Chinese GPU developers [[S26001]](../../sources/bib
 > **Worked example — dies per wafer under constraint.** Huawei reportedly aimed for up to ~1.6M Ascend dies in 2026
 > [[S15532]](../../sources/bibliography.md#s15532). SemiAnalysis says Ascend needs at most ~20k wafers a month [[S15528]](../../sources/bibliography.md#s15528), i.e. ≤240k wafers a year. 1.6M dies ÷
 > 240k wafers ≈ 7 good dies per wafer at that ceiling (🔴 repo arithmetic): plausible for a large die at modest yield, and
-> it shows why wafers alone do not cap Ascend. HBM does: each 950DT needs 144 GB of HBM [[S163]](../../sources/bibliography.md#s163), and domestic HBM3E is
+> it shows why wafers alone do not cap Ascend. HBM does: each 950DT was announced with 144 GB of HBM [[S163]](../../sources/bibliography.md#s163) (96 GB on the product page [[S92123]](../../sources/bibliography.md#s92123)), and domestic HBM3E is
 > still at small scale [[S3516]](../../sources/bibliography.md#s3516). For comparison, SMIC held 5.4% of global foundry revenue in 2Q26 vs TSMC's 72.5% [[S35035]](../../sources/bibliography.md#s35035).
 
 ## The rest of the field: Cambricon, Hygon, Moore Threads, MetaX, Biren, T-Head, Kunlunxin
@@ -147,9 +158,10 @@ October 2023 rule also added Chinese GPU developers [[S26001]](../../sources/bib
 DeepSeek's V4 preview (2026-04-24) shipped as V4-Pro (~1.6T parameters) and V4-Flash (284B) with open weights; Huawei
 Ascend was used for part of V4-Flash training and Ascend SuperNodes were adapted for inference [[S90079]](../../sources/bibliography.md#s90079). V4-Pro was
 priced at ~$3.48 per million output tokens, and DeepSeek said throughput would stay limited until 950PR SuperNodes ship at
-scale in H2 2026 [[S90080]](../../sources/bibliography.md#s90080). SemiAnalysis tracked V4 serving on Huawei hardware against GB300 NVL72 from day 0 [[S633]](../../sources/bibliography.md#s633)
+scale in H2 2026 [[S90080]](../../sources/bibliography.md#s90080). V4.1-Flash-1214 followed in December, trained on NVIDIA and Ascend 950DT chips; DeepSeek did not
+disclose the split [[S92126]](../../sources/bibliography.md#s92126)[[S92127]](../../sources/bibliography.md#s92127). SemiAnalysis tracked V4 serving on Huawei hardware against GB300 NVL72 from day 0 [[S633]](../../sources/bibliography.md#s633)
 ([CS5 · the DeepSeek moment](../../case-studies/CS5-deepseek-moment-and-efficiency-shock.md)). A tipster report that DeepSeek will
-pre-train V5 on ~160,000 Ascend 950DT chips is unconfirmed by DeepSeek or Huawei 🔴 [[S91053]](../../sources/bibliography.md#s91053).
+pre-train V5 on ~160,000 Ascend 950DT chips is unconfirmed by DeepSeek or Huawei 🔴 [[S91053]](../../sources/bibliography.md#s91053), and V5 is not released.
 
 The software stack is thinner but open: CANN was open-sourced in August 2025 [[S10537]](../../sources/bibliography.md#s10537); Huawei says external developers
 are 61% of the CANN community (company claim) [[S13523]](../../sources/bibliography.md#s13523); [PyTorch](../../glossary.md#pytorch) (torch_npu), [vLLM](../../glossary.md#vllm) (vllm-ascend) and llama.cpp support
@@ -167,9 +179,9 @@ Ascend [[S592]](../../sources/bibliography.md#s592)[[S581]](../../sources/biblio
 | Layer | Verdict | Why |
 |---|---|---|
 | 02 Accelerator silicon | 🟥 Behind | 950: 1 PF FP8 vs Rubin 17.5 [[S163]](../../sources/bibliography.md#s163)[[S90006]](../../sources/bibliography.md#s90006) |
-| 03 Memory, packaging, supply | 🟥 Behind | SMIC DUV process; in-house HBM at low volume [[S15528]](../../sources/bibliography.md#s15528)[[S3516]](../../sources/bibliography.md#s3516) |
+| 03 Memory, packaging, supply | 🟥 Behind | SMIC DUV process; in-house HBM at low volume; CXMT HBM3E just starting 🟡 [[S15528]](../../sources/bibliography.md#s15528)[[S3516]](../../sources/bibliography.md#s3516)[[S92130]](../../sources/bibliography.md#s92130) |
 | 04 CPU | 🟥 Behind | Kunpeng 950 (192 cores, 2026) without NVLink-C2C-class coupling [[S4031]](../../sources/bibliography.md#s4031) |
-| 05 Scale-up fabric | 🟦 Different | 384- to 8,192-chip optical UB domains vs 72-package NVLink [[S340]](../../sources/bibliography.md#s340)[[S341]](../../sources/bibliography.md#s341) |
+| 05 Scale-up fabric | 🟦 Different | 384-chip optical UB domains shipping, 1,024 listed (8,192 announced), vs 72-package NVLink [[S340]](../../sources/bibliography.md#s340)[[S341]](../../sources/bibliography.md#s341)[[S92123]](../../sources/bibliography.md#s92123) |
 | 06 Scale-out networking | 🟨 Parity | In-house switching and optics inside China [[S341]](../../sources/bibliography.md#s341) |
 | 08 Systems & racks | 🟦 Different | SuperPoDs trade power for scale [[S340]](../../sources/bibliography.md#s340) |
 | 09–11 Software | 🟥 Behind | CANN/MindSpore open but thinner; V4 runs on Ascend [[S10537]](../../sources/bibliography.md#s10537)[[S90079]](../../sources/bibliography.md#s90079) |
@@ -283,3 +295,21 @@ per-chip gap to Rubin is ~17× on FP8 [[S163]](../../sources/bibliography.md#s16
 - [**S91052**](../../sources/bibliography.md#s91052) Hello China Tech, *China's Domestic AI Chips: Who Gets the Orders After Huawei*, 2026-11-24. [Link](https://hellochinatech.com/p/china-domestic-ai-chip-orders)
 - [**S91053**](../../sources/bibliography.md#s91053) Dataconomy, *DeepSeek Plans To Train V5 Using 160,000 Huawei Chips*, 2026-11-04. [Link](https://dataconomy.com/2026/11/04/deepseek-plans-to-train-v5-using-160000-huawei-chips/)
 - [**S91054**](../../sources/bibliography.md#s91054) Jon Peddie Research, *Cambricon doubles revenue on domestic AI demand*, 2026-10-23. [Link](https://www.jonpeddie.com/news/cambricon-doubles-revenue-on-domestic-ai-demand/)
+- [**S92002**](../../sources/bibliography.md#s92002) U.S. SEC (EDGAR), *NVIDIA Form 10-Q for the quarter ended October 25, 2026 (Q3 FY2027)*, 2026-12-09. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm)
+- [**S92020**](../../sources/bibliography.md#s92020) Tech Policy Press, *Transcript of Commerce Secretary Howard Lutnick's Testimony to the Senate Banking Committee*, 2026-12-17. [Link](https://www.techpolicy.press/transcript-of-commerce-secretary-howard-lutnicks-testimony-to-the-senate-banking-committee/)
+- [**S92025**](../../sources/bibliography.md#s92025) U.S. Government Publishing Office (govinfo), *S. 6088 (Enrolled Bill) - Export Controls Modernization Act of 2026*, 2026-12-22. [Link](https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/xhtml/BILLS-119s6088enr.html)
+- [**S92107**](../../sources/bibliography.md#s92107) Bureau of Industry and Security / Federal Register, *Addressing Remote Access to Advanced Semiconductors (interim final rule, 91 FR 74970, RIN 0694-AK50)*, 2026-11-19. [Link](https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm)
+- [**S92108**](../../sources/bibliography.md#s92108) Bureau of Industry and Security / Federal Register, *Additions and Revisions to the Entity List (91 FR 84485)*, 2026-12-22. [Link](https://www.federalregister.gov/documents/2026/12/22/2026-26009/additions-and-revisions-to-the-entity-list)
+- [**S92115**](../../sources/bibliography.md#s92115) StockAnalysis (Reuters), *NVIDIA halts China shipments of export-compliant chips (title paraphrased)*, 2026-12-15. [Link](https://stockanalysis.com/news/nvidia-halts-china-shipments-export-compliant-chips/)
+- [**S92116**](../../sources/bibliography.md#s92116) RTE (Reuters), *Intel wins major China AI chip commitments*, 2026-12-22. [Link](https://www.rte.ie/news/business/2026/1222/1603749-intel-wins-major-china-ai-chip-commitments/)
+- [**S92122**](../../sources/bibliography.md#s92122) Sina Finance, *Huawei: Ascend chip shipments pass one million in 2026 (in Chinese; title paraphrased)*, 2026-12-12. [Link](https://finance.sina.com.cn/stock/roll/2026-12-12/doc-inkcvtyq5494248.shtml)
+- [**S92123**](../../sources/bibliography.md#s92123) Huawei Ascend (hiascend.com), *Atlas 950 SuperPoD product page*, 2026-12. [Link](https://www.hiascend.com/en/hardware/cluster?tag=950)
+- [**S92126**](../../sources/bibliography.md#s92126) DeepSeek, *DeepSeek API changelog: V4.1-Flash-1214*, 2026-12-14. [Link](https://api-docs.deepseek.com/updates)
+- [**S92127**](../../sources/bibliography.md#s92127) Caixin Global, *DeepSeek uses Nvidia, Huawei chips to train latest AI model*, 2026-12-15. [Link](https://www.caixinglobal.com/2026-12-15/deepseek-uses-nvidia-huawei-chips-to-train-latest-ai-model-102515685.html)
+- [**S92128**](../../sources/bibliography.md#s92128) National Business Daily (NBD), *China Mobile second supernode tender: candidates (in Chinese; title paraphrased)*, 2026-12-17. [Link](https://www.nbd.com.cn/articles/2026-12-17/4680430.html)
+- [**S92129**](../../sources/bibliography.md#s92129) AIBase, *Nomura on China's AI chip market shares and capacity (second-hand summary)*, 2026-12-01. [Link](https://news.aibase.com/flash/1131080993364586182)
+- [**S92130**](../../sources/bibliography.md#s92130) NeoTeo (DIGITIMES, Morgan Stanley, Reuters), *CXMT reportedly began HBM3E production in November at a 40% initial yield*, 2026-12-07. [Link](https://www.neoteo.com/en/cxmt-reportedly-began-hbm3e-production-in-november-at-a-40-initial-yield)
+- [**S92142**](../../sources/bibliography.md#s92142) U.S. Congress via GovInfo, *Bill status data for S. 6088 (119th Congress)*, 2026-12-23. [Link](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml)
+- [**S92148**](../../sources/bibliography.md#s92148) China AI Dispatch (Substack), *Huawei told its suppliers Ascend passed one million (title paraphrased)*, 2026-12. [Link](https://chinaaidispatch.substack.com/p/huawei-told-its-suppliers-ascend)
+- [**S92202**](../../sources/bibliography.md#s92202) Reuters (via Investing.com), *Exclusive: Intel wins major China AI chip commitments as Nvidia falters*, 2026-12-22. [Link](https://www.investing.com/news/stock-market-news/exclusiveintel-wins-major-china-ai-chip-commitments-as-nvidia-falters-5099561)
+- [**S92205**](../../sources/bibliography.md#s92205) The Next Web, *Intel wins China AI chip commitments as Nvidia stalls, Reuters reports*, 2026-12-22. [Link](https://thenextweb.com/news/intel-crescent-island-china-ai-chips-bytedance-alibaba-tencent-reuters)

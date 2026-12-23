@@ -1,6 +1,6 @@
 # CUDA and system software: History and how NVIDIA built it
 
-<sub>Layer 09 · CUDA and system software · ~12 min read · Last verified: 2026-12-03</sub>
+<sub>Layer 09 · CUDA and system software · ~12 min read · Last verified: 2026-12-23</sub>
 
 ## ⚡ The Executive Take
 
@@ -32,7 +32,7 @@ timeline
          : US DOJ antitrust probe opens
     2025 : CUDA 13 and CUDA Tile
          : China SAMR preliminary finding
-    2026 : 20 years of CUDA, ~6M developers
+    2026 : 20 years of CUDA, a stated 11M developers
 ```
 
 > [!TIP]

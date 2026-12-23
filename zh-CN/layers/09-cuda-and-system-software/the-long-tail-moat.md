@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/09-cuda-and-system-software/the-long-tail-moat.md "English original")为准。
 
-<sub>第 09 层 · CUDA 与系统软件 · 阅读约 10 分钟 · 最后核实：2026-11-05</sub>
+<sub>第 09 层 · CUDA 与系统软件 · 阅读约 10 分钟 · 最后核实：2026-12-23</sub>
 
 ## ⚡ 要点速览
 
@@ -12,7 +12,7 @@
 - **竞争对手如今只需数周而非数个季度就能追上。** AMD 在 26 天内通过 31 个拉取请求（pull request）将 MI355X 的吞吐量提升了 110 倍，但在同等交互速度下，B200 仍领先约 5 倍 [[S631]](../../../sources/bibliography.md#s631)。
 - **研究成果率先落地英伟达平台。** FlashAttention 1–4 全部首发于英伟达 GPU。FA4 面向 Hopper 和 Blackwell，在 B200 上最高比 [Triton](../../glossary.md#triton) 快 2.7 倍；AMD 有 FA2 级别的内核，但没有 FA4 [[S9000]](../../../sources/bibliography.md#s9000)[[S9004]](../../../sources/bibliography.md#s9004)。
 - **移植工作主要是调优。** 🔴 估计：一个 FlashAttention 级别的内核，每款新芯片约需 1.8–5.5 工程师·年，外加每年的重新调优。
-- **弱点：** 自 GTC 2025 以来，英伟达公布的开发者数量一直持平于约 600 万 [[S536]](../../../sources/bibliography.md#s536)[[S528]](../../../sources/bibliography.md#s528)，且在预算充足的领域长尾正在变薄。AMD 对 MiniMax-M3 的分离式服务在首日就已落地；而当年追平 DeepSeek-R1 用了数月 [[S627]](../../../sources/bibliography.md#s627)。
+- **弱点：** 英伟达公布的开发者数量是一个较软的指标：从 GTC 2025 到 2026 年 3 月一直约为 600 万 [[S536]](../../../sources/bibliography.md#s536)[[S528]](../../../sources/bibliography.md#s528)，2026 年 12 月变为 1,100 万，却未说明统计口径 [[S91017]](../../../sources/bibliography.md#s91017)。此外，在预算充足的领域长尾正在变薄。AMD 对 MiniMax-M3 的分离式服务在首日就已落地；而当年追平 DeepSeek-R1 用了数月 [[S627]](../../../sources/bibliography.md#s627)。
 
 ![12 个框架 × 7 个厂商软件栈的热力图：英伟达 CUDA 在所有框架中均为原生支持（3 分）（36/36）；AMD ROCm 26，英特尔 18，华为 CANN 17，谷歌 TPU 14，AWS Neuron 7，高通 Cloud AI 4。TensorRT-LLM 仅支持英伟达；Ray 和 vLLM 的硬件覆盖面最广。每个单元格均标注了支持等级。](../../../assets/charts/09-framework-support-heatmap.svg)
 
@@ -72,7 +72,7 @@ timeline
 - **兼容性：** PTX 让旧代码能在新 GPU 上继续运行（[CUDA 是什么](what-cuda-is.md)），功能版本大约每季度发布一次 [[S523]](../../../sources/bibliography.md#s523)。
 - **使用习惯：** 英伟达花了十年时间在高校播种；截至 2017 年，其深度学习学院（Deep Learning Institute）已培训超过 10,000 名开发者 [[S9027]](../../../sources/bibliography.md#s9027)。AI 编写内核的基准测试也从 CUDA 起步 [[S9016]](../../../sources/bibliography.md#s9016)。🔴 基于公开代码训练的 AI 编程助手可能会*强化* CUDA 优先的格局。
 
-![英伟达公布的 CUDA 开发者数量折线图：2018 年前后约 100 万（估计），2020 年 200 万，2022 年 3 月 300 万，2023 年 5 月 400 万，2024 年 6 月 500 万，2025 年 2 月 590 万，GTC 2025 和 GTC 2026 上均约为 600 万——四舍五入后的标题数字进入平台期。](../../../assets/charts/09-cuda-developers-over-time.svg)
+![英伟达公布的 CUDA 开发者数量折线图：2018 年前后约 1M（估计），2020 年 2M，2022 年 3 月 3M，2023 年 5 月 4M，2024 年 6 月 5M，2025 年 2 月 5.9M，GTC 2025 与 2026 年 3 月的 GTC 均约为 6M，随后在 2026 年 12 月的 GTC DC 上为 11M。英伟达未说明定义是否有变。](../../../assets/charts/09-cuda-developers-over-time.svg)
 
 ![CUDA 大版本时间线，从 1.0（2007 年 6 月）到 13.0（2025 年 8 月）：共 13 个大版本，每个都对应一种 GPU 架构或编程模型新增功能，例如双精度（2.0）、统一内存（6.0）、张量核心（9.0）、CUDA Graphs（10.0）、TF32/MIG（11.0）和 Hopper（12.0）；截至 2026 年 11 月又发布了 5 个 13.x 小版本，其中 13.1 引入了 CUDA Tile。](../../../assets/charts/09-cuda-release-timeline.svg)
 
@@ -83,10 +83,10 @@ timeline
 3. **框架覆盖广度：** CUDA 36/36，ROCm 26/36（见上图）。
 4. **同等交互速度下的差距：** 第 27 天时 MI355X 落后 B200 约 5 倍 [[S631]](../../../sources/bibliography.md#s631)。
 5. **重新调优滞后：** 从 GPU 批量出货到推出调优完成的前沿内核约需 15–20 个月。
-6. **开发者与发布节奏：** 约 600 万开发者 [[S528]](../../../sources/bibliography.md#s528)；CUDA 与 ROCm 每年均发布 3–4 个功能版本 [[S523]](../../../sources/bibliography.md#s523)[[S586]](../../../sources/bibliography.md#s586)。
+6. **开发者与发布节奏：** 1,100 万开发者，统计口径未说明 [[S91017]](../../../sources/bibliography.md#s91017)；CUDA 与 ROCm 每年均发布 3–4 个功能版本 [[S523]](../../../sources/bibliography.md#s523)[[S586]](../../../sources/bibliography.md#s586)。
 
 > [!TIP]
-> **算例 —— 解读开发者数量图。** 英伟达用了 13 年才达到 100 万开发者，到 2020 年达到 200 万 [[S529]](../../../sources/bibliography.md#s529)，随后到 2025 年增长两倍至约 600 万 [[S536]](../../../sources/bibliography.md#s536)。此后一直引用约 600 万这一数字 [[S528]](../../../sources/bibliography.md#s528)。**结论：** 这一标题漏斗已停止增长，原因可能是新一代 AI 开发者用 [PyTorch](../../glossary.md#pytorch) 写代码，从不注册 CUDA。🔴
+> **算例 —— 解读开发者数量图。** 英伟达用了 13 年才达到 100 万开发者，到 2020 年达到 200 万 [[S529]](../../../sources/bibliography.md#s529)，随后到 2025 年增长两倍至约 600 万 [[S536]](../../../sources/bibliography.md#s536)。2026 年 3 月仍称约 600 万 [[S528]](../../../sources/bibliography.md#s528)，12 月则改称 1,100 万，并称 CUDA 下载量超过 9 亿次 [[S91017]](../../../sources/bibliography.md#s91017)。**结论：** 在持平一年之后，九个月内新增 500 万开发者，更像是统计口径放宽，而不是增长加快，英伟达也未说明是哪一种。许多新一代 AI 开发者用 [PyTorch](../../glossary.md#pytorch) 写代码，从不直接接触 CUDA。🔴
 
 ## 4. 算例：移植一个新的注意力内核
 
@@ -141,3 +141,4 @@ timeline
 - [**S32011**](../../../sources/bibliography.md#s32011) SOSP 2023 (arXiv 2309.06180) (Kwon et al.), *Efficient Memory Management for Large Language Model Serving with PagedAttention (vLLM)*, 2023-09. [Link](https://arxiv.org/abs/2309.06180)
 - [**S33002**](../../../sources/bibliography.md#s33002) NVIDIA, *NVIDIA H100 Tensor Core GPU (product page and datasheet)*, 2022-03-22. [Link](https://www.nvidia.com/en-us/data-center/h100/)
 - [**S33003**](../../../sources/bibliography.md#s33003) Lenovo Press, *ThinkSystem NVIDIA B200 180GB 1000W GPU product guide*, 2025. [Link](https://lenovopress.lenovo.com/lp2226-thinksystem-nvidia-b200-180gb-1000w-gpu)
+- [**S91017**](../../../sources/bibliography.md#s91017) NVIDIA Blog, *NVIDIA's Ian Buck: America's AI Factories Are Being Built at Home and Headed to Orbit*, 2026-12-01. [Link](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/)

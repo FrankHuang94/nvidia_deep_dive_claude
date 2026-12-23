@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../cross-cutting/14-training-vs-inference-economics.md "English original")为准。
 
-<sub>跨层专题 14 · 总拥有成本（TCO）模型、每 token 成本与每兆瓦 token 产出 · 约 35 分钟阅读 · 最后核实：2026-12-03</sub>
+<sub>跨层专题 14 · 总拥有成本（TCO）模型、每 token 成本与每兆瓦 token 产出 · 约 35 分钟阅读 · 最后核实：2026-12-23</sub>
 
 ## ⚡ 要点速览
 
@@ -13,12 +13,12 @@
 - **英伟达 ~75% 的毛利率 [[S405]](../../sources/bibliography.md#s405) 仅占 GB300 每 token 成本的 ~24%**（若计入相应的融资成本则为 ~32%）（估计）[[S14000]](../../sources/bibliography.md#s14000)。不同平台的每兆瓦 token 产出相差最多 ~30 倍，因此吞吐量的影响远大于毛利率。在每用户 50 tokens/s 下，即便免费获得 MI355X、TPU v7 或 Trainium3，其 token 成本仍高于付费购买的 GB300（🔴 本资料库模型）。
 - **领先是有条件的。** 在每用户 100 tokens/s 下，GB300（~$1.74/M）与 TPU v7（$1.46–1.72）和 Trainium3（$1.77）基本持平（🔴 模型推算）。仅推测解码（speculative decoding）一项就可使实测成本变动 2–20 倍 [[S621]](../../sources/bibliography.md#s621)[[S624]](../../sources/bibliography.md#s624)。要在该档位追平谷歌（Google）内部的 TPU 成本，GB300 需降价 ~20%，这将使英伟达毛利率降至 ~66%（🔴）。
 - **训练对英伟达的有利程度不及推理。** 在同等效率下，一次 10²⁷ FLOP 的训练运行在 GB300 上成本 ~$515M，在 TPU v7 上为 ~$293M（估计）[[S14000]](../../sources/bibliography.md#s14000)[[S31007]](../../sources/bibliography.md#s31007)。英伟达在训练上的卖点是速度与实际交付的利用率：Vera Rubin 用 100,000 块 GPU ~26 天即可完成（🔴）。
-- **看空观点：** 利用率、使用寿命和租赁价格对每 token 成本的影响大于芯片价格。H100 租金较 2023 年峰值下跌 ~75%，随后在 2026 年反弹 ~38% [[S393]](../../sources/bibliography.md#s393)[[S12516]](../../sources/bibliography.md#s12516)。若将 GB300 的寿命从六年缩短为四年，每个有效使用小时的成本将从 $3.51 升至 $4.49，逼近其 ~$5.00 的租赁价格（估计）[[S622]](../../sources/bibliography.md#s622)。
+- **看空观点：** 利用率、使用寿命和租赁价格对每 token 成本的影响大于芯片价格。H100 租金较 2023 年峰值下跌 ~75%，随后回升，2026 年 12 月按需价格中位数为 ~$3.57 [[S393]](../../sources/bibliography.md#s393)[[S92079]](../../sources/bibliography.md#s92079)，不过当月实际成交价有所回落 🟡 [[S92078]](../../sources/bibliography.md#s92078)。若将 GB300 的寿命从六年缩短为四年，每个有效使用小时的成本将从 $3.51 升至 $4.49，逼近其 ~$5.00 的租赁价格（估计）[[S622]](../../sources/bibliography.md#s622)。
 
 ![对数刻度水平条形图：每用户 50 tokens/s 下每百万 DeepSeek-R1 token 的估计所有者成本，基准情景及 P10 至 P90 区间：Vera Rubin NVL72 $0.094（$0.068–$0.13），模型推算；Helios MI455X $0.129（$0.086–$0.20），模型推算；GB300 NVL72 $0.156（$0.13–$0.23）；TPU v7（谷歌自用）$0.452（$0.24–$0.53），模型推算；TPU v7（外部所有者）$0.532（$0.29–$0.63），模型推算；B200 HGX $0.583（$0.47–$0.86）；Trainium3 $0.615（$0.41–$0.99），模型推算；MI355X（8-GPU）$0.978（$0.77–$1.41）；Trainium2 $1.612（$1.13–$2.35），模型推算；H200 HGX $2.233（$2.01–$3.61）。在该运行点上，英伟达机架级系统领先；在每用户 100 tokens/s 下，TPU 与 Trainium3 的估计值与 GB300 持平。](../../assets/charts/14-tco-cost-per-million-tokens-ranges.svg)
 
 > [!IMPORTANT]
-> **模型输出的所有数字均为估计值（标注“估计”）。** 吞吐量仅对 H200、B200、GB300 和 MI355X 为实测值（SemiAnalysis InferenceX）。Vera Rubin、AMD Helios、谷歌 TPU v7 和 AWS Trainium 均基于锚点与乘数**模型推算**，并标注 🔴。InferenceX 此后发布了 Vera Rubin NVL72 的*预览*结果（在一个模型上每美元 token 产出为 GB300 的 ~9–21 倍，而本模型为 ~1.7 倍），但软件修复在一周内使结果变动了 1.6–12.9 倍，因此模型暂未采用（🔴 预览）[[S91072]](../../sources/bibliography.md#s91072)[[S91073]](../../sources/bibliography.md#s91073)。AMD、谷歌和 AWS 系统的价格均未公开。诚实的输出应是区间，而非点估计。模型、输入与输出见 [`scripts/tco/`](../scripts/tco/README.md)。
+> **模型输出的所有数字均为估计值（标注“估计”）。** 吞吐量仅对 H200、B200、GB300 和 MI355X 为实测值（SemiAnalysis InferenceX）。Vera Rubin、AMD Helios、谷歌 TPU v7 和 AWS Trainium 均基于锚点与乘数**模型推算**，并标注 🔴。InferenceX 此后发布了 Vera Rubin NVL72 的*预览*结果（在一个模型上每美元 token 产出为 GB300 的 ~9–21 倍，而本模型为 ~1.7 倍），但软件修复在一周内使结果变动了 1.6–12.9 倍，且 InferenceX 此后未再更新，因此模型暂未采用（🔴 预览）[[S91072]](../../sources/bibliography.md#s91072)[[S91073]](../../sources/bibliography.md#s91073)[[S92087]](../../sources/bibliography.md#s92087)。AMD、谷歌和 AWS 系统的价格均未公开。诚实的输出应是区间，而非点估计。模型、输入与输出见 [`scripts/tco/`](../scripts/tco/README.md)。
 
 ## 1. 同一芯片上的两门生意：训练与推理的经济学为何不同
 
@@ -245,7 +245,7 @@ SemiAnalysis 对 TPU 的直接测量从另一侧印证了同一观点。在 Qwen
 
 ![对数刻度折线图：在英伟达硬件不变、各 GPU 所有者 TCO 保持不变（SemiAnalysis：GB300 $2.31，GB200 $1.86，B200 $1.73，H100 $1.17/GPU 小时）的情况下，随着软件改进，每百万 token 估计成本的变化。GB300 NVL72 · DeepSeek-R1（MLPerf Server）：$0.221 降至 $0.077（降低 65%，2025 年 9 月至 2026 年 9 月）；GB200 NVL72 · DeepSeek-R1（MLPerf Server）：$0.222 降至 $0.094（降低 58%，2025 年 9 月至 2026 年 9 月）；H100 · Llama 2 70B（MLPerf Server）：$0.126 降至 $0.084（降低 34%，2024 年 3 月至 2025 年 4 月）；B200 · DeepSeek-R1 最大吞吐量（TensorRT-LLM 博客）：$0.240 降至 $0.104（降低 57%，2025 年 2 月至 2025 年 5 月）；B200 · DeepSeek-R1，SGLang 并发 128（InferenceX）：$0.269 降至 $0.201（降低 25%，2025 年 12 月至 2026 年 5 月）。硬件支出没有变化，变化的是每 GPU 吞吐量，因此每 token 成本下降。](../../assets/charts/11-cost-per-m-tokens-software-releases.svg)
 
-**4 · 利用率与部署时间。** 利用率是最大的单一杠杆（第 5 节），一个能以全速运行首日（day-0）模型的平台能更快填满其可售小时。部署时间同样重要：无论是否在提供服务，一块 GB300 GPU 每年的持有成本都在 ~$21.5K（估计）[[S14000]](../../sources/bibliography.md#s14000)，因此一台因软件或供应问题而空等六个月的机架会白白烧掉 ~$0.8M。AMD 的 Helios 约在 2026 年第三季度末开始出货，据报道将于 2027 年第二季度放量 [[S90020]](../../sources/bibliography.md#s90020)[[S624]](../../sources/bibliography.md#s624)；英伟达的机架如今已在批量出货。
+**4 · 利用率与部署时间。** 利用率是最大的单一杠杆（第 5 节），一个能以全速运行首日（day-0）模型的平台能更快填满其可售小时。部署时间同样重要：无论是否在提供服务，一块 GB300 GPU 每年的持有成本都在 ~$21.5K（估计）[[S14000]](../../sources/bibliography.md#s14000)，因此一台因软件或供应问题而空等六个月的机架会白白烧掉 ~$0.8M。AMD 称 MI450 系列已于 2026 年第三季度开始量产出货 🟡 [[S92155]](../../sources/bibliography.md#s92155)，据报道 Helios 将于 2027 年第二季度放量 [[S90020]](../../sources/bibliography.md#s90020)[[S624]](../../sources/bibliography.md#s624)；英伟达的机架如今已在批量出货。
 
 **5 · 电力受限站点与时间的机会成本。** 当稀缺的投入是电网电力而非资金时，问题就变成了每兆瓦能赚多少钱。美国新增发电项目在并网排队中需等待四年以上 [[S8009]](../../sources/bibliography.md#s8009)。在一个固定站点上，年度成本几乎与平台无关，但 token 产出却与平台密切相关（见下方算例）。对前沿实验室而言，时间是另一项稀缺投入：早几个月发布的模型，其价值可能超过全部算力支出（第 8 节）。
 
@@ -288,7 +288,7 @@ SemiAnalysis 对 TPU 的直接测量从另一侧印证了同一观点。在 Qwen
 
 **超大规模定制 ASIC。** 设计合作伙伴模式（与 [ASIC 设计合作伙伴](../glossary.md#asic-design-partner)共同打造的[自用芯片](../glossary.md#captive-silicon)）在价格中包含的毛利更小：在模型中占 Trainium 每 token 成本的 ~6%，而 GB300 为 ~24%（🔴）。[CS3](../case-studies/CS3-google-tpu-the-credible-alternative.md) 估计，一个自研项目在每代 ~130,000 颗芯片时达到盈亏平衡（🔴）[[S23010]](../../sources/bibliography.md#s23010)。AWS 在 Rainier 项目（Project Rainier）中为 Anthropic 运行 ~500,000 颗 Trainium2 芯片 [[S27011]](../../sources/bibliography.md#s27011)。据报道，OpenAI 由博通（Broadcom）打造的推理芯片单颗裸片（die）可提供 13.4 [PFLOPS](../glossary.md#flops) MXFP4，而每颗 Rubin 裸片为 17.5 🟡 [[S628]](../../sources/bibliography.md#s628)。这些买家已跨过门槛，即便其芯片更慢，也获得了议价能力。
 
-**无需机架级系统的工作负载。** 稠密模型、离线批处理作业以及长提示、短回答的服务，几乎无法从 72-GPU NVLink 域中获益。SemiAnalysis 发现，在每用户 225 tokens/s 以下，MI355X 在 gpt-oss-120b 上使用 [vLLM](../glossary.md#vllm) 的每 token 成本低于 B200 [[S623]](../../sources/bibliography.md#s623)；在一项[智能体](../glossary.md#agentic-ai)基准测试的部分场景中，搭载 AMD ATOM 服务引擎的 MI355X 在每美元性能上胜过运行 vLLM 的 GB300 [[S627]](../../sources/bibliography.md#s627)。在这些场景中，最便宜的小时往往胜出，而一块已折旧、一年期合约每小时 ~$2.35 [[S12516]](../../sources/bibliography.md#s12516) 的 H100 是难缠的竞争者。
+**无需机架级系统的工作负载。** 稠密模型、离线批处理作业以及长提示、短回答的服务，几乎无法从 72-GPU NVLink 域中获益。SemiAnalysis 发现，在每用户 225 tokens/s 以下，MI355X 在 gpt-oss-120b 上使用 [vLLM](../glossary.md#vllm) 的每 token 成本低于 B200 [[S623]](../../sources/bibliography.md#s623)；在一项[智能体](../glossary.md#agentic-ai)基准测试的部分场景中，搭载 AMD ATOM 服务引擎的 MI355X 在每美元性能上胜过运行 vLLM 的 GB300 [[S627]](../../sources/bibliography.md#s627)。Artificial Analysis 的智能体基准测试则互有胜负：经 ROCm 更新后，MI355X 在 DeepSeek V4.1 Flash 上追平 Blackwell 的水平区间，但在 Kimi K3.1 Pro 上，GB300 NVL72 领先其 ~2.9 倍 🟡 [[S92163]](../../sources/bibliography.md#s92163)[[S92164]](../../sources/bibliography.md#s92164)。在这些场景中，最便宜的小时往往胜出，而一块已折旧、一年期合约每小时 ~$2.35 [[S12516]](../../sources/bibliography.md#s12516) 的 H100 是难缠的竞争者。
 
 ```mermaid
 quadrantChart
@@ -371,7 +371,7 @@ flowchart TD
 ![估计每有效小时所有者成本随折旧年限（3 至 7 年）变化的折线图。GB300 NVL72，资本成本 8%：3 年约 $5.47，4 年 $4.49，6 年 $3.51，对比 SemiAnalysis 2026 年 7 月租赁价格 $5.00；B200 在 6 年时约 $2.91，租赁价 $3.70；MI355X 约 $2.60，租赁价 $2.90。寿命越短，租赁方利润越受挤压；若不计资本成本，每条曲线约下降 10-20%。](../../assets/charts/14-tco-depreciation-life-sensitivity.svg)
 
 > [!TIP]
-> **算例 —— 折旧年限从六年改为四年对 GPU 云意味着什么。** SemiAnalysis 2026 年 7 月的调查显示，GB300 租赁价格为每 GPU 小时 ~$5.00 [[S622]](../../sources/bibliography.md#s622)。按六年寿命、70% 利用率计算，所有者每售出小时成本为 ~$3.51，扣除间接费用前利润率 ~30%。按四年计算为 ~$4.49，利润率 ~10%；按三年计算为 ~$5.47，即出现亏损（估计）[[S14000]](../../sources/bibliography.md#s14000)。**结论：** 对[新兴云服务商](../glossary.md#neocloud)而言，折旧政策不是会计细节。它决定 GPU 租赁能否覆盖资本成本，并体现在[GPU 抵押贷款](../glossary.md#gpu-backed-loan)的贷款条款中。
+> **算例 —— 折旧年限从六年改为四年对 GPU 云意味着什么。** SemiAnalysis 2026 年 7 月的调查显示，GB300 租赁价格为每 GPU 小时 ~$5.00 [[S622]](../../sources/bibliography.md#s622)。按六年寿命、70% 利用率计算，所有者每售出小时成本为 ~$3.51，扣除间接费用前利润率 ~30%。按四年计算为 ~$4.49，利润率 ~10%；按三年计算为 ~$5.47，即出现亏损（估计）[[S14000]](../../sources/bibliography.md#s14000)。此后租金已上涨：2026 年 12 月各指数显示 8-GPU 的 B300 为 $8.65–10.57 🟡 [[S92077]](../../sources/bibliography.md#s92077)[[S92078]](../../sources/bibliography.md#s92078)，因此如今所有者的缓冲更大。**结论：** 对[新兴云服务商](../glossary.md#neocloud)而言，折旧政策不是会计细节。它决定 GPU 租赁能否覆盖资本成本，并体现在[GPU 抵押贷款](../glossary.md#gpu-backed-loan)的贷款条款中：据报道，贷款方希望 OpenAI 的芯片抵押债务在三年而非五年内偿还 🟡 [[S92244]](../../sources/bibliography.md#s92244)。
 
 对于使用自有 GPU 的超大规模云厂商，影响相同，只是体现在不同的科目上：寿命缩短会降低当期报告的营业利润；寿命延长则推迟成本确认，并增加日后若经济寿命被证明更短时需计提减值的风险。
 
@@ -379,16 +379,18 @@ flowchart TD
 
 最有力的看空论点并不需要任何竞争对手胜出，只需要英伟达持续胜出。每一代产品都会降低每 token 成本，因此旧加速器小时的市场价格会向某一水平回落：在该水平上，其 token 成本与最新芯片相同，即其[token 平价租金](../glossary.md#token-parity-rent)。若价格下跌快于折旧计划的假设，所有者将面临亏损和减值，而建立在 GPU 抵押品之上的[循环融资](../glossary.md#circular-financing)也将被削弱（[第 18 章](18-vulnerabilities-and-bear-case.md)）。
 
-![GPU 租赁价格随时间变化的散点图。H100：AWS p5 按需价格在 2023 年 7 月发布时为每 GPU 小时 $12.29，2025 年 6 月降价后为 $6.88；新兴云服务商 H100 在 2023 年约 $8，到 2024 年末交易平台价格低于 $2，2025 年 Lambda 标价 $2.99、CoreWeave 标价 $6.16。2025 年 Blackwell 标价：B200 $4.99（Lambda）至 $8.60（CoreWeave），GB200 $10.50（CoreWeave）。](../../assets/charts/14-gpu-rental-price-trend.svg)
+![GPU 租赁价格随时间变化的散点图。H100：AWS p5 按需价格在 2023 年 7 月上市时为每 GPU 小时 $12.29，2025 年 6 月降价后为 $6.88；新兴云服务商 H100 在 2023 年约 $8，到 2024 年底交易平台价格低于 $2，2025 年 Lambda 标价 $2.99、CoreWeave 标价 $6.16。2025 年 Blackwell 标价：B200 从 $4.99（Lambda）到 $8.60（CoreWeave），GB200 为 $10.50（CoreWeave）。2026 年 12 月：按需价格中位数为 H100 $3.57、B200 $8.34、GB200 $13.25；AWS 容量块（Capacity Blocks）价格依次为 $5.97、$14.21 和 $10.58。](../../assets/charts/14-gpu-rental-price-trend.svg)
 
-历史确有其事。H100 租金从 2023 年每小时 ~$8 跌至 2024 年末交易平台上的不足 $2 [[S393]](../../sources/bibliography.md#s393)，AWS 在 2025 年 6 月将 H100 标价下调 ~44% [[S392]](../../sources/bibliography.md#s392)。这些租赁数据同样系凭记忆录入，已排队等待重新核实。
+历史确有其事。H100 租金从 2023 年每小时 ~$8 跌至 2024 年末交易平台上的不足 $2 [[S393]](../../sources/bibliography.md#s393)，AWS 在 2025 年 6 月将 H100 标价下调 ~44% [[S392]](../../sources/bibliography.md#s392)。这些 2023–2025 年的租赁数据同样系凭记忆录入，已排队等待重新核实。
 
 > [!TIP]
 > **算例 —— Vera Rubin 对一个 GB300 小时的冲击。** 在参考运行点上，一块 GB300 GPU 每个繁忙小时产出 ~22.5M token [[S621]](../../sources/bibliography.md#s621)。若 Vera Rubin 生产每百万 token 的成本为 ~$0.094（🔴 估计）[[S14000]](../../sources/bibliography.md#s14000)，那么一旦 Rubin 供应充足，买方最多只愿为一个 GB300 小时支付 ~22.5 × $0.094 ≈ **$2.12**。而 GB300 所有者每售出小时的成本为 ~$3.51。按同样的算法，在该工作负载上相对于 GB300，一个 H200 小时的价格不到 $0.20。**结论：** 在供应不受限的市场中，英伟达每一代产品令上一代贬值的速度都快于六年折旧的假设；只有在需求超过供应时，已装机存量才能保值。
 
-迄今为止需求一直超过供应。H100 一年期合约价格在 2025 年 10 月触底于 ~$1.70，随后随着推理需求增长，到 2026 年 3 月上涨 ~38% 至 ~$2.35 [[S12516]](../../sources/bibliography.md#s12516)[[S12517]](../../sources/bibliography.md#s12517)。老款 GPU 在其“够用”的工作负载上仍能赚钱：较小的稠密模型、微调和批处理作业。SemiAnalysis 对 H100 的所有者 TCO 估计为每小时 ~$1.17 [[S622]](../../sources/bibliography.md#s622)，因此一块已完全折旧、以 $2.35 出租的 H100 仍然有利可图。
+迄今为止需求一直超过供应。H100 一年期合约价格在 2025 年 10 月触底于 ~$1.70，随后随着推理需求增长，到 2026 年 3 月上涨 ~38% 至 ~$2.35 [[S12516]](../../sources/bibliography.md#s12516)[[S12517]](../../sources/bibliography.md#s12517)。老款 GPU 在其“够用”的工作负载上仍能赚钱：较小的稠密模型、微调和批处理作业。SemiAnalysis 对 H100 的所有者 TCO 估计为每小时 ~$1.17 [[S622]](../../sources/bibliography.md#s622)，因此一块已完全折旧、以 $2.35 出租的 H100 仍然有利可图。此后的读数方向不一：2026-12-23 Silicon Data 的 H100 指数为 $3.19 且在上升，而前一天 Ornn 的实际成交价为 $2.79 且在下降 🟡 [[S92077]](../../sources/bibliography.md#s92077)[[S92078]](../../sources/bibliography.md#s92078)。二者衡量的对象不同，不可拼接。
 
-![H100 租赁价格折线与散点图：2023 年 9 月新兴云服务商价格约为每 GPU 小时 $8，2023 年末现货价 $6.62，到 2024 年 10 月交易平台价格约 $2；随后 SemiAnalysis 一年期合约指数在 2025 年 10 月触及 $1.70 低点，到 2026 年 3 月升至 $2.35（+38%）；Silicon Data 指数在 2025 年 12 月至 2026 年 1 月间从 $2.00 升至 $2.20；2026 年 2 月引用的现货价格为 $2.83。随着推理需求超过供应，老款 GPU 价格被上调。](../../assets/charts/12-h100-rental-price-rebound.svg)
+首批 Rubin 价格显示了新算力的收入水平。24–60 个月期的挂牌报价为每 GPU 小时 $6.15 至 $11.67 🟡 [[S92080]](../../sources/bibliography.md#s92080)，一份已备案的 60 个月合约折合 ~$6.80 [[S92074]](../../sources/bibliography.md#s92074)，而本模型中每装机小时成本为 $4.61（🔴）。AWS 的短期容量块价格为 $28.93 [[S92076]](../../sources/bibliography.md#s92076)。对区域云服务商，英伟达现在保留 Rubin 系统的所有权并以出租方式提供；据报道，每 GPU 小时前 ~$5 归英伟达，其后 ~$3 归云服务商 🟡 [[S92036]](../../sources/bibliography.md#s92036)，这会把此处所述的部分残值风险从云服务商转移给英伟达。
+
+![H100 租赁价格折线与散点图：2023 年 9 月新兴云服务商价格约为每 GPU 小时 $8，2023 年末现货价 $6.62，到 2024 年 10 月交易平台价格约 $2；随后 SemiAnalysis 一年期合约指数在 2025 年 10 月触及 $1.70 低点，到 2026 年 3 月升至 $2.35（+38%）；Silicon Data 指数从 2025 年 12 月的 $2.00 升至 2026 年 1 月的 $2.20，并在 2026 年 12 月 23 日达到 $3.19；2026 年 2 月引用的现货价格为 $2.83；2026 年 12 月 22 日 Ornn 平台的实际成交价为 $2.79（30 天内下跌 4%）。由于推理需求超过供给，旧 GPU 被重新上调定价。](../../assets/charts/12-h100-rental-price-rebound.svg)
 
 > [!NOTE]
 > **🐂 看多观点：** token 需求的复合增长速度快于每 token 成本的下降速度（谷歌的 token 量在 18 个月内增长 ~134 倍 [[S32018]](../../sources/bibliography.md#s32018)[[S32020]](../../sources/bibliography.md#s32020)），因此每一代产品的产能都会被消化。软件持续提升老款 GPU 的吞吐量 [[S601]](../../sources/bibliography.md#s601)[[S603]](../../sources/bibliography.md#s603)，且英伟达为合作伙伴的部分未售出产能提供兜底，例如截至 2032 年在 CoreWeave 的 $6.3B [[S90067]](../../sources/bibliography.md#s90067)。
@@ -493,3 +495,15 @@ flowchart TD
 - [**S91070**](../../sources/bibliography.md#s91070) NVIDIA Blog, *NVIDIA Sweeps MLPerf Training and Endpoints…*, 2026-11-23. [Link](https://blogs.nvidia.com/blog/mlperf-training-endpoints-vera-rubin/)
 - [**S91072**](../../sources/bibliography.md#s91072) FourWeekMBA, *SemiAnalysis Preview Shows Nvidia Rubin Gains of Up to 12.9x*, 2026-11-01. [Link](https://fourweekmba.com/ai-semianalysis-preview-nvidia-rubin-sglang-gains-up-to-12-9x/)
 - [**S91073**](../../sources/bibliography.md#s91073) SemiAnalysis, *InferenceX: open inference benchmark dashboard (Vera Rubin NVL72 preview results)*, 2026-11-01. [Link](https://inferencex.semianalysis.com/)
+- [**S92036**](../../sources/bibliography.md#s92036) Yahoo Finance (TIKR), *Nvidia Reportedly Wants the First $5 an Hour From Cloud Partners' GPUs*, 2026-12-19. [Link](https://finance.yahoo.com/technology/articles/nvidia-reportedly-wants-first-5-133625484.html)
+- [**S92074**](../../sources/bibliography.md#s92074) U.S. SEC (EDGAR) (Digi Power X), *Digi Power X Form 8-K: AI cloud services agreement with Modal*, 2026-12-17. [Link](https://www.sec.gov/Archives/edgar/data/1854368/000121390026132452/ea0316074-8k_digi.htm)
+- [**S92076**](../../sources/bibliography.md#s92076) Amazon Web Services, *Amazon EC2 Capacity Blocks for ML pricing*, 2026-12-23. [Link](https://aws.amazon.com/ec2/capacityblocks/pricing/)
+- [**S92077**](../../sources/bibliography.md#s92077) Silicon Data, *Silicon Index (GPU rental indices)*, 2026-12-23. [Link](https://www.silicondata.com/products/silicon-index)
+- [**S92078**](../../sources/bibliography.md#s92078) Ornn, *Ornn Compute Price Index comparison*, 2026-12-22. [Link](https://data.ornn.com/gpu-cloud-price-comparison)
+- [**S92079**](../../sources/bibliography.md#s92079) Compute Census, *GPU prices: median on-demand and reserved rates*, 2026-12-16. [Link](https://computecensus.com/gpu-prices/)
+- [**S92080**](../../sources/bibliography.md#s92080) GetDeploying, *NVIDIA Vera Rubin cloud pricing*, 2026-12-23. [Link](https://getdeploying.com/gpus/nvidia-vera-rubin)
+- [**S92087**](../../sources/bibliography.md#s92087) SemiAnalysis InferenceX, *InferenceX blog index*, 2026-12-23. [Link](https://inferencex.semianalysis.com/blog)
+- [**S92155**](../../sources/bibliography.md#s92155) Investing.com, *AMD at Barclays tech conference: AI demand outruns supply*, 2026-12-09. [Link](https://www.investing.com/news/transcripts/amd-at-barclays-tech-conference-ai-demand-outruns-supply-93CH-5077160)
+- [**S92163**](../../sources/bibliography.md#s92163) KuCoin News, *AMD MI355X Efficiency Surpasses 2.6x in 2 Months on AA-AgentPerf*, 2026-12. [Link](https://www.kucoin.com/news/flash/amd-mi355x-efficiency-surpasses-2-6x-in-2-months-on-aa-agentperf)
+- [**S92164**](../../sources/bibliography.md#s92164) OrcaRouter, *Kimi K3.1 Pro on AA-AgentPerf: GB300 Leads the Three Systems*, 2026-12-22. [Link](https://www.orcarouter.ai/blog/kimi-k3-1-pro-agentperf-gb300-mi355x-sn50)
+- [**S92244**](../../sources/bibliography.md#s92244) The Next Web, *Lenders seek shorter terms on OpenAI chip-backed debt (FT report)*, 2026-12-21. [Link](https://thenextweb.com/news/openai-chip-backed-debt-lenders-shorter-terms-ft)

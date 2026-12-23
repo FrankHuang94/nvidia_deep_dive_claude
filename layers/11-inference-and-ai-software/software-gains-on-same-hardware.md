@@ -1,6 +1,6 @@
 # Software gains on the same hardware
 
-<sub>Layer 11 · Inference and AI software · ~8 min read · Last verified: 2026-12-03</sub>
+<sub>Layer 11 · Inference and AI software · ~8 min read · Last verified: 2026-12-23</sub>
 
 ## ⚡ The Executive Take
 
@@ -54,7 +54,7 @@ MLPerf Inference's closed division fixes the model and an accuracy target, so su
 Two forces cap the customer's windfall. Token prices fall as everyone's software improves, passing gains to end users. And many gains arrive through open engines (SGLang, [vLLM](../../glossary.md#vllm)) that rivals use too [[S621]](../../sources/bibliography.md#s621)[[S580]](../../sources/bibliography.md#s580)[[S582]](../../sources/bibliography.md#s582). NVIDIA's durable benefit is subtler: every lift raises the bar a competing chip must clear on cost per token.
 
 > [!WARNING]
-> **Myth vs. reality:** "Software gains are an NVIDIA moat on their own." AMD gets them too: MI355X on SGLang improved 29% in six months [[S621]](../../sources/bibliography.md#s621) and up to 19× on Qwen3.5 397B in three months [[S632]](../../sources/bibliography.md#s632). NVIDIA's edge is that its gains usually land first, on day 0 of a new model ([Layer 09](../09-cuda-and-system-software/index.md)).
+> **Myth vs. reality:** "Software gains are an NVIDIA moat on their own." AMD gets them too: MI355X on SGLang improved 29% in six months [[S621]](../../sources/bibliography.md#s621) and up to 19× on Qwen3.5 397B in three months [[S632]](../../sources/bibliography.md#s632), and later ROCm updates brought it into Blackwell's range on DeepSeek V4.1 Flash 🟡 [[S92163]](../../sources/bibliography.md#s92163). NVIDIA's edge is that its gains usually land first, on day 0 of a new model ([Layer 09](../09-cuda-and-system-software/index.md)).
 
 ![Line chart of InferenceX nightly runs with unchanged hardware and settings, Dec 2025 to Jun 2026. B200 · SGLang FP4 (conc 128) +34%; B200 · TensorRT-LLM FP4 (conc 256) +17%; H200 · SGLang FP8 (conc 64) +7%; MI355X · SGLang FP4 (conc 64) +29%; MI300X · SGLang FP8 (conc 64) +1%. Open-source engine updates (SGLang, TensorRT-LLM, ROCm/AITER) deliver double-digit gains on fixed silicon for both vendors, while older CDNA 3 parts saw regressions before recovering.](../../assets/charts/11-inferencex-same-hardware-history.svg)
 
@@ -107,3 +107,4 @@ Two forces cap the customer's windfall. Token prices fall as everyone's software
 - [**S11001**](../../sources/bibliography.md#s11001) NVIDIA (GitHub), *NVIDIA Dynamo README (ai-dynamo/dynamo)*, 2026-11. [Link](https://github.com/ai-dynamo/dynamo/blob/main/README.md)
 - [**S91072**](../../sources/bibliography.md#s91072) FourWeekMBA, *SemiAnalysis Preview Shows Nvidia Rubin Gains of Up to 12.9x*, 2026-11-01. [Link](https://fourweekmba.com/ai-semianalysis-preview-nvidia-rubin-sglang-gains-up-to-12-9x/)
 - [**S91073**](../../sources/bibliography.md#s91073) SemiAnalysis, *InferenceX: open inference benchmark dashboard (Vera Rubin NVL72 preview results)*, 2026-11-01. [Link](https://inferencex.semianalysis.com/)
+- [**S92163**](../../sources/bibliography.md#s92163) KuCoin News, *AMD MI355X Efficiency Surpasses 2.6x in 2 Months on AA-AgentPerf*, 2026-12. [Link](https://www.kucoin.com/news/flash/amd-mi355x-efficiency-surpasses-2-6x-in-2-months-on-aa-agentperf)

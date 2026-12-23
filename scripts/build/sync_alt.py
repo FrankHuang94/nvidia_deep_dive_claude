@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Rewrite the alt text of every embedded catalog chart (![alt](…/assets/charts/<id>.svg)) to the alt text
-registered with the chart in assets/charts/catalog.json, so embeds never drift from the chart they show.
+"""Rewrite the alt text of every embedded catalog chart (![alt](…/assets/charts/<id>.svg) and the HTML form
+<img src="…/assets/charts/<id>.svg" … alt="…">) to the alt text registered with the chart in assets/charts/catalog.json, so embeds never drift from the chart they show.
 Usage: sync_alt.py [--check] [files...]"""
 from __future__ import annotations
 
+import html
 import json
 import re
 import sys
@@ -13,6 +14,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import REPO, is_content, md_files, rel, split_code  # noqa: E402
 
 EMBED = re.compile(r"!\[((?:[^\[\]]|\[[^\]]*\])*)\]\(([^)\s]*assets/charts/([A-Za-z0-9\-]+)\.svg)\)")
+IMG = re.compile(r'(<img\b[^>]*?\bsrc="[^"]*assets/charts/([A-Za-z0-9\-]+)\.svg"[^>]*?\balt=")([^"]*)(")')
 
 
 def main(argv):
@@ -30,7 +32,11 @@ def main(argv):
                 return m.group(0)
             alt = alt.replace("[", "(").replace("]", ")")
             return f"![{alt}]({m.group(2)})"
-        out = "".join(seg if code else EMBED.sub(fix, seg) for seg, code in split_code(text))
+
+        def fix_img(m):
+            alt = cat.get(m.group(2), {}).get("alt")
+            return m.group(0) if not alt else f"{m.group(1)}{html.escape(alt)}{m.group(4)}"
+        out = "".join(seg if code else IMG.sub(fix_img, EMBED.sub(fix, seg)) for seg, code in split_code(text))
         if out != text:
             changed.append(rel(p))
             if not check:

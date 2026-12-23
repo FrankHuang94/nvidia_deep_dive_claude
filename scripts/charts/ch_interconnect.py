@@ -230,7 +230,7 @@ def scale_up_domain_size_by_vendor():
         subtitle="Accelerators per scale-up domain, shipping vs announced. Topologies differ (box): bigger is not automatically better",
         alt=(f"Horizontal log-scale bar chart of scale-up domain sizes: NVIDIA NVL72 {nv_now} GPUs today, Kyber NVL144 and NVL576 in 2027 "
              f"and NVL1152 in 2028 (roadmap); AMD Helios 72; AWS Trn3 UltraServer {aws}; Huawei CloudMatrix {hw} and Atlas 950 8,192 "
-             f"(Q4 2026); Google Ironwood {gg:,} and TPU 8t 9,600 chips, though TPU pods are multi-hop tori rather than switched all-to-all; "
+             f"(announced, Q4 2026; its product page lists up to 1,024); Google Ironwood {gg:,} and TPU 8t 9,600 chips, though TPU pods are multi-hop tori rather than switched all-to-all; "
              f"UALink 1.0 allows 1,024."),
         data=[IC_FILE], chapters=["05", "15", "CS3"],
         source="NVIDIA, AMD, AWS, Google, Huawei, UALink; analysts", source_ids=sources_of(d),

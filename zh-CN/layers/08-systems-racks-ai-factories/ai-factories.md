@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/08-systems-racks-ai-factories/ai-factories.md "English original")为准。
 
-<sub>第 08 层 · 系统、机架与 AI 工厂 · 约 11 分钟阅读 · 最后核实：2026-12-03</sub>
+<sub>第 08 层 · 系统、机架与 AI 工厂 · 约 11 分钟阅读 · 最后核实：2026-12-23</sub>
 
 ## ⚡ 要点速览
 
@@ -11,7 +11,7 @@
 - **独立数据缩小了差距，但证实了差距的存在：** 根据 InferenceX 的 DeepSeek-R1 数据，在每用户 50 tok/s 时，GB300 NVL72 每兆瓦产出约 2.95M tokens/s，而 H200 约为 225K，约 13 倍（本资料库估计）[[S621]](../../../sources/bibliography.md#s621)[[S622]](../../../sources/bibliography.md#s622)。
 - **Vera Rubin 进一步拉大差距：** SemiAnalysis 基于早期工程样品测得，在每用户 100 tok/s 以内，其每兆瓦 token 数约为 GB300 的 2 倍，在接近 200 tok/s 时约为 4 倍 [[S626]](../../../sources/bibliography.md#s626)。
 - **蓝图卖的是整个站点：** DGX SuperPOD（8 个 GB200 机架）、40 个机架的 Vera Rubin POD、配有 Omniverse DSX 数字孪生的 Vera Rubin DSX 参考设计，以及用于运营的 Mission Control 软件 [[S396]](../../../sources/bibliography.md#s396)[[S511]](../../../sources/bibliography.md#s511)[[S8017]](../../../sources/bibliography.md#s8017)[[S8019]](../../../sources/bibliography.md#s8019)。
-- **速度是稀缺投入：** xAI 用 122 天建成 Colossus 1（100k 颗 Hopper GPU）；Stargate Abilene 的首批 200+ MW 用了约 15 个月；而新增电网供电可能需要 4–7 年 [[S6000]](../../../sources/bibliography.md#s6000)[[S8012]](../../../sources/bibliography.md#s8012)[[S8013]](../../../sources/bibliography.md#s8013)[[S8009]](../../../sources/bibliography.md#s8009)[[S8010]](../../../sources/bibliography.md#s8010)。
+- **速度是稀缺投入：** xAI 用 122 天建成 Colossus 1（100k 颗 Hopper GPU）；Stargate Abilene 的首批 200+ MW 用了约 15 个月，整个园区现已建成，IT 负载为 832 MW；而新增电网供电可能需要 4–7 年 [[S6000]](../../../sources/bibliography.md#s6000)[[S8012]](../../../sources/bibliography.md#s8012)[[S8013]](../../../sources/bibliography.md#s8013)[[S92231]](../../../sources/bibliography.md#s92231)[[S8009]](../../../sources/bibliography.md#s8009)[[S8010]](../../../sources/bibliography.md#s8010)。
 - **看空观点：** 每兆瓦 token 数取决于模型、上下文和交互速度；CoreWeave 宣称 Vera Rubin 提升 10 倍，所用的 GB200 软件基线已是一年前的版本 [[S626]](../../../sources/bibliography.md#s626)。
 
 ![对数刻度柱状图：在每用户 50 tokens/s 下，按全口径功耗计算的 DeepSeek-R1 每兆瓦每秒 token 数（InferenceX 前沿曲线除以 SemiAnalysis 的每 GPU 功耗）：H100 约 29K，H200 约 225K，B200 约 0.8M，B300 约 1.6M，GB200 NVL72 约 2.5M，GB300 NVL72 约 3.0M，约为 H200 的 13 倍；AMD MI300X 约 117K，MI355X 约 353K。](../../../assets/charts/08-tokens-per-mw-by-system.svg)
@@ -57,7 +57,7 @@ flowchart TB
   class DSX,REF,POD,RACK,NET,SW nvidia
 ```
 
-- **[DGX SuperPOD](../../glossary.md#superpod)：** 8 个 GB200 NVL72 机架，576 颗 GPU，稀疏 [FP4](../../glossary.md#fp4) 算力 11.5 EF [[S396]](../../../sources/bibliography.md#s396)；Vera Rubin POD 跨 40 个机架，约 60 EF [[S511]](../../../sources/bibliography.md#s511)。在 GTC DC（2026-12-01）上，英伟达把这套蓝图延伸到了太空：与 SpaceX 合作设计的 Kyber Galaxy 是面向轨道数据中心的 Vera Rubin 机架，体积约为 NVL72 机架的三分之一、能力相近，属于其太空计算平台（Space Computing Platform），计划自 2027 年起发射 🔴 [[S91017]](../../../sources/bibliography.md#s91017)[[S91018]](../../../sources/bibliography.md#s91018)。
+- **[DGX SuperPOD](../../glossary.md#superpod)：** 8 个 GB200 NVL72 机架，576 颗 GPU，稀疏 [FP4](../../glossary.md#fp4) 算力 11.5 EF [[S396]](../../../sources/bibliography.md#s396)；Vera Rubin POD 跨 40 个机架，约 60 EF [[S511]](../../../sources/bibliography.md#s511)。在 GTC DC（2026-12-01）上，英伟达把这套蓝图延伸到了太空：与 SpaceX 合作设计的 Kyber Galaxy 是面向轨道数据中心的 Vera Rubin 机架，体积约为 NVL72 机架的三分之一、能力相近，属于其太空计算平台（Space Computing Platform），首次发射预计在 2027 年第四季度 🔴 [[S91017]](../../../sources/bibliography.md#s91017)[[S91018]](../../../sources/bibliography.md#s91018)[[S92056]](../../../sources/bibliography.md#s92056)。DSX POD 则把七个 Vera Rubin 机架装进一个集装箱，称 14 天即可完成部署，2027 年开始交付 [[S91017]](../../../sources/bibliography.md#s91017)[[S92056]](../../../sources/bibliography.md#s92056)。
 - **[Omniverse DSX](../../glossary.md#digital-twin)：** 面向吉瓦级站点的数字孪生蓝图（2025 年 10 月）[[S8018]](../../../sources/bibliography.md#s8018)，自 GTC 2026 起随 Vera Rubin DSX 参考设计全面推出，目标是提升每瓦 token 数并缩短投产时间。维谛（Vertiv，预制化 OneCore Rubin DSX）、Switch 以及携手卡特彼勒（Caterpillar）的 Nscale 均基于它进行建设 [[S8017]](../../../sources/bibliography.md#s8017)[[S90063]](../../../sources/bibliography.md#s90063)。
 - **[Mission Control](../../glossary.md#mission-control)**（GTC 2025）将 Base Command Manager 与 Run:ai 相结合，实现资源调配、监控和故障诊断的自动化，英伟达称其可将利用率最高提升 5 倍（厂商说法）[[S8019]](../../../sources/bibliography.md#s8019)[[S8020]](../../../sources/bibliography.md#s8020)；[Dynamo](../../glossary.md#dynamo) 1.0 负责推理调度 [[S90066]](../../../sources/bibliography.md#s90066)（[第 11 层](../11-inference-and-ai-software/index.md)）。
 
@@ -78,7 +78,7 @@ OEM 保留了企业服务和融资业务，[超大规模云厂商](../../glossar
 
 ![以月为单位的横向柱状图。建设里程碑：xAI Colossus 1 从首个机架到开始训练用时 19 天（0.6 个月），设施加 100,000 GPU 集群用时 122 天（4 个月）；Stargate Abilene 首批两栋建筑（200+ MW）自开工起约 15 个月；整个 1.2 GW 园区约 24 个月（目标为 2026 年年中，后来的估计为 2026 年第四季度）。电网里程碑：美国新增发电项目从并网申请到投运的中位时间超过 48 个月（LBNL）；在 Dominion 的北弗吉尼亚服务区，大型数据中心接电最长需 84 个月。](../../../assets/charts/08-build-vs-grid-timelines.svg)
 
-**xAI Colossus 1** 将孟菲斯一栋现有建筑改造成 100,000 颗 Hopper GPU 的集群，用时 122 天，从首个机架到开始训练仅 19 天（公司说法）[[S6000]](../../../sources/bibliography.md#s6000)。**Stargate Abilene**（Crusoe 为甲骨文（Oracle）和 OpenAI 建设）约于 2024 年 6 月开工，约 2025 年 6 月收到首批 GB200 机架，2025 年 9 月已有两栋建筑、200+ MW 投入运行 [[S8012]](../../../sources/bibliography.md#s8012)[[S8013]](../../../sources/bibliography.md#s8013)；1.2 GW 园区的目标是 2026 年年中（Epoch AI 估计为 2026 年第四季度）[[S8013]](../../../sources/bibliography.md#s8013)[[S8014]](../../../sources/bibliography.md#s8014)。
+**xAI Colossus 1** 将孟菲斯一栋现有建筑改造成 100,000 颗 Hopper GPU 的集群，用时 122 天，从首个机架到开始训练仅 19 天（公司说法）[[S6000]](../../../sources/bibliography.md#s6000)。**Stargate Abilene**（Crusoe 为甲骨文（Oracle）和 OpenAI 建设）约于 2024 年 6 月开工，约 2025 年 6 月收到首批 GB200 机架，2025 年 9 月已有两栋建筑、200+ MW 投入运行 [[S8012]](../../../sources/bibliography.md#s8012)[[S8013]](../../../sources/bibliography.md#s8013)；1.2 GW 园区原定 2026 年年中建成（Epoch AI 估计为 2026 年第四季度）[[S8013]](../../../sources/bibliography.md#s8013)[[S8014]](../../../sources/bibliography.md#s8014)；2026 年 12 月甲骨文称园区已全部建成，共 455,000 颗 GB200 GPU、832 MW IT 负载 [[S92231]](../../../sources/bibliography.md#s92231)。
 
 ```mermaid
 gantt
@@ -153,3 +153,5 @@ gantt
 - [**S90066**](../../../sources/bibliography.md#s90066) HPCwire (NVIDIA press release), *NVIDIA enters production with Dynamo, the broadly adopted inference operating system for AI factories*, 2026-03-17. [Link](https://www.hpcwire.com/aiwire/tag/dynamo-1-0/)
 - [**S91017**](../../../sources/bibliography.md#s91017) NVIDIA Blog, *NVIDIA's Ian Buck: America's AI Factories Are Being Built at Home and Headed to Orbit*, 2026-12-01. [Link](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/)
 - [**S91018**](../../../sources/bibliography.md#s91018) Yahoo Finance, *Nvidia debuts space-based AI server for orbital data centers designed with SpaceX*, 2026-12-01. [Link](https://finance.yahoo.com/technology/article/nvidia-debuts-space-based-ai-server-for-orbital-data-centers-at-gtc-dc-event-100000888.html)
+- [**S92056**](../../../sources/bibliography.md#s92056) Yahoo Finance, *NVIDIA CEO's year-end letter to employees (report)*, 2026-12-21. [Link](https://finance.yahoo.com/technology/ai/articles/jensen-huang-end-letter-promises-150851586.html)
+- [**S92231**](../../../sources/bibliography.md#s92231) Investing.com, *Earnings call transcript: Oracle tops Q2 2027 estimates as cloud growth accelerates*, 2026-12-15. [Link](https://uk.investing.com/news/stock-market-news/earnings-call-transcript-oracle-tops-q2-2027-estimates-as-cloud-growth-accelerates-93CH-5036031)

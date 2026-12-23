@@ -1,6 +1,6 @@
 # CUDA and system software: Competition
 
-<sub>Layer 09 · CUDA and system software · ~13 min read · Last verified: 2026-12-03</sub>
+<sub>Layer 09 · CUDA and system software · ~13 min read · Last verified: 2026-12-23</sub>
 
 ## ⚡ The Executive Take
 
@@ -21,7 +21,7 @@ Think of CUDA as a road network. A rival can build a **copy of the roads** (AMD'
 
 | Stack (owner) | Framework breadth | Kernel performance | Tooling | Backward compatibility | Community | Openness |
 |---|---|---|---|---|---|---|
-| ROCm / HIP (AMD) | 🟨 26/36, in-tree in PyTorch and vLLM | 🟥 day-0 gaps | 🟥 profilers maturing | 🟥 fewer GPU generations | 🟥 small vs ~6M CUDA devs | 🟩 open source |
+| ROCm / HIP (AMD) | 🟨 26/36, in-tree in PyTorch and vLLM | 🟥 day-0 gaps | 🟥 profilers maturing | 🟥 fewer GPU generations | 🟥 small vs a stated 11M CUDA devs | 🟩 open source |
 | JAX/XLA + TorchTPU (Google) | 🟥 14/36 outside Google | 🟦 frontier-class inside Google | 🟦 Google-internal first | 🟨 compiler hides chip changes | 🟦 labs, not hobbyists | 🟩 open source |
 | Neuron + NKI (AWS) | 🟥 7/36 | 🟦 tuned for anchor customers | 🟥 young | 🟨 Trn2/Trn3 only | 🟥 small | 🟨 open compiler, closed chip |
 | CANN / MindSpore (Huawei) | 🟥 17/36 | 🟨 day-0 DeepSeek-V4 support | 🟥 fragmented | 🟥 shifts per generation | 🟦 China-captive | 🟩 open-sourced 2025 |
@@ -29,7 +29,7 @@ Think of CUDA as a road network. A rival can build a **copy of the roads** (AMD'
 | Triton (OpenAI, multi-vendor) | 🟦 a layer under PyTorch | 🟨 near hand-tuned on many ops | 🟥 thin debugging | 🟨 recompiles per chip | 🟩 default for torch.compile | 🟩 open source |
 | Mojo / MAX (Qualcomm) | 🟥 own framework, few users | 🟦 vendor-claimed parity | 🟥 young | 🟨 compiler-based | 🟥 small | 🟩 Apache 2.0 since 2026 |
 
-<sub>Verdicts are this repo's judgement 🔴, rival vs NVIDIA CUDA as of 2026-12-03. Evidence: framework scores [[S587]](../../sources/bibliography.md#s587)[[S586]](../../sources/bibliography.md#s586); day-0 and kernels [[S633]](../../sources/bibliography.md#s633)[[S627]](../../sources/bibliography.md#s627); openness [[S9524]](../../sources/bibliography.md#s9524)[[S9525]](../../sources/bibliography.md#s9525)[[S9512]](../../sources/bibliography.md#s9512)[[S9526]](../../sources/bibliography.md#s9526); developers [[S528]](../../sources/bibliography.md#s528).</sub>
+<sub>Verdicts are this repo's judgement 🔴, rival vs NVIDIA CUDA as of 2026-12-23. Evidence: framework scores [[S587]](../../sources/bibliography.md#s587)[[S586]](../../sources/bibliography.md#s586); day-0 and kernels [[S633]](../../sources/bibliography.md#s633)[[S627]](../../sources/bibliography.md#s627); openness [[S9524]](../../sources/bibliography.md#s9524)[[S9525]](../../sources/bibliography.md#s9525)[[S9512]](../../sources/bibliography.md#s9512)[[S9526]](../../sources/bibliography.md#s9526); developers [[S91017]](../../sources/bibliography.md#s91017).</sub>
 
 > [!TIP]
 > **Worked example — what 31 pull requests are worth.** InferenceX puts an MI355X's owner cost at ~$1.50 per [GPU-hour](../../glossary.md#gpu-hour) [[S622]](../../sources/bibliography.md#s622). On day 0 of DeepSeek-V4 its peak was 67.4 tokens/s per GPU, so $1.50 ÷ (67.4 × 3,600) × 10⁶ ≈ **$6.18 per million tokens**. After 26 days of kernel work the peak was 2,256 tokens/s, or **≈ $0.18 per million**: 33× cheaper on the same silicon [[S631]](../../sources/bibliography.md#s631). At a usable 15 tokens/s per user it fell from ~$4.01 to ~$0.33. On CUDA, B200 recipes ran on day 0, and software gains there were ~1.7× (≈ 300k to ≈ 500k tokens/s per MW by day 42) [[S633]](../../sources/bibliography.md#s633). For a buyer, the switching cost is that lost month, repeated with every new model.
@@ -50,7 +50,7 @@ Think of CUDA as a road network. A rival can build a **copy of the roads** (AMD'
 ROCm started nine years after CUDA but now ships 3–4 feature releases a year, like CUDA [[S586]](../../sources/bibliography.md#s586)[[S525]](../../sources/bibliography.md#s525). ROCm 7.0 (September 2025) added AITER tuned operators, FP4/FP6 and Windows [[S90064]](../../sources/bibliography.md#s90064). ROCm 10.0 (August 2026) is validated with PyTorch 2.13, vLLM 0.27 and SGLang 0.5.15 [[S586]](../../sources/bibliography.md#s586); ROCm 10.1.0 (2026-10-05) and 10.2.0 (2026-11-18) followed, roughly one release every six weeks [[S91033]](../../sources/bibliography.md#s91033). AMD launched a ROCm.ai assistant at Advancing AI 2026, which drew 2,000+ developers [[S9518]](../../sources/bibliography.md#s9518)[[S9519]](../../sources/bibliography.md#s9519). It has also agreed with Anthropic to use Claude to speed up ROCm development 🟡 [[S9538]](../../sources/bibliography.md#s9538). **Best argument:** open source and in-tree in every framework that matters. **Gap:** AMD's own engine (ATOM) beat GB300 [NVL72](../../glossary.md#nvl72) vLLM on cost per token on part of one [agentic](../../glossary.md#agentic-ai) curve, but few labs run ATOM in production, and upstream vLLM was unusable on MI355X for long-context work in its first week [[S627]](../../sources/bibliography.md#s627).
 
 > [!TIP]
-> **Worked example — what a 5× per-token gap means.** SemiAnalysis found NVIDIA up to 5× cheaper per token than MI355X on GLM 5.3 at 150 tokens/s per user [[S636]](../../sources/bibliography.md#s636). MI355X's owner cost is ~$1.50 per GPU-hour [[S622]](../../sources/bibliography.md#s622). At equal throughput, closing a 5× gap would require that hourly cost to fall to ~$0.30. That is why SemiAnalysis concluded even free hardware would not have closed the gap [[S627]](../../sources/bibliography.md#s627). Elsewhere the ranking flips [[S637]](../../sources/bibliography.md#s637).
+> **Worked example — what a 5× per-token gap means.** SemiAnalysis found NVIDIA up to 5× cheaper per token than MI355X on GLM 5.3 at 150 tokens/s per user [[S636]](../../sources/bibliography.md#s636). MI355X's owner cost is ~$1.50 per GPU-hour [[S622]](../../sources/bibliography.md#s622). At equal throughput, closing a 5× gap would require that hourly cost to fall to ~$0.30. That is why SemiAnalysis concluded even free hardware would not have closed the gap [[S627]](../../sources/bibliography.md#s627). Elsewhere the ranking flips [[S637]](../../sources/bibliography.md#s637). Artificial Analysis runs late in 2026 split the same way: after ROCm updates MI355X matched Blackwell's range on DeepSeek V4.1 Flash, but GB300 NVL72 led it ~2.9× on Kimi K3.1 Pro 🟡 [[S92163]](../../sources/bibliography.md#s92163)[[S92164]](../../sources/bibliography.md#s92164).
 
 ### Google JAX/XLA and TorchTPU: a full second ecosystem, mostly for Google's customers
 
@@ -94,7 +94,7 @@ quadrantChart
 <sub>Positions are this repo's judgement 🔴, informed by the framework matrix and InferenceX results above.</sub>
 
 > [!NOTE]
-> **🐂 Bull view.** New architectures land on CUDA first, so each model release resets rivals' clocks. Even when NVIDIA's own [TensorRT-LLM](../../glossary.md#tensorrt-llm) failed on DeepSeek-V4 at launch, open CUDA engines worked [[S633]](../../sources/bibliography.md#s633). With ~6M developers, the moat now compounds through *speed of support*, not breadth alone [[S528]](../../sources/bibliography.md#s528).
+> **🐂 Bull view.** New architectures land on CUDA first, so each model release resets rivals' clocks. Even when NVIDIA's own [TensorRT-LLM](../../glossary.md#tensorrt-llm) failed on DeepSeek-V4 at launch, open CUDA engines worked [[S633]](../../sources/bibliography.md#s633). With a stated 11M developers, the moat now compounds through *speed of support*, not breadth alone [[S91017]](../../sources/bibliography.md#s91017).
 
 > [!WARNING]
 > **🐻 Bear view.** Customers buy tokens, not CUDA. Frontier labs write their own kernels, AMD reached usable DeepSeek-V4 throughput within a month, hyperscalers are open-sourcing their stacks and the serving layer is neutral [[S631]](../../sources/bibliography.md#s631)[[S553]](../../sources/bibliography.md#s553)[[S9525]](../../sources/bibliography.md#s9525)[[S580]](../../sources/bibliography.md#s580). If LLMs write most new kernels, the long tail of hand-tuned CUDA stops being scarce.
@@ -111,7 +111,6 @@ quadrantChart
 <!-- Auto-generated from the [S…] citations on this page by `make build`. Edit sources/registry/*.csv, not this list. -->
 
 - [**S525**](../../sources/bibliography.md#s525) NVIDIA Developer, *CUDA Toolkit Archive*, 2026. [Link](https://developer.nvidia.com/cuda-toolkit-archive)
-- [**S528**](../../sources/bibliography.md#s528) NVIDIA Developer Forums, *20 Years of CUDA: Honoring the Architects of the Accelerated Age*, 2026-03. [Link](https://forums.developer.nvidia.com/t/20-years-of-cuda-honoring-the-architects-of-the-accelerated-age/364654)
 - [**S553**](../../sources/bibliography.md#s553) Google Cloud Blog (Alex Barrett), *What's new in AI infrastructure and orchestration in October*, 2026-11. [Link](https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month)
 - [**S577**](../../sources/bibliography.md#s577) JAX (GitHub: jax-ml/jax docs/installation.md), *JAX installation guide — supported platforms*, 2026-11. [Link](https://github.com/jax-ml/jax/blob/main/docs/installation.md)
 - [**S578**](../../sources/bibliography.md#s578) OpenAI Triton (GitHub), *Triton (triton-lang/triton) README — supported hardware*, 2026-11. [Link](https://github.com/triton-lang/triton/blob/main/README.md)
@@ -150,5 +149,8 @@ quadrantChart
 - [**S90026**](../../sources/bibliography.md#s90026) Maginative, *Anthropic secures 1M Google TPUs while keeping Amazon as primary training partner*, 2025-10. [Link](https://www.maginative.com/anthropic-secures-1m-google-tpus-while-keeping-amazon-as-primary-training-partner)
 - [**S90057**](../../sources/bibliography.md#s90057) StorageReview, *Qualcomm unveils Dragonfly data center roadmap: C1000 CPU, AI300 accelerator and Modular acquisition*, 2026-06-24. [Link](https://www.storagereview.com/es/news/qualcomm-unveils-dragonfly-data-center-roadmap-c1000-cpu-ai300-accelerator-and-modular-acquisition)
 - [**S90064**](../../sources/bibliography.md#s90064) The Register, *ROCm 7: AMD tries to catch CUDA with performance-boosting software*, 2025-09-17. [Link](https://www.theregister.com/2025/09/17/amd_rocm_7_chases_nvidia_cuda/)
+- [**S91017**](../../sources/bibliography.md#s91017) NVIDIA Blog, *NVIDIA's Ian Buck: America's AI Factories Are Being Built at Home and Headed to Orbit*, 2026-12-01. [Link](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/)
 - [**S91033**](../../sources/bibliography.md#s91033) AMD (ROCm documentation), *ROCm release history*, 2026-11-18. [Link](https://rocm.docs.amd.com/en/latest/release/versions.html)
 - [**S91084**](../../sources/bibliography.md#s91084) TechCrunch, *Amazon's Decart acquisition is a bet on using software to narrow the silicon gap with Nvidia*, 2026-11-24. [Link](https://techcrunch.com/2026/11/24/amazons-decart-acquisition-is-a-bet-on-using-software-to-narrow-the-gap-with-nvidia-in-the-ai-chip-race/)
+- [**S92163**](../../sources/bibliography.md#s92163) KuCoin News, *AMD MI355X Efficiency Surpasses 2.6x in 2 Months on AA-AgentPerf*, 2026-12. [Link](https://www.kucoin.com/news/flash/amd-mi355x-efficiency-surpasses-2-6x-in-2-months-on-aa-agentperf)
+- [**S92164**](../../sources/bibliography.md#s92164) OrcaRouter, *Kimi K3.1 Pro on AA-AgentPerf: GB300 Leads the Three Systems*, 2026-12-22. [Link](https://www.orcarouter.ai/blog/kimi-k3-1-pro-agentperf-gb300-mi355x-sn50)

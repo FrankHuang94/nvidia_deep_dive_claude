@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/11-inference-and-ai-software/index.md "English original")为准。
 
-<sub>第 11 层（共 12 层）· 把 GPU 转化为可交付 token 的软件：TensorRT-LLM、Dynamo、NIM、NeMo、Nemotron 与 AI Enterprise · 约 6 分钟阅读 · 最近核实：2026-12-03</sub>
+<sub>第 11 层（共 12 层）· 把 GPU 转化为可交付 token 的软件：TensorRT-LLM、Dynamo、NIM、NeMo、Nemotron 与 AI Enterprise · 约 6 分钟阅读 · 最近核实：2026-12-23</sub>
 
 ## ⚡ 要点速览
 
@@ -11,9 +11,9 @@
 - **推理模型与智能体使每项任务的 token 数成倍增长。** 按本资料库的示例测算，一次推理型回答生成的 token 为普通聊天回复的 ~21×，一个编程智能体的总量为 ~1,100×（估计）[[S32025]](../../../sources/bibliography.md#s32025)。谷歌（Google）的月度 token 量在 18 个月内增长 ~134× [[S32018]](../../../sources/bibliography.md#s32018)[[S32020]](../../../sources/bibliography.md#s32020)。
 - **衡量系统要看曲线，而非峰值。** 在每用户 50 tokens/s 的交互速度下，GB300 [NVL72](../../glossary.md#nvl72) 运行 DeepSeek-R1 每 GPU 可输出 ~6,261 tokens/s，为 H200 的 ~20×；按每兆瓦计，差距为 ~13× [[S621]](../../../sources/bibliography.md#s621)[[S622]](../../../sources/bibliography.md#s622)。
 - **软件持续提升同一套硬件的产出。** 在硬件不变的 GB300 NVL72 上，MLPerf DeepSeek-R1 吞吐量一年内提升 2.9×，估计每百万 token 成本下降 ~65% [[S601]](../../../sources/bibliography.md#s601)[[S603]](../../../sources/bibliography.md#s603)[[S622]](../../../sources/bibliography.md#s622)。
-- 🟢 **[Dynamo](../../glossary.md#dynamo) 1.0 让整个集群像一台机器一样提供服务。** 它于 GTC 2026 以 Apache-2.0 开源许可发布 [[S90066]](../../../sources/bibliography.md#s90066)[[S520]](../../../sources/bibliography.md#s520)。将[预填充（prefill）](../../glossary.md#prefill)与[解码（decode）](../../glossary.md#decode)拆分后，B200 在长提示词场景下的每 GPU 吞吐量提升 ~2.5× [[S621]](../../../sources/bibliography.md#s621)。
+- 🟢 **[Dynamo](../../glossary.md#dynamo) 1.0 让整个集群像一台机器一样提供服务。** 它于 GTC 2026 以 Apache-2.0 开源许可发布 [[S90066]](../../../sources/bibliography.md#s90066)[[S520]](../../../sources/bibliography.md#s520)；1.8.0 版（2026-12-18）可直接运行未经修改的引擎容器 [[S92061]](../../../sources/bibliography.md#s92061)[[S92062]](../../../sources/bibliography.md#s92062)。将[预填充（prefill）](../../glossary.md#prefill)与[解码（decode）](../../glossary.md#decode)拆分后，B200 在长提示词场景下的每 GPU 吞吐量提升 ~2.5× [[S621]](../../../sources/bibliography.md#s621)。
 - **直接软件收入很小，关键在于带动硬件销售。** [NVIDIA AI Enterprise](../../glossary.md#nvidia-ai-enterprise) 的标价为每 GPU 每年 $4,500 [[S11013]](../../../sources/bibliography.md#s11013)；管理层指引 FY2025 末软件年化收入 ~$2B [[S11011]](../../../sources/bibliography.md#s11011)，不到数据中心收入的 1%。
-- **最大弱点：这一层几乎没有锁定客户的东西。** Dynamo 同样可以运行 [vLLM](../../glossary.md#vllm) 和 [SGLang](../../glossary.md#sglang)，而二者都支持 AMD 等其他硬件 [[S11001]](../../../sources/bibliography.md#s11001)[[S580]](../../../sources/bibliography.md#s580)[[S582]](../../../sources/bibliography.md#s582)。谷歌 TPU 运行某一大模型的每 token 成本比 B200 低 ~18% [[S625]](../../../sources/bibliography.md#s625)。🟡 ~$12.9B 收购 [Hugging Face](../../glossary.md#hugging-face) 一事正面临中立性审查 [[S11026]](../../../sources/bibliography.md#s11026)[[S11028]](../../../sources/bibliography.md#s11028)。
+- **最大弱点：这一层几乎没有锁定客户的东西。** Dynamo 同样可以运行 [vLLM](../../glossary.md#vllm) 和 [SGLang](../../glossary.md#sglang)，而二者都支持 AMD 等其他硬件 [[S11001]](../../../sources/bibliography.md#s11001)[[S580]](../../../sources/bibliography.md#s580)[[S582]](../../../sources/bibliography.md#s582)。谷歌 TPU 运行某一大模型的每 token 成本比 B200 低 ~18% [[S625]](../../../sources/bibliography.md#s625)。🟡 ~$12.9B 收购 [Hugging Face](../../glossary.md#hugging-face) 一事面临中立性质疑，且须经欧盟委员会审查，获批之前不能交割 [[S11026]](../../../sources/bibliography.md#s11026)[[S11028]](../../../sources/bibliography.md#s11028)[[S92038]](../../../sources/bibliography.md#s92038)。
 
 ![八个系统运行 DeepSeek-R1 时，每 GPU 总 tokens/s 与每用户 tokens/s 关系的对数坐标帕累托曲线图。按每用户 50 tok/s 插值：GB300 NVL72 约 6,261、GB200 NVL72 约 4,625、B300 约 2,982、B200 约 1,387、MI355X 约 738、H200 约 308 tokens/s（每 GPU）。机架级 NVL72 系统在中低交互速度区间占据主导；随着交互速度提高，所有曲线都急剧下降。](../../../assets/charts/11-throughput-vs-interactivity-pareto.svg)
 
@@ -145,3 +145,6 @@ mindmap
 - [**S90019**](../../../sources/bibliography.md#s90019) TechSpot, *Nvidia's $20 billion Groq deal looks a lot like an acquisition*, 2025-12. [Link](https://www.techspot.com/news/110723-nvidia-20-billion-groq-deal-looks-lot-like.html)
 - [**S90066**](../../../sources/bibliography.md#s90066) HPCwire (NVIDIA press release), *NVIDIA enters production with Dynamo, the broadly adopted inference operating system for AI factories*, 2026-03-17. [Link](https://www.hpcwire.com/aiwire/tag/dynamo-1-0/)
 - [**S91019**](../../../sources/bibliography.md#s91019) AI Magazine, *NVIDIA GTC DC: Open Models, Cerebras and Agent Skills*, 2026-12-02. [Link](https://aimagazine.com/news/nvidia-gtc-dc-open-models-cerebras-and-agent-skills)
+- [**S92038**](../../../sources/bibliography.md#s92038) The Brussels Times, *EU Commission takes control of NVIDIA's AI deal with Hugging Face*, 2026-12-21. [Link](https://www.brusselstimes.com/2459809/eu-commission-takes-control-of-nvidias-ai-deal-with-hugging-face)
+- [**S92061**](../../../sources/bibliography.md#s92061) Python Package Index, *PyPI JSON release histories read on 2026-12-23 (cuda-toolkit, ai-dynamo, tensorrt-llm, vllm, sglang, megatron-core, nemo-toolkit, nixl)*, 2026-12-23. [Link](https://pypi.org/pypi/ai-dynamo/json)
+- [**S92062**](../../../sources/bibliography.md#s92062) NVIDIA Technical Blog, *Run Any Inference Engine in Its Own Container with a More Modular Dynamo*, 2026-12-18. [Link](https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/)

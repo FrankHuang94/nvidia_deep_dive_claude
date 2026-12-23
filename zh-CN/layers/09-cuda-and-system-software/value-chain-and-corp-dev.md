@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/09-cuda-and-system-software/value-chain-and-corp-dev.md "English original")为准。
 
-<sub>第 09 层 · CUDA 与系统软件 · 阅读约 11 分钟 · 最后核实：2026-12-03</sub>
+<sub>第 09 层 · CUDA 与系统软件 · 阅读约 11 分钟 · 最后核实：2026-12-23</sub>
 
 ## ⚡ 要点速览
 
@@ -49,7 +49,7 @@ flowchart LR
 <details>
 <summary>🔧 技术细节：AI Enterprise 实际卖的是什么</summary>
 
-该授权将英伟达 AI 软件中受支持、经过安全补丁的构建版本与企业级支持打包，按 GPU 定价 [[S9515]](../../../sources/bibliography.md#s9515)。CUDA、cuDNN 以及开源项目（[Dynamo](../../glossary.md#dynamo)、[TensorRT-LLM](../../glossary.md#tensorrt-llm)、Megatron）仍可免费下载。企业付费购买的是*支持与认证*，就像购买红帽 Linux 一样，而不是代码本身。因此买家很可能是企业和主权项目，而不是能够自我支持的[超大规模云厂商](../../glossary.md#hyperscaler) 🔴。
+该授权将英伟达 AI 软件中受支持、经过安全补丁的构建版本与企业级支持打包，按 GPU 定价 [[S9515]](../../../sources/bibliography.md#s9515)。补丁很重要：1.6.2 之前的 Dynamo 版本存在 CVSS 9.8 的远程代码执行漏洞（CVE-2026-67467，2026-12-22 披露）[[S92067]](../../../sources/bibliography.md#s92067)，韩国国家 AI 数据中心也曾因英伟达 GPU 驱动漏洞遭入侵 🟡 [[S92068]](../../../sources/bibliography.md#s92068)。CUDA、cuDNN 以及开源项目（[Dynamo](../../glossary.md#dynamo)、[TensorRT-LLM](../../glossary.md#tensorrt-llm)、Megatron）仍可免费下载。企业付费购买的是*支持与认证*，就像购买红帽 Linux 一样，而不是代码本身。因此买家很可能是企业和主权项目，而不是能够自我支持的[超大规模云厂商](../../glossary.md#hyperscaler) 🔴。
 
 </details>
 
@@ -126,3 +126,5 @@ flowchart LR
 - [**S90019**](../../../sources/bibliography.md#s90019) TechSpot, *Nvidia's $20 billion Groq deal looks a lot like an acquisition*, 2025-12. [Link](https://www.techspot.com/news/110723-nvidia-20-billion-groq-deal-looks-lot-like.html)
 - [**S90057**](../../../sources/bibliography.md#s90057) StorageReview, *Qualcomm unveils Dragonfly data center roadmap: C1000 CPU, AI300 accelerator and Modular acquisition*, 2026-06-24. [Link](https://www.storagereview.com/es/news/qualcomm-unveils-dragonfly-data-center-roadmap-c1000-cpu-ai300-accelerator-and-modular-acquisition)
 - [**S91084**](../../../sources/bibliography.md#s91084) TechCrunch, *Amazon's Decart acquisition is a bet on using software to narrow the silicon gap with Nvidia*, 2026-11-24. [Link](https://techcrunch.com/2026/11/24/amazons-decart-acquisition-is-a-bet-on-using-software-to-narrow-the-gap-with-nvidia-in-the-ai-chip-race/)
+- [**S92067**](../../../sources/bibliography.md#s92067) NVIDIA Product Security (GitHub), *Security Bulletin 5916: NVIDIA Dynamo, December 2026*, 2026-12-22. [Link](https://github.com/NVIDIA/product-security/blob/main/2026/5916/5916.md)
+- [**S92068**](../../../sources/bibliography.md#s92068) The Next Web (Ana Maria Constantin), *South Korea's national AI data centre hacked through an NVIDIA GPU driver*, 2026-12-10. [Link](https://thenextweb.com/news/nhn-cloud-breach-nvidia-gpu-driver-korea-national-ai-data-centre)

@@ -342,7 +342,7 @@ def networking_deal_values():
         title=(f"Marvell's ~${lum/1000:.0f}B Lumentum bid dwarfs Mellanox (${mel/1000:.1f}B); NVIDIA's own laser stakes total ${optics/1000:.0f}B"),
         subtitle="Disclosed or reported deal value, US$ millions (log scale), networking, optics and interconnect deals 2019–2026 (Marvell–Lumentum is pending)",
         alt=(f"Log-scale horizontal bar chart of networking deals: Marvell's all-stock bid for Lumentum at ~${lum/1000:.0f}B "
-             "enterprise value (announced November 2026, pending, close expected H1 2028), "
+             "enterprise value (announced November 2026, pending, closing goal end of 2027), "
              f"HPE-Juniper ${jun/1000:.0f}B (2024 announced), "
              f"NVIDIA-Mellanox ${mel/1000:.1f}B (2019), Marvell-Celestial AI ~$3.25B upfront (2025), Qualcomm-Alphawave "
              f"~$2.4B (2025), NVIDIA's $2B stakes in each of Lumentum, Coherent and Marvell (2026), AMD-Pensando $1.9B "

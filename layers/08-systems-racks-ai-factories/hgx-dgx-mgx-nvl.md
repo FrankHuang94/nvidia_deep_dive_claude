@@ -1,6 +1,6 @@
 # HGX, DGX, MGX and NVL racks: from chips to rack-scale systems
 
-<sub>Layer 08 · Systems, racks and AI factories · ~10 min read · Last verified: 2026-11-05</sub>
+<sub>Layer 08 · Systems, racks and AI factories · ~10 min read · Last verified: 2026-12-23</sub>
 
 ## ⚡ The Executive Take
 
@@ -60,7 +60,7 @@ flowchart LR
 
 Scale-up bandwidth is the reason. Mixture-of-experts models spread experts across many GPUs and every token sends traffic between them, which is cheap only inside one NVLink domain ([why domain size matters](../05-scale-up-nvlink-nvswitch/why-domain-size-matters.md)). Making 72 GPUs behave as one required controlling spine, switch trays, signal integrity, power and cooling as one design [[S5000]](../../sources/bibliography.md#s5000)[[S5001]](../../sources/bibliography.md#s5001). NVIDIA now hands partners a near-complete bill of materials: the compute tray with two [superchip](../../glossary.md#superchip) boards, [NIC](../../glossary.md#nic) and [DPU](../../glossary.md#dpu) slots [[S8000]](../../sources/bibliography.md#s8000)[[S8001]](../../sources/bibliography.md#s8001); switch trays (18 NVLink switch chips per GB300 rack, 36 per Vera Rubin) [[S332]](../../sources/bibliography.md#s332); the ~5,000-cable spine [[S5000]](../../sources/bibliography.md#s5000); power shelves, busbar and the coming 800 V DC interface [[S90063]](../../sources/bibliography.md#s90063); and cold plates, manifolds and coolant temperatures [[S8002]](../../sources/bibliography.md#s8002).
 
-For Vera Rubin, JPMorgan reported that NVIDIA would ship fully assembled [L10](../../glossary.md#l6-l10-l11) compute trays, roughly 90% of a server's cost, leaving ODMs mainly rack integration (🟡 reported) [[S8022]](../../sources/bibliography.md#s8022)[[S329]](../../sources/bibliography.md#s329).
+For Vera Rubin, JPMorgan reported that NVIDIA would ship fully assembled [L10](../../glossary.md#l6-l10-l11) compute trays, roughly 90% of a server's cost, leaving ODMs mainly rack integration (🟡 reported) [[S8022]](../../sources/bibliography.md#s8022)[[S329]](../../sources/bibliography.md#s329). Some buyers no longer buy the rack at all: since 2026-12-10 NVIDIA offers Vera Rubin to "regional cloud providers" only as complete systems it keeps owning and rents out; it has not defined "regional", so the scope is unclear [[S92017]](../../sources/bibliography.md#s92017)[[S92052]](../../sources/bibliography.md#s92052).
 
 > [!WARNING]
 > **Myth vs reality:** "Rack-scale means NVIDIA builds the racks." It does not. Foxconn says it holds ~40% of the global AI-server market [[S3014]](../../sources/bibliography.md#s3014), and Quanta, Wistron and others build the rest. NVIDIA designs the rack and sells the silicon; the ODM runs tray and rack lines, leak tests and burn-in for a ~2–3% margin, though its dollar value-add rises as rack prices double [[S332]](../../sources/bibliography.md#s332).
@@ -133,3 +133,5 @@ HGX lets the buyer pick CPU, NIC and chassis and runs in air-cooled halls at ~14
 - [**S90020**](../../sources/bibliography.md#s90020) Shacknews, *AMD Helios AI rack system on track for initial shipments in Q3 2026*, 2026. [Link](https://www.shacknews.com/article/150249/amd-helios-ai-system-shipping-q3-2026)
 - [**S90063**](../../sources/bibliography.md#s90063) Converge Digest, *The megawatt shift: NVIDIA's 800 VDC strategy*, 2026. [Link](https://convergedigest.com/the-megawatt-shift-nvidias-800-vdc-strategy/)
 - [**S90069**](../../sources/bibliography.md#s90069) NVIDIA Corporation via SEC EDGAR, *NVIDIA Form 10-Q for the quarter ended July 26, 2026 (Q2 FY2027)*, 2026-08. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000075/nvda-20260726.htm)
+- [**S92017**](../../sources/bibliography.md#s92017) GSM Global News, *Full text of Huang's statement to the House Intelligence Committee (headline shortened)*, 2026-12-10. [Link](https://gsmglobalnews.com/article/d20261210-huangintel2.html)
+- [**S92052**](../../sources/bibliography.md#s92052) TrendForce, *NVIDIA Eyes Shift to AI Hardware Rentals for Regional Clouds: What's at Stake for Neoclouds*, 2026-12-11. [Link](https://www.trendforce.com/news/2026/12/11/news-nvidia-eyes-shift-to-ai-hardware-rentals-for-regional-clouds-whats-at-stake-for-neoclouds-and-team-green/)

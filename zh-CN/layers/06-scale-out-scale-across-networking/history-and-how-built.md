@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/06-scale-out-scale-across-networking/history-and-how-built.md "English original")为准。
 
-<sub>第 06 层 · 横向扩展与跨数据中心网络 · 约 10 分钟阅读 · 最后核实：2026-12-03</sub>
+<sub>第 06 层 · 横向扩展与跨数据中心网络 · 约 10 分钟阅读 · 最后核实：2026-12-23</sub>
 
 ## ⚡ 要点速览
 
@@ -42,7 +42,7 @@ timeline
 | 2024-10 | xAI Colossus，100k GPU | 证明 Spectrum-X 可扩展 | [[S6000]](../../../sources/bibliography.md#s6000) |
 | 2025-03 | 发布 CPO 交换机 | 直击光学器件的功耗与供应问题 | [[S265]](../../../sources/bibliography.md#s265) |
 | 2025-09 | Enfabrica 团队 + 授权（约 $900M） | 获得 SuperNIC 与内存互连人才 | [[S475]](../../../sources/bibliography.md#s475) |
-| 2026-03 | 分别向 Lumentum 和 Coherent 投资 $2B | 为[共封装光学](../../glossary.md#co-packaged-optics)锁定激光器供应；若美满电子（Marvell）的收购完成，Lumentum 持股将转换为美满电子股份 | [[S6511]](../../../sources/bibliography.md#s6511)[[S91076]](../../../sources/bibliography.md#s91076) |
+| 2026-03 | 分别向 Lumentum 和 Coherent 投资 $2B | 为[共封装光学](../../glossary.md#co-packaged-optics)锁定激光器供应；英伟达持有 Lumentum 全部 A 系列优先股，若美满电子（Marvell）的收购完成，可选择换为美满电子优先股 | [[S6511]](../../../sources/bibliography.md#s6511)[[S92168]](../../../sources/bibliography.md#s92168) |
 
 > [!TIP]
 > **算例 —— Mellanox 的投资回报。** 英伟达为一家收入约 $1.33B 的公司支付了 $6.9B，约为 5.2 倍市销率 [[S464]](../../../sources/bibliography.md#s464)[[S6510]](../../../sources/bibliography.md#s6510)。Q3 FY2027 网络业务在 13 周内带来超过 $21B 收入 [[S91004]](../../../sources/bibliography.md#s91004)：约每周 $1.6B。因此当年的收购价仅相当于如今约 4 周的网络收入。（网络收入包含 Mellanox 当年并不销售的 [NVLink](../../glossary.md#nvlink) 交换机。）
@@ -141,3 +141,4 @@ timeline
 - [**S91001**](../../../sources/bibliography.md#s91001) NVIDIA Newsroom, *NVIDIA Announces Financial Results for Third Quarter Fiscal 2027*, 2026-11-17. [Link](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027)
 - [**S91004**](../../../sources/bibliography.md#s91004) Yahoo Finance, *NVIDIA (NVDA) Q3 2027 Earnings Call Transcript*, 2026-11-18. [Link](https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-q3-2027-earnings-152811353.html)
 - [**S91076**](../../../sources/bibliography.md#s91076) U.S. SEC (EDGAR), *Lumentum Form 8-K exhibit 99.1: Marvell to acquire Lumentum (joint press release)*, 2026-11-02. [Link](https://www.sec.gov/Archives/edgar/data/0001633978/000119312526442758/d163169dex991.htm)
+- [**S92168**](../../../sources/bibliography.md#s92168) U.S. SEC (EDGAR), *Marvell Technology Form S-4/A: proposed merger with Lumentum*, 2026-12-17. [Link](https://www.sec.gov/Archives/edgar/data/1835632/000110465926138474/tm2630233-6_s4a.htm)

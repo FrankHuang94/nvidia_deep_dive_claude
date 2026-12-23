@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/09-cuda-and-system-software/history-and-how-built.md "English original")为准。
 
-<sub>第 09 层 · CUDA 与系统软件 · 阅读约 12 分钟 · 最后核实：2026-12-03</sub>
+<sub>第 09 层 · CUDA 与系统软件 · 阅读约 12 分钟 · 最后核实：2026-12-23</sub>
 
 ## ⚡ 要点速览
 
@@ -35,7 +35,7 @@ timeline
          : 美国司法部启动反垄断调查
     2025 : CUDA 13 与 CUDA Tile
          : 中国市场监管总局作出初步认定
-    2026 : CUDA 20 周年，约 600 万开发者
+    2026 : CUDA 20 周年，英伟达称有 1,100 万开发者
 ```
 
 > [!TIP]

@@ -1,6 +1,6 @@
 # Confidential computing on GPUs
 
-<sub>Layer 07 · DPU, SuperNIC, storage, security · ~8 min read · Last verified: 2026-12-03</sub>
+<sub>Layer 07 · DPU, SuperNIC, storage, security · ~8 min read · Last verified: 2026-12-23</sub>
 
 ## ⚡ The Executive Take
 
@@ -52,7 +52,7 @@ sequenceDiagram
 
 ## 2. Why it matters: sovereign AI, regulated data and weights in someone else's cloud
 
-- **Sovereign AI programmes** want proof that a foreign operator, or a chip vendor's firmware, cannot see national data; attestation turns "trust us" into a check the customer runs.
+- **Sovereign AI programmes** want proof that a foreign operator, or a chip vendor's firmware, cannot see national data; attestation turns "trust us" into a check the customer runs. The question now reaches NVIDIA itself: since 2026-11-30 non-US neoclouds must run its Fleet Intelligence software [[S92035]](../../sources/bibliography.md#s92035), and since 2026-12-10 regional clouds get Vera Rubin only as NVIDIA-owned, NVIDIA-inspected systems that run it [[S92017]](../../sources/bibliography.md#s92017).
 - **Regulated industries** (health, finance, public sector) can use shared GPU clouds if data in use is protected.
 - **Model owners** increasingly deploy frontier weights in data centres they do not control: [neoclouds](../../glossary.md#neocloud), sovereign sites, enterprise premises. Encrypted weights decrypt only inside an attested GPU.
 
@@ -71,7 +71,7 @@ Confidential AI needs a CPU TEE, an accelerator TEE and protected links between 
 | Scale-up link encryption | 🟩 Inline NVLink protection, rack-scale on Rubin [[S7012]](../../sources/bibliography.md#s7012)[[S301]](../../sources/bibliography.md#s301) | 🟥 Not found for Infinity Fabric or UALink 🔴 | n/a | n/a |
 
 > [!TIP]
-> **Worked example — why NVLink encryption is the real unlock.** Llama 3.1 405B in [FP8](../../glossary.md#fp8) needs ~405 GB for weights alone [[S32008]](../../sources/bibliography.md#s32008): at least **6 H100s** (80 GB each) or **2 Rubin GPUs** (288 GB each) [[S100]](../../sources/bibliography.md#s100), before any [KV cache](../../glossary.md#kv-cache); a 1-trillion-parameter FP8 model needs at least **4 Rubin GPUs**. Frontier-scale confidential inference is always multi-GPU, and those GPUs talk over NVLink, which NVIDIA protects inline from Blackwell onward [[S7012]](../../sources/bibliography.md#s7012). **Conclusion:** protected [scale-up](../../glossary.md#scale-up) links, not single-GPU TEEs, make confidential serving of frontier models practical, and no rival has publicly matched them yet (🔴 repo judgement as of 2026-12-03; the TPU 8tx sources here do not say its chip-to-chip links are encrypted [[S91085]](../../sources/bibliography.md#s91085)).
+> **Worked example — why NVLink encryption is the real unlock.** Llama 3.1 405B in [FP8](../../glossary.md#fp8) needs ~405 GB for weights alone [[S32008]](../../sources/bibliography.md#s32008): at least **6 H100s** (80 GB each) or **2 Rubin GPUs** (288 GB each) [[S100]](../../sources/bibliography.md#s100), before any [KV cache](../../glossary.md#kv-cache); a 1-trillion-parameter FP8 model needs at least **4 Rubin GPUs**. Frontier-scale confidential inference is always multi-GPU, and those GPUs talk over NVLink, which NVIDIA protects inline from Blackwell onward [[S7012]](../../sources/bibliography.md#s7012). **Conclusion:** protected [scale-up](../../glossary.md#scale-up) links, not single-GPU TEEs, make confidential serving of frontier models practical, and no rival has publicly matched them yet (🔴 repo judgement as of December 2026; the TPU 8tx sources here do not say its chip-to-chip links are encrypted [[S91085]](../../sources/bibliography.md#s91085)).
 
 > [!NOTE]
 > **🐂 Bull view.** NVIDIA has the only shipping GPU TEE with protected scale-up links [[S7012]](../../sources/bibliography.md#s7012); sovereign and regulated buyers who demand attestation land on NVIDIA racks, and the feature costs little for large models [[S7011]](../../sources/bibliography.md#s7011).
@@ -105,3 +105,5 @@ Confidential AI needs a CPU TEE, an accelerator TEE and protected links between 
 - [**S32008**](../../sources/bibliography.md#s32008) Meta via Hugging Face, *Llama 3.1 405B configuration (config.json)*, 2024-07-23. [Link](https://huggingface.co/meta-llama/Llama-3.1-405B/blob/main/config.json)
 - [**S90030**](../../sources/bibliography.md#s90030) Morningstar, *Qualcomm: Humain deal provides some AI upside*, 2025-10. [Link](https://www.morningstar.com/stocks/qualcomm-humain-deal-provides-some-ai-upside)
 - [**S91085**](../../sources/bibliography.md#s91085) Google, *Introducing TPU 8tx and TPU 8i Max*, 2026-11-09. [Link](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/tpu-8i-max-and-8tx/)
+- [**S92017**](../../sources/bibliography.md#s92017) GSM Global News, *Full text of Huang's statement to the House Intelligence Committee (headline shortened)*, 2026-12-10. [Link](https://gsmglobalnews.com/article/d20261210-huangintel2.html)
+- [**S92035**](../../sources/bibliography.md#s92035) NVIDIA (GlobeNewswire via StockTitan), *NVIDIA Announces Expanded National Security and Export Controls Compliance Programs*, 2026-11-30. [Link](https://www.stocktitan.net/news/NVDA/nvidia-announces-expanded-national-security-and-export-controls-l0lqor3jcvcx.html)

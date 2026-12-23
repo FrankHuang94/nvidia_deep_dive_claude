@@ -3,13 +3,13 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/10-libraries-cuda-x/roadmap.md "English original")为准。
 
-<sub>第 10 层 · 软件库（CUDA-X） · 约 9 分钟阅读 · 最近核实：2026-12-03</sub>
+<sub>第 10 层 · 软件库（CUDA-X） · 约 9 分钟阅读 · 最近核实：2026-12-23</sub>
 
 ## ⚡ 要点速览
 
 - **英伟达（NVIDIA）的软件库路线图紧跟芯片。** CUTLASS 4.8.0 和 [NCCL](../../glossary.md#nccl) 2.32.3 均于 2026-09-17 新增对 Rubin 的初步支持，距 Rubin 开始量产出货约六周 🟢 [[S10010]](../../../sources/bibliography.md#s10010)[[S10507]](../../../sources/bibliography.md#s10507)[[S500]](../../../sources/bibliography.md#s500)。
 - **NCCL 正在演变为一个面向推理与 MoE 的软件库：**设备端 API 与复制引擎集合通信（2.28，2025 年 10 月）、[GPU 发起式网络通信](../../glossary.md#gpu-initiated-networking)、专家并行软件包（2026 年 6 月），以及 Compute Fabric Transport（2.31，2026 年 8 月）🟢 [[S10507]](../../../sources/bibliography.md#s10507)。
-- **推理服务软件已经产品化：**[Dynamo](../../glossary.md#dynamo) 在 GTC 2026 上发布 1.0 版，v1.5.1（2026 年 10 月）是其首个提供企业级支持（Enterprise Support）的版本 🟢 [[S90066]](../../../sources/bibliography.md#s90066)[[S521]](../../../sources/bibliography.md#s521)。
+- **推理服务软件已经产品化：**[Dynamo](../../glossary.md#dynamo) 在 GTC 2026 上发布 1.0 版，v1.5.1（2026 年 10 月）是其首个提供企业级支持（Enterprise Support）的版本，v1.8.0 于 2026-12-18 发布 🟢 [[S90066]](../../../sources/bibliography.md#s90066)[[S521]](../../../sources/bibliography.md#s521)[[S92061]](../../../sources/bibliography.md#s92061)。
 - **AMD 的发布频率与英伟达相当，但仍是追随者：**[ROCm](../../glossary.md#rocm) 从 7.0（2025 年 9 月）发展到 10.2（2026 年 11 月），大约每六周一个版本，但当 NCCL 已到 2.29 时，其 RCCL 仍只对应 NCCL 2.27 🟢 [[S586]](../../../sources/bibliography.md#s586)[[S10509]](../../../sources/bibliography.md#s10509)[[S10506]](../../../sources/bibliography.md#s10506)[[S91033]](../../../sources/bibliography.md#s91033)。
 - **谷歌（Google）正在淘汰 [PyTorch](../../glossary.md#pytorch)/XLA**，代之以原生的 TorchTPU 栈（2026 年 10 月开源；原代码仓库于 2026-11-15 归档），其第八代 TPU 原生支持 [FP4](../../glossary.md#fp4) 🟢 [[S553]](../../../sources/bibliography.md#s553)[[S595]](../../../sources/bibliography.md#s595)[[S552]](../../../sources/bibliography.md#s552)。
 - **[Q7 · 路线图与变数]** 如果移植滞后接近于零，或者编译器让软件库变得可有可无，格局就会改变；如果英伟达能为 Rubin Ultra（2027 年）和 Feynman（2028 年）保持首日支持，格局就会维持 🟡 [[S507]](../../../sources/bibliography.md#s507)[[S90004]](../../../sources/bibliography.md#s90004)。
@@ -56,7 +56,7 @@ gantt
 | CUTLASS 4.8 与 NCCL 2.32：Rubin 初步支持 | 2026 年 9 月 | 已发布 | 🟢 | [[S10010]](../../../sources/bibliography.md#s10010)[[S10507]](../../../sources/bibliography.md#s10507) |
 | CuTe DSL（Python）结束公开 beta | 目标为 2026 年夏末；2026 年 10 月仍为 beta | 已推迟 | 🟡 | [[S10009]](../../../sources/bibliography.md#s10009) |
 | NCCL 设备端 API、GIN、复制引擎集合通信 | 2025 年 10 月 – 2026 年 8 月 | 已发布 | 🟢 | [[S10507]](../../../sources/bibliography.md#s10507)[[S10007]](../../../sources/bibliography.md#s10007) |
-| Dynamo 1.0 至 1.5.1（首个企业级支持版本） | 2026 年 3 月 – 10 月 | 已发布 | 🟢 | [[S90066]](../../../sources/bibliography.md#s90066)[[S521]](../../../sources/bibliography.md#s521) |
+| Dynamo 1.0 至 1.8.0（1.5.1 为首个企业级支持版本）；Megatron Core 0.21 | 2026 年 3 月 – 12 月 | 已发布 | 🟢 | [[S90066]](../../../sources/bibliography.md#s90066)[[S521]](../../../sources/bibliography.md#s521)[[S92061]](../../../sources/bibliography.md#s92061) |
 | 搭配 NVQLink 的 CUDA-Q（17 家量子硬件厂商） | 2025 年 10 月起 | 逐步推出 | 🟢 | [[S10519]](../../../sources/bibliography.md#s10519) |
 | 太空计算平台软件库（GeoNeMo、cuGeo、cuRF） | GTC DC，2026-12-01 | 已宣布 | 🟢 | [[S91017]](../../../sources/bibliography.md#s91017)[[S91018]](../../../sources/bibliography.md#s91018) |
 | Rubin Ultra 软件库支持 | 2027 年下半年 | 计划中；有报道称 Kyber 推迟，英伟达否认 | 🟡 | [[S507]](../../../sources/bibliography.md#s507)[[S508]](../../../sources/bibliography.md#s508) |
@@ -98,7 +98,7 @@ CUTLASS 4.8.0 以 SM107 作为 Rubin 的目标架构，新增 [FP8](../../glossa
 - 🟢 **英伟达为 Rubin Ultra 和 Feynman 保持一个月内的首日支持：**差距持续存在。
 
 > [!TIP]
-> **算例 —— 编译器栈的转向能有多快。** 谷歌于 2026 年 10 月开源 TorchTPU，并将在约六周后的 2026-11-15 归档 PyTorch/XLA；[vLLM](../../glossary.md#vllm) 和 [SGLang](../../glossary.md#sglang) 已列出 TorchTPU 后端 [[S553]](../../../sources/bibliography.md#s553)[[S595]](../../../sources/bibliography.md#s595)[[S581]](../../../sources/bibliography.md#s581)[[S582]](../../../sources/bibliography.md#s582)。而同等重要的软件库移植（RCCL）自 2024 年以来每个版本需要 98–296 天 [[S10509]](../../../sources/bibliography.md#s10509)[[S10506]](../../../sources/bibliography.md#s10506)。以编译器为先的厂商几周内就能转向；移植方则在每次发布上都落后数月。
+> **算例 —— 编译器栈的转向能有多快。** 谷歌于 2026 年 10 月开源 TorchTPU，并在约六周后的 2026-11-15 归档了 PyTorch/XLA；[vLLM](../../glossary.md#vllm) 和 [SGLang](../../glossary.md#sglang) 已列出 TorchTPU 后端 [[S553]](../../../sources/bibliography.md#s553)[[S595]](../../../sources/bibliography.md#s595)[[S581]](../../../sources/bibliography.md#s581)[[S582]](../../../sources/bibliography.md#s582)。而同等重要的软件库移植（RCCL）自 2024 年以来每个版本需要 98–296 天 [[S10509]](../../../sources/bibliography.md#s10509)[[S10506]](../../../sources/bibliography.md#s10506)。以编译器为先的厂商几周内就能转向；移植方则在每次发布上都落后数月。
 
 **[Q7 · 路线图与变数]** 到 2028 年，英伟达的路线图与年度 GPU 发布以及 NCCL 和 Dynamo 中面向推理时代的功能紧密绑定；AMD 在发布节奏上正在趋同，但在时间上尚未追平。最大的变数在于编译器（[XLA](../../glossary.md#xla)/TorchTPU、Triton、Mojo）是否会接管对 AI 至关重要的内核——若如此，护城河将收缩至非 AI 领域。
 
@@ -149,3 +149,4 @@ CUTLASS 4.8.0 以 SM107 作为 Rubin 的目标架构，新增 [FP8](../../glossa
 - [**S91018**](../../../sources/bibliography.md#s91018) Yahoo Finance, *Nvidia debuts space-based AI server for orbital data centers designed with SpaceX*, 2026-12-01. [Link](https://finance.yahoo.com/technology/article/nvidia-debuts-space-based-ai-server-for-orbital-data-centers-at-gtc-dc-event-100000888.html)
 - [**S91033**](../../../sources/bibliography.md#s91033) AMD (ROCm documentation), *ROCm release history*, 2026-11-18. [Link](https://rocm.docs.amd.com/en/latest/release/versions.html)
 - [**S91077**](../../../sources/bibliography.md#s91077) Amazon, *AWS Trainium3SR AI inference chip (re:Invent 2026 explainer)*, 2026-12-01. [Link](https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip)
+- [**S92061**](../../../sources/bibliography.md#s92061) Python Package Index, *PyPI JSON release histories read on 2026-12-23 (cuda-toolkit, ai-dynamo, tensorrt-llm, vllm, sglang, megatron-core, nemo-toolkit, nixl)*, 2026-12-23. [Link](https://pypi.org/pypi/ai-dynamo/json)

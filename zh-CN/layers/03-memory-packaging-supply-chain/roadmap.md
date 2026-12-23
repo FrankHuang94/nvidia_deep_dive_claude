@@ -3,15 +3,15 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/03-memory-packaging-supply-chain/roadmap.md "English original")为准。
 
-<sub>第 03 层 · 内存、封装与供应链 · 约 11 分钟阅读 · 最近核实：2026-12-03</sub>
+<sub>第 03 层 · 内存、封装与供应链 · 约 11 分钟阅读 · 最近核实：2026-12-23</sub>
 
 ## ⚡ 要点速览
 
 - **2026 年是 [HBM4](../../glossary.md#hbm) 之年，但开局并不顺利。** Rubin 出货时搭载 288 GB [HBM4](../../glossary.md#hbm4)，但其标称带宽由 22 TB/s 降至 19.2 TB/s [[S103]](../../../sources/bibliography.md#s103)[[S104]](../../../sources/bibliography.md#s104)；有分析师将此归因于约 9.4 Gb/s（而非约 10.7 Gb/s）的[引脚速率](../../glossary.md#pin-speed)（🔴 原因）[[S90006]](../../../sources/bibliography.md#s90006)。
-- **2027 年将迎来 [HBM4E](../../glossary.md#hbm4e) 与定制基础裸片。** 三星与 SK 海力士已于 2026 年 5–6 月送样 HBM4E [[S3528]](../../../sources/bibliography.md#s3528)；TrendForce 预计 HBM4E 将占 2027 年市场的约 40% [[S3531]](../../../sources/bibliography.md#s3531)，[HBM 基础裸片](../../glossary.md#hbm-base-die)将转向台积电 N3P 等逻辑工艺 [[S3008]](../../../sources/bibliography.md#s3008)[[S3011]](../../../sources/bibliography.md#s3011)。
-- **英伟达（NVIDIA）已公布的 2027 年跃升是 Rubin Ultra：16 个堆栈、1 TB HBM4E** [[S35018]](../../../sources/bibliography.md#s35018)[[S110]](../../../sources/bibliography.md#s110)。🟡 有报道称其可能以 768 GB 或双裸片封装形式出货 [[S111]](../../../sources/bibliography.md#s111)[[S509]](../../../sources/bibliography.md#s509)；英伟达则表示其路线图保持不变 [[S508]](../../../sources/bibliography.md#s508)。
+- **2027 年将迎来 [HBM4E](../../glossary.md#hbm4e) 与定制基础裸片。** 三星与 SK 海力士已于 2026 年 5–6 月送样 HBM4E [[S3528]](../../../sources/bibliography.md#s3528)；美光正与英伟达（NVIDIA）共同开发定制 HBM4E，即 NVHBM [[S92221]](../../../sources/bibliography.md#s92221)；TrendForce 预计 HBM4E 将占 2027 年市场的约 40% [[S3531]](../../../sources/bibliography.md#s3531)，[HBM 基础裸片](../../glossary.md#hbm-base-die)将转向台积电 N3P 等逻辑工艺 [[S3008]](../../../sources/bibliography.md#s3008)[[S3011]](../../../sources/bibliography.md#s3011)。
+- **英伟达（NVIDIA）已公布的 2027 年跃升是 Rubin Ultra：16 个堆栈、1 TB HBM4E** [[S35018]](../../../sources/bibliography.md#s35018)[[S110]](../../../sources/bibliography.md#s110)。🟡 有报道称其可能以 768 GB、双裸片封装，或以 8 层 HBM4 取代 12 层 HBM4E 的形式出货 [[S111]](../../../sources/bibliography.md#s111)[[S509]](../../../sources/bibliography.md#s509)[[S92085]](../../../sources/bibliography.md#s92085)；英伟达则表示其路线图保持不变 [[S508]](../../../sources/bibliography.md#s508)。
 - **AMD 继续坚持容量优先。** MI455X（432 GB、23.3 TB/s）于 2026 年出货，MI500 将于 2027 年跟进 [[S144]](../../../sources/bibliography.md#s144)[[S90093]](../../../sources/bibliography.md#s90093)[[S538]](../../../sources/bibliography.md#s538)；AWS 宣称 Trainium4 的内存带宽将是 Trainium3 的四倍 [[S156]](../../../sources/bibliography.md#s156)。
-- **封装产能持续复合增长。** 据估计，[CoWoS](../../glossary.md#cowos) 产能在 2026 年底约为每月 105–130k 片晶圆，2027 年为 170–200k 片（较新估计约 190–230k 片 [[S91067]](../../../sources/bibliography.md#s91067)），到 2028 年约为 260k 片 [[S90039]](../../../sources/bibliography.md#s90039)[[S3510]](../../../sources/bibliography.md#s3510)[[S3002]](../../../sources/bibliography.md#s3002)。🟡 面板级 [CoPoS](../../glossary.md#copos) 预计在 2028 年下半年之前不会量产 [[S3004]](../../../sources/bibliography.md#s3004)。
+- **封装产能持续复合增长。** 据估计，[CoWoS](../../glossary.md#cowos) 产能在 2026 年底约为每月 105–130k 片晶圆，2027 年为 170–200k 片（较新估计约 190–230k 片 [[S91067]](../../../sources/bibliography.md#s91067)），到 2028 年约为 220–260k 片 [[S90039]](../../../sources/bibliography.md#s90039)[[S3510]](../../../sources/bibliography.md#s3510)[[S3002]](../../../sources/bibliography.md#s3002)[[S92262]](../../../sources/bibliography.md#s92262)。🟡 面板级 [CoPoS](../../glossary.md#copos) 预计在 2028 年下半年之前不会量产 [[S3004]](../../../sources/bibliography.md#s3004)。
 - > [!TIP]
 > **算例 —— 内存价格敏感性。** 在约 $7.8M 的 Vera Rubin 机架中，内存约占 $2.0M（估计）[[S330]](../../../sources/bibliography.md#s330)。内存价格每上涨 10%，每台机架成本增加约 $200K（+2.6%）；若价格翻倍，则增加约 $2.0M（+26%），英伟达必须将其转嫁或自行消化（🔴 本资料库测算）。
 
@@ -50,30 +50,30 @@ gantt
   section 其他
   Trainium4 带宽提升 4 倍 🟡 :w1, 2027-01, 2028-06
   华为自研 HBM 950DT 至 970 🟡 :hw1, 2026-10, 2028-12
-  长鑫存储 HBM3E 爬坡 🔴 :c1, 2026-08, 2027-12
+  长鑫存储 HBM3E 爬坡 🟡 :c1, 2026-11, 2027-12
   高通 AI200 与 AI250 LPDDR 🔴 :q1, 2026-06, 2027-12
 ```
 
-<sub>下表未列出的条目来源：HBM3E 12 层 [[S372]](../../../sources/bibliography.md#s372)[[S123]](../../../sources/bibliography.md#s123)；CoWoS-L 5.5 倍（2026 年）与 9.5 倍（2027 年）光罩尺寸目标 [[S380]](../../../sources/bibliography.md#s380)；英特尔 EMIB-T [[S15548]](../../../sources/bibliography.md#s15548)[[S15549]](../../../sources/bibliography.md#s15549)；搭载 HBM4E 的 MI500 [[S145]](../../../sources/bibliography.md#s145)[[S538]](../../../sources/bibliography.md#s538)；长鑫存储 HBM3E [[S3516]](../../../sources/bibliography.md#s3516)。</sub>
+<sub>下表未列出的条目来源：HBM3E 12 层 [[S372]](../../../sources/bibliography.md#s372)[[S123]](../../../sources/bibliography.md#s123)；CoWoS-L 5.5 倍（2026 年）与 9.5 倍（2027 年）光罩尺寸目标 [[S380]](../../../sources/bibliography.md#s380)；英特尔 EMIB-T [[S15548]](../../../sources/bibliography.md#s15548)[[S15549]](../../../sources/bibliography.md#s15549)；搭载 HBM4E 的 MI500 [[S145]](../../../sources/bibliography.md#s145)[[S538]](../../../sources/bibliography.md#s538)；长鑫存储 HBM3E [[S92130]](../../../sources/bibliography.md#s92130)。</sub>
 
 | 项目 | 时间窗口 | 状态 | 可信度 | 来源 |
 |---|---|---|---|---|
 | Rubin：288 GB HBM4，19.2 TB/s（发布时 22） | 2026 年 Q3 起 | 已出货 | 🟢 | [[S102]](../../../sources/bibliography.md#s102)[[S104]](../../../sources/bibliography.md#s104) |
-| Rubin Ultra：1 TB HBM4E，16 个堆栈，约 32 TB/s | 2027 年下半年 | 路线图 | 🟢 已公布 / 🟡 有 768 GB 或双裸片的报道 | [[S35018]](../../../sources/bibliography.md#s35018)[[S110]](../../../sources/bibliography.md#s110)[[S111]](../../../sources/bibliography.md#s111)[[S509]](../../../sources/bibliography.md#s509) |
+| Rubin Ultra：1 TB HBM4E，16 个堆栈，约 32 TB/s | 2027 年下半年 | 路线图 | 🟢 已公布 / 🟡 有 768 GB、双裸片或 8 层 HBM4 的报道 | [[S35018]](../../../sources/bibliography.md#s35018)[[S110]](../../../sources/bibliography.md#s110)[[S111]](../../../sources/bibliography.md#s111)[[S509]](../../../sources/bibliography.md#s509)[[S92085]](../../../sources/bibliography.md#s92085) |
 | 面向 Rubin Ultra 的 Kyber NVL144 机架 | 2027 年下半年（有报道称推迟至 2028 年） | 路线图 | 🟡 | [[S507]](../../../sources/bibliography.md#s507)[[S508]](../../../sources/bibliography.md#s508) |
 | Feynman：定制 HBM、堆叠裸片 | 2028 | 路线图 | 🟡 | [[S502]](../../../sources/bibliography.md#s502)[[S119]](../../../sources/bibliography.md#s119) |
 | Rubin CPX 以 HBM4 替代 GDDR7 复活 | 2027 年 Q1 | 有报道 | 🔴 | [[S117]](../../../sources/bibliography.md#s117) |
 | AMD MI455X 432 GB HBM4；MI500 | 2026；2027 | 已出货；路线图 | 🟢 | [[S144]](../../../sources/bibliography.md#s144)[[S538]](../../../sources/bibliography.md#s538) |
 | 三星 + SK 海力士 HBM4E 送样 | 2026 年 5–6 月 | 送样中 | 🟡 | [[S3528]](../../../sources/bibliography.md#s3528) |
-| 美光 HBM4E，基础裸片由台积电制造 | 2027 | 路线图 | 🟡 | [[S3007]](../../../sources/bibliography.md#s3007) |
-| CoWoS 约每月 170–200k 片晶圆（较新估计约 190–230k 片） | 2027 年底 | 预测 | 🟡 | [[S3510]](../../../sources/bibliography.md#s3510)[[S3001]](../../../sources/bibliography.md#s3001)[[S91067]](../../../sources/bibliography.md#s91067) |
+| 美光 HBM4E，基础裸片由台积电制造；与英伟达合作的 NVHBM | 2027 | 路线图；NVHBM 开发中 | 🟡 | [[S3007]](../../../sources/bibliography.md#s3007)[[S92221]](../../../sources/bibliography.md#s92221) |
+| CoWoS 约每月 170–200k 片晶圆（较新估计约 190–230k 片；摩根大通约 195k 片） | 2027 年底 | 预测 | 🟡 | [[S3510]](../../../sources/bibliography.md#s3510)[[S3001]](../../../sources/bibliography.md#s3001)[[S91067]](../../../sources/bibliography.md#s91067)[[S92262]](../../../sources/bibliography.md#s92262) |
 | CoPoS 面板级封装量产 | 2028 年下半年至 2029 年（或更晚） | 试产 | 🔴 | [[S3004]](../../../sources/bibliography.md#s3004)[[S3508]](../../../sources/bibliography.md#s3508) |
 | 华为昇腾 960 / 970 自研 HBM（960：288 GB；9.6 / 14.4 TB/s） | 2027 / 2028 | 路线图 | 🟡 | [[S163]](../../../sources/bibliography.md#s163) |
 
-![台积电 CoWoS 年末产能估计的带区间柱状图：2023 年约每月 15k 片晶圆（13-15k），2024 年约 35k（32-40k），2025 年约 75k（65-80k），2026 年约 120k（105-130k），2027 年预计 170-230k，2028 年预计约 260k，约为 2023 年底的 17 倍。所有数字均为分析师或媒体估计；台积电不披露以晶圆计的 CoWoS 产能。](../../../assets/charts/03-cowos-capacity-outlook-2028.svg)
+![台积电 CoWoS 年末产能估计的带区间柱状图：2023 年约每月 15k 片晶圆（13-15k），2024 年约 35k（32-40k），2025 年约 75k（65-80k），2026 年约 120k（105-130k），2027 年预计 170-230k，2028 年预计 220-260k，约为 2023 年底的 16 倍。所有数字均为分析师或媒体估计；台积电不披露以晶圆计的 CoWoS 产能。](../../../assets/charts/03-cowos-capacity-outlook-2028.svg)
 
 > [!TIP]
-> **算例 —— 晶圆数不等于封装数。** CoWoS 产能可能大致翻倍，从约 120–130k 片（2026 年底）增至每月约 260k 片晶圆（2028 年）[[S3002]](../../../sources/bibliography.md#s3002)。但一片 300 mm 晶圆可容纳约 11–16 个 Rubin 封装，而四裸片 Rubin Ultra 级封装仅约 4–6 个（本资料库估计）[[S3000]](../../../sources/bibliography.md#s3000)。如果产出转向 Ultra 级封装，两倍的晶圆产出的 GPU 数量大致持平甚至更少（🔴），这就是为什么即便产能增长，更大的封装仍会让封装产能保持紧张。
+> **算例 —— 晶圆数不等于封装数。** CoWoS 产能可能大致翻倍，从约 120–130k 片（2026 年底）增至每月约 220–260k 片晶圆（2028 年）[[S3002]](../../../sources/bibliography.md#s3002)[[S92262]](../../../sources/bibliography.md#s92262)。但一片 300 mm 晶圆可容纳约 11–16 个 Rubin 封装，而四裸片 Rubin Ultra 级封装仅约 4–6 个（本资料库估计）[[S3000]](../../../sources/bibliography.md#s3000)。如果产出转向 Ultra 级封装，两倍的晶圆产出的 GPU 数量大致持平甚至更少（🔴），这就是为什么即便产能增长，更大的封装仍会让封装产能保持紧张。
 
 ## HBM4 到 HBM4E：带宽从何而来
 
@@ -103,10 +103,10 @@ gantt
 ## 哪些因素会改变格局
 
 - **HBM4E 的速率与良率。** 若再像 Rubin 那样未达预期，AMD 将再获得一个带宽卖点；若爬坡顺利，英伟达将凭借 Rubin Ultra 恢复领先。
-- **三星的份额。** 预测称到 2026 年 Q4 其份额将接近 40% [[S3501]](../../../sources/bibliography.md#s3501)；如果这部分产能向 AMD 倾斜 [[S3512]](../../../sources/bibliography.md#s3512)，英伟达的多源采购优势将缩小。据报道，三星 HBM4 营收环比增至 3 倍以上 🟡 [[S91064]](../../../sources/bibliography.md#s91064)。
-- **CoWoS 供应超过需求。** 预计到 2026 年底缺口将从约 20% 收窄至约 10% [[S3505]](../../../sources/bibliography.md#s3505)；凯基证券（KGI）预计 2027 年英伟达与博通各增加约 100k 片晶圆 [[S3001]](../../../sources/bibliography.md#s3001)；据报道台积电正考虑把 CoWoS 价格最多上调 20% 🟡 [[S91067]](../../../sources/bibliography.md#s91067)。封装产能充裕将削弱配额作为护城河的作用。
-- **内存价格。** 内存已约占 Vera Rubin 机架成本的 26%（估计）[[S330]](../../../sources/bibliography.md#s330)；HBM 价格进一步上涨，挤压的要么是英伟达的利润率，要么是客户的预算。两者均已显现：英伟达把 Q4 FY2027 毛利率指引定为 71–72%，部分归因于内存成本 [[S91001]](../../../sources/bibliography.md#s91001)；据报道戴尔、慧与、联想与超微正要求交货时在合同价基础上加价 25–45% 🟡 [[S91065]](../../../sources/bibliography.md#s91065)。
-- **中国。** 长鑫存储（CXMT）计划于 2027 年扩产 [HBM3E](../../glossary.md#hbm3e) [[S3516]](../../../sources/bibliography.md#s3516)；华为的目标是到 2028 年达到 14.4 TB/s [[S163]](../../../sources/bibliography.md#s163)。
+- **三星的份额。** 2026 年 Q3 三星占 HBM 收入的 35%，SK 海力士为 44% 🟡 [[S92225]](../../../sources/bibliography.md#s92225)；预测称到 2026 年 Q4 其份额将接近 40% [[S3501]](../../../sources/bibliography.md#s3501)，Counterpoint 预计三星将以 40% 领跑 2027 年出货量 🟡 [[S92224]](../../../sources/bibliography.md#s92224)；如果这部分产能向 AMD 倾斜 [[S3512]](../../../sources/bibliography.md#s3512)，英伟达的多源采购优势将缩小。据报道，三星 HBM4 营收环比增至 3 倍以上 🟡 [[S91064]](../../../sources/bibliography.md#s91064)。
+- **CoWoS 供应超过需求。** 预计到 2026 年底缺口将从约 20% 收窄至约 10% [[S3505]](../../../sources/bibliography.md#s3505)；凯基证券（KGI）预计 2027 年英伟达与博通各增加约 100k 片晶圆 [[S3001]](../../../sources/bibliography.md#s3001)；摩根大通（JPMorgan）于 12 月下调了 2026–28 年的需求预测 🟡 [[S92262]](../../../sources/bibliography.md#s92262)；据报道台积电正考虑把 CoWoS 价格最多上调 20% 🟡 [[S91067]](../../../sources/bibliography.md#s91067)。封装产能充裕将削弱配额作为护城河的作用。
+- **内存价格。** 内存已约占 Vera Rubin 机架成本的 26%（估计）[[S330]](../../../sources/bibliography.md#s330)；HBM 价格进一步上涨，挤压的要么是英伟达的利润率，要么是客户的预算。两者均已显现：英伟达把 Q4 FY2027 毛利率指引定为 71–72%，部分归因于内存成本 [[S91001]](../../../sources/bibliography.md#s91001)；据报道戴尔、慧与、联想与超微正要求交货时在合同价基础上加价 25–45% 🟡 [[S91065]](../../../sources/bibliography.md#s91065)。TrendForce 目前预计常规 DRAM 合约价在 2027 年 Q1 仅上涨 3–8%，下半年大致持平 🟡 [[S92229]](../../../sources/bibliography.md#s92229)，但美光 2027 年的 HBM 已按固定价格售罄 [[S92221]](../../../sources/bibliography.md#s92221)。
+- **中国。** 据报道，长鑫存储（CXMT）已于 11 月开始生产 [HBM3E](../../glossary.md#hbm3e)，良率约 40% 🟡 [[S92130]](../../../sources/bibliography.md#s92130)；华为的目标是到 2028 年达到 14.4 TB/s [[S163]](../../../sources/bibliography.md#s163)。
 
 **[Q7 · 路线图与变数]** 只有当 1 TB 的 Rubin Ultra 如期按公布规格出货时，英伟达的路线图才能在 2027 年夺回容量领先；更大的变数在于封装与 HBM 供应是否不再稀缺。
 
@@ -158,7 +158,6 @@ gantt
 - [**S3508**](../../../sources/bibliography.md#s3508) Tiger Brokers (iTiger), *TSMC's advanced packaging timeline shifts: CoWoS gains extended lifespan, next-gen CoPoS delayed until late 2030*, 2026. [Link](https://www.itiger.com/news/1179706576)
 - [**S3510**](../../../sources/bibliography.md#s3510) AI Weekly, *TSMC mulls up to 20% CoWoS hike and 2027 wafer price rise*, 2026. [Link](https://aiweekly.co/alerts/tsmc-mulls-up-to-20-cowos-hike-and-2027-wafer-price-rise)
 - [**S3512**](../../../sources/bibliography.md#s3512) Asia Economy (Asiae), *Samsung Electronics to prioritize HBM4 supply for AMD AI accelerators*, 2026-03-18. [Link](https://view.asiae.co.kr/en/article/2026031817142143855)
-- [**S3516**](../../../sources/bibliography.md#s3516) Korea JoongAng Daily, *China's CXMT begins HBM3E production as chip battle with Korean powerhouses widens*, 2026-08. [Link](https://www.koreajoongangdaily.com/business/chinas-cxmt-begins-hbm3e-production-as-chip-battle-with-korean-powerhouses-widens/12854260)
 - [**S3520**](../../../sources/bibliography.md#s3520) Silicon Analysts, *TrendForce: 2027 HBM blended ASP to jump 121% as HBM4/HBM4E mix shifts*, 2026-10-06. [Link](https://siliconanalysts.com/market/trendforce-2027-hbm-blended-asp-to-jump-121-as-hbm4-hbm4e-mix-shifts-2026-10-06)
 - [**S3528**](../../../sources/bibliography.md#s3528) TrendForce, *SK hynix reportedly pulls forward HBM4E sample timeline, eyeing June-July shipments to key customers*, 2026-06-15. [Link](https://www.trendforce.com/news/2026/06/15/news-sk-hynix-reportedly-pulls-forward-hbm4e-sample-timeline-eyeing-june-july-shipments-to-key-customers/)
 - [**S3531**](../../../sources/bibliography.md#s3531) TrendForce, *HBM4E seen hitting 40% of 2027 market; Samsung, SK hynix reportedly aim for 1H26 completion*, 2025-11-13. [Link](https://www.trendforce.com/news/2025/11/13/news-hbm4e-seen-hitting-40-of-2027-market-samsung-sk-hynix-reportedly-aim-for-1h26-completion/)
@@ -175,3 +174,10 @@ gantt
 - [**S91064**](../../../sources/bibliography.md#s91064) Financial News (Korea), *NVIDIA Continues to Secure Long-Term Memory Supply… HBM4 Supply From Samsung and SK hynix Gains Momentum*, 2026-11-18. [Link](https://en.fnnews.com/news/202611181452113938)
 - [**S91065**](../../../sources/bibliography.md#s91065) Korea JoongAng Daily, *AI server buyers face surprise price hikes after signing contracts as chip prices rise*, 2026-11-25. [Link](https://www.koreajoongangdaily.com/business/ai-server-buyers-face-surprise-price-hikes-after-signing-contracts-as-chip-prices-rise/12986598)
 - [**S91067**](../../../sources/bibliography.md#s91067) TrendForce, *TSMC Reportedly Eyes 20% CoWoS Price Hike…*, 2026-10-27. [Link](https://www.trendforce.com/news/2026/10/27/news-tsmc-reportedly-eyes-20-cowos-price-hike-skips-equipment-price-renegotiations-amid-ai-demand-surge/)
+- [**S92085**](../../../sources/bibliography.md#s92085) TrendForce, *NVIDIA's Memory Shake-Up: Rubin Ultra Rethinks 12-Hi HBM4E for 8-Hi HBM4*, 2026-10-27. [Link](https://www.trendforce.com/news/2026/10/27/news-nvidias-memory-shake-up-rubin-ultra-rethinks-12-hi-hbm4e-for-8-hi-hbm4-rubin-gpu-bandwidth-cut-13/)
+- [**S92130**](../../../sources/bibliography.md#s92130) NeoTeo (DIGITIMES, Morgan Stanley, Reuters), *CXMT reportedly began HBM3E production in November at a 40% initial yield*, 2026-12-07. [Link](https://www.neoteo.com/en/cxmt-reportedly-began-hbm3e-production-in-november-at-a-40-initial-yield)
+- [**S92221**](../../../sources/bibliography.md#s92221) Micron Technology, *Micron fiscal Q1 2027 prepared remarks (PDF)*, 2026-12-17. [Link](https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf)
+- [**S92224**](../../../sources/bibliography.md#s92224) Counterpoint Research, *HBM 2027: Samsung to lead on shipment share*, 2026-12-21. [Link](https://counterpointresearch.com/en/insights/hbm-2027-samsung-shipment-share-lead)
+- [**S92225**](../../../sources/bibliography.md#s92225) The Korea Times, *Samsung forecast to overtake SK hynix in global HBM market in 2027*, 2026-12-21. [Link](https://www.koreatimes.co.kr/business/companies/20261221/samsung-forecast-to-overtake-sk-hynix-in-global-hbm-market-in-2027)
+- [**S92229**](../../../sources/bibliography.md#s92229) vlsi.kr, *TrendForce cuts 2027 memory demand forecast (summary of TrendForce report)*, 2026-12-21. [Link](https://www.vlsi.kr/en/trendforce-2027-memory-demand-cut-en/)
+- [**S92262**](../../../sources/bibliography.md#s92262) vlsi.kr, *JPMorgan cuts CoWoS demand estimates through 2028 (summary)*, 2026-12. [Link](https://www.vlsi.kr/en/jpmorgan-cowos-demand-cut-2028-en/)

@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/08-systems-racks-ai-factories/power-and-cooling.md "English original")为准。
 
-<sub>第 08 层 · 系统、机架与 AI 工厂 · 约 11 分钟阅读 · 最后核实：2026-11-05</sub>
+<sub>第 08 层 · 系统、机架与 AI 工厂 · 约 11 分钟阅读 · 最后核实：2026-12-23</sub>
 
 ## ⚡ 要点速览
 
@@ -85,7 +85,7 @@ flowchart LR
 
 ## 4. 电网约束与通电时间
 
-数据中心可以在几个月内建成，电力却可能需要数年（[AI 工厂](ai-factories.md)）。在美国，2018–2024 年建成的发电项目，从提交并网申请到投运的中位时间**超过四年**，而 2000–2007 年还不到两年 [[S8009]](../../../sources/bibliography.md#s8009)。Dominion 告知北弗吉尼亚的大型（>100 MW）数据中心客户，接电等待期**最长可达七年** [[S8010]](../../../sources/bibliography.md#s8010)；截至 2026 年 4 月，ERCOT 跟踪的大型负荷接入申请达**约 410 GW**，其中约 87% 来自数据中心 [[S8011]](../../../sources/bibliography.md#s8011)；PJM 预测 2024–2030 年夏季峰值负荷将增长约 32 GW，主要来自数据中心 [[S33018]](../../../sources/bibliography.md#s33018)。
+数据中心可以在几个月内建成，电力却可能需要数年（[AI 工厂](ai-factories.md)）。在美国，2018–2024 年建成的发电项目，从提交并网申请到投运的中位时间**超过四年**，而 2000–2007 年还不到两年 [[S8009]](../../../sources/bibliography.md#s8009)。Dominion 告知北弗吉尼亚的大型（>100 MW）数据中心客户，接电等待期**最长可达七年** [[S8010]](../../../sources/bibliography.md#s8010)；截至 2026 年 4 月，ERCOT 跟踪的大型负荷接入申请达**约 410 GW**，其中约 87% 来自数据中心 [[S8011]](../../../sources/bibliography.md#s8011)；PJM 预测 2024–2030 年夏季峰值负荷将增长约 32 GW，主要来自数据中心 [[S33018]](../../../sources/bibliography.md#s33018)；其 2026 年 12 月举行的 2029/2030 年度容量拍卖以价格上限出清，仍比可靠性要求少 16.3 GW [[S92278]](../../../sources/bibliography.md#s92278)。美国于 2026-12-03 签署的一项法律要求联邦监管机构就数据中心的输电成本制定规则 [[S92280]](../../../sources/bibliography.md#s92280)。
 
 建设方的应对是采用[表后（behind-the-meter）](../../glossary.md#behind-the-meter)发电，以燃料成本、审批许可和当地反对为代价换取更短的[通电时间](../../glossary.md#time-to-power)：xAI 的 Colossus 2 依靠现场燃气轮机运行，而关于其电网供电情况各方说法不一（🟡）[[S8015]](../../../sources/bibliography.md#s8015)。
 
@@ -140,3 +140,5 @@ flowchart LR
 - [**S90061**](../../../sources/bibliography.md#s90061) DatacenterDynamics, *NVIDIA prepares data center industry for 1MW racks and 800 volt DC power architectures*, 2025-10. [Link](https://www.datacenterdynamics.com/en/news/nvidia-prepares-data-center-industry-for-1mw-racks-and-800-volt-dc-power-architectures/)
 - [**S90062**](../../../sources/bibliography.md#s90062) Dell'Oro Group, *GTC 2026: moving from chip launches to infrastructure architecture*, 2026-03. [Link](https://www.delloro.com/gtc-2026-moving-from-chip-launches-to-infrastructure-architecture/)
 - [**S90063**](../../../sources/bibliography.md#s90063) Converge Digest, *The megawatt shift: NVIDIA's 800 VDC strategy*, 2026. [Link](https://convergedigest.com/the-megawatt-shift-nvidias-800-vdc-strategy/)
+- [**S92278**](../../../sources/bibliography.md#s92278) Utility Dive, *PJM auction falls 16 GW short of reliability requirement as prices hit cap*, 2026-12-22. [Link](https://www.utilitydive.com/news/pjm-auction-falls-16-gw-short-of-reliability-requirement-prices-hit-cap-ag/886687/)
+- [**S92280**](../../../sources/bibliography.md#s92280) National Law Review, *Bipartisan American Affordability and Jobs Act of 2026: key data center power and grid provisions*, 2026-12. [Link](https://natlawreview.com/article/bipartisan-american-affordability-and-jobs-act-2026-key-data-center-power-and-grid)

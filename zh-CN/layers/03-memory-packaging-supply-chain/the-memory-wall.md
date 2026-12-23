@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/03-memory-packaging-supply-chain/the-memory-wall.md "English original")为准。
 
-<sub>第 03 层 · 内存、封装与供应链 · 约 9 分钟阅读 · 最近核实：2026-12-03</sub>
+<sub>第 03 层 · 内存、封装与供应链 · 约 9 分钟阅读 · 最近核实：2026-12-23</sub>
 
 ## ⚡ 要点速览
 
@@ -46,7 +46,7 @@
 | 每颗 GPU 的 HBM 容量（GB） | 决定每颗 GPU 的用户数、每个模型所需 GPU 数 | 80 → 288 [[S33005]](../../../sources/bibliography.md#s33005) | MI455X 432；AI200 768 LPDDR [[S173]](../../../sources/bibliography.md#s173) |
 | 每 token 字节数 | 分母 | 70B FP8：约 70 GB + 每个上下文 token 约 0.16 MB [[S32006]](../../../sources/bibliography.md#s32006) | 潜在注意力将 KV 缓存削减约 93% [[S32026]](../../../sources/bibliography.md#s32026) |
 | CoWoS 晶圆数 × 每片晶圆封装数 | 把设计转化为出货 | [CoWoS](cowos-and-advanced-packaging.md) | — |
-| 承诺额 ÷ 季度营收 | 已锁定的供应 | Q3 FY2027 为 3.4 倍 🟡 [[S91005]](../../../sources/bibliography.md#s91005)[[S91001]](../../../sources/bibliography.md#s91001) | — |
+| 承诺额 ÷ 季度营收 | 已锁定的供应 | Q3 FY2027 为 3.4 倍 [[S92002]](../../../sources/bibliography.md#s92002)[[S91001]](../../../sources/bibliography.md#s91001) | — |
 
 <details>
 <summary>🔧 技术细节：批处理摊薄的是权重读取，而非 KV 缓存</summary>
@@ -121,4 +121,4 @@
 - [**S90040**](../../../sources/bibliography.md#s90040) Tom's Hardware, *HBM4 mass production delayed as Nvidia pushes memory specs higher*, 2025. [Link](https://www.tomshardware.com/tech-industry/hbm4-mass-production-delayed-as-nvidia-pushes-memory-specs-higher)
 - [**S90093**](../../../sources/bibliography.md#s90093) Tom's Hardware, *AMD takes the wraps off its Instinct MI455X AI accelerator: CDNA 5 and Helios rack-scale architecture*, 2026. [Link](https://www.tomshardware.com/pc-components/gpus/amd-takes-the-wraps-off-its-instinct-mi455x-ai-accelerator-cdna-5-and-helios-rack-scale-architecture-combine-to-take-the-fight-to-nvidia-in-the-data-center)
 - [**S91001**](../../../sources/bibliography.md#s91001) NVIDIA Newsroom, *NVIDIA Announces Financial Results for Third Quarter Fiscal 2027*, 2026-11-17. [Link](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027)
-- [**S91005**](../../../sources/bibliography.md#s91005) Carrying Value (Substack), *Nvidia's Quarter: A First Read, While We Wait for the 10-Q*, 2026-11-18. [Link](https://carryingvalue.substack.com/p/nvidias-quarter-a-first-read-while)
+- [**S92002**](../../../sources/bibliography.md#s92002) U.S. SEC (EDGAR), *NVIDIA Form 10-Q for the quarter ended October 25, 2026 (Q3 FY2027)*, 2026-12-09. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm)

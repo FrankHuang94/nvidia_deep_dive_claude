@@ -55,6 +55,7 @@ tsmc_capex,TSMC,2024,capex,29.8,USD_B,reported,S35034,"TWD conversion gives $29.
 tsmc_capex,TSMC,2025,capex,40.9,USD_B,reported,S35029,"Reported on Q4 2025 call (2026-01-15)"
 tsmc_capex,TSMC,2026,capex_guidance_mid,54.0,USD_B,confirmed,S35029,"Guidance $52-56B (Jan 2026), 'near the high end' (Apr 2026); one report says raised to $60-64B [S35030]"
 foundry_share,TSMC,2026-Q2,share_of_top10_foundry_revenue,72.5,pct,reported,S35035,"TrendForce; top-10 revenue $53.49B"
+foundry_share,TSMC,2026-Q3,share_of_top10_foundry_revenue,74,pct,reported,S92263,TrendForce; top-10 revenue $60.94B
 foundry_share,Samsung Foundry,2026-Q2,share_of_top10_foundry_revenue,5.9,pct,reported,S35035,"TrendForce"
 foundry_share,SMIC,2026-Q2,share_of_top10_foundry_revenue,5.4,pct,reported,S35035,"TrendForce"
 gpu_flops,V100 SXM2,2017,fp16_tflops_dense,125,TFLOPS,confirmed,S33010,"FP16 tensor-core peak (no lower precision supported)"

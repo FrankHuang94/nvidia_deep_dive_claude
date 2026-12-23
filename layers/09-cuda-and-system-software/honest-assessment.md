@@ -1,6 +1,6 @@
 # Honest assessment: how strong is the CUDA moat?
 
-<sub>Layer 09 · CUDA and system software · ~9 min read · Last verified: 2026-12-03</sub>
+<sub>Layer 09 · CUDA and system software · ~9 min read · Last verified: 2026-12-23</sub>
 
 ## ⚡ The Executive Take
 
@@ -25,7 +25,7 @@
 ## 2. By customer segment
 
 - **Frontier labs (2.75) and [hyperscalers](../../glossary.md#hyperscaler) (3.0)** run several stacks: Anthropic on TPU, Trainium and NVIDIA [[S653]](../../sources/bibliography.md#s653), Microsoft's Maia 200 on Copilot [[S90044]](../../sources/bibliography.md#s90044). Their exposure is research prototyping, which still starts on NVIDIA.
-- **Chinese labs (2.5)** are pushed off by export controls. DeepSeek-V4 had day-0 Ascend support [[S633]](../../sources/bibliography.md#s633), and TileLang added an Ascend 950 back end [[S9011]](../../sources/bibliography.md#s9011).
+- **Chinese labs (2.5)** are pushed off by export controls. DeepSeek-V4 had day-0 Ascend support [[S633]](../../sources/bibliography.md#s633), and TileLang added an Ascend 950 back end [[S9011]](../../sources/bibliography.md#s9011). DeepSeek says V4.1-Flash-1214 was trained jointly on NVIDIA and Ascend 950DT chips, without giving the split [[S92126]](../../sources/bibliography.md#s92126).
 - **Sovereign AI (3.75)** bought >$30B of NVIDIA systems in FY2026 (management commentary) [[S90071]](../../sources/bibliography.md#s90071) and rarely employs kernel engineers.
 - **Startups and [neoclouds](../../glossary.md#neocloud) (3.75)** switch for price on popular models (MI355X up to 29.6% cheaper per token than B200 on GLM-5 [FP8](../../glossary.md#fp8) [[S637]](../../sources/bibliography.md#s637)) but stay on NVIDIA for anything new.
 - **Enterprises (4.5) and academia (4.75)** depend on the long tail, tutorials and tools; for them the moat is close to absolute.
@@ -41,7 +41,7 @@
 | OpenAI | 6 GW AMD from MI450 [[S546]](../../sources/bibliography.md#s546); 10 GW Broadcom-built accelerators [[S174]](../../sources/bibliography.md#s174); in-house ASIC vs Rubin [[S628]](../../sources/bibliography.md#s628) | NVIDIA's ~$30B equity investment (reported) [[S90015]](../../sources/bibliography.md#s90015) |
 | Meta | MTIA 300 in production, three more generations through 2027 [[S561]](../../sources/bibliography.md#s561); rents TPUs [[S90025]](../../sources/bibliography.md#s90025) | Agreed to buy millions of NVIDIA chips (Feb 2026) [[S4006]](../../sources/bibliography.md#s4006) |
 | DeepSeek / China | Ascend ports of DeepEP and DeepGEMM [[S9009]](../../sources/bibliography.md#s9009)[[S9010]](../../sources/bibliography.md#s9010) | DeepGEMM remains a CUDA codebase [[S9010]](../../sources/bibliography.md#s9010) |
-| AMD software | Native in vLLM and SGLang [[S580]](../../sources/bibliography.md#s580)[[S582]](../../sources/bibliography.md#s582); MiniMax-M3 disaggregation on day 0 [[S627]](../../sources/bibliography.md#s627) | B200 ~5× MI355X on DeepSeek-V4 after 26 days [[S631]](../../sources/bibliography.md#s631); NVIDIA up to 5× cheaper per token on agentic GLM 5.3 [[S636]](../../sources/bibliography.md#s636) |
+| AMD software | Native in vLLM and SGLang [[S580]](../../sources/bibliography.md#s580)[[S582]](../../sources/bibliography.md#s582); MiniMax-M3 disaggregation on day 0 [[S627]](../../sources/bibliography.md#s627); MI355X in Blackwell's range on DeepSeek V4.1 Flash after ROCm updates 🟡 [[S92163]](../../sources/bibliography.md#s92163) | B200 ~5× MI355X on DeepSeek-V4 after 26 days [[S631]](../../sources/bibliography.md#s631); NVIDIA up to 5× cheaper per token on agentic GLM 5.3 [[S636]](../../sources/bibliography.md#s636); GB300 NVL72 ~2.9× MI355X on Kimi K3.1 Pro 🟡 [[S92164]](../../sources/bibliography.md#s92164) |
 | Google TPU | ~18% cheaper per token than B200 on Qwen3.5 [[S625]](../../sources/bibliography.md#s625); sold into customer datacenters [[S90027]](../../sources/bibliography.md#s90027) | Framework breadth 14/36 vs CUDA 36/36 [[S577]](../../sources/bibliography.md#s577)[[S587]](../../sources/bibliography.md#s587) |
 
 > [!WARNING]
@@ -119,3 +119,6 @@
 - [**S91001**](../../sources/bibliography.md#s91001) NVIDIA Newsroom, *NVIDIA Announces Financial Results for Third Quarter Fiscal 2027*, 2026-11-17. [Link](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027)
 - [**S91002**](../../sources/bibliography.md#s91002) U.S. SEC (EDGAR), *NVIDIA Form 8-K exhibit: Q3 FY2027 press release*, 2026-11-17. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000088/q3fy27pr.htm)
 - [**S91096**](../../sources/bibliography.md#s91096) U.S. SEC (EDGAR), *Anthropic, PBC Form S-1/A (Amendment No. 3)*, 2026-11-17. [Link](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm)
+- [**S92126**](../../sources/bibliography.md#s92126) DeepSeek, *DeepSeek API changelog: V4.1-Flash-1214*, 2026-12-14. [Link](https://api-docs.deepseek.com/updates)
+- [**S92163**](../../sources/bibliography.md#s92163) KuCoin News, *AMD MI355X Efficiency Surpasses 2.6x in 2 Months on AA-AgentPerf*, 2026-12. [Link](https://www.kucoin.com/news/flash/amd-mi355x-efficiency-surpasses-2-6x-in-2-months-on-aa-agentperf)
+- [**S92164**](../../sources/bibliography.md#s92164) OrcaRouter, *Kimi K3.1 Pro on AA-AgentPerf: GB300 Leads the Three Systems*, 2026-12-22. [Link](https://www.orcarouter.ai/blog/kimi-k3-1-pro-agentperf-gb300-mi355x-sn50)

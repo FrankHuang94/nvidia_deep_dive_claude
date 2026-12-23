@@ -3,16 +3,16 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/12-orchestration-and-cloud-services/index.md "English original")为准。
 
-<sub>第 12 层（共 12 层）· 调度器、AI 工厂运营软件，以及出租英伟达系统的 GPU 云 · 约 6 分钟阅读 · 最后核实：2026-12-03</sub>
+<sub>第 12 层（共 12 层）· 调度器、AI 工厂运营软件，以及出租英伟达系统的 GPU 云 · 约 6 分钟阅读 · 最后核实：2026-12-23</sub>
 
 ## ⚡ 要点速览
 
 - **本层把机架变成有效且有人付费的 [GPU 小时](../../glossary.md#gpu-hour)。** 折旧约占一颗 GPU 年度成本的 81–88% [[S389]](../../../sources/bibliography.md#s389)[[S382]](../../../sources/bibliography.md#s382)，因此一颗 GB300 [NVL72](../../glossary.md#nvl72) GPU 无论忙闲，每个已安装小时的成本约为 $1.50（估计）[[S332]](../../../sources/bibliography.md#s332)[[S324]](../../../sources/bibliography.md#s324)：**利用率 30% 时每有效小时 $5.00，90% 时为 $1.67**。
 - **损失规模大且可量化。** 阿里巴巴借助碎片感知调度器，将其 155,410 颗 GPU 机群的[分配率](../../glossary.md#allocation-ratio)从 68% 提升至 93% [[S12015]](../../../sources/bibliography.md#s12015)；Meta 的 Llama 3 训练在 54 天内记录了 419 次意外中断，[模型算力利用率（MFU）](../../glossary.md#mfu)为 38–41% [[S34006]](../../../sources/bibliography.md#s34006)。
 - **英伟达买下了控制平面：** Bright Computing（2022 年）、Run:ai（约 $700M，2024 年）、[Slurm](../../glossary.md#slurm) 的开发商 SchedMD（2025 年 12 月）[[S478]](../../../sources/bibliography.md#s478)[[S476]](../../../sources/bibliography.md#s476)[[S12000]](../../../sources/bibliography.md#s12000)，并将其打包为 [Mission Control](../../glossary.md#mission-control) [[S12005]](../../../sources/bibliography.md#s12005) 及模块化的 [DSX OS](../../glossary.md#dsx-os)（2026 年）[[S12513]](../../../sources/bibliography.md#s12513)。它先开源了 [KAI Scheduler](../../glossary.md#kai-scheduler)，随后又开源了 Run:ai 本身 [[S12003]](../../../sources/bibliography.md#s12003)[[S12510]](../../../sources/bibliography.md#s12510)。
-- 🟡 **英伟达自有云转向内部：** [DGX Cloud](../../glossary.md#dgx-cloud)（2023 年）已调整为主要服务内部研究 [[S90068]](../../../sources/bibliography.md#s90068)，而 [DGX Cloud Lepton](../../glossary.md#dgx-cloud-lepton) 则把开发者导流至合作伙伴云 [[S598]](../../../sources/bibliography.md#s598)。英伟达仍持有 $29B 的云服务协议，外加 $36B 的 AI 云容量协议（2026 年 7 月）[[S407]](../../../sources/bibliography.md#s407)。
+- 🟡 **英伟达自有云转向内部：** [DGX Cloud](../../glossary.md#dgx-cloud)（2023 年）已调整为主要服务内部研究 [[S90068]](../../../sources/bibliography.md#s90068)，而 [DGX Cloud Lepton](../../glossary.md#dgx-cloud-lepton) 则把开发者导流至合作伙伴云 [[S598]](../../../sources/bibliography.md#s598)。英伟达仍持有 $28B 的云服务协议，外加 $32B 的 AI 云容量协议（2026 年 10 月）[[S92003]](../../../sources/bibliography.md#s92003)。
 - **买方正在多元化，但并不均衡：** Q3 FY2027 数据中心收入中，超大规模云厂商约占 56%（$107.6B 中的 $60.1B），高于 Q2 的约 55% [[S91002]](../../../sources/bibliography.md#s91002)[[S90011]](../../../sources/bibliography.md#s90011)[[S90013]](../../../sources/bibliography.md#s90013)；Q1 中 [ACIE](../../glossary.md#acie) 与超大规模云厂商大致持平，Q2 区域性[新兴云服务商（neocloud）](../../glossary.md#neocloud)环比增长 35% [[S90071]](../../../sources/bibliography.md#s90071)。仅 CoreWeave 一家就运营约 1.5 GW [[S12010]](../../../sources/bibliography.md#s12010)。
-- **弱点与最强挑战者：** [超大规模云厂商](../../glossary.md#hyperscaler)掌握客户、云控制平面以及自研芯片（TPU、Trainium、Maia）[[S90026]](../../../sources/bibliography.md#s90026)[[S90035]](../../../sources/bibliography.md#s90035)[[S90044]](../../../sources/bibliography.md#s90044)。编排软件免费或开源，英伟达只能间接从中获益，而其兜底承诺又将自身与新兴云服务商的利用率绑在一起。
+- **弱点与最强挑战者：** [超大规模云厂商](../../glossary.md#hyperscaler)掌握客户、云控制平面以及自研芯片（TPU、Trainium、Maia）[[S90026]](../../../sources/bibliography.md#s90026)[[S90035]](../../../sources/bibliography.md#s90035)[[S90044]](../../../sources/bibliography.md#s90044)。编排软件免费或开源，英伟达只能间接从中获益，而其兜底承诺又将自身与新兴云服务商的利用率绑在一起。自 2026-12-10 起它更进一步：“区域性”云服务商只能以英伟达保留所有权的系统形式获得 Vera Rubin [[S92017]](../../../sources/bibliography.md#s92017)，但适用范围尚不明确 🔴 [[S92052]](../../../sources/bibliography.md#s92052)。
 
 ![每有效 GPU 小时估计成本随利用率变化的折线图。一颗 GB300 NVL72 GPU 每个已安装小时约 $1.50（资本开支 $70K，含网络与存储，6 年寿命，电力 $0.17/h），因此利用率 30% 时每有效小时 $5.00，60% 时 $2.50，90% 时 $1.67；若按 5 年寿命则为 $5.88、$2.94 和 $1.96。Vera Rubin NVL72（每已安装小时约 $2.89）分别为 $9.65、$4.82 和 $3.22；DGX H200 每已安装小时约 $1.54。每有效小时成本与 1/利用率成正比。](../../../assets/charts/12-cost-per-useful-gpu-hour.svg)
 
@@ -83,8 +83,8 @@ mindmap
 | Q4 | 优势来源？ | 调度器、遥测与硬件的一体化，加上资本与供货分配能力，而非授权收入 | [发展历程与构建方式](history-and-how-built.md) |
 | Q5 | 最强挑战者？ | 超大规模云厂商：它们掌握客户、控制平面以及自研加速器 | [竞争格局](competition.md) |
 | Q6 | 复制成本？ | 调度器很便宜（开源）；但英伟达集供货分配、资本与软件覆盖面于一身的组合难以复制 | [发展历程与构建方式](history-and-how-built.md) |
-| Q7 | 路线图？ | DSX OS、开源 Run:ai、针对 Vera Rubin 调优的 Slurm、Lepton 扩张；关注新兴云服务商融资与超大规模云厂商自研芯片 | [路线图](roadmap.md) |
-| Q8 | 价值池与并购？ | 租赁利润归云厂商；英伟达通过股权、兜底承诺和市场平台参与；补强型收购：Run:ai、SchedMD、Lepton | [价值链与企业发展视角](value-chain-and-corp-dev.md) |
+| Q7 | 路线图？ | DSX OS、开源 Run:ai、针对 Vera Rubin 调优的 Slurm、Lepton 扩张、向区域性云服务商出租 Vera Rubin；关注新兴云服务商融资与超大规模云厂商自研芯片 | [路线图](roadmap.md) |
+| Q8 | 价值池与并购？ | 租赁利润归云厂商；英伟达通过股权、兜底承诺、市场平台以及 2026 年 12 月起的租赁参与；补强型收购：Run:ai、SchedMD、Lepton | [价值链与企业发展视角](value-chain-and-corp-dev.md) |
 
 ## 本层页面
 
@@ -112,7 +112,7 @@ mindmap
 ## 🎯 企业发展视角
 
 1. **软件是利用率杠杆，而非收入来源：** 英伟达以约 $700M 收购 Run:ai [[S479]](../../../sources/bibliography.md#s479)，随后将其开源 [[S12510]](../../../sources/bibliography.md#s12510)；价值在于释放的 GPU 小时和成为默认选项的地位。
-2. **英伟达如今是云交易对手方：** 约 $65B 的云承诺（2026 年 7 月）[[S407]](../../../sources/bibliography.md#s407)使新兴云服务商的利用率成为英伟达自身的风险；对新兴云服务商合作伙伴的尽职调查应据此进行。
+2. **英伟达如今是云交易对手方：** 约 $60B 的云承诺（2026 年 10 月）[[S92003]](../../../sources/bibliography.md#s92003)使新兴云服务商的利用率成为英伟达自身的风险；对新兴云服务商合作伙伴的尽职调查应据此进行。
 3. **对超大规模云厂商的依赖是结构性问题：** 最大的买方正在自研芯片和控制平面；英伟达的应对是把需求分散到主权客户与新兴云服务商 [[S90071]](../../../sources/bibliography.md#s90071)。
 4. **高通的问题（仅基于公开信息）：** 对于 AI200/AI250 等推理机架 [[S90028]](../../../sources/bibliography.md#s90028)，规模化路径应经由超大规模云厂商、新兴云服务商还是主权买方？哪些调度器必须率先支持它们？
 
@@ -124,7 +124,6 @@ mindmap
 - [**S332**](../../../sources/bibliography.md#s332) Tiger Brokers (iTiger), *Morgan Stanley's BOM analysis of NVIDIA's Rubin: GPU share declines; PCB, MLCC and ABF substrate values soar*, 2026-05-20. [Link](https://www.itiger.com/news/1188068712)
 - [**S382**](../../../sources/bibliography.md#s382) Microsoft via SEC EDGAR, *Microsoft Corporation Form 10-K filings (FY2021, FY2023) - property and equipment useful lives*, 2023-07-27. [Link](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000789019&type=10-K&dateb=&owner=include&count=40)
 - [**S389**](../../../sources/bibliography.md#s389) U.S. Energy Information Administration, *EIA Electric Power Monthly, Table 5.6.A: average price of electricity to ultimate customers by end-use sector*, 2025. [Link](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)
-- [**S407**](../../../sources/bibliography.md#s407) NVIDIA Corporation via SEC EDGAR, *NVIDIA Corporation Form 10-Q for quarter ended July 26, 2026*, 2026-08-28. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm)
 - [**S476**](../../../sources/bibliography.md#s476) NVIDIA Blog, *NVIDIA to Acquire GPU Orchestration Software Provider Run:ai*, 2024-04-24. [Link](https://blogs.nvidia.com/blog/runai/)
 - [**S478**](../../../sources/bibliography.md#s478) NVIDIA, *NVIDIA Blog and Newsroom acquisition announcements (Cumulus, SwiftStack, DeepMap, Bright Computing, Excelero, Shoreline, Brev.dev, OctoAI, VinBrain, Gretel, Lepton AI, CentML, SchedMD)*, 2025-12. [Link](https://blogs.nvidia.com/)
 - [**S479**](../../../sources/bibliography.md#s479) Various (press), *Reporting on NVIDIA tuck-in acquisition prices (Run:ai, Deci, Shoreline, OctoAI, Gretel, Lepton, CentML) — The Information, Calcalist, Reuters, CNBC*, 2025-06. [Link](https://www.reuters.com/technology/)
@@ -148,3 +147,6 @@ mindmap
 - [**S90068**](../../../sources/bibliography.md#s90068) Tom's Hardware, *Nvidia steps back from DGX Cloud — stops trying to compete with AWS and Azure*, 2025-09. [Link](https://www.tomshardware.com/tech-industry/nvidia-steps-back-from-dgx-cloud)
 - [**S90071**](../../../sources/bibliography.md#s90071) Crypto Briefing, *Nvidia CFO emphasizes neutral partnership with AI customers as company diversifies beyond hyperscalers*, 2026. [Link](https://cryptobriefing.com/nvidia-cfo-neutral-ai-partnership/)
 - [**S91002**](../../../sources/bibliography.md#s91002) U.S. SEC (EDGAR), *NVIDIA Form 8-K exhibit: Q3 FY2027 press release*, 2026-11-17. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000088/q3fy27pr.htm)
+- [**S92003**](../../../sources/bibliography.md#s92003) U.S. SEC (EDGAR), *NVIDIA 10-Q Q3 FY2027 - Note: Commitments and Contingencies (XBRL page R17)*, 2026-12-09. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/R17.htm)
+- [**S92017**](../../../sources/bibliography.md#s92017) GSM Global News, *Full text of Huang's statement to the House Intelligence Committee (headline shortened)*, 2026-12-10. [Link](https://gsmglobalnews.com/article/d20261210-huangintel2.html)
+- [**S92052**](../../../sources/bibliography.md#s92052) TrendForce, *NVIDIA Eyes Shift to AI Hardware Rentals for Regional Clouds: What's at Stake for Neoclouds*, 2026-12-11. [Link](https://www.trendforce.com/news/2026/12/11/news-nvidia-eyes-shift-to-ai-hardware-rentals-for-regional-clouds-whats-at-stake-for-neoclouds-and-team-green/)

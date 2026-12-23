@@ -56,7 +56,7 @@ def cloud_competitor_heatmap():
                f"{'none' if accel_lead == 0 else accel_lead} out-control its accelerators"),
         subtitle="Repo verdict for each rival vs NVIDIA's layer-12 position (DGX Cloud/Lepton, Run:ai/KAI, Slurm, DSX OS, allocation, capital)",
         alt=(f"Heatmap of {len(comps)} orchestration and cloud rivals against NVIDIA on five dimensions. AWS, Google Cloud, "
-             f"Microsoft Azure, CoreWeave and Nebius lead on customer ownership and owned capacity (CoreWeave $104B backlog, "
+             f"Microsoft Azure, CoreWeave and Nebius lead on customer ownership and owned capacity (CoreWeave $132.5B backlog, "
              f"1.5 GW active); none leads on accelerator control, where AWS Trainium and Google TPU are at parity and NVIDIA-only "
              f"neoclouds are behind; schedulers are mostly at parity; {neutral} open-source tools and marketplaces lead on "
              "hardware and cloud neutrality."),

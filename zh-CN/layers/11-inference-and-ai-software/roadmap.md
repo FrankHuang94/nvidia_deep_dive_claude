@@ -3,11 +3,11 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/11-inference-and-ai-software/roadmap.md "English original")为准。
 
-<sub>第 11 层 · 推理与 AI 软件 · 约 9 分钟阅读 · 最近核实：2026-12-03</sub>
+<sub>第 11 层 · 推理与 AI 软件 · 约 9 分钟阅读 · 最近核实：2026-12-23</sub>
 
 ## ⚡ 要点速览
 
-- **软件以月为节拍迭代：** [Dynamo](../../glossary.md#dynamo) 从开源发布（2025 年 3 月）到 1.0（2026 年 3 月），再到提供企业级支持的 1.5.1（2026 年 10 月）；[TensorRT-LLM](../../glossary.md#tensorrt-llm) 于 2025 年 9 月发布 1.0 [[S32015]](../../../sources/bibliography.md#s32015)[[S521]](../../../sources/bibliography.md#s521)[[S522]](../../../sources/bibliography.md#s522)。
+- **软件以月为节拍迭代：** [Dynamo](../../glossary.md#dynamo) 从开源发布（2025 年 3 月）到 1.0（2026 年 3 月），再到提供企业级支持的 1.5.1（2026 年 10 月）和 1.8.0（2026-12-18）；[TensorRT-LLM](../../glossary.md#tensorrt-llm) 于 2025 年 9 月发布 1.0，开源对手 [SGLang](../../glossary.md#sglang) 则于 2026-12-01 发布 1.0 [[S32015]](../../../sources/bibliography.md#s32015)[[S521]](../../../sources/bibliography.md#s521)[[S522]](../../../sources/bibliography.md#s522)[[S92061]](../../../sources/bibliography.md#s92061)。
 - **英伟达（NVIDIA）的推理硬件如今分为两档：** Vera Rubin [NVL72](../../glossary.md#nvl72)（自 2026 年第三季度起量产出货）主打吞吐量，Groq 3 LPX 机架（256 颗 [SRAM](../../glossary.md#sram) LPU，2026 年 8 月全面量产）主打快速解码；在 GTC DC（2026-12-01）上，英伟达将 LPX 定位于实时智能体安全，并宣布与 Cerebras 在分离式推理上合作 🟢 [[S90009]](../../../sources/bibliography.md#s90009)[[S114]](../../../sources/bibliography.md#s114)[[S506]](../../../sources/bibliography.md#s506)[[S91019]](../../../sources/bibliography.md#s91019)。
 - **更多解码芯片即将到来：** LP35（2027）和与 Feynman 搭配的 LP40（2028），另有报道称 Rubin CPX 将以 [HBM4](../../glossary.md#hbm4) 版本复活、用于预填充 🟡 [[S108]](../../../sources/bibliography.md#s108)[[S90004]](../../../sources/bibliography.md#s90004)[[S117]](../../../sources/bibliography.md#s117)。
 - **竞争对手同样按年度节奏推出产品：** MI455X Helios（2026）与 MI500（2027）；TPU 8i（2026 年底）与 TPU 8i Max；Maia 300（2027）与 Trainium4（2027 年下半年），AWS 的 Trainium3SR 已将解码与预填充拆开；高通（Qualcomm）AI250（2027）与 AI300（2028）[[S538]](../../../sources/bibliography.md#s538)[[S550]](../../../sources/bibliography.md#s550)[[S90046]](../../../sources/bibliography.md#s90046)[[S156]](../../../sources/bibliography.md#s156)[[S173]](../../../sources/bibliography.md#s173)[[S90060]](../../../sources/bibliography.md#s90060)[[S91085]](../../../sources/bibliography.md#s91085)[[S91077]](../../../sources/bibliography.md#s91077)。
@@ -62,15 +62,15 @@ gantt
 
 | 项目 | 时间窗口 | 状态 | 置信度 | 来源 |
 |---|---|---|---|---|
-| Dynamo 1.0 → 1.5.1（企业级支持） | 2026 年 3 月 → 10 月 | 已发布 | 🟢 | [[S90066]](../../../sources/bibliography.md#s90066)[[S521]](../../../sources/bibliography.md#s521) |
+| Dynamo 1.0 → 1.5.1（企业级支持）→ 1.8.0（可运行未经修改的引擎容器） | 2026 年 3 月 → 12 月 | 已发布 | 🟢 | [[S90066]](../../../sources/bibliography.md#s90066)[[S521]](../../../sources/bibliography.md#s521)[[S92061]](../../../sources/bibliography.md#s92061)[[S92062]](../../../sources/bibliography.md#s92062) |
 | Vera Rubin NVL72 | 2026 年第三季度出货，第四季度爬坡 | 出货中；Q3 FY2027 Rubin 收入 ~$20B | 🟢 | [[S90009]](../../../sources/bibliography.md#s90009)[[S91001]](../../../sources/bibliography.md#s91001) |
-| Groq 3 LPX（256 颗 LP30 LPU，128 GB SRAM） | 2026 年下半年 | 量产中；GTC DC 上定位于实时智能体安全 | 🟢 | [[S114]](../../../sources/bibliography.md#s114)[[S506]](../../../sources/bibliography.md#s506)[[S91019]](../../../sources/bibliography.md#s91019) |
+| Groq 3 LPX（256 颗 LP30 LPU，128 GB SRAM） | 2026 年下半年 | 已出货（2026 年 12 月）；GTC DC 上定位于实时智能体安全 | 🟢 | [[S114]](../../../sources/bibliography.md#s114)[[S506]](../../../sources/bibliography.md#s506)[[S91019]](../../../sources/bibliography.md#s91019)[[S91017]](../../../sources/bibliography.md#s91017) |
 | 与 Cerebras 在分离式推理上的合作 | 2026-12-01 宣布（GTC DC） | 已宣布 | 🟢 | [[S91019]](../../../sources/bibliography.md#s91019) |
 | Rubin CPX（预填充），改用 HBM4 重新设计 | 2027 | 推迟 / 复活 | 🟡 | [[S115]](../../../sources/bibliography.md#s115)[[S117]](../../../sources/bibliography.md#s117) |
 | Groq LP35（新增 NVFP4） | 2027 | 路线图 | 🟢 | [[S108]](../../../sources/bibliography.md#s108) |
 | Rubin Ultra，Kyber 机架 | 2027 年下半年，据报道推迟至 2028 年 | 路线图 | 🟡 | [[S90003]](../../../sources/bibliography.md#s90003)[[S502]](../../../sources/bibliography.md#s502) |
 | Feynman + LP40 LPU | 2028 | 路线图 | 🟡 | [[S90004]](../../../sources/bibliography.md#s90004)[[S109]](../../../sources/bibliography.md#s109) |
-| Hugging Face 收购交割 | 2027 年上半年 | 待审查 | 🟡 | [[S11026]](../../../sources/bibliography.md#s11026)[[S11027]](../../../sources/bibliography.md#s11027) |
+| Hugging Face 收购交割 | 2027 年上半年 | 欧盟委员会已于 2026-12-21 受理审查；获批之前不能交割 | 🟡 | [[S11026]](../../../sources/bibliography.md#s11026)[[S11027]](../../../sources/bibliography.md#s11027)[[S92038]](../../../sources/bibliography.md#s92038)[[S92069]](../../../sources/bibliography.md#s92069) |
 | Nemotron 4（开放多模态，面向长时运行智能体；Super 版率先推出） | 2027 年第一季度 | 已于 GTC DC 发布 | 🟢 | [[S91019]](../../../sources/bibliography.md#s91019) |
 | AMD Helios MI455X → MI500 | 2026 → 2027 | 出货中 / 路线图 | 🟢 | [[S538]](../../../sources/bibliography.md#s538)[[S544]](../../../sources/bibliography.md#s544) |
 | 谷歌 TPU 8i 与 TPU 8i Max（两颗 8i 裸片） | 2026 年底 | 已发布 | 🟢 | [[S550]](../../../sources/bibliography.md#s550)[[S551]](../../../sources/bibliography.md#s551)[[S91085]](../../../sources/bibliography.md#s91085) |
@@ -78,7 +78,7 @@ gantt
 | AWS Trainium4（NVLink Fusion） | 2027 年下半年（AWS 目标） | 路线图 | 🟢 | [[S156]](../../../sources/bibliography.md#s156)[[S90034]](../../../sources/bibliography.md#s90034)[[S91077]](../../../sources/bibliography.md#s91077) |
 | AWS Trainium3SR（SRAM 解码芯片，与负责预填充的 Trainium3 搭配） | 2026-12-01 宣布 | 有限预览 | 🟢 | [[S91077]](../../../sources/bibliography.md#s91077)[[S91078]](../../../sources/bibliography.md#s91078) |
 | 高通 AI200 → AI250 → AI300 | 2026 → 2027 → 2028 | 已发布；AI200 机架在 Cirrascale 上接受评估，出货未经证实 | 🟢 / 🔴 | [[S173]](../../../sources/bibliography.md#s173)[[S90060]](../../../sources/bibliography.md#s90060)[[S90028]](../../../sources/bibliography.md#s90028)[[S91039]](../../../sources/bibliography.md#s91039) |
-| llm-d 1.0（英伟达、AMD、英特尔、TPU） | 2026 年 10 月 | 已发布 | 🟢 | [[S11503]](../../../sources/bibliography.md#s11503) |
+| llm-d 1.0（英伟达、AMD、英特尔、TPU）；SGLang 1.0；vLLM 0.35.0 | 2026 年 10 月 → 12 月 | 已发布 | 🟢 | [[S11503]](../../../sources/bibliography.md#s11503)[[S92061]](../../../sources/bibliography.md#s92061) |
 
 ![各厂商单加速器内存带宽的对数坐标折线图。英伟达从 A100（2.0 TB/s，2021 年）和 H100（3.35）提升到 B200/B300（8.0）和 Rubin（2026 年规格修订后为 19.2 TB/s），Rubin Ultra 预计 2027 年达到 32 TB/s。AMD 在每一步都持平或领先：MI300X 5.3、MI355X 8.0、MI455X 23.3。谷歌 Ironwood（7.37）和微软 Maia 200（7.0）比 Rubin 低约 2.6 倍；AWS Trainium3 为 4.9，Trainium4 预计 2027 年接近 19.6；华为昇腾路线图在 2028 年达到 14.4 TB/s；高通基于 LPDDR 的 AI 100 Ultra 为 0.55 TB/s。](../../../assets/charts/11-decode-bandwidth-by-vendor.svg)
 
@@ -98,9 +98,9 @@ gantt
 
 - **开源推理服务在每种机架上实现持平。** llm-d 1.0 已能在英伟达、AMD、英特尔和 TPU 上运行 [[S11503]](../../../sources/bibliography.md#s11503)；如果 Helios 在 2027 年第二季度放量，且开源引擎在其上实现 Dynamo 级别的分离式服务，英伟达的软件领先优势将缩短到几个月 🟡 [[S624]](../../../sources/bibliography.md#s624)。
 - **某款 ASIC 公开展示超过 ~2× 的成本优势。** 目前公开的最大差距为 ~18%（Ironwood 对比 B200）[[S625]](../../../sources/bibliography.md#s625)；候选者包括 TPU 8i、Maia 300（寻求数十万颗的产量）以及 Etched 的 Sohu（据报道预订单 ~$1B）🟡 [[S550]](../../../sources/bibliography.md#s550)[[S559]](../../../sources/bibliography.md#s559)[[S2507]](../../../sources/bibliography.md#s2507)。
-- **价格下降快于成本下降。** 在质量固定的前提下，价格每年下降 9–900× [[S11525]](../../../sources/bibliography.md#s11525)；在某一工作负载上，从 H200 到 GB300，每 token 硬件成本下降 ~11× [[S621]](../../../sources/bibliography.md#s621)[[S622]](../../../sources/bibliography.md#s622)。InferenceX 的预览结果显示，在一个模型上 Vera Rubin NVL72 的每美元 token 数是 GB300 的 ~9–21×，但结果在一周内变动了 1.6–12.9× 🔴 [[S91072]](../../../sources/bibliography.md#s91072)[[S91073]](../../../sources/bibliography.md#s91073)。价格下降更快会挤压供应商；而 2026 年前沿模型的涨价（GPT-5.5 价格为 GPT-5.4 的 2×）则指向相反的方向 🟡 [[S11535]](../../../sources/bibliography.md#s11535)。
+- **价格下降快于成本下降。** 在质量固定的前提下，价格每年下降 9–900× [[S11525]](../../../sources/bibliography.md#s11525)；在某一工作负载上，从 H200 到 GB300，每 token 硬件成本下降 ~11× [[S621]](../../../sources/bibliography.md#s621)[[S622]](../../../sources/bibliography.md#s622)。InferenceX 的预览结果显示，在一个模型上 Vera Rubin NVL72 的每美元 token 数是 GB300 的 ~9–21×，但结果在一周内变动了 1.6–12.9×，截至 2026-12-23 也没有后续更新 🔴 [[S91072]](../../../sources/bibliography.md#s91072)[[S91073]](../../../sources/bibliography.md#s91073)[[S92087]](../../../sources/bibliography.md#s92087)。价格下降更快会挤压供应商；而 2026 年前沿模型的涨价（GPT-5.5 价格为 GPT-5.4 的 2×）则指向相反的方向 🟡 [[S11535]](../../../sources/bibliography.md#s11535)。
 - **英伟达直接从软件变现。** 黄仁勋提出智能体软件每 GPU 每年 ~$2,000 的设想（2026 年 10 月），低于 AI Enterprise $4,500 的标价；目前尚无价目表 🟡 [[S11016]](../../../sources/bibliography.md#s11016)[[S9515]](../../../sources/bibliography.md#s9515)。
-- **监管机构与 Hugging Face。** 若交易被否决或被附加条件，主要的模型中心将保持中立 🔴 [[S11027]](../../../sources/bibliography.md#s11027)[[S11028]](../../../sources/bibliography.md#s11028)。
+- **监管机构与 Hugging Face。** 欧盟委员会将应英伟达的请求审查这笔交易，四名美国参议员也要求美国司法部（DOJ）进行审查 [[S92038]](../../../sources/bibliography.md#s92038)[[S92039]](../../../sources/bibliography.md#s92039)[[S92069]](../../../sources/bibliography.md#s92069)。若交易被否决或被附加条件，主要的模型中心将保持中立 🔴 [[S11027]](../../../sources/bibliography.md#s11027)[[S11028]](../../../sources/bibliography.md#s11028)。
 
 ## 🎯 企业发展视角
 
@@ -163,6 +163,7 @@ gantt
 - [**S90066**](../../../sources/bibliography.md#s90066) HPCwire (NVIDIA press release), *NVIDIA enters production with Dynamo, the broadly adopted inference operating system for AI factories*, 2026-03-17. [Link](https://www.hpcwire.com/aiwire/tag/dynamo-1-0/)
 - [**S90093**](../../../sources/bibliography.md#s90093) Tom's Hardware, *AMD takes the wraps off its Instinct MI455X AI accelerator: CDNA 5 and Helios rack-scale architecture*, 2026. [Link](https://www.tomshardware.com/pc-components/gpus/amd-takes-the-wraps-off-its-instinct-mi455x-ai-accelerator-cdna-5-and-helios-rack-scale-architecture-combine-to-take-the-fight-to-nvidia-in-the-data-center)
 - [**S91001**](../../../sources/bibliography.md#s91001) NVIDIA Newsroom, *NVIDIA Announces Financial Results for Third Quarter Fiscal 2027*, 2026-11-17. [Link](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027)
+- [**S91017**](../../../sources/bibliography.md#s91017) NVIDIA Blog, *NVIDIA's Ian Buck: America's AI Factories Are Being Built at Home and Headed to Orbit*, 2026-12-01. [Link](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/)
 - [**S91019**](../../../sources/bibliography.md#s91019) AI Magazine, *NVIDIA GTC DC: Open Models, Cerebras and Agent Skills*, 2026-12-02. [Link](https://aimagazine.com/news/nvidia-gtc-dc-open-models-cerebras-and-agent-skills)
 - [**S91039**](../../../sources/bibliography.md#s91039) The Register, *Qualcomm offers test drive of its rack-scale Nvidia AI challenger*, 2026-11-17. [Link](https://www.theregister.com/systems/2026/11/19/qualcomm-offers-test-drive-of-its-rack-scale-nvidia-ai-challenger/5310966)
 - [**S91072**](../../../sources/bibliography.md#s91072) FourWeekMBA, *SemiAnalysis Preview Shows Nvidia Rubin Gains of Up to 12.9x*, 2026-11-01. [Link](https://fourweekmba.com/ai-semianalysis-preview-nvidia-rubin-sglang-gains-up-to-12-9x/)
@@ -170,3 +171,9 @@ gantt
 - [**S91077**](../../../sources/bibliography.md#s91077) Amazon, *AWS Trainium3SR AI inference chip (re:Invent 2026 explainer)*, 2026-12-01. [Link](https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip)
 - [**S91078**](../../../sources/bibliography.md#s91078) TechTimes, *Amazon Unveils Trainium3SR Inference Chip: 512 GB SRAM Per System…*, 2026-12-02. [Link](https://www.techtimes.com/articles/331998/20261202/amazon-unveils-trainium3sr-inference-chip-512-gb-sram-per-system-falls-short-ergo-model-weights.htm)
 - [**S91085**](../../../sources/bibliography.md#s91085) Google, *Introducing TPU 8tx and TPU 8i Max*, 2026-11-09. [Link](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/tpu-8i-max-and-8tx/)
+- [**S92038**](../../../sources/bibliography.md#s92038) The Brussels Times, *EU Commission takes control of NVIDIA's AI deal with Hugging Face*, 2026-12-21. [Link](https://www.brusselstimes.com/2459809/eu-commission-takes-control-of-nvidias-ai-deal-with-hugging-face)
+- [**S92039**](../../../sources/bibliography.md#s92039) Startup Fortune, *Four senators ask DOJ to scrutinize Nvidia's $12.93 billion Hugging Face deal*, 2026-12-22. [Link](https://startupfortune.com/four-senators-ask-doj-to-scrutinize-nvidias-1293-billion-hugging-face-deal/)
+- [**S92061**](../../../sources/bibliography.md#s92061) Python Package Index, *PyPI JSON release histories read on 2026-12-23 (cuda-toolkit, ai-dynamo, tensorrt-llm, vllm, sglang, megatron-core, nemo-toolkit, nixl)*, 2026-12-23. [Link](https://pypi.org/pypi/ai-dynamo/json)
+- [**S92062**](../../../sources/bibliography.md#s92062) NVIDIA Technical Blog, *Run Any Inference Engine in Its Own Container with a More Modular Dynamo*, 2026-12-18. [Link](https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/)
+- [**S92069**](../../../sources/bibliography.md#s92069) The Next Web, *EU will review NVIDIA's $12.93bn Hugging Face deal after NVIDIA asked it to*, 2026-12-21. [Link](https://thenextweb.com/news/nvidia-hugging-face-eu-review-article-4-5-referral)
+- [**S92087**](../../../sources/bibliography.md#s92087) SemiAnalysis InferenceX, *InferenceX blog index*, 2026-12-23. [Link](https://inferencex.semianalysis.com/blog)

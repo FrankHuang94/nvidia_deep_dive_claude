@@ -1,6 +1,6 @@
 # What CUDA actually is
 
-<sub>Layer 09 · CUDA and system software · ~9 min read · Last verified: 2026-11-05</sub>
+<sub>Layer 09 · CUDA and system software · ~9 min read · Last verified: 2026-12-23</sub>
 
 ## ⚡ The Executive Take
 
@@ -8,7 +8,7 @@
 - **The core idea:** a [kernel](../../glossary.md#gpu-kernel) is one recipe that thousands of cooks run at once, each on its own ingredient. An H100 keeps ~270,000 such threads resident across 132 [SMs](../../glossary.md#streaming-multiprocessor) [[S33024]](../../sources/bibliography.md#s33024)[[S2022]](../../sources/bibliography.md#s2022).
 - **PTX is the compatibility engine.** Apps ship PTX next to machine code ([SASS](../../glossary.md#sass)) so a newer driver can compile it for GPUs that did not yet exist. Code built for `sm_90a`/`sm_100a` Tensor Core features is the exception [[S9025]](../../sources/bibliography.md#s9025).
 - **Compatibility is not performance.** FlashAttention-2 used up to 73% of an A100's peak but 35% of an H100's until FA3 reached 75% [[S9002]](../../sources/bibliography.md#s9002)[[S9003]](../../sources/bibliography.md#s9003).
-- **CUDA 13.x:** 13.0 shipped in August 2025 and 13.5 on 2026-11-04 [[S523]](../../sources/bibliography.md#s523). It drops Maxwell, Pascal and Volta [[S90065]](../../sources/bibliography.md#s90065), and 13.1 added the tile-based cuTile language [[S9007]](../../sources/bibliography.md#s9007).
+- **CUDA 13.x:** 13.0 shipped in August 2025, 13.5 on 2026-11-04 [[S523]](../../sources/bibliography.md#s523) and the current 13.5.1 update on 2026-12-07 [[S92060]](../../sources/bibliography.md#s92060)[[S92061]](../../sources/bibliography.md#s92061). It drops Maxwell, Pascal and Volta [[S90065]](../../sources/bibliography.md#s90065), and 13.1 added the tile-based cuTile language [[S9007]](../../sources/bibliography.md#s9007).
 - **NVIDIA is moving CUDA into Python** (CUDA Python, cuTile, CuTe DSL) [[S9008]](../../sources/bibliography.md#s9008)[[S9030]](../../sources/bibliography.md#s9030), the layer where Triton and Mojo compete ([Erosion vectors](erosion-vectors.md)).
 
 ![Layered diagram of the CUDA software stack from top to bottom: frameworks and serving engines (PyTorch, JAX, vLLM, SGLang, TensorRT-LLM, Dynamo); kernel languages (CUDA C++, CUTLASS/CuTe DSL, cuTile, Triton, plus third-party kernels such as FlashAttention and DeepGEMM); CUDA-X libraries (cuBLAS, cuDNN, NCCL, TensorRT); the CUDA runtime and driver APIs; the compiler toolchain (nvcc to PTX to SASS in a fatbinary); the kernel-mode driver and firmware; and GPU hardware. Side panels list developer tools (Nsight, cuda-gdb), the PTX forward-compatibility promise and its sm_90a/sm_100a exception, and where rivals plug in (ROCm HIP, JAX/XLA on TPU, AWS Neuron, Triton/Mojo/TileLang).](../../assets/diagrams/09-cuda-software-stack.svg)
@@ -149,3 +149,5 @@ In eager mode, [PyTorch](../../glossary.md#pytorch) calls [cuBLAS](../../glossar
 - [**S33003**](../../sources/bibliography.md#s33003) Lenovo Press, *ThinkSystem NVIDIA B200 180GB 1000W GPU product guide*, 2025. [Link](https://lenovopress.lenovo.com/lp2226-thinksystem-nvidia-b200-180gb-1000w-gpu)
 - [**S33024**](../../sources/bibliography.md#s33024) NVIDIA, *NVIDIA H100 Tensor Core GPU Architecture (whitepaper)*, 2022. [Link](https://resources.nvidia.com/en-us-tensor-core)
 - [**S90065**](../../sources/bibliography.md#s90065) Spheron, *CUDA news today: NVIDIA toolkit, AMD ROCm and AI frameworks 2026*, 2026. [Link](https://www.spheron.network/blog/cuda-news-today-nvidia-toolkit-amd-rocm-ai-frameworks-2026/)
+- [**S92060**](../../sources/bibliography.md#s92060) NVIDIA Documentation, *CUDA Toolkit 13.5 Update 1 release notes*, 2026-12. [Link](https://docs.nvidia.com/cuda/cuda-toolkit-release-notes/index.html)
+- [**S92061**](../../sources/bibliography.md#s92061) Python Package Index, *PyPI JSON release histories read on 2026-12-23 (cuda-toolkit, ai-dynamo, tensorrt-llm, vllm, sglang, megatron-core, nemo-toolkit, nixl)*, 2026-12-23. [Link](https://pypi.org/pypi/ai-dynamo/json)

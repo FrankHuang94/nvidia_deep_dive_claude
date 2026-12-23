@@ -1,12 +1,12 @@
 # CPU attach strategies across the industry
 
-<sub>Layer 04 · CPU (Grace, Vera) · ~10 min read · Last verified: 2026-12-03</sub>
+<sub>Layer 04 · CPU (Grace, Vera) · ~10 min read · Last verified: 2026-12-23</sub>
 
 ## ⚡ The Executive Take
 
 - **Four patterns pair host CPUs with accelerators:** a coherent superchip (NVIDIA Grace and Vera), an [x86](../../glossary.md#x86) host over [PCIe](../../glossary.md#pcie) (NVIDIA [HGX](../../glossary.md#hgx), AMD Helios), in-house CPU plus in-house accelerator (AWS, Google, Microsoft, Huawei), and partner CPUs over [NVLink Fusion](../../glossary.md#nvlink-fusion) (announced: Qualcomm, Fujitsu and an Intel custom Xeon, though Intel also backs the rival [UALink](../../glossary.md#ualink)) [[S90031]](../../sources/bibliography.md#s90031)[[S130]](../../sources/bibliography.md#s130).
 - **Only NVIDIA ships a coherent CPU–GPU link at rack scale:** ~450–900 GB/s per GPU over NVLink-C2C versus 128–256 GB/s for a PCIe Gen5–Gen6 x16 link [[S4019]](../../sources/bibliography.md#s4019)[[S100]](../../sources/bibliography.md#s100)[[S222]](../../sources/bibliography.md#s222).
-- **AMD competes on cores, not coherence.** Helios pairs 18 EPYC Venice CPUs (up to 256 Zen 6 cores each) with 72 MI455X GPUs, 1:4 [[S538]](../../sources/bibliography.md#s538)[[S4028]](../../sources/bibliography.md#s4028); first shipments were reported around the end of Q3 2026 🟡 [[S90020]](../../sources/bibliography.md#s90020).
+- **AMD competes on cores, not coherence.** Helios pairs 18 EPYC Venice CPUs (up to 256 Zen 6 cores each) with 72 MI455X GPUs, 1:4 [[S538]](../../sources/bibliography.md#s538)[[S4028]](../../sources/bibliography.md#s4028); AMD says production shipments began in Q3 2026, with a steep Q4 ramp 🟡 [[S92155]](../../sources/bibliography.md#s92155).
 - **[Hyperscalers](../../glossary.md#hyperscaler) keep the host thin and the CPU fleet separate.** AWS gives each Trainium3 16 host vCPUs [[S354]](../../sources/bibliography.md#s354) while selling 192-core Graviton5 instances [[S4022]](../../sources/bibliography.md#s4022)[[S4023]](../../sources/bibliography.md#s4023); Google pairs TPUs with Axion VMs and Titanium offload [[S4026]](../../sources/bibliography.md#s4026)[[S4027]](../../sources/bibliography.md#s4027); Microsoft fields 132-core Cobalt 200 beside Maia 200 [[S4024]](../../sources/bibliography.md#s4024)[[S90044]](../../sources/bibliography.md#s90044).
 - **Attach is becoming a licence.** Qualcomm and Fujitsu signed as Fusion CPU partners in May 2025, Arm added Fusion to Neoverse, and AWS says Trainium4 will support it [[S90031]](../../sources/bibliography.md#s90031)[[S90036]](../../sources/bibliography.md#s90036)[[S90034]](../../sources/bibliography.md#s90034).
 - **Qualcomm (public information only):** its announced Oryon-based Dragonfly C1000 (~250 cores, PCIe Gen7, CXL) targets AI head nodes for H2 2028 🟡 [[S4029]](../../sources/bibliography.md#s4029)[[S4030]](../../sources/bibliography.md#s4030); Qualcomm has not named the AI200 rack's host CPU in the materials reviewed [[S173]](../../sources/bibliography.md#s173).
@@ -64,11 +64,11 @@ Coherent superchips give the highest host bandwidth and one memory space ([Grace
 
 ## 2. Vendor by vendor
 
-| Vendor | Host CPU | Accelerator | CPU↔accelerator link | Ratio or host per chip | Status (2026-11) |
+| Vendor | Host CPU | Accelerator | CPU↔accelerator link | Ratio or host per chip | Status (2026-12) |
 |---|---|---|---|---|---|
 | NVIDIA racks | Grace → Vera | Blackwell → Rubin | NVLink-C2C, coherent | 1:2 | Vera H2 2026 [[S396]](../../sources/bibliography.md#s396)[[S4000]](../../sources/bibliography.md#s4000)[[S90009]](../../sources/bibliography.md#s90009) |
 | NVIDIA HGX | Xeon 6 or EPYC | B200 / B300 | PCIe Gen5 | 1:4 | Shipping [[S319]](../../sources/bibliography.md#s319)[[S179]](../../sources/bibliography.md#s179) |
-| AMD | EPYC Venice, ≤256 cores | MI455X | PCIe (Gen6 claimed) | 1:4 | ~End Q3 2026 🟡 [[S538]](../../sources/bibliography.md#s538)[[S4028]](../../sources/bibliography.md#s4028)[[S90020]](../../sources/bibliography.md#s90020) |
+| AMD | EPYC Venice, ≤256 cores | MI455X | PCIe (Gen6 claimed) | 1:4 | Production shipments since Q3 2026 🟡 [[S538]](../../sources/bibliography.md#s538)[[S4028]](../../sources/bibliography.md#s4028)[[S92155]](../../sources/bibliography.md#s92155) |
 | AWS | Graviton5 fleet, 192 cores | Trainium2/3 | Not disclosed | 12–16 vCPUs | Graviton5 GA Jun 2026 [[S4022]](../../sources/bibliography.md#s4022)[[S4023]](../../sources/bibliography.md#s4023)[[S354]](../../sources/bibliography.md#s354) |
 | Google | Axion C4A / N4A | TPU Ironwood | Not disclosed | Not disclosed | N4A GA Jan 2026 [[S182]](../../sources/bibliography.md#s182)[[S4026]](../../sources/bibliography.md#s4026)[[S547]](../../sources/bibliography.md#s547); TPU 8tx (Nov 2026) runs on 5th-gen AMD EPYC hosts [[S91085]](../../sources/bibliography.md#s91085) |
 | Microsoft | Cobalt 200, 132 cores | Maia 200 | Not disclosed | Not disclosed | VMs GA 2026-11-17 [[S4024]](../../sources/bibliography.md#s4024)[[S4025]](../../sources/bibliography.md#s4025)[[S90044]](../../sources/bibliography.md#s90044)[[S91091]](../../sources/bibliography.md#s91091) |
@@ -147,7 +147,6 @@ Verdicts are repo judgements (🔴) on the public specifications cited above.
 - [**S4030**](../../sources/bibliography.md#s4030) Counterpoint Research, *Qualcomm unveils data center roadmap at Investor Day 2026*, 2026-06. [Link](https://counterpointresearch.com/cn/reports/qualcomm-unveils-data-center-roadmap-at-investor-day-2026)
 - [**S4031**](../../sources/bibliography.md#s4031) Wccftech, *Huawei next-gen Kunpeng chips: 950 series up to 192 cores, 960 series over 256 cores*, 2025-09. [Link](https://wccftech.com/huawei-next-gen-kungpeng-chips-950-series-up-to-192-cores-q4-2026-960-series-over-256-cores-q1-2028/)
 - [**S90009**](../../sources/bibliography.md#s90009) GamesBeat, *Nvidia Vera Rubin ramps into full production for fall launch*, 2026. [Link](https://gamesbeat.com/nvidia-vera-rubin-ramps-into-full-production-for-fall-launch-again/)
-- [**S90020**](../../sources/bibliography.md#s90020) Shacknews, *AMD Helios AI rack system on track for initial shipments in Q3 2026*, 2026. [Link](https://www.shacknews.com/article/150249/amd-helios-ai-system-shipping-q3-2026)
 - [**S90028**](../../sources/bibliography.md#s90028) TechRepublic, *Qualcomm unveils AI chips to rival Nvidia, AMD*, 2025-10-27. [Link](https://techrepublic.com/article/news-qualcomm-unveils-ai-chips-to-rival-nvidia-amd)
 - [**S90031**](../../sources/bibliography.md#s90031) ServeTheHome, *NVIDIA announces NVLink Fusion bringing NVLink to third-party CPUs and accelerators*, 2025-05-19. [Link](https://www.servethehome.com/nvidia-announces-nvlink-fusion-bringing-nvlink-to-third-party-cpus-and-accelerators/nvlink-fusion-partners/)
 - [**S90034**](../../sources/bibliography.md#s90034) NAND Research, *AWS releases Trainium3, teases Trainium4*, 2025-12. [Link](https://nand-research.com/research-note-aws-releases-trainium3-teases-trainium4/4/)
@@ -155,3 +154,4 @@ Verdicts are repo judgements (🔴) on the public specifications cited above.
 - [**S90044**](../../sources/bibliography.md#s90044) eWeek, *Microsoft introduces Maia 200, its most powerful AI chip yet*, 2026-01-27. [Link](https://www.eweek.com/news/microsoft-maia-200-ai-chip/)
 - [**S91085**](../../sources/bibliography.md#s91085) Google, *Introducing TPU 8tx and TPU 8i Max*, 2026-11-09. [Link](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/tpu-8i-max-and-8tx/)
 - [**S91091**](../../sources/bibliography.md#s91091) Microsoft (Official Blog), *Ignite 2026: Building the frontier ecosystem*, 2026-11-17. [Link](https://blogs.microsoft.com/blog/2026/11/17/ignite-2026-building-the-frontier-ecosystem/)
+- [**S92155**](../../sources/bibliography.md#s92155) Investing.com, *AMD at Barclays tech conference: AI demand outruns supply*, 2026-12-09. [Link](https://www.investing.com/news/transcripts/amd-at-barclays-tech-conference-ai-demand-outruns-supply-93CH-5077160)

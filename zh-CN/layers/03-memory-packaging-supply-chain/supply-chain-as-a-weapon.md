@@ -3,12 +3,12 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/03-memory-packaging-supply-chain/supply-chain-as-a-weapon.md "English original")为准。
 
-<sub>第 03 层 · 内存、封装与供应链 · 约 8 分钟阅读 · 最近核实：2026-12-03</sub>
+<sub>第 03 层 · 内存、封装与供应链 · 约 8 分钟阅读 · 最近核实：2026-12-23</sub>
 
 ## ⚡ 要点速览
 
-- **英伟达（NVIDIA）提前买下瓶颈。** 截至 Q3 FY2027，供应与产能承诺（[采购义务](../../glossary.md#purchase-obligations)）达 $390B，较上一季度的 $279B [[S407]](../../../sources/bibliography.md#s407) 大幅上升，主要为多年期内存采购，据报道其中约 $203B 将于 FY2028 到期 🟡（依据电话会摘要；Q3 的 10-Q 尚未核对）[[S91005]](../../../sources/bibliography.md#s91005)[[S91006]](../../../sources/bibliography.md#s91006)。
-- **这一规模前所未有。** 该数字在 FY2023 末为 $4.9B，在 FY2026 末为 $95.2B [[S419]](../../../sources/bibliography.md#s419)[[S401]](../../../sources/bibliography.md#s401)，但 10-K 中的“采购义务”科目与 10-Q 中口径更宽的“供应与产能承诺”（$119B → $279B）并不严格可比 [[S90092]](../../../sources/bibliography.md#s90092)；目前约为 $115.8B 季度营收的 3.4 倍 [[S91001]](../../../sources/bibliography.md#s91001)。Q2 的 10-Q 还列示了 $29B 的云服务协议，以及 $36B 的 AI 云产能兜底承诺 [[S407]](../../../sources/bibliography.md#s407)。
+- **英伟达（NVIDIA）提前买下瓶颈。** 截至 Q3 FY2027，供应与产能承诺（[采购义务](../../glossary.md#purchase-obligations)）达 $390B，较上一季度的 $279B [[S407]](../../../sources/bibliography.md#s407) 大幅上升，主要用于内存与制造：FY2027 剩余时间到期 $69B，FY2028 到期 $203B，FY2029 到期 $92B 🟢（10-Q）[[S92002]](../../../sources/bibliography.md#s92002)[[S92003]](../../../sources/bibliography.md#s92003)。
+- **这一规模前所未有。** 该数字在 FY2023 末为 $4.9B，在 FY2026 末为 $95.2B [[S419]](../../../sources/bibliography.md#s419)[[S401]](../../../sources/bibliography.md#s401)，但 10-K 中的“采购义务”科目与 10-Q 中口径更宽的“供应与产能承诺”（$119B → $279B）并不严格可比 [[S90092]](../../../sources/bibliography.md#s90092)；目前约为 $115.8B 季度营收的 3.4 倍 [[S91001]](../../../sources/bibliography.md#s91001)。Q3 的 10-Q 列示的未来承诺总额为 $518B，其中包括 $74B 尚未起租的数据中心租约和 $28B 的云服务协议，另有最高 $118B 的担保 [[S92003]](../../../sources/bibliography.md#s92003)。
 - **一条长链把芯片变成机架。** [ODM](../../glossary.md#odm)（富士康、广达、纬创）制造板卡、托盘与机架（[L6/L10/L11](../../glossary.md#l6-l10-l11)）；[OEM](../../glossary.md#oem)（戴尔、慧与、超微）销售自有品牌系统。🟡 富士康称其占据约 40% 的 AI 服务器市场 [[S3014]](../../../sources/bibliography.md#s3014)。
 - **短缺时期，配额优势会自我强化。** 🟡 据报道，英伟达拿下了台积电（TSMC）2026 年一半以上的 [CoWoS](../../glossary.md#cowos) 产能 [[S379]](../../../sources/bibliography.md#s379)[[S3003]](../../../sources/bibliography.md#s3003)，以及 SK 海力士最大份额的[高带宽内存（HBM）](../../glossary.md#hbm)配额 [[S90041]](../../../sources/bibliography.md#s90041)；首席财务官称 FY2028 将“受供应限制” [[S90012]](../../../sources/bibliography.md#s90012)。
 - **🐻 这一杠杆是双刃剑。** 2022 年，英伟达在一个季度内计提了约 $1.34B 的存货减值 [[S433]](../../../sources/bibliography.md#s433)；2025 年的 H20 禁令则带来了 $4.5B 的存货与采购义务相关费用 [[S414]](../../../sources/bibliography.md#s414)。
@@ -20,14 +20,14 @@
 **机制。** HBM 产线、CoWoS 设备与基板工厂需要一到两年才能建成，而供应商只会针对确定的需求扩产。英伟达以不可撤销承诺的形式提供这种确定性，有时还预先支付现金（[预付款](../../glossary.md#prepayment)）。供应商获得有保障的回报；英伟达获得产出的优先认领权。**类比：** 为两年后的一场活动，交定金订下城里所有好酒店。
 
 > [!TIP]
-> **算例 —— $390B 有多大？** $115.8B 的季度营收、约 75% 的毛利率意味着季度营业成本约 $29B [[S91001]](../../../sources/bibliography.md#s91001)，因此 $390B 约相当于 13.4 个季度、约 3.3 年的当前销货成本（🔴 本资料库基于 🟡 数字的测算）[[S91005]](../../../sources/bibliography.md#s91005)。2022 年年中，$9.2B 的采购义务约为 $6.7B 季度营收的 1.4 倍 [[S420]](../../../sources/bibliography.md#s420)[[S433]](../../../sources/bibliography.md#s433)。**商业解读：** 英伟达锁定了三年以上的投入品，需求坚挺时这是护城河，否则就是一项固定负债。
+> **算例 —— $390B 有多大？** $115.8B 的季度营收、约 75% 的毛利率意味着季度营业成本约 $29B [[S91001]](../../../sources/bibliography.md#s91001)，因此 $390B 约相当于 13.4 个季度、约 3.3 年的当前销货成本（🔴 本资料库测算）[[S92002]](../../../sources/bibliography.md#s92002)。2022 年年中，$9.2B 的采购义务约为 $6.7B 季度营收的 1.4 倍 [[S420]](../../../sources/bibliography.md#s420)[[S433]](../../../sources/bibliography.md#s433)。**商业解读：** 英伟达锁定了三年以上的投入品，需求坚挺时这是护城河，否则就是一项固定负债。
 
-FY2023 期间预付供应协议余额为 $3.1–3.5B [[S420]](../../../sources/bibliography.md#s420)[[S419]](../../../sources/bibliography.md#s419)；当前余额不在本资料库的数据中。内存厂商也与其他客户签订长期协议（🟡 据报道美光 2026 年约 $22B）[[S3018]](../../../sources/bibliography.md#s3018)；英伟达只是其中规模最大的一家。2026-11-17，英伟达又出资扩充封装与基板产能：景硕（Kinsus）将把专供英伟达的 ABF 基板产能提高到 3.5 倍以上（2027 年下半年投产），矽品（SPIL）获得英伟达“数十亿美元”级资金支持的多年期扩产（至 2029 年年中约 3 倍）[[S91062]](../../../sources/bibliography.md#s91062)。
+FY2023 期间预付供应协议余额为 $3.1–3.5B [[S420]](../../../sources/bibliography.md#s420)[[S419]](../../../sources/bibliography.md#s419)；截至 Q3 FY2027，已预付 $8B [[S92002]](../../../sources/bibliography.md#s92002)。内存厂商也与其他客户签订长期协议（🟡 据报道美光 2026 年约 $22B）[[S3018]](../../../sources/bibliography.md#s3018)；英伟达只是其中规模最大的一家。2026-11-17，英伟达又出资扩充封装与基板产能：景硕（Kinsus）将把专供英伟达的 ABF 基板产能提高到 3.5 倍以上（2027 年下半年投产），矽品（SPIL）获得英伟达“数十亿美元”级资金支持的多年期扩产（至 2029 年年中约 3 倍）[[S91062]](../../../sources/bibliography.md#s91062)。
 
 <details>
 <summary>🔧 技术细节：“承诺”里有什么，以及损失如何体现</summary>
 
-该科目涵盖存货采购义务与产能预留（自 Q3 FY2026 起表述为“制造、供应与产能承诺”）[[S412]](../../../sources/bibliography.md#s412)。需求不足时就会形成费用：Q3 FY2023 约 $348M [[S421]](../../../sources/bibliography.md#s421)，Q1 FY2026 因 H20 计提 $4.5B [[S414]](../../../sources/bibliography.md#s414)。看空者把 10-K 的 $95B 到 10-Q 的 $279B 解读为六个月内接近增至三倍 [[S431]](../../../sources/bibliography.md#s431)；但二者是不同的科目，同口径的 10-Q 变化是一个季度内从 $119B 增至 $279B [[S90092]](../../../sources/bibliography.md#s90092)[[S404]](../../../sources/bibliography.md#s404)。Q3 FY2027 进一步增至 $390B 🟡 [[S91005]](../../../sources/bibliography.md#s91005)。
+该科目涵盖存货采购义务与产能预留（自 Q3 FY2026 起表述为“制造、供应与产能承诺”）[[S412]](../../../sources/bibliography.md#s412)。需求不足时就会形成费用：Q3 FY2023 约 $348M [[S421]](../../../sources/bibliography.md#s421)，Q1 FY2026 因 H20 计提 $4.5B [[S414]](../../../sources/bibliography.md#s414)。看空者把 10-K 的 $95B 到 10-Q 的 $279B 解读为六个月内接近增至三倍 [[S431]](../../../sources/bibliography.md#s431)；但二者是不同的科目，同口径的 10-Q 变化是一个季度内从 $119B 增至 $279B [[S90092]](../../../sources/bibliography.md#s90092)[[S404]](../../../sources/bibliography.md#s404)。Q3 FY2027 进一步增至 $390B [[S92002]](../../../sources/bibliography.md#s92002)。
 
 </details>
 
@@ -63,7 +63,7 @@ flowchart LR
 > [!TIP]
 > **算例 —— 一台机架上谁赚多少。** 一台 GB300 [NVL72](../../glossary.md#nvl72) 加网络约 $4.8M，其中英伟达 GPU 毛利约 $2.27M（约 47%），HBM 厂商约 $0.31M，台积电约 $0.23M，ODM 约 $0.11M（约 2%）（估计）[[S332]](../../../sources/bibliography.md#s332)[[S331]](../../../sources/bibliography.md#s331)[[S35020]](../../../sources/bibliography.md#s35020)。**商业解读：** ODM 是低利润的集成商，但能制造约 100 kW 以上液冷机架的产能本身就是稀缺资源。
 
-**交付周期。** 🟡 台积电 2026 年的 CoWoS 产能已被订满 [[S90039]](../../../sources/bibliography.md#s90039)，缺口约 20% [[S3003]](../../../sources/bibliography.md#s3003)；Rubin 的量产爬坡将持续到 2027 年上半年 [[S90009]](../../../sources/bibliography.md#s90009)[[S500]](../../../sources/bibliography.md#s500)；此前 Rubin 在首个出货季度（Q3 FY2027）即贡献约 $20B 收入 [[S91004]](../../../sources/bibliography.md#s91004)。下单晚的买家只能等待，或接受上一代产品。
+**交付周期。** 🟡 台积电 2026 年的 CoWoS 产能已被订满 [[S90039]](../../../sources/bibliography.md#s90039)，缺口约 20% [[S3003]](../../../sources/bibliography.md#s3003)；Rubin 的量产爬坡将持续到 2027 年上半年 [[S90009]](../../../sources/bibliography.md#s90009)[[S500]](../../../sources/bibliography.md#s500)；此前 Rubin 在首个出货季度（Q3 FY2027）即贡献约 $20B 收入 [[S91004]](../../../sources/bibliography.md#s91004)。据报道，11 月下旬新订单的交付周期为 B300 26–40 周、GB300 14–26 周 🟡 [[S92084]](../../../sources/bibliography.md#s92084)。下单晚的买家只能等待，或接受上一代产品。
 
 ## 为什么短缺时期的配额会巩固英伟达的地位
 
@@ -87,13 +87,13 @@ flowchart LR
 > **🐂 看多观点：** 很少有竞争对手能承诺约 $390B 或进行如此规模的预付款，而一年一代的节奏也把供应商的路线图与英伟达绑在一起。
 
 > [!WARNING]
-> **🐻 看空观点：** 承诺是固定的，需求却不是。一旦资本开支暂停、出口管制冲击或向 ASIC 的迁移加速，英伟达就会背负这些义务；而内存约占 Vera Rubin 机架成本的 26%（估计）[[S330]](../../../sources/bibliography.md#s330)[[S332]](../../../sources/bibliography.md#s332)。到 2028 年 CoWoS 产能翻倍 [[S3002]](../../../sources/bibliography.md#s3002)，配额作为武器的威力将会减弱。
+> **🐻 看空观点：** 承诺是固定的，需求却不是。一旦资本开支暂停、出口管制冲击或向 ASIC 的迁移加速，英伟达就会背负这些义务；而内存约占 Vera Rubin 机架成本的 26%（估计）[[S330]](../../../sources/bibliography.md#s330)[[S332]](../../../sources/bibliography.md#s332)。到 2028 年 CoWoS 产能接近翻倍 [[S3002]](../../../sources/bibliography.md#s3002)[[S92262]](../../../sources/bibliography.md#s92262)，配额作为武器的威力将会减弱。
 
 ## 🎯 企业发展视角
 
 1. **配额无法速成。** 挑战者需要预付款、多年采购量与联合工程开发。联合体或锚定客户的结构能否作为替代？
 2. **ODM 是可调配的弹性产能。** 富士康约 40% 的份额 [[S3014]](../../../sources/bibliography.md#s3014) 使其成为任何新加速器上市时间的守门人；与二线 ODM 合作可能是更现实的路径。
-3. **要读 10-Q，而不是新闻稿。** 承诺、预付款、云产能兜底（$36B）[[S407]](../../../sources/bibliography.md#s407)以及存货（Q3 FY2027 为 $39.7B [[S91027]](../../../sources/bibliography.md#s91027)），同时是供应实力与下行风险的领先指标。当 CoWoS 与 HBM 产能追上需求时 [[S3002]](../../../sources/bibliography.md#s3002)[[S3017]](../../../sources/bibliography.md#s3017)，配额将不再是护城河，承诺则会变成成本。
+3. **要读 10-Q，而不是新闻稿。** 承诺、预付款、担保（最高 $118B）[[S92002]](../../../sources/bibliography.md#s92002)以及存货（Q3 FY2027 为 $39.7B [[S91027]](../../../sources/bibliography.md#s91027)），同时是供应实力与下行风险的领先指标。当 CoWoS 与 HBM 产能追上需求时 [[S3002]](../../../sources/bibliography.md#s3002)[[S3017]](../../../sources/bibliography.md#s3017)，配额将不再是护城河，承诺则会变成成本。
 
 ## 📚 来源（Sources）
 
@@ -129,8 +129,10 @@ flowchart LR
 - [**S90092**](../../../sources/bibliography.md#s90092) Nasdaq (Motley Fool), *Nvidia's supply commitments more than doubled to $279 billion: here's what it does to the stock*, 2026-09. [Link](https://www.nasdaq.com/articles/nvidias-supply-commitments-more-doubled-279-billion-heres-what-it-does-stock)
 - [**S91001**](../../../sources/bibliography.md#s91001) NVIDIA Newsroom, *NVIDIA Announces Financial Results for Third Quarter Fiscal 2027*, 2026-11-17. [Link](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027)
 - [**S91004**](../../../sources/bibliography.md#s91004) Yahoo Finance, *NVIDIA (NVDA) Q3 2027 Earnings Call Transcript*, 2026-11-18. [Link](https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-q3-2027-earnings-152811353.html)
-- [**S91005**](../../../sources/bibliography.md#s91005) Carrying Value (Substack), *Nvidia's Quarter: A First Read, While We Wait for the 10-Q*, 2026-11-18. [Link](https://carryingvalue.substack.com/p/nvidias-quarter-a-first-read-while)
-- [**S91006**](../../../sources/bibliography.md#s91006) BigGo Finance, *NVIDIA Q3 FY2027 Earnings: $115.8B Revenue and Guidance (summary of call)*, 2026-11-17. [Link](https://finance.biggo.com/news/US_NVDA_2026-11-17)
 - [**S91027**](../../../sources/bibliography.md#s91027) MarketScreener (copy of NVIDIA CFO commentary) (Colette Kress), *NVIDIA: Third Quarter 2027 CFO Commentary*, 2026-11-17. [Link](https://www.marketscreener.com/news/nvidia-third-quarter-2027-cfo-commentary-ce785edcdc81f420)
 - [**S91062**](../../../sources/bibliography.md#s91062) NVIDIA Newsroom, *NVIDIA Expands Commitments With Supply Chain Partners to Support AI Infrastructure Buildout*, 2026-11-17. [Link](https://nvidianews.nvidia.com/news/nvidia-expands-commitments-with-supply-chain-partners-to-support-ai-infrastructure-buildout)
 - [**S91065**](../../../sources/bibliography.md#s91065) Korea JoongAng Daily, *AI server buyers face surprise price hikes after signing contracts as chip prices rise*, 2026-11-25. [Link](https://www.koreajoongangdaily.com/business/ai-server-buyers-face-surprise-price-hikes-after-signing-contracts-as-chip-prices-rise/12986598)
+- [**S92002**](../../../sources/bibliography.md#s92002) U.S. SEC (EDGAR), *NVIDIA Form 10-Q for the quarter ended October 25, 2026 (Q3 FY2027)*, 2026-12-09. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm)
+- [**S92003**](../../../sources/bibliography.md#s92003) U.S. SEC (EDGAR), *NVIDIA 10-Q Q3 FY2027 - Note: Commitments and Contingencies (XBRL page R17)*, 2026-12-09. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/R17.htm)
+- [**S92084**](../../../sources/bibliography.md#s92084) TrendForce, *NVIDIA B300 Lead Times Reportedly Hit 40 Weeks; RTX 60 May Face Delays as Memory Supply Tightens*, 2026-11-25. [Link](https://www.trendforce.com/news/2026-11-25/news-nvidia-b300-lead-times-reportedly-hit-40-weeks-rtx-60-may-face-delays-as-memory-supply-tightens/)
+- [**S92262**](../../../sources/bibliography.md#s92262) vlsi.kr, *JPMorgan cuts CoWoS demand estimates through 2028 (summary)*, 2026-12. [Link](https://www.vlsi.kr/en/jpmorgan-cowos-demand-cut-2028-en/)

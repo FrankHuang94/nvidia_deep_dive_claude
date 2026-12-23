@@ -3130,6 +3130,7 @@
       "S248",
       "S249",
       "S250",
+      "S92123",
       "S296"
     ],
     "kind": "data",
@@ -3141,7 +3142,7 @@
     "id": "05-scale-up-competitor-heatmap",
     "title": "5 of 6 rivals out-scale NVLink's 72-GPU domain; only AMD beats its 3.0 TB/s per GPU",
     "subtitle": "Repo verdict for each scale-up rival vs NVIDIA Vera Rubin NVL72 (NVLink 6) on five dimensions; cell = verdict letter + key fact",
-    "alt": "Heatmap of six scale-up rivals against NVIDIA's Vera Rubin NVL72 on five dimensions. On domain size 5 of 6 lead (Google TPU pods 9,216-9,600 chips, Huawei 384 to 8,192, AWS 144, UALink spec 1,024, Ethernet 512) while AMD Helios ties at 72. On bandwidth per accelerator only AMD Helios leads (3.6 vs 3.0 TB/s); Google, AWS and Huawei trail. UALink, Ethernet scale-up and AMD lead on openness. On maturity UALink, Huawei's Atlas 950 and Helios trail, while Google's optical-switched pods have run since 2021.",
+    "alt": "Heatmap of six scale-up rivals against NVIDIA's Vera Rubin NVL72 on five dimensions. On domain size 5 of 6 lead (Google TPU pods 9,216-9,600 chips, Huawei 384 to an announced 8,192, AWS 144, UALink spec 1,024, Ethernet 512) while AMD Helios ties at 72. On bandwidth per accelerator only AMD Helios leads (3.6 vs 3.0 TB/s); Google, AWS and Huawei trail. UALink, Ethernet scale-up and AMD lead on openness. On maturity UALink, Huawei's Atlas 950 and Helios trail, while Google's optical-switched pods have run since 2021.",
     "data": [
       "l05_scale_up_verdicts.csv"
     ],
@@ -3174,6 +3175,7 @@
       "S90035",
       "S248",
       "S249",
+      "S92123",
       "S340",
       "S250",
       "S567",
@@ -3232,7 +3234,7 @@
     "id": "05-scale-up-domain-size-by-vendor",
     "title": "NVIDIA's 72-GPU NVLink domain trails AWS (144), Huawei (384) and Google TPU pods (9,216) in size",
     "subtitle": "Accelerators per scale-up domain, shipping vs announced. Topologies differ (box): bigger is not automatically better",
-    "alt": "Horizontal log-scale bar chart of scale-up domain sizes: NVIDIA NVL72 72 GPUs today, Kyber NVL144 and NVL576 in 2027 and NVL1152 in 2028 (roadmap); AMD Helios 72; AWS Trn3 UltraServer 144; Huawei CloudMatrix 384 and Atlas 950 8,192 (Q4 2026); Google Ironwood 9,216 and TPU 8t 9,600 chips, though TPU pods are multi-hop tori rather than switched all-to-all; UALink 1.0 allows 1,024.",
+    "alt": "Horizontal log-scale bar chart of scale-up domain sizes: NVIDIA NVL72 72 GPUs today, Kyber NVL144 and NVL576 in 2027 and NVL1152 in 2028 (roadmap); AMD Helios 72; AWS Trn3 UltraServer 144; Huawei CloudMatrix 384 and Atlas 950 8,192 (announced, Q4 2026; its product page lists up to 1,024); Google Ironwood 9,216 and TPU 8t 9,600 chips, though TPU pods are multi-hop tori rather than switched all-to-all; UALink 1.0 allows 1,024.",
     "data": [
       "interconnect_specs.csv"
     ],
@@ -3271,6 +3273,7 @@
       "S248",
       "S249",
       "S250",
+      "S92123",
       "S239",
       "S238",
       "S235",
@@ -3288,7 +3291,7 @@
     "id": "05-scale-up-domain-vs-bandwidth",
     "title": "TPU pods are 128× larger than NVL72; NVIDIA and AMD give each GPU 3.0–3.6 TB/s",
     "subtitle": "Scale-up domain size (accelerators, log scale) vs scale-up bandwidth per accelerator (TB/s, bidirectional); marker = topology",
-    "alt": "Scatter plot of scale-up domains. Switched all-to-all designs sit at 72-384 accelerators: NVIDIA GB200 NVL72 (1.8 TB/s), Vera Rubin NVL72 (3.0 TB/s), AMD Helios (3.6 TB/s), AWS Trn3 (144 chips, 2.0 TB/s), Huawei CloudMatrix 384 (0.78 TB/s) and the roadmap Kyber NVL144 (3.6 TB/s). Torus designs reach 9,216 chips (Google Ironwood, 1.2 TB/s) and 9,600 (TPU 8t, 2.4 TB/s), and Huawei's Atlas 950 targets 8,192 at 2.0 TB/s. Eight-device meshes (MI355X, Gaudi 3) sit at 1.1-1.2 TB/s.",
+    "alt": "Scatter plot of scale-up domains. Switched all-to-all designs sit at 72-384 accelerators: NVIDIA GB200 NVL72 (1.8 TB/s), Vera Rubin NVL72 (3.0 TB/s), AMD Helios (3.6 TB/s), AWS Trn3 (144 chips, 2.0 TB/s), Huawei CloudMatrix 384 (0.78 TB/s) and the roadmap Kyber NVL144 (3.6 TB/s). Torus designs reach 9,216 chips (Google Ironwood, 1.2 TB/s) and 9,600 (TPU 8t, 2.4 TB/s), and Huawei's Atlas 950 was announced at 8,192 (its product page lists up to 1,024) at 2.0 TB/s. Eight-device meshes (MI355X, Gaudi 3) sit at 1.1-1.2 TB/s.",
     "data": [
       "interconnect_specs.csv"
     ],
@@ -3327,6 +3330,7 @@
       "S248",
       "S249",
       "S250",
+      "S92123",
       "S296"
     ],
     "kind": "data",
@@ -3385,6 +3389,7 @@
       "S248",
       "S249",
       "S250",
+      "S92123",
       "S206",
       "S213"
     ],
@@ -3805,7 +3810,7 @@
     "id": "06-networking-deal-values",
     "title": "Marvell's ~$115B Lumentum bid dwarfs Mellanox ($6.9B); NVIDIA's own laser stakes total $4B",
     "subtitle": "Disclosed or reported deal value, US$ millions (log scale), networking, optics and interconnect deals 2019–2026 (Marvell–Lumentum is pending)",
-    "alt": "Log-scale horizontal bar chart of networking deals: Marvell's all-stock bid for Lumentum at ~$115B enterprise value (announced November 2026, pending, close expected H1 2028), HPE-Juniper $14B (2024 announced), NVIDIA-Mellanox $6.9B (2019), Marvell-Celestial AI ~$3.25B upfront (2025), Qualcomm-Alphawave ~$2.4B (2025), NVIDIA's $2B stakes in each of Lumentum, Coherent and Marvell (2026), AMD-Pensando $1.9B (2022) and NVIDIA's ~$0.9B Enfabrica acquihire (2025); NVIDIA-Cumulus (2020) and Marvell-Innovium (2021) terms are not in the repo's sources.",
+    "alt": "Log-scale horizontal bar chart of networking deals: Marvell's all-stock bid for Lumentum at ~$115B enterprise value (announced November 2026, pending, closing goal end of 2027), HPE-Juniper $14B (2024 announced), NVIDIA-Mellanox $6.9B (2019), Marvell-Celestial AI ~$3.25B upfront (2025), Qualcomm-Alphawave ~$2.4B (2025), NVIDIA's $2B stakes in each of Lumentum, Coherent and Marvell (2026), AMD-Pensando $1.9B (2022) and NVIDIA's ~$0.9B Enfabrica acquihire (2025); NVIDIA-Cumulus (2020) and Marvell-Innovium (2021) terms are not in the repo's sources.",
     "data": [
       "l06_networking_deals.csv"
     ],
@@ -5043,9 +5048,9 @@
   },
   {
     "id": "08-infra-deal-values",
-    "title": "Cooling and rack-hardware deals total ~$26.1B since 2024; Aligned ($40B) is the largest",
+    "title": "Cooling and rack-hardware deals total ~$32.8B since 2024; Aligned ($40B) is the largest",
     "subtitle": "Disclosed or reported deal value, US$ millions (log scale); AI-system, cooling, rack and datacenter deals announced 2024–2026",
-    "alt": "Log-scale horizontal bar chart of rack-adjacent deals: AIP/GIP/MGX's $40B purchase of Aligned Data Centers (closed July 2026), HPE's $14B Juniper deal, Eaton's $9.5B Boyd Thermal (closed March 2026), AMD's $4.9B ZT Systems and Sanmina's up-to-$3.0B purchase of ZT's factories, Vertiv's ~$1.0B PurgeRite (plus earn-out) and $200M Great Lakes, Schneider's $850M for 75% of Motivair, and two pending cooling deals from December 2026: Samsung's $14.5B Modexus and Trane's $6.75B Baltimore Aircoil. Cooling and rack-hardware deals sum to about $26.1B.",
+    "alt": "Log-scale horizontal bar chart of rack-adjacent deals: AIP/GIP/MGX's $40B purchase of Aligned Data Centers (closed July 2026), HPE's $14B Juniper deal, Eaton's $9.5B Boyd Thermal (closed March 2026), AMD's $4.9B ZT Systems and Sanmina's up-to-$3.0B purchase of ZT's factories, Vertiv's ~$1.0B PurgeRite (plus earn-out) and $200M Great Lakes, Schneider's $850M for 75% of Motivair, and two pending cooling deals from December 2026: Samsung's $14.5B Modexus and Trane's $6.75B Baltimore Aircoil. Cooling and rack-hardware deals sum to about $32.8B.",
     "data": [
       "l08_infra_deals.csv"
     ],
@@ -6764,7 +6769,7 @@
     "id": "11-inference-deal-values",
     "title": "NVIDIA's ~$20B Groq and $12.9B Hugging Face deals dwarf Qualcomm–Modular ($3.9B)",
     "subtitle": "Disclosed or reported deal value, US$ millions (log scale), inference software and silicon deals 2023–2026",
-    "alt": "Log-scale horizontal bar chart of inference-related deals. NVIDIA: Groq licence and team (~$20,000M reported, Dec 2025), Hugging Face ($12,930M announced Sep 2026, pending, close expected H1 2027), Run:ai (~$700M, 2024), CentML (up to ~$400M incl. earn-outs, 2025), Deci (~$300M, 2024), OctoAI (~$250M, 2024). Qualcomm: Modular ($3,900M, 2026). AMD: Silo AI ($665M, 2024) plus undisclosed Nod.ai, Brium, the Untether AI team and MK1. Intel's ~$1.6B SambaNova talks did not complete; Red Hat's Neural Magic purchase was undisclosed (5 deals in total without a price).",
+    "alt": "Log-scale horizontal bar chart of inference-related deals. NVIDIA: Groq licence and team (~$20,000M reported, Dec 2025), Hugging Face ($12,930M announced Sep 2026, pending, close expected H1 2027), Poolside licence and team ($6,600M, Aug 2026), Run:ai (~$700M, 2024), CentML (up to ~$400M incl. earn-outs, 2025), Deci (~$300M, 2024), OctoAI (~$250M, 2024). Qualcomm: Modular ($3,900M, 2026). AMD: Silo AI ($665M, 2024) plus undisclosed Nod.ai, Brium, the Untether AI team and MK1. Intel's ~$1.6B SambaNova talks did not complete; Red Hat's Neural Magic purchase was undisclosed (5 deals in total without a price).",
     "data": [
       "l11_inference_deals.csv"
     ],
@@ -6780,6 +6785,7 @@
       "S11500",
       "S11027",
       "S11028",
+      "S92002",
       "S90057",
       "S9511",
       "S9514",
@@ -7156,7 +7162,7 @@
     "id": "12-cloud-competitor-heatmap",
     "title": "5 of 9 rivals own the cloud customer NVIDIA rarely bills; none out-control its accelerators",
     "subtitle": "Repo verdict for each rival vs NVIDIA's layer-12 position (DGX Cloud/Lepton, Run:ai/KAI, Slurm, DSX OS, allocation, capital)",
-    "alt": "Heatmap of 9 orchestration and cloud rivals against NVIDIA on five dimensions. AWS, Google Cloud, Microsoft Azure, CoreWeave and Nebius lead on customer ownership and owned capacity (CoreWeave $104B backlog, 1.5 GW active); none leads on accelerator control, where AWS Trainium and Google TPU are at parity and NVIDIA-only neoclouds are behind; schedulers are mostly at parity; 4 open-source tools and marketplaces lead on hardware and cloud neutrality.",
+    "alt": "Heatmap of 9 orchestration and cloud rivals against NVIDIA on five dimensions. AWS, Google Cloud, Microsoft Azure, CoreWeave and Nebius lead on customer ownership and owned capacity (CoreWeave $132.5B backlog, 1.5 GW active); none leads on accelerator control, where AWS Trainium and Google TPU are at parity and NVIDIA-only neoclouds are behind; schedulers are mostly at parity; 4 open-source tools and marketplaces lead on hardware and cloud neutrality.",
     "data": [
       "l12_competitor_verdicts.csv"
     ],
@@ -7631,11 +7637,12 @@
   },
   {
     "id": "13-customer-concentration-over-time",
-    "title": "Customers at ≥10% of revenue rose from 1 (13%) in FY2024 to 4 (61%) in Q3FY26",
+    "title": "Customers at ≥10% of revenue peaked at 61% (Q3FY26); now 3 hold 36%",
     "subtitle": "Share of revenue per disclosed direct customer, %; letters are not the same company across periods; mostly OEMs/ODMs",
-    "alt": "Stacked bar chart of NVIDIA's disclosed direct customers above 10% of revenue: 1 customer at 13% in FY2024, 3 customers at 34% in FY2025, and 4 customers totalling 61% in Q3FY26; most are OEMs/ODMs building for hyperscalers.",
+    "alt": "Stacked bar chart of NVIDIA's disclosed direct customers above 10% of revenue: 1 customer at 13% in FY2024, 3 customers at 34% in FY2025, a peak of 4 customers at 61% in Q3FY26, one customer at 16% in Q2FY27 and 3 customers totalling 36% in Q3FY27; most are OEMs/ODMs building for hyperscalers.",
     "data": [
-      "financials.csv"
+      "financials.csv",
+      "x18_customer_concentration.csv"
     ],
     "chapters": [
       "13",
@@ -7649,7 +7656,10 @@
       "S427",
       "S414",
       "S413",
-      "S412"
+      "S412",
+      "S90069",
+      "S92002",
+      "S92004"
     ],
     "kind": "data",
     "asof": "2026-12-23",
@@ -10083,6 +10093,7 @@
       "S15010",
       "S15011",
       "S239",
+      "S91088",
       "S15002",
       "S15003",
       "S561",
@@ -11294,7 +11305,9 @@
       "S15010",
       "S552",
       "S239",
+      "S91087",
       "S15011",
+      "S91088",
       "S33009",
       "S127",
       "S33002",
@@ -12284,7 +12297,7 @@
       "S405",
       "S579",
       "S9023",
-      "S2516",
+      "S92150",
       "S15501",
       "S90087",
       "S90034",
@@ -12339,6 +12352,7 @@
       "S173",
       "S90060",
       "S4030",
+      "S91039",
       "S90087",
       "S15510",
       "S15511",
@@ -12472,7 +12486,7 @@
     "id": "CS1-payback-scenarios",
     "title": "At half of networking and a 65% margin, Mellanox's $6.9B was repaid by FY2025",
     "subtitle": "Cumulative networking gross profit credited to the deal, US$ B, by fiscal year-end, three scenarios (repo model)",
-    "alt": "Line chart of cumulative networking gross profit attributed to the Mellanox deal from FY2021 to the first half of FY2027 under three repo scenarios, against the $6.9B price and the price compounded at 9% a year. Bull (100% of networking at 75% gross margin) passes the price in FY2024 and reaches about $84B; base (70% at 65%) reaches about $51B; bear (50% at 65%) passes the price in FY2025, clears the compounded hurdle in FY2026 and reaches about $37B, 5.3 times the price. FY2022-FY2023 networking revenue is not disclosed and is set to a conservative floor of $2.2B a year; gross profit is not cash flow, since networking R&D and SG&A are excluded.",
+    "alt": "Line chart of cumulative networking gross profit attributed to the Mellanox deal from FY2021 to the first nine months of FY2027 under three repo scenarios, against the $6.9B price and the price compounded at 9% a year. Bull (100% of networking at 75% gross margin) passes the price in FY2024 and reaches about $84B; base (70% at 65%) reaches about $51B; bear (50% at 65%) passes the price in FY2025, clears the compounded hurdle in FY2026 and reaches about $37B, 5.3 times the price. FY2022-FY2023 networking revenue is not disclosed and is set to a conservative floor of $2.2B a year; gross profit is not cash flow, since networking R&D and SG&A are excluded.",
     "data": [
       "cs1_deal_economics.csv",
       "financials.csv"

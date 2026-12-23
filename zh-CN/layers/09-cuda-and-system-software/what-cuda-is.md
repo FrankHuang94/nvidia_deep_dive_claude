@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/09-cuda-and-system-software/what-cuda-is.md "English original")为准。
 
-<sub>第 09 层 · CUDA 与系统软件 · 阅读约 9 分钟 · 最后核实：2026-11-05</sub>
+<sub>第 09 层 · CUDA 与系统软件 · 阅读约 9 分钟 · 最后核实：2026-12-23</sub>
 
 ## ⚡ 要点速览
 
@@ -11,7 +11,7 @@
 - **核心思想：** 一个[内核（kernel）](../../glossary.md#gpu-kernel)就是一份菜谱，由成千上万名厨师同时执行，每人处理自己的那一份食材。一颗 H100 可在 132 个[流式多处理器（SM）](../../glossary.md#streaming-multiprocessor)上同时驻留约 270,000 个这样的线程 [[S33024]](../../../sources/bibliography.md#s33024)[[S2022]](../../../sources/bibliography.md#s2022)。
 - **PTX 是兼容性引擎。** 应用程序在机器码（[SASS](../../glossary.md#sass)）旁一并附带 PTX，这样较新的驱动程序就能为发布时尚不存在的 GPU 编译它。针对 `sm_90a`/`sm_100a` 张量核心特性构建的代码是例外 [[S9025]](../../../sources/bibliography.md#s9025)。
 - **兼容不等于性能。** FlashAttention-2 在 A100 上最高可用到峰值的 73%，在 H100 上却只有 35%，直到 FA3 达到 75% [[S9002]](../../../sources/bibliography.md#s9002)[[S9003]](../../../sources/bibliography.md#s9003)。
-- **CUDA 13.x：** 13.0 于 2025 年 8 月发布，13.5 于 2026-11-04 发布 [[S523]](../../../sources/bibliography.md#s523)。它放弃了对 Maxwell、Pascal 和 Volta 的支持 [[S90065]](../../../sources/bibliography.md#s90065)，13.1 新增了基于 tile（分块）的 cuTile 语言 [[S9007]](../../../sources/bibliography.md#s9007)。
+- **CUDA 13.x：** 13.0 于 2025 年 8 月发布，13.5 于 2026-11-04 发布 [[S523]](../../../sources/bibliography.md#s523)，当前的更新版 13.5.1 于 2026-12-07 发布 [[S92060]](../../../sources/bibliography.md#s92060)[[S92061]](../../../sources/bibliography.md#s92061)。它放弃了对 Maxwell、Pascal 和 Volta 的支持 [[S90065]](../../../sources/bibliography.md#s90065)，13.1 新增了基于 tile（分块）的 cuTile 语言 [[S9007]](../../../sources/bibliography.md#s9007)。
 - **英伟达正把 CUDA 迁入 Python**（CUDA Python、cuTile、CuTe DSL）[[S9008]](../../../sources/bibliography.md#s9008)[[S9030]](../../../sources/bibliography.md#s9030)，而这正是 Triton 和 Mojo 展开竞争的层级（[侵蚀路径](erosion-vectors.md)）。
 
 ![CUDA 软件栈的分层示意图，自上而下依次为：框架与服务引擎（PyTorch、JAX、vLLM、SGLang、TensorRT-LLM、Dynamo）；内核语言（CUDA C++、CUTLASS/CuTe DSL、cuTile、Triton，以及 FlashAttention、DeepGEMM 等第三方内核）；CUDA-X 软件库（cuBLAS、cuDNN、NCCL、TensorRT）；CUDA 运行时与驱动 API；编译器工具链（nvcc 到 PTX 再到 SASS，封装于 fatbinary 中）；内核态驱动与固件；以及 GPU 硬件。侧栏列出开发者工具（Nsight、cuda-gdb）、PTX 前向兼容承诺及其 sm_90a/sm_100a 例外，以及竞争对手的接入点（ROCm HIP、TPU 上的 JAX/XLA、AWS Neuron、Triton/Mojo/TileLang）。](../../../assets/diagrams/09-cuda-software-stack.svg)
@@ -152,3 +152,5 @@ sequenceDiagram
 - [**S33003**](../../../sources/bibliography.md#s33003) Lenovo Press, *ThinkSystem NVIDIA B200 180GB 1000W GPU product guide*, 2025. [Link](https://lenovopress.lenovo.com/lp2226-thinksystem-nvidia-b200-180gb-1000w-gpu)
 - [**S33024**](../../../sources/bibliography.md#s33024) NVIDIA, *NVIDIA H100 Tensor Core GPU Architecture (whitepaper)*, 2022. [Link](https://resources.nvidia.com/en-us-tensor-core)
 - [**S90065**](../../../sources/bibliography.md#s90065) Spheron, *CUDA news today: NVIDIA toolkit, AMD ROCm and AI frameworks 2026*, 2026. [Link](https://www.spheron.network/blog/cuda-news-today-nvidia-toolkit-amd-rocm-ai-frameworks-2026/)
+- [**S92060**](../../../sources/bibliography.md#s92060) NVIDIA Documentation, *CUDA Toolkit 13.5 Update 1 release notes*, 2026-12. [Link](https://docs.nvidia.com/cuda/cuda-toolkit-release-notes/index.html)
+- [**S92061**](../../../sources/bibliography.md#s92061) Python Package Index, *PyPI JSON release histories read on 2026-12-23 (cuda-toolkit, ai-dynamo, tensorrt-llm, vllm, sglang, megatron-core, nemo-toolkit, nixl)*, 2026-12-23. [Link](https://pypi.org/pypi/ai-dynamo/json)

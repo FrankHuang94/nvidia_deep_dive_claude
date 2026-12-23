@@ -275,7 +275,7 @@ NCCL 是英伟达的集合通信库，它负责选择算法（环形、树形或
 > [!WARNING]
 > **🐻 看空观点：** 并行本质上是算法，而算法是可以迁移的。DeepSeek 通过重新设计路由和调度，在带宽受限的 H800 上不使用张量并行就训练出了前沿级 MoE 模型 [[S34007]](../../sources/bibliography.md#s34007)；谷歌在 TPU 环面链路上训练 PaLM 时完全没有使用流水线并行 [[S34021]](../../sources/bibliography.md#s34021)；而本页的每一项技术都已存在于开源框架中 [[S34004]](../../sources/bibliography.md#s34004)[[S34005]](../../sources/bibliography.md#s34005)[[S34010]](../../sources/bibliography.md#s34010)。并且从纸面数据看，英伟达已不再拥有规模最大或速度最快的纵向扩展域：AMD 的 Helios 机架通过 UALink-over-Ethernet 连接 72 块 MI455X GPU，每块最高 3.6 TB/s [[S226]](../../sources/bibliography.md#s226)，高于 NVLink 6 当前标称的 3.0 TB/s [[S33007]](../../sources/bibliography.md#s33007)；AWS 的 Trn3 UltraServer 连接 144 颗芯片 [[S242]](../../sources/bibliography.md#s242)；谷歌的 Ironwood pod 规模达到 9,216 颗芯片，尽管采用的是多跳环面结构而非单跳交换 [[S232]](../../sources/bibliography.md#s232)。如果开放的纵向扩展标准能提供相当的互连域带宽，那么在把工作映射到硬件方面的软件优势就会收窄。
 
-![对数坐标横向条形图：各厂商纵向扩展域规模：英伟达 NVL72 目前为 72 块 GPU，2027 年的 Kyber NVL144 和 NVL576 以及 2028 年的 NVL1152（路线图）；AMD Helios 72；AWS Trn3 UltraServer 144；华为 CloudMatrix 384 和 Atlas 950 8,192（2026 年 Q4）；谷歌 Ironwood 9,216 颗和 TPU 8t 9,600 颗芯片，但 TPU pod 采用多跳环面结构而非交换式全交换；UALink 1.0 允许 1,024。](../../assets/charts/05-scale-up-domain-size-by-vendor.svg)
+![对数刻度横向柱状图，展示各厂商纵向扩展域规模：英伟达 NVL72 目前为 72 颗 GPU，Kyber NVL144 与 NVL576 于 2027 年、NVL1152 于 2028 年（路线图）；AMD Helios 为 72；AWS Trn3 UltraServer 为 144；华为 CloudMatrix 为 384，Atlas 950 为 8,192（已宣布，2026 年第四季度；其产品页面列出的上限为 1,024）；谷歌 Ironwood 为 9,216、TPU 8t 为 9,600 颗芯片，但 TPU pod 是多跳环面，而非交换式全互连；UALink 1.0 允许 1,024。](../../assets/charts/05-scale-up-domain-size-by-vendor.svg)
 
 ## 与各层的关联
 

@@ -1,12 +1,12 @@
 # Libraries (CUDA-X): Roadmap
 
-<sub>Layer 10 · Libraries (CUDA-X) · ~9 min read · Last verified: 2026-12-03</sub>
+<sub>Layer 10 · Libraries (CUDA-X) · ~9 min read · Last verified: 2026-12-23</sub>
 
 ## ⚡ The Executive Take
 
 - **NVIDIA's library roadmap follows the silicon.** CUTLASS 4.8.0 and [NCCL](../../glossary.md#nccl) 2.32.3 both added initial Rubin support on 2026-09-17, about six weeks after Rubin production shipments began 🟢 [[S10010]](../../sources/bibliography.md#s10010)[[S10507]](../../sources/bibliography.md#s10507)[[S500]](../../sources/bibliography.md#s500).
 - **NCCL is turning into an inference and MoE library:** a device API and copy-engine collectives (2.28, October 2025), [GPU-initiated networking](../../glossary.md#gpu-initiated-networking), an expert-parallel package (June 2026) and a Compute Fabric Transport (2.31, August 2026) 🟢 [[S10507]](../../sources/bibliography.md#s10507).
-- **Serving software is productised:** [Dynamo](../../glossary.md#dynamo) reached 1.0 at GTC 2026, and v1.5.1 (October 2026) was its first Enterprise Support release 🟢 [[S90066]](../../sources/bibliography.md#s90066)[[S521]](../../sources/bibliography.md#s521).
+- **Serving software is productised:** [Dynamo](../../glossary.md#dynamo) reached 1.0 at GTC 2026, v1.5.1 (October 2026) was its first Enterprise Support release, and v1.8.0 followed on 2026-12-18 🟢 [[S90066]](../../sources/bibliography.md#s90066)[[S521]](../../sources/bibliography.md#s521)[[S92061]](../../sources/bibliography.md#s92061).
 - **AMD ships as often as NVIDIA but follows:** [ROCm](../../glossary.md#rocm) 7.0 (September 2025) to ROCm 10.2 (November 2026), about one release every six weeks, yet its RCCL still matched NCCL 2.27 when NCCL was at 2.29 🟢 [[S586]](../../sources/bibliography.md#s586)[[S10509]](../../sources/bibliography.md#s10509)[[S10506]](../../sources/bibliography.md#s10506)[[S91033]](../../sources/bibliography.md#s91033).
 - **Google is retiring [PyTorch](../../glossary.md#pytorch)/XLA** for a native TorchTPU stack (open-sourced October 2026; repository archived 2026-11-15), and its eighth-generation TPUs run [FP4](../../glossary.md#fp4) natively 🟢 [[S553]](../../sources/bibliography.md#s553)[[S595]](../../sources/bibliography.md#s595)[[S552]](../../sources/bibliography.md#s552).
 - **[Q7 · Roadmap & what changes the picture]** The picture changes if ports reach near-zero lag or compilers make libraries optional; it holds if NVIDIA keeps day-one support for Rubin Ultra (2027) and Feynman (2028) 🟡 [[S507]](../../sources/bibliography.md#s507)[[S90004]](../../sources/bibliography.md#s90004).
@@ -53,7 +53,7 @@ gantt
 | CUTLASS 4.8 and NCCL 2.32: initial Rubin support | Sep 2026 | shipped | 🟢 | [[S10010]](../../sources/bibliography.md#s10010)[[S10507]](../../sources/bibliography.md#s10507) |
 | CuTe DSL (Python) leaves public beta | targeted end of summer 2026; still beta in Oct 2026 | slipped | 🟡 | [[S10009]](../../sources/bibliography.md#s10009) |
 | NCCL device API, GIN, copy-engine collectives | Oct 2025 – Aug 2026 | shipped | 🟢 | [[S10507]](../../sources/bibliography.md#s10507)[[S10007]](../../sources/bibliography.md#s10007) |
-| Dynamo 1.0 to 1.5.1 (first Enterprise Support release) | Mar – Oct 2026 | shipped | 🟢 | [[S90066]](../../sources/bibliography.md#s90066)[[S521]](../../sources/bibliography.md#s521) |
+| Dynamo 1.0 to 1.8.0 (1.5.1 was the first Enterprise Support release); Megatron Core 0.21 | Mar – Dec 2026 | shipped | 🟢 | [[S90066]](../../sources/bibliography.md#s90066)[[S521]](../../sources/bibliography.md#s521)[[S92061]](../../sources/bibliography.md#s92061) |
 | CUDA-Q with NVQLink (17 quantum builders) | from Oct 2025 | rolling out | 🟢 | [[S10519]](../../sources/bibliography.md#s10519) |
 | Space Computing Platform libraries (GeoNeMo, cuGeo, cuRF) | GTC DC, 2026-12-01 | announced | 🟢 | [[S91017]](../../sources/bibliography.md#s91017)[[S91018]](../../sources/bibliography.md#s91018) |
 | Rubin Ultra library support | H2 2027 | planned; Kyber slip reported, NVIDIA denies | 🟡 | [[S507]](../../sources/bibliography.md#s507)[[S508]](../../sources/bibliography.md#s508) |
@@ -95,7 +95,7 @@ CUTLASS 4.8.0 targets Rubin as SM107 and adds [FP8](../../glossary.md#fp8) and F
 - 🟢 **NVIDIA keeps one-month day-one support** for Rubin Ultra and Feynman: the gap persists.
 
 > [!TIP]
-> **Worked example — how fast a compiler stack can switch.** Google open-sourced TorchTPU in October 2026 and will archive PyTorch/XLA on 2026-11-15, about six weeks later; [vLLM](../../glossary.md#vllm) and [SGLang](../../glossary.md#sglang) already list TorchTPU back ends [[S553]](../../sources/bibliography.md#s553)[[S595]](../../sources/bibliography.md#s595)[[S581]](../../sources/bibliography.md#s581)[[S582]](../../sources/bibliography.md#s582). A library port of comparable importance (RCCL) has needed 98–296 days per release since 2024 [[S10509]](../../sources/bibliography.md#s10509)[[S10506]](../../sources/bibliography.md#s10506). Compiler-first vendors change course in weeks; porters run months behind every release.
+> **Worked example — how fast a compiler stack can switch.** Google open-sourced TorchTPU in October 2026 and archived PyTorch/XLA on 2026-11-15, about six weeks later; [vLLM](../../glossary.md#vllm) and [SGLang](../../glossary.md#sglang) already list TorchTPU back ends [[S553]](../../sources/bibliography.md#s553)[[S595]](../../sources/bibliography.md#s595)[[S581]](../../sources/bibliography.md#s581)[[S582]](../../sources/bibliography.md#s582). A library port of comparable importance (RCCL) has needed 98–296 days per release since 2024 [[S10509]](../../sources/bibliography.md#s10509)[[S10506]](../../sources/bibliography.md#s10506). Compiler-first vendors change course in weeks; porters run months behind every release.
 
 **[Q7 · Roadmap & what changes the picture]** Through 2028 NVIDIA's roadmap is tied to annual GPU launches and to inference-era features in NCCL and Dynamo; AMD is converging on cadence but not yet on timing. The biggest swing factor is whether compilers ([XLA](../../glossary.md#xla)/TorchTPU, Triton, Mojo) take over the AI-critical kernels, which would shrink the moat to non-AI domains.
 
@@ -146,3 +146,4 @@ CUTLASS 4.8.0 targets Rubin as SM107 and adds [FP8](../../glossary.md#fp8) and F
 - [**S91018**](../../sources/bibliography.md#s91018) Yahoo Finance, *Nvidia debuts space-based AI server for orbital data centers designed with SpaceX*, 2026-12-01. [Link](https://finance.yahoo.com/technology/article/nvidia-debuts-space-based-ai-server-for-orbital-data-centers-at-gtc-dc-event-100000888.html)
 - [**S91033**](../../sources/bibliography.md#s91033) AMD (ROCm documentation), *ROCm release history*, 2026-11-18. [Link](https://rocm.docs.amd.com/en/latest/release/versions.html)
 - [**S91077**](../../sources/bibliography.md#s91077) Amazon, *AWS Trainium3SR AI inference chip (re:Invent 2026 explainer)*, 2026-12-01. [Link](https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip)
+- [**S92061**](../../sources/bibliography.md#s92061) Python Package Index, *PyPI JSON release histories read on 2026-12-23 (cuda-toolkit, ai-dynamo, tensorrt-llm, vllm, sglang, megatron-core, nemo-toolkit, nixl)*, 2026-12-23. [Link](https://pypi.org/pypi/ai-dynamo/json)

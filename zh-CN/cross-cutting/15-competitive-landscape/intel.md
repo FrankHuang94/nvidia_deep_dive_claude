@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../cross-cutting/15-competitive-landscape/intel.md "English original")为准。
 
-<sub>跨层专题 15 · 竞争格局 · 阅读约 13 分钟 · 最后核实：2026-12-03</sub>
+<sub>跨层专题 15 · 竞争格局 · 阅读约 13 分钟 · 最后核实：2026-12-23</sub>
 
 ## ⚡ 要点速览
 
@@ -12,8 +12,9 @@
   [[S15546]](../../../sources/bibliography.md#s15546)[[S564]](../../../sources/bibliography.md#s564)。
 - **重启路线是先做推理 GPU，后做机架。** Crescent Island（Xe3P，160 GB [LPDDR5X](../../glossary.md#lpddr5x)，
   风冷）将于 2026 年下半年送样，并在 OCP 2026 上更名为 GPU D-Series；首款产品 GPU D270 标称 1.5 TB/s 带宽和 1.3 PFLOPS 峰值 FP8，
-  功耗 350 W，尚无价格或正式上市日期 [[S91035]](../../../sources/bibliography.md#s91035)；机架级产品 Jaguar Shores（SK 海力士 [HBM4](../../glossary.md#hbm4)、
-  硅光子）尚无确定日期，2027 年前推出的可能性不大 🟡 [[S162]](../../../sources/bibliography.md#s162)[[S15543]](../../../sources/bibliography.md#s15543)[[S15544]](../../../sources/bibliography.md#s15544)[[S15545]](../../../sources/bibliography.md#s15545)。
+  功耗 350 W，尚无价格或正式上市日期，据报道 2027 年 Q2 量产 🟡 [[S91035]](../../../sources/bibliography.md#s91035)[[S92202]](../../../sources/bibliography.md#s92202)；机架级产品 Jaguar Shores（SK 海力士 [HBM4](../../glossary.md#hbm4)、
+  硅光子）尚无确定日期，2027 年前推出的可能性不大 🟡 [[S162]](../../../sources/bibliography.md#s162)[[S15543]](../../../sources/bibliography.md#s15543)[[S15544]](../../../sources/bibliography.md#s15544)[[S15545]](../../../sources/bibliography.md#s15545)。路透社报道，字节跳动、阿里巴巴、腾讯等公司
+  对超过 2M 颗 Crescent Island 芯片（$16–22B）作出了不具约束力的采购承诺；是否已有确定订单，各方说法不一 🟡 [[S92202]](../../../sources/bibliography.md#s92202)[[S92116]](../../../sources/bibliography.md#s92116)[[S92205]](../../../sources/bibliography.md#s92205)。
 - **其数据中心业务本质上是 CPU 业务，且已恢复增长。** 数据中心与 AI 事业部 2026 年第三季度收入 ~$7.3B
   （同比 +78%），约为英伟达（NVIDIA）最近一个季度数据中心收入（$107.6B）的 7% [[S15543]](../../../sources/bibliography.md#s15543)[[S91002]](../../../sources/bibliography.md#s91002)。按出货量计，英特尔仍占服务器
   CPU 的 54.9%，但按收入计，AMD 已占 [x86](../../glossary.md#x86) 服务器市场的 ~46% [[S4503]](../../../sources/bibliography.md#s4503)[[S4505]](../../../sources/bibliography.md#s4505)。
@@ -24,10 +25,10 @@
   而台积电 2026 年底的 CoWoS 产能为 ~130k（估计）[[S3532]](../../../sources/bibliography.md#s3532)[[S3002]](../../../sources/bibliography.md#s3002)。
 - **在[纵向扩展（scale-up）](../../glossary.md#scale-up)之争中，英特尔两边下注：** 它既是 [UALink](../../glossary.md#ualink) 董事会成员，又是通过 NVLink 连接的 x86
   合作伙伴 [[S573]](../../../sources/bibliography.md#s573)[[S130]](../../../sources/bibliography.md#s130)。美国政府（9.9%）、软银（$2B）和英伟达如今都是其股东 [[S15550]](../../../sources/bibliography.md#s15550)[[S15547]](../../../sources/bibliography.md#s15547)。
-- **本资料库判断 🔴：** 作为加速器供应商威胁较低；但作为英伟达的 x86 合作伙伴，以及西方唯一的
+- **本资料库判断 🔴：** 除非中国客户的承诺转化为订单，否则作为加速器供应商威胁较低；但作为英伟达的 x86 合作伙伴，以及西方唯一的
   先进封装第二供应来源，其重要性正在上升。
 
-![最近一个已报告季度的横向柱状图：英伟达数据中心 $107.6B（Q3 FY2027，截至 2026-10-25）；博通 AI 半导体 $16.7B（Q3 FY2026，截至 2026-08-02）；英特尔数据中心与 AI 分部 $7.3B（Q3 2026，截至 2026-09-26，主要为 Xeon CPU）；AMD 数据中心 $8.5B（Q3 2026，截至 2026-09-26，EPYC 加 Instinct）；美满电子数据中心 $2.6B（Q3 FY2027，截至 2026-10-31）。英特尔该分部约为英伟达的 7%。](../../../assets/charts/15-latest-quarter-dc-revenue.svg)
+![最近一个已报告季度的横向柱状图：英伟达数据中心 $107.6B（Q3 FY2027，截至 2026-10-25）；博通 AI 半导体 $22.3B（Q4 FY2026，截至 2026-11-01）；英特尔数据中心与 AI 分部 $7.3B（Q3 2026，截至 2026-09-26，主要为 Xeon CPU）；AMD 数据中心 $8.5B（Q3 2026，截至 2026-09-26，EPYC 加 Instinct）；美满电子数据中心 $2.6B（Q3 FY2027，截至 2026-10-31）。英特尔该分部约为英伟达的 7%。](../../../assets/charts/15-latest-quarter-dc-revenue.svg)
 
 ## 一家公司，三种角色
 
@@ -85,7 +86,7 @@ Falcon Shores，再到 Jaguar Shores）[[S2515]](../../../sources/bibliography.m
 |---|---|---|---|---|---|---|---|
 | Intel Gaudi 2 | 2022 | 96 GB HBM2E | 2.45 TB/s | 865 TFLOPS | 24 × 100 GbE，8 芯片 | 已出货 | [[S161]](../../../sources/bibliography.md#s161) |
 | Intel Gaudi 3 | 2024 | 128 GB HBM2e | 3.7 TB/s | 1,835 TFLOPS | 24 × 200 GbE，8 芯片 | 已出货 | [[S161]](../../../sources/bibliography.md#s161)[[S296]](../../../sources/bibliography.md#s296) |
-| Intel GPU D270（Crescent Island） | 2026 | 160 GB LPDDR5X | 1.5 TB/s | 1,300 TFLOPS（峰值） | PCIe 卡，350 W | 送样中；无价格或正式上市日期 | [[S162]](../../../sources/bibliography.md#s162)[[S15543]](../../../sources/bibliography.md#s15543)[[S91035]](../../../sources/bibliography.md#s91035) |
+| Intel GPU D270（Crescent Island） | 2026 | 160 GB LPDDR5X | 1.5 TB/s | 1,300 TFLOPS（峰值） | PCIe 卡，350 W | 送样中；无价格或正式上市日期；据报道 2027 年 Q2 量产 🟡 | [[S162]](../../../sources/bibliography.md#s162)[[S15543]](../../../sources/bibliography.md#s15543)[[S91035]](../../../sources/bibliography.md#s91035)[[S92202]](../../../sources/bibliography.md#s92202) |
 | Intel Jaguar Shores | 2027+ | HBM4（SK 海力士） | 未披露 | 未披露 | 机架级，光子互连 | 🟡 无日期 | [[S15544]](../../../sources/bibliography.md#s15544)[[S564]](../../../sources/bibliography.md#s564) |
 | NVIDIA H100 | 2022 | 80 GB HBM3 | 3.35 TB/s | 1,979 TFLOPS | NVLink 4，8 GPU | 已出货 | [[S33002]](../../../sources/bibliography.md#s33002) |
 | NVIDIA Rubin | 2026 | 288 GB HBM4 | 19.2 TB/s | 17,500 TFLOPS | NVLink 6，72 个封装 | 爬坡中 | [[S90006]](../../../sources/bibliography.md#s90006)[[S90009]](../../../sources/bibliography.md#s90009) |
@@ -101,7 +102,8 @@ Falcon Shores，再到 Jaguar Shores）[[S2515]](../../../sources/bibliography.m
 2026 年的计划收窄了目标。Crescent Island 是一款风冷推理卡，配备 160 GB LPDDR5X [[S162]](../../../sources/bibliography.md#s162)；作为 350 W 的 GPU D270，它标称
 1.5 TB/s 带宽（约为 Rubin 的 8%）和 1.3 PFLOPS 峰值 FP8 [[S91035]](../../../sources/bibliography.md#s91035)。这与
 高通（Qualcomm）每张 AI200 卡配备 768 GB [LPDDR](../../glossary.md#lpddr) 的“以容量换带宽”取舍如出一辙（[高通](qualcomm.md)）。
-它瞄准的是液冷和[高带宽内存（HBM）](../../glossary.md#hbm)成本构成门槛的企业推理服务器，而非前沿训练。
+它瞄准的是液冷和[高带宽内存（HBM）](../../glossary.md#hbm)成本构成门槛的企业推理服务器，而非前沿训练。据报道，其最大的需求来自中国，而英伟达对华的
+H200 出货已于 11 月结束 [[S92002]](../../../sources/bibliography.md#s92002)：12 月的这些承诺不具约束力，尚待总统签署的美国出口管制法案（S. 6088）对该芯片有何影响也不明确 🟡 [[S92202]](../../../sources/bibliography.md#s92202)[[S92116]](../../../sources/bibliography.md#s92116)。
 
 <details>
 <summary>🔧 技术细节：“机架级 + 硅光子”对 Jaguar Shores 意味着什么</summary>
@@ -124,7 +126,7 @@ x86 服务器世界里，主机是 Xeon 或 EPYC。2025 年 9 月的协议使英
 通过 NVLink 将其集成到自家平台中，同时还包括集成 RTX 小芯片的 x86 PC SoC [[S130]](../../../sources/bibliography.md#s130)[[S468]](../../../sources/bibliography.md#s468)。英特尔也被列为
 [NVLink Fusion](../../glossary.md#nvlink-fusion) 的 CPU 合作伙伴之一 [[S90031]](../../../sources/bibliography.md#s90031)。
 
-![NVLink Fusion 合作伙伴的时间线点图。2025 年 5 月 19 日发布时：联发科、美满电子和世芯（设计服务），Synopsys 和 Cadence（EDA），Astera Labs（互连），高通和富士通（CPU）。此后：英特尔 x86 CPU（2025 年 9 月）、Arm Neoverse（2025 年 11 月）、AWS Trainium4（2025 年 12 月，唯一的超大规模云厂商加速器），以及有报道但未确认的光学领域 Ayar Labs 和 Lightmatter（2026 年 6 月）。AMD、博通和谷歌缺席。](../../../assets/charts/05-nvlink-fusion-partner-timeline.svg)
+![NVLink Fusion 合作伙伴时间线点图。2025 年 5 月 19 日发布时：联发科、美满电子和世芯（设计服务），新思科技和楷登电子（EDA），Astera Labs（互连），高通和富士通（CPU）。此后：英特尔 x86 CPU（2025 年 9 月）、Arm Neoverse（2025 年 11 月）、AWS Trainium4（2025 年 12 月，唯一的超大规模云厂商加速器），以及有报道但未经确认的光学领域的 Ayar Labs 和 Lightmatter（2026 年 6 月）。2026 年 11 月，Rebellions（与 SK 电讯合作）和 d-Matrix 又带来了推理加速器。AMD、博通和谷歌缺席。](../../../assets/charts/05-nvlink-fusion-partner-timeline.svg)
 
 > [!TIP]
 > **算例 —— NVLink 对 x86 主机为何重要。** 一条 [PCIe](../../glossary.md#pcie) Gen6 x16 主机链路带宽 ~256 GB/s；Vera 的
@@ -151,8 +153,8 @@ x86 服务器世界里，主机是 Xeon 或 EPYC。2025 年 9 月的协议使英
 
 > [!TIP]
 > **算例 —— EMIB-T 作为第二供应来源有多大体量？** 机构估计，EMIB-T 在 2027 年约为每月 ~15–20k 片
-> CoWoS 等效晶圆，2028 年 ~40–45k；相比之下，台积电 CoWoS 在 2026 年底 ~130k，到 2028 年底将达 ~260k
-> （估计）[[S3002]](../../../sources/bibliography.md#s3002)。按 2027 年区间中值计，17.5k ÷ 130k ≈ 台积电 2026 年底基数的 13%。这足以拯救
+> CoWoS 等效晶圆，2028 年 ~40–45k；相比之下，台积电 CoWoS 在 2026 年底 ~130k，到 2028 年底将达 ~240k
+> （估计，220–260k 的中值）[[S3002]](../../../sources/bibliography.md#s3002)[[S92262]](../../../sources/bibliography.md#s92262)。按 2027 年区间中值计，17.5k ÷ 130k ≈ 台积电 2026 年底基数的 13%。这足以拯救
 > 一个排在英伟达 ~60% CoWoS 配额之后的 [ASIC](../../glossary.md#asic) 项目 [[S379]](../../../sources/bibliography.md#s379)，但不足以改变英伟达自身的供应地位。
 
 客户问题已有部分答案。微软于 2026-11-18 成为首家公开承诺采用 EMIB 的公司，用于 Azure 自研芯片；具体芯片和条款
@@ -160,14 +162,14 @@ x86 服务器世界里，主机是 Xeon 或 EPYC。2025 年 9 月的协议使英
 愿意协助预付基板供应商的款项 🟡 [[S3532]](../../../sources/bibliography.md#s3532)。DIGITIMES 将英伟达列为有报道的订单来源之一（未确认
 🔴），并预计 EMIB 将从 2026 年下半年起产生客户收入 [[S15549]](../../../sources/bibliography.md#s15549)。晶圆方面，Intel 18A 已投产（Clearwater Forest
 Xeon，288 个 E 核）[[S4525]](../../../sources/bibliography.md#s4525)，英特尔还称已签下首个未具名的外部 18A-P 晶圆客户，据报道良率约 70% 🟡
-[[S91037]](../../../sources/bibliography.md#s91037)；对于 14A，英特尔称有两家潜在客户，预计在 2026 年下半年至 2027 年初作出决定
-[[S13531]](../../../sources/bibliography.md#s13531)。Intel Foundry 2026 年第三季度收入 ~$6.7B，主要来自英特尔自身 [[S15543]](../../../sources/bibliography.md#s15543)。
+[[S91037]](../../../sources/bibliography.md#s91037)；对于 14A，英特尔称有两家潜在客户，预计在 2026 年下半年至 2027 年初作出决定，但
+截至 2026-12-23 尚无任何具名的 14A 客户 [[S13531]](../../../sources/bibliography.md#s13531)[[S92191]](../../../sources/bibliography.md#s92191)。Intel Foundry 2026 年第三季度收入 ~$6.7B，主要来自英特尔自身 [[S15543]](../../../sources/bibliography.md#s15543)。
 
 ## 分层评判：英特尔 vs 英伟达
 
 | 层 | 评判 | 理由 |
 |---|---|---|
-| 02 加速器芯片 | 🟥 落后 | Gaudi 3（1.8 PFLOPS FP8）未达目标；D-Series 仅面向推理 [[S161]](../../../sources/bibliography.md#s161)[[S668]](../../../sources/bibliography.md#s668) |
+| 02 加速器芯片 | 🟥 落后 | Gaudi 3（1.8 PFLOPS FP8）未达目标；D-Series 仅面向推理，且仍在送样 [[S161]](../../../sources/bibliography.md#s161)[[S668]](../../../sources/bibliography.md#s668)[[S91035]](../../../sources/bibliography.md#s91035) |
 | 03 内存、封装与供应 | 🟦 路线不同 | 自有晶圆厂和 EMIB/Foveros：可能成为 CoWoS 第二供应来源；微软是首个公开的 EMIB 客户 [[S3002]](../../../sources/bibliography.md#s3002)[[S91036]](../../../sources/bibliography.md#s91036) |
 | 04 CPU | 🟨 持平 | Xeon 仍是主流 AI 主机；NVLink x86 协议 [[S468]](../../../sources/bibliography.md#s468)[[S4503]](../../../sources/bibliography.md#s4503) |
 | 05 纵向扩展互连 | 🟥 落后 | 目前为 8 芯片以太网节点；UALink 产品 2027 年推出 [[S296]](../../../sources/bibliography.md#s296)[[S90051]](../../../sources/bibliography.md#s90051) |
@@ -185,8 +187,8 @@ Xeon，288 个 E 核）[[S4525]](../../../sources/bibliography.md#s4525)，英�
 装机基础的西方公司。如果 CoWoS 持续是瓶颈、且各国政府希望采购美国制造的 AI 芯片，英特尔就是默认的第二
 供应来源，而英伟达已经花了 $5B 把它留在身边 [[S15547]](../../../sources/bibliography.md#s15547)[[S15550]](../../../sources/bibliography.md#s15550)。
 
-**差距缩小了多少：** 作为加速器供应商，丝毫没有缩小；英特尔在 2026 年 MLPerf 中的身影是 Arc Pro
-工作站显卡 [[S602]](../../../sources/bibliography.md#s602)。作为 CPU 供应商，其数据中心业务已重回增长（同比 +78%）[[S15543]](../../../sources/bibliography.md#s15543)。作为封装
+**差距缩小了多少：** 作为加速器供应商，在实际部署上丝毫没有缩小；据报道的中国客户承诺
+不具约束力 🟡 [[S92202]](../../../sources/bibliography.md#s92202)，而英特尔在 2026 年 MLPerf 中的身影是 Arc Pro 工作站显卡 [[S602]](../../../sources/bibliography.md#s602)。作为 CPU 供应商，其数据中心业务已重回增长（同比 +78%）[[S15543]](../../../sources/bibliography.md#s15543)。作为封装
 供应商，它已有一个公开的客户承诺（微软），但尚无已披露的收入 [[S15549]](../../../sources/bibliography.md#s15549)[[S91036]](../../../sources/bibliography.md#s91036)。
 
 > [!NOTE]
@@ -260,3 +262,9 @@ Xeon，288 个 E 核）[[S4525]](../../../sources/bibliography.md#s4525)，英�
 - [**S91035**](../../../sources/bibliography.md#s91035) Intel Newsroom, *The case for Intel GPU D270 in high-performance computing*, 2026-11-16. [Link](https://www.intel.com/content/www/us/en/newsroom/news/data-center/why-intel-gpu-d270-belongs-in-the-hpc-conversation.html)
 - [**S91036**](../../../sources/bibliography.md#s91036) Microsoft Source, *Microsoft and Intel deepen collaboration to deliver differentiated Azure infrastructure*, 2026-11-18. [Link](https://news.microsoft.com/source/2026/11/18/microsoft-and-intel-deepen-collaboration-to-deliver-differentiated-azure-infrastructure/)
 - [**S91037**](../../../sources/bibliography.md#s91037) Tom's Hardware, *Intel 18A yields hit 70% as company signs Microsoft as EMIB customer*, 2026-11-18. [Link](https://www.tomshardware.com/tech-industry/semiconductors/intel-18a-yields-hit-70-percent-as-company-signs-microsoft-as-emib-customer-the-first-company-to-publicly-commit-to-intels-new-packaging-technology)
+- [**S92002**](../../../sources/bibliography.md#s92002) U.S. SEC (EDGAR), *NVIDIA Form 10-Q for the quarter ended October 25, 2026 (Q3 FY2027)*, 2026-12-09. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm)
+- [**S92116**](../../../sources/bibliography.md#s92116) RTE (Reuters), *Intel wins major China AI chip commitments*, 2026-12-22. [Link](https://www.rte.ie/news/business/2026/1222/1603749-intel-wins-major-china-ai-chip-commitments/)
+- [**S92191**](../../../sources/bibliography.md#s92191) 24/7 Wall St., *A New Manufacturing Customer Could Change the Way Investors Look at Intel*, 2026-12-22. [Link](https://247wallst.com/investing/2026/12/22/a-new-manufacturing-customer-could-change-the-way-investors-look-at-intel/)
+- [**S92202**](../../../sources/bibliography.md#s92202) Reuters (via Investing.com), *Exclusive: Intel wins major China AI chip commitments as Nvidia falters*, 2026-12-22. [Link](https://www.investing.com/news/stock-market-news/exclusiveintel-wins-major-china-ai-chip-commitments-as-nvidia-falters-5099561)
+- [**S92205**](../../../sources/bibliography.md#s92205) The Next Web, *Intel wins China AI chip commitments as Nvidia stalls, Reuters reports*, 2026-12-22. [Link](https://thenextweb.com/news/intel-crescent-island-china-ai-chips-bytedance-alibaba-tencent-reuters)
+- [**S92262**](../../../sources/bibliography.md#s92262) vlsi.kr, *JPMorgan cuts CoWoS demand estimates through 2028 (summary)*, 2026-12. [Link](https://www.vlsi.kr/en/jpmorgan-cowos-demand-cut-2028-en/)

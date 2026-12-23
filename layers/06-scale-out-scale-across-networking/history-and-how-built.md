@@ -1,6 +1,6 @@
 # Scale-out and scale-across networking: History and how NVIDIA built it
 
-<sub>Layer 06 · Scale-out and scale-across networking · ~10 min read · Last verified: 2026-12-03</sub>
+<sub>Layer 06 · Scale-out and scale-across networking · ~10 min read · Last verified: 2026-12-23</sub>
 
 ## ⚡ The Executive Take
 
@@ -39,7 +39,7 @@ timeline
 | 2024-10 | xAI Colossus, 100k GPUs | Proof that Spectrum-X scales | [[S6000]](../../sources/bibliography.md#s6000) |
 | 2025-03 | Announce CPO switches | Attacks optics power and supply | [[S265]](../../sources/bibliography.md#s265) |
 | 2025-09 | Enfabrica team + licence (~$900M) | SuperNIC and memory-fabric talent | [[S475]](../../sources/bibliography.md#s475) |
-| 2026-03 | $2B each in Lumentum and Coherent | Secures lasers for [co-packaged optics](../../glossary.md#co-packaged-optics); the Lumentum stake would convert into Marvell shares if Marvell's pending bid closes | [[S6511]](../../sources/bibliography.md#s6511)[[S91076]](../../sources/bibliography.md#s91076) |
+| 2026-03 | $2B each in Lumentum and Coherent | Secures lasers for [co-packaged optics](../../glossary.md#co-packaged-optics); NVIDIA holds all of Lumentum's Series A preferred and may elect Marvell preferred if Marvell's pending bid closes | [[S6511]](../../sources/bibliography.md#s6511)[[S92168]](../../sources/bibliography.md#s92168) |
 
 > [!TIP]
 > **Worked example — the Mellanox payback.** NVIDIA paid $6.9B for a company with ~$1.33B of revenue, about 5.2× sales [[S464]](../../sources/bibliography.md#s464)[[S6510]](../../sources/bibliography.md#s6510). In Q3 FY2027 networking brought in above $21B in 13 weeks [[S91004]](../../sources/bibliography.md#s91004): ~$1.6B a week. So the purchase price equals ~4 weeks of today's networking revenue. (Networking includes [NVLink](../../glossary.md#nvlink) switches, which Mellanox did not sell.)
@@ -138,3 +138,4 @@ A switch sees only its own queues; the NIC sees the whole message. Spectrum-X an
 - [**S91001**](../../sources/bibliography.md#s91001) NVIDIA Newsroom, *NVIDIA Announces Financial Results for Third Quarter Fiscal 2027*, 2026-11-17. [Link](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027)
 - [**S91004**](../../sources/bibliography.md#s91004) Yahoo Finance, *NVIDIA (NVDA) Q3 2027 Earnings Call Transcript*, 2026-11-18. [Link](https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-q3-2027-earnings-152811353.html)
 - [**S91076**](../../sources/bibliography.md#s91076) U.S. SEC (EDGAR), *Lumentum Form 8-K exhibit 99.1: Marvell to acquire Lumentum (joint press release)*, 2026-11-02. [Link](https://www.sec.gov/Archives/edgar/data/0001633978/000119312526442758/d163169dex991.htm)
+- [**S92168**](../../sources/bibliography.md#s92168) U.S. SEC (EDGAR), *Marvell Technology Form S-4/A: proposed merger with Lumentum*, 2026-12-17. [Link](https://www.sec.gov/Archives/edgar/data/1835632/000110465926138474/tm2630233-6_s4a.htm)

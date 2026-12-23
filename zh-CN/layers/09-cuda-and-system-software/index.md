@@ -3,11 +3,11 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/09-cuda-and-system-software/index.md "English original")为准。
 
-<sub>共 12 层中的第 09 层 · 位于 AI 框架与英伟达 GPU 之间的编程模型、编译器、运行时、驱动程序与工具 · 阅读约 6 分钟 · 最后核实：2026-12-03</sub>
+<sub>共 12 层中的第 09 层 · 位于 AI 框架与英伟达 GPU 之间的编程模型、编译器、运行时、驱动程序与工具 · 阅读约 6 分钟 · 最后核实：2026-12-23</sub>
 
 ## ⚡ 要点速览
 
-- **[CUDA](../../glossary.md#cuda) 把 AI 代码翻译成英伟达芯片可以执行的工作。** 它集编程模型、nvcc 编译器、[PTX](../../glossary.md#ptx) 虚拟指令集（ISA）、运行时、驱动程序与工具于一体。首个工具包于 2007 年 6 月发布 [[S525]](../../../sources/bibliography.md#s525)；英伟达称开发者约有 600 万 [[S528]](../../../sources/bibliography.md#s528)。
+- **[CUDA](../../glossary.md#cuda) 把 AI 代码翻译成英伟达芯片可以执行的工作。** 它集编程模型、nvcc 编译器、[PTX](../../glossary.md#ptx) 虚拟指令集（ISA）、运行时、驱动程序与工具于一体。首个工具包于 2007 年 6 月发布 [[S525]](../../../sources/bibliography.md#s525)；英伟达如今称开发者达 1,100 万，高于 2026 年 3 月的约 600 万，但未说明统计口径是否改变 [[S91017]](../../../sources/bibliography.md#s91017)[[S528]](../../../sources/bibliography.md#s528)。
 - **护城河在于长尾。** 在本资料库跟踪的全部 12 个主流框架与推理引擎中，CUDA 均获原生支持（36/36）；[ROCm](../../glossary.md#rocm) 得分为 26，高通 Cloud AI 为 4 [[S587]](../../../sources/bibliography.md#s587)[[S580]](../../../sources/bibliography.md#s580)[[S586]](../../../sources/bibliography.md#s586)[[S596]](../../../sources/bibliography.md#s596)。
 - **首日（Day 0）表现即是明证。** DeepSeek-V4-Pro 发布当天即可在 CUDA 上原生运行。AMD MI355X 用了 8 天才支持 [FP4](../../glossary.md#fp4)，用了 27 天才达到每用户 50 tokens/s 的服务水平，且仍落后 B200 约 5 倍 [[S633]](../../../sources/bibliography.md#s633)[[S631]](../../../sources/bibliography.md#s631)。
 - **每一代 GPU 都需要重写内核，英伟达自家的也不例外。** FlashAttention-2 在 A100 上最高可达峰值的 73%，到 H100 上降至 35%，直到 FA3 将其提升至 75% [[S9002]](../../../sources/bibliography.md#s9002)[[S9003]](../../../sources/bibliography.md#s9003)。FA4 在 B200 上达到 71% [[S9004]](../../../sources/bibliography.md#s9004)。
@@ -142,4 +142,5 @@ mindmap
 - [**S9517**](../../../sources/bibliography.md#s9517) TechSpot, *Nvidia's AI chips already make billions; now Jensen Huang wants $2,000 per GPU in annual software fees*, 2026-10. [Link](https://www.techspot.com/news/114333-nvidia-ai-chips-already-make-billions-now-jensen.html)
 - [**S90028**](../../../sources/bibliography.md#s90028) TechRepublic, *Qualcomm unveils AI chips to rival Nvidia, AMD*, 2025-10-27. [Link](https://techrepublic.com/article/news-qualcomm-unveils-ai-chips-to-rival-nvidia-amd)
 - [**S90057**](../../../sources/bibliography.md#s90057) StorageReview, *Qualcomm unveils Dragonfly data center roadmap: C1000 CPU, AI300 accelerator and Modular acquisition*, 2026-06-24. [Link](https://www.storagereview.com/es/news/qualcomm-unveils-dragonfly-data-center-roadmap-c1000-cpu-ai300-accelerator-and-modular-acquisition)
+- [**S91017**](../../../sources/bibliography.md#s91017) NVIDIA Blog, *NVIDIA's Ian Buck: America's AI Factories Are Being Built at Home and Headed to Orbit*, 2026-12-01. [Link](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/)
 - [**S91033**](../../../sources/bibliography.md#s91033) AMD (ROCm documentation), *ROCm release history*, 2026-11-18. [Link](https://rocm.docs.amd.com/en/latest/release/versions.html)

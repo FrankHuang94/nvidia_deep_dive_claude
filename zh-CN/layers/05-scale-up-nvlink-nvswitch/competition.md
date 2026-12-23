@@ -3,18 +3,18 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/05-scale-up-nvlink-nvswitch/competition.md "English original")为准。
 
-<sub>第 05 层 · 纵向扩展（NVLink、NVSwitch）· 约 13 分钟阅读 · 最后核实：2026-12-03</sub>
+<sub>第 05 层 · 纵向扩展（NVLink、NVSwitch）· 约 13 分钟阅读 · 最后核实：2026-12-23</sub>
 
 ## ⚡ 要点速览
 
 - **决定[纵向扩展（scale-up）](../../glossary.md#scale-up)竞争胜负的三要素：** 每个加速器的带宽、域规模，以及内存式的加载与存储。英伟达的 Vera Rubin [NVL72](../../glossary.md#nvl72) 提供 72 颗 GPU、每颗 3.0 TB/s，低于发布时宣布的 3.6 TB/s [[S200]](../../../sources/bibliography.md#s200)[[S201]](../../../sources/bibliography.md#s201)。
-- **[Q5 · 最强挑战者]** AMD 的 Helios 借助博通（Broadcom）Tomahawk 6 以太网交换机承载 UALink，以 260 TB/s（每 GPU 3.6 TB/s）连接 72 颗 MI455X [[S226]](../../../sources/bibliography.md#s226)[[S5523]](../../../sources/bibliography.md#s5523)；首批机架约在 2026 年第三季度末出货，而 NVL72 早在 2024 年底即已出货 [[S90020]](../../../sources/bibliography.md#s90020)[[S121]](../../../sources/bibliography.md#s121)。
-- **在域规模上英伟达落后：** 一个谷歌 Ironwood pod 容纳 9,216 颗 TPU（为 NVL72 的 128 倍），华为目标为 8,192 颗 NPU，二者均采用多跳环面或光互连网络，每芯片带宽为 1.2–2.4 TB/s 🟡 [[S232]](../../../sources/bibliography.md#s232)[[S249]](../../../sources/bibliography.md#s249)。
+- **[Q5 · 最强挑战者]** AMD 的 Helios 借助博通（Broadcom）Tomahawk 6 以太网交换机承载 UALink，以 260 TB/s（每 GPU 3.6 TB/s）连接 72 颗 MI455X [[S226]](../../../sources/bibliography.md#s226)[[S5523]](../../../sources/bibliography.md#s5523)；量产出货始于 2026 年第三季度 🟡，而 NVL72 早在 2024 年底即已出货 [[S90020]](../../../sources/bibliography.md#s90020)[[S92155]](../../../sources/bibliography.md#s92155)[[S121]](../../../sources/bibliography.md#s121)。
+- **在域规模上英伟达落后：** 一个谷歌 Ironwood pod 容纳 9,216 颗 TPU（为 NVL72 的 128 倍），华为宣布的规模为 8,192 颗 NPU（其产品页目前最多列出 1,024 颗 [[S92123]](../../../sources/bibliography.md#s92123)），二者均采用多跳环面或光互连网络，每芯片带宽为 1.2–2.4 TB/s 🟡 [[S232]](../../../sources/bibliography.md#s232)[[S249]](../../../sources/bibliography.md#s249)。
 - **开放标准姗姗来迟：** [UALink](../../glossary.md#ualink) 1.0（2025 年 4 月）和 2.0（2026 年 4 月）仅停留在纸面上；产品将于 2027 年跟进 🟡 [[S573]](../../../sources/bibliography.md#s573)[[S574]](../../../sources/bibliography.md#s574)[[S90051]](../../../sources/bibliography.md#s90051)。以太网纵向扩展芯片则已出货：Tomahawk Ultra 自 2025 年 7 月起供货 [[S275]](../../../sources/bibliography.md#s275)。美满电子（Marvell）现称专用 UALink 交换机“已不再有市场”，正把客户转向基于以太网的 UALink 🟡 [[S91074]](../../../sources/bibliography.md#s91074)。
 - **客户在分散押注。** AWS Trainium4（目标现为 2027 年下半年 [[S91077]](../../../sources/bibliography.md#s91077)）将采用 [NVLink Fusion](../../glossary.md#nvlink-fusion)，不过有一份二手摘要称其混用 UALink 与 Fusion 🔴 [[S91078]](../../../sources/bibliography.md#s91078)；而高通的 Dragonfly AI300（2028 年）选择了 UALink 与 [ESUN](../../glossary.md#esun)，尽管其服务器 CPU 采用 [NVLink](../../glossary.md#nvlink) Fusion 🟢 [[S518]](../../../sources/bibliography.md#s518)[[S90060]](../../../sources/bibliography.md#s90060)[[S90031]](../../../sources/bibliography.md#s90031)。
 - **英伟达的弱点：** 铜缆域局限于单个机架。144 GPU 的 Kyber 机架计划于 2027 年下半年推出，但有报道称可能推迟至 2028 年，英伟达对此予以否认 🟡 [[S5517]](../../../sources/bibliography.md#s5517)[[S507]](../../../sources/bibliography.md#s507)[[S508]](../../../sources/bibliography.md#s508)。
 
-![对数刻度横向柱状图，展示各厂商纵向扩展域规模：英伟达 NVL72 目前为 72 颗 GPU，Kyber NVL144 与 NVL576 于 2027 年、NVL1152 于 2028 年（路线图）；AMD Helios 为 72；AWS Trn3 UltraServer 为 144；华为 CloudMatrix 384 与 Atlas 950 为 8,192（2026 年第四季度）；谷歌 Ironwood 为 9,216、TPU 8t 为 9,600 颗芯片，但 TPU pod 是多跳环面，而非交换式全互连；UALink 1.0 允许 1,024。](../../../assets/charts/05-scale-up-domain-size-by-vendor.svg)
+![对数刻度横向柱状图，展示各厂商纵向扩展域规模：英伟达 NVL72 目前为 72 颗 GPU，Kyber NVL144 与 NVL576 于 2027 年、NVL1152 于 2028 年（路线图）；AMD Helios 为 72；AWS Trn3 UltraServer 为 144；华为 CloudMatrix 为 384，Atlas 950 为 8,192（已宣布，2026 年第四季度；其产品页面列出的上限为 1,024）；谷歌 Ironwood 为 9,216、TPU 8t 为 9,600 颗芯片，但 TPU pod 是多跳环面，而非交换式全互连；UALink 1.0 允许 1,024。](../../../assets/charts/05-scale-up-domain-size-by-vendor.svg)
 
 ## 纵向扩展竞争如何计分
 
@@ -25,13 +25,13 @@
 | AMD Helios（基于以太网的 UALink） | 🟩 3.6 vs 3.0 TB/s | 🟨 72 vs 72 | 🟨 一跳交换 | 🟩 开放协议，商用交换芯片 | 🟥 首批机架 2026 年第三季度末 |
 | 谷歌 TPU（ICI + 光交换机） | 🟥 1.2（Ironwood）/ 2.4（8t） | 🟩 9,216–9,600 | 🟦 3D 环面，多跳 | 🟦 自用 | 🟩 OCS pod 自 2021 年起运行 |
 | AWS Trainium（NeuronLink-v4） | 🟥 2.0 TB/s | 🟩 144 | 🟨 交换式全互连 | 🟦 自用；Trn4 采用 Fusion | 🟨 2025 年 12 月正式商用 |
-| 华为（UnifiedBus，灵衢） | 🟥 0.78 / 2.0 TB/s | 🟩 384 / 8,192 | 🟦 光互连，功耗约 4 倍 | 🟦 中国生态 | 🟥 950 正在爬坡 |
+| 华为（UnifiedBus，灵衢） | 🟥 0.78 / 2.0 TB/s | 🟩 384 / 宣布 8,192，产品页列 1,024 | 🟦 光互连，功耗约 4 倍 | 🟦 中国生态 | 🟥 950 正在爬坡 |
 | UALink（联盟） | 🟨 200G 通道 | 🟩 1,024（规范） | 🟨 加载/存储，无监听 | 🟩 成员超过 65 家 | 🟥 尚无产品 |
 | 以太网纵向扩展（SUE / ESUN） | 🟨 200G 通道 | 🟩 一跳 512 | 🟦 以太网帧，交换延迟约 250 ns | 🟩 OCP 标准 | 🟨 交换芯片已出货 |
 
-<sub>评价 = 竞争者对比英伟达 Vera Rubin NVL72。每个单元格的来源与推理见 `data/l05_scale_up_verdicts.csv` [[S226]](../../../sources/bibliography.md#s226)[[S232]](../../../sources/bibliography.md#s232)[[S238]](../../../sources/bibliography.md#s238)[[S242]](../../../sources/bibliography.md#s242)[[S248]](../../../sources/bibliography.md#s248)[[S249]](../../../sources/bibliography.md#s249)[[S573]](../../../sources/bibliography.md#s573)[[S224]](../../../sources/bibliography.md#s224)[[S274]](../../../sources/bibliography.md#s274)[[S275]](../../../sources/bibliography.md#s275)[[S5521]](../../../sources/bibliography.md#s5521)。</sub>
+<sub>评价 = 竞争者对比英伟达 Vera Rubin NVL72。每个单元格的来源与推理见 `data/l05_scale_up_verdicts.csv` [[S226]](../../../sources/bibliography.md#s226)[[S232]](../../../sources/bibliography.md#s232)[[S238]](../../../sources/bibliography.md#s238)[[S242]](../../../sources/bibliography.md#s242)[[S248]](../../../sources/bibliography.md#s248)[[S249]](../../../sources/bibliography.md#s249)[[S573]](../../../sources/bibliography.md#s573)[[S224]](../../../sources/bibliography.md#s224)[[S274]](../../../sources/bibliography.md#s274)[[S275]](../../../sources/bibliography.md#s275)[[S5521]](../../../sources/bibliography.md#s5521)[[S92123]](../../../sources/bibliography.md#s92123)。</sub>
 
-![热力图：六个纵向扩展竞争者在五个维度上对比英伟达 Vera Rubin NVL72。在域规模上，6 家中有 5 家领先（谷歌 TPU pod 9,216-9,600 颗芯片，华为 384 至 8,192，AWS 144，UALink 规范 1,024，以太网 512），AMD Helios 以 72 持平。在每加速器带宽上，仅 AMD Helios 领先（3.6 vs 3.0 TB/s）；谷歌、AWS 和华为落后。UALink、以太网纵向扩展和 AMD 在开放性上领先。在成熟度上，UALink、华为 Atlas 950 和 Helios 落后，而谷歌基于光交换的 pod 自 2021 年起即已运行。](../../../assets/charts/05-scale-up-competitor-heatmap.svg)
+![热力图：六个纵向扩展竞争者在五个维度上对比英伟达 Vera Rubin NVL72。在域规模上，6 家中有 5 家领先（谷歌 TPU pod 9,216-9,600 颗芯片，华为 384 至已宣布的 8,192，AWS 144，UALink 规范 1,024，以太网 512），AMD Helios 以 72 持平。在每加速器带宽上，仅 AMD Helios 领先（3.6 vs 3.0 TB/s）；谷歌、AWS 和华为落后。UALink、以太网纵向扩展和 AMD 在开放性上领先。在成熟度上，UALink、华为 Atlas 950 和 Helios 落后，而谷歌基于光交换的 pod 自 2021 年起即已运行。](../../../assets/charts/05-scale-up-competitor-heatmap.svg)
 
 > [!TIP]
 > **算例 —— 为何交换式域对混合专家层至关重要。** 假设每颗 GPU 持有 4,096 个 token，并把每个 token 的 7,168 维 [FP8](../../glossary.md#fp8) 向量（约 7.2 KB）发送给其他 GPU 上的 8 个专家。每层需发出约 235 MB、再取回约 235 MB。NVLink 6 单向 1.5 TB/s，因此往返约需 0.31 ms [[S200]](../../../sources/bibliography.md#s200)。Vera Rubin 的 1.6 Tb/s 横向扩展[网卡（NIC）](../../glossary.md#nic)单向 200 GB/s，同样的交换约需 2.35 ms，慢 7.5 倍 [[S33004]](../../../sources/bibliography.md#s33004)。在 60 层中，NVLink 每次前向传播可节省 100 ms 以上，这正是域规模与每 GPU 带宽需一并定价的原因。
@@ -63,13 +63,13 @@ Trn3 UltraServer 通过 NeuronSwitch-v1 以每芯片 2 TB/s 连接 144 颗 Train
 
 ### 华为：UnifiedBus（灵衢）
 
-CloudMatrix 384 通过光学 [UnifiedBus](../../glossary.md#unifiedbus) 交换机连接 384 颗昇腾 910C NPU。其稠密 [BF16](../../glossary.md#bf16) 算力约为 300 [PFLOPS](../../glossary.md#flops)，而 GB200 NVL72 为 180，但功耗约 559 kW，而后者约 145 kW（估计，SemiAnalysis）[[S248]](../../../sources/bibliography.md#s248)[[S340]](../../../sources/bibliography.md#s340)。Atlas 950 SuperPoD 的目标是在 2026 年第四季度实现 8,192 颗 NPU、每颗 2 TB/s。WAIC 2026 上展示了一套 1,024 NPU 系统 🟡 [[S249]](../../../sources/bibliography.md#s249)[[S250]](../../../sources/bibliography.md#s250)。**最有力的论据：** 在出口管制下，靠堆规模的蛮力路线行得通。**差距：** 功耗、单芯片速度与供应。
+CloudMatrix 384 通过光学 [UnifiedBus](../../glossary.md#unifiedbus) 交换机连接 384 颗昇腾 910C NPU。其稠密 [BF16](../../glossary.md#bf16) 算力约为 300 [PFLOPS](../../glossary.md#flops)，而 GB200 NVL72 为 180，但功耗约 559 kW，而后者约 145 kW（估计，SemiAnalysis）[[S248]](../../../sources/bibliography.md#s248)[[S340]](../../../sources/bibliography.md#s340)。Atlas 950 SuperPoD 发布时的规格为 8,192 颗 NPU、每颗 2 TB/s，计划 2026 年第四季度推出 [[S249]](../../../sources/bibliography.md#s249)。WAIC 2026 上展示了一套 1,024 NPU 系统 🟡 [[S250]](../../../sources/bibliography.md#s250)，而华为产品页目前最多只列到 1,024 颗 NPU [[S92123]](../../../sources/bibliography.md#s92123)；更大的版本是取消还是延后，尚不清楚 🔴。**最有力的论据：** 在出口管制下，靠堆规模的蛮力路线行得通。**差距：** 功耗、单芯片速度与供应。
 
 ### 开放标准：UALink 与以太网纵向扩展
 
 UALink 1.0 定义了 200G 通道、内存语义传输以及最多 1,024 个加速器的 pod，不支持监听式缓存一致性 [[S573]](../../../sources/bibliography.md#s573)[[S224]](../../../sources/bibliography.md#s224)。首批 UALink 交换芯片之一——Upscale AI 的产品——目标于 2026 年第四季度推出 🟡 [[S5506]](../../../sources/bibliography.md#s5506)[[S5507]](../../../sources/bibliography.md#s5507)。以太网阵营包括博通的[纵向扩展以太网（SUE）](../../glossary.md#scale-up-ethernet)、OCP ESUN 1.0 规范和 UE 1.1，它们为以太网增加了[链路层重传](../../glossary.md#link-layer-retry)与基于信用的流量控制。Tomahawk Ultra 的交换延迟约 250 ns，Tomahawk 6 一跳可连接 512 个加速器 [[S275]](../../../sources/bibliography.md#s275)[[S274]](../../../sources/bibliography.md#s274)[[S576]](../../../sources/bibliography.md#s576)[[S575]](../../../sources/bibliography.md#s575)。**最有力的论据：** 多供应商供货与成熟的以太网工具链。**差距：** 尚无出货的 UALink 系统，且以太网成帧仍要额外耗费字节与纳秒。
 
-![纵向扩展域散点图。交换式全互连设计位于 72-384 个加速器区间：英伟达 GB200 NVL72（1.8 TB/s）、Vera Rubin NVL72（3.0 TB/s）、AMD Helios（3.6 TB/s）、AWS Trn3（144 颗芯片，2.0 TB/s）、华为 CloudMatrix 384（0.78 TB/s）以及路线图上的 Kyber NVL144（3.6 TB/s）。环面设计达到 9,216 颗芯片（谷歌 Ironwood，1.2 TB/s）和 9,600 颗（TPU 8t，2.4 TB/s），华为 Atlas 950 目标为 8,192 颗、2.0 TB/s。8 设备网格（MI355X、Gaudi 3）位于 1.1-1.2 TB/s。](../../../assets/charts/05-scale-up-domain-vs-bandwidth.svg)
+![纵向扩展域散点图。交换式全互连设计位于 72-384 个加速器区间：英伟达 GB200 NVL72（1.8 TB/s）、Vera Rubin NVL72（3.0 TB/s）、AMD Helios（3.6 TB/s）、AWS Trn3（144 颗芯片，2.0 TB/s）、华为 CloudMatrix 384（0.78 TB/s）以及路线图上的 Kyber NVL144（3.6 TB/s）。环面设计达到 9,216 颗芯片（谷歌 Ironwood，1.2 TB/s）和 9,600 颗（TPU 8t，2.4 TB/s），华为 Atlas 950 公布为 8,192 颗（其产品页面列出的上限为 1,024 颗）、2.0 TB/s。8 设备网格（MI355X、Gaudi 3）位于 1.1-1.2 TB/s。](../../../assets/charts/05-scale-up-domain-vs-bandwidth.svg)
 
 ```mermaid
 quadrantChart
@@ -94,7 +94,7 @@ quadrantChart
 <sub>“开放且已验证”象限空无一物：所有经过验证的互连网络都是专有的，而所有开放方案都还处于早期（本资料库判断）。谁获取收益：见[价值链](value-chain-and-corp-dev.md)。</sub>
 
 > [!NOTE]
-> **🐂 看多观点。** 竞争对手如今都在模仿 NVL72 的形态——72 GPU 交换式机架，这本身就验证了英伟达的设计。在 Helios 到来之前，英伟达已出货了两代此类产品 [[S121]](../../../sources/bibliography.md#s121)[[S90020]](../../../sources/bibliography.md#s90020)。NVLink Fusion 正在把客户芯片（Trainium4）和光学初创公司（Ayar Labs）拉入英伟达的互连网络，而非 UALink 🟡 [[S518]](../../../sources/bibliography.md#s518)[[S5513]](../../../sources/bibliography.md#s5513)。
+> **🐂 看多观点。** 竞争对手如今都在模仿 NVL72 的形态——72 GPU 交换式机架，这本身就验证了英伟达的设计。在 Helios 到来之前，英伟达已出货了两代此类产品 [[S121]](../../../sources/bibliography.md#s121)[[S90020]](../../../sources/bibliography.md#s90020)。NVLink Fusion 正在把客户芯片（Trainium4，以及 11 月起与 SK Telecom 合作的 Rebellions NPU [[S92199]](../../../sources/bibliography.md#s92199)）和光学初创公司（Ayar Labs）拉入英伟达的互连网络，而非 UALink 🟡 [[S518]](../../../sources/bibliography.md#s518)[[S5513]](../../../sources/bibliography.md#s5513)。
 
 > [!WARNING]
 > **🐻 看空观点。** 英伟达下调 Rubin 规格，使 AMD 获得了每 GPU 带宽的领先 [[S201]](../../../sources/bibliography.md#s201)[[S226]](../../../sources/bibliography.md#s226)。一旦芯片于 2027 年出货，UALink 与以太网纵向扩展可能让交换芯片商品化 🔴 [[S90051]](../../../sources/bibliography.md#s90051)。谷歌和华为证明了大 100 倍的域是可行的 🟡 [[S232]](../../../sources/bibliography.md#s232)[[S249]](../../../sources/bibliography.md#s249)。
@@ -156,3 +156,6 @@ quadrantChart
 - [**S91074**](../../../sources/bibliography.md#s91074) 24/7 Wall St., *Astera Labs Stock Sinks After Marvell's CEO Says There's "No Longer a Market" for UALink Switches*, 2026-12-01. [Link](https://247wallst.com/investing/2026/12/02/astera-labs-stock-sinks-after-marvells-ceo-says-theres-no-longer-a-market-for-ualink-switches/)
 - [**S91077**](../../../sources/bibliography.md#s91077) Amazon, *AWS Trainium3SR AI inference chip (re:Invent 2026 explainer)*, 2026-12-01. [Link](https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip)
 - [**S91078**](../../../sources/bibliography.md#s91078) TechTimes, *Amazon Unveils Trainium3SR Inference Chip: 512 GB SRAM Per System…*, 2026-12-02. [Link](https://www.techtimes.com/articles/331998/20261202/amazon-unveils-trainium3sr-inference-chip-512-gb-sram-per-system-falls-short-ergo-model-weights.htm)
+- [**S92123**](../../../sources/bibliography.md#s92123) Huawei Ascend (hiascend.com), *Atlas 950 SuperPoD product page*, 2026-12. [Link](https://www.hiascend.com/en/hardware/cluster?tag=950)
+- [**S92155**](../../../sources/bibliography.md#s92155) Investing.com, *AMD at Barclays tech conference: AI demand outruns supply*, 2026-12-09. [Link](https://www.investing.com/news/transcripts/amd-at-barclays-tech-conference-ai-demand-outruns-supply-93CH-5077160)
+- [**S92199**](../../../sources/bibliography.md#s92199) NVIDIA Newsroom, *NVIDIA, Rebellions and SK Telecom Announce Collaboration to Advance Sovereign AI Infrastructure With NVIDIA NVLink Fusion*, 2026-11-08. [Link](https://nvidianews.nvidia.com/news/nvidia-rebellions-and-sk-telecom-announce-collaboration-to-advance-sovereign-ai-infrastructure-with-nvidia-nvlink-fusion)

@@ -1,11 +1,11 @@
 # CPU (Grace, Vera): Competition
 
-<sub>Layer 04 · CPU (Grace, Vera) · ~12 min read · Last verified: 2026-12-03</sub>
+<sub>Layer 04 · CPU (Grace, Vera) · ~12 min read · Last verified: 2026-12-23</sub>
 
 ## ⚡ The Executive Take
 
 - **Two contests, not one.** NVIDIA wins the [host CPU](../../glossary.md#host-cpu) socket inside its own GPU racks almost by default; it is a newcomer in the much larger general-purpose server CPU market, where x86 still held ~90% of 2025 units [[S4500]](../../sources/bibliography.md#s4500).
-- **[Arm](../../glossary.md#arm-isa)'s share depends on how you count:** 13.2% (Mercury) to 17.7% (UBS) of server CPU units in Q1 2026, but non-x86 systems took 47.9% of server *revenue* because Grace ships inside very expensive GPU racks [[S4502]](../../sources/bibliography.md#s4502)[[S4503]](../../sources/bibliography.md#s4503)[[S4501]](../../sources/bibliography.md#s4501).
+- **[Arm](../../glossary.md#arm-isa)'s share depends on how you count:** 13.2% (Mercury) to 17.7% (UBS) of server CPU units in Q1 2026, but non-x86 systems took 48.7% of server *revenue* in Q3 2026 (47.9% in Q1) because Grace ships inside very expensive GPU racks [[S4502]](../../sources/bibliography.md#s4502)[[S4503]](../../sources/bibliography.md#s4503)[[S4501]](../../sources/bibliography.md#s4501)[[S92270]](../../sources/bibliography.md#s92270).
 - **NVIDIA does not compete on cores.** Vera has 88; EPYC Venice has up to 256, Graviton5 192 and Xeon 6+ 288 E-cores [[S100]](../../sources/bibliography.md#s100)[[S144]](../../sources/bibliography.md#s144)[[S4526]](../../sources/bibliography.md#s4526)[[S4525]](../../sources/bibliography.md#s4525).
 - **Where Vera leads is the GPU link:** a 1.8 TB/s coherent [NVLink-C2C](../../glossary.md#nvlink-c2c) versus ~256 GB/s for a [PCIe](../../glossary.md#pcie) Gen6 x16 host link, about 7× [[S100]](../../sources/bibliography.md#s100)[[S144]](../../sources/bibliography.md#s144). Its memory-bandwidth lead (1.2 TB/s) is already matched by Venice's claimed 1.6 TB/s [[S144]](../../sources/bibliography.md#s144).
 - **[Q5 · Strongest challenger]** x86 incumbency, led by AMD: 34.5% of x86 server units and ~46% by value in 2026, and the host CPU in AMD's Helios rack [[S4505]](../../sources/bibliography.md#s4505)[[S4503]](../../sources/bibliography.md#s4503)[[S538]](../../sources/bibliography.md#s538).
@@ -160,3 +160,4 @@ quadrantChart
 - [**S91038**](../../sources/bibliography.md#s91038) The Motley Fool, *QUALCOMM (QCOM) Q4 2026 Earnings Call Transcript*, 2026-11-04. [Link](https://www.fool.com/earnings/call-transcripts/2026/11/05/qualcomm-qcom-q4-2026-earnings-call-transcript/)
 - [**S91091**](../../sources/bibliography.md#s91091) Microsoft (Official Blog), *Ignite 2026: Building the frontier ecosystem*, 2026-11-17. [Link](https://blogs.microsoft.com/blog/2026/11/17/ignite-2026-building-the-frontier-ecosystem/)
 - [**S91092**](../../sources/bibliography.md#s91092) AMD Newsroom, *Microsoft Running Workload Validation with AMD Helios Rackscale Solution*, 2026-11-23. [Link](https://newsroom.amd.com/news/microsoft-running-workload-validation-amd-helios-rackscale-solution/)
+- [**S92270**](../../sources/bibliography.md#s92270) IDC, *Worldwide Server Market Revenue Nearly Doubles to a Record $227.6 Billion in Q3 2026*, 2026-12-10. [Link](https://idc.com/resource-center/press-releases/worldwide-server-market-revenue-nearly-doubles-to-a-record-227-6-billion-in-q3-2026-as-ai-infrastructure-investment-accelerates-according-to-idc/)

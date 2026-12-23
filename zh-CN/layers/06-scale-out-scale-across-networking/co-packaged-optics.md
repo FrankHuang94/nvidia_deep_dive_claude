@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/06-scale-out-scale-across-networking/co-packaged-optics.md "English original")为准。
 
-<sub>第 06 层 · 横向扩展与跨数据中心网络 · 约 7 分钟阅读 · 最后核实：2026-12-03</sub>
+<sub>第 06 层 · 横向扩展与跨数据中心网络 · 约 7 分钟阅读 · 最后核实：2026-12-23</sub>
 
 ## ⚡ 要点速览
 
@@ -11,7 +11,7 @@
 - **[共封装光学（CPO）](../../glossary.md#co-packaged-optics)** 把光引擎从前面板的[可插拔光模块](../../glossary.md#pluggable-transceiver)移到交换机封装上；按本资料库估计，每 100,000 颗 GPU 可节省约 5–11 MW 的光学器件功耗（估计）。
 - **英伟达宣称功耗效率提升 3.5 倍、可靠性提升 10 倍（2025 年 3 月），** 并在 2026 年宣称 [Spectrum-X](../../glossary.md#spectrum-x) Photonics 功耗降低 5 倍、激光器数量减少 4 倍 [[S265]](../../../sources/bibliography.md#s265)[[S6020]](../../../sources/bibliography.md#s6020)。
 - **产品：** Quantum-X Photonics（[InfiniBand](../../glossary.md#infiniband)，144 × 800G）和 Spectrum-X Photonics（以太网，最高约 400 Tb/s，2,048 × 200G 端口），基于台积电（TSMC）的 COUPE 工艺并采用[微环调制器](../../glossary.md#micro-ring-modulator) [[S90048]](../../../sources/bibliography.md#s90048)[[S90049]](../../../sources/bibliography.md#s90049)。
-- **时间点：** 据报道，首批 InfiniBand CPO 部署在 2026 年初（CoreWeave、Lambda、TACC）🟡 [[S6022]](../../../sources/bibliography.md#s6022)；英伟达于 2026 年 6 月开始向部分合作伙伴交付 Spectrum-X CPO 交换机，并于 8 月宣布全面量产 🟡 [[S6019]](../../../sources/bibliography.md#s6019)[[S6020]](../../../sources/bibliography.md#s6020)。上量的证据仍然有限 🔴 [[S6021]](../../../sources/bibliography.md#s6021)。
+- **时间点：** 据报道，首批 InfiniBand CPO 部署在 2026 年初（CoreWeave、Lambda、TACC）🟡 [[S6022]](../../../sources/bibliography.md#s6022)；英伟达于 2026 年 6 月开始向部分合作伙伴交付 Spectrum-X CPO 交换机，并于 8 月宣布全面量产 🟡 [[S6019]](../../../sources/bibliography.md#s6019)[[S6020]](../../../sources/bibliography.md#s6020)。CEO 在 2026 年 12 月的信中确认首批共封装硅光产品已出货 🟢 [[S92056]](../../../sources/bibliography.md#s92056)[[S92057]](../../../sources/bibliography.md#s92057)；上量的证据仍然有限 🔴 [[S6021]](../../../sources/bibliography.md#s6021)。
 - **症结在于可维护性：** 可插拔模块故障时可热插拔更换；共封装光引擎故障则可能意味着更换整台交换机；黄仁勋表示，对于 GPU 与 GPU 之间的链路，铜缆仍然更可靠 [[S6018]](../../../sources/bibliography.md#s6018)。
 
 ![双面板条形图。左：DSP 可插拔光模块约 19 pJ/bit（每 800G 约 15 W；英伟达引用每个 1.6T 模块约 30 W），线性可插拔光模块约 11 pJ/bit，共封装光学 5.4-5.6 pJ/bit（由英伟达 3.5 倍及博通约 70% 节能的宣称推算）。右：在 3 层 800G 胖树中，使用可插拔光模块时每颗 GPU 的光学器件功耗约 90 W，使用 CPO 交换机时为 36 W，每 100,000 颗 GPU 约节省 5.3 MW（估计）。](../../../assets/charts/06-cpo-vs-pluggable-power.svg)
@@ -44,7 +44,7 @@ flowchart LR
 
 ## 2. 英伟达的光子交换机
 
-| 交换机 | 网络类型 | 端口数 × 速率 | 容量 | 状态（2026-11） |
+| 交换机 | 网络类型 | 端口数 × 速率 | 容量 | 状态（2026-12） |
 |---|---|---|---|---|
 | Quantum-X Photonics Q3450 | InfiniBand XDR | 144 × 800G | 115.2 Tb/s，液冷 | 原定 2025 年底 [[S265]](../../../sources/bibliography.md#s265)；推迟至 2026 年初 [[S515]](../../../sources/bibliography.md#s515)；已有首批部署的报道 🟡 [[S6022]](../../../sources/bibliography.md#s6022) |
 | Spectrum-X Photonics SN6810 | 以太网（Spectrum-6） | 128 × 800G 或 512 × 200G | 102.4 Tb/s | 自 2026 年 6 月起向部分合作伙伴交付 🟡 [[S6019]](../../../sources/bibliography.md#s6019) |
@@ -54,7 +54,7 @@ flowchart LR
 规格：[[S265]](../../../sources/bibliography.md#s265)[[S90048]](../../../sources/bibliography.md#s90048)。合作伙伴包括台积电、Coherent、康宁（Corning）、富士康、Lumentum 和 SENKO [[S90049]](../../../sources/bibliography.md#s90049)。
 
 > [!WARNING]
-> **时间表相互矛盾：** Quantum-X Photonics 原定 2025 年底推出 [[S265]](../../../sources/bibliography.md#s265)[[S90048]](../../../sources/bibliography.md#s90048)，后又有报道称推迟至 2026 年初 [[S515]](../../../sources/bibliography.md#s515)；本资料库的事实核查未发现经确认的 2026 年客户出货，而 2026 年 6–8 月的报道描述了出货与“全面量产”[[S6019]](../../../sources/bibliography.md#s6019)[[S6020]](../../../sources/bibliography.md#s6020)，分析师则认为上量证据有限 [[S6021]](../../../sources/bibliography.md#s6021)。2026 年的出货量应视为 🟡 有报道。
+> **时间表相互矛盾：** Quantum-X Photonics 原定 2025 年底推出 [[S265]](../../../sources/bibliography.md#s265)[[S90048]](../../../sources/bibliography.md#s90048)，后又有报道称推迟至 2026 年初 [[S515]](../../../sources/bibliography.md#s515)；2026 年 6–8 月的报道描述了 Spectrum-X 的出货与“全面量产”[[S6019]](../../../sources/bibliography.md#s6019)[[S6020]](../../../sources/bibliography.md#s6020)，CEO 年终信称首批共封装光子产品已出货 [[S92056]](../../../sources/bibliography.md#s92056)。本资料库没有出货量数据，分析师此前也认为上量证据有限 [[S6021]](../../../sources/bibliography.md#s6021)。“已出货”可视为 🟢，2026 年的出货量应视为 🟡 有报道。
 
 ## 3. 可靠性与可维护性之争
 
@@ -83,7 +83,7 @@ flowchart LR
 ## 🎯 企业发展视角
 
 1. **价值从模块厂商转向交换机封装。** 如果 CPO 胜出，每颗 GPU 约 $6,000 的可插拔光学器件价值 [[S6016]](../../../sources/bibliography.md#s6016) 中有一部分将转移给交换机厂商及其光子供应商 [[S90049]](../../../sources/bibliography.md#s90049)；可插拔模块厂商面临产品结构风险。
-2. **激光器是新的卡脖子环节：** 它是可更换、易失效且供应受限的部件；谁拥有磷化铟激光器产能？美满电子（Marvell）以约 $115B、全股票方式收购 Lumentum 的交易（2026 年 11 月宣布，尚待完成）给出了一种答案 [[S91076]](../../../sources/bibliography.md#s91076)。
+2. **激光器是新的卡脖子环节：** 它是可更换、易失效且供应受限的部件；谁拥有磷化铟激光器产能？美满电子（Marvell）以约 $115B、全股票方式收购 Lumentum 的交易（2026 年 11 月宣布，尚待完成）给出了一种答案 [[S91076]](../../../sources/bibliography.md#s91076)，目前正接受 FTC 的进一步审查，目标在 2027 年底前交割 [[S92169]](../../../sources/bibliography.md#s92169)；Coherent 则在 12 月签下第二份数十亿美元的光学订单 🟡 [[S92171]](../../../sources/bibliography.md#s92171)。
 3. **博通也在出货 CPO** [[S282]](../../../sources/bibliography.md#s282)[[S281]](../../../sources/bibliography.md#s281)，因此 CPO 本身并不构成英伟达的护城河；其优势在于与自家交换机加网卡平台的集成，以及与 Vera Rubin 的节奏配合。
 4. **高通的问题（仅基于公开信息）：** 英伟达自己也在投资 Ayar Labs 等光 I/O 初创公司 [[S482]](../../../sources/bibliography.md#s482)；对于数据中心市场的新进入者而言，光子领域是否更适合以合作或少数股权投资这种更低成本的方式保持技术跟进？
 
@@ -110,3 +110,7 @@ flowchart LR
 - [**S90048**](../../../sources/bibliography.md#s90048) Converge Digest, *NVIDIA debuts Spectrum-X and Quantum-X Photonics switches*, 2025-03-18. [Link](https://convergedigest.com/nvidia-debuts-spectrum-x-and-quantum-x-photonics-switches/)
 - [**S90049**](../../../sources/bibliography.md#s90049) Tom's Hardware, *Nvidia outlines plans for using light for communication between AI GPUs by 2026*, 2025-03. [Link](https://www.tomshardware.com/networking/nvidia-outlines-plans-for-using-light-for-communication-between-ai-gpus-by-2026-silicon-photonics-and-co-packaged-optics-may-become-mandatory-for-next-gen-ai-data-centers)
 - [**S91076**](../../../sources/bibliography.md#s91076) U.S. SEC (EDGAR), *Lumentum Form 8-K exhibit 99.1: Marvell to acquire Lumentum (joint press release)*, 2026-11-02. [Link](https://www.sec.gov/Archives/edgar/data/0001633978/000119312526442758/d163169dex991.htm)
+- [**S92056**](../../../sources/bibliography.md#s92056) Yahoo Finance, *NVIDIA CEO's year-end letter to employees (report)*, 2026-12-21. [Link](https://finance.yahoo.com/technology/ai/articles/jensen-huang-end-letter-promises-150851586.html)
+- [**S92057**](../../../sources/bibliography.md#s92057) BigGo Finance, *NVIDIA CEO year-end letter: Vera Rubin in full production, CPO silicon photonics products shipping*, 2026-12-21. [Link](https://finance.biggo.com/news/4ee75bb9-a6a1-47fc-85cd-781d47166aa5)
+- [**S92169**](../../../sources/bibliography.md#s92169) U.S. SEC (EDGAR), *Lumentum Form DEFM14A: joint proxy statement for the Marvell merger*, 2026-12-22. [Link](https://www.sec.gov/Archives/edgar/data/0001633978/000110465926140133/tm2632407-1_defm14a.htm)
+- [**S92171**](../../../sources/bibliography.md#s92171) The Inference, *Coherent signs a second multibillion-dollar PhotonLink optics deal*, 2026-12-11. [Link](https://theinference.org/article/coherent-signs-second-multibillion-dollar-optics-win-on-top-of-20-billion-deal-targets-1-billion-run-rate)

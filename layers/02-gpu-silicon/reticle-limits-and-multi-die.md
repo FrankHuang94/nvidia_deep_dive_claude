@@ -1,6 +1,6 @@
 # Reticle limits and multi-die GPUs
 
-<sub>Layer 02 · GPU silicon · The 858 mm² wall, yield economics, NV-HBI and AMD's chiplet alternative · ~7 min read · Last verified: 2026-12-03</sub>
+<sub>Layer 02 · GPU silicon · The 858 mm² wall, yield economics, NV-HBI and AMD's chiplet alternative · ~7 min read · Last verified: 2026-12-23</sub>
 
 ## ⚡ The Executive Take
 
@@ -50,7 +50,7 @@ carry the wires; TSMC targets ~5.5-reticle packages in 2026 and ~9.5 in 2027 [[S
 |---|---|---|---|---|---|
 | NVIDIA B200 (2024) | 2 × ~800 mm² (Est.) | TSMC 4NP | 208B | NV-HBI, 10 TB/s | 8 HBM3E stacks [[S35014]](../../sources/bibliography.md#s35014)[[S358]](../../sources/bibliography.md#s358) |
 | NVIDIA Rubin (2026) | 2 reticle-sized | TSMC 3 nm-class | 336B | NV-HBI, not disclosed | 8 HBM4, 288 GB [[S100]](../../sources/bibliography.md#s100)[[S106]](../../sources/bibliography.md#s106) |
-| NVIDIA Rubin Ultra (H2 2027) | 4 🟢, two-die version reported 🟡 | 3 nm-class (reported) | not disclosed | not disclosed | 16 HBM4E, ~1 TB [[S35018]](../../sources/bibliography.md#s35018)[[S509]](../../sources/bibliography.md#s509) |
+| NVIDIA Rubin Ultra (H2 2027) | 4 🟢, two-die version reported 🟡 | 3 nm-class (reported) | not disclosed | not disclosed | 16 HBM4E, ~1 TB; 8-high HBM4 reported 🟡 [[S35018]](../../sources/bibliography.md#s35018)[[S509]](../../sources/bibliography.md#s509)[[S92085]](../../sources/bibliography.md#s92085) |
 | AMD MI355X (2025) | 8 XCDs on 2 I/O dies | N3P + N6 | 185B | 3D stacking + Infinity Fabric | 288 GB HBM3E [[S2019]](../../sources/bibliography.md#s2019)[[S143]](../../sources/bibliography.md#s143) |
 | AMD MI455X (2026) | chiplets, compute on N2 (reported) | N2 + N3 | 320B (reported) | not disclosed | 432 GB HBM4 [[S144]](../../sources/bibliography.md#s144)[[S145]](../../sources/bibliography.md#s145) |
 
@@ -69,7 +69,7 @@ TrendForce reported in April 2026 that the four-die single-package design was no
 packaging constraints, and SemiAnalysis (June 2026) described a two-die replacement at roughly half
 the performance 🟡 [[S509]](../../sources/bibliography.md#s509)[[S2018]](../../sources/bibliography.md#s2018). In July SemiAnalysis also reported Kyber slipping to 2028 on midplane
 manufacturability 🟡 [[S507]](../../sources/bibliography.md#s507); NVIDIA replied that its roadmap is intact [[S508]](../../sources/bibliography.md#s508). At GTC DC (Dec 1, 2026)
-NVIDIA showed Kyber Galaxy, an orbital Vera Rubin rack rather than the 144-package Kyber, and the Q3 call restated Rubin Ultra for 2027; neither settles the die count [[S90047]](../../sources/bibliography.md#s90047)[[S91017]](../../sources/bibliography.md#s91017)[[S91018]](../../sources/bibliography.md#s91018)[[S91004]](../../sources/bibliography.md#s91004). See [Roadmap](roadmap.md) for the tracking table.
+NVIDIA showed Kyber Galaxy, an orbital Vera Rubin rack rather than the 144-package Kyber, and the Q3 call restated Rubin Ultra for 2027; neither settles the die count [[S90047]](../../sources/bibliography.md#s90047)[[S91017]](../../sources/bibliography.md#s91017)[[S91018]](../../sources/bibliography.md#s91018)[[S91004]](../../sources/bibliography.md#s91004). JPMorgan also models a two-die part 🟡 [[S92262]](../../sources/bibliography.md#s92262). See [Roadmap](roadmap.md) for the tracking table.
 
 </details>
 
@@ -117,3 +117,5 @@ NVIDIA showed Kyber Galaxy, an orbital Vera Rubin rack rather than the 144-packa
 - [**S91004**](../../sources/bibliography.md#s91004) Yahoo Finance, *NVIDIA (NVDA) Q3 2027 Earnings Call Transcript*, 2026-11-18. [Link](https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-q3-2027-earnings-152811353.html)
 - [**S91017**](../../sources/bibliography.md#s91017) NVIDIA Blog, *NVIDIA's Ian Buck: America's AI Factories Are Being Built at Home and Headed to Orbit*, 2026-12-01. [Link](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/)
 - [**S91018**](../../sources/bibliography.md#s91018) Yahoo Finance, *Nvidia debuts space-based AI server for orbital data centers designed with SpaceX*, 2026-12-01. [Link](https://finance.yahoo.com/technology/article/nvidia-debuts-space-based-ai-server-for-orbital-data-centers-at-gtc-dc-event-100000888.html)
+- [**S92085**](../../sources/bibliography.md#s92085) TrendForce, *NVIDIA's Memory Shake-Up: Rubin Ultra Rethinks 12-Hi HBM4E for 8-Hi HBM4*, 2026-10-27. [Link](https://www.trendforce.com/news/2026/10/27/news-nvidias-memory-shake-up-rubin-ultra-rethinks-12-hi-hbm4e-for-8-hi-hbm4-rubin-gpu-bandwidth-cut-13/)
+- [**S92262**](../../sources/bibliography.md#s92262) vlsi.kr, *JPMorgan cuts CoWoS demand estimates through 2028 (summary)*, 2026-12. [Link](https://www.vlsi.kr/en/jpmorgan-cowos-demand-cut-2028-en/)

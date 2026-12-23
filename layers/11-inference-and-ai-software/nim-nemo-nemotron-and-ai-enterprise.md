@@ -1,14 +1,14 @@
 # NIM, NeMo, Nemotron and AI Enterprise
 
-<sub>Layer 11 · Inference and AI software · ~9 min read · Last verified: 2026-12-03</sub>
+<sub>Layer 11 · Inference and AI software · ~9 min read · Last verified: 2026-12-23</sub>
 
 ## ⚡ The Executive Take
 
 - **NIM turns a model into an appliance.** A [NIM](../../glossary.md#nim) microservice is a container with model weights, a tuned engine and an OpenAI-compatible API. It launched at GTC 2024 (18 March) and became generally available on 2 June 2024 [[S11014]](../../sources/bibliography.md#s11014)[[S11015]](../../sources/bibliography.md#s11015).
 - **Development is free; production needs a licence.** Production NIM use requires [NVIDIA AI Enterprise](../../glossary.md#nvidia-ai-enterprise), from $4,500 per GPU-year or ~$1 per [GPU-hour](../../glossary.md#gpu-hour) in the cloud [[S11013]](../../sources/bibliography.md#s11013), ~30% on top of a B200's yearly owner cost [[S622]](../../sources/bibliography.md#s622). 🟡 At GTC Berlin (22 October 2026) Huang floated ~$2,000 per GPU-year for agent software, with no price list [[S11016]](../../sources/bibliography.md#s11016)[[S11017]](../../sources/bibliography.md#s11017).
-- **Direct revenue is small.** Software, SaaS and support reached a ~$1B run rate in Q4 FY2024 [[S9516]](../../sources/bibliography.md#s9516) and was guided to ~$2B exiting FY2025 [[S11011]](../../sources/bibliography.md#s11011), under 1% of the latest year's $277.7B Data Center revenue [[S405]](../../sources/bibliography.md#s405).
-- **NVIDIA is now a frontier open-model maker.** [Nemotron](../../glossary.md#nemotron) 3 Nano shipped in December 2025 [[S11021]](../../sources/bibliography.md#s11021); Nemotron 3 Ultra (550B total, 55B active) was announced at GTC 2026 with open weights [[S11019]](../../sources/bibliography.md#s11019). Nemotron 3 models use ~10% of their weights per token, vs 100% for 2024's Nemotron-4 340B [[S11019]](../../sources/bibliography.md#s11019)[[S34020]](../../sources/bibliography.md#s34020).
-- **It is pulling partners in.** 🟢 An eight-lab Nemotron Coalition, including Mistral AI and Perplexity, is building Nemotron 4 on DGX Cloud; NVIDIA announced it at GTC DC (2026-12-01) as an open multimodal family for long-running agents, with Nemotron 4 Super first in Q1 2027 [[S11022]](../../sources/bibliography.md#s11022)[[S91019]](../../sources/bibliography.md#s91019). 🟡 NVIDIA agreed to buy Hugging Face for ~$12.9B, closing expected in H1 2027 subject to review [[S11025]](../../sources/bibliography.md#s11025)[[S11026]](../../sources/bibliography.md#s11026)[[S11027]](../../sources/bibliography.md#s11027).
+- **Direct revenue is small.** Software, SaaS and support reached a ~$1B run rate in Q4 FY2024 [[S9516]](../../sources/bibliography.md#s9516) and was guided to ~$2B exiting FY2025 [[S11011]](../../sources/bibliography.md#s11011), under 1% of the $334.1B of Data Center revenue in the four quarters to Q3 FY2027 [[S402]](../../sources/bibliography.md#s402)[[S403]](../../sources/bibliography.md#s403)[[S405]](../../sources/bibliography.md#s405)[[S91002]](../../sources/bibliography.md#s91002).
+- **NVIDIA is now a frontier open-model maker.** [Nemotron](../../glossary.md#nemotron) 3 Nano shipped in December 2025 [[S11021]](../../sources/bibliography.md#s11021); Nemotron 3 Ultra (550B total, 55B active) was announced at GTC 2026 with open weights [[S11019]](../../sources/bibliography.md#s11019). Nemotron 3 models use ~10% of their weights per token, vs 100% for 2024's Nemotron-4 340B [[S11019]](../../sources/bibliography.md#s11019)[[S34020]](../../sources/bibliography.md#s34020). Nemotron 3.5 Decision, an 8B open model for fast agent decisions, followed on 2026-12-15 [[S92063]](../../sources/bibliography.md#s92063).
+- **It is pulling partners in.** 🟢 An eight-lab Nemotron Coalition, including Mistral AI and Perplexity, is building Nemotron 4 on DGX Cloud; NVIDIA announced it at GTC DC (2026-12-01) as an open multimodal family for long-running agents, with Nemotron 4 Super first in Q1 2027 [[S11022]](../../sources/bibliography.md#s11022)[[S91019]](../../sources/bibliography.md#s91019). 🟡 NVIDIA agreed to buy Hugging Face for ~$12.9B, closing expected in H1 2027 but not before the European Commission clears it [[S11025]](../../sources/bibliography.md#s11025)[[S11026]](../../sources/bibliography.md#s11026)[[S11027]](../../sources/bibliography.md#s11027)[[S92038]](../../sources/bibliography.md#s92038).
 - **Weakness: churn and channel conflict.** The NeMo Agent Toolkit and the RAG Blueprint were deprecated in October 2026 [[S11030]](../../sources/bibliography.md#s11030)[[S11031]](../../sources/bibliography.md#s11031). Building models and owning the main model hub moves NVIDIA closer to its largest customers' business.
 
 ![Log-scale paired horizontal bars of total and active parameters for NVIDIA's open Nemotron models: Nemotron-4 340B (June 2024, dense) 340B total and 340B active; Nemotron 3 Nano 30B-A3B (2025-12-15) 31.6B total, 3.6B active (11%); Nemotron 3 Super 120B-A12B (2026-03) 120.6B total, 12.7B active (11%); Nemotron 3 Ultra 550B-A55B (2026-03-16) 550B total, 55B active (10%); Nemotron 3.5 Lightning 30B-A3B (2026) 30B total, 3B active (10%); Nemotron 3.5 Super VL 120B-A12B (2026) 120B total, 12B active (10%). The Nemotron 3 generation uses hybrid Mamba-Transformer mixture-of-experts designs that activate about a tenth of the weights per token, cutting the memory bandwidth and compute each generated token needs.](../../assets/charts/11-nemotron-total-vs-active-parameters.svg)
@@ -66,11 +66,11 @@ timeline
   2026-03 : Nemotron 3 Super and Ultra
           : Nemotron Coalition of eight labs
   2026-09 : Hugging Face deal announced, ~$12.9B
-  Later 2026 : Nemotron 3.5 Super VL and Lightning
+  Later 2026 : Nemotron 3.5 Super VL, Lightning and Decision (8B)
   2027-H1 : Hugging Face close targeted
 ```
 
-Dates: [[S34020]](../../sources/bibliography.md#s34020)[[S11021]](../../sources/bibliography.md#s11021)[[S11035]](../../sources/bibliography.md#s11035)[[S11019]](../../sources/bibliography.md#s11019)[[S11022]](../../sources/bibliography.md#s11022)[[S11026]](../../sources/bibliography.md#s11026); the Nemotron 3.5 month and the 2027 close are 🟡.
+Dates: [[S34020]](../../sources/bibliography.md#s34020)[[S11021]](../../sources/bibliography.md#s11021)[[S11035]](../../sources/bibliography.md#s11035)[[S11019]](../../sources/bibliography.md#s11019)[[S11022]](../../sources/bibliography.md#s11022)[[S11026]](../../sources/bibliography.md#s11026)[[S92063]](../../sources/bibliography.md#s92063); the Nemotron 3.5 Super VL and Lightning month and the 2027 close are 🟡.
 
 Four motives stand out (🔴 repo analysis on the cited facts):
 
@@ -84,13 +84,13 @@ Four motives stand out (🔴 repo analysis on the cited facts):
 
 ### The channel-conflict question
 
-NVIDIA's largest customers are model labs and the clouds that host them; one direct customer was 16% of Q2 FY2027 revenue [[S90069]](../../sources/bibliography.md#s90069).
+NVIDIA's largest customers are model labs and the clouds that host them; three direct customers were 14%, 11% and 11% of Q3 FY2027 revenue [[S92002]](../../sources/bibliography.md#s92002).
 
 | Move | Helps NVIDIA | Risk with labs and clouds |
 |---|---|---|
 | Nemotron open models | Inference demand; sovereign deals | Competes with customers' own open-weight releases |
 | Nemotron Coalition | Shares model cost with eight labs [[S11022]](../../sources/bibliography.md#s11022) | Partners may resent dependence on DGX Cloud |
-| Hugging Face acquisition 🟡 | Controls model distribution and developer habits [[S11025]](../../sources/bibliography.md#s11025) | Neutrality doubts; reported DOJ interest, possible EU review [[S11028]](../../sources/bibliography.md#s11028)[[S11027]](../../sources/bibliography.md#s11027) |
+| Hugging Face acquisition 🟡 | Controls model distribution and developer habits [[S11025]](../../sources/bibliography.md#s11025) | Neutrality doubts; European Commission review; four US senators want a DOJ review [[S11028]](../../sources/bibliography.md#s11028)[[S92038]](../../sources/bibliography.md#s92038)[[S92039]](../../sources/bibliography.md#s92039) |
 | AI Enterprise fees | Recurring revenue | Hyperscalers sell competing managed services |
 
 NVIDIA's answer so far is openness: Huang said NVIDIA compute will not be required to build on or deploy through Hugging Face, with multi-accelerator support committed [[S11026]](../../sources/bibliography.md#s11026).
@@ -114,6 +114,8 @@ NVIDIA's answer so far is openness: Huang said NVIDIA compute will not be requir
 
 - [**S102**](../../sources/bibliography.md#s102) NVIDIA, *NVIDIA DGX Vera Rubin NVL72*, 2026. [Link](https://www.nvidia.com/en-us/data-center/dgx-vera-rubin-nvl72/)
 - [**S332**](../../sources/bibliography.md#s332) Tiger Brokers (iTiger), *Morgan Stanley's BOM analysis of NVIDIA's Rubin: GPU share declines; PCB, MLCC and ABF substrate values soar*, 2026-05-20. [Link](https://www.itiger.com/news/1188068712)
+- [**S402**](../../sources/bibliography.md#s402) NVIDIA Corporation via SEC EDGAR (Colette Kress), *CFO Commentary on Fourth Quarter and Fiscal 2026 Results (Form 8-K exhibit 99.2)*, 2026-02-25. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000019/q4fy26cfocommentary.htm)
+- [**S403**](../../sources/bibliography.md#s403) NVIDIA Corporation via SEC EDGAR, *NVIDIA Announces Financial Results for First Quarter Fiscal 2027 (Form 8-K exhibit 99.1)*, 2026-05-20. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000051/q1fy27pr.htm)
 - [**S405**](../../sources/bibliography.md#s405) NVIDIA Corporation via SEC EDGAR, *NVIDIA Announces Financial Results for Second Quarter Fiscal 2027 (Form 8-K exhibit 99.1)*, 2026-08-26. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000073/q2fy27pr.htm)
 - [**S622**](../../sources/bibliography.md#s622) SemiAnalysis (InferenceX-app repository), *InferenceX hardware registry: TCO per GPU-hour by SKU (SemiAnalysis July 2026 pricing surveys and AI Cloud TCO Model)*, 2026-07. [Link](https://github.com/SemiAnalysisAI/InferenceX-app/blob/main/packages/constants/src/gpu-keys.ts)
 - [**S628**](../../sources/bibliography.md#s628) SemiAnalysis, *OpenAI Jalapeño: Better Than Nvidia Blackwell*, 2026-08-25. [Link](https://github.com/SemiAnalysisAI/InferenceX-app/blob/main/packages/app/content/blog/openai-jalapeno-better-than-nvidia.mdx)
@@ -146,6 +148,10 @@ NVIDIA's answer so far is openness: Huang said NVIDIA compute will not be requir
 - [**S34020**](../../sources/bibliography.md#s34020) arXiv:2406.11704 (NVIDIA), *Nemotron-4 340B Technical Report*, 2024-06-17. [Link](https://arxiv.org/abs/2406.11704)
 - [**S90020**](../../sources/bibliography.md#s90020) Shacknews, *AMD Helios AI rack system on track for initial shipments in Q3 2026*, 2026. [Link](https://www.shacknews.com/article/150249/amd-helios-ai-system-shipping-q3-2026)
 - [**S90025**](../../sources/bibliography.md#s90025) SiliconANGLE, *Google and Meta reportedly strike new multibillion-dollar AI chip deal*, 2026-02-26. [Link](https://siliconangle.com/2026/02/26/google-meta-reportedly-strike-new-multibillion-dollar-ai-chip-deal/)
-- [**S90069**](../../sources/bibliography.md#s90069) NVIDIA Corporation via SEC EDGAR, *NVIDIA Form 10-Q for the quarter ended July 26, 2026 (Q2 FY2027)*, 2026-08. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000075/nvda-20260726.htm)
 - [**S90071**](../../sources/bibliography.md#s90071) Crypto Briefing, *Nvidia CFO emphasizes neutral partnership with AI customers as company diversifies beyond hyperscalers*, 2026. [Link](https://cryptobriefing.com/nvidia-cfo-neutral-ai-partnership/)
+- [**S91002**](../../sources/bibliography.md#s91002) U.S. SEC (EDGAR), *NVIDIA Form 8-K exhibit: Q3 FY2027 press release*, 2026-11-17. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000088/q3fy27pr.htm)
 - [**S91019**](../../sources/bibliography.md#s91019) AI Magazine, *NVIDIA GTC DC: Open Models, Cerebras and Agent Skills*, 2026-12-02. [Link](https://aimagazine.com/news/nvidia-gtc-dc-open-models-cerebras-and-agent-skills)
+- [**S92002**](../../sources/bibliography.md#s92002) U.S. SEC (EDGAR), *NVIDIA Form 10-Q for the quarter ended October 25, 2026 (Q3 FY2027)*, 2026-12-09. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm)
+- [**S92038**](../../sources/bibliography.md#s92038) The Brussels Times, *EU Commission takes control of NVIDIA's AI deal with Hugging Face*, 2026-12-21. [Link](https://www.brusselstimes.com/2459809/eu-commission-takes-control-of-nvidias-ai-deal-with-hugging-face)
+- [**S92039**](../../sources/bibliography.md#s92039) Startup Fortune, *Four senators ask DOJ to scrutinize Nvidia's $12.93 billion Hugging Face deal*, 2026-12-22. [Link](https://startupfortune.com/four-senators-ask-doj-to-scrutinize-nvidias-1293-billion-hugging-face-deal/)
+- [**S92063**](../../sources/bibliography.md#s92063) NVIDIA Technical Blog, *NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents*, 2026-12-15. [Link](https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/)

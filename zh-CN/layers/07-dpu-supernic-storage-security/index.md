@@ -2,7 +2,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/07-dpu-supernic-storage-security/index.md "English original")为准。
 
-<sub>第 07 层（共 12 层）· 围绕每颗 GPU 的 I/O、存储与信任“管线” · 阅读约 6 分钟 · 最后核实：2026-11-05</sub>
+<sub>第 07 层（共 12 层）· 围绕每颗 GPU 的 I/O、存储与信任“管线” · 阅读约 6 分钟 · 最后核实：2026-12-23</sub>
 
 ## ⚡ 要点速览
 
@@ -17,7 +17,7 @@
 ![英伟达 BlueField DPU 三联柱状图。Arm 核心数：BlueField-1 为 16 个（Cortex-A72，2018），BlueField-2 为 8 个（A72，2020），BlueField-3 为 16 个（A78，2022），BlueField-4 为 64 个（Neoverse V2，Grace 级，2026）。网络带宽：100、200、400 和 800 Gb/s。每 100 Gb/s 对应核心数：16、4、4 和 8，即 BlueField-4 的单位比特算力翻倍，表明它要运行存储和 KV 缓存管理等服务，而不仅仅是数据包卸载。英伟达称 BlueField-2 可替代约 30 个 CPU 核心，BlueField-3 最多可替代 300 个，BlueField-4 的算力为 BlueField-3 的 6x。](../../../assets/charts/07-bluefield-generations.svg)
 
 > [!TIP]
-> **算例 —— 本层在一个机架中的体量。**SemiAnalysis 估计一个 GB200 NVL72 机架本身约 $3.1M，计入其分摊的[横向扩展（scale-out）](../../glossary.md#scale-out)网络与存储后约 $3.9M [[S324]](../../../sources/bibliography.md#s324)：**约 $0.8M，即全口径成本的约 21%**，落在本层和第 06 层。在 Vera Rubin 上，72 颗 GPU × 1.6 Tb/s = 每机架 **115.2 Tb/s** 的 SuperNIC 带宽，相当于一台满配 144 端口 800G Quantum-X800 交换机 [[S33004]](../../../sources/bibliography.md#s33004)[[S264]](../../../sources/bibliography.md#s264)。英伟达包含网卡和 DPU 的网络业务线在 Q1 FY2027 创下 $14.8B 的纪录 [[S90014]](../../../sources/bibliography.md#s90014)。**结论：**集群支出的五分之一流经这套“管线”，但英伟达只拿下[网卡（NIC）](../../glossary.md#nic)、DPU 和交换机这几块；存储系统归合作伙伴。
+> **算例 —— 本层在一个机架中的体量。**SemiAnalysis 估计一个 GB200 NVL72 机架本身约 $3.1M，计入其分摊的[横向扩展（scale-out）](../../glossary.md#scale-out)网络与存储后约 $3.9M [[S324]](../../../sources/bibliography.md#s324)：**约 $0.8M，即全口径成本的约 21%**，落在本层和第 06 层。在 Vera Rubin 上，72 颗 GPU × 1.6 Tb/s = 每机架 **115.2 Tb/s** 的 SuperNIC 带宽，相当于一台满配 144 端口 800G Quantum-X800 交换机 [[S33004]](../../../sources/bibliography.md#s33004)[[S264]](../../../sources/bibliography.md#s264)。英伟达包含网卡和 DPU 的网络业务线在 Q3 FY2027 突破 $21B，再创纪录（电话会）[[S91004]](../../../sources/bibliography.md#s91004)。**结论：**集群支出的五分之一流经这套“管线”，但英伟达只拿下[网卡（NIC）](../../glossary.md#nic)、DPU 和交换机这几块；存储系统归合作伙伴。
 
 ## 本层在技术栈中的位置
 
@@ -153,4 +153,4 @@ mindmap
 - [**S33004**](../../../sources/bibliography.md#s33004) NVIDIA Newsroom, *NVIDIA Kicks Off the Next Generation of AI With Rubin — Six New Chips; One Incredible AI Supercomputer*, 2026-01-05. [Link](https://nvidianews.nvidia.com/news/rubin-platform-ai-supercomputer)
 - [**S34006**](../../../sources/bibliography.md#s34006) arXiv:2407.21783 (Llama Team (AI @ Meta)), *The Llama 3 Herd of Models*, 2024-07-31. [Link](https://arxiv.org/abs/2407.21783)
 - [**S90004**](../../../sources/bibliography.md#s90004) TrendForce, *Key GTC takeaways: how Samsung, Micron, Intel and more power NVIDIA's Vera Rubin and Feynman*, 2026-03-17. [Link](https://www.trendforce.com/news/2026/03/17/news-key-gtc-takeaways-how-samsung-micron-intel-more-power-nvidias-vera-rubin-and-feynman/)
-- [**S90014**](../../../sources/bibliography.md#s90014) Global Data Center Hub, *NVIDIA posts $81.6 billion quarter and splits into two reporting platforms*, 2026-05. [Link](https://www.globaldatacenterhub.com/p/nvidia-posts-816-billion-quarter)
+- [**S91004**](../../../sources/bibliography.md#s91004) Yahoo Finance, *NVIDIA (NVDA) Q3 2027 Earnings Call Transcript*, 2026-11-18. [Link](https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-q3-2027-earnings-152811353.html)

@@ -2,7 +2,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/07-dpu-supernic-storage-security/confidential-computing.md "English original")为准。
 
-<sub>第 07 层 · DPU、SuperNIC、存储与安全 · 阅读约 8 分钟 · 最后核实：2026-12-03</sub>
+<sub>第 07 层 · DPU、SuperNIC、存储与安全 · 阅读约 8 分钟 · 最后核实：2026-12-23</sub>
 
 ## ⚡ 要点速览
 
@@ -54,7 +54,7 @@ sequenceDiagram
 
 ## 2. 为什么重要：主权 AI、受监管数据，以及部署在他人云中的权重
 
-- **主权 AI 项目**需要证明外国运营方或芯片厂商的固件无法看到本国数据；远程证明把“请相信我们”变成了一项由客户自己执行的核验。
+- **主权 AI 项目**需要证明外国运营方或芯片厂商的固件无法看到本国数据；远程证明把“请相信我们”变成了一项由客户自己执行的核验。这一问题如今也指向英伟达自身：自 2026-11-30 起，美国以外的新兴云服务商必须运行其 Fleet Intelligence 软件 [[S92035]](../../../sources/bibliography.md#s92035)；自 2026-12-10 起，区域性云服务商只能以英伟达持有、接受英伟达检查并运行该软件的整套系统形式获得 Vera Rubin [[S92017]](../../../sources/bibliography.md#s92017)。
 - **受监管行业**（医疗、金融、公共部门）只要使用中的数据受到保护，就可以使用共享 GPU 云。
 - **模型所有者**越来越多地将前沿模型权重部署在自己无法控制的数据中心：[新兴云服务商（neocloud）](../../glossary.md#neocloud)、主权站点、企业自有机房。加密的权重只会在通过远程证明的 GPU 内部解密。
 
@@ -73,7 +73,7 @@ sequenceDiagram
 | 纵向扩展链路加密 | 🟩 在线 NVLink 保护，Rubin 上达到机架级 [[S7012]](../../../sources/bibliography.md#s7012)[[S301]](../../../sources/bibliography.md#s301) | 🟥 未发现 Infinity Fabric 或 UALink 的相关方案 🔴 | 不适用 | 不适用 |
 
 > [!TIP]
-> **算例 —— 为什么 NVLink 加密才是真正的突破口。**[FP8](../../glossary.md#fp8) 格式的 Llama 3.1 405B 仅权重就需要约 405 GB [[S32008]](../../../sources/bibliography.md#s32008)：至少需要 **6 颗 H100**（每颗 80 GB）或 **2 颗 Rubin GPU**（每颗 288 GB）[[S100]](../../../sources/bibliography.md#s100)，这还未计入任何 [KV 缓存](../../glossary.md#kv-cache)；一个万亿参数的 FP8 模型至少需要 **4 颗 Rubin GPU**。前沿规模的机密推理必然是多 GPU 的，而这些 GPU 之间通过 NVLink 通信，英伟达从 Blackwell 起对其进行在线保护 [[S7012]](../../../sources/bibliography.md#s7012)。**结论：**让前沿模型的机密推理服务变得可行的，是受保护的[纵向扩展（scale-up）](../../glossary.md#scale-up)链路，而非单 GPU TEE，且目前尚无竞争对手公开达到同等水平（🔴 本资料库截至 2026-12-03 的判断；此处引用的 TPU 8tx 资料并未说明其芯片间链路是否加密 [[S91085]](../../../sources/bibliography.md#s91085)）。
+> **算例 —— 为什么 NVLink 加密才是真正的突破口。**[FP8](../../glossary.md#fp8) 格式的 Llama 3.1 405B 仅权重就需要约 405 GB [[S32008]](../../../sources/bibliography.md#s32008)：至少需要 **6 颗 H100**（每颗 80 GB）或 **2 颗 Rubin GPU**（每颗 288 GB）[[S100]](../../../sources/bibliography.md#s100)，这还未计入任何 [KV 缓存](../../glossary.md#kv-cache)；一个万亿参数的 FP8 模型至少需要 **4 颗 Rubin GPU**。前沿规模的机密推理必然是多 GPU 的，而这些 GPU 之间通过 NVLink 通信，英伟达从 Blackwell 起对其进行在线保护 [[S7012]](../../../sources/bibliography.md#s7012)。**结论：**让前沿模型的机密推理服务变得可行的，是受保护的[纵向扩展（scale-up）](../../glossary.md#scale-up)链路，而非单 GPU TEE，且目前尚无竞争对手公开达到同等水平（🔴 本资料库截至 2026 年 12 月的判断；此处引用的 TPU 8tx 资料并未说明其芯片间链路是否加密 [[S91085]](../../../sources/bibliography.md#s91085)）。
 
 > [!NOTE]
 > **🐂 看多观点。**英伟达拥有唯一已出货、且具备受保护纵向扩展链路的 GPU TEE [[S7012]](../../../sources/bibliography.md#s7012)；要求远程证明的主权客户和受监管客户最终会选择英伟达机架，而且该功能对大模型的成本很低 [[S7011]](../../../sources/bibliography.md#s7011)。
@@ -107,3 +107,5 @@ sequenceDiagram
 - [**S32008**](../../../sources/bibliography.md#s32008) Meta via Hugging Face, *Llama 3.1 405B configuration (config.json)*, 2024-07-23. [Link](https://huggingface.co/meta-llama/Llama-3.1-405B/blob/main/config.json)
 - [**S90030**](../../../sources/bibliography.md#s90030) Morningstar, *Qualcomm: Humain deal provides some AI upside*, 2025-10. [Link](https://www.morningstar.com/stocks/qualcomm-humain-deal-provides-some-ai-upside)
 - [**S91085**](../../../sources/bibliography.md#s91085) Google, *Introducing TPU 8tx and TPU 8i Max*, 2026-11-09. [Link](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/tpu-8i-max-and-8tx/)
+- [**S92017**](../../../sources/bibliography.md#s92017) GSM Global News, *Full text of Huang's statement to the House Intelligence Committee (headline shortened)*, 2026-12-10. [Link](https://gsmglobalnews.com/article/d20261210-huangintel2.html)
+- [**S92035**](../../../sources/bibliography.md#s92035) NVIDIA (GlobeNewswire via StockTitan), *NVIDIA Announces Expanded National Security and Export Controls Compliance Programs*, 2026-11-30. [Link](https://www.stocktitan.net/news/NVDA/nvidia-announces-expanded-national-security-and-export-controls-l0lqor3jcvcx.html)

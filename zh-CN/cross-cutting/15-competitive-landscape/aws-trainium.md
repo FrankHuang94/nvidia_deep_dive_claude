@@ -53,7 +53,7 @@ Trainium2 UltraServer 将 64 颗芯片跨两个机架连接成 4 × 4 × 4 环�
 
 </details>
 
-![NVLink Fusion 合作伙伴时间线点图。2025 年 5 月 19 日发布时：联发科、美满电子和世芯（设计服务），Synopsys 和 Cadence（EDA），Astera Labs（连接），高通和富士通（CPU）。此后：英特尔 x86 CPU（2025 年 9 月）、Arm Neoverse（2025 年 11 月）、AWS Trainium4（2025 年 12 月，唯一的超大规模云厂商加速器），以及有报道但未经证实的光学领域的 Ayar Labs 和 Lightmatter（2026 年 6 月）。AMD、博通和谷歌缺席。](../../../assets/charts/05-nvlink-fusion-partner-timeline.svg)
+![NVLink Fusion 合作伙伴时间线点图。2025 年 5 月 19 日发布时：联发科、美满电子和世芯（设计服务），新思科技和楷登电子（EDA），Astera Labs（互连），高通和富士通（CPU）。此后：英特尔 x86 CPU（2025 年 9 月）、Arm Neoverse（2025 年 11 月）、AWS Trainium4（2025 年 12 月，唯一的超大规模云厂商加速器），以及有报道但未经确认的光学领域的 Ayar Labs 和 Lightmatter（2026 年 6 月）。2026 年 11 月，Rebellions（与 SK 电讯合作）和 d-Matrix 又带来了推理加速器。AMD、博通和谷歌缺席。](../../../assets/charts/05-nvlink-fusion-partner-timeline.svg)
 
 ![每个加速器所配主机 CPU 线程数柱状图：DGX-1 V100 为 10，DGX-2 为 6，DGX A100 为 32，DGX H100 为 28，DGX B200 为 28，GH200 为 72（72 个 Grace 核心，无 SMT），GB200 和 GB300 NVL72 为 36，Vera Rubin NVL72 为 88（44 个 Olympus 核心，每核两个线程）；AWS Trn2 实例每颗 Trainium2 配 12 个主机 vCPU，Trn3 Gen2 UltraServer 每颗 Trainium3 配 16 个，因此英伟达的机架设计中每个加速器配备的主机算力是其数倍。](../../../assets/charts/04-host-threads-per-accelerator.svg)
 
@@ -81,7 +81,7 @@ AWS 两头下注。2025 年 11 月，它签署了一项为期七年、约 $38B �
 
 AWS 对 Trainium 的定价低于同类 GPU 实例，但未公布每 token 基准测试；Trainium 缺席 MLPerf 和 InferenceX [[S620]](../../../sources/bibliography.md#s620)。其最新披露是一项厂商速度声明：Trainium3SR 是一款基于 SRAM 的解码芯片，与负责预填充的 Trainium3 配对（有限预览），运行亚马逊 Ergo 模型时输出速度最高达 2,200 tokens/s，而仅用 Trainium3 时为 400 以上 [[S91077]](../../../sources/bibliography.md#s91077)。最清晰的公开信号是亚马逊自己对其芯片业务的表述。
 
-![横向柱状图。四大超大规模云厂商 2026 年资本开支指引合计约 $730B（亚马逊约 $220B、Alphabet 约 $200B、微软约 $170B、Meta 约 $140B，均为中值）。相比之下，英伟达超大规模客户数据中心收入年化约 $240B（Q3 FY2027 乘以四），约为该资本开支的 33%；博通 AI 半导体收入年化约 $67B（Q3 FY2026 乘以四，含网络及非超大规模客户）；亚马逊自研芯片业务年化收入已超过 $25B；AMD 整个数据中心分部年化约 $34B。大部分资本开支用于建筑、电力、网络和内存，而非加速器。](../../../assets/charts/15-hyperscaler-capex-vs-silicon-2026.svg)
+![横向柱状图。四大超大规模云厂商 2026 年资本开支指引合计约 $730B（亚马逊约 $220B、Alphabet 约 $200B、微软约 $170B、Meta 约 $140B，均为中值）。相比之下，英伟达超大规模客户数据中心收入年化约 $240B（Q3 FY2027 乘以四），约为该资本开支的 33%；博通 AI 半导体收入年化约 $89B（Q4 FY2026 乘以四，含网络及非超大规模客户）；亚马逊自研芯片业务年化收入已超过 $25B；AMD 整个数据中心分部年化约 $34B。大部分资本开支用于建筑、电力、网络和内存，而非加速器。](../../../assets/charts/15-hyperscaler-capex-vs-silicon-2026.svg)
 
 > [!TIP]
 > **算例 —— 解读 Jassy 的“$20B vs $50B”。** 2026 年 Q1，亚马逊表示其定制芯片业务年化收入超过 $20B（到 Q2 超过 $25B），若作为独立业务出售则约为每年 $50B [[S15000]](../../../sources/bibliography.md#s15000)[[S91081]](../../../sources/bibliography.md#s91081)。两者之比 20 ÷ 50 = **0.4**，表明 AWS 内部对其芯片的估值约为商用等价价格的 40%：其余约 60% 大致相当于商用厂商会收取的利润（🔴 本资料库对一个假设情形的解读）。英伟达约 75% 的毛利率意味着其成本约为售价的 25% [[S405]](../../../sources/bibliography.md#s405)。**结论：** 自研芯片收回了大部分（而非全部）商用厂商利润，因为 AWS 仍需按市场价向设计合作伙伴、台积电和 HBM 供应商付款。

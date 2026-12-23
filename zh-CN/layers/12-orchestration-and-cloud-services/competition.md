@@ -3,29 +3,29 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/12-orchestration-and-cloud-services/competition.md "English original")为准。
 
-<sub>第 12 层 · 编排与云服务 · 约 13 分钟阅读 · 最后核实：2026-12-03</sub>
+<sub>第 12 层 · 编排与云服务 · 约 13 分钟阅读 · 最后核实：2026-12-23</sub>
 
 ## ⚡ 要点速览
 
-- **英伟达在这一层参与竞争，却并不拥有一朵云。** 它在 2025 年将 [DGX Cloud](../../glossary.md#dgx-cloud) 转为内部使用；[DGX Cloud Lepton](../../glossary.md#dgx-cloud-lepton) 则把开发者导流至合作伙伴的 GPU 🟡 [[S90068]](../../../sources/bibliography.md#s90068)[[S12009]](../../../sources/bibliography.md#s12009)。
+- **英伟达在这一层参与竞争，却并不拥有一朵云。** 它在 2025 年将 [DGX Cloud](../../glossary.md#dgx-cloud) 转为内部使用；[DGX Cloud Lepton](../../glossary.md#dgx-cloud-lepton) 则把开发者导流至合作伙伴的 GPU 🟡 [[S90068]](../../../sources/bibliography.md#s90068)[[S12009]](../../../sources/bibliography.md#s12009)。自 2026-12-10 起它还当起了“房东”：区域性云服务商只能以英伟达保留所有权的系统形式获得 Vera Rubin [[S92017]](../../../sources/bibliography.md#s92017)；哪些云服务商算在内尚不明确 🔴 [[S92052]](../../../sources/bibliography.md#s92052)。
 - **它把软件免费送出，把 GPU 利润留给自己：** [KAI Scheduler](../../glossary.md#kai-scheduler)（2025 年）和整个 [Run:ai](../../glossary.md#run-ai) 平台（2026 年 10 月）均已开源，[Slurm](../../glossary.md#slurm) 在英伟达旗下也保持厂商中立 [[S12509]](../../../sources/bibliography.md#s12509)[[S12510]](../../../sources/bibliography.md#s12510)[[S12000]](../../../sources/bibliography.md#s12000)。
 - **[Q5 · 最强挑战者]** [超大规模云厂商](../../glossary.md#hyperscaler)的垂直一体化云掌握客户、容量以及第二种加速器：Anthropic 拥有最多 100 万颗谷歌 TPU，Claude 如今运行在超过 100 万颗 Trainium2 上，高于 Project Rainier 中的约 50 万颗 [[S90026]](../../../sources/bibliography.md#s90026)[[S90034]](../../../sources/bibliography.md#s90034)[[S91077]](../../../sources/bibliography.md#s91077)。
 - **即便是对手也在购买英伟达算力：** 微软的 Maia 200 规模尚小，而微软已与纯英伟达的[新兴云服务商（neocloud）](../../glossary.md#neocloud)签订了超过 $60B 的租赁合同，但如今计划减少合作的新兴云服务商数量 🟡 [[S90044]](../../../sources/bibliography.md#s90044)[[S12526]](../../../sources/bibliography.md#s12526)[[S91093]](../../../sources/bibliography.md#s91093)。
-- **CoreWeave 是最强的独立技术栈：** 拥有 $104.2B 的[收入积压（revenue backlog）](../../glossary.md#revenue-backlog)，并收购了 Weights & Biases（约 $1.7B）。但其机群全部采用英伟达 GPU，且由英伟达提供兜底承诺 [[S12500]](../../../sources/bibliography.md#s12500)[[S12507]](../../../sources/bibliography.md#s12507)[[S90067]](../../../sources/bibliography.md#s90067)。
+- **CoreWeave 是最强的独立技术栈：** 拥有 $132.5B 的[收入积压（revenue backlog）](../../glossary.md#revenue-backlog)（2026 年 9 月），并收购了 Weights & Biases（约 $1.7B）。但其机群全部采用英伟达 GPU，且由英伟达提供兜底承诺 [[S92252]](../../../sources/bibliography.md#s92252)[[S12507]](../../../sources/bibliography.md#s12507)[[S90067]](../../../sources/bibliography.md#s90067)。
 - **看空情景：** 如果超大规模云厂商把工作负载引向自研芯片，英伟达的杠杆（供货分配、股权、市场平台）将无法把客户争取回来。
 
-![9 家编排与云服务对手与英伟达在五个维度上的对比热力图。AWS、Google Cloud、Microsoft Azure、CoreWeave 和 Nebius 在客户掌控与自有容量上领先（CoreWeave 积压订单 $104B，在运行功率 1.5 GW）；在加速器控制上无一领先，其中 AWS Trainium 和谷歌 TPU 持平，纯英伟达的新兴云服务商落后；调度能力大多持平；4 家开源工具与市场平台在硬件与云中立性上领先。](../../../assets/charts/12-cloud-competitor-heatmap.svg)
+![9 家编排与云服务对手与英伟达在五个维度上的对比热力图。AWS、Google Cloud、Microsoft Azure、CoreWeave 和 Nebius 在客户掌控与自有容量上领先（CoreWeave 积压订单 $132.5B，在运行功率 1.5 GW）；在加速器控制上无一领先，其中 AWS Trainium 和谷歌 TPU 持平，纯英伟达的新兴云服务商落后；调度能力大多持平；4 家开源工具与市场平台在硬件与云中立性上领先。](../../../assets/charts/12-cloud-competitor-heatmap.svg)
 
 ## 第 12 层的竞争如何计分
 
-第 12 层把机架转化为客户可以租用并保持忙碌的容量。不妨以航空公司作比：GPU 是飞机，调度器是机组排班，云厂商负责售票并拥有乘客。英伟达造飞机、免费提供排班软件，还经营一个订票网站（Lepton），但它并不拥有航空公司。决定胜负的有五件事：谁**掌握客户**、谁**拥有容量**、谁**控制加速器**、谁的**调度器**在运行作业，以及技术栈是否**中立**。
+第 12 层把机架转化为客户可以租用并保持忙碌的容量。不妨以航空公司作比：GPU 是飞机，调度器是机组排班，云厂商负责售票并拥有乘客。英伟达造飞机、免费提供排班软件，还经营一个订票网站（Lepton），但它并不拥有航空公司，不过自 2026 年 12 月起，它对部分区域性承运商只出租而不出售最新的飞机。决定胜负的有五件事：谁**掌握客户**、谁**拥有容量**、谁**控制加速器**、谁的**调度器**在运行作业，以及技术栈是否**中立**。
 
 | 对手 vs 英伟达 | 客户掌控 | 自有容量 | 加速器控制 | 调度与平台 | 中立性 |
 |---|---|---|---|---|---|
 | AWS（SageMaker HyperPod、Bedrock、Trainium） | 🟩 直接签订企业合同 | 🟩 自有区域 | 🟨 Trainium3 已正式商用 [[S90035]](../../../sources/bibliography.md#s90035) | 🟨 HyperPod / EKS | 🟥 单一云 |
 | Google Cloud（Vertex AI、GKE、TPU） | 🟩 Gemini 带动需求 | 🟩 自有区域 | 🟨 向 Anthropic 提供最多 100 万颗 TPU [[S90026]](../../../sources/bibliography.md#s90026) | 🟨 GKE，Kueue 的发源地 | 🟥 基本为单一云 |
 | Microsoft Azure（Foundry、AKS、Maia） | 🟩 企业客户 + OpenAI | 🟩 自有 + 超过 $60B 的租赁容量 [[S12526]](../../../sources/bibliography.md#s12526) | 🟥 Maia 200 规模小 [[S90044]](../../../sources/bibliography.md#s90044) | 🟨 AKS / CycleCloud | 🟥 单一云 |
-| CoreWeave（CKS、SUNK、W&B） | 🟩 $104B 积压订单 [[S12500]](../../../sources/bibliography.md#s12500) | 🟩 在运行 1.5 GW [[S12501]](../../../sources/bibliography.md#s12501) | 🟥 仅用英伟达 | 🟨 宣称 96% goodput [[S12530]](../../../sources/bibliography.md#s12530) | 🟥 单一云 |
+| CoreWeave（CKS、SUNK、W&B） | 🟩 $132.5B 积压订单 [[S92252]](../../../sources/bibliography.md#s92252) | 🟩 在运行 1.5 GW [[S12501]](../../../sources/bibliography.md#s12501) | 🟥 仅用英伟达 | 🟨 宣称 96% goodput [[S12530]](../../../sources/bibliography.md#s12530) | 🟥 单一云 |
 | 开源（Kueue、Ray、SkyPilot） | 🟦 无所有者 | 🟦 仅软件 | 🟦 厂商无关 | 🟨 成组 + 拓扑感知调度 [[S12533]](../../../sources/bibliography.md#s12533) | 🟩 任意云或芯片 |
 | GPU 交易平台（Vast.ai、SF Compute） | 🟨 价格导向型买方 | 🟦 他人的 GPU | 🟥 英伟达 GPU 挂牌 | 🟥 裸实例 | 🟩 多家服务商 |
 
@@ -48,7 +48,7 @@
 **[Q5 · 最强挑战者]** AWS、谷歌和微软是英伟达最大的客户（在 Q3 FY2027 $107.6B 的数据中心收入中，超大规模云厂商约占 $60.1B），也是其最全面的对手 [[S91002]](../../../sources/bibliography.md#s91002)：
 
 - **AWS：** Trainium3 已正式商用（2025 年 12 月）；Trainium4 将支持 [NVLink](../../glossary.md#nvlink) Fusion，AWS 如今的目标是其算力达到 Trainium3 的 10 倍，于 2027 年下半年推出；Claude 运行在超过 100 万颗 Trainium2 上；亚马逊计划自 2027 年底起在 AWS 之外销售 Trainium [[S90034]](../../../sources/bibliography.md#s90034)[[S90035]](../../../sources/bibliography.md#s90035)[[S91077]](../../../sources/bibliography.md#s91077)[[S91082]](../../../sources/bibliography.md#s91082)。AWS 也于 2026-12-01 正式推出了其首批 Vera Rubin 实例（P7） [[S91079]](../../../sources/bibliography.md#s91079)。
-- **谷歌：** 为 Anthropic 提供最多 100 万颗 TPU（2026 年超过 1 GW），向 Meta 出租 TPU，并向客户数据中心销售 TPU 🟡 [[S90026]](../../../sources/bibliography.md#s90026)[[S90025]](../../../sources/bibliography.md#s90025)[[S90027]](../../../sources/bibliography.md#s90027)。据报道，Meta 即将从谷歌与黑石（Blackstone）的合资企业 Crux AI 租用约 375 MW 的 TPU 算力（尚未签约）🟡 [[S91089]](../../../sources/bibliography.md#s91089)[[S91090]](../../../sources/bibliography.md#s91090)。
+- **谷歌：** 为 Anthropic 提供最多 100 万颗 TPU（2026 年超过 1 GW），向 Meta 出租 TPU，并向客户数据中心销售 TPU 🟡 [[S90026]](../../../sources/bibliography.md#s90026)[[S90025]](../../../sources/bibliography.md#s90025)[[S90027]](../../../sources/bibliography.md#s90027)。据报道，Meta 即将从谷歌与黑石（Blackstone）的合资企业 Crux AI 租用约 375 MW 的 TPU 算力（尚未签约）🟡 [[S91089]](../../../sources/bibliography.md#s91089)[[S91090]](../../../sources/bibliography.md#s91090)。甲骨文计划在 2027 年提供 TPU 🟡 [[S92183]](../../../sources/bibliography.md#s92183)。
 - **微软：** Maia 200 用于运行 Copilot；Maia 300 及吉瓦级部署计划自 2027 年起推进 🟡 [[S90044]](../../../sources/bibliography.md#s90044)[[S90046]](../../../sources/bibliography.md#s90046)[[S90045]](../../../sources/bibliography.md#s90045)。Ignite 大会（2026-11-17）未公布 Maia 新规格，微软已在实验室为首个 AMD Helios 机架通电，用于验证 [[S91091]](../../../sources/bibliography.md#s91091)[[S91092]](../../../sources/bibliography.md#s91092)。
 
 **它们最有力的论点：** 账单掌握在云厂商手中。在 Bedrock、Vertex AI 或 Foundry 背后，由服务商决定用哪种芯片，而英伟达的任何杠杆都触及不到这一选择。
@@ -70,7 +70,7 @@ Kueue 为 Kubernetes 增加了队列、公平份额、成组调度和拓扑感�
 
 ### GPU 交易平台
 
-Lepton 上线时有十家合作伙伴云，并于 2025 年 6 月新增了 Mistral、Nscale、Fluidstack 和 Together AI [[S12009]](../../../sources/bibliography.md#s12009)[[S12008]](../../../sources/bibliography.md#s12008)。Vast.ai、SF Compute 等 [GPU 交易平台](../../glossary.md#gpu-marketplace)以及 SkyPilot 的 GPU Compass 等中介以价格竞争 [[S12534]](../../../sources/bibliography.md#s12534)。Silicon Data 的 H100 指数在四周内从每 [GPU 小时](../../glossary.md#gpu-hour) $2.00 升至 $2.20，该公司正与芝商所（CME Group）合作推出算力期货 🟡 [[S12517]](../../../sources/bibliography.md#s12517)。
+Lepton 上线时有十家合作伙伴云，并于 2025 年 6 月新增了 Mistral、Nscale、Fluidstack 和 Together AI [[S12009]](../../../sources/bibliography.md#s12009)[[S12008]](../../../sources/bibliography.md#s12008)。Vast.ai、SF Compute 等 [GPU 交易平台](../../glossary.md#gpu-marketplace)以及 SkyPilot 的 GPU Compass 等中介以价格竞争 [[S12534]](../../../sources/bibliography.md#s12534)。Silicon Data 的 H100 指数在一年内从每 [GPU 小时](../../glossary.md#gpu-hour) $2.00 升至 $3.19，该公司正与芝商所（CME Group）合作推出算力期货 🟡 [[S12517]](../../../sources/bibliography.md#s12517)[[S92077]](../../../sources/bibliography.md#s92077)。
 
 
 ### 竞争定位
@@ -97,7 +97,7 @@ quadrantChart
     Vast.ai: [0.15, 0.18]
 ```
 
-<sub>定位为本资料库的判断 🔴。英伟达是“需求路由者”：它在不拥有太多容量的情况下引导工作负载的流向（供货分配、Lepton、融资）。</sub>
+<sub>定位为本资料库的判断 🔴。英伟达是“需求路由者”：它在不拥有太多容量的情况下引导工作负载的流向（供货分配、Lepton、融资），不过 Vera Rubin 租赁会增加其自有容量。</sub>
 
 > [!NOTE]
 > **🐂 看多观点。** 英伟达无需在第 12 层全面获胜。非超大规模买方（新兴云服务商、主权客户、企业）在 Q3 FY2027 数据中心收入中约占 $47.5B（44%），区域性新兴云服务商在 Q2 同比增长超过 3 倍 🟡 [[S91002]](../../../sources/bibliography.md#s91002)[[S406]](../../../sources/bibliography.md#s406)[[S90071]](../../../sources/bibliography.md#s90071)。开源编排栈让每一朵云都更容易在英伟达硬件上运行。
@@ -125,7 +125,6 @@ quadrantChart
 - [**S12008**](../../../sources/bibliography.md#s12008) NVIDIA Newsroom, *NVIDIA DGX Cloud Lepton Connects Europe's Developers to Global NVIDIA Compute Ecosystem*, 2025-06-11. [Link](https://nvidianews.nvidia.com/news/nvidia-dgx-cloud-lepton-connects-europes-developers-to-global-nvidia-compute-ecosystem)
 - [**S12009**](../../../sources/bibliography.md#s12009) DatacenterDynamics, *Nvidia launches Lepton AI platform connecting GPU cloud providers' resources*, 2025-05. [Link](https://www.datacenterdynamics.com/en/news/nvidia-launches-lepton-ai-platform-connecting-gpu-cloud-providers-resources/)
 - [**S12011**](../../../sources/bibliography.md#s12011) DatacenterDynamics, *CoreWeave files for IPO on Nasdaq stock market*, 2025-03. [Link](https://www.datacenterdynamics.com/en/news/coreweave-files-for-ipo-on-nasdaq-stock-market/)
-- [**S12500**](../../../sources/bibliography.md#s12500) CoreWeave (press release via Seeking Alpha), *CoreWeave Reports Strong Second Quarter 2026 Results*, 2026-08. [Link](https://seekingalpha.com/pr/20615715)
 - [**S12501**](../../../sources/bibliography.md#s12501) Runtime Wire, *CoreWeave reports $2.58 billion Q2 revenue with $35 billion in debt*, 2026-08. [Link](https://runtimewire.com/article/coreweave-q2-2026-revenue-debt-ai-cloud)
 - [**S12506**](../../../sources/bibliography.md#s12506) CoreWeave Investor Relations, *CoreWeave Completes Acquisition of Weights & Biases*, 2025-05-05. [Link](https://investors.coreweave.com/news/news-details/2025/CoreWeave-Completes-Acquisition-of-Weights--Biases/default.aspx)
 - [**S12507**](../../../sources/bibliography.md#s12507) Maginative, *CoreWeave acquires Weights & Biases in a $1.7 billion AI cloud play*, 2025-03. [Link](https://www.maginative.com/article/coreweave-acquires-weights-biases-in-a-1-7-billion-ai-cloud-play/)
@@ -161,3 +160,8 @@ quadrantChart
 - [**S91091**](../../../sources/bibliography.md#s91091) Microsoft (Official Blog), *Ignite 2026: Building the frontier ecosystem*, 2026-11-17. [Link](https://blogs.microsoft.com/blog/2026/11/17/ignite-2026-building-the-frontier-ecosystem/)
 - [**S91092**](../../../sources/bibliography.md#s91092) AMD Newsroom, *Microsoft Running Workload Validation with AMD Helios Rackscale Solution*, 2026-11-23. [Link](https://newsroom.amd.com/news/microsoft-running-workload-validation-amd-helios-rackscale-solution/)
 - [**S91093**](../../../sources/bibliography.md#s91093) CNBC, *Microsoft plans to use fewer neoclouds as AI buildout shows signs of strain*, 2026-11-06. [Link](https://www.cnbc.com/2026/11/06/microsoft-moves-to-consolidate-its-relationships-with-neoclouds-in-ai.html)
+- [**S92017**](../../../sources/bibliography.md#s92017) GSM Global News, *Full text of Huang's statement to the House Intelligence Committee (headline shortened)*, 2026-12-10. [Link](https://gsmglobalnews.com/article/d20261210-huangintel2.html)
+- [**S92052**](../../../sources/bibliography.md#s92052) TrendForce, *NVIDIA Eyes Shift to AI Hardware Rentals for Regional Clouds: What's at Stake for Neoclouds*, 2026-12-11. [Link](https://www.trendforce.com/news/2026/12/11/news-nvidia-eyes-shift-to-ai-hardware-rentals-for-regional-clouds-whats-at-stake-for-neoclouds-and-team-green/)
+- [**S92077**](../../../sources/bibliography.md#s92077) Silicon Data, *Silicon Index (GPU rental indices)*, 2026-12-23. [Link](https://www.silicondata.com/products/silicon-index)
+- [**S92183**](../../../sources/bibliography.md#s92183) N Global News, *Google expects to sign more partners to sell its homegrown AI chip, the TPU*, 2026-12-03. [Link](https://nglobenews.com/en/article/us-google-tpu-more-partners-distribution-2026-12-03)
+- [**S92252**](../../../sources/bibliography.md#s92252) Pulse 2.0, *CoreWeave record Q3 revenue reaches $3.66 billion as backlog grows to $132.5 billion*, 2026-11. [Link](https://pulse2.com/coreweave-record-q3-revenue-reaches-3-66-billion-as-backlog-grows-to-132-5-billion/)

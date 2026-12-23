@@ -3,35 +3,41 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../cross-cutting/15-competitive-landscape/china.md "English original")为准。
 
-<sub>跨层专题 15 · 竞争格局 · 阅读约 16 分钟 · 最后核实：2026-12-03</sub>
+<sub>跨层专题 15 · 竞争格局 · 阅读约 16 分钟 · 最后核实：2026-12-23</sub>
 
 ## ⚡ 要点速览
 
 - **对英伟达（NVIDIA）而言，中国如今已是一个独立的市场。** 中国占英伟达收入的比重从 FY2022 的 26.4% 降至 FY2026 的 9.1%，
-  Q1–Q2 FY2027 为 5.6–8.2%；据报道，在缴纳 25% 分成的许可证下销售的 H200 不到 Q2 FY2027
+  Q1–Q3 FY2027 为 5.6–9.5%（Q3 为 $11.05B）[[S92002]](../../../sources/bibliography.md#s92002)；据报道，在缴纳 25% 分成的许可证下销售的 H200 不到 Q2 FY2027
   数据中心收入的 1% 🟡 [[S2]](../../../sources/bibliography.md#s2)[[S401]](../../../sources/bibliography.md#s401)[[S90070]](../../../sources/bibliography.md#s90070)[[S90069]](../../../sources/bibliography.md#s90069)[[S90032]](../../../sources/bibliography.md#s90032)[[S26009]](../../../sources/bibliography.md#s26009)。Q3 FY2027，英伟达确认了 $2.4B
-  获许可的 Hopper 数据中心产品对华销售（约占数据中心收入的 2.2%），随后停止出货；Q4 指引假设中国数据中心
-  计算收入为零 [[S91002]](../../../sources/bibliography.md#s91002)[[S91043]](../../../sources/bibliography.md#s91043)[[S91001]](../../../sources/bibliography.md#s91001)。
-- **2026 年 11 月，华盛顿再度收紧。** BIS 的一项规则如今覆盖总部位于中国的企业对大规模算力的远程访问，并要求晶圆代工厂
+  获许可的 Hopper 数据中心产品对华销售（约占数据中心收入的 2.2%），并自行承担了 H200 的 25% 进口关税。
+  出货已于 11 月终止，公司没有为后继产品申请许可，Q4 指引假设中国数据中心计算收入为零
+  [[S91002]](../../../sources/bibliography.md#s91002)[[S91043]](../../../sources/bibliography.md#s91043)[[S92002]](../../../sources/bibliography.md#s92002)[[S91001]](../../../sources/bibliography.md#s91001)。
+- **2026 年底，华盛顿两度收紧。** BIS 的一项规则自 2026-11-19 起生效，覆盖总部位于中国的企业对大规模算力的远程访问，并要求晶圆代工厂
   推定芯片受管制；路透社报道称，台积电已要求中国设计公司在未获许可的情况下停止 16 nm 及以下制程的订单
-  🟡 [[S91041]](../../../sources/bibliography.md#s91041)[[S91044]](../../../sources/bibliography.md#s91044)。Blackwell 仍未获许可；美国总统表示，或许会在两三年内允许对华销售
+  🟡 [[S91041]](../../../sources/bibliography.md#s91041)[[S92107]](../../../sources/bibliography.md#s92107)[[S91044]](../../../sources/bibliography.md#s91044)。S. 6088 法案（《2026 年出口管制现代化法案》）已获国会通过，但截至 2026-12-23 尚未签署，该法案将以法律形式
+  禁止最强大的芯片销往中国 [[S92025]](../../../sources/bibliography.md#s92025)[[S92142]](../../../sources/bibliography.md#s92142)。Blackwell 仍未获许可；美国总统表示，或许会在两三年内允许对华销售
   🟡 [[S91048]](../../../sources/bibliography.md#s91048)。
 - **华为是主要受益者。** 华为预计 2026 年 AI 芯片收入 ~$12B，较 2025 年的 ~$7.5B 增长 ~60%，
-  并计划今年出货 ~750k 颗昇腾（Ascend）950PR 芯片 🟡 [[S15527]](../../../sources/bibliography.md#s15527)。瑞银（UBS）预测国内供应商在中国 AI 芯片市场的
-  份额将在 2027 年达到 83%、2028 年达到 88%，而中国移动首次超节点招标（20,480 张卡）由华为合作伙伴中标 🟡 [[S91051]](../../../sources/bibliography.md#s91051)[[S91052]](../../../sources/bibliography.md#s91052)。
+  并计划今年出货 ~750k 颗昇腾（Ascend）950PR 芯片 🟡 [[S15527]](../../../sources/bibliography.md#s15527)。华为现称 2026 年昇腾出货量超过 100 万，但未说明
+  计量单位 🟡 [[S92122]](../../../sources/bibliography.md#s92122)[[S92148]](../../../sources/bibliography.md#s92148)。野村（Nomura）估计 2026 年国内供应商占中国 AI 芯片市场的 64%，英伟达占 34%；瑞银（UBS）
+  预测国内供应商份额将在 2027 年达到 83%、2028 年达到 88% 🟡 [[S92129]](../../../sources/bibliography.md#s92129)[[S91051]](../../../sources/bibliography.md#s91051)。中国移动前两次超节点招标（20,480 张卡和
+  52,160 张卡）均由华为合作伙伴中标 🟡 [[S91052]](../../../sources/bibliography.md#s91052)[[S92128]](../../../sources/bibliography.md#s92128)。
 - **按单芯片计，华为仍然落后。** 昇腾 950 标称 1 [PFLOPS](../../glossary.md#flops) [FP8](../../glossary.md#fp8)，是中国此前可采购的 H20 的 ~3.4 倍，但只有
   获许可的 H200 的一半左右；即便是 2028 年的昇腾 970（4 PFLOPS），也仍落后于 2026 年的 Rubin（17.5）~4.4 倍 [[S163]](../../../sources/bibliography.md#s163)[[S26003]](../../../sources/bibliography.md#s26003)[[S90006]](../../../sources/bibliography.md#s90006)。
 - **华为以规模和电力作为应对。** CloudMatrix 384 提供 ~300 PF 稠密 [BF16](../../glossary.md#bf16) 算力，而 GB200 [NVL72](../../glossary.md#nvl72) 为 ~180 PF，但功耗为
-  559 kW 对 145 kW（估计，SemiAnalysis）[[S340]](../../../sources/bibliography.md#s340)；8,192 芯片的 Atlas 950 SuperPoD（8 EF FP8）计划于 2026 年第四季度推出，华为
-  称其已大规模商用；但缺乏独立证实 🔴 [[S341]](../../../sources/bibliography.md#s341)[[S567]](../../../sources/bibliography.md#s567)[[S90042]](../../../sources/bibliography.md#s90042)。
+  559 kW 对 145 kW（估计，SemiAnalysis）[[S340]](../../../sources/bibliography.md#s340)；Atlas 950 SuperPoD 发布时的规格为 8,192 颗芯片（8 EF FP8），
+  计划于 2026 年第四季度推出，但华为产品页列出的上限仅为 1,024 颗（0.9 EF）[[S341]](../../../sources/bibliography.md#s341)[[S90042]](../../../sources/bibliography.md#s90042)[[S92123]](../../../sources/bibliography.md#s92123)。华为称其已大规模
+  商用，但缺乏独立证实 🔴 [[S567]](../../../sources/bibliography.md#s567)。
 - **供应是硬约束。** 据估计，中芯国际（SMIC）7 nm 级产能为每月 ~45–60k 片晶圆（SemiAnalysis），
   实际产出不足 20k 片（日经），而国产[高带宽内存（HBM）](../../glossary.md#hbm)（长鑫存储 CXMT 的 [HBM3E](../../glossary.md#hbm3e)）仅处于小规模阶段，目标在 2027 年上量
-  [[S15528]](../../../sources/bibliography.md#s15528)[[S15529]](../../../sources/bibliography.md#s15529)[[S3516]](../../../sources/bibliography.md#s3516)。
+  [[S15528]](../../../sources/bibliography.md#s15528)[[S15529]](../../../sources/bibliography.md#s15529)[[S3516]](../../../sources/bibliography.md#s3516)。据报道，长鑫存储已于 11 月开始生产 HBM3E，良率约 40% 🟡 [[S92130]](../../../sources/bibliography.md#s92130)。
 - **国内上市阵营正快速成长。** 2026 年上半年，寒武纪（Cambricon）收入增长 108% 至 6.0B 元，摩尔线程（Moore Threads）增长 147%
   至 1.7B 元，海光（Hygon）增长 67% 至 9.1B 元（含 CPU）；壁仞（Biren）、沐曦（MetaX）和摩尔线程已于 2025–26 年上市，
   百度旗下的昆仑芯（Kunlunxin）正在筹备 IPO [[S15522]](../../../sources/bibliography.md#s15522)[[S15523]](../../../sources/bibliography.md#s15523)[[S15525]](../../../sources/bibliography.md#s15525)[[S15541]](../../../sources/bibliography.md#s15541)[[S15540]](../../../sources/bibliography.md#s15540)[[S15537]](../../../sources/bibliography.md#s15537)。
 - **围绕昇腾的软件生态正在成形：** DeepSeek V4（2026 年 4 月）在 V4-Flash 的部分训练中使用了昇腾，并针对推理适配了
-  昇腾超节点（SuperNode）[[S90079]](../../../sources/bibliography.md#s90079)[[S90080]](../../../sources/bibliography.md#s90080)；华为于 2025 年 8 月开源了 [CANN](../../glossary.md#cann) [[S10537]](../../../sources/bibliography.md#s10537)。
+  昇腾超节点（SuperNode）[[S90079]](../../../sources/bibliography.md#s90079)[[S90080]](../../../sources/bibliography.md#s90080)；12 月推出的 V4.1-Flash-1214 在英伟达和昇腾 950DT 芯片上
+  训练 [[S92126]](../../../sources/bibliography.md#s92126)[[S92127]](../../../sources/bibliography.md#s92127)；华为于 2025 年 8 月开源了 [CANN](../../glossary.md#cann) [[S10537]](../../../sources/bibliography.md#s10537)。
 
 ![三幅子图的柱状图，将华为昇腾芯片与中国可以或曾经可以采购的英伟达产品进行比较。稠密算力：H20 296 TFLOPS FP8，H200 1979，昇腾 910B 320 FP16，910C 800 FP16，950PR 与 950DT 1000 FP8，960 2000，970 4000（2028 年），Rubin 17500。内存带宽：H20 4.0 TB/s，H200 4.8，910C 3.2，950PR 1.6，950DT 4.0，960 9.6，970 14.4，Rubin 19.2。容量：H20 96 GB，H200 141，950PR 128，950DT 144，960 与 970 288，Rubin 288。华为的路线图到 2027 年弥合了容量差距，但未能弥合算力或带宽差距。](../../../assets/charts/15-ascend-vs-nvidia-china-parts.svg)
 
@@ -40,11 +46,16 @@
 这堵墙是两国政府共同筑起的。华盛顿设定了 [TPP](../../glossary.md#tpp) 门槛，限制了英伟达可销售的产品；而当这些受限产品
 进入市场后，北京又引导买家转向国产芯片。完整的历史以及对英伟达收入的
 影响，见 [CS6 · 中国出口管制：H20 及之后](../../case-studies/CS6-china-export-controls-h20-and-beyond.md)。
-2026 年 11 月，华盛顿把这堵墙进一步加高。BIS 的一项临时最终规则规定：海外数据中心向总部位于中国的企业提供超过 12M 聚合 TPP
+2026 年 11 月，华盛顿把这堵墙进一步加高。BIS 的一项临时最终规则自 2026-11-19 起生效 [[S92107]](../../../sources/bibliography.md#s92107)，规定：海外数据中心向总部位于中国的企业提供超过 12M 聚合 TPP
 的算力须获得许可；对印度尼西亚、马来西亚、新加坡、泰国和巴西新增许可要求；晶圆代工厂须推定芯片受管制，除非设计方已获批准，
 而总部位于中国的设计公司无法获批 [[S91041]](../../../sources/bibliography.md#s91041)；中国商务部威胁将采取反制措施 [[S91042]](../../../sources/bibliography.md#s91042)。随后，商务部将一家美国官员
 怀疑涉及芯片转运的新加坡云服务公司列入[实体清单](../../glossary.md#entity-list) [[S91046]](../../../sources/bibliography.md#s91046)，英伟达据报道暂停了向四个东南亚国家
-出货 AI 服务器 🟡 [[S91047]](../../../sources/bibliography.md#s91047)。商务部记录显示，共 21 份许可涵盖 >879,000 颗英伟达和 AMD AI 芯片对华出口 [[S91016]](../../../sources/bibliography.md#s91016)。
+出货 AI 服务器 🟡 [[S91047]](../../../sources/bibliography.md#s91047)。商务部记录显示，共 21 份许可涵盖 >879,000 颗英伟达和 AMD AI 芯片对华出口 [[S91016]](../../../sources/bibliography.md#s91016)；
+在许可下已售出约 127,000–130,000 颗 H200 [[S92020]](../../../sources/bibliography.md#s92020)。12 月，商务部又将 47 家实体列入清单，其中约 43 家与涉嫌转运芯片或服务器
+有关 [[S92108]](../../../sources/bibliography.md#s92108)；国会通过了 S. 6088 法案，截至 2026-12-23 总统尚未签署 [[S92142]](../../../sources/bibliography.md#s92142)。
+据报道，英伟达还暂停了面向中国的出口合规产品 🟡 [[S92115]](../../../sources/bibliography.md#s92115)。这为其他厂商留出了空间：据报道，字节跳动、阿里巴巴、
+腾讯等公司对英特尔（Intel）Crescent Island 芯片作出了超过 200 万颗（$16–22B）的无约束力承诺。对于是否存在确定订单，
+消息来源说法不一，该法案对这款芯片的影响也不明确 🟡 [[S92116]](../../../sources/bibliography.md#s92116)[[S92202]](../../../sources/bibliography.md#s92202)[[S92205]](../../../sources/bibliography.md#s92205)。
 
 ```mermaid
 timeline
@@ -56,7 +67,7 @@ timeline
     2025 年 9 月 : 中国监管机构要求买家避免采购英伟达产品
     2025 年 11 月 : 国资数据中心必须使用国产芯片
     2025 年 12 月 : H200 获准出口，25% 归美国政府
-    2026 : 少量 H200 许可证，已收到采购订单 : H200 不到 Q2 FY2027 数据中心收入的 1% : Q3 FY2027 Hopper 收入 $2.4B 后停止出货 : 11 月远程访问规则
+    2026 : 少量 H200 许可证，已收到采购订单 : H200 不到 Q2 FY2027 数据中心收入的 1% : Q3 FY2027 Hopper 收入 $2.4B 后停止出货 : 11 月远程访问规则 : 12 月国会通过 S. 6088，尚未签署
 ```
 
 ![各加速器 TPP（美国出口管制指标）的水平柱状图，虚线标出 4,800 的许可证门槛。英伟达 B200 36,000；H200 15,832；H800 15,832（NVLink 降至 400 GB/s）；H100 15,832；A800 4,992（NVLink 400 GB/s）；A100 4,992；H20 2,368，配备 96 GB、4.0 TB/s 的 HBM；华为昇腾 910C 纸面约 12,800（FP16），昇腾 950PR 约 8,000（FP8）。H20 的算力远低于门槛线，但保留了比 H100 更高的内存带宽。](../../../assets/charts/CS6-china-parts-tpp.svg)
@@ -64,12 +75,12 @@ timeline
 > [!TIP]
 > **算例 —— 2026 年一位中国买家的选择。** 获许可的 H200 拥有 1,979 TFLOPS 稠密 FP8 算力和 4.8 TB/s 的
 > HBM3E [[S32002]](../../../sources/bibliography.md#s32002)；昇腾 950PR 拥有 ~1,000 TFLOPS FP8 算力（未说明是稠密还是稀疏）和 1.6 TB/s 带宽 [[S163]](../../../sources/bibliography.md#s163)。按单芯片计，
-> H200 的算力约为其 ~2 倍，带宽约为其 ~3 倍。但 H200 需向美国政府缴纳 25% 的收入分成 [[S90032]](../../../sources/bibliography.md#s90032)，
-> 国资项目必须使用国产芯片 [[S26007]](../../../sources/bibliography.md#s26007)，而且供应随时可能被任一方再次切断。对于一位
+> H200 的算力约为其 ~2 倍，带宽约为其 ~3 倍。但 H200 此前需向美国政府缴纳 25% 的费用 [[S90032]](../../../sources/bibliography.md#s90032)，
+> 国资项目必须使用国产芯片 [[S26007]](../../../sources/bibliography.md#s26007)，而且任何一方都可能切断供应：获许可的出货已于 11 月终止 [[S92002]](../../../sources/bibliography.md#s92002)。对于一位
 > 更看重连续性而非峰值速度的买家而言，用两颗昇腾芯片替代一颗 H200 可能是理性选择，而华为的 SuperPoD 让
 > “更多芯片”成为一种架构，而非一种惩罚。
 
-![中国占英伟达收入比重的双子图。左：按财年，旧口径（按开票地）：FY2019 23.9%、FY2020 25.0%、FY2021 23.3%、FY2022 26.4%、FY2023 21.4%、FY2024 16.9%、FY2025 13.1%；新口径（按客户总部所在地）：FY2024 20.2%、FY2025 19.2%（$25.0B，美元金额峰值）、FY2026 9.1%（$19.7B）。右：按季度，总部口径：Q1 FY2026 为 21.9%，H20 许可证要求出台后 Q2 FY2026 为 8.6%，Q1 FY2027 为 5.6%，Q2 FY2027 为 8.2%（全部平台，含游戏）。](../../../assets/charts/CS6-china-revenue-share.svg)
+![中国占英伟达收入比重的双面板图。左：按财年，旧口径（按开票地）：FY2019 23.9%、FY2020 25.0%、FY2021 23.3%、FY2022 26.4%、FY2023 21.4%、FY2024 16.9%、FY2025 13.1%；新口径（按客户总部所在地）：FY2024 20.2%、FY2025 19.2%（$25.0B，美元金额峰值）、FY2026 9.1%（$19.7B）。右：按季度，总部口径：Q1 FY2026 为 21.9%，H20 许可证要求出台后 Q2 FY2026 为 8.6%，Q3 FY2026 为 5.2%，Q1 FY2027 为 5.6%，Q2 FY2027 为 8.2%，Q3 FY2027 为 9.5%（$11.05B）（全部平台，含游戏）。](../../../assets/charts/CS6-china-revenue-share.svg)
 
 ## 华为昇腾：芯片、超节点与“蛮力”规模
 
@@ -83,8 +94,8 @@ timeline
 | 昇腾 910C | 2025 | 芯片（2 颗裸片） | ~800 TFLOPS FP16 | 128 GB，3.2 TB/s | UB（CloudMatrix） | 已出货 | [[S163]](../../../sources/bibliography.md#s163)[[S164]](../../../sources/bibliography.md#s164) |
 | CloudMatrix 384 | 2025 年 4 月 | 384 × 910C | ~300 PF BF16 | 49.2 TB HBM | 光互连 UB | 已出货 | [[S340]](../../../sources/bibliography.md#s340)[[S248]](../../../sources/bibliography.md#s248) |
 | 昇腾 950PR | 2026 年第一季度 | 芯片 | 1 PF FP8，2 PF FP4 | 128 GB HiBL 1.0，1.6 TB/s | UB，2 TB/s | 据报道已量产 🟡 | [[S163]](../../../sources/bibliography.md#s163)[[S15527]](../../../sources/bibliography.md#s15527) |
-| 昇腾 950DT | 2026 年第四季度 | 芯片 | 1 PF FP8 | 144 GB HiZQ 2.0，4.0 TB/s | UB，2 TB/s | 已发布 | [[S163]](../../../sources/bibliography.md#s163)[[S90042]](../../../sources/bibliography.md#s90042) |
-| Atlas 950 SuperPoD | 2026 年第四季度 | 8,192 × 950DT | 8 EF FP8 / 16 EF FP4 | — | 全光互连 UB 2.0 | 🔴 出货未经证实 | [[S341]](../../../sources/bibliography.md#s341)[[S250]](../../../sources/bibliography.md#s250)[[S567]](../../../sources/bibliography.md#s567) |
+| 昇腾 950DT | 2026 年第四季度 | 芯片 | 1 PF FP8 | 发布时为 144 GB HiZQ 2.0，产品页列为 96 GB；4.0 TB/s | UB，2 TB/s | 已用于 DeepSeek V4.1-Flash 训练 | [[S163]](../../../sources/bibliography.md#s163)[[S90042]](../../../sources/bibliography.md#s90042)[[S92123]](../../../sources/bibliography.md#s92123)[[S92126]](../../../sources/bibliography.md#s92126) |
+| Atlas 950 SuperPoD | 2026 年第四季度 | 发布时为 8,192 × 950DT；产品页列出最多 1,024 颗 | 发布时为 8 EF FP8 / 16 EF FP4；产品页列为 0.9 EF FP8 | — | 全光互连 UB 2.0 | 🔴 出货未经证实；8,192 芯片版本可能取消或推迟 | [[S341]](../../../sources/bibliography.md#s341)[[S250]](../../../sources/bibliography.md#s250)[[S567]](../../../sources/bibliography.md#s567)[[S92123]](../../../sources/bibliography.md#s92123) |
 | 昇腾 960 / 960DT | 2027 年第四季度 → 2027 年第一季度 | 芯片 | 2 PF FP8 | 288 GB，9.6 TB/s | UB，2.2 TB/s | 提前 3 个季度 🟡 | [[S163]](../../../sources/bibliography.md#s163)[[S567]](../../../sources/bibliography.md#s567) |
 | Atlas 960 SuperPoD | 2027 年第四季度 | 15,488 颗芯片 | 30 EF FP8 / 60 EF FP4 | 4,460 TB | UB | 路线图 | [[S342]](../../../sources/bibliography.md#s342) |
 | 昇腾 970 | 2028 年第四季度 | 芯片 | 4 PF FP8 | 288 GB，14.4 TB/s | UB，4 TB/s | 路线图 | [[S163]](../../../sources/bibliography.md#s163) |
@@ -97,7 +108,7 @@ timeline
 > ~414 kW 全年运行，每套系统每年成本 ~$0.29M：不可忽视，但与硬件成本相比很小。电力是
 > 华为最便宜的投入；尖端晶圆和 HBM 才是其最稀缺的资源。
 
-![纵向扩展域规模的水平对数坐标柱状图：英伟达 NVL72 目前为 72 颗 GPU，Kyber NVL144 和 NVL576 于 2027 年、NVL1152 于 2028 年推出（路线图）；AMD Helios 72；AWS Trn3 UltraServer 144；华为 CloudMatrix 384 和 Atlas 950 8,192（2026 年第四季度）；谷歌 Ironwood 9,216 颗、TPU 8t 9,600 颗芯片，但 TPU pod 是多跳环面拓扑，而非交换式全互连；UALink 1.0 支持 1,024。](../../../assets/charts/05-scale-up-domain-size-by-vendor.svg)
+![对数刻度横向柱状图，展示各厂商纵向扩展域规模：英伟达 NVL72 目前为 72 颗 GPU，Kyber NVL144 与 NVL576 于 2027 年、NVL1152 于 2028 年（路线图）；AMD Helios 为 72；AWS Trn3 UltraServer 为 144；华为 CloudMatrix 为 384，Atlas 950 为 8,192（已宣布，2026 年第四季度；其产品页面列出的上限为 1,024）；谷歌 Ironwood 为 9,216、TPU 8t 为 9,600 颗芯片，但 TPU pod 是多跳环面，而非交换式全互连；UALink 1.0 允许 1,024。](../../../assets/charts/05-scale-up-domain-size-by-vendor.svg)
 
 <details>
 <summary>🔧 技术细节：没有 EUV 如何制造 7 nm 级芯片</summary>
@@ -106,7 +117,7 @@ timeline
 （[DUV 多重图形化](../../glossary.md#duv-multipatterning)）。每增加一次曝光都会增加工序、生产周期和缺陷风险，因此大尺寸 AI 裸片的
 良率落后于台积电（TSMC）[[S15531]](../../../sources/bibliography.md#s15531)。据报道，昇腾 950PR 采用中芯国际的 N+3 工艺 [[S15531]](../../../sources/bibliography.md#s15531)，而摩根士丹利
 因良率问题大幅下调了其对中芯国际来自华为 AI 业务收入的估计 [[S15530]](../../../sources/bibliography.md#s15530)。华为的自研 HBM（HiBL 1.0、HiZQ 2.0）
-替代了其已无法进口的 HBM 堆栈 [[S163]](../../../sources/bibliography.md#s163)；中国的长鑫存储于 2026 年开始小规模生产 HBM3E [[S3516]](../../../sources/bibliography.md#s3516)。华为、
+替代了其已无法进口的 HBM 堆栈 [[S163]](../../../sources/bibliography.md#s163)；中国的长鑫存储于 2026 年开始小规模生产 HBM3E [[S3516]](../../../sources/bibliography.md#s3516)，据报道 10 月良率为 20–30%，11 月约 40% 🟡 [[S92130]](../../../sources/bibliography.md#s92130)。华为、
 中芯国际和若干 GPU 设计公司已被列入美国[实体清单](../../glossary.md#entity-list)，无法获得美国的设备和 IP；
 2023 年 10 月的规则还将多家中国 GPU 开发商列入其中 [[S26001]](../../../sources/bibliography.md#s26001)。
 
@@ -120,7 +131,7 @@ timeline
 > **算例 —— 受约束条件下的每片晶圆裸片数。** 据报道，华为 2026 年的目标是最多生产 ~1.6M 颗昇腾裸片
 > [[S15532]](../../../sources/bibliography.md#s15532)。SemiAnalysis 称昇腾最多需要每月 ~20k 片晶圆 [[S15528]](../../../sources/bibliography.md#s15528)，即每年 ≤240k 片。1.6M 颗裸片 ÷
 > 240k 片晶圆 ≈ 在该上限下每片晶圆 7 颗良品裸片（🔴 本资料库测算）：对于大尺寸裸片、良率一般的情况而言是合理的，
-> 这也说明晶圆本身并不是昇腾的上限。真正的上限是 HBM：每颗 950DT 需要 144 GB HBM [[S163]](../../../sources/bibliography.md#s163)，而国产 HBM3E
+> 这也说明晶圆本身并不是昇腾的上限。真正的上限是 HBM：每颗 950DT 发布时配备 144 GB HBM [[S163]](../../../sources/bibliography.md#s163)（产品页列为 96 GB [[S92123]](../../../sources/bibliography.md#s92123)），而国产 HBM3E
 > 仍处于小规模阶段 [[S3516]](../../../sources/bibliography.md#s3516)。作为对比，2026 年第二季度中芯国际占全球晶圆代工收入的 5.4%，而台积电为 72.5% [[S35035]](../../../sources/bibliography.md#s35035)。
 
 ## 其余阵营：寒武纪、海光、摩尔线程、沐曦、壁仞、平头哥、昆仑芯
@@ -149,9 +160,10 @@ timeline
 DeepSeek 的 V4 预览版（2026-04-24）以开放权重形式发布了 V4-Pro（~1.6T 参数）和 V4-Flash（284B）；V4-Flash 的部分训练
 使用了华为昇腾，并针对推理适配了昇腾超节点 [[S90079]](../../../sources/bibliography.md#s90079)。V4-Pro 的
 定价为每百万输出 token ~$3.48，DeepSeek 表示，在 950PR 超节点于 2026 年下半年大规模出货之前，吞吐量
-仍将受限 [[S90080]](../../../sources/bibliography.md#s90080)。SemiAnalysis 从第 0 天起就跟踪了 V4 在华为硬件上与 GB300 NVL72 上的服务表现 [[S633]](../../../sources/bibliography.md#s633)
+仍将受限 [[S90080]](../../../sources/bibliography.md#s90080)。12 月推出的 V4.1-Flash-1214 在英伟达和昇腾 950DT 芯片上训练，DeepSeek 未披露
+两者比例 [[S92126]](../../../sources/bibliography.md#s92126)[[S92127]](../../../sources/bibliography.md#s92127)。SemiAnalysis 从第 0 天起就跟踪了 V4 在华为硬件上与 GB300 NVL72 上的服务表现 [[S633]](../../../sources/bibliography.md#s633)
 （[CS5 · DeepSeek 时刻与效率冲击](../../case-studies/CS5-deepseek-moment-and-efficiency-shock.md)）。另有爆料称 DeepSeek 将在
-约 160,000 颗昇腾 950DT 芯片上预训练 V5，但 DeepSeek 和华为均未证实 🔴 [[S91053]](../../../sources/bibliography.md#s91053)。
+约 160,000 颗昇腾 950DT 芯片上预训练 V5，但 DeepSeek 和华为均未证实 🔴 [[S91053]](../../../sources/bibliography.md#s91053)，V5 也尚未发布。
 
 软件栈虽较单薄，但是开放的：CANN 已于 2025 年 8 月开源 [[S10537]](../../../sources/bibliography.md#s10537)；华为称外部开发者
 占 CANN 社区的 61%（公司口径）[[S13523]](../../../sources/bibliography.md#s13523)；[PyTorch](../../glossary.md#pytorch)（torch_npu）、[vLLM](../../glossary.md#vllm)（vllm-ascend）和 llama.cpp 均支持
@@ -169,9 +181,9 @@ DeepSeek 的 V4 预览版（2026-04-24）以开放权重形式发布了 V4-Pro�
 | 层 | 评判 | 理由 |
 |---|---|---|
 | 02 加速器芯片 | 🟥 落后 | 950：1 PF FP8，Rubin 为 17.5 [[S163]](../../../sources/bibliography.md#s163)[[S90006]](../../../sources/bibliography.md#s90006) |
-| 03 内存、封装与供应 | 🟥 落后 | 中芯国际 DUV 工艺；自研 HBM 产量低 [[S15528]](../../../sources/bibliography.md#s15528)[[S3516]](../../../sources/bibliography.md#s3516) |
+| 03 内存、封装与供应 | 🟥 落后 | 中芯国际 DUV 工艺；自研 HBM 产量低；长鑫存储 HBM3E 刚起步 🟡 [[S15528]](../../../sources/bibliography.md#s15528)[[S3516]](../../../sources/bibliography.md#s3516)[[S92130]](../../../sources/bibliography.md#s92130) |
 | 04 CPU | 🟥 落后 | 鲲鹏 950（192 核，2026 年），缺乏 NVLink-C2C 级别的紧耦合 [[S4031]](../../../sources/bibliography.md#s4031) |
-| 05 纵向扩展互连 | 🟦 路线不同 | 384 至 8,192 芯片的光互连 UB 域，对比 72 封装的 NVLink [[S340]](../../../sources/bibliography.md#s340)[[S341]](../../../sources/bibliography.md#s341) |
+| 05 纵向扩展互连 | 🟦 路线不同 | 384 芯片的光互连 UB 域已出货，产品页列出 1,024 芯片（发布时为 8,192），对比 72 封装的 NVLink [[S340]](../../../sources/bibliography.md#s340)[[S341]](../../../sources/bibliography.md#s341)[[S92123]](../../../sources/bibliography.md#s92123) |
 | 06 横向扩展网络 | 🟨 持平 | 在中国境内采用自研交换与光学器件 [[S341]](../../../sources/bibliography.md#s341) |
 | 08 系统与机架 | 🟦 路线不同 | 超节点以电力换规模 [[S340]](../../../sources/bibliography.md#s340) |
 | 09–11 软件 | 🟥 落后 | CANN/MindSpore 开放但较单薄；V4 可在昇腾上运行 [[S10537]](../../../sources/bibliography.md#s10537)[[S90079]](../../../sources/bibliography.md#s90079) |
@@ -285,3 +297,21 @@ FY2025 中国收入峰值的一半）[[S15527]](../../../sources/bibliography.md
 - [**S91052**](../../../sources/bibliography.md#s91052) Hello China Tech, *China's Domestic AI Chips: Who Gets the Orders After Huawei*, 2026-11-24. [Link](https://hellochinatech.com/p/china-domestic-ai-chip-orders)
 - [**S91053**](../../../sources/bibliography.md#s91053) Dataconomy, *DeepSeek Plans To Train V5 Using 160,000 Huawei Chips*, 2026-11-04. [Link](https://dataconomy.com/2026/11/04/deepseek-plans-to-train-v5-using-160000-huawei-chips/)
 - [**S91054**](../../../sources/bibliography.md#s91054) Jon Peddie Research, *Cambricon doubles revenue on domestic AI demand*, 2026-10-23. [Link](https://www.jonpeddie.com/news/cambricon-doubles-revenue-on-domestic-ai-demand/)
+- [**S92002**](../../../sources/bibliography.md#s92002) U.S. SEC (EDGAR), *NVIDIA Form 10-Q for the quarter ended October 25, 2026 (Q3 FY2027)*, 2026-12-09. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm)
+- [**S92020**](../../../sources/bibliography.md#s92020) Tech Policy Press, *Transcript of Commerce Secretary Howard Lutnick's Testimony to the Senate Banking Committee*, 2026-12-17. [Link](https://www.techpolicy.press/transcript-of-commerce-secretary-howard-lutnicks-testimony-to-the-senate-banking-committee/)
+- [**S92025**](../../../sources/bibliography.md#s92025) U.S. Government Publishing Office (govinfo), *S. 6088 (Enrolled Bill) - Export Controls Modernization Act of 2026*, 2026-12-22. [Link](https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/xhtml/BILLS-119s6088enr.html)
+- [**S92107**](../../../sources/bibliography.md#s92107) Bureau of Industry and Security / Federal Register, *Addressing Remote Access to Advanced Semiconductors (interim final rule, 91 FR 74970, RIN 0694-AK50)*, 2026-11-19. [Link](https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm)
+- [**S92108**](../../../sources/bibliography.md#s92108) Bureau of Industry and Security / Federal Register, *Additions and Revisions to the Entity List (91 FR 84485)*, 2026-12-22. [Link](https://www.federalregister.gov/documents/2026/12/22/2026-26009/additions-and-revisions-to-the-entity-list)
+- [**S92115**](../../../sources/bibliography.md#s92115) StockAnalysis (Reuters), *NVIDIA halts China shipments of export-compliant chips (title paraphrased)*, 2026-12-15. [Link](https://stockanalysis.com/news/nvidia-halts-china-shipments-export-compliant-chips/)
+- [**S92116**](../../../sources/bibliography.md#s92116) RTE (Reuters), *Intel wins major China AI chip commitments*, 2026-12-22. [Link](https://www.rte.ie/news/business/2026/1222/1603749-intel-wins-major-china-ai-chip-commitments/)
+- [**S92122**](../../../sources/bibliography.md#s92122) Sina Finance, *Huawei: Ascend chip shipments pass one million in 2026 (in Chinese; title paraphrased)*, 2026-12-12. [Link](https://finance.sina.com.cn/stock/roll/2026-12-12/doc-inkcvtyq5494248.shtml)
+- [**S92123**](../../../sources/bibliography.md#s92123) Huawei Ascend (hiascend.com), *Atlas 950 SuperPoD product page*, 2026-12. [Link](https://www.hiascend.com/en/hardware/cluster?tag=950)
+- [**S92126**](../../../sources/bibliography.md#s92126) DeepSeek, *DeepSeek API changelog: V4.1-Flash-1214*, 2026-12-14. [Link](https://api-docs.deepseek.com/updates)
+- [**S92127**](../../../sources/bibliography.md#s92127) Caixin Global, *DeepSeek uses Nvidia, Huawei chips to train latest AI model*, 2026-12-15. [Link](https://www.caixinglobal.com/2026-12-15/deepseek-uses-nvidia-huawei-chips-to-train-latest-ai-model-102515685.html)
+- [**S92128**](../../../sources/bibliography.md#s92128) National Business Daily (NBD), *China Mobile second supernode tender: candidates (in Chinese; title paraphrased)*, 2026-12-17. [Link](https://www.nbd.com.cn/articles/2026-12-17/4680430.html)
+- [**S92129**](../../../sources/bibliography.md#s92129) AIBase, *Nomura on China's AI chip market shares and capacity (second-hand summary)*, 2026-12-01. [Link](https://news.aibase.com/flash/1131080993364586182)
+- [**S92130**](../../../sources/bibliography.md#s92130) NeoTeo (DIGITIMES, Morgan Stanley, Reuters), *CXMT reportedly began HBM3E production in November at a 40% initial yield*, 2026-12-07. [Link](https://www.neoteo.com/en/cxmt-reportedly-began-hbm3e-production-in-november-at-a-40-initial-yield)
+- [**S92142**](../../../sources/bibliography.md#s92142) U.S. Congress via GovInfo, *Bill status data for S. 6088 (119th Congress)*, 2026-12-23. [Link](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml)
+- [**S92148**](../../../sources/bibliography.md#s92148) China AI Dispatch (Substack), *Huawei told its suppliers Ascend passed one million (title paraphrased)*, 2026-12. [Link](https://chinaaidispatch.substack.com/p/huawei-told-its-suppliers-ascend)
+- [**S92202**](../../../sources/bibliography.md#s92202) Reuters (via Investing.com), *Exclusive: Intel wins major China AI chip commitments as Nvidia falters*, 2026-12-22. [Link](https://www.investing.com/news/stock-market-news/exclusiveintel-wins-major-china-ai-chip-commitments-as-nvidia-falters-5099561)
+- [**S92205**](../../../sources/bibliography.md#s92205) The Next Web, *Intel wins China AI chip commitments as Nvidia stalls, Reuters reports*, 2026-12-22. [Link](https://thenextweb.com/news/intel-crescent-island-china-ai-chips-bytedance-alibaba-tencent-reuters)

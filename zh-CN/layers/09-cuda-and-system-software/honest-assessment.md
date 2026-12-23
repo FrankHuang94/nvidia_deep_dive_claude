@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/09-cuda-and-system-software/honest-assessment.md "English original")为准。
 
-<sub>第 09 层 · CUDA 与系统软件 · 阅读约 9 分钟 · 最后核实：2026-12-03</sub>
+<sub>第 09 层 · CUDA 与系统软件 · 阅读约 9 分钟 · 最后核实：2026-12-23</sub>
 
 ## ⚡ 要点速览
 
@@ -28,7 +28,7 @@
 ## 2. 按客户类型划分
 
 - **前沿实验室（2.75）和[超大规模云厂商](../../glossary.md#hyperscaler)（3.0）** 同时运行多套软件栈：Anthropic 使用 TPU、Trainium 和英伟达 [[S653]](../../../sources/bibliography.md#s653)，微软（Microsoft）用 Maia 200 支撑 Copilot [[S90044]](../../../sources/bibliography.md#s90044)。它们对英伟达的依赖集中在研究原型阶段，而这一阶段仍从英伟达起步。
-- **中国实验室（2.5）** 被出口管制推离英伟达。DeepSeek-V4 实现了昇腾首日支持 [[S633]](../../../sources/bibliography.md#s633)，TileLang 也新增了昇腾 950 后端 [[S9011]](../../../sources/bibliography.md#s9011)。
+- **中国实验室（2.5）** 被出口管制推离英伟达。DeepSeek-V4 实现了昇腾首日支持 [[S633]](../../../sources/bibliography.md#s633)，TileLang 也新增了昇腾 950 后端 [[S9011]](../../../sources/bibliography.md#s9011)。DeepSeek 称 V4.1-Flash-1214 由英伟达芯片和昇腾 950DT 共同训练，但未披露各自占比 [[S92126]](../../../sources/bibliography.md#s92126)。
 - **主权 AI（3.75）** 在 FY2026 采购了超过 $30B 的英伟达系统（管理层表述）[[S90071]](../../../sources/bibliography.md#s90071)，且很少雇用内核工程师。
 - **初创公司与[新兴云服务商（neocloud）](../../glossary.md#neocloud)（3.75）** 在主流模型上会因价格而切换（在 GLM-5 [FP8](../../glossary.md#fp8) 上，MI355X 每 token 成本最多比 B200 低 29.6% [[S637]](../../../sources/bibliography.md#s637)），但任何新东西仍留在英伟达上运行。
 - **企业（4.5）和学术界（4.75）** 依赖长尾、教程和工具；对它们而言，这条护城河几乎是绝对的。
@@ -44,7 +44,7 @@
 | OpenAI | 从 MI450 起的 6 GW AMD [[S546]](../../../sources/bibliography.md#s546)；10 GW 由博通打造的加速器 [[S174]](../../../sources/bibliography.md#s174)；自研 ASIC 对标 Rubin [[S628]](../../../sources/bibliography.md#s628) | 英伟达约 $30B 的股权投资（有报道）[[S90015]](../../../sources/bibliography.md#s90015) |
 | Meta | MTIA 300 已投产，至 2027 年还有三代 [[S561]](../../../sources/bibliography.md#s561)；租用 TPU [[S90025]](../../../sources/bibliography.md#s90025) | 同意购买数百万颗英伟达芯片（2026 年 2 月）[[S4006]](../../../sources/bibliography.md#s4006) |
 | DeepSeek / 中国 | DeepEP 和 DeepGEMM 的昇腾移植版 [[S9009]](../../../sources/bibliography.md#s9009)[[S9010]](../../../sources/bibliography.md#s9010) | DeepGEMM 仍是 CUDA 代码库 [[S9010]](../../../sources/bibliography.md#s9010) |
-| AMD 软件 | 在 vLLM 和 SGLang 中原生支持 [[S580]](../../../sources/bibliography.md#s580)[[S582]](../../../sources/bibliography.md#s582)；MiniMax-M3 分离式服务首日落地 [[S627]](../../../sources/bibliography.md#s627) | 26 天后在 DeepSeek-V4 上 B200 仍约为 MI355X 的 5 倍 [[S631]](../../../sources/bibliography.md#s631)；在智能体场景的 GLM 5.3 上，英伟达每 token 成本最多低 5 倍 [[S636]](../../../sources/bibliography.md#s636) |
+| AMD 软件 | 在 vLLM 和 SGLang 中原生支持 [[S580]](../../../sources/bibliography.md#s580)[[S582]](../../../sources/bibliography.md#s582)；MiniMax-M3 分离式服务首日落地 [[S627]](../../../sources/bibliography.md#s627)；ROCm 更新后，MI355X 在 DeepSeek V4.1 Flash 上达到 Blackwell 的水平区间 🟡 [[S92163]](../../../sources/bibliography.md#s92163) | 26 天后在 DeepSeek-V4 上 B200 仍约为 MI355X 的 5 倍 [[S631]](../../../sources/bibliography.md#s631)；在智能体场景的 GLM 5.3 上，英伟达每 token 成本最多低 5 倍 [[S636]](../../../sources/bibliography.md#s636)；在 Kimi K3.1 Pro 上 GB300 NVL72 约为 MI355X 的 2.9 倍 🟡 [[S92164]](../../../sources/bibliography.md#s92164) |
 | 谷歌 TPU | 在 Qwen3.5 上每 token 成本比 B200 低约 18% [[S625]](../../../sources/bibliography.md#s625)；已销售进入客户自有数据中心 [[S90027]](../../../sources/bibliography.md#s90027) | 框架覆盖广度 14/36，而 CUDA 为 36/36 [[S577]](../../../sources/bibliography.md#s577)[[S587]](../../../sources/bibliography.md#s587) |
 
 > [!WARNING]
@@ -122,3 +122,6 @@
 - [**S91001**](../../../sources/bibliography.md#s91001) NVIDIA Newsroom, *NVIDIA Announces Financial Results for Third Quarter Fiscal 2027*, 2026-11-17. [Link](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027)
 - [**S91002**](../../../sources/bibliography.md#s91002) U.S. SEC (EDGAR), *NVIDIA Form 8-K exhibit: Q3 FY2027 press release*, 2026-11-17. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000088/q3fy27pr.htm)
 - [**S91096**](../../../sources/bibliography.md#s91096) U.S. SEC (EDGAR), *Anthropic, PBC Form S-1/A (Amendment No. 3)*, 2026-11-17. [Link](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm)
+- [**S92126**](../../../sources/bibliography.md#s92126) DeepSeek, *DeepSeek API changelog: V4.1-Flash-1214*, 2026-12-14. [Link](https://api-docs.deepseek.com/updates)
+- [**S92163**](../../../sources/bibliography.md#s92163) KuCoin News, *AMD MI355X Efficiency Surpasses 2.6x in 2 Months on AA-AgentPerf*, 2026-12. [Link](https://www.kucoin.com/news/flash/amd-mi355x-efficiency-surpasses-2-6x-in-2-months-on-aa-agentperf)
+- [**S92164**](../../../sources/bibliography.md#s92164) OrcaRouter, *Kimi K3.1 Pro on AA-AgentPerf: GB300 Leads the Three Systems*, 2026-12-22. [Link](https://www.orcarouter.ai/blog/kimi-k3-1-pro-agentperf-gb300-mi355x-sn50)

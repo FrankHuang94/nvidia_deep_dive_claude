@@ -1,14 +1,14 @@
 # Scale-out and scale-across networking: Roadmap
 
-<sub>Layer 06 · Scale-out and scale-across networking · ~9 min read · Last verified: 2026-12-03</sub>
+<sub>Layer 06 · Scale-out and scale-across networking · ~9 min read · Last verified: 2026-12-23</sub>
 
 ## ⚡ The Executive Take
 
-- **2026 is the 1.6 Tb/s and light year for NVIDIA.** Every Vera Rubin GPU ships with a 1.6 Tb/s ConnectX-9 [[S33004]](../../sources/bibliography.md#s33004). Spectrum-6 [co-packaged optics](../../glossary.md#co-packaged-optics) switches reached select partners in June 2026, with full production alongside Vera Rubin from fall 2026 [[S6019]](../../sources/bibliography.md#s6019)[[S6020]](../../sources/bibliography.md#s6020).
+- **2026 is the 1.6 Tb/s and light year for NVIDIA.** Every Vera Rubin GPU ships with a 1.6 Tb/s ConnectX-9 [[S33004]](../../sources/bibliography.md#s33004). Spectrum-6 [co-packaged optics](../../glossary.md#co-packaged-optics) switches reached select partners in June 2026, with full production alongside Vera Rubin from fall 2026 [[S6019]](../../sources/bibliography.md#s6019)[[S6020]](../../sources/bibliography.md#s6020); the CEO's December letter confirms the first co-packaged photonics have shipped [[S92056]](../../sources/bibliography.md#s92056).
 - **[InfiniBand](../../glossary.md#infiniband) goes optical first.** CoreWeave, Lambda and TACC began deploying Quantum-X Photonics switches in early 2026, after a slip from late 2025 [[S6022]](../../sources/bibliography.md#s6022)[[S515]](../../sources/bibliography.md#s515).
 - **2027–28 (🟡 reported):** Feynman pairs with ConnectX-10 (1.6 Tb/s per port reported), BlueField-5 and a seventh-generation [Spectrum-X](../../glossary.md#spectrum-x) with CPO [[S90004]](../../sources/bibliography.md#s90004)[[S6524]](../../sources/bibliography.md#s6524)[[S502]](../../sources/bibliography.md#s502). NVIDIA says copper stays alongside CPO [[S6527]](../../sources/bibliography.md#s6527).
-- **Broadcom sets the switch cadence.** Tomahawk 6 (102.4 Tb/s) shipped in June 2025 [[S274]](../../sources/bibliography.md#s274). If its ~2-year doubling holds, a ~204.8 Tb/s part would land around 2027 🔴 [[S283]](../../sources/bibliography.md#s283).
-- **AMD leads on per-GPU [scale-out](../../glossary.md#scale-out) bandwidth for now.** Helios gives each MI455X 2.4 Tb/s through three [UEC](../../glossary.md#ultra-ethernet) NICs from ~end Q3 2026 [[S228]](../../sources/bibliography.md#s228)[[S90020]](../../sources/bibliography.md#s90020). AMD has named networking silicon for 2027 and 2028 racks [[S538]](../../sources/bibliography.md#s538).
+- **Broadcom sets the switch cadence.** Tomahawk 6 (102.4 Tb/s) shipped in June 2025 [[S274]](../../sources/bibliography.md#s274). Tomahawk 7 is due in late 2027 🟡 [[S92151]](../../sources/bibliography.md#s92151)[[S92152]](../../sources/bibliography.md#s92152); if the ~2-year doubling holds, it would reach ~204.8 Tb/s 🔴 [[S283]](../../sources/bibliography.md#s283).
+- **AMD leads on per-GPU [scale-out](../../glossary.md#scale-out) bandwidth for now.** Helios gives each MI455X 2.4 Tb/s through three [UEC](../../glossary.md#ultra-ethernet) NICs, in production shipments since Q3 2026 🟡 [[S228]](../../sources/bibliography.md#s228)[[S92155]](../../sources/bibliography.md#s92155). AMD has named networking silicon for 2027 and 2028 racks [[S538]](../../sources/bibliography.md#s538).
 - **Standards converge on Ethernet everywhere.** UEC 1.1 (October 2026) reaches into [scale-up](../../glossary.md#scale-up); [ESUN](../../glossary.md#esun) 1.0 followed in March 2026 and [UALink](../../glossary.md#ualink) 2.0 in April 2026 [[S575]](../../sources/bibliography.md#s575)[[S576]](../../sources/bibliography.md#s576)[[S90050]](../../sources/bibliography.md#s90050); Marvell now says dedicated UALink switches have no market and is moving customers to UALink-over-Ethernet 🟡 [[S91074]](../../sources/bibliography.md#s91074).
 - **Optics supply is the next bottleneck.** 1.6T switch ports ramp in 2H 2026 [[S6523]](../../sources/bibliography.md#s6523). CPO optical-engine capacity at SPIL is to grow ~15× by mid-2027 [[S6525]](../../sources/bibliography.md#s6525).
 
@@ -34,7 +34,7 @@ gantt
     Jericho4 scale-across 🟢              :2025-08, 2027-06
     TH6-Davisson CPO 🟢                   :2025-10, 2027-06
     Thor Ultra 800G NIC 🟢                :2025-10, 2027-06
-    Next Tomahawk about 204.8T 🔴         :2027-06, 2028-12
+    Tomahawk 7 🟡                         :2027-10, 2028-12
     section Others and standards
     UEC 1.0 to 1.1 🟢                     :2025-06, 2026-10
     Cisco G300 102.4T 🟢                  :2026-07, 2027-12
@@ -48,14 +48,14 @@ gantt
 | Item | Window | Status | Confidence | Source |
 |---|---|---|---|---|
 | ConnectX-9 SuperNIC, 1.6 Tb/s per GPU | 2026-Q3 → | shipping with Vera Rubin | 🟢 | [[S33004]](../../sources/bibliography.md#s33004) |
-| Spectrum-6 / Spectrum-X Photonics, 102.4T CPO | Jun 2026 partners; fall 2026 volume | shipping (limited) | 🟢 / 🟡 volume | [[S6019]](../../sources/bibliography.md#s6019)[[S6020]](../../sources/bibliography.md#s6020)[[S6507]](../../sources/bibliography.md#s6507) |
+| Spectrum-6 / Spectrum-X Photonics, 102.4T CPO | Jun 2026 partners; fall 2026 volume | shipping (first units confirmed Dec 2026) | 🟢 / 🟡 volume | [[S6019]](../../sources/bibliography.md#s6019)[[S6020]](../../sources/bibliography.md#s6020)[[S6507]](../../sources/bibliography.md#s6507)[[S92056]](../../sources/bibliography.md#s92056) |
 | Quantum-X Photonics (InfiniBand CPO) | early 2026 → | first deployments; slipped from late 2025 | 🟢 | [[S6022]](../../sources/bibliography.md#s6022)[[S515]](../../sources/bibliography.md#s515) |
 | Spectrum-XGS scale-across | Aug 2025 → | shipping; CoreWeave first | 🟢 | [[S268]](../../sources/bibliography.md#s268) |
 | ConnectX-10, BlueField-5, Spectrum-X gen 7 with CPO | 2028 | roadmap; 1.6 Tb/s per port reported | 🟡 | [[S90004]](../../sources/bibliography.md#s90004)[[S6524]](../../sources/bibliography.md#s6524)[[S502]](../../sources/bibliography.md#s502) |
 | Broadcom Tomahawk 6 (102.4T) | Jun 2025 → | at nearly all its AI hyperscaler customers | 🟢 | [[S274]](../../sources/bibliography.md#s274)[[S6505]](../../sources/bibliography.md#s6505) |
-| Broadcom next Tomahawk (~204.8T) | ~2027 | inferred from cadence | 🔴 | [[S283]](../../sources/bibliography.md#s283) |
+| Broadcom Tomahawk 7 (~204.8T inferred) | late 2027 | due, per Broadcom's Q4 call; capacity inferred from cadence | 🟡 date / 🔴 capacity | [[S92151]](../../sources/bibliography.md#s92151)[[S92152]](../../sources/bibliography.md#s92152)[[S283]](../../sources/bibliography.md#s283) |
 | Cisco Silicon One G300 (102.4T) | H2 2026 | announced Feb 2026 | 🟢 / 🟡 date | [[S6503]](../../sources/bibliography.md#s6503) |
-| AMD Helios: 3 × 800G Vulcano per GPU | ~end Q3 2026 → | first shipments | 🟢 | [[S228]](../../sources/bibliography.md#s228)[[S90020]](../../sources/bibliography.md#s90020) |
+| AMD Helios: 3 × 800G Vulcano per GPU | 2026-Q3 → | production shipments, steep Q4 ramp | 🟢 / 🟡 ramp | [[S228]](../../sources/bibliography.md#s228)[[S90020]](../../sources/bibliography.md#s90020)[[S92155]](../../sources/bibliography.md#s92155) |
 | Marvell–Celestial AI photonic fabric | to Q4 FY2028 | $500M annualized revenue run-rate targeted | 🟢 target | [[S2513]](../../sources/bibliography.md#s2513) |
 | UEC 1.1: scale-up, programmable CC | Oct 2026 | published | 🟢 | [[S575]](../../sources/bibliography.md#s575) |
 
@@ -142,3 +142,7 @@ Today's 102.4 Tb/s chips use 512 [SerDes](../../glossary.md#serdes) lanes at 200
 - [**S91074**](../../sources/bibliography.md#s91074) 24/7 Wall St., *Astera Labs Stock Sinks After Marvell's CEO Says There's "No Longer a Market" for UALink Switches*, 2026-12-01. [Link](https://247wallst.com/investing/2026/12/02/astera-labs-stock-sinks-after-marvells-ceo-says-theres-no-longer-a-market-for-ualink-switches/)
 - [**S91076**](../../sources/bibliography.md#s91076) U.S. SEC (EDGAR), *Lumentum Form 8-K exhibit 99.1: Marvell to acquire Lumentum (joint press release)*, 2026-11-02. [Link](https://www.sec.gov/Archives/edgar/data/0001633978/000119312526442758/d163169dex991.htm)
 - [**S91077**](../../sources/bibliography.md#s91077) Amazon, *AWS Trainium3SR AI inference chip (re:Invent 2026 explainer)*, 2026-12-01. [Link](https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip)
+- [**S92056**](../../sources/bibliography.md#s92056) Yahoo Finance, *NVIDIA CEO's year-end letter to employees (report)*, 2026-12-21. [Link](https://finance.yahoo.com/technology/ai/articles/jensen-huang-end-letter-promises-150851586.html)
+- [**S92151**](../../sources/bibliography.md#s92151) Motley Fool (via Yahoo Finance), *Broadcom (AVGO) Q4 2026 Earnings Call Transcript*, 2026-12-09. [Link](https://finance.yahoo.com/markets/stocks/articles/broadcom-avgo-q4-2026-earnings-153026247.html)
+- [**S92152**](../../sources/bibliography.md#s92152) Investing.com, *Earnings call transcript: Broadcom tops Q4 2026 forecasts, lifts AI outlook*, 2026-12-10. [Link](https://in.investing.com/news/stock-market-news/earnings-call-transcript-broadcom-tops-q4-2026-forecasts-lifts-ai-outlook-93CH-5749875)
+- [**S92155**](../../sources/bibliography.md#s92155) Investing.com, *AMD at Barclays tech conference: AI demand outruns supply*, 2026-12-09. [Link](https://www.investing.com/news/transcripts/amd-at-barclays-tech-conference-ai-demand-outruns-supply-93CH-5077160)

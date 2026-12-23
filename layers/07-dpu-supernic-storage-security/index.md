@@ -1,6 +1,6 @@
 # Layer 07 — DPU, SuperNIC, storage, security
 
-<sub>Layer 07 of 12 · the I/O, storage and trust plumbing around every GPU · ~6 min read · Last verified: 2026-11-05</sub>
+<sub>Layer 07 of 12 · the I/O, storage and trust plumbing around every GPU · ~6 min read · Last verified: 2026-12-23</sub>
 
 ## ⚡ The Executive Take
 
@@ -15,7 +15,7 @@
 ![Three-panel bar chart of NVIDIA BlueField DPUs. Arm cores: BlueField-1 16 (Cortex-A72, 2018), BlueField-2 8 (A72, 2020), BlueField-3 16 (A78, 2022), BlueField-4 64 (Neoverse V2, Grace-class, 2026). Network bandwidth: 100, 200, 400 and 800 Gb/s. Cores per 100 Gb/s: 16, 4, 4 and 8, so BlueField-4 doubles compute per bit, signalling that it runs services such as storage and KV-cache management, not just packet offload. NVIDIA claims BlueField-2 replaced ~30 CPU cores, BlueField-3 up to 300 and BlueField-4 has 6x BlueField-3's compute.](../../assets/charts/07-bluefield-generations.svg)
 
 > [!TIP]
-> **Worked example — how big this layer is in a rack.** SemiAnalysis puts a GB200 NVL72 at ~$3.1M for the rack and ~$3.9M with its share of [scale-out](../../glossary.md#scale-out) networking and storage [[S324]](../../sources/bibliography.md#s324): **~$0.8M, ~21% of all-in cost**, sits in this layer and layer 06. On Vera Rubin, 72 GPUs × 1.6 Tb/s = **115.2 Tb/s** of SuperNIC bandwidth per rack, one full 144-port 800G Quantum-X800 switch [[S33004]](../../sources/bibliography.md#s33004)[[S264]](../../sources/bibliography.md#s264). NVIDIA's networking line, which includes NICs and DPUs, hit a record $14.8B in Q1 FY2027 [[S90014]](../../sources/bibliography.md#s90014). **Conclusion:** a fifth of cluster spend flows through this plumbing, but NVIDIA captures only the [NIC](../../glossary.md#nic), DPU and switch slices; storage systems go to partners.
+> **Worked example — how big this layer is in a rack.** SemiAnalysis puts a GB200 NVL72 at ~$3.1M for the rack and ~$3.9M with its share of [scale-out](../../glossary.md#scale-out) networking and storage [[S324]](../../sources/bibliography.md#s324): **~$0.8M, ~21% of all-in cost**, sits in this layer and layer 06. On Vera Rubin, 72 GPUs × 1.6 Tb/s = **115.2 Tb/s** of SuperNIC bandwidth per rack, one full 144-port 800G Quantum-X800 switch [[S33004]](../../sources/bibliography.md#s33004)[[S264]](../../sources/bibliography.md#s264). NVIDIA's networking line, which includes NICs and DPUs, topped a record $21B in Q3 FY2027 (call) [[S91004]](../../sources/bibliography.md#s91004). **Conclusion:** a fifth of cluster spend flows through this plumbing, but NVIDIA captures only the [NIC](../../glossary.md#nic), DPU and switch slices; storage systems go to partners.
 
 ## Where this layer sits in the stack
 
@@ -151,4 +151,4 @@ mindmap
 - [**S33004**](../../sources/bibliography.md#s33004) NVIDIA Newsroom, *NVIDIA Kicks Off the Next Generation of AI With Rubin — Six New Chips; One Incredible AI Supercomputer*, 2026-01-05. [Link](https://nvidianews.nvidia.com/news/rubin-platform-ai-supercomputer)
 - [**S34006**](../../sources/bibliography.md#s34006) arXiv:2407.21783 (Llama Team (AI @ Meta)), *The Llama 3 Herd of Models*, 2024-07-31. [Link](https://arxiv.org/abs/2407.21783)
 - [**S90004**](../../sources/bibliography.md#s90004) TrendForce, *Key GTC takeaways: how Samsung, Micron, Intel and more power NVIDIA's Vera Rubin and Feynman*, 2026-03-17. [Link](https://www.trendforce.com/news/2026/03/17/news-key-gtc-takeaways-how-samsung-micron-intel-more-power-nvidias-vera-rubin-and-feynman/)
-- [**S90014**](../../sources/bibliography.md#s90014) Global Data Center Hub, *NVIDIA posts $81.6 billion quarter and splits into two reporting platforms*, 2026-05. [Link](https://www.globaldatacenterhub.com/p/nvidia-posts-816-billion-quarter)
+- [**S91004**](../../sources/bibliography.md#s91004) Yahoo Finance, *NVIDIA (NVDA) Q3 2027 Earnings Call Transcript*, 2026-11-18. [Link](https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-q3-2027-earnings-152811353.html)

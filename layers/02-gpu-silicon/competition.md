@@ -1,6 +1,6 @@
 # GPU silicon: Competition
 
-<sub>Layer 02 · GPU silicon · ~13 min read · Last verified: 2026-12-03</sub>
+<sub>Layer 02 · GPU silicon · ~13 min read · Last verified: 2026-12-23</sub>
 
 ## ⚡ The Executive Take
 
@@ -11,15 +11,15 @@
   measured Ironwood at $0.181 per million tokens vs $0.222 for B200 [[S625]](../../sources/bibliography.md#s625); Anthropic has signed for up to 1M
   TPUs [[S90026]](../../sources/bibliography.md#s90026).
 - **Custom [ASICs](../../glossary.md#asic) trail per chip but gain share of wallet.** Trainium3, Ironwood and Maia 200
-  deliver 2.5–5 PFLOPS FP8 [[S155]](../../sources/bibliography.md#s155)[[S151]](../../sources/bibliography.md#s151)[[S158]](../../sources/bibliography.md#s158), yet Broadcom's AI revenue rose from ~12% to ~19% of NVIDIA's
-  data-center revenue in 2026 [[S2516]](../../sources/bibliography.md#s2516)[[S405]](../../sources/bibliography.md#s405).
+  deliver 2.5–5 PFLOPS FP8 [[S155]](../../sources/bibliography.md#s155)[[S151]](../../sources/bibliography.md#s151)[[S158]](../../sources/bibliography.md#s158), yet Broadcom's AI revenue rose from ~12% to ~21% of NVIDIA's
+  data-center revenue in 2026 [[S92150]](../../sources/bibliography.md#s92150)[[S91001]](../../sources/bibliography.md#s91001).
 - **NVIDIA still leads where it counts commercially:** ~7.6 FP8 TFLOPS/W for Rubin vs ~3.6 for MI355X (power
   partly reported) [[S106]](../../sources/bibliography.md#s106)[[S143]](../../sources/bibliography.md#s143), framework support of 36/36 vs [ROCm](../../glossary.md#rocm)'s 26 [[S580]](../../sources/bibliography.md#s580)[[S586]](../../sources/bibliography.md#s586), and the only
   [merchant](../../glossary.md#merchant-silicon) platform shipping at scale.
 - **Share has barely moved:** ~87% of AI data-center silicon revenue in 2025 vs ~90% in 2023 (repo calculation)
   [[S416]](../../sources/bibliography.md#s416)[[S660]](../../sources/bibliography.md#s660)[[S663]](../../sources/bibliography.md#s663).
-- **China is a separate market:** Huawei's Ascend 950 (1 PFLOPS FP8) is ~17× behind Rubin per chip but ships into
-  8,192-chip SuperPoD designs [[S163]](../../sources/bibliography.md#s163)[[S90042]](../../sources/bibliography.md#s90042).
+- **China is a separate market:** Huawei's Ascend 950 (1 PFLOPS FP8) is ~17× behind Rubin per chip but was announced
+  in 8,192-chip SuperPoDs; Huawei's product page now lists up to 1,024 [[S163]](../../sources/bibliography.md#s163)[[S90042]](../../sources/bibliography.md#s90042)[[S92123]](../../sources/bibliography.md#s92123).
 
 ![Log-log bubble chart of AI accelerators: NVIDIA Rubin (17.5 PFLOPS dense FP8, 19.2 TB/s, 288 GB) and AMD's MI455X (in production shipments since Q3 2026; 20 PFLOPS, 23.3 TB/s, 432 GB) sit far up and to the right; shipping custom ASICs - Google Ironwood, AWS Trainium3 and Microsoft Maia 200 - cluster at 2.5-5 PFLOPS and 4.9-7.4 TB/s, level with GB300 and MI355X; Huawei's Ascend 950DT and Intel Gaudi 3 trail.](../../assets/charts/15-accelerator-landscape-bubble.svg)
 
@@ -30,13 +30,13 @@ credit).
 
 | Challenger (flagship) | Dense FP8 / FP4 per chip | Memory capacity / bandwidth | Perf/W | Software maturity | Availability |
 |---|---|---|---|---|---|
-| AMD MI455X | 🟨 20 / 40 PF, basis unstated [[S144]](../../sources/bibliography.md#s144) | 🟩 432 GB, 23.3 TB/s [[S144]](../../sources/bibliography.md#s144)[[S90093]](../../sources/bibliography.md#s90093) | 🟥 MI355X ~3.6 TFLOPS/W [[S143]](../../sources/bibliography.md#s143) | 🟥 ROCm 26/36 [[S586]](../../sources/bibliography.md#s586) | 🟨 merchant; ships end-Q3 2026 [[S90020]](../../sources/bibliography.md#s90020) |
+| AMD MI455X | 🟨 20 / 40 PF, basis unstated [[S144]](../../sources/bibliography.md#s144) | 🟩 432 GB, 23.3 TB/s [[S144]](../../sources/bibliography.md#s144)[[S90093]](../../sources/bibliography.md#s90093) | 🟥 MI355X ~3.6 TFLOPS/W [[S143]](../../sources/bibliography.md#s143) | 🟥 ROCm 26/36 [[S586]](../../sources/bibliography.md#s586) | 🟨 merchant; production shipments since Q3 2026 [[S90020]](../../sources/bibliography.md#s90020)[[S92155]](../../sources/bibliography.md#s92155) |
 | Google Ironwood / TPU 8t | 🟥 4.6 PF FP8; 8t 12.6 PF FP4 [[S151]](../../sources/bibliography.md#s151)[[S552]](../../sources/bibliography.md#s552) | 🟥 192 GB, 7.4 TB/s; 8i Max ~17.2 TB/s (press) 🟡 [[S151]](../../sources/bibliography.md#s151)[[S91086]](../../sources/bibliography.md#s91086) | 🟦 no TDP; ~2× per generation [[S552]](../../sources/bibliography.md#s552) | 🟨 JAX/XLA; TorchTPU new [[S553]](../../sources/bibliography.md#s553) | 🟦 Google Cloud, Anthropic, Meta [[S90025]](../../sources/bibliography.md#s90025) |
 | AWS Trainium3 / 4 | 🟥 2.5 PF FP8 [[S155]](../../sources/bibliography.md#s155) | 🟥 144 GB, 4.9 TB/s; Trn4 targets 5× bandwidth, 2× capacity (H2 2027) [[S155]](../../sources/bibliography.md#s155)[[S91077]](../../sources/bibliography.md#s91077) | 🟦 undisclosed | 🟥 Neuron 7/36 [[S594]](../../sources/bibliography.md#s594) | 🟦 AWS only; outside sales planned from late 2027 [[S91082]](../../sources/bibliography.md#s91082) |
 | Microsoft Maia 200 | 🟥 >5 / >10 PF [[S158]](../../sources/bibliography.md#s158) | 🟥 216 GB, ~7 TB/s [[S158]](../../sources/bibliography.md#s158) | 🟨 ~6.7 at 750 W [[S158]](../../sources/bibliography.md#s158) | 🟦 internal (Copilot) [[S90044]](../../sources/bibliography.md#s90044) | 🟦 internal |
 | Meta MTIA 300–500 | 🟦 ranking and inference [[S561]](../../sources/bibliography.md#s561) | 🟦 HBM from MTIA 400 [[S561]](../../sources/bibliography.md#s561) | 🟦 undisclosed | 🟦 PyTorch, internal | 🟦 internal |
-| Intel Gaudi 3 / Crescent Island | 🟥 1.8 PF FP8; D270 1.3 PF FP8 [[S161]](../../sources/bibliography.md#s161)[[S91035]](../../sources/bibliography.md#s91035) | 🟥 128 GB, 3.7 TB/s; D270 160 GB LPDDR5X, 1.5 TB/s [[S161]](../../sources/bibliography.md#s161)[[S91035]](../../sources/bibliography.md#s91035) | 🟥 ~2.0 [[S161]](../../sources/bibliography.md#s161) | 🟥 18/36 [[S580]](../../sources/bibliography.md#s580) | 🟥 D270 sampling, no GA date [[S162]](../../sources/bibliography.md#s162)[[S91035]](../../sources/bibliography.md#s91035) |
-| Huawei Ascend 950DT | 🟥 1 / 2 PF [[S163]](../../sources/bibliography.md#s163) | 🟥 144 GB, 4 TB/s [[S163]](../../sources/bibliography.md#s163) | 🟦 undisclosed | 🟥 CANN 17/36 [[S592]](../../sources/bibliography.md#s592) | 🟦 China only |
+| Intel Gaudi 3 / Crescent Island | 🟥 1.8 PF FP8; D270 1.3 PF FP8 [[S161]](../../sources/bibliography.md#s161)[[S91035]](../../sources/bibliography.md#s91035) | 🟥 128 GB, 3.7 TB/s; D270 160 GB LPDDR5X, 1.5 TB/s [[S161]](../../sources/bibliography.md#s161)[[S91035]](../../sources/bibliography.md#s91035) | 🟥 ~2.0 [[S161]](../../sources/bibliography.md#s161) | 🟥 18/36 [[S580]](../../sources/bibliography.md#s580) | 🟥 D270 sampling; mass production reported for Q2 2027 🟡 [[S91035]](../../sources/bibliography.md#s91035)[[S92202]](../../sources/bibliography.md#s92202) |
+| Huawei Ascend 950DT | 🟥 1 / 2 PF [[S163]](../../sources/bibliography.md#s163) | 🟥 144 GB announced, 96 GB on the product page; 4 TB/s [[S163]](../../sources/bibliography.md#s163)[[S92123]](../../sources/bibliography.md#s92123) | 🟦 undisclosed | 🟥 CANN 17/36 [[S592]](../../sources/bibliography.md#s592) | 🟦 China only |
 | Cerebras, Etched, Groq-type | 🟦 wafer-scale, SRAM or fixed-function | 🟦 44 GB SRAM, 21 PB/s [[S166]](../../sources/bibliography.md#s166) | 🟦 | 🟥 narrow | 🟥 niche |
 | Qualcomm AI200 / AI250 | 🟦 undisclosed [[S173]](../../sources/bibliography.md#s173) | 🟦 768 GB LPDDR per card [[S173]](../../sources/bibliography.md#s173) | 🟦 TCO claims only | 🟥 4/36 [[S596]](../../sources/bibliography.md#s596) | 🟥 no shipment confirmed; AI200 rack in customer evaluation (Nov 2026) [[S90028]](../../sources/bibliography.md#s90028)[[S91039]](../../sources/bibliography.md#s91039) |
 
@@ -54,7 +54,7 @@ credit).
 (12,935 vs 12,994 tokens/s) but trailed GB300 (15,651) [[S602]](../../sources/bibliography.md#s602). MI455X ships in the 72-GPU Helios rack (1.4 EF
 FP8, 31 TB [HBM4](../../glossary.md#hbm4)) [[S90021]](../../sources/bibliography.md#s90021), anchored by OpenAI (6 GW), Oracle (50,000 MI450) and Anthropic (up to 2 GW)
 [[S546]](../../sources/bibliography.md#s546)[[S90022]](../../sources/bibliography.md#s90022)[[S538]](../../sources/bibliography.md#s538). MI300X trailed H100 by about a year [[S141]](../../sources/bibliography.md#s141)[[S33002]](../../sources/bibliography.md#s33002); MI455X lands in Rubin's quarter.
-Still missing: revenue (~3% share in 2025) [[S663]](../../sources/bibliography.md#s663) and software depth. In MLPerf Training v6.1 (Nov 2026) AMD entered 5 of 7 tests and says MI355X trails B300 by 4.7–7.4% on two, while NVIDIA claims up to 2× per GPU vs GB300 NVL72 for Rubin's first results 🟡; cluster sizes differ, so rankings are not like-for-like [[S91068]](../../sources/bibliography.md#s91068)[[S91070]](../../sources/bibliography.md#s91070).
+Still missing: revenue (~3% share in 2025) [[S663]](../../sources/bibliography.md#s663) and software depth. In MLPerf Training v6.1 (Nov 2026) AMD entered 5 of 7 tests and says MI355X trails B300 by 4.7–7.4% on two, while NVIDIA claims up to 2× per GPU vs GB300 NVL72 for Rubin's first results 🟡; cluster sizes differ, so rankings are not like-for-like [[S91068]](../../sources/bibliography.md#s91068)[[S91070]](../../sources/bibliography.md#s91070). On Artificial Analysis' agent test, ROCm updates brought MI355X into Blackwell's range on DeepSeek V4.1 Flash, but GB300 NVL72 led it ~2.9× on Kimi K3.1 Pro 🟡 [[S92163]](../../sources/bibliography.md#s92163)[[S92164]](../../sources/bibliography.md#s92164); no independent MI455X result exists yet.
 
 ![Horizontal bar chart of the best closed-division MLPerf Inference v6.0 Llama 2 70B Offline result per accelerator, in tokens/s per accelerator: GB300 15,651, B300 14,466, B200 12,994, MI355X 12,935, GB200 12,334, MI350X 10,060, MI325X 4,235, H200 NVL 4,000, MI300X 3,450; Intel Arc Pro cards below 1,000.](../../assets/charts/15-mlperf-llm-inference-per-accelerator.svg)
 
@@ -73,8 +73,8 @@ Trainium4 brings 10× compute, 5× memory bandwidth and 2× capacity over Traini
 [[S155]](../../sources/bibliography.md#s155)[[S90034]](../../sources/bibliography.md#s90034)[[S91077]](../../sources/bibliography.md#s91077); press estimates of ~25 PF dense FP4 and ~24.5 TB/s per chip are unconfirmed 🔴 [[S91078]](../../sources/bibliography.md#s91078). AWS also put Trainium3SR, an SRAM-based decode chip paired with Trainium3, into limited preview [[S91077]](../../sources/bibliography.md#s91077). Maia 200 runs Copilot; Maia 300 deploys in 2027, restated at Ignite (Nov 2026) without new specs [[S90044]](../../sources/bibliography.md#s90044)[[S90046]](../../sources/bibliography.md#s90046)[[S91091]](../../sources/bibliography.md#s91091). Meta plans four MTIA
 generations through 2027 [[S561]](../../sources/bibliography.md#s561).
 
-**Huawei, Intel, start-ups, Qualcomm.** Huawei's SuperPoD shipments are unconfirmed (🔴) [[S90042]](../../sources/bibliography.md#s90042); Intel cancelled
-Falcon Shores after Gaudi 3 missed its target [[S668]](../../sources/bibliography.md#s668)[[S564]](../../sources/bibliography.md#s564), and its Crescent Island GPU, the D270 (160 GB LPDDR5X, 1.5 TB/s, 1.3 PFLOPS FP8, 350 W), is sampling with no GA date [[S91035]](../../sources/bibliography.md#s91035); Groq's technology now sits inside NVIDIA [[S90018]](../../sources/bibliography.md#s90018);
+**Huawei, Intel, start-ups, Qualcomm.** Huawei says 2026 Ascend shipments pass 1 million, without defining the unit 🟡 [[S92122]](../../sources/bibliography.md#s92122); SuperPoD shipments are unconfirmed (🔴) [[S90042]](../../sources/bibliography.md#s90042). Intel cancelled
+Falcon Shores after Gaudi 3 missed its target [[S668]](../../sources/bibliography.md#s668)[[S564]](../../sources/bibliography.md#s564), and its Crescent Island GPU, the D270 (160 GB LPDDR5X, 1.5 TB/s, 1.3 PFLOPS FP8, 350 W), is sampling [[S91035]](../../sources/bibliography.md#s91035), with mass production reported for Q2 2027 and non-binding Chinese commitments for >2 million chips 🟡 [[S92202]](../../sources/bibliography.md#s92202); Groq's technology now sits inside NVIDIA [[S90018]](../../sources/bibliography.md#s90018);
 Qualcomm's AI200 (768 GB [LPDDR](../../glossary.md#lpddr) per card) has no confirmed 2026 volume (🔴) [[S173]](../../sources/bibliography.md#s173)[[S90028]](../../sources/bibliography.md#s90028); an AI200 rack opened for customer evaluation on Cirrascale in November, with no performance data, volumes or dates [[S91039]](../../sources/bibliography.md#s91039).
 
 ## Perf/W and the flexibility–efficiency trade-off
@@ -131,8 +131,8 @@ quadrantChart
 
 > [!TIP]
 > **Worked example — what one point of share is worth.** The AI silicon pool was ~$224B in 2025 and is estimated
-> at ~$436B in 2026 (repo calculation) [[S416]](../../sources/bibliography.md#s416)[[S660]](../../sources/bibliography.md#s660)[[S663]](../../sources/bibliography.md#s663). One share point is worth ~$2.2B, then ~$4.4B: AMD
-> moving from ~3% to ~6% of the 2026 pool would mean ~$13B more revenue, without denting NVIDIA's lead.
+> at ~$470B in 2026 (repo calculation) [[S416]](../../sources/bibliography.md#s416)[[S660]](../../sources/bibliography.md#s660)[[S663]](../../sources/bibliography.md#s663)[[S92151]](../../sources/bibliography.md#s92151). One share point is worth ~$2.2B, then ~$4.7B: AMD
+> moving from ~3% to ~6% of the 2026 pool would mean ~$14B more revenue, without denting NVIDIA's lead.
 
 **[Q5 · Strongest challenger]** At the chip level it is **AMD**: its best argument is memory (432 vs 288 GB) and,
 since NVIDIA's 2026 revision, a paper lead in HBM and [scale-up](../../glossary.md#scale-up) bandwidth, sold as an open merchant alternative
@@ -147,7 +147,7 @@ and parity or better in more stack layers than any rival [[S625]](../../sources/
 > [!WARNING]
 > **🐻 Bear view.** A merchant rival out-specs NVIDIA's flagship, the largest buyers design their own chips and
 > TPUs are sold outside Google. Once silicon is "good enough", price per token decides, and NVIDIA's premium is
-> exactly what an ASIC removes.
+> exactly what an ASIC removes. DIGITIMES forecasts custom chips outshipping GPUs in 2027 for the first time 🟡 [[S92179]](../../sources/bibliography.md#s92179).
 
 ## 🎯 Corp Dev Lens
 
@@ -172,7 +172,6 @@ and parity or better in more stack layers than any rival [[S625]](../../sources/
 - [**S155**](../../sources/bibliography.md#s155) Amazon Web Services, *AWS Trainium (product page: Trn2, Trn3)*, 2025-12. [Link](https://aws.amazon.com/ai/machine-learning/trainium/)
 - [**S158**](../../sources/bibliography.md#s158) Microsoft, *Maia 200: Microsoft's AI accelerator built for inference*, 2026-01. [Link](https://blogs.microsoft.com/blog/2026/01/26/maia-200-the-ai-accelerator-built-for-inference/)
 - [**S161**](../../sources/bibliography.md#s161) Intel, *Intel Gaudi AI accelerators (Gaudi 2, Gaudi 3)*, 2024-04-09. [Link](https://www.intel.com/content/www/us/en/products/details/processors/ai-accelerators/gaudi.html)
-- [**S162**](../../sources/bibliography.md#s162) Intel Newsroom, *Intel to Expand AI Accelerator Portfolio with New GPU (Crescent Island)*, 2025-10-14. [Link](https://newsroom.intel.com/artificial-intelligence/intel-to-expand-ai-accelerator-portfolio-with-new-gpu)
 - [**S163**](../../sources/bibliography.md#s163) Huawei (Eric Xu), *Huawei Connect 2025 keynote: Ascend roadmap and SuperPoD interconnect (Eric Xu)*, 2025-09-18. [Link](https://www.huawei.com/en/news/2025/9/hc-xu-keynote-speech)
 - [**S166**](../../sources/bibliography.md#s166) Cerebras, *Cerebras Systems Unveils World's Fastest AI Chip with 4 Trillion Transistors (WSE-3)*, 2024-03-13. [Link](https://www.cerebras.ai/press-release/cerebras-announces-third-generation-wafer-scale-engine)
 - [**S173**](../../sources/bibliography.md#s173) Qualcomm, *Qualcomm Unveils AI200 and AI250 - Redefining Rack-Scale Data Center Inference*, 2025-10-27. [Link](https://www.qualcomm.com/news/releases/2025/10/qualcomm-unveils-ai200-and-ai250-redefining-rack-scale-data-cent)
@@ -194,7 +193,6 @@ and parity or better in more stack layers than any rival [[S625]](../../sources/
 - [**S660**](../../sources/bibliography.md#s660) Broadcom Inc., *Broadcom Inc. Announces Fourth Quarter and Fiscal Year 2024 Financial Results*, 2024-12-12. [Link](https://investors.broadcom.com/financial-information/quarterly-results)
 - [**S663**](../../sources/bibliography.md#s663) AMD, *AMD Reports Fourth Quarter and Full Year 2024 Financial Results*, 2025-02-04. [Link](https://ir.amd.com/news-events/press-releases)
 - [**S668**](../../sources/bibliography.md#s668) Reuters (as reported), *Intel says it will not hit $500 million Gaudi 3 revenue target for 2024*, 2024-10-31. [Link](https://www.reuters.com/technology/)
-- [**S2516**](../../sources/bibliography.md#s2516) Broadcom Inc. via SEC EDGAR, *Broadcom Inc. Announces Third Quarter Fiscal Year 2026 Financial Results (Form 8-K exhibit 99.1)*, 2026-09. [Link](https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000076/avgo-08022026x8kxex99.htm)
 - [**S33002**](../../sources/bibliography.md#s33002) NVIDIA, *NVIDIA H100 Tensor Core GPU (product page and datasheet)*, 2022-03-22. [Link](https://www.nvidia.com/en-us/data-center/h100/)
 - [**S33005**](../../sources/bibliography.md#s33005) NVIDIA, *NVIDIA Vera Rubin NVL72 (product page and specifications)*, 2026. [Link](https://www.nvidia.com/en-us/data-center/vera-rubin-nvl72/)
 - [**S90006**](../../sources/bibliography.md#s90006) TweakTown, *Nvidia cuts Vera Rubin's memory bandwidth by up to 26% and AMD's Helios now leads in memory bandwidth*, 2026-10. [Link](https://www.tweaktown.com/news/114304/nvidia-cuts-vera-rubins-memory-bandwidth-by-up-to-26-percent-and-amds-helios-now-leads-in-memory-bandwidth/index.html)
@@ -225,3 +223,12 @@ and parity or better in more stack layers than any rival [[S625]](../../sources/
 - [**S91086**](../../sources/bibliography.md#s91086) TrendForce, *Google Marks First 4-TPU Year with 8tx and 8i Max…*, 2026-11-10. [Link](https://www.trendforce.com/news/2026/11/10/news-google-marks-first-ever-4-tpu-year-with-8tx-and-8i-max-as-8i-max-doubles-hbm-bandwidth-to-tackle-memory-wall/)
 - [**S91089**](../../sources/bibliography.md#s91089) The Next Web, *Meta nears deals worth tens of billions to rent Google's AI chips*, 2026-12-02. [Link](https://thenextweb.com/news/meta-google-tpu-crux-ai-blackstone-lease-bloomberg)
 - [**S91091**](../../sources/bibliography.md#s91091) Microsoft (Official Blog), *Ignite 2026: Building the frontier ecosystem*, 2026-11-17. [Link](https://blogs.microsoft.com/blog/2026/11/17/ignite-2026-building-the-frontier-ecosystem/)
+- [**S92122**](../../sources/bibliography.md#s92122) Sina Finance, *Huawei: Ascend chip shipments pass one million in 2026 (in Chinese; title paraphrased)*, 2026-12-12. [Link](https://finance.sina.com.cn/stock/roll/2026-12-12/doc-inkcvtyq5494248.shtml)
+- [**S92123**](../../sources/bibliography.md#s92123) Huawei Ascend (hiascend.com), *Atlas 950 SuperPoD product page*, 2026-12. [Link](https://www.hiascend.com/en/hardware/cluster?tag=950)
+- [**S92150**](../../sources/bibliography.md#s92150) U.S. SEC (EDGAR), *Broadcom Form 8-K exhibit 99.1: fourth quarter and fiscal year 2026 results*, 2026-12-09. [Link](https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm)
+- [**S92151**](../../sources/bibliography.md#s92151) Motley Fool (via Yahoo Finance), *Broadcom (AVGO) Q4 2026 Earnings Call Transcript*, 2026-12-09. [Link](https://finance.yahoo.com/markets/stocks/articles/broadcom-avgo-q4-2026-earnings-153026247.html)
+- [**S92155**](../../sources/bibliography.md#s92155) Investing.com, *AMD at Barclays tech conference: AI demand outruns supply*, 2026-12-09. [Link](https://www.investing.com/news/transcripts/amd-at-barclays-tech-conference-ai-demand-outruns-supply-93CH-5077160)
+- [**S92163**](../../sources/bibliography.md#s92163) KuCoin News, *AMD MI355X Efficiency Surpasses 2.6x in 2 Months on AA-AgentPerf*, 2026-12. [Link](https://www.kucoin.com/news/flash/amd-mi355x-efficiency-surpasses-2-6x-in-2-months-on-aa-agentperf)
+- [**S92164**](../../sources/bibliography.md#s92164) OrcaRouter, *Kimi K3.1 Pro on AA-AgentPerf: GB300 Leads the Three Systems*, 2026-12-22. [Link](https://www.orcarouter.ai/blog/kimi-k3-1-pro-agentperf-gb300-mi355x-sn50)
+- [**S92179**](../../sources/bibliography.md#s92179) Dataconomy, *Custom AI Chips Set To Outsell GPUs In 2027*, 2026-12-23. [Link](https://dataconomy.com/2026/12/23/custom-ai-chips-set-to-outsell-gpus-in-2027-digitimes-says/)
+- [**S92202**](../../sources/bibliography.md#s92202) Reuters (via Investing.com), *Exclusive: Intel wins major China AI chip commitments as Nvidia falters*, 2026-12-22. [Link](https://www.investing.com/news/stock-market-news/exclusiveintel-wins-major-china-ai-chip-commitments-as-nvidia-falters-5099561)

@@ -3,16 +3,16 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../cross-cutting/15-competitive-landscape/index.md "English original")为准。
 
-<sub>跨层专题 15 · 谁在与英伟达竞争、在哪些层级竞争、竞争强度如何 · 约 22 分钟阅读 · 最后核实：2026-12-03</sub>
+<sub>跨层专题 15 · 谁在与英伟达竞争、在哪些层级竞争、竞争强度如何 · 约 22 分钟阅读 · 最后核实：2026-12-23</sub>
 
 ## ⚡ 要点速览
 
 - **市场规模翻了两番，份额几乎未变。** 2025 年英伟达（NVIDIA）占 AI 数据中心芯片收入的约 87%，2023 年约为 90%；同期市场规模从约 $53B 增至约 $224B（估计，本资料库测算）[[S416]](../../../sources/bibliography.md#s416)[[S1]](../../../sources/bibliography.md#s1)[[S660]](../../../sources/bibliography.md#s660)[[S661]](../../../sources/bibliography.md#s661)[[S663]](../../../sources/bibliography.md#s663)。定制 [ASIC](../../glossary.md#asic) 约占收入的 10%，但 TrendForce 估计基于 ASIC 的服务器将占 2026 年 AI 服务器出货量的约 27.8% [[S2517]](../../../sources/bibliography.md#s2517)。
 - **没有任何对手能匹敌其全栈布局。** 最接近的谷歌（Google）[TPU](../../glossary.md#tpu) 在英伟达 12 个层级中的 5 个持平或领先；在本资料库的评分矩阵中，所有“对手×层级”单元格中有 60% 被评为“落后” [[S15014]](../../../sources/bibliography.md#s15014)。
-- **AMD 已弥合芯片差距。** MI455X 标称 432 GB [HBM4](../../glossary.md#hbm4)、23.3 TB/s 带宽和 20 [PFLOPS](../../glossary.md#flops) FP8，而 Rubin 为 288 GB、19.2 TB/s 和 17.5 PFLOPS [[S144]](../../../sources/bibliography.md#s144)[[S90093]](../../../sources/bibliography.md#s90093)[[S33005]](../../../sources/bibliography.md#s33005)[[S90006]](../../../sources/bibliography.md#s90006)。在 MLPerf Llama 2 70B 测试中，MI355X 单卡性能与 B200 持平（12,935 vs 12,994 tokens/s）[[S602]](../../../sources/bibliography.md#s602)。
+- **AMD 已弥合芯片差距。** MI455X 标称 432 GB [HBM4](../../glossary.md#hbm4)、23.3 TB/s 带宽和 20 [PFLOPS](../../glossary.md#flops) FP8，而 Rubin 为 288 GB、19.2 TB/s 和 17.5 PFLOPS [[S144]](../../../sources/bibliography.md#s144)[[S90093]](../../../sources/bibliography.md#s90093)[[S33005]](../../../sources/bibliography.md#s33005)[[S90006]](../../../sources/bibliography.md#s90006)；AMD 称其量产出货已于 2026 年 Q3 开始（🟡）[[S92155]](../../../sources/bibliography.md#s92155)。在 MLPerf Llama 2 70B 测试中，MI355X 单卡性能与 B200 持平（12,935 vs 12,994 tokens/s）[[S602]](../../../sources/bibliography.md#s602)。
 - **[超大规模云厂商](../../glossary.md#hyperscaler)的自研芯片单芯片性能落后，但成本占优。** 自有 Ironwood 的每芯片小时成本约为 $1.21，而 GB300 约为 $2.31（估计，SemiAnalysis）[[S622]](../../../sources/bibliography.md#s622)。但 Rubin 的 HBM4 重新拉开了硬件差距：2026 年超大规模云厂商芯片的内存带宽仅为 Rubin 的 32–45%（本资料库测算）[[S15014]](../../../sources/bibliography.md#s15014)，不过媒体报道称谷歌双裸片的 TPU 8i Max 约为 90%（🟡）[[S91086]](../../../sources/bibliography.md#s91086)。
-- **最大的买家如今采用组合采购。** OpenAI：6 GW 的 AMD、10 GW 由博通（Broadcom）打造的加速器，以及自 2027 年起约 2 GW 的 Trainium [[S24000]](../../../sources/bibliography.md#s24000)[[S174]](../../../sources/bibliography.md#s174)[[S15000]](../../../sources/bibliography.md#s15000)。Anthropic：最多 1M 颗 TPU 和最多 5 GW 的 Trainium [[S653]](../../../sources/bibliography.md#s653)[[S15000]](../../../sources/bibliography.md#s15000)；其 S-1/A 列有约 $900.9B 的算力承诺和租赁，居首的是 $161.2B 的博通 TPU 租赁，其次是谷歌和亚马逊 [[S91096]](../../../sources/bibliography.md#s91096)。Meta：6 GW 的 AMD，外加租用的 TPU，另据报道正在洽谈约 375 MW 的 Crux AI TPU 租约（🟡）[[S24004]](../../../sources/bibliography.md#s24004)[[S90025]](../../../sources/bibliography.md#s90025)[[S91089]](../../../sources/bibliography.md#s91089)。
-- **收入数据仍显示英伟达一家独大。** 其 FY2026 约 $194B 的数据中心收入约为 AMD 数据中心分部的 12×、博通 AI 收入的约 10× [[S1]](../../../sources/bibliography.md#s1)[[S450]](../../../sources/bibliography.md#s450)[[S451]](../../../sources/bibliography.md#s451)。博通是攀升最快的对手：其 Q3 FY2026 的 AI 收入为 $16.7B，同比增长 221% [[S2516]](../../../sources/bibliography.md#s2516)。
+- **最大的买家如今采用组合采购。** OpenAI：6 GW 的 AMD、10 GW 由博通（Broadcom）打造的加速器，以及自 2027 年起约 2 GW 的 Trainium [[S24000]](../../../sources/bibliography.md#s24000)[[S174]](../../../sources/bibliography.md#s174)[[S15000]](../../../sources/bibliography.md#s15000)。Anthropic：最多 1M 颗 TPU 和最多 5 GW 的 Trainium [[S653]](../../../sources/bibliography.md#s653)[[S15000]](../../../sources/bibliography.md#s15000)；其 S-1/A 列有约 $900.9B 的算力承诺和租赁，居首的是 $161.2B 的博通 TPU 租赁，其次是谷歌和亚马逊 [[S91096]](../../../sources/bibliography.md#s91096)。Meta：6 GW 的 AMD，外加租用的 TPU，另据报道正在洽谈约 375 MW 的 Crux AI TPU 租约，至今尚未签署（🟡）[[S24004]](../../../sources/bibliography.md#s24004)[[S90025]](../../../sources/bibliography.md#s90025)[[S91089]](../../../sources/bibliography.md#s91089)[[S92183]](../../../sources/bibliography.md#s92183)。
+- **收入数据仍显示英伟达一家独大。** 其 FY2026 约 $194B 的数据中心收入约为 AMD 2025 年数据中心分部的 12×、博通 FY2025 AI 收入的约 10× [[S1]](../../../sources/bibliography.md#s1)[[S450]](../../../sources/bibliography.md#s450)[[S451]](../../../sources/bibliography.md#s451)。博通是攀升最快的对手：其 Q4 FY2026 的 AI 收入为 $22.3B，同比增长 245%，约为英伟达同季数据中心收入的 21% [[S92150]](../../../sources/bibliography.md#s92150)[[S91002]](../../../sources/bibliography.md#s91002)。
 - 🔴 **本资料库判断：** 英伟达的领先如今是平台与迭代节奏的领先，而非芯片本身的领先。竞争对手在动摇其出货量之前，早已先压制其在最大买家处的定价权。
 
 ![12 家竞争对手在英伟达 12 个技术栈层级上的热力图。谷歌 TPU 在 12 个层级中的 5 个持平或领先，为所有对手中最多；全部单元格中有 60% 为“落后”，软件与软件库的 24 个单元格中有 19 个落后。超大规模云厂商仅在云服务上领先；博通在以太网交换上领先；谷歌 TPU 在推理成本上领先。](../../../assets/charts/15-layer-competitor-heatmap.svg)
@@ -21,29 +21,29 @@
 
 两类卖方在相互竞争。[商用芯片](../../glossary.md#merchant-silicon)厂商（英伟达、AMD、英特尔（Intel）及初创公司）向所有客户销售芯片和系统。定制 ASIC 为单一买家设计，通常与博通或美满电子（Marvell）等 [ASIC 设计合作伙伴](../../glossary.md#asic-design-partner)合作开发，从不在公开市场销售。份额很难衡量：定制芯片的“价格”是设计合作伙伴的收入，而非买家原本需要付给英伟达的金额。
 
-![按厂商划分的 AI 数据中心芯片收入份额 100% 堆叠柱状图。英伟达 2023 年为 90%，2025 年为 87%；定制 ASIC 合作伙伴（博通和美满电子）2025 年约为 10%；AMD 为 1-4%。市场规模从 2023 年的约 $53B 增至 2025 年的 $224B，2026 年估计为 $448B（阴影部分）。](../../../assets/charts/15-ai-accelerator-market-share.svg)
+![按厂商划分的 AI 数据中心芯片收入份额 100% 堆叠柱状图。英伟达 2023 年为 90%，2025 年为 87%；定制 ASIC 合作伙伴（博通和美满电子）2025 年约为 10%；AMD 为 1-4%。市场规模从 2023 年的约 $53B 增至 2025 年的 $224B，2026 年估计为 $470B（斜线阴影）。](../../../assets/charts/15-ai-accelerator-market-share.svg)
 
 | 年份 | 市场规模（US$ B，估计） | 英伟达 | AMD | 定制 ASIC（博通 + 美满电子） | 其他 |
 |---|---|---|---|---|---|
 | 2023 | ~53 | 90.2% | 0.9% | 8.3% | 0.6% |
 | 2024 | ~134 | 85.7% | 3.7% | 10.2% | 0.4% |
 | 2025 | ~224 | 86.6% | 3.0% | 10.2% | 0.2% |
-| 2026E | ~448 | 82.8% | 3.3% | 13.6% | 0.2% |
+| 2026E | ~470 | 83.5% | 3.2% | 13.1% | 0.2% |
 
-<sub>本资料库基于公司财报在 `data/market_share.csv` 中测算 [[S416]](../../../sources/bibliography.md#s416)[[S417]](../../../sources/bibliography.md#s417)[[S1]](../../../sources/bibliography.md#s1)[[S660]](../../../sources/bibliography.md#s660)[[S661]](../../../sources/bibliography.md#s661)[[S662]](../../../sources/bibliography.md#s662)[[S663]](../../../sources/bibliography.md#s663)；不含中国本土市场（华为昇腾）；2026E 为 🔴 推测。</sub>
+<sub>本资料库基于公司财报在 `data/market_share.csv` 中测算 [[S416]](../../../sources/bibliography.md#s416)[[S417]](../../../sources/bibliography.md#s417)[[S1]](../../../sources/bibliography.md#s1)[[S660]](../../../sources/bibliography.md#s660)[[S661]](../../../sources/bibliography.md#s661)[[S662]](../../../sources/bibliography.md#s662)[[S663]](../../../sources/bibliography.md#s663)[[S91001]](../../../sources/bibliography.md#s91001)[[S92151]](../../../sources/bibliography.md#s92151)；不含中国本土市场（华为昇腾）；2026E 为 🔴 推测。</sub>
 
-![斜率图：2023 年至 2026E，商用 GPU 和加速器占 AI 数据中心芯片收入的比例从 92% 降至约 86%，定制 ASIC 则从 8% 升至约 14%。按出货量计，TrendForce 类估计显示基于 ASIC 的服务器占 2026 年 AI 服务器出货量近 28%，原因是定制芯片的单价低得多。](../../../assets/charts/15-merchant-vs-custom-asic-share.svg)
+![斜率图：2023 年至 2026E，商用 GPU 与加速器占 AI 数据中心芯片收入的比重从 92% 降至约 87%，而定制 ASIC 从 8% 升至约 13%。按出货量计，TrendForce 一类的估计显示，基于 ASIC 的服务器约占 2026 年 AI 服务器出货量的 28%，原因是定制芯片的单价要低得多。](../../../assets/charts/15-merchant-vs-custom-asic-share.svg)
 
 > [!TIP]
-> **算例 —— 为何 ASIC 按金额约占 14%，按出货量却约占 28%。** TrendForce 估计基于 ASIC 的服务器占 2026 年 AI 服务器出货量的约 27.8%，基于 GPU 的服务器约占 69.7% [[S2517]](../../../sources/bibliography.md#s2517)[[S666]](../../../sources/bibliography.md#s666)。收入占比约为 14% 对 86%（估计，已将博通 FY2026 更新为约 $57B）[[S15014]](../../../sources/bibliography.md#s15014)。因此，ASIC 相对于 GPU 的单位收入为 (14 ÷ 27.8) ÷ (86 ÷ 69.7) ≈ 0.50 ÷ 1.23 ≈ **0.41**。一台定制 ASIC 服务器为其供应商带来的收入，约为一台 GPU 服务器为英伟达及其合作伙伴带来收入的 40 %。**结论：** 出货量份额夸大了对英伟达收入的威胁，但它衡量的是对其*出货量*和定价权的威胁。（口径不同：服务器与芯片；🔴 本资料库测算。）
+> **算例 —— 为何 ASIC 按金额约占 13%，按出货量却约占 28%。** TrendForce 估计基于 ASIC 的服务器占 2026 年 AI 服务器出货量的约 27.8%，基于 GPU 的服务器约占 69.7% [[S2517]](../../../sources/bibliography.md#s2517)[[S666]](../../../sources/bibliography.md#s666)。收入占比约为 13% 对 87%（估计，博通 FY2026 采用已公布的约 $58B）[[S15014]](../../../sources/bibliography.md#s15014)[[S92151]](../../../sources/bibliography.md#s92151)。因此，ASIC 相对于 GPU 的单位收入为 (13.1 ÷ 27.8) ÷ (86.9 ÷ 69.7) ≈ 0.47 ÷ 1.25 ≈ **0.38**。一台定制 ASIC 服务器为其供应商带来的收入，略低于一台 GPU 服务器为英伟达及其合作伙伴带来收入的 40 %。**结论：** 出货量份额夸大了对英伟达收入的威胁，但它衡量的是对其*出货量*和定价权的威胁。（口径不同：服务器与芯片；🔴 本资料库测算。）
 
-定制 ASIC 的收入体现在设计合作伙伴身上。博通的 AI 收入（既包括 AI 以太网，也包括定制 [XPU](../../glossary.md#xpu)）从 2023 年的约 $3.8B 增至 2025 财年的约 $20.2B [[S660]](../../../sources/bibliography.md#s660)[[S661]](../../../sources/bibliography.md#s661)，随后单季度（Q3 FY2026）即达 $16.7B，并指引 Q4 为 $21.7B [[S2516]](../../../sources/bibliography.md#s2516)。图表现采用约 $57B 作为博通的 FY2026 数据——即已报告季度与指引季度之和 [[S2516]](../../../sources/bibliography.md#s2516)。
+定制 ASIC 的收入体现在设计合作伙伴身上。博通的 AI 收入（既包括 AI 以太网，也包括定制 [XPU](../../glossary.md#xpu)）从 2023 年的约 $3.8B 增至 2025 财年的约 $20.2B [[S660]](../../../sources/bibliography.md#s660)[[S661]](../../../sources/bibliography.md#s661)，2026 财年进一步增至约 $58B，其中仅最后一个季度（Q4 FY2026）即达 $22.3B，下一季度指引为 $26.0B [[S92150]](../../../sources/bibliography.md#s92150)[[S92151]](../../../sources/bibliography.md#s92151)。图表采用的正是这一已公布的约 $58B。
 
-![两个面板。左：博通季度 AI 半导体收入从 2024 财年 Q1 的 $2.3B 攀升至 2025 财年 Q4 的 $6.5B，2026 年 Q1 指引为 $8.2B（阴影）。右：年度 AI 收入，博通约为 $3.8B（2023）、$12.2B（2024）、$20.2B（2025），FY2026 约 $57B（Q1 和 Q4 为指引，Q2 为推算，Q3 为已报告）；美满电子分别为 $0.55B、$1.5B、$2.5B 和约 $3.5B（2026E）。博通的数据既包括 AI 以太网网络，也包括谷歌 TPU 等定制 XPU。](../../../assets/charts/15-custom-asic-revenue-trend.svg)
+![两个面板。左：博通季度 AI 半导体收入从 2024 财年 Q1 的 $2.3B 攀升至 2026 财年 Q4 的 $22.3B；2026 财年 Q1（$8.2B，指引值）和 2026 财年 Q2（推算值）以斜线标示。右：年度 AI 收入，博通约为 $3.8B（2023）、$12.2B（2024）、$20.2B（2025），FY2026 约 $58B（2026 年 12 月电话会上公布）；美满电子分别为 $0.55B、$1.5B、$2.5B 和约 $3.5B（2026E）。博通的数据既包括 AI 以太网网络，也包括谷歌 TPU 等定制 XPU。](../../../assets/charts/15-custom-asic-revenue-trend.svg)
 
 **超大规模云厂商的钱包。** 厂商市场份额掩盖了买家的整体支出规模。四大超大规模云厂商对 2026 年资本开支的指引约为 $730B（取中值）[[S12518]](../../../sources/bibliography.md#s12518)[[S12519]](../../../sources/bibliography.md#s12519)[[S91094]](../../../sources/bibliography.md#s91094)。按 Q3 FY2027（超大规模客户收入 $60.1B）计算，英伟达来自超大规模客户的数据中心收入年化约 $240B，约占其三分之一 [[S91002]](../../../sources/bibliography.md#s91002)；按 FY2027 上半年计算则约为 $173B，约占四分之一 [[S403]](../../../sources/bibliography.md#s403)[[S406]](../../../sources/bibliography.md#s406)。大部分资本开支流向建筑、电力、网络和内存。
 
-![横向柱状图。四大超大规模云厂商 2026 年资本开支指引合计约 $730B（亚马逊约 $220B、Alphabet 约 $200B、微软约 $170B、Meta 约 $140B，均为中值）。相比之下，英伟达超大规模客户数据中心收入年化约 $240B（Q3 FY2027 乘以四），约为该资本开支的 33%；博通 AI 半导体收入年化约 $67B（Q3 FY2026 乘以四，含网络及非超大规模客户）；亚马逊自研芯片业务年化收入已超过 $25B；AMD 整个数据中心分部年化约 $34B。大部分资本开支用于建筑、电力、网络和内存，而非加速器。](../../../assets/charts/15-hyperscaler-capex-vs-silicon-2026.svg)
+![横向柱状图。四大超大规模云厂商 2026 年资本开支指引合计约 $730B（亚马逊约 $220B、Alphabet 约 $200B、微软约 $170B、Meta 约 $140B，均为中值）。相比之下，英伟达超大规模客户数据中心收入年化约 $240B（Q3 FY2027 乘以四），约为该资本开支的 33%；博通 AI 半导体收入年化约 $89B（Q4 FY2026 乘以四，含网络及非超大规模客户）；亚马逊自研芯片业务年化收入已超过 $25B；AMD 整个数据中心分部年化约 $34B。大部分资本开支用于建筑、电力、网络和内存，而非加速器。](../../../assets/charts/15-hyperscaler-capex-vs-silicon-2026.svg)
 
 <details>
 <summary>🔧 技术细节：份额数据包含什么、遗漏什么</summary>
@@ -170,7 +170,7 @@ flowchart LR
 
 下方散点图加入了所有公开数据加速器的算力与内存容量。Rubin 和 MI455X 独占右上角；已出货的定制 ASIC 大致聚集在 GB300 的水平。
 
-![AI 加速器的双对数气泡图：英伟达 Rubin（17.5 PFLOPS 稠密 FP8、19.2 TB/s、288 GB）和 AMD 已发布的 MI455X（20 PFLOPS、23.3 TB/s、432 GB）远在右上方；已出货的定制 ASIC——谷歌 Ironwood、AWS Trainium3 和微软 Maia 200——聚集在 2.5-5 PFLOPS 和 4.9-7.4 TB/s，与 GB300 和 MI355X 持平；华为 Ascend 950DT 和英特尔 Gaudi 3 落后。](../../../assets/charts/15-accelerator-landscape-bubble.svg)
+![AI 加速器的双对数气泡图：英伟达 Rubin（17.5 PFLOPS 稠密 FP8、19.2 TB/s、288 GB）和 AMD 的 MI455X（自 2026 年 Q3 起量产出货；20 PFLOPS、23.3 TB/s、432 GB）远在右上方；已出货的定制 ASIC——谷歌 Ironwood、AWS Trainium3 和微软 Maia 200——聚集在 2.5-5 PFLOPS 和 4.9-7.4 TB/s，与 GB300 和 MI355X 持平；华为昇腾（Ascend）950DT 和英特尔 Gaudi 3 落后。](../../../assets/charts/15-accelerator-landscape-bubble.svg)
 
 ## MLPerf 证据：独立基准测试显示了什么
 
@@ -212,39 +212,39 @@ flowchart LR
 | [AWS Trainium](aws-trainium.md) | 超大规模云厂商自研 | 超过 $225B 的 Trainium 承诺；以 Anthropic 和 OpenAI 为锚定客户 [[S15000]](../../../sources/bibliography.md#s15000) | 🟨 中等；受软件制约 |
 | [微软 Maia](microsoft-maia.md) | 超大规模云厂商自研 | Copilot 推理每美元性能提升约 30%（厂商说法）[[S15007]](../../../sources/bibliography.md#s15007) | 🟨 2027 年起为中等 |
 | [Meta MTIA](meta-mtia.md) | 超大规模云厂商自研 | 两年推出四代；掌控 PyTorch [[S15003]](../../../sources/bibliography.md#s15003)[[S9028]](../../../sources/bibliography.md#s9028) | 🟨 低到中等；Meta 同时也是英伟达的头部买家 |
-| [定制 ASIC 设计公司](custom-asic-houses.md) | 设计服务 | 博通单季度 AI 收入 $16.7B [[S2516]](../../../sources/bibliography.md#s2516) | 🟥 高：它们为每一家超大规模云厂商提供武器 |
-| [英特尔](intel.md) | 商用厂商（重新进入） | x86 在位优势；英伟达自身的 $5B 入股及 NVLink x86 CPU [[S4009]](../../../sources/bibliography.md#s4009) | 🟩 作为加速器对手威胁低 |
+| [定制 ASIC 设计公司](custom-asic-houses.md) | 设计服务 | 博通单季度 AI 收入 $22.3B；FY2027 展望上调至 $125B [[S92150]](../../../sources/bibliography.md#s92150)[[S92151]](../../../sources/bibliography.md#s92151) | 🟥 高：它们为每一家超大规模云厂商提供武器 |
+| [英特尔](intel.md) | 商用厂商（重新进入） | x86 在位优势；英伟达自身的 $5B 入股及 NVLink x86 CPU [[S4009]](../../../sources/bibliography.md#s4009) | 🟩 作为加速器对手威胁低；中国客户对超过 2M 颗 Crescent Island 芯片的采购承诺不具约束力（🟡）[[S92202]](../../../sources/bibliography.md#s92202) |
 | [高通](qualcomm.md) | 推理专精厂商 | 每卡 768 GB LPDDR，用于低成本推理（公开信息）[[S90028]](../../../sources/bibliography.md#s90028) | 🟩 目前低；AI200 机架处于云端评估阶段，尚无已确认的批量出货（🔴）[[S91039]](../../../sources/bibliography.md#s91039) |
 | [推理初创公司](inference-startups.md) | 推理专精厂商 | 以 SRAM 和晶圆级设计追求速度；OpenAI–Cerebras 最多 750 MW [[S11523]](../../../sources/bibliography.md#s11523) | 🟨 小众；英伟达已吸收 Groq 的技术，并与 Cerebras 合作 [[S90018]](../../../sources/bibliography.md#s90018)[[S91017]](../../../sources/bibliography.md#s91017) |
-| [中国](china.md) | 国家冠军企业 | 受保护的市场；计划推出 8,192 芯片的 Atlas 950 SuperPoD [[S90042]](../../../sources/bibliography.md#s90042) | 🟥 在中国高，其他地区低 |
+| [中国](china.md) | 国家冠军企业 | 受保护的市场；Atlas 950 SuperPoD 发布时为 8,192 芯片，产品页现列最多 1,024 [[S90042]](../../../sources/bibliography.md#s90042)[[S92123]](../../../sources/bibliography.md#s92123) | 🟥 在中国高，其他地区低 |
 
 ## 总体判断
 
-2026 年 12 月的英伟达**覆盖面广，但在任何单一层级上都已不再无人挑战**。AMD 在纸面上持平或领先（在 HBM 容量和带宽上领先）[[S144]](../../../sources/bibliography.md#s144)[[S90093]](../../../sources/bibliography.md#s90093)，在单节点基准测试中也很接近；谷歌 TPU 在已测工作负载上的每 token 成本更低；基于博通的以太网赢得了后端网络之争 [[S90053]](../../../sources/bibliography.md#s90053)。但没有任何对手拥有这样的组合：一款商用产品，在各处销售，每年更新，并为每个新模型提供首日（day-zero）软件支持。正是这一组合使其份额保持在 85–90% 附近，同时价格维持了约 75% 的毛利率（Q3 FY2027 为 74.8%，受 Rubin 爬坡影响，Q4 指引为 71–72%）[[S405]](../../../sources/bibliography.md#s405)[[S91001]](../../../sources/bibliography.md#s91001)。
+2026 年 12 月的英伟达**覆盖面广，但在任何单一层级上都已不再无人挑战**。AMD 在纸面上持平或领先（在 HBM 容量和带宽上领先）[[S144]](../../../sources/bibliography.md#s144)[[S90093]](../../../sources/bibliography.md#s90093)，在单节点基准测试中也很接近；谷歌 TPU 在已测工作负载上的每 token 成本更低；基于博通的以太网赢得了后端网络之争 [[S90053]](../../../sources/bibliography.md#s90053)。但没有任何对手拥有这样的组合：一款商用产品，在各处销售，每年更新，并为每个新模型提供首日（day-zero）软件支持。正是这一组合使其份额保持在 84–90% 附近，同时价格维持了约 75% 的毛利率（Q3 FY2027 为 74.8%，受 Rubin 爬坡影响，Q4 指引为 71–72%）[[S405]](../../../sources/bibliography.md#s405)[[S91001]](../../../sources/bibliography.md#s91001)。
 
 因此，竞争首先冲击的是**价格**，其次是**在最大买家处的份额**，最后才是出货量。[CS3](../../case-studies/CS3-google-tpu-the-credible-alternative.md) 的测算表明，英伟达可以把每 token 成本降至与 TPU 相当，同时仍保有约 62% 的毛利率（🔴）[[S23010]](../../../sources/bibliography.md#s23010)。与此同时，由[新兴云服务商（neocloud）](../../glossary.md#neocloud)、主权机构和企业组成的长尾客户——在 Q2 FY2027 占数据中心收入的约 45%，Q3 约为 44%（$47.5B）[[S406]](../../../sources/bibliography.md#s406)[[S91002]](../../../sources/bibliography.md#s91002)——几乎没有现实的替代方案。
 
 > [!TIP]
-> **算例 —— 份额与利润率。** 在约 $436B 的 2026E 市场中，每一个百分点约值 $4.4B [[S15014]](../../../sources/bibliography.md#s15014)。若在约 $371B 的数据中心年度（FY2027E）上同时失去五个百分点的份额*和*五个百分点的毛利率 [[S403]](../../../sources/bibliography.md#s403)[[S405]](../../../sources/bibliography.md#s405)，英伟达将损失约 $22B 的收入，以及剩余收入上约 $17B 的毛利（🔴 本资料库测算）。**结论：** 英伟达所保留的 80% 以上份额所承受的利润率压力，与份额流失同样重要。
+> **算例 —— 份额与利润率。** 在约 $470B 的 2026E 市场中，每一个百分点约值 $4.7B [[S15014]](../../../sources/bibliography.md#s15014)。若在约 $393B 的数据中心年度（FY2027E）上同时失去五个百分点的份额*和*五个百分点的毛利率 [[S403]](../../../sources/bibliography.md#s403)[[S405]](../../../sources/bibliography.md#s405)[[S91001]](../../../sources/bibliography.md#s91001)，英伟达将损失约 $24B 的收入，以及剩余收入上约 $18B 的毛利（🔴 本资料库测算）。**结论：** 英伟达所保留的 80% 以上份额所承受的利润率压力，与份额流失同样重要。
 
 > [!NOTE]
 > **🐂 看多观点。** 三年来对手一直在*规格*上与英伟达看齐，但在市场规模翻两番的同时，其份额仅下降约 3 个百分点 [[S15014]](../../../sources/bibliography.md#s15014)。每个挑战者都在软件和机架上落后——这恰恰是最难复制的两项——而英伟达每年都推出新平台（2026 年 Rubin、2027 年 Rubin Ultra、2028 年 Feynman）[[S90003]](../../../sources/bibliography.md#s90003)[[S90004]](../../../sources/bibliography.md#s90004)。超大规模云厂商仍在持续采购：即便在自研 MTIA 的同时，Meta 仍承诺采购“数百万颗” Blackwell 和 Rubin GPU [[S4006]](../../../sources/bibliography.md#s4006)。
 
 > [!WARNING]
-> **🐻 看空观点。** 四家最大的买家都有自研芯片，其中两家如今还将这些芯片卖给英伟达的其他大客户。据 TrendForce 预测，定制 ASIC 的出货量份额将在 2026 年达到约 28%，到 2030 年约 40% [[S2517]](../../../sources/bibliography.md#s2517)。一旦某个模型系列能在 TPU 或 Trainium 上良好运行，下一个模型的迁移成本就会下降。一家商用对手（AMD）已在内存规格上超越 Rubin，其“股权换产能”交易将 14 GW 的前沿需求放到了非英伟达的路线图上 [[S24000]](../../../sources/bibliography.md#s24000)[[S24004]](../../../sources/bibliography.md#s24004)[[S9538]](../../../sources/bibliography.md#s9538)。
+> **🐻 看空观点。** 四家最大的买家都有自研芯片，其中两家如今还将这些芯片卖给英伟达的其他大客户。据 TrendForce 预测，定制 ASIC 的出货量份额将在 2026 年达到约 28%，到 2030 年约 40% [[S2517]](../../../sources/bibliography.md#s2517)；DIGITIMES 则预测定制 ASIC 最早在 2027 年出货量就会超过 GPU（约占 26M 颗中的 59–61%，🟡）[[S92179]](../../../sources/bibliography.md#s92179)[[S92180]](../../../sources/bibliography.md#s92180)。一旦某个模型系列能在 TPU 或 Trainium 上良好运行，下一个模型的迁移成本就会下降。一家商用对手（AMD）已在内存规格上超越 Rubin，其“股权换产能”交易将 14 GW 的前沿需求放到了非英伟达的路线图上 [[S24000]](../../../sources/bibliography.md#s24000)[[S24004]](../../../sources/bibliography.md#s24004)[[S9538]](../../../sources/bibliography.md#s9538)。
 
 | 值得关注的信号（2027 年） | 利好英伟达的情形 | 利空的情形 |
 |---|---|---|
-| OpenAI 的首个 AMD 吉瓦（MI450） | 爬坡延迟，或主要用于承接溢出的推理需求 | 前沿模型训练在 Helios 上大规模运行 |
+| OpenAI 的首个 AMD 吉瓦（MI450；截至 2026-12-23 未确认完成部署）[[S92155]](../../../sources/bibliography.md#s92155) | 爬坡延迟，或主要用于承接溢出的推理需求 | 前沿模型训练在 Helios 上大规模运行 |
 | 谷歌云之外的 TPU 销售 | 仍局限于 Anthropic 和 Meta | 甲骨文等厂商广泛转售 TPU [[S552]](../../../sources/bibliography.md#s552) |
 | 超大规模云厂商参与 MLPerf | ASIC 持续缺席 | Trainium 或 Maia 发布经审计的胜出结果 |
-| 博通 AI 收入 | 增速放缓至低于英伟达 | 超过英伟达数据中心收入的约 25% |
+| 博通 AI 收入 | 增速放缓至低于英伟达 | 超过英伟达数据中心收入的约 25%（最近一季约 21%） |
 | 英伟达毛利率 | 维持在约 75% | 在超大规模客户处滑向 60% 出头 |
 
 ## 🎯 企业发展视角
 
 1. **份额究竟在向哪里转移？** 收入份额显示英伟达约占 87%；出货量份额显示 ASIC 接近约 28%。挑战者的商业论证应采用哪个指标？对新的商用进入者而言，哪些买家（前沿实验室、超大规模云厂商、主权机构）真正可以争取？
-2. **设计服务价值池。** 博通 AI 收入的增速快于英伟达 [[S2516]](../../../sources/bibliography.md#s2516)。哪些能力使设计公司不可或缺（[SerDes](../../glossary.md#serdes)、封装、HBM 供应、机架集成）？新进入者可以通过自建、收购或合作获得其中哪些能力？
+2. **设计服务价值池。** 博通 AI 收入的增速快于英伟达 [[S92150]](../../../sources/bibliography.md#s92150)。哪些能力使设计公司不可或缺（[SerDes](../../glossary.md#serdes)、封装、HBM 供应、机架集成）？新进入者可以通过自建、收购或合作获得其中哪些能力？
 3. **软件是共同短板。** 每张雷达图的软件轴都处于落后。高通公开收购 Modular（约 $3.9B，Mojo/MAX），瞄准硬件可移植的 AI 软件 [[S90057]](../../../sources/bibliography.md#s90057)。什么证据（首日模型支持、MLPerf 提交）能表明此类软件栈正在为任一挑战者缩小差距？
 4. **推理是各类原型的交汇点。** TPU、Trainium、Maia 和 MTIA 如今都以推理为优先，初创公司以及高通公开的 AI200/AI250 计划亦然 [[S90028]](../../../sources/bibliography.md#s90028)。一旦超大规模云厂商将自研 ASIC 出租给外部客户，商用推理专精厂商还有生存空间吗？
 5. **与英伟达合作还是竞争。** AWS 在 Trainium4 上采用了 [NVLink Fusion](../../glossary.md#nvlink-fusion)；英特尔在打造 NVLink [x86](../../glossary.md#x86) CPU [[S90034]](../../../sources/bibliography.md#s90034)[[S4009]](../../../sources/bibliography.md#s4009)。何时接入英伟达的互连架构比与之对抗更划算？
@@ -289,7 +289,6 @@ flowchart LR
 - [**S666**](../../../sources/bibliography.md#s666) TrendForce, *TrendForce AI server shipment forecasts (GPU-based vs ASIC-based share)*, 2025-10. [Link](https://www.trendforce.com/presscenter/news)
 - [**S2500**](../../../sources/bibliography.md#s2500) Tom's Hardware, *Firm Estimates a 2nm Chip Now Costs $725 Million to Design*, 2023. [Link](https://www.tomshardware.com/news/firm-estimates-a-2nm-chip-now-costs-dollar725-million-to-design)
 - [**S2501**](../../../sources/bibliography.md#s2501) Silicon Analysts, *Chip Design & NRE Cost by Node — Historical Time Series Data*, 2026. [Link](https://siliconanalysts.com/market-data/nre-design-cost)
-- [**S2516**](../../../sources/bibliography.md#s2516) Broadcom Inc. via SEC EDGAR, *Broadcom Inc. Announces Third Quarter Fiscal Year 2026 Financial Results (Form 8-K exhibit 99.1)*, 2026-09. [Link](https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000076/avgo-08022026x8kxex99.htm)
 - [**S2517**](../../../sources/bibliography.md#s2517) TrendForce, *CSPs accelerate ASIC push in 2H26, challenging NVIDIA as MediaTek, GUC, Alchip benefit*, 2026-03-20. [Link](https://www.trendforce.com/news/2026/03/20/news-csps-accelerate-asic-push-in-2h26-challenging-nvidia-as-mediatek-guc-alchip-benefit/)
 - [**S4006**](../../../sources/bibliography.md#s4006) SiliconANGLE, *Meta agrees to buy millions of AI chips from Nvidia, raising doubts about its in-house hardware*, 2026-02-17. [Link](https://siliconangle.com/2026/02/17/meta-agrees-buy-millions-ai-chips-nvidia-raising-doubts-house-hardware/)
 - [**S4009**](../../../sources/bibliography.md#s4009) SDxCentral, *Intel gets hands on Nvidia's $5B investment*, 2025-12. [Link](https://www.sdxcentral.com/news/intel-gets-hands-on-nvidias-5b-investment/)
@@ -333,3 +332,11 @@ flowchart LR
 - [**S91089**](../../../sources/bibliography.md#s91089) The Next Web, *Meta nears deals worth tens of billions to rent Google's AI chips*, 2026-12-02. [Link](https://thenextweb.com/news/meta-google-tpu-crux-ai-blackstone-lease-bloomberg)
 - [**S91094**](../../../sources/bibliography.md#s91094) U.S. SEC (EDGAR), *Meta Q3 2026 results (8-K Ex. 99.1)*, 2026-10-29. [Link](https://www.sec.gov/Archives/edgar/data/0001326801/000162828026066700/meta-09302026xexhibit991.htm)
 - [**S91096**](../../../sources/bibliography.md#s91096) U.S. SEC (EDGAR), *Anthropic, PBC Form S-1/A (Amendment No. 3)*, 2026-11-17. [Link](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm)
+- [**S92123**](../../../sources/bibliography.md#s92123) Huawei Ascend (hiascend.com), *Atlas 950 SuperPoD product page*, 2026-12. [Link](https://www.hiascend.com/en/hardware/cluster?tag=950)
+- [**S92150**](../../../sources/bibliography.md#s92150) U.S. SEC (EDGAR), *Broadcom Form 8-K exhibit 99.1: fourth quarter and fiscal year 2026 results*, 2026-12-09. [Link](https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm)
+- [**S92151**](../../../sources/bibliography.md#s92151) Motley Fool (via Yahoo Finance), *Broadcom (AVGO) Q4 2026 Earnings Call Transcript*, 2026-12-09. [Link](https://finance.yahoo.com/markets/stocks/articles/broadcom-avgo-q4-2026-earnings-153026247.html)
+- [**S92155**](../../../sources/bibliography.md#s92155) Investing.com, *AMD at Barclays tech conference: AI demand outruns supply*, 2026-12-09. [Link](https://www.investing.com/news/transcripts/amd-at-barclays-tech-conference-ai-demand-outruns-supply-93CH-5077160)
+- [**S92179**](../../../sources/bibliography.md#s92179) Dataconomy, *Custom AI Chips Set To Outsell GPUs In 2027*, 2026-12-23. [Link](https://dataconomy.com/2026/12/23/custom-ai-chips-set-to-outsell-gpus-in-2027-digitimes-says/)
+- [**S92180**](../../../sources/bibliography.md#s92180) BigGo Finance, *AI Chip Landscape Set for Shakeup: Research Firm Forecasts ASIC Shipments to Surpass GPUs for First Time in 2027*, 2026-12. [Link](https://finance.biggo.com/news/fc88455b-8899-4a8f-b01b-70715901c3b4)
+- [**S92183**](../../../sources/bibliography.md#s92183) N Global News, *Google expects to sign more partners to sell its homegrown AI chip, the TPU*, 2026-12-03. [Link](https://nglobenews.com/en/article/us-google-tpu-more-partners-distribution-2026-12-03)
+- [**S92202**](../../../sources/bibliography.md#s92202) Reuters (via Investing.com), *Exclusive: Intel wins major China AI chip commitments as Nvidia falters*, 2026-12-22. [Link](https://www.investing.com/news/stock-market-news/exclusiveintel-wins-major-china-ai-chip-commitments-as-nvidia-falters-5099561)

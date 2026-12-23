@@ -3,14 +3,14 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../cross-cutting/15-competitive-landscape/meta-mtia.md "English original")为准。
 
-<sub>跨层专题 15 · 竞争格局 · 从 MTIA v1 到 MTIA 500、Rivos、Meta 与 AMD、TPU 和英伟达的交易 · 约 13 分钟阅读 · 最后核实：2026-12-03</sub>
+<sub>跨层专题 15 · 竞争格局 · 从 MTIA v1 到 MTIA 500、Rivos、Meta 与 AMD、TPU 和英伟达的交易 · 约 13 分钟阅读 · 最后核实：2026-12-23</sub>
 
 ## ⚡ 要点速览
 
 - **MTIA 起步于推荐芯片。** [MTIA](../../glossary.md#mtia) v1（2023）和 v2（2024）是采用 LPDDR5 内存的小型低功耗芯片，用于广告和信息流排序：v2 在 90 W 功耗下提供 177 TFLOPS [BF16](../../glossary.md#bf16) 算力，内存 128 GB、带宽约 0.2 TB/s [[S159]](../../../sources/bibliography.md#s159)[[S160]](../../../sources/bibliography.md#s160)。
 - **2026 年它转型为 HBM 级推理产品线。** Meta 宣布以约六个月的节奏推出四代产品：MTIA 300（已量产）、400、450 和 500（2027）。MTIA 500 标称最高 27.6 TB/s 的 [HBM](../../glossary.md#hbm) 带宽和 10 [PFLOPS](../../glossary.md#flops) [FP8](../../glossary.md#fp8) 算力（🟢 已发布；🟡 媒体规格表）[[S15003]](../../../sources/bibliography.md#s15003)[[S15002]](../../../sources/bibliography.md#s15002)[[S561]](../../../sources/bibliography.md#s561)。博通（Broadcom）的 MTIA 合作已延长至 2029 年，初期规模超过 1 GW [[S91095]](../../../sources/bibliography.md#s91095)。
 - **Meta 在收购芯片人才。** 它收购了 RISC-V 初创公司 Rivos（2025 年 10 月，条款未披露，据报道估值约 $2B），以加速 MTIA 开发（🟡）[[S15004]](../../../sources/bibliography.md#s15004)[[S4518]](../../../sources/bibliography.md#s4518)。
-- **Meta 同时也是其他所有厂商的头部买家。** 2026 年，它承诺采购“数百万颗”英伟达（NVIDIA）Blackwell 和 Rubin GPU 以及 Grace CPU [[S4006]](../../../sources/bibliography.md#s4006)，最多 6 GW 的 AMD Instinct（附 160M 股认股权证）[[S24004]](../../../sources/bibliography.md#s24004)，以及数十亿美元的谷歌（Google）TPU 租用（🟡）[[S90025]](../../../sources/bibliography.md#s90025)；据报道，它目前已接近与 Crux AI 签订为期五年、约 375 MW 的 TPU 租约，另有一笔规模相近的谷歌云交易，均未签署（🟡）[[S91089]](../../../sources/bibliography.md#s91089)。其 2026 年资本开支指引于 10 月收窄至 $135–145B [[S12518]](../../../sources/bibliography.md#s12518)[[S91094]](../../../sources/bibliography.md#s91094)。
+- **Meta 同时也是其他所有厂商的头部买家。** 2026 年，它承诺采购“数百万颗”英伟达（NVIDIA）Blackwell 和 Rubin GPU 以及 Grace CPU [[S4006]](../../../sources/bibliography.md#s4006)，最多 6 GW 的 AMD Instinct（附 160M 股认股权证）[[S24004]](../../../sources/bibliography.md#s24004)，以及数十亿美元的谷歌（Google）TPU 租用（🟡）[[S90025]](../../../sources/bibliography.md#s90025)；据报道，它目前已接近与 Crux AI 签订为期五年、约 375 MW 的 TPU 租约，另有一笔规模相近的谷歌云交易，截至 2026-12-23 均未签署（🟡）[[S91089]](../../../sources/bibliography.md#s91089)[[S92183]](../../../sources/bibliography.md#s92183)。其 2026 年资本开支指引于 10 月收窄至 $135–145B [[S12518]](../../../sources/bibliography.md#s12518)[[S91094]](../../../sources/bibliography.md#s91094)。
 - **它掌控着其他对手所缺乏的软件层。** Meta 创建了 [PyTorch](../../glossary.md#pytorch)；MTIA 的编译器基于 TorchInductor、[Triton](../../glossary.md#triton) 和 MLIR 构建，Meta 还与谷歌联合开发了 TorchTPU [[S9028]](../../../sources/bibliography.md#s9028)[[S553]](../../../sources/bibliography.md#s553)。
 - **弱点：** MTIA 仅限内部使用，相比 Meta 的 GPU 集群规模仍然较小；MTIA 300 的内存带宽约为 Rubin 的 32%，稠密 FP8 约为其 7%（本资料库测算）[[S15014]](../../../sources/bibliography.md#s15014)。
 
@@ -84,7 +84,7 @@ flowchart LR
 |---|---|---|---|
 | 英伟达 | 多年期：数百万颗 Blackwell 和 Rubin GPU；大规模采用独立 Grace CPU，随后为 Vera；Spectrum-X 以太网 | 🟢 | [[S4006]](../../../sources/bibliography.md#s4006)[[S4519]](../../../sources/bibliography.md#s4519)[[S6009]](../../../sources/bibliography.md#s6009) |
 | AMD | 最多 6 GW 的 Instinct，首批为基于 MI450 的定制部件；最多 160M 股的认股权证 | 🟢 | [[S24004]](../../../sources/bibliography.md#s24004) |
-| 谷歌 | 数十亿美元的 Ironwood 租用；洽谈为自有站点采购 TPU；接近与 Crux AI（谷歌–黑石）签订为期五年、约 375 MW 的租约，另有一笔规模相近的谷歌云交易，均未签署 | 🟡 | [[S90025]](../../../sources/bibliography.md#s90025)[[S91089]](../../../sources/bibliography.md#s91089) |
+| 谷歌 | 数十亿美元的 Ironwood 租用；洽谈为自有站点采购 TPU；接近与 Crux AI（谷歌–黑石）签订为期五年、约 375 MW 的租约，另有一笔规模相近的谷歌云交易，至今均未签署 | 🟡 | [[S90025]](../../../sources/bibliography.md#s90025)[[S91089]](../../../sources/bibliography.md#s91089)[[S92183]](../../../sources/bibliography.md#s92183) |
 | CoreWeave | 截至 2031 年 $14.2B 的算力 | 🟢 | [[S12527]](../../../sources/bibliography.md#s12527) |
 | Arm | Arm 自研 AGI CPU 的首个客户 | 🟢 | [[S4510]](../../../sources/bibliography.md#s4510) |
 | 高通（Qualcomm）（公开信息） | Dragonfly C1000 服务器 CPU 的首个具名客户，2028 年下半年起量产 | 🟢 | [[S90058]](../../../sources/bibliography.md#s90058) |
@@ -136,7 +136,7 @@ flowchart LR
 > **🐂 看多观点（对 Meta 而言）。** 在 MTIA v2 之后两年内，MTIA 500 的纸面规格在带宽和容量上已接近 Rubin。PyTorch 原生软件栈、固定的机架以及 Rivos 团队，有望让 Meta 在推理——其最大的 AI 工作负载——上实现自给自足 [[S15002]](../../../sources/bibliography.md#s15002)[[S9028]](../../../sources/bibliography.md#s9028)[[S15004]](../../../sources/bibliography.md#s15004)。
 
 > [!WARNING]
-> **🐻 看空观点（对 Meta 而言）。** Meta 不断与英伟达和 AMD 签下创纪录的交易并租用 TPU，据报道现在还包括约 375 MW 的 Crux AI 租约（🟡）：这是 MTIA 尚无法承担前沿工作的最明显信号 [[S4006]](../../../sources/bibliography.md#s4006)[[S24004]](../../../sources/bibliography.md#s24004)[[S90025]](../../../sources/bibliography.md#s90025)[[S91089]](../../../sources/bibliography.md#s91089)。其最新芯片仍停留在纸面规格，Rivos 的整合尚未得到证实，而六个月的迭代节奏会成倍放大执行风险。
+> **🐻 看空观点（对 Meta 而言）。** Meta 不断与英伟达和 AMD 签下创纪录的交易并租用 TPU，据报道还在洽谈约 375 MW 的 Crux AI 租约（🟡）：这是 MTIA 尚无法承担前沿工作的最明显信号 [[S4006]](../../../sources/bibliography.md#s4006)[[S24004]](../../../sources/bibliography.md#s24004)[[S90025]](../../../sources/bibliography.md#s90025)[[S91089]](../../../sources/bibliography.md#s91089)。其最新芯片仍停留在纸面规格，Rivos 的整合尚未得到证实，而六个月的迭代节奏会成倍放大执行风险。
 
 ## 🎯 企业发展视角
 
@@ -181,3 +181,4 @@ flowchart LR
 - [**S91089**](../../../sources/bibliography.md#s91089) The Next Web, *Meta nears deals worth tens of billions to rent Google's AI chips*, 2026-12-02. [Link](https://thenextweb.com/news/meta-google-tpu-crux-ai-blackstone-lease-bloomberg)
 - [**S91094**](../../../sources/bibliography.md#s91094) U.S. SEC (EDGAR), *Meta Q3 2026 results (8-K Ex. 99.1)*, 2026-10-29. [Link](https://www.sec.gov/Archives/edgar/data/0001326801/000162828026066700/meta-09302026xexhibit991.htm)
 - [**S91095**](../../../sources/bibliography.md#s91095) Broadcom IR, *Broadcom Announces Extended Partnership with Meta…*, 2026-04-14. [Link](https://investors.broadcom.com/node/64236/pdf)
+- [**S92183**](../../../sources/bibliography.md#s92183) N Global News, *Google expects to sign more partners to sell its homegrown AI chip, the TPU*, 2026-12-03. [Link](https://nglobenews.com/en/article/us-google-tpu-more-partners-distribution-2026-12-03)

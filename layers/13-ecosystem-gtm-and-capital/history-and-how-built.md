@@ -1,13 +1,13 @@
 # Ecosystem, go-to-market and capital: History and how NVIDIA built it
 
-<sub>Layer 13 · Ecosystem, go-to-market and capital · ~12 min read · Last verified: 2026-12-03</sub>
+<sub>Layer 13 · Ecosystem, go-to-market and capital · ~12 min read · Last verified: 2026-12-23</sub>
 
 ## ⚡ The Executive Take
 
 - **Four eras.** A developer platform (GTC from 2009, Inception from 2016, a 2017 target of 100,000 developers trained), platform M&A (Mellanox, the failed Arm bid), software tuck-ins, and from 2023 a wave of stakes, licences and financing deals [[S13024]](../../sources/bibliography.md#s13024)[[S13027]](../../sources/bibliography.md#s13027)[[S13031]](../../sources/bibliography.md#s13031)[[S464]](../../sources/bibliography.md#s464)[[S465]](../../sources/bibliography.md#s465).
-- **The deal mix flipped.** Since 2023 only 18% of NVIDIA's 72 logged deals were acquisitions; 49 were stakes in customers, suppliers and partners (chart below).
+- **The deal mix flipped.** Since 2023 only 18% of NVIDIA's 71 logged deals were acquisitions; 55 were stakes or partnership investments in customers, suppliers and partners, 47 of them plain equity purchases (chart below).
 - **In August 2026 NVIDIA moved to other people's money:** MOUs with six asset managers to mobilise >$500B of third-party capital for its customers [[S12528]](../../sources/bibliography.md#s12528).
-- **[Q4 · Source of advantage]** Cash flow plus ecosystem centrality: $48.6B of free cash flow in Q1 FY2027 and $43.8B in Q3 [[S403]](../../sources/bibliography.md#s403)[[S91027]](../../sources/bibliography.md#s91027), ~6M [CUDA](../../glossary.md#cuda) developers and > $30B of FY2026 sovereign AI revenue (see [competition](competition.md)) let NVIDIA act as developer platform, financier and sovereign partner at once, a combination no rival matches today (🔴 repo judgement).
+- **[Q4 · Source of advantage]** Cash flow plus ecosystem centrality: $48.6B of free cash flow in Q1 FY2027 and $43.8B in Q3 [[S403]](../../sources/bibliography.md#s403)[[S91027]](../../sources/bibliography.md#s91027), 11M [CUDA](../../glossary.md#cuda) developers and > $30B of FY2026 sovereign AI revenue (see [competition](competition.md)) let NVIDIA act as developer platform, financier and sovereign partner at once, a combination no rival matches today (🔴 repo judgement).
 - **[Q6 · Replication cost]** The capital is replicable by [hyperscalers](../../glossary.md#hyperscaler) within a few years; the developer and partner ecosystem is a 7–10-year, tens-of-billions project (🔴 repo estimate).
 
 ![Stacked bar chart of NVIDIA deals by year and structure, 2019 to 2026. In 2019-2022 acquisitions (Mellanox, Cumulus, Bright, the failed Arm bid) were 100% of 7 deals. In 2023-2026 there were 71 deals and acquisitions fell to 18%: 33 stakes in customers such as OpenAI, Anthropic, xAI, CoreWeave and Mistral, 14 stakes in suppliers and partners such as Intel, Nokia, Synopsys, Marvell, Lumentum and Coherent, 3 licence-plus-acquihire deals (Enfabrica, Groq, Poolside) and 8 capacity or financing commitments including the CoreWeave backstop and the 2026 financing platforms.](../../assets/charts/13-deal-structure-mix.svg)
@@ -26,7 +26,7 @@ timeline
     2023 : First neocloud and lab stakes (CoreWeave, Inflection)
     2024 : Run:ai and other software tuck-ins
     2025 : Intel $5B, Nokia $1B, Anthropic, OpenAI LOI : Enfabrica and Groq licence deals
-    2026 : OpenAI ~$30B equity : Optics stakes : >$500B financing platforms
+    2026 : OpenAI ~$30B equity : Optics stakes : >$500B financing platforms : Poolside licence, $6.6B : SB Energy guarantee, up to $105B
 ```
 
 | Date | Decision | Why it mattered | Source |
@@ -36,13 +36,15 @@ timeline
 | 2019-03 | Mellanox, $6.9B cash | Became the networking business (>$31B revenue in FY2026) | [[S464]](../../sources/bibliography.md#s464)[[S402]](../../sources/bibliography.md#s402) |
 | 2020-09 → 2022-02 | Arm, $40B bid, abandoned | Regulators blocked it; NVIDIA expensed a $1.36B prepayment and kept a 20-year licence | [[S465]](../../sources/bibliography.md#s465)[[S466]](../../sources/bibliography.md#s466)[[S418]](../../sources/bibliography.md#s418) |
 | 2023 | First neocloud and lab stakes | Seeded GPU buyers outside the hyperscalers | [[S481]](../../sources/bibliography.md#s481) |
-| 2024-04 → 2024-12 | Run:ai, ~$700M | Closed only after an EU review: tuck-ins now draw scrutiny | [[S476]](../../sources/bibliography.md#s476) |
+| 2024-04 → 2024-12 | Run:ai, ~$700M | Closed only after an EU review: tuck-ins now draw scrutiny. In December 2026 the EU General Court annulled that referral as too late; the deal stands | [[S476]](../../sources/bibliography.md#s476)[[S92040]](../../sources/bibliography.md#s92040) |
 | 2025-09 | CoreWeave capacity [backstop](../../glossary.md#capacity-backstop) to 2032 | Up to $6.3B of unsold capacity becomes NVIDIA's risk | [[S90067]](../../sources/bibliography.md#s90067) |
 | 2025-09 → 12 | Intel $5B (~4%) | A partner stake that also secures a US supplier | [[S468]](../../sources/bibliography.md#s468)[[S4009]](../../sources/bibliography.md#s4009) |
 | 2025-09 → 12 | Enfabrica, Groq [licence plus acquihire](../../glossary.md#licence-plus-acquihire) | Teams and IP without a merger filing | [[S475]](../../sources/bibliography.md#s475)[[S474]](../../sources/bibliography.md#s474) |
 | 2025-09 → 2026-02 | OpenAI: up-to-$100B LOI → ~$30B equity | From milestone-linked to plain equity | [[S467]](../../sources/bibliography.md#s467)[[S90015]](../../sources/bibliography.md#s90015)[[S13526]](../../sources/bibliography.md#s13526) |
 | 2026-03 | Lumentum and Coherent $2B each | Equity plus purchase commitments for laser capacity | [[S13529]](../../sources/bibliography.md#s13529) |
 | 2026-08 | Financing platforms (>$500B target) | Moves balance-sheet risk to third parties | [[S12528]](../../sources/bibliography.md#s12528) |
+| 2026-08 | Poolside licence and team, $6.6B | The licence-plus-acquihire structure used on an AI lab | [[S92002]](../../sources/bibliography.md#s92002) |
+| 2026-12 | Guarantee of up to $105.0B for SB Energy's Ohio campus; Vera Rubin only rented to regional clouds | NVIDIA now backs sites and keeps systems on its own books; nothing paid on the guarantee so far | [[S92003]](../../sources/bibliography.md#s92003)[[S92017]](../../sources/bibliography.md#s92017) |
 
 <details>
 <summary>🔧 Under the hood: why the stakes started in 2023</summary>
@@ -67,16 +69,16 @@ Before 2023 NVIDIA's cash went to buybacks and two platform bids; buybacks pause
 
 | Component | What NVIDIA has | Time to replicate | Dollars (🔴 repo estimate) | Talent |
 |---|---|---|---|---|
-| Developer base | ~6M CUDA developers, 20 years of CUDA [[S528]](../../sources/bibliography.md#s528) | 7–10 years | ~$1–2B a year | thousands of engineers |
+| Developer base | 11M CUDA developers by NVIDIA's December 2026 count (~6M registered before), 20 years of CUDA [[S91017]](../../sources/bibliography.md#s91017)[[S528]](../../sources/bibliography.md#s528) | 7–10 years | ~$1–2B a year | thousands of engineers |
 | Start-up programme | Inception, ~22,000 members (secondary estimate) [[S13536]](../../sources/bibliography.md#s13536) | 3–5 years | modest; needs a cloud partner | VC-facing team |
 | Events and training | GTC 30,000+ attendees; DLI >200,000 trained by 2020 [[S13533]](../../sources/bibliography.md#s13533)[[S13032]](../../sources/bibliography.md#s13032) | 3–5 years | <$1B | content and instructors |
-| Capital portfolio | ~$99B of equity holdings (Jul 2026); private stakes ~$65.5B (Oct 2026) 🟡 [[S90073]](../../sources/bibliography.md#s90073)[[S91021]](../../sources/bibliography.md#s91021) | 1–2 years if cash exists | $50–100B balance sheet | small deal team |
+| Capital portfolio | ~$114B of equity holdings, $65.5B of it private (Oct 2026) [[S92002]](../../sources/bibliography.md#s92002) | 1–2 years if cash exists | $50–100B balance sheet | small deal team |
 | Sovereign relationships | >$30B sovereign revenue FY2026 [[S90071]](../../sources/bibliography.md#s90071) | 3–5 years | partner-financed | policy and local partners |
 
 **Answer.** A hyperscaler could match the capital within one to two years (Alphabet, Amazon and Meta first guided ~$505B of 2026 capex, since raised to ~$560B [[S12518]](../../sources/bibliography.md#s12518)[[S12519]](../../sources/bibliography.md#s12519)[[S91094]](../../sources/bibliography.md#s91094) [[S460]](../../sources/bibliography.md#s460)[[S461]](../../sources/bibliography.md#s461)[[S462]](../../sources/bibliography.md#s462)) but cannot be neutral, because its cloud competes with the labs it funds. AMD substitutes equity for cash. Qualcomm, with $7.7B of cash and net debt [[S13503]](../../sources/bibliography.md#s13503), would need partners to supply the capital and a portable layer such as Modular to shorten the developer gap [[S9511]](../../sources/bibliography.md#s9511). Overall 🔴 estimate: **7–10 years, $50–100B of deployable capital plus ~$10–20B of cumulative ecosystem spend, and thousands of developer-facing engineers**, with the developer base, not the money, as the binding constraint.
 
 > [!TIP]
-> **Worked example — the developer gap in years.** CUDA took ~20 years to reach ~6M developers [[S528]](../../sources/bibliography.md#s528), an average of ~300,000 a year. A rival adding developers at that same average pace from a small base would need ~7 years to reach 2M (🔴 repo arithmetic); money can speed events and credits, not habits.
+> **Worked example — the developer gap in years.** CUDA took ~20 years to reach ~6M registered developers [[S528]](../../sources/bibliography.md#s528), an average of ~300,000 a year. A rival adding developers at that same average pace from a small base would need ~7 years to reach 2M (🔴 repo arithmetic). On the broader 11M count [[S91017]](../../sources/bibliography.md#s91017) the pace is ~550,000 a year and the wait ~4 years. Money can speed events and credits, not habits.
 
 ## Counterfactuals: what if NVIDIA hadn't…
 
@@ -139,8 +141,11 @@ Before 2023 NVIDIA's cash went to buybacks and two platform bids; buybacks pause
 - [**S90036**](../../sources/bibliography.md#s90036) Converge Digest, *Arm extends Neoverse with NVIDIA NVLink Fusion*, 2025-11. [Link](https://convergedigest.com/arm-extends-neoverse-with-nvidia-nvlink-fusion/)
 - [**S90067**](../../sources/bibliography.md#s90067) DatacenterDynamics, *Nvidia to purchase unsold compute capacity from CoreWeave for $6.3bn*, 2025-09-16. [Link](https://www.datacenterdynamics.com/en/news/nvidia-to-purchase-unsold-compute-capacity-from-coreweave-for-63bn/)
 - [**S90071**](../../sources/bibliography.md#s90071) Crypto Briefing, *Nvidia CFO emphasizes neutral partnership with AI customers as company diversifies beyond hyperscalers*, 2026. [Link](https://cryptobriefing.com/nvidia-cfo-neutral-ai-partnership/)
-- [**S90073**](../../sources/bibliography.md#s90073) FourWeekMBA, *NVIDIA's $99 billion investment portfolio and the circular financing loop at the center of AI*, 2026-08. [Link](https://fourweekmba.com/ai-nvidia-99-billion-investment-portfolio-circular-financing-ai/)
 - [**S91004**](../../sources/bibliography.md#s91004) Yahoo Finance, *NVIDIA (NVDA) Q3 2027 Earnings Call Transcript*, 2026-11-18. [Link](https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-q3-2027-earnings-152811353.html)
-- [**S91021**](../../sources/bibliography.md#s91021) TechCrunch, *Nvidia's startup stakes ballooned to $65B but Huang's exit puts future deals in doubt*, 2026-11-17. [Link](https://techcrunch.com/2026/11/17/nvidias-startup-stakes-ballooned-to-65b-but-huangs-exit-puts-future-deals-in-doubt/)
+- [**S91017**](../../sources/bibliography.md#s91017) NVIDIA Blog, *NVIDIA's Ian Buck: America's AI Factories Are Being Built at Home and Headed to Orbit*, 2026-12-01. [Link](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/)
 - [**S91027**](../../sources/bibliography.md#s91027) MarketScreener (copy of NVIDIA CFO commentary) (Colette Kress), *NVIDIA: Third Quarter 2027 CFO Commentary*, 2026-11-17. [Link](https://www.marketscreener.com/news/nvidia-third-quarter-2027-cfo-commentary-ce785edcdc81f420)
 - [**S91094**](../../sources/bibliography.md#s91094) U.S. SEC (EDGAR), *Meta Q3 2026 results (8-K Ex. 99.1)*, 2026-10-29. [Link](https://www.sec.gov/Archives/edgar/data/0001326801/000162828026066700/meta-09302026xexhibit991.htm)
+- [**S92002**](../../sources/bibliography.md#s92002) U.S. SEC (EDGAR), *NVIDIA Form 10-Q for the quarter ended October 25, 2026 (Q3 FY2027)*, 2026-12-09. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm)
+- [**S92003**](../../sources/bibliography.md#s92003) U.S. SEC (EDGAR), *NVIDIA 10-Q Q3 FY2027 - Note: Commitments and Contingencies (XBRL page R17)*, 2026-12-09. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/R17.htm)
+- [**S92017**](../../sources/bibliography.md#s92017) GSM Global News, *Full text of Huang's statement to the House Intelligence Committee (headline shortened)*, 2026-12-10. [Link](https://gsmglobalnews.com/article/d20261210-huangintel2.html)
+- [**S92040**](../../sources/bibliography.md#s92040) Freshfields, *Out of time, not out of bounds: General Court backs Article 22 call-in referrals in NVIDIA/Run:ai*, 2026-12-17. [Link](https://www.freshfields.com/en/our-thinking/blogs/transactions/out-of-time-not-out-of-bounds-general-court-backs-article-22-call-in-referrals-102of42)

@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/03-memory-packaging-supply-chain/hbm-explained.md "English original")为准。
 
-<sub>第 03 层 · 内存、封装与供应链 · 约 9 分钟阅读 · 最近核实：2026-12-03</sub>
+<sub>第 03 层 · 内存、封装与供应链 · 约 9 分钟阅读 · 最近核实：2026-12-23</sub>
 
 ## ⚡ 要点速览
 
@@ -11,7 +11,7 @@
 - **[Q3 · 代际进步]** 单堆栈峰值带宽提升 16 倍，从 128 GB/s（2013 年）增至 2,048 GB/s（JEDEC HBM4）[[S370]](../../../sources/bibliography.md#s370)[[S369]](../../../sources/bibliography.md#s369)。就单颗 GPU 而言，从 P100 到 Rubin，带宽由 0.73 增至 19.2 TB/s（26 倍），容量由 16 增至 288 GB（18 倍），Rubin Ultra 规划搭载 16 个堆栈 [[S125]](../../../sources/bibliography.md#s125)[[S33007]](../../../sources/bibliography.md#s33007)[[S35041]](../../../sources/bibliography.md#s35041)。
 - **HBM 之所以昂贵，是因为其制造过程损耗大。** 每 GB 的 HBM3E 需要约 3 倍于 DDR5 的晶圆面积（美光数据）[[S3006]](../../../sources/bibliography.md#s3006)，且一片坏裸片就会让整个堆栈报废。HBM 约占 B200 制造成本的 45%（估计）[[S35020]](../../../sources/bibliography.md#s35020)。
 - 🟡 **HBM4 将基础裸片转向逻辑工艺，且常由台积电（TSMC）制造** [[S3011]](../../../sources/bibliography.md#s3011)[[S3007]](../../../sources/bibliography.md#s3007)，使部分价值池转移至晶圆代工厂和 GPU 设计方。
-- 🟡 **三家供应商，一家领先。** 预计 SK 海力士将供应英伟达（NVIDIA）2026 年一半以上的 HBM；三星也已进入 Rubin HBM4 供应商名单 [[S90039]](../../../sources/bibliography.md#s90039)[[S90041]](../../../sources/bibliography.md#s90041)。据报道，三星 HBM4 营收环比增至 3 倍以上，约占其 HBM 营收的 60%；SK 海力士正在出货 12 层 HBM4 [[S91064]](../../../sources/bibliography.md#s91064)。
+- 🟡 **三家供应商，领先优势在收窄。** 按 2026 年第三季度 HBM 收入计，SK 海力士占 44%、三星占 35%、美光占 21% [[S92225]](../../../sources/bibliography.md#s92225)。预计 SK 海力士将供应英伟达（NVIDIA）2026 年一半以上的 HBM；三星也已进入 Rubin HBM4 供应商名单 [[S90039]](../../../sources/bibliography.md#s90039)[[S90041]](../../../sources/bibliography.md#s90041)。据报道，三星 HBM4 营收环比增至 3 倍以上，约占其 HBM 营收的 60%；SK 海力士正在出货 12 层 HBM4 [[S91064]](../../../sources/bibliography.md#s91064)。
 
 ![原创示意剖面图，对比 HBM3E 与 HBM4 堆栈：二者均有塑封盖、12 片通过硅通孔与微凸块连接的 DRAM 核心裸片，以及一片基础裸片。HBM3E 的基础裸片采用 DRAM 厂商自身工艺，1,024 根数据线、约 9.2 至 9.8 Gb/s，单堆栈约 1.2 TB/s。HBM4 的基础裸片转向逻辑工艺（如台积电 12 nm），在 Rubin 中为 2,048 根数据线、约 9.4 Gb/s，单堆栈约 2.4 TB/s，并自 HBM4E 起可选定制基础裸片。堆栈通过硅中介层或 CoWoS-L 桥接与 GPU 相连，距离仅 1 至 2 mm；八个堆栈在 B200 上提供 8 TB/s，在 Rubin 上提供 19.2 TB/s。底部说明 HBM 昂贵的原因：每 GB 约 3 倍于 DDR5 的晶圆面积、堆栈级良率损失以及已知良好裸片测试。](../../../assets/diagrams/03-hbm-stack-cross-section.svg)
 
@@ -36,7 +36,7 @@
 | HBM3 | 2022 | 6.4 Gb/s | 1,024 | ~819 GB/s | 24 GB | H100 [[S368]](../../../sources/bibliography.md#s368) |
 | HBM3E | 2024 | 9.2–9.8 Gb/s | 1,024 | ~1.2–1.28 TB/s | 36 GB（48 GB 已送样） | H200、B200、B300 [[S371]](../../../sources/bibliography.md#s371)[[S372]](../../../sources/bibliography.md#s372)[[S375]](../../../sources/bibliography.md#s375) |
 | HBM4 | 2026 | 8（JEDEC）至 >10；Rubin 中约 9.4 | 2,048 | 2.0–2.56 TB/s | Rubin 中为 36 GB；最大 64 GB | Rubin [[S369]](../../../sources/bibliography.md#s369)[[S374]](../../../sources/bibliography.md#s374)[[S33007]](../../../sources/bibliography.md#s33007) |
-| HBM4E | 🟡 2027 | 目标最高约 12.8 GT/s | 2,048 | 未公布 | 规划约 64 GB | Rubin Ultra [[S3009]](../../../sources/bibliography.md#s3009)[[S35041]](../../../sources/bibliography.md#s35041) |
+| HBM4E | 🟡 2027 | 目标最高约 12.8 GT/s | 2,048 | 未公布 | 规划约 64 GB | Rubin Ultra；有报道称改用 8 层 HBM4 🟡 [[S3009]](../../../sources/bibliography.md#s3009)[[S35041]](../../../sources/bibliography.md#s35041)[[S92085]](../../../sources/bibliography.md#s92085) |
 
 ![单个 HBM 堆栈峰值带宽柱状图：HBM 128 GB/s（2013 年），HBM2 256，HBM2E 460，HBM3 819，HBM3E 约 1,280，JEDEC HBM4 2,048，SK 海力士 HBM4（超过 10 Gb/s）约 2,560 GB/s，增长 16 倍。菱形标记表示英伟达产品实际出货时的单堆栈速率，从 P100 的约 183 GB/s 到 Rubin 的约 2,400 GB/s；HBM4 将接口从 1,024 位翻倍至 2,048 位。](../../../assets/charts/03-hbm-stack-bandwidth-by-generation.svg)
 
@@ -62,7 +62,7 @@ GPU 层面的提升是引脚速率、总线位宽与堆栈数量三者相乘的�
 
 ## HBM4 的定制基础裸片：逻辑电路进入内存堆栈
 
-为驱动 2,048 根数据线，HBM4 的基础裸片从 DRAM 工艺转向逻辑工艺 [[S3009]](../../../sources/bibliography.md#s3009)。🟡 据报道，SK 海力士采用台积电 12 nm；三星则采用自家 4 nm [[S3011]](../../../sources/bibliography.md#s3011)。美光表示，自 2027 年起将由台积电制造其 [HBM4E](../../glossary.md#hbm4e) 基础裸片，并为愿意支付溢价的客户提供定制设计 [[S3007]](../../../sources/bibliography.md#s3007)。台积电在 N3P 上提供定制 HBM4E 基础裸片 [[S3008]](../../../sources/bibliography.md#s3008)。
+为驱动 2,048 根数据线，HBM4 的基础裸片从 DRAM 工艺转向逻辑工艺 [[S3009]](../../../sources/bibliography.md#s3009)。🟡 据报道，SK 海力士采用台积电 12 nm；三星则采用自家 4 nm [[S3011]](../../../sources/bibliography.md#s3011)。美光表示，自 2027 年起将由台积电制造其 [HBM4E](../../glossary.md#hbm4e) 基础裸片，并为愿意支付溢价的客户提供定制设计 [[S3007]](../../../sources/bibliography.md#s3007)；🟢 该公司正与英伟达共同开发定制 HBM4E，即 NVHBM [[S92221]](../../../sources/bibliography.md#s92221)。台积电在 N3P 上提供定制 HBM4E 基础裸片 [[S3008]](../../../sources/bibliography.md#s3008)。
 
 > [!TIP]
 > **算例 —— 宽而慢胜过窄而快。** 即使只有 8 Gb/s，JEDEC HBM4 也能提供 8 × 2,048 ÷ 8 = 2,048 GB/s；最快的 HBM3E 为 9.8 Gb/s、1,024 根数据线，约 1,280 GB/s [[S369]](../../../sources/bibliography.md#s369)[[S372]](../../../sources/bibliography.md#s372)。即以低 18% 的引脚速率换来 +60% 的带宽，同时缓解了功耗与信号完整性压力。**商业解读：** 如今决定速度的是基础裸片，谁来设计它，谁就获得议价筹码。
@@ -119,3 +119,6 @@ GPU 层面的提升是引脚速率、总线位宽与堆栈数量三者相乘的�
 - [**S90041**](../../../sources/bibliography.md#s90041) I-Connect007 (TrendForce), *NVIDIA seeks to raise HBM4 specs in response to AMD competition; SK hynix expected to remain largest supplier in 2026*, 2025-09. [Link](https://iconnect007.com/article/146969/nvidia-seeks-to-raise-hbm4-specs-in-response-to-amd-competition-sk-hynix-expected-to-remain-largest-supplier-in-2026/146966/aep)
 - [**S91063**](../../../sources/bibliography.md#s91063) Tech Times, *HBM4 Memory Price Forecast: TrendForce Sees $3 to $5.50 Per Gigabit Next Year*, 2026-11-18. [Link](https://www.techtimes.com/articles/331031/20261118/hbm4-memory-price-forecast-trendforce-sees-3-550-per-gigabit-next-year-205-now.htm)
 - [**S91064**](../../../sources/bibliography.md#s91064) Financial News (Korea), *NVIDIA Continues to Secure Long-Term Memory Supply… HBM4 Supply From Samsung and SK hynix Gains Momentum*, 2026-11-18. [Link](https://en.fnnews.com/news/202611181452113938)
+- [**S92085**](../../../sources/bibliography.md#s92085) TrendForce, *NVIDIA's Memory Shake-Up: Rubin Ultra Rethinks 12-Hi HBM4E for 8-Hi HBM4*, 2026-10-27. [Link](https://www.trendforce.com/news/2026/10/27/news-nvidias-memory-shake-up-rubin-ultra-rethinks-12-hi-hbm4e-for-8-hi-hbm4-rubin-gpu-bandwidth-cut-13/)
+- [**S92221**](../../../sources/bibliography.md#s92221) Micron Technology, *Micron fiscal Q1 2027 prepared remarks (PDF)*, 2026-12-17. [Link](https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf)
+- [**S92225**](../../../sources/bibliography.md#s92225) The Korea Times, *Samsung forecast to overtake SK hynix in global HBM market in 2027*, 2026-12-21. [Link](https://www.koreatimes.co.kr/business/companies/20261221/samsung-forecast-to-overtake-sk-hynix-in-global-hbm-market-in-2027)

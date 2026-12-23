@@ -140,7 +140,7 @@ def cs1_payback_scenarios():
         id="CS1-payback-scenarios",
         title=(f"At half of networking and a 65% margin, Mellanox's ${price:.1f}B was repaid by {bear_cross}"),
         subtitle="Cumulative networking gross profit credited to the deal, US$ B, by fiscal year-end, three scenarios (repo model)",
-        alt=(f"Line chart of cumulative networking gross profit attributed to the Mellanox deal from FY2021 to the first half of "
+        alt=(f"Line chart of cumulative networking gross profit attributed to the Mellanox deal from FY2021 to the first nine months of "
              f"FY2027 under three repo scenarios, against the ${price:.1f}B price and the price compounded at {coc:.0%} a year. "
              f"Bull (100% of networking at 75% gross margin) passes the price in {_first_cross(bull, np.full_like(bull, price), labels)} "
              f"and reaches about ${bull[-1]:.0f}B; base (70% at 65%) reaches about ${scen[names[1]][-1]:.0f}B; bear (50% at 65%) "

@@ -1,6 +1,6 @@
 # Vera and custom cores
 
-<sub>Layer 04 · CPU (Grace, Vera) · ~10 min read · Last verified: 2026-12-03</sub>
+<sub>Layer 04 · CPU (Grace, Vera) · ~10 min read · Last verified: 2026-12-23</sub>
 
 ## ⚡ The Executive Take
 
@@ -90,7 +90,7 @@ NVIDIA positions standalone Vera for [agentic](../../glossary.md#agentic-ai) AI 
 ## 🎯 Corp Dev Lens
 
 1. **Core-design talent is scarce.** NVIDIA, Qualcomm (via Nuvia), Ampere and Fujitsu built custom Arm cores; which independent CPU teams or IP houses remain partnerable?
-2. **CPU business or GPU attach strategy?** Watch whether NVIDIA discloses standalone CPU revenue after Vera ships; Meta's 2027 plan is the first test [[S4006]](../../sources/bibliography.md#s4006). Q3 FY2027 disclosure moved the other way: the CFO commentary no longer splits Data Center into compute and networking [[S91004]](../../sources/bibliography.md#s91004).
+2. **CPU business or GPU attach strategy?** Watch whether NVIDIA discloses standalone CPU revenue after Vera ships; Meta's 2027 plan is the first test [[S4006]](../../sources/bibliography.md#s4006). Q3 FY2027 disclosure moved the other way: neither the CFO commentary nor the 10-Q splits Data Center into compute and networking [[S91004]](../../sources/bibliography.md#s91004)[[S92004]](../../sources/bibliography.md#s92004).
 3. **Qualcomm question (public information only):** Qualcomm's announced ~250-core Dragonfly C1000 targets AI head nodes for H2 2028 🟡 [[S4030]](../../sources/bibliography.md#s4030), alongside Rosa. What would have to be true for a third-party Arm CPU to win Fusion host sockets that NVIDIA can fill itself?
 
 ## 📚 Sources
@@ -133,3 +133,4 @@ NVIDIA positions standalone Vera for [agentic](../../glossary.md#agentic-ai) AI 
 - [**S90036**](../../sources/bibliography.md#s90036) Converge Digest, *Arm extends Neoverse with NVIDIA NVLink Fusion*, 2025-11. [Link](https://convergedigest.com/arm-extends-neoverse-with-nvidia-nvlink-fusion/)
 - [**S91004**](../../sources/bibliography.md#s91004) Yahoo Finance, *NVIDIA (NVDA) Q3 2027 Earnings Call Transcript*, 2026-11-18. [Link](https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-q3-2027-earnings-152811353.html)
 - [**S91017**](../../sources/bibliography.md#s91017) NVIDIA Blog, *NVIDIA's Ian Buck: America's AI Factories Are Being Built at Home and Headed to Orbit*, 2026-12-01. [Link](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/)
+- [**S92004**](../../sources/bibliography.md#s92004) U.S. SEC (EDGAR), *NVIDIA 10-Q Q3 FY2027 - Note: Segment Information (XBRL page R20)*, 2026-12-09. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/R20.htm)

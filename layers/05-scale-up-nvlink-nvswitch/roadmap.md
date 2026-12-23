@@ -1,11 +1,11 @@
 # Scale-up (NVLink, NVSwitch): Roadmap
 
-<sub>Layer 05 · Scale-up (NVLink, NVSwitch) · ~10 min read · Last verified: 2026-12-03</sub>
+<sub>Layer 05 · Scale-up (NVLink, NVSwitch) · ~10 min read · Last verified: 2026-12-23</sub>
 
 ## ⚡ The Executive Take
 
 - **Now:** [NVLink](../../glossary.md#nvlink) 6 has shipped in Vera Rubin [NVL72](../../glossary.md#nvl72) since August 2026: 72 GPUs, 36 switch chips and 3.0 TB/s per GPU, after a quiet cut from the 3.6 TB/s launch figure 🟢 [[S500]](../../sources/bibliography.md#s500)[[S332]](../../sources/bibliography.md#s332)[[S200]](../../sources/bibliography.md#s200)[[S201]](../../sources/bibliography.md#s201).
-- **2027:** Rubin Ultra moves to NVLink 7 and the 144-GPU Kyber rack, reported at ~3.6 TB/s per GPU. SemiAnalysis reports a slip of more than 12 months to 2028, which NVIDIA denies 🟡 [[S108]](../../sources/bibliography.md#s108)[[S210]](../../sources/bibliography.md#s210)[[S507]](../../sources/bibliography.md#s507)[[S508]](../../sources/bibliography.md#s508); the Q3 FY2027 call restated Vera Rubin Ultra for 2027 and Feynman for 2028 [[S91004]](../../sources/bibliography.md#s91004). The "Kyber Galaxy" rack shown at GTC DC is a smaller Vera Rubin NVL72-class design for orbital data centers (launches planned from 2027 🔴), not the 144-GPU Kyber [[S91017]](../../sources/bibliography.md#s91017)[[S91018]](../../sources/bibliography.md#s91018).
+- **2027:** Rubin Ultra moves to NVLink 7 and the 144-GPU Kyber rack, reported at ~3.6 TB/s per GPU. SemiAnalysis reports a slip of more than 12 months to 2028, which NVIDIA denies 🟡 [[S108]](../../sources/bibliography.md#s108)[[S210]](../../sources/bibliography.md#s210)[[S507]](../../sources/bibliography.md#s507)[[S508]](../../sources/bibliography.md#s508); the Q3 FY2027 call restated Vera Rubin Ultra for 2027 and Feynman for 2028 [[S91004]](../../sources/bibliography.md#s91004). The "Kyber Galaxy" rack shown at GTC DC is a smaller Vera Rubin NVL72-class design for orbital data centers (first launch expected in Q4 2027 🔴), not the 144-GPU Kyber [[S91017]](../../sources/bibliography.md#s91017)[[S91018]](../../sources/bibliography.md#s91018)[[S92056]](../../sources/bibliography.md#s92056).
 - **2028:** Feynman's Kyber NVL1152 joins eight racks into one NVLink domain using copper plus [co-packaged optics](../../glossary.md#co-packaged-optics); no bandwidth is published 🟡 [[S108]](../../sources/bibliography.md#s108)[[S109]](../../sources/bibliography.md#s109).
 - **Open standards:** [UALink](../../glossary.md#ualink) 2.0 was ratified on 2026-04-07. Silicon is reaching labs in H2 2026 and products follow in 2027 🟡 [[S574]](../../sources/bibliography.md#s574)[[S90051]](../../sources/bibliography.md#s90051), but Marvell now says dedicated UALink switches have no market and is moving customers to UALink-over-Ethernet 🟡 [[S91074]](../../sources/bibliography.md#s91074). [ESUN](../../glossary.md#esun) 1.0 (March 2026) and UE 1.1 (October 2026) put Ethernet on a [scale-up](../../glossary.md#scale-up) track 🟢 [[S576]](../../sources/bibliography.md#s576)[[S575]](../../sources/bibliography.md#s575).
 - **Rivals' calendars:** AMD plans Helios (2026), Helios 500 (2027) and Helios 600 (2028) 🟢 [[S538]](../../sources/bibliography.md#s538). Google's TPU 8t brings 9,600-chip pods in late 2026 🟢 [[S238]](../../sources/bibliography.md#s238). Huawei's Atlas 960 targets 15,488 NPUs in Q4 2027 🟡 [[S249]](../../sources/bibliography.md#s249). Qualcomm's AI300 (2028) adopts UALink and ESUN 🟢 [[S90060]](../../sources/bibliography.md#s90060).
@@ -47,7 +47,7 @@ gantt
     Trn3 UltraServer 144 chips 🟢         :2025-12, 2027-06
     section Huawei
     CloudMatrix 384 🟢                    :2025-04, 2026-12
-    Atlas 950 SuperPoD 8192 🟡            :2026-10, 2027-12
+    Atlas 950 SuperPoD, 1024 listed 🟡    :2026-10, 2027-12
     Atlas 960 SuperPoD 15488 🟡           :2027-10, 2028-12
     section Qualcomm
     Dragonfly AI300 UALink and ESUN 🟢    :2028-01, 2028-12
@@ -70,7 +70,7 @@ gantt
 | AWS NeuronSwitch-v1 (144 chips) | 2025-12 → | shipping | 🟢 | [[S556]](../../sources/bibliography.md#s556) |
 | AMD Helios / Helios 500 / Helios 600 | 2026 / 2027 / 2028 | shipping / roadmap | 🟢 | [[S538]](../../sources/bibliography.md#s538)[[S539]](../../sources/bibliography.md#s539)[[S542]](../../sources/bibliography.md#s542) |
 | Google TPU 8t pod (9,600 chips) | 2026-Q4 | announced | 🟢 | [[S550]](../../sources/bibliography.md#s550)[[S551]](../../sources/bibliography.md#s551) |
-| Huawei UB: Atlas 950 / Atlas 960 SuperPoD | 2026-Q4 / 2027-Q4 | shipping (reported) / roadmap | 🟡 | [[S163]](../../sources/bibliography.md#s163)[[S567]](../../sources/bibliography.md#s567)[[S568]](../../sources/bibliography.md#s568) |
+| Huawei UB: Atlas 950 / Atlas 960 SuperPoD | 2026-Q4 / 2027-Q4 | shipping (reported; announced at 8,192 NPUs, up to 1,024 listed) / roadmap | 🟡 | [[S163]](../../sources/bibliography.md#s163)[[S567]](../../sources/bibliography.md#s567)[[S568]](../../sources/bibliography.md#s568)[[S92123]](../../sources/bibliography.md#s92123) |
 
 <sub>Rows mirror `data/roadmap.csv` (layers 05 and 08); this page does not modify that file.</sub>
 
@@ -177,3 +177,5 @@ NVLink 5, NVLink 6, UALink 1.0/2.0 and Tomahawk 6 all use 200G-class lanes [[S20
 - [**S91018**](../../sources/bibliography.md#s91018) Yahoo Finance, *Nvidia debuts space-based AI server for orbital data centers designed with SpaceX*, 2026-12-01. [Link](https://finance.yahoo.com/technology/article/nvidia-debuts-space-based-ai-server-for-orbital-data-centers-at-gtc-dc-event-100000888.html)
 - [**S91074**](../../sources/bibliography.md#s91074) 24/7 Wall St., *Astera Labs Stock Sinks After Marvell's CEO Says There's "No Longer a Market" for UALink Switches*, 2026-12-01. [Link](https://247wallst.com/investing/2026/12/02/astera-labs-stock-sinks-after-marvells-ceo-says-theres-no-longer-a-market-for-ualink-switches/)
 - [**S91077**](../../sources/bibliography.md#s91077) Amazon, *AWS Trainium3SR AI inference chip (re:Invent 2026 explainer)*, 2026-12-01. [Link](https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip)
+- [**S92056**](../../sources/bibliography.md#s92056) Yahoo Finance, *NVIDIA CEO's year-end letter to employees (report)*, 2026-12-21. [Link](https://finance.yahoo.com/technology/ai/articles/jensen-huang-end-letter-promises-150851586.html)
+- [**S92123**](../../sources/bibliography.md#s92123) Huawei Ascend (hiascend.com), *Atlas 950 SuperPoD product page*, 2026-12. [Link](https://www.hiascend.com/en/hardware/cluster?tag=950)

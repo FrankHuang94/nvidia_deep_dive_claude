@@ -1,13 +1,13 @@
 # CoWoS and advanced packaging
 
-<sub>Layer 03 · Memory, packaging and supply chain · ~9 min read · Last verified: 2026-12-03</sub>
+<sub>Layer 03 · Memory, packaging and supply chain · ~9 min read · Last verified: 2026-12-23</sub>
 
 ## ⚡ The Executive Take
 
 - **An AI GPU is a package, not a chip.** No die can exceed the ~858 mm² [reticle limit](../../glossary.md#reticle-limit), and [HBM](../../glossary.md#hbm) must sit millimetres from the GPU [[S380]](../../sources/bibliography.md#s380). TSMC's [CoWoS](../../glossary.md#cowos) places dies and HBM side by side on a silicon [interposer](../../glossary.md#interposer) or bridges: [2.5D packaging](../../glossary.md#advanced-packaging).
 - **Three flavours.** [CoWoS-S](../../glossary.md#cowos-s) uses one silicon interposer up to ~3.3× the reticle (H100). [CoWoS-L](../../glossary.md#cowos-l) embeds small silicon bridges in organic layers, targeting ~5.5× in 2026 and ~9.5× in 2027 (B200 onward). [CoWoS-R](../../glossary.md#cowos-r) drops silicon for cheaper wiring [[S380]](../../sources/bibliography.md#s380)[[S358]](../../sources/bibliography.md#s358).
 - **Packages grow faster than capacity.** A 300-mm wafer holds ~28 interposers at 2× reticle but ~4 at 9.5× (Est.) [[S3000]](../../sources/bibliography.md#s3000). H100- to Rubin-class roughly halves GPUs per wafer.
-- 🟡 **Capacity is growing but short.** Estimates run from ~15k wafers a month (end-2023) to ~115–130k (end-2026) and ~260k (end-2028) [[S379]](../../sources/bibliography.md#s379)[[S3002]](../../sources/bibliography.md#s3002), with a ~20% gap reported for 2026 [[S3003]](../../sources/bibliography.md#s3003); 2027 estimates have risen to ~190–230k [[S91067]](../../sources/bibliography.md#s91067).
+- 🟡 **Capacity is growing but short.** Estimates run from ~15k wafers a month (end-2023) to ~115–130k (end-2026) and ~220–260k (end-2028) [[S379]](../../sources/bibliography.md#s379)[[S3002]](../../sources/bibliography.md#s3002)[[S92262]](../../sources/bibliography.md#s92262), with a ~20% gap reported for 2026 [[S3003]](../../sources/bibliography.md#s3003); 2027 estimates have risen to ~190–230k [[S91067]](../../sources/bibliography.md#s91067).
 - 🟡 **NVIDIA holds the largest allocation:** ~60% of 2026 bookings (~595k of ~1.0M wafers, Morgan Stanley via press) [[S379]](../../sources/bibliography.md#s379), or ~800–850k wafers in later reports [[S3003]](../../sources/bibliography.md#s3003).
 
 ![Two-panel chart of estimates. Left: TSMC CoWoS capacity about 15k wafers per month at end-2023, 35k in 2024, 75k in 2025 and about 115k in 2026, roughly 8 times higher. Right: of about 1,000k wafers of 2026 CoWoS demand, NVIDIA about 595k (60%), Broadcom 150k, AMD 105k and others about 150k.](../../assets/charts/03-cowos-capacity-and-nvidia-share.svg)
@@ -73,10 +73,10 @@ Each GPU package uses one interposer, so **packages per wafer** falls as interpo
 | 2024 | ~32–40; TSMC said it more than doubled | [[S379]](../../sources/bibliography.md#s379)[[S378]](../../sources/bibliography.md#s378) |
 | 2025 | ~65–80 | [[S90039]](../../sources/bibliography.md#s90039) |
 | 2026 | ~105–130 | [[S90039]](../../sources/bibliography.md#s90039)[[S3002]](../../sources/bibliography.md#s3002) |
-| 2027 | 🟡 ~170 (KGI); later estimates ~190–230 (Mizuho, Goldman) | [[S3001]](../../sources/bibliography.md#s3001)[[S91067]](../../sources/bibliography.md#s91067) |
-| 2028 | 🟡 ~260 (Economic Daily News) | [[S3002]](../../sources/bibliography.md#s3002) |
+| 2027 | 🟡 ~170 (KGI); later estimates ~190–230 (Mizuho, Goldman), ~195 (JPMorgan, Dec 2026) | [[S3001]](../../sources/bibliography.md#s3001)[[S91067]](../../sources/bibliography.md#s91067)[[S92262]](../../sources/bibliography.md#s92262) |
+| 2028 | 🟡 ~220 (JPMorgan) to ~260 (Economic Daily News) | [[S92262]](../../sources/bibliography.md#s92262)[[S3002]](../../sources/bibliography.md#s3002) |
 
-🟡 Morgan Stanley (via press) splits ~1.0M 2026 wafers as NVIDIA ~595k, Broadcom ~150k, AMD ~105k, others ~150k [[S379]](../../sources/bibliography.md#s379); later reports say NVIDIA reserved ~800–850k [[S3003]](../../sources/bibliography.md#s3003), and KGI sees NVIDIA and Broadcom each gaining ~100k in 2027 [[S3001]](../../sources/bibliography.md#s3001). Newer reports put NVIDIA at ~50–60% of 2027 allocation; TSMC has confirmed none of these figures 🔴 [[S91067]](../../sources/bibliography.md#s91067).
+🟡 Morgan Stanley (via press) splits ~1.0M 2026 wafers as NVIDIA ~595k, Broadcom ~150k, AMD ~105k, others ~150k [[S379]](../../sources/bibliography.md#s379); later reports say NVIDIA reserved ~800–850k [[S3003]](../../sources/bibliography.md#s3003), and KGI sees NVIDIA and Broadcom each gaining ~100k in 2027 [[S3001]](../../sources/bibliography.md#s3001). Newer reports put NVIDIA at ~50–60% of 2027 allocation; TSMC has confirmed none of these figures 🔴 [[S91067]](../../sources/bibliography.md#s91067). In December JPMorgan trimmed its demand forecast to 1.204M wafers in 2026, 2.354M in 2027 and 3.232M in 2028 🟡 [[S92262]](../../sources/bibliography.md#s92262).
 
 > [!WARNING]
 > **Myth vs. reality:** "CoWoS doubles, so GPU supply doubles." Packages grow too: ~16 per wafer (B300-class) to ~12 (Rubin) and ~4–6 (four-die Rubin Ultra) (Est.) [[S3000]](../../sources/bibliography.md#s3000).
@@ -124,3 +124,4 @@ Each GPU package uses one interposer, so **packages per wafer** falls as interpo
 - [**S91001**](../../sources/bibliography.md#s91001) NVIDIA Newsroom, *NVIDIA Announces Financial Results for Third Quarter Fiscal 2027*, 2026-11-17. [Link](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027)
 - [**S91004**](../../sources/bibliography.md#s91004) Yahoo Finance, *NVIDIA (NVDA) Q3 2027 Earnings Call Transcript*, 2026-11-18. [Link](https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-q3-2027-earnings-152811353.html)
 - [**S91067**](../../sources/bibliography.md#s91067) TrendForce, *TSMC Reportedly Eyes 20% CoWoS Price Hike…*, 2026-10-27. [Link](https://www.trendforce.com/news/2026/10/27/news-tsmc-reportedly-eyes-20-cowos-price-hike-skips-equipment-price-renegotiations-amid-ai-demand-surge/)
+- [**S92262**](../../sources/bibliography.md#s92262) vlsi.kr, *JPMorgan cuts CoWoS demand estimates through 2028 (summary)*, 2026-12. [Link](https://www.vlsi.kr/en/jpmorgan-cowos-demand-cut-2028-en/)

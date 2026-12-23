@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/04-cpu-grace-vera/vera-and-custom-cores.md "English original")为准。
 
-<sub>第 04 层 · CPU（Grace、Vera）· 阅读约 10 分钟 · 最近核实：2026-12-03</sub>
+<sub>第 04 层 · CPU（Grace、Vera）· 阅读约 10 分钟 · 最近核实：2026-12-23</sub>
 
 ## ⚡ 要点速览
 
@@ -93,7 +93,7 @@ timeline
 ## 🎯 企业发展视角
 
 1. **核心设计人才稀缺。** 英伟达、高通（通过 Nuvia）、Ampere 和富士通都打造了定制 Arm 核心；还有哪些独立 CPU 团队或 IP 公司可供合作？
-2. **是 CPU 业务，还是 GPU 挂接策略？** 关注英伟达在 Vera 出货后是否单独披露 CPU 收入；Meta 的 2027 年计划是第一次检验 [[S4006]](../../../sources/bibliography.md#s4006)。Q3 FY2027 的披露反而更少：CFO 评论已不再把数据中心收入拆分为计算与网络 [[S91004]](../../../sources/bibliography.md#s91004)。
+2. **是 CPU 业务，还是 GPU 挂接策略？** 关注英伟达在 Vera 出货后是否单独披露 CPU 收入；Meta 的 2027 年计划是第一次检验 [[S4006]](../../../sources/bibliography.md#s4006)。Q3 FY2027 的披露反而更少：CFO 评论和 10-Q 都不再把数据中心收入拆分为计算与网络 [[S91004]](../../../sources/bibliography.md#s91004)[[S92004]](../../../sources/bibliography.md#s92004)。
 3. **高通问题（仅基于公开信息）：**高通已发布的约 250 核 Dragonfly C1000 瞄准 2028 年下半年的 AI 头节点 🟡 [[S4030]](../../../sources/bibliography.md#s4030)，与 Rosa 同期。第三方 Arm CPU 需要满足什么条件，才能赢得英伟达本可自己填补的 Fusion 主机插槽？
 
 ## 📚 来源（Sources）
@@ -136,3 +136,4 @@ timeline
 - [**S90036**](../../../sources/bibliography.md#s90036) Converge Digest, *Arm extends Neoverse with NVIDIA NVLink Fusion*, 2025-11. [Link](https://convergedigest.com/arm-extends-neoverse-with-nvidia-nvlink-fusion/)
 - [**S91004**](../../../sources/bibliography.md#s91004) Yahoo Finance, *NVIDIA (NVDA) Q3 2027 Earnings Call Transcript*, 2026-11-18. [Link](https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-q3-2027-earnings-152811353.html)
 - [**S91017**](../../../sources/bibliography.md#s91017) NVIDIA Blog, *NVIDIA's Ian Buck: America's AI Factories Are Being Built at Home and Headed to Orbit*, 2026-12-01. [Link](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/)
+- [**S92004**](../../../sources/bibliography.md#s92004) U.S. SEC (EDGAR), *NVIDIA 10-Q Q3 FY2027 - Note: Segment Information (XBRL page R20)*, 2026-12-09. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/R20.htm)

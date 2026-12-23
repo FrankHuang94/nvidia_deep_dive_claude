@@ -3,14 +3,14 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/11-inference-and-ai-software/history-and-how-built.md "English original")为准。
 
-<sub>第 11 层 · 推理与 AI 软件 · 约 11 分钟阅读 · 最近核实：2026-11-05</sub>
+<sub>第 11 层 · 推理与 AI 软件 · 约 11 分钟阅读 · 最近核实：2026-12-23</sub>
 
 ## ⚡ 要点速览
 
 - **十年四步棋：** TensorRT（2016）、[Triton](../../glossary.md#triton)（2018）、[TensorRT-LLM](../../glossary.md#tensorrt-llm) 与 NIM（2023–24），然后是 Dynamo（2025；1.0 版于 2026 年 3 月发布）[[S11505]](../../../sources/bibliography.md#s11505)[[S11009]](../../../sources/bibliography.md#s11009)[[S522]](../../../sources/bibliography.md#s522)[[S11014]](../../../sources/bibliography.md#s11014)[[S32015]](../../../sources/bibliography.md#s32015)[[S90066]](../../../sources/bibliography.md#s90066)。
 - **缺人才就买：** 14 个月内收购 Deci、Run:ai、OctoAI 和 CentML，合计 ~$1.65B 🟡 [[S478]](../../../sources/bibliography.md#s478)[[S476]](../../../sources/bibliography.md#s476)[[S11510]](../../../sources/bibliography.md#s11510)[[S11509]](../../../sources/bibliography.md#s11509)。
 - **硬件对冲：** ~$20B 的 Groq 授权加团队交易催生了 Groq 3 LPX 解码机架，自 2026 年 8 月起量产 [[S90019]](../../../sources/bibliography.md#s90019)[[S506]](../../../sources/bibliography.md#s506)。
-- **分发渠道：** ~$12.9B 的 Hugging Face 收购协议（2026 年 9 月）正等待监管审查 🟡 [[S11026]](../../../sources/bibliography.md#s11026)[[S11500]](../../../sources/bibliography.md#s11500)。
+- **分发渠道：** ~$12.9B 的 Hugging Face 收购协议（2026 年 9 月）须经欧盟委员会审查，获批之前不能交割 [[S11026]](../../../sources/bibliography.md#s11026)[[S11500]](../../../sources/bibliography.md#s11500)[[S92038]](../../../sources/bibliography.md#s92038)。
 - **[Q4 · 优势来源]** 集成与速度：软件让 GB300 [NVL72](../../glossary.md#nvl72) 的 MLPerf DeepSeek-R1 Server 成绩一年内提升 ~2.9×，而 72-GPU [NVLink](../../glossary.md#nvlink) 域能承载超大型 [MoE](../../glossary.md#mixture-of-experts) 模型 [[S601]](../../../sources/bibliography.md#s601)[[S603]](../../../sources/bibliography.md#s603)。
 - **[Q6 · 复制成本]** 🔴 估计：若在新芯片上借助开源引擎，需要 ~3–5 年、~$1–3B 和 ~500–1,000 名工程师；机架级推理服务还要再加上数年的硬件开发时间。
 
@@ -22,7 +22,7 @@ timeline
     2023 : TensorRT-LLM 开源
     2024 : NIM 微服务 : 收购 Deci、Run:ai、OctoAI
     2025 : Dynamo 开源，Triton 并入 : 收购 CentML : Groq 授权与团队
-    2026 : Dynamo 1.0 与 Groq 3 LPX : 签署 Hugging Face 交易，尚待完成
+    2026 : Dynamo 1.0 与 Groq 3 LPX : Poolside 授权与团队 : 签署 Hugging Face 交易，尚待完成
 ```
 
 ## 从一块快速 GPU 到一座推理工厂
@@ -39,17 +39,18 @@ timeline
 | 2025-03-18 | Dynamo 开源（Apache 2.0） | 位于 vLLM 和 SGLang 之上，而非与之对抗 | [[S32015]](../../../sources/bibliography.md#s32015)[[S11001]](../../../sources/bibliography.md#s11001) |
 | 2025-12-24 | Groq 授权 + 团队（~$20B） | 无需并购审查即获得 SRAM 解码层 | [[S90018]](../../../sources/bibliography.md#s90018)[[S90019]](../../../sources/bibliography.md#s90019) |
 | 2026-03-16 | Dynamo 1.0；发布 Groq 3 LPX | 量产级“推理操作系统”加上一款解码机架 | [[S90066]](../../../sources/bibliography.md#s90066)[[S90003]](../../../sources/bibliography.md#s90003) |
+| 2026-08 | Poolside 授权 + 团队（$6.6B） | 不经完整收购就获得编程模型团队 | [[S92002]](../../../sources/bibliography.md#s92002) |
 | 2026-09-03 | Hugging Face（~$12.9B，待完成） | 掌控人们寻找开放模型的中心平台 | [[S11026]](../../../sources/bibliography.md#s11026)[[S11500]](../../../sources/bibliography.md#s11500) |
 
 > [!TIP]
 > **算例 —— 以研发预算衡量“收购还是自建”。** Deci、OctoAI 和 CentML 合计花费 ~$950M（据媒体报道）[[S478]](../../../sources/bibliography.md#s478)[[S11510]](../../../sources/bibliography.md#s11510)[[S11509]](../../../sources/bibliography.md#s11509)，约为英伟达 FY2026 研发预算 $18.5B 的 5% [[S401]](../../../sources/bibliography.md#s401)。Groq 交易（~$20B）相当于 ~1.1 年的研发支出 [[S90019]](../../../sources/bibliography.md#s90019)。小团队加快了英伟达本来就在开发的软件；大额支票则买下了它所欠缺的硬件和分发渠道。
 
-![推理相关交易的对数坐标水平柱状图。英伟达：Groq 授权与团队（据报道约 $20,000M，2025 年 12 月）、Hugging Face（$12,930M，2026 年 9 月宣布，尚待完成，预计 2027 年上半年交割）、Run:ai（约 $700M，2024 年）、CentML（含业绩对赌付款最高约 $400M，2025 年）、Deci（约 $300M，2024 年）、OctoAI（约 $250M，2024 年）。高通：Modular（$3,900M，2026 年）。AMD：Silo AI（$665M，2024 年），另有未披露金额的 Nod.ai、Brium、Untether AI 团队和 MK1。英特尔约 $1.6B 的 SambaNova 谈判未能达成；红帽收购 Neural Magic 的金额未披露（共有 5 笔交易未披露价格）。](../../../assets/charts/11-inference-deal-values.svg)
+![推理相关交易的对数坐标水平柱状图。英伟达：Groq 授权与团队（据报道约 $20,000M，2025 年 12 月）、Hugging Face（$12,930M，2026 年 9 月宣布，尚待完成，预计 2027 年上半年交割）、Poolside 授权与团队（$6,600M，2026 年 8 月）、Run:ai（约 $700M，2024 年）、CentML（含业绩对赌付款最高约 $400M，2025 年）、Deci（约 $300M，2024 年）、OctoAI（约 $250M，2024 年）。高通：Modular（$3,900M，2026 年）。AMD：Silo AI（$665M，2024 年），另有未披露金额的 Nod.ai、Brium、Untether AI 团队和 MK1。英特尔约 $1.6B 的 SambaNova 谈判未能达成；红帽收购 Neural Magic 的金额未披露（共有 5 笔交易未披露价格）。](../../../assets/charts/11-inference-deal-values.svg)
 
 <details>
 <summary>🔧 技术细节：为什么采用“授权加团队”而非收购</summary>
 
-Groq 交易是一项非独家授权加人员招募（创始人 Jonathan Ross、总裁 Sunny Madra 及团队大部分成员）；Groq 在新任 CEO 领导下保留了 GroqCloud [[S90018]](../../../sources/bibliography.md#s90018)。分析人士认为，这是一种无需并购审查即可获得技术和人才的方式 [[S90019]](../../../sources/bibliography.md#s90019)[[S474]](../../../sources/bibliography.md#s474)；前 Groq 工程师后来起诉了 Groq 董事会 [[S118]](../../../sources/bibliography.md#s118)。相比之下，Hugging Face 是一项等待批准的全资收购，预计于 2027 年上半年完成交割 [[S11026]](../../../sources/bibliography.md#s11026)[[S11027]](../../../sources/bibliography.md#s11027)。
+Groq 交易是一项非独家授权加人员招募（创始人 Jonathan Ross、总裁 Sunny Madra 及团队大部分成员）；Groq 在新任 CEO 领导下保留了 GroqCloud [[S90018]](../../../sources/bibliography.md#s90018)。分析人士认为，这是一种无需并购审查即可获得技术和人才的方式 [[S90019]](../../../sources/bibliography.md#s90019)[[S474]](../../../sources/bibliography.md#s474)；前 Groq 工程师后来起诉了 Groq 董事会 [[S118]](../../../sources/bibliography.md#s118)。相比之下，Hugging Face 是一项全资收购：须经欧盟委员会审查，预计于 2027 年上半年完成交割 [[S11026]](../../../sources/bibliography.md#s11026)[[S11027]](../../../sources/bibliography.md#s11027)[[S92038]](../../../sources/bibliography.md#s92038)。
 
 </details>
 
@@ -88,7 +89,7 @@ flowchart LR
 > [!TIP]
 > **算例 —— AMD 的追赶账单。** 在 SemiAnalysis 于 2024 年 12 月发表对 [ROCm](../../glossary.md#rocm) 的批评之后，AMD 在软件上进入“战时状态”（"wartime mode"）[[S9537]](../../../sources/bibliography.md#s9537)，在 Silo AI（$665M）之外又纳入了 Brium、Untether AI 团队和 MK1 [[S9506]](../../../sources/bibliography.md#s9506)[[S9507]](../../../sources/bibliography.md#s9507)[[S9509]](../../../sources/bibliography.md#s9509)。到 2026 年 4 月，MI355X 在 MLPerf Llama 2 70B 上与 B200 持平（每 GPU 12,935 对比 12,994 tokens/s）[[S602]](../../../sources/bibliography.md#s602)，但在每用户 150 tokens/s 的[智能体](../../glossary.md#agentic-ai)推理服务中仍落后最多 5× [[S636]](../../../sources/bibliography.md#s636)。单芯片持平用了 ~16 个月；机架级持平仍无定论。
 
-![英伟达 83 笔交易按层级划分的横向堆叠柱状图：第 13 层（实验室与生态）25 笔，几乎全部为股权投资；第 12 层（编排与云）18 笔，混合了 Run:ai 等补强收购与新兴云服务商股权；第 11 层（推理软件）11 笔，大多为收购；芯片、CPU 和网络层交易数量少但金额大（Mellanox、Arm、英特尔）。](../../../assets/charts/13-deals-count-by-layer.svg)
+![英伟达 87 笔交易按层级划分的横向堆叠柱状图：第 13 层（实验室与生态）27 笔，几乎全部为股权投资；第 12 层（编排与云）18 笔，混合了 Run:ai 等补强收购与新兴云服务商股权；第 11 层（推理软件）12 笔，大多为收购；芯片、CPU 和网络层交易数量少但金额大（Mellanox、Arm、英特尔）。](../../../assets/charts/13-deals-count-by-layer.svg)
 
 ## 反事实推演 —— 如果英伟达没有……
 
@@ -152,3 +153,5 @@ flowchart LR
 - [**S90019**](../../../sources/bibliography.md#s90019) TechSpot, *Nvidia's $20 billion Groq deal looks a lot like an acquisition*, 2025-12. [Link](https://www.techspot.com/news/110723-nvidia-20-billion-groq-deal-looks-lot-like.html)
 - [**S90051**](../../../sources/bibliography.md#s90051) SDxCentral, *UALink Consortium takes another swing at Nvidia's NVLink supremacy with specification 2.0*, 2026-04. [Link](https://www.sdxcentral.com/news/ualink-consortium-takes-another-swing-at-nvidias-nvlink-supremacy-with-specification-20/)
 - [**S90066**](../../../sources/bibliography.md#s90066) HPCwire (NVIDIA press release), *NVIDIA enters production with Dynamo, the broadly adopted inference operating system for AI factories*, 2026-03-17. [Link](https://www.hpcwire.com/aiwire/tag/dynamo-1-0/)
+- [**S92002**](../../../sources/bibliography.md#s92002) U.S. SEC (EDGAR), *NVIDIA Form 10-Q for the quarter ended October 25, 2026 (Q3 FY2027)*, 2026-12-09. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm)
+- [**S92038**](../../../sources/bibliography.md#s92038) The Brussels Times, *EU Commission takes control of NVIDIA's AI deal with Hugging Face*, 2026-12-21. [Link](https://www.brusselstimes.com/2459809/eu-commission-takes-control-of-nvidias-ai-deal-with-hugging-face)

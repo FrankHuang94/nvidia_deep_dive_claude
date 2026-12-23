@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../cross-cutting/15-competitive-landscape/qualcomm.md "English original")为准。
 
-<sub>跨层专题 15 · 竞争格局 · 阅读约 16 分钟 · 最后核实：2026-12-03</sub>
+<sub>跨层专题 15 · 竞争格局 · 阅读约 16 分钟 · 最后核实：2026-12-23</sub>
 
 > [!IMPORTANT]
 > **仅基于公开信息。** 本页所有内容均来自高通（Qualcomm）的公开公告、监管文件和媒体
@@ -19,7 +19,7 @@
   2026-07-29 完成交割）获取可跨硬件移植的 AI 软件 [[S4538]](../../../sources/bibliography.md#s4538)[[S4513]](../../../sources/bibliography.md#s4513)[[S4514]](../../../sources/bibliography.md#s4514)[[S4512]](../../../sources/bibliography.md#s4512)[[S9511]](../../../sources/bibliography.md#s9511)。
 - **加速器押注内存容量，而非 HBM。** AI200（2026 年）每张卡配备 768 GB [LPDDR](../../glossary.md#lpddr)，部署于
   160 kW 液冷机架；AI250（2027 年）加入[近存计算](../../glossary.md#near-memory-compute)；Dragonfly AI300
-  （2028 年）宣称内存带宽为 AI200 的 54 倍，并采用 [UALink](../../glossary.md#ualink) 和 [ESUN](../../glossary.md#esun) [纵向扩展（scale-up）](../../glossary.md#scale-up) [[S173]](../../../sources/bibliography.md#s173)[[S90060]](../../../sources/bibliography.md#s90060)。截至 2026-12-03，尚无 AI200 批量出货的
+  （2028 年）宣称内存带宽为 AI200 的 54 倍，并采用 [UALink](../../glossary.md#ualink) 和 [ESUN](../../glossary.md#esun) [纵向扩展（scale-up）](../../glossary.md#scale-up) [[S173]](../../../sources/bibliography.md#s173)[[S90060]](../../../sources/bibliography.md#s90060)。截至 2026-12-23，尚无 AI200 批量出货的
   公开信息 🔴；2026-11-17，一套 Dragonfly AI200 机架已在 Cirrascale 上开放给客户评估，但未公布性能数据、出货量或日期 [[S90028]](../../../sources/bibliography.md#s90028)[[S91039]](../../../sources/bibliography.md#s91039)。
 - **CPU 既是与英伟达（NVIDIA）的合作棋，也是独立棋。** 高通于 2025 年 5 月以服务器 CPU 身份加入 [NVLink](../../glossary.md#nvlink) Fusion
   [[S90031]](../../../sources/bibliography.md#s90031)；Dragonfly C1000（>250 个 Oryon 核心）的首个客户是 Meta，自 2028 年下半年起部署 [[S90056]](../../../sources/bibliography.md#s90056)[[S90058]](../../../sources/bibliography.md#s90058)。
@@ -28,7 +28,7 @@
   🟢 [[S15510]](../../../sources/bibliography.md#s15510)[[S15509]](../../../sources/bibliography.md#s15509)。两份[超大规模云厂商](../../glossary.md#hyperscaler)定制芯片合同的金额各超过 $1B [[S15511]](../../../sources/bibliography.md#s15511)。
 - **目标是 FY2027 实现 $5B 数据中心收入，FY2029 达到 $15B** [[S15512]](../../../sources/bibliography.md#s15512)[[S90059]](../../../sources/bibliography.md#s90059)。高通在 11 月
   重申了这两个目标，并指引 FY2027 第一季度数据中心收入超过 $650M（来自定制芯片出货），FY2027 末年化收入约 $7B [[S91038]](../../../sources/bibliography.md#s91038)；
-  其 CEO 表示，限制 FY2027 目标的是供应而非需求（🟡）[[S91040]](../../../sources/bibliography.md#s91040)。FY2029 目标约为
+  其 CEO 表示，限制 FY2027 目标的是供应而非需求，该目标在 12 月维持不变（🟡）[[S91040]](../../../sources/bibliography.md#s91040)[[S92187]](../../../sources/bibliography.md#s92187)。FY2029 目标约为
   英伟达 FY2026 数据中心收入的 ~8% [[S1]](../../../sources/bibliography.md#s1)。
 - **相对英伟达的定位图谱：** 在 CPU 上是合作伙伴（NVLink Fusion），在推理加速器和纵向扩展标准上是竞争对手
   （UALink/ESUN），在互连 IP 和可移植软件上是互补者。
@@ -106,7 +106,8 @@ Dragonfly C1000，一款拥有 250 个以上核心的小芯片（chiplet）CPU�
 ## 互连、软件与定制芯片：Alphawave、Modular、AWS
 
 **Alphawave** 带来了 SerDes、小芯片和光互连 IP，这正是定制 ASIC 设计服务商视为
-护城河的能力（[定制 ASIC 设计服务商](custom-asic-houses.md)）[[S4514]](../../../sources/bibliography.md#s4514)。**Modular**
+护城河的能力（[定制 ASIC 设计服务商](custom-asic-houses.md)）[[S4514]](../../../sources/bibliography.md#s4514)。2026-12-18，高通确认在全球裁员，
+媒体报道称其中包括约 5% 的原 Alphawave 员工 🟡 [[S92185]](../../../sources/bibliography.md#s92185)[[S92186]](../../../sources/bibliography.md#s92186)。**Modular**
 带来了 Mojo 和 MAX 推理引擎，这是一套可跨硬件移植的软件栈；Mojo 已于 2026 年 8 月以 Apache 2.0
 协议开源 [[S9511]](../../../sources/bibliography.md#s9511)[[S9512]](../../../sources/bibliography.md#s9512)。本资料库第 09 层的分析将可移植软件视为侵蚀 [CUDA](../../glossary.md#cuda) 的主要途径之一
 （[CUDA 竞争](../../layers/09-cuda-and-system-software/competition.md)）。
@@ -188,7 +189,7 @@ flowchart TB
 150 W 级的产品积淀以及不依赖 HBM 和 CoWoS 的供应独立性，正是瞄准了这一点 [[S172]](../../../sources/bibliography.md#s172)[[S173]](../../../sources/bibliography.md#s173)。与 AWS 和 Meta 的
 协议表明超大规模买家已经参与进来 [[S15510]](../../../sources/bibliography.md#s15510)[[S90058]](../../../sources/bibliography.md#s90058)。
 
-**差距缩小了多少：** 就已出货的数据中心加速器而言，迄今收窄有限；截至 2026-12-03，尚无 AI200 批量出货、MLPerf
+**差距缩小了多少：** 就已出货的数据中心加速器而言，迄今收窄有限；截至 2026-12-23，尚无 AI200 批量出货、MLPerf
 数据中心成绩或 InferenceX 成绩的公开信息 🔴；客户评估已于 11 月在 Cirrascale 上开始 [[S90028]](../../../sources/bibliography.md#s90028)[[S602]](../../../sources/bibliography.md#s602)[[S620]](../../../sources/bibliography.md#s620)[[S91039]](../../../sources/bibliography.md#s91039)。就客户与 IP 而言，则比
 2018 年以来任何时候都更进一步（见上方时间线）。本资料库的评估矩阵给高通的评分为 2.7（满分 5），英伟达为 4.7（🔴 分析师判断；见上方能力图）。
 
@@ -206,8 +207,8 @@ flowchart TB
 
 | 问题 | 为何重要 | 迄今的公开证据 |
 |---|---|---|
-| AI200 何时批量出货？除 HUMAIN 外还会出货给谁？ | 关系到 FY2027 $5B 目标的收入确认时点 | 2026 年目标；尚无出货确认；自 2026-11-17 起在 Cirrascale 上开放评估 [[S173]](../../../sources/bibliography.md#s173)[[S90028]](../../../sources/bibliography.md#s90028)[[S91039]](../../../sources/bibliography.md#s91039) |
-| FY2027 目标的约束是供应还是需求？ | 决定 $5B 中有多少取决于晶圆和内存配额 | CEO：是供应而非需求（2026 年 12 月）；自 FY2027 起数据中心单独列示 [[S91040]](../../../sources/bibliography.md#s91040)[[S91038]](../../../sources/bibliography.md#s91038) |
+| AI200 何时批量出货？除 HUMAIN 外还会出货给谁？ | 关系到 FY2027 $5B 目标的收入确认时点 | 2026 年目标；截至 2026-12-23 未见批量出货；自 2026-11-17 起在 Cirrascale 上开放评估 [[S173]](../../../sources/bibliography.md#s173)[[S90028]](../../../sources/bibliography.md#s90028)[[S91039]](../../../sources/bibliography.md#s91039) |
+| FY2027 目标的约束是供应还是需求？ | 决定 $5B 中有多少取决于晶圆和内存配额 | CEO：是供应而非需求（2026 年 12 月）；自 FY2027 起数据中心单独列示 [[S91040]](../../../sources/bibliography.md#s91040)[[S92187]](../../../sources/bibliography.md#s92187)[[S91038]](../../../sources/bibliography.md#s91038) |
 | AI200 的内存带宽和实测 tokens/s 是多少？ | 决定其能服务哪些模型和延迟层级 | 未披露；无 MLPerf/InferenceX 成绩 [[S602]](../../../sources/bibliography.md#s602)[[S620]](../../../sources/bibliography.md#s620) |
 | AWS 的 $60B 上限中有多少会转化为确定订单？ | 认股权证只随采购而归属 | 25M 股中已有 3.75M 股因初始承诺而归属 [[S15510]](../../../sources/bibliography.md#s15510) |
 | NVLink Fusion CPU 会先于 C1000 出货吗？ | 合作路线与独立路线的优先级 | 尚无公开出货日期 [[S90031]](../../../sources/bibliography.md#s90031)[[S90056]](../../../sources/bibliography.md#s90056) |
@@ -277,3 +278,6 @@ flowchart TB
 - [**S91039**](../../../sources/bibliography.md#s91039) The Register, *Qualcomm offers test drive of its rack-scale Nvidia AI challenger*, 2026-11-17. [Link](https://www.theregister.com/systems/2026/11/19/qualcomm-offers-test-drive-of-its-rack-scale-nvidia-ai-challenger/5310966)
 - [**S91040**](../../../sources/bibliography.md#s91040) Crypto Briefing, *Qualcomm says supply, not demand, is the ceiling on its $5B data center goal*, 2026-12-01. [Link](https://cryptobriefing.com/qualcomm-data-center-target-supply-constraints/)
 - [**S91074**](../../../sources/bibliography.md#s91074) 24/7 Wall St., *Astera Labs Stock Sinks After Marvell's CEO Says There's "No Longer a Market" for UALink Switches*, 2026-12-01. [Link](https://247wallst.com/investing/2026/12/02/astera-labs-stock-sinks-after-marvells-ceo-says-theres-no-longer-a-market-for-ualink-switches/)
+- [**S92185**](../../../sources/bibliography.md#s92185) Reuters (via Investing.com), *Qualcomm confirms job cuts amid smartphone chip slump*, 2026-12-18. [Link](https://www.investing.com/news/stock-market-news/qualcomm-confirms-it-is-cutting-jobs-5094386)
+- [**S92186**](../../../sources/bibliography.md#s92186) DIGITIMES, *Qualcomm expects global job cuts to affect 5% of ex-Alphawave staff in data center unit*, 2026-12-21. [Link](https://www.digitimes.com/news/a20261221VL206/qualcomm-data-center-business-staff-acquisition.html)
+- [**S92187**](../../../sources/bibliography.md#s92187) Investing.com, *Qualcomm at UBS global technology and AI conference: a broader platform push*, 2026-12-01. [Link](https://www.investing.com/news/transcripts/qualcomm-at-ubs-global-technology-and-ai-conference-a-broader-platform-push-93CH-5059924)

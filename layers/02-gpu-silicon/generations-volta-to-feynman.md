@@ -1,6 +1,6 @@
 # Generations: Volta to Feynman
 
-<sub>Layer 02 · GPU silicon · What each generation added, then vs. now, and the 2026 Rubin revisions · ~7 min read · Last verified: 2026-12-03</sub>
+<sub>Layer 02 · GPU silicon · What each generation added, then vs. now, and the 2026 Rubin revisions · ~7 min read · Last verified: 2026-12-23</sub>
 
 ## ⚡ The Executive Take
 
@@ -25,7 +25,7 @@
 | Blackwell (B200) | 2024 | FP6, FP4, MX, NVFP4 | 192 GB HBM3E, 8 TB/s | 1.8 TB/s | Two dies, [NV-HBI](../../glossary.md#nv-hbi) [[S35014]](../../sources/bibliography.md#s35014)[[S33003]](../../sources/bibliography.md#s33003) |
 | Blackwell Ultra (GB300) | 2025 | [NVFP4](../../glossary.md#nvfp4) at 1.5× | 288 GB HBM3E, 8 TB/s | 1.8 TB/s | FP64 cut to ~1.3 TFLOPS [[S2003]](../../sources/bibliography.md#s2003)[[S32004]](../../sources/bibliography.md#s32004)[[S123]](../../sources/bibliography.md#s123) |
 | Rubin | 2026 | NVFP4 adaptive compression | 288 GB HBM4, 19.2 TB/s | 3.0 TB/s | 336B transistors, 224 SMs [[S100]](../../sources/bibliography.md#s100)[[S2000]](../../sources/bibliography.md#s2000)[[S33007]](../../sources/bibliography.md#s33007) |
-| Rubin Ultra 🟢 | H2 2027 | not disclosed | ~1 TB HBM4E, 16 stacks | NVLink 7 | Four dies (two-die reported 🟡) [[S35018]](../../sources/bibliography.md#s35018)[[S509]](../../sources/bibliography.md#s509) |
+| Rubin Ultra 🟢 | H2 2027 | not disclosed | ~1 TB HBM4E, 16 stacks (8-high HBM4 reported 🟡) | NVLink 7 | Four dies (two-die reported 🟡) [[S35018]](../../sources/bibliography.md#s35018)[[S509]](../../sources/bibliography.md#s509)[[S92085]](../../sources/bibliography.md#s92085) |
 | Feynman 🟢 | 2028 | not disclosed | custom HBM, die stacking 🟡 | NVLink 8, copper + optics 🟡 | Rosa CPU, LP40 LPU 🟡 [[S502]](../../sources/bibliography.md#s502)[[S90004]](../../sources/bibliography.md#s90004) |
 
 ```mermaid
@@ -134,3 +134,4 @@ timeline
 - [**S90009**](../../sources/bibliography.md#s90009) GamesBeat, *Nvidia Vera Rubin ramps into full production for fall launch*, 2026. [Link](https://gamesbeat.com/nvidia-vera-rubin-ramps-into-full-production-for-fall-launch-again/)
 - [**S91017**](../../sources/bibliography.md#s91017) NVIDIA Blog, *NVIDIA's Ian Buck: America's AI Factories Are Being Built at Home and Headed to Orbit*, 2026-12-01. [Link](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/)
 - [**S91019**](../../sources/bibliography.md#s91019) AI Magazine, *NVIDIA GTC DC: Open Models, Cerebras and Agent Skills*, 2026-12-02. [Link](https://aimagazine.com/news/nvidia-gtc-dc-open-models-cerebras-and-agent-skills)
+- [**S92085**](../../sources/bibliography.md#s92085) TrendForce, *NVIDIA's Memory Shake-Up: Rubin Ultra Rethinks 12-Hi HBM4E for 8-Hi HBM4*, 2026-10-27. [Link](https://www.trendforce.com/news/2026/10/27/news-nvidias-memory-shake-up-rubin-ultra-rethinks-12-hi-hbm4e-for-8-hi-hbm4-rubin-gpu-bandwidth-cut-13/)

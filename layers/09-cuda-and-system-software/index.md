@@ -1,10 +1,10 @@
 # Layer 09 — CUDA and system software
 
-<sub>Layer 09 of 12 · programming model, compiler, runtime, driver and tools between AI frameworks and NVIDIA GPUs · ~6 min read · Last verified: 2026-12-03</sub>
+<sub>Layer 09 of 12 · programming model, compiler, runtime, driver and tools between AI frameworks and NVIDIA GPUs · ~6 min read · Last verified: 2026-12-23</sub>
 
 ## ⚡ The Executive Take
 
-- **[CUDA](../../glossary.md#cuda) translates AI code into work NVIDIA silicon can run.** It bundles a programming model, the nvcc compiler, the [PTX](../../glossary.md#ptx) virtual ISA, runtime, driver and tools. The first toolkit shipped in June 2007 [[S525]](../../sources/bibliography.md#s525); NVIDIA cites ~6 million developers [[S528]](../../sources/bibliography.md#s528).
+- **[CUDA](../../glossary.md#cuda) translates AI code into work NVIDIA silicon can run.** It bundles a programming model, the nvcc compiler, the [PTX](../../glossary.md#ptx) virtual ISA, runtime, driver and tools. The first toolkit shipped in June 2007 [[S525]](../../sources/bibliography.md#s525); NVIDIA now cites 11 million developers, up from ~6 million in March 2026, without saying whether the definition changed [[S91017]](../../sources/bibliography.md#s91017)[[S528]](../../sources/bibliography.md#s528).
 - **The moat is the long tail.** CUDA is native in all 12 major frameworks and engines tracked here (36/36); [ROCm](../../glossary.md#rocm) scores 26 and Qualcomm Cloud AI 4 [[S587]](../../sources/bibliography.md#s587)[[S580]](../../sources/bibliography.md#s580)[[S586]](../../sources/bibliography.md#s586)[[S596]](../../sources/bibliography.md#s596).
 - **Day 0 shows it.** DeepSeek-V4-Pro ran natively on CUDA at release. AMD MI355X took 8 days for [FP4](../../glossary.md#fp4) and 27 to serve at 50 tokens/s per user, and still trailed B200 ~5× [[S633]](../../sources/bibliography.md#s633)[[S631]](../../sources/bibliography.md#s631).
 - **Kernels need rewriting for every GPU, even NVIDIA's.** FlashAttention-2 fell from up to 73% of A100 peak to 35% on H100 until FA3 hit 75% [[S9002]](../../sources/bibliography.md#s9002)[[S9003]](../../sources/bibliography.md#s9003). FA4 reaches 71% on B200 [[S9004]](../../sources/bibliography.md#s9004).
@@ -139,4 +139,5 @@ mindmap
 - [**S9517**](../../sources/bibliography.md#s9517) TechSpot, *Nvidia's AI chips already make billions; now Jensen Huang wants $2,000 per GPU in annual software fees*, 2026-10. [Link](https://www.techspot.com/news/114333-nvidia-ai-chips-already-make-billions-now-jensen.html)
 - [**S90028**](../../sources/bibliography.md#s90028) TechRepublic, *Qualcomm unveils AI chips to rival Nvidia, AMD*, 2025-10-27. [Link](https://techrepublic.com/article/news-qualcomm-unveils-ai-chips-to-rival-nvidia-amd)
 - [**S90057**](../../sources/bibliography.md#s90057) StorageReview, *Qualcomm unveils Dragonfly data center roadmap: C1000 CPU, AI300 accelerator and Modular acquisition*, 2026-06-24. [Link](https://www.storagereview.com/es/news/qualcomm-unveils-dragonfly-data-center-roadmap-c1000-cpu-ai300-accelerator-and-modular-acquisition)
+- [**S91017**](../../sources/bibliography.md#s91017) NVIDIA Blog, *NVIDIA's Ian Buck: America's AI Factories Are Being Built at Home and Headed to Orbit*, 2026-12-01. [Link](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/)
 - [**S91033**](../../sources/bibliography.md#s91033) AMD (ROCm documentation), *ROCm release history*, 2026-11-18. [Link](https://rocm.docs.amd.com/en/latest/release/versions.html)

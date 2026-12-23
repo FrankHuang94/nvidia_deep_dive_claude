@@ -3,16 +3,16 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/06-scale-out-scale-across-networking/index.md "English original")为准。
 
-<sub>共 12 层中的第 06 层 · 单个 NVLink 域之外、以及数据中心之间的 GPU 互连网络 · 约 7 分钟阅读 · 最后核实：2026-12-03</sub>
+<sub>共 12 层中的第 06 层 · 单个 NVLink 域之外、以及数据中心之间的 GPU 互连网络 · 约 7 分钟阅读 · 最后核实：2026-12-23</sub>
 
 ## ⚡ 要点速览
 
 - **职能（[横向扩展（scale-out）](../../glossary.md#scale-out)）：** 把众多 [NVLink](../../glossary.md#nvlink) 域连接成一台“机器”；按本资料库的模型，只要 1% 的数据流慢 10 倍，一个训练步的耗时就会拉长约 3.2 倍（估计）[[S6029]](../../../sources/bibliography.md#s6029)。
-- **英伟达出售 [InfiniBand](../../glossary.md#infiniband)、[Spectrum-X](../../glossary.md#spectrum-x) 以太网与 [ConnectX](../../glossary.md#connectx) [SuperNIC](../../glossary.md#supernic)，** 全部源自 $6.9B 的 Mellanox 交易 [[S464]](../../../sources/bibliography.md#s464)。网络业务在 Q1 FY2027 创下 $14.8B 的纪录，Q2 约 $17.5B（估计）[[S90014]](../../../sources/bibliography.md#s90014)[[S408]](../../../sources/bibliography.md#s408)，Q3 超过 $21B，约占数据中心收入的 20%（据电话会；CFO 评论已不再单独披露）[[S91004]](../../../sources/bibliography.md#s91004)。
+- **英伟达出售 [InfiniBand](../../glossary.md#infiniband)、[Spectrum-X](../../glossary.md#spectrum-x) 以太网与 [ConnectX](../../glossary.md#connectx) [SuperNIC](../../glossary.md#supernic)，** 全部源自 $6.9B 的 Mellanox 交易 [[S464]](../../../sources/bibliography.md#s464)。网络业务在 Q1 FY2027 创下 $14.8B 的纪录，Q2 约 $17.5B（估计）[[S90014]](../../../sources/bibliography.md#s90014)[[S408]](../../../sources/bibliography.md#s408)，Q3 超过 $21B，约占数据中心收入的 20%（据电话会；CFO 评论与 10-Q 均未单独披露）[[S91004]](../../../sources/bibliography.md#s91004)[[S92004]](../../../sources/bibliography.md#s92004)。
 - **代际进步：** InfiniBand 端口速率从 10 提升至 800 Gb/s（2001–2024）[[S273]](../../../sources/bibliography.md#s273)；每 GPU 的[网卡（NIC）](../../glossary.md#nic)带宽从 400 Gb/s（ConnectX-7）提升至 1.6 Tb/s（ConnectX-9，2026）[[S266]](../../../sources/bibliography.md#s266)[[S33004]](../../../sources/bibliography.md#s33004)；交换机容量从 Quantum-2 到 Quantum-X800 由 25.6 提升至 115.2 Tb/s [[S266]](../../../sources/bibliography.md#s266)[[S264]](../../../sources/bibliography.md#s264)。
 - **买家选择了以太网，英伟达也随之转向：** 1Q 2026 以太网约占 AI 后端交换机销售额的三分之二 🟡 [[S90054]](../../../sources/bibliography.md#s90054)；Spectrum-X 在 Q2 FY2027 同比增长 2.6 倍 [[S408]](../../../sources/bibliography.md#s408)，并支撑着 xAI 的 100,000 GPU 集群 Colossus [[S6000]](../../../sources/bibliography.md#s6000)。
 - **规模代价高昂：** 一个 100,000 GPU 的三层网络约需 3,500 台交换机和约 350,000 个光模块（估计）[[S294]](../../../sources/bibliography.md#s294)，网络约占集群硬件资本开支的 17–21% [[S6026]](../../../sources/bibliography.md#s6026)[[S324]](../../../sources/bibliography.md#s324)。
-- **下一步：** [共封装光学（CPO）](../../glossary.md#co-packaged-optics)（Quantum-X 与 Spectrum-X Photonics，宣称功耗改善 3.5×–5×，2026 年出货 🟡）[[S265]](../../../sources/bibliography.md#s265)[[S6020]](../../../sources/bibliography.md#s6020)，以及用于互连数据中心（[跨数据中心扩展（scale-across）](../../glossary.md#scale-across)）的 [Spectrum-XGS](../../glossary.md#spectrum-xgs) [[S268]](../../../sources/bibliography.md#s268)。
+- **下一步：** [共封装光学（CPO）](../../glossary.md#co-packaged-optics)（Quantum-X 与 Spectrum-X Photonics，宣称功耗改善 3.5×–5×；首批产品 2026 年已出货 🟢，出货量 🟡）[[S265]](../../../sources/bibliography.md#s265)[[S6020]](../../../sources/bibliography.md#s6020)[[S92056]](../../../sources/bibliography.md#s92056)，以及用于互连数据中心（[跨数据中心扩展（scale-across）](../../glossary.md#scale-across)）的 [Spectrum-XGS](../../glossary.md#spectrum-xgs) [[S268]](../../../sources/bibliography.md#s268)。
 - **最大弱点 / 最强挑战者：** 以博通（Broadcom）102.4 Tb/s Tomahawk 6 为首的商用以太网 [[S274]](../../../sources/bibliography.md#s274)、白牌设备厂商（1Q 2026 Celestica 在 AI 后端交换领域居首 [[S90054]](../../../sources/bibliography.md#s90054)），以及 Ultra Ethernet 标准 [[S575]](../../../sources/bibliography.md#s575)。英伟达的性能优势主要依据其自身的宣称。
 
 ![交换机容量随年份变化的对数刻度折线图：博通 Tomahawk 从 3.2 Tb/s（2014）提升至 102.4 Tb/s（Tomahawk 6，2025），约每 2.2 年翻一番；英伟达 Spectrum 以太网从 3.2 Tb/s（2015）提升至 51.2 Tb/s（Spectrum-4）和 102.4 Tb/s（Spectrum-6，2026）；英伟达 Quantum InfiniBand 从 3.6 提升至 115.2 Tb/s（Quantum-X800 系统）；思科 Silicon One 与美满电子 Teralynx 遵循同样的节奏。](../../../assets/charts/06-switch-aggregate-bandwidth.svg)
@@ -86,7 +86,7 @@ mindmap
 | Q4 | 优势来源？ | Mellanox 技术，加上网卡–交换机–NCCL 协同设计，并随平台一起销售 | [发展历程与构建方式](history-and-how-built.md) |
 | Q5 | 最强挑战者？ | 基于博通芯片的商用以太网（Arista、Celestica）搭配 Ultra Ethernet 网卡 | [竞争格局](competition.md) |
 | Q6 | 复制成本？ | 交换芯片可被复制；难点在于经过调优的网卡–交换机–软件库系统 | [发展历程与构建方式](history-and-how-built.md) |
-| Q7 | 路线图？ | CPO 交换机 2026 🟡，ConnectX-9 1.6 Tb/s 随 Rubin 推出，ConnectX-10 随 Feynman 于 2028 推出 🟡 [[S90004]](../../../sources/bibliography.md#s90004)；UEC 1.1 [[S575]](../../../sources/bibliography.md#s575) | [路线图](roadmap.md) |
+| Q7 | 路线图？ | CPO 交换机 2026 年起出货（出货量 🟡），ConnectX-9 1.6 Tb/s 随 Rubin 推出，ConnectX-10 随 Feynman 于 2028 推出 🟡 [[S90004]](../../../sources/bibliography.md#s90004)；UEC 1.1 [[S575]](../../../sources/bibliography.md#s575) | [路线图](roadmap.md) |
 | Q8 | 价值池与并购？ | 光学器件（每 GPU 约 $6,000）、交换机、网卡、跨数据中心扩展；光子技术与网卡 IP 是交易切入点 | [价值链与企业发展](value-chain-and-corp-dev.md) |
 
 ## 本层页面
@@ -116,7 +116,7 @@ mindmap
 
 1. **每 100,000 颗 GPU 的网络约为 $1B 的支出项**（估计；见[集群拓扑](cluster-topologies-100k-gpus.md)）；每一次架构变化（层数、平面、CPO）都会让这笔钱在交换芯片、网卡、光学器件与集成商之间重新分配。
 2. **英伟达的筹码在于捆绑。** Spectrum-X 的优势需要英伟达的网卡与交换机配套使用；若 Ultra Ethernet 网卡能够追平，溢价将收缩到软件与支持服务 [[S575]](../../../sources/bibliography.md#s575)。
-3. **光学器件与激光器是下一个瓶颈**，因为 CPO 会把价值从可插拔光模块厂商转移到交换机封装与激光器供应商 [[S90049]](../../../sources/bibliography.md#s90049)；美满电子（Marvell）以全股票方式、约 $115B 企业价值收购 Lumentum 的交易（尚待完成，预计 2028 年上半年交割）正是这一转移的定价 [[S91076]](../../../sources/bibliography.md#s91076)。
+3. **光学器件与激光器是下一个瓶颈**，因为 CPO 会把价值从可插拔光模块厂商转移到交换机封装与激光器供应商 [[S90049]](../../../sources/bibliography.md#s90049)；美满电子（Marvell）以全股票方式、约 $115B 企业价值收购 Lumentum 的交易（尚待完成，目标 2027 年底前交割）正是这一转移的定价 [[S91076]](../../../sources/bibliography.md#s91076)[[S92169]](../../../sources/bibliography.md#s92169)。
 4. **高通的问题（仅基于公开信息）：** 高通的 AI200/AI250 机架 [[S173]](../../../sources/bibliography.md#s173) 及 2028 年 Dragonfly 路线图 [[S90056]](../../../sources/bibliography.md#s90056) 都需要横向扩展网络；是自建、合作（商用以太网、[UEC](../../glossary.md#ultra-ethernet) 网卡），还是收购网卡与光 I/O 能力？
 
 ## 📚 来源（Sources）
@@ -151,3 +151,6 @@ mindmap
 - [**S90056**](../../../sources/bibliography.md#s90056) HPCwire (Qualcomm press release), *Qualcomm unveils data center roadmap for the agentic AI era with new Dragonfly portfolio*, 2026-06-24. [Link](https://www.hpcwire.com/off-the-wire/qualcomm-unveils-data-center-roadmap-for-the-agentic-ai-era-with-new-dragonfly-portfolio/)
 - [**S91004**](../../../sources/bibliography.md#s91004) Yahoo Finance, *NVIDIA (NVDA) Q3 2027 Earnings Call Transcript*, 2026-11-18. [Link](https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-q3-2027-earnings-152811353.html)
 - [**S91076**](../../../sources/bibliography.md#s91076) U.S. SEC (EDGAR), *Lumentum Form 8-K exhibit 99.1: Marvell to acquire Lumentum (joint press release)*, 2026-11-02. [Link](https://www.sec.gov/Archives/edgar/data/0001633978/000119312526442758/d163169dex991.htm)
+- [**S92004**](../../../sources/bibliography.md#s92004) U.S. SEC (EDGAR), *NVIDIA 10-Q Q3 FY2027 - Note: Segment Information (XBRL page R20)*, 2026-12-09. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/R20.htm)
+- [**S92056**](../../../sources/bibliography.md#s92056) Yahoo Finance, *NVIDIA CEO's year-end letter to employees (report)*, 2026-12-21. [Link](https://finance.yahoo.com/technology/ai/articles/jensen-huang-end-letter-promises-150851586.html)
+- [**S92169**](../../../sources/bibliography.md#s92169) U.S. SEC (EDGAR), *Lumentum Form DEFM14A: joint proxy statement for the Marvell merger*, 2026-12-22. [Link](https://www.sec.gov/Archives/edgar/data/0001633978/000110465926140133/tm2632407-1_defm14a.htm)

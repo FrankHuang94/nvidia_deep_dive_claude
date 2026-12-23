@@ -1,10 +1,10 @@
 # Systems, racks and AI factories: Roadmap
 
-<sub>Layer 08 · Systems, racks and AI factories · ~10 min read · Last verified: 2026-12-03</sub>
+<sub>Layer 08 · Systems, racks and AI factories · ~10 min read · Last verified: 2026-12-23</sub>
 
 ## ⚡ The Executive Take
 
-- **Vera Rubin [NVL72](../../glossary.md#nvl72) is the 2026 rack.** Production shipments began in August 2026; volume ramps in Q4 🟢 [[S500]](../../sources/bibliography.md#s500)[[S90009]](../../sources/bibliography.md#s90009), and Rubin brought in ~$20B in its first quarter (Q3 FY2027) 🟢 [[S91001]](../../sources/bibliography.md#s91001)[[S91004]](../../sources/bibliography.md#s91004). AWS's P7-VeraRubin UltraServers (72 GPUs) and P7-Rubin instances are generally available [[S91079]](../../sources/bibliography.md#s91079); Google Cloud expected A5X instances on it to be GA in November 2026 [[S554]](../../sources/bibliography.md#s554).
+- **Vera Rubin [NVL72](../../glossary.md#nvl72) is the 2026 rack.** Production shipments began in August 2026 and now exceed 1,000 racks a month 🟢 [[S500]](../../sources/bibliography.md#s500)[[S91017]](../../sources/bibliography.md#s91017); Rubin brought in ~$20B in its first quarter (Q3 FY2027) 🟢 [[S91001]](../../sources/bibliography.md#s91001)[[S91004]](../../sources/bibliography.md#s91004). AWS's P7-VeraRubin UltraServers (72 GPUs) and P7-Rubin instances are generally available [[S91079]](../../sources/bibliography.md#s91079), as are Google Cloud's A5X and Oracle's Vera Rubin instances [[S92089]](../../sources/bibliography.md#s92089).
 - **Kyber is the contested date.** The 144-package, ~600 kW Rubin Ultra rack is officially 2H 2027. SemiAnalysis reports a >12-month slip on midplane manufacturability, which NVIDIA denies 🟡 [[S510]](../../sources/bibliography.md#s510)[[S507]](../../sources/bibliography.md#s507)[[S508]](../../sources/bibliography.md#s508).
 - **Per rack, GB200 → Kyber means ~5× the power (120 → ~600 kW) for ~14× the dense [FP8](../../glossary.md#fp8) and ~10× the [HBM](../../glossary.md#hbm)** (as announced) [[S121]](../../sources/bibliography.md#s121)[[S336]](../../sources/bibliography.md#s336)[[S305]](../../sources/bibliography.md#s305).
 - **[800 V DC](../../glossary.md#hvdc-800v) is the enabling roadmap.** An MGX-compatible 800 V DC power rack is due in H2 2026 and a row power center (up to 2 MW per row) in 2027 [[S90063]](../../sources/bibliography.md#s90063). Dell'Oro calls it a reference architecture, not yet a standard [[S90062]](../../sources/bibliography.md#s90062).
@@ -51,18 +51,19 @@ gantt
 | Item | Window | Status | Confidence | Source |
 |---|---|---|---|---|
 | GB300 NVL72 | 2H 2025 → 2026 | shipping | 🟢 | [[S32004]](../../sources/bibliography.md#s32004)[[S554]](../../sources/bibliography.md#s554) |
-| Vera Rubin NVL72 (72 Rubin + 36 Vera, 20.7 TB HBM4) | production Aug 2026; ~$20B revenue in Q3 FY2027; volume Q4 2026 | shipping | 🟢 | [[S500]](../../sources/bibliography.md#s500)[[S102]](../../sources/bibliography.md#s102)[[S91001]](../../sources/bibliography.md#s91001) |
-| Groq 3 LPX rack beside Vera Rubin | 2H 2026; pitched for real-time agent safety at GTC DC | announced | 🟢 | [[S113]](../../sources/bibliography.md#s113)[[S114]](../../sources/bibliography.md#s114)[[S91019]](../../sources/bibliography.md#s91019) |
+| Vera Rubin NVL72 (72 Rubin + 36 Vera, 20.7 TB HBM4) | production Aug 2026; ~$20B revenue in Q3 FY2027; >1,000 racks a month by Dec 2026 | shipping | 🟢 | [[S500]](../../sources/bibliography.md#s500)[[S102]](../../sources/bibliography.md#s102)[[S91001]](../../sources/bibliography.md#s91001)[[S91017]](../../sources/bibliography.md#s91017) |
+| Groq 3 LPX rack beside Vera Rubin | 2H 2026; pitched for real-time agent safety at GTC DC | shipping | 🟢 | [[S113]](../../sources/bibliography.md#s113)[[S114]](../../sources/bibliography.md#s114)[[S91019]](../../sources/bibliography.md#s91019)[[S91017]](../../sources/bibliography.md#s91017) |
 | Vera RTX PRO Server (agent tools and data) | announced at GTC DC, 2026-12-01 | announced | 🟢 | [[S91017]](../../sources/bibliography.md#s91017)[[S91019]](../../sources/bibliography.md#s91019) |
 | 800 V DC MGX power rack / row power center | H2 2026 / 2027 | roadmap | 🟢 | [[S90063]](../../sources/bibliography.md#s90063) |
 | Kyber NVL144 (Rubin Ultra, ~600 kW) | 2H 2027 official; 2028 reported | disputed | 🟡 | [[S510]](../../sources/bibliography.md#s510)[[S507]](../../sources/bibliography.md#s507)[[S508]](../../sources/bibliography.md#s508) |
-| Kyber Galaxy orbital Vera Rubin rack (with SpaceX; about one-third an NVL72 rack's size at similar capability) | launches planned from 2027 | announced | 🟢 / 🔴 timing | [[S91017]](../../sources/bibliography.md#s91017)[[S91018]](../../sources/bibliography.md#s91018) |
+| Kyber Galaxy orbital Vera Rubin rack (with SpaceX; about one-third an NVL72 rack's size at similar capability) | first launch expected Q4 2027 | announced | 🟢 / 🔴 timing | [[S91017]](../../sources/bibliography.md#s91017)[[S91018]](../../sources/bibliography.md#s91018)[[S92056]](../../sources/bibliography.md#s92056) |
+| DSX POD (seven Vera Rubin racks in a container, 14-day set-up claimed) | deliveries 2027 | announced | 🟢 | [[S91017]](../../sources/bibliography.md#s91017)[[S92056]](../../sources/bibliography.md#s92056) |
 | Feynman, Kyber NVL1152 (copper + optical) | 2028 | roadmap | 🟢 | [[S108]](../../sources/bibliography.md#s108)[[S109]](../../sources/bibliography.md#s109) |
 | AMD Helios → Helios 500 → Helios 600 | 2026 / 2027 / 2028 | shipping / roadmap | 🟢 | [[S538]](../../sources/bibliography.md#s538)[[S90020]](../../sources/bibliography.md#s90020) |
 | Google TPU 8t pod (9,600 chips, 121 EF FP4) | late 2026 | announced | 🟢 | [[S550]](../../sources/bibliography.md#s550) |
 | AWS Trainium4 with NVLink Fusion and MGX | H2 2027 (AWS, 2026-12-01) | announced | 🟢 date / 🟡 MGX | [[S518]](../../sources/bibliography.md#s518)[[S156]](../../sources/bibliography.md#s156)[[S91077]](../../sources/bibliography.md#s91077) |
 | Microsoft Maia 300 | 2027 | announced | 🟢 | [[S90046]](../../sources/bibliography.md#s90046) |
-| Huawei Atlas 950 → Atlas 960 SuperPoD | Q4 2026 / Q4 2027 | shipments unconfirmed | 🔴 / 🟢 | [[S341]](../../sources/bibliography.md#s341)[[S567]](../../sources/bibliography.md#s567) |
+| Huawei Atlas 950 → Atlas 960 SuperPoD | Q4 2026 / Q4 2027 | Atlas 950 listed at up to 1,024 chips (8,192 announced); shipments unconfirmed | 🔴 / 🟢 | [[S341]](../../sources/bibliography.md#s341)[[S567]](../../sources/bibliography.md#s567)[[S92123]](../../sources/bibliography.md#s92123) |
 | Qualcomm AI200 → AI250 → AI300 (public information) | 2026 / 2027 / 2028 | announced; AI200 in customer evaluation on Cirrascale (2026-11-17); 2026 volume unconfirmed | 🟢 / 🔴 | [[S173]](../../sources/bibliography.md#s173)[[S90060]](../../sources/bibliography.md#s90060)[[S90028]](../../sources/bibliography.md#s90028)[[S91039]](../../sources/bibliography.md#s91039) |
 
 > [!TIP]
@@ -139,7 +140,6 @@ About 20 partners showed 800 V DC components at GTC DC in October 2025. They spa
 - [**S8528**](../../sources/bibliography.md#s8528) TrendForce, *Liquid cooling to reach 53% of high-end AI infrastructure in 2026 (TrendForce press release)*, 2026-08-17. [Link](https://www.trendforce.com/presscenter/news/20260817-13183.html)
 - [**S32004**](../../sources/bibliography.md#s32004) NVIDIA, *NVIDIA GB300 NVL72 / Blackwell Ultra (product page)*, 2025-03. [Link](https://www.nvidia.com/en-us/data-center/gb300-nvl72/)
 - [**S33019**](../../sources/bibliography.md#s33019) NVIDIA Technical Blog, *NVIDIA 800 V HVDC Architecture Will Power the Next Generation of AI Factories*, 2025-05-20. [Link](https://developer.nvidia.com/blog/nvidia-800-v-hvdc-architecture-will-power-the-next-generation-of-ai-factories/)
-- [**S90009**](../../sources/bibliography.md#s90009) GamesBeat, *Nvidia Vera Rubin ramps into full production for fall launch*, 2026. [Link](https://gamesbeat.com/nvidia-vera-rubin-ramps-into-full-production-for-fall-launch-again/)
 - [**S90020**](../../sources/bibliography.md#s90020) Shacknews, *AMD Helios AI rack system on track for initial shipments in Q3 2026*, 2026. [Link](https://www.shacknews.com/article/150249/amd-helios-ai-system-shipping-q3-2026)
 - [**S90028**](../../sources/bibliography.md#s90028) TechRepublic, *Qualcomm unveils AI chips to rival Nvidia, AMD*, 2025-10-27. [Link](https://techrepublic.com/article/news-qualcomm-unveils-ai-chips-to-rival-nvidia-amd)
 - [**S90046**](../../sources/bibliography.md#s90046) IT Brief UK, *Microsoft unveils Maia 300 for 2027 AI deployments*, 2026-10. [Link](https://itbrief.co.uk/story/microsoft-unveils-maia-300-for-2027-ai-deployments)
@@ -158,3 +158,6 @@ About 20 partners showed 800 V DC components at GTC DC in October 2025. They spa
 - [**S91075**](../../sources/bibliography.md#s91075) Marvell IR, *Marvell Technology, Inc. Reports Third Quarter of Fiscal Year 2027 Financial Results…*, 2026-12-01. [Link](https://investor.marvell.com/news-events/press-releases/detail/1045/marvell-technology-inc-reports-third-quarter-of-fiscal-year-2027-financial-results-and-provides-update-on-lumentum-transaction)
 - [**S91077**](../../sources/bibliography.md#s91077) Amazon, *AWS Trainium3SR AI inference chip (re:Invent 2026 explainer)*, 2026-12-01. [Link](https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip)
 - [**S91079**](../../sources/bibliography.md#s91079) AWS What's New, *Amazon EC2 P7-VeraRubin and P7-Rubin now available*, 2026-12-01. [Link](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/)
+- [**S92056**](../../sources/bibliography.md#s92056) Yahoo Finance, *NVIDIA CEO's year-end letter to employees (report)*, 2026-12-21. [Link](https://finance.yahoo.com/technology/ai/articles/jensen-huang-end-letter-promises-150851586.html)
+- [**S92089**](../../sources/bibliography.md#s92089) shattered.io, *NVIDIA Vera Rubin: five clouds live, AWS eyes 2M GPUs*, 2026-12. [Link](https://shattered.io/vera-rubin-five-clouds-aws-2-million-gpu-mix-2026/)
+- [**S92123**](../../sources/bibliography.md#s92123) Huawei Ascend (hiascend.com), *Atlas 950 SuperPoD product page*, 2026-12. [Link](https://www.hiascend.com/en/hardware/cluster?tag=950)

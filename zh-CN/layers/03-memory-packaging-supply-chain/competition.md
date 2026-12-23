@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/03-memory-packaging-supply-chain/competition.md "English original")为准。
 
-<sub>第 03 层 · 内存、封装与供应链 · 约 12 分钟阅读 · 最近核实：2026-12-03</sub>
+<sub>第 03 层 · 内存、封装与供应链 · 约 12 分钟阅读 · 最近核实：2026-12-23</sub>
 
 ## ⚡ 要点速览
 
@@ -28,7 +28,7 @@
 | AMD MI455X / Helios | 🟩 432 对 288 GB [[S144]](../../../sources/bibliography.md#s144) | 🟩 23.3 对 19.2 TB/s [[S90093]](../../../sources/bibliography.md#s90093)[[S103]](../../../sources/bibliography.md#s103) | 🟥 约 105k 对约 595k 片晶圆（估计）[[S379]](../../../sources/bibliography.md#s379) | 🟨 三星被列为主要 HBM4 供应商 [[S3511]](../../../sources/bibliography.md#s3511) | 🟨 同样依赖 CoWoS |
 | 谷歌 TPU（+博通） | 🟥 192 GB [[S151]](../../../sources/bibliography.md#s151) | 🟥 7.37 TB/s [[S151]](../../../sources/bibliography.md#s151) | 🟥 约 150k 片晶圆，与其他 ASIC 共享（估计）[[S379]](../../../sources/bibliography.md#s379) | 🟦 博通 + 联发科，四方合作链条 [[S90027]](../../../sources/bibliography.md#s90027) | 🟦 据报与英特尔洽谈 EMIB [[S3532]](../../../sources/bibliography.md#s3532) |
 | AWS Trainium | 🟥 144 GB（Trn3）[[S353]](../../../sources/bibliography.md#s353) | 🟥 4.9 TB/s；Trn4 宣称提升 4 倍 [[S156]](../../../sources/bibliography.md#s156) | 🟥 经由世芯（Alchip）/ 美满电子（Marvell）[[S2517]](../../../sources/bibliography.md#s2517) | 🟦 自研 + 设计合作伙伴 | 🟦 据报与英特尔洽谈 EMIB [[S3532]](../../../sources/bibliography.md#s3532) |
-| 华为昇腾（Ascend） | 🟥 144 GB（950DT）[[S163]](../../../sources/bibliography.md#s163) | 🟥 4.0 TB/s [[S163]](../../../sources/bibliography.md#s163) | 🟥 受出口管制 [[S90042]](../../../sources/bibliography.md#s90042) | 🟦 自研 HBM；长鑫存储（CXMT）[[S3516]](../../../sources/bibliography.md#s3516) | 🟦 被迫国产化 |
+| 华为昇腾（Ascend） | 🟥 950DT：发布时 144 GB，产品页列 96 GB [[S163]](../../../sources/bibliography.md#s163)[[S92123]](../../../sources/bibliography.md#s92123) | 🟥 4.0 TB/s [[S163]](../../../sources/bibliography.md#s163) | 🟥 受出口管制 [[S90042]](../../../sources/bibliography.md#s90042) | 🟦 自研 HBM；长鑫存储（CXMT）[[S3516]](../../../sources/bibliography.md#s3516) | 🟦 被迫国产化 |
 | 高通 AI200 / AI250 | 🟩 768 GB LPDDR [[S173]](../../../sources/bibliography.md#s173) | 🟥 LPDDR，未公布数值 | 🟦 无需 | 🟦 移动 DRAM 供应链 | 🟩 无需 CoWoS 或 HBM |
 | SRAM 初创公司 | 🟥 44 GB SRAM（WSE-3）[[S166]](../../../sources/bibliography.md#s166) | 🟩 晶圆上 21 PB/s [[S166]](../../../sources/bibliography.md#s166) | 🟦 无需 | 🟦 仅需逻辑晶圆 | 🟩 无需 CoWoS 或 HBM |
 
@@ -57,7 +57,7 @@ quadrantChart
 
 ## 逐一审视挑战者
 
-![每颗加速器内存的水平柱状图：高通 AI200 每卡 768 GB LPDDR（宣布于 2026 年推出），AMD MI455X 432 GB HBM4（已发布），英伟达 Rubin 288 GB HBM4，微软 Maia 200 216 GB，谷歌 Ironwood 192 GB，AWS Trainium3 与华为昇腾 950DT 144 GB，英特尔 Gaudi 3 128 GB，SambaNova SN40L 64 GB HBM，Cerebras WSE-3 44 GB 晶圆上 SRAM；容量领先地位已转到 AMD 以及以带宽换容量的基于 LPDDR 的设计手中。](../../../assets/charts/15-memory-capacity-by-accelerator.svg)
+![每颗加速器内存的水平柱状图：高通 AI200 每卡 768 GB LPDDR（宣布于 2026 年推出），AMD MI455X 432 GB HBM4，英伟达 Rubin 288 GB HBM4，微软 Maia 200 216 GB，谷歌 Ironwood 192 GB，AWS Trainium3 与华为昇腾（Ascend）950DT 144 GB，英特尔 Gaudi 3 128 GB，SambaNova SN40L 64 GB HBM，Cerebras WSE-3 44 GB 晶圆上 SRAM；容量领先地位已转到 AMD 和基于 LPDDR 的设计手中，后者以带宽换取容量。](../../../assets/charts/15-memory-capacity-by-accelerator.svg)
 
 ### AMD —— 容量优先
 
@@ -73,7 +73,7 @@ AWS 表示，Trainium4 的内存带宽将是 Trainium3 的 4 倍、容量为 2 �
 
 ### 华为 —— 出口管制下的自给自足
 
-在无法获得最先进 HBM 的情况下，华为发布了自研 HBM：950PR 为 128 GB、1.6 TB/s，950DT 为 144 GB、4 TB/s [[S163]](../../../sources/bibliography.md#s163)。中国的长鑫存储（CXMT）于 2026 年开始小规模生产 [HBM3E](../../glossary.md#hbm3e) [[S3516]](../../../sources/bibliography.md#s3516)。华为以规模弥补不足：CloudMatrix 384 在 16 个机架上分布了 49 TB 内存 [[S340]](../../../sources/bibliography.md#s340)。
+在无法获得最先进 HBM 的情况下，华为发布了自研 HBM：950PR 为 128 GB、1.6 TB/s，950DT 为 144 GB、4 TB/s [[S163]](../../../sources/bibliography.md#s163)；其产品页现列出的 950DT 为 96 GB [[S92123]](../../../sources/bibliography.md#s92123)。据报道，中国的长鑫存储（CXMT）于 11 月开始生产 [HBM3E](../../glossary.md#hbm3e)，良率约 40%（此前报道为 20–30%）🟡 [[S92130]](../../../sources/bibliography.md#s92130)。华为以规模弥补不足：CloudMatrix 384 在 16 个机架上分布了 49 TB 内存 [[S340]](../../../sources/bibliography.md#s340)。
 
 ### 高通（仅基于公开信息）—— 押注 LPDDR
 
@@ -88,7 +88,7 @@ Cerebras 在一片晶圆上集成 44 GB [SRAM](../../glossary.md#sram)，带宽 
 > [!TIP]
 > **算例 —— Rubin 规格修订在[解码（decode）](../../glossary.md#decode)速度上的代价。** 在内存受限的解码中，每生成一个新 token 都需要从 HBM 读取模型权重与缓存，因此每秒 token 数与带宽成正比（见 [P3](../../primers/P3-the-four-bottlenecks.md)）。从 22 降至 19.2 TB/s，即每颗 GPU 下降 12.7% [[S103]](../../../sources/bibliography.md#s103)。MI455X 的 23.3 TB/s 比 Rubin 高约 21%（也高于 Rubin 22 TB/s 的发布目标）[[S90093]](../../../sources/bibliography.md#s90093)，因此纸面上每颗 GPU 的内存受限解码速度快约 21%；其 432 GB 还可多容纳 50% 的 [KV 缓存](../../glossary.md#kv-cache)：每颗 GPU 可服务更多并发的长上下文用户。
 
-![内存带宽水平柱状图：AMD MI455X 23.3 TB/s（已发布）与英伟达 Rubin 19.2 TB/s 领先；谷歌 Ironwood 7.37 TB/s 是最好的定制 ASIC，低约 2.6 倍，其后为微软 Maia 200 7.0、AWS Trainium3 4.9、华为昇腾 950DT 4.0 与英特尔 Gaudi 3 3.7 TB/s；高通 Cloud AI 100 Ultra 与 Tenstorrent Blackhole 等 LPDDR 和 GDDR 设计约为 0.5 TB/s。](../../../assets/charts/15-memory-bandwidth-by-accelerator.svg)
+![内存带宽水平柱状图：AMD MI455X 23.3 TB/s 与英伟达 Rubin 19.2 TB/s 领先；谷歌 Ironwood 7.37 TB/s 是最好的定制 ASIC，低约 2.6 倍，其后为微软 Maia 200 7.0、AWS Trainium3 4.9、华为昇腾（Ascend）950DT 4.0 与英特尔 Gaudi 3 3.7 TB/s；高通 Cloud AI 100 Ultra 与 Tenstorrent Blackhole 等 LPDDR 和 GDDR 设计约为 0.5 TB/s。](../../../assets/charts/15-memory-bandwidth-by-accelerator.svg)
 
 <details>
 <summary>🔧 技术细节：为什么机架带宽比较容易失真</summary>
@@ -98,10 +98,10 @@ Cerebras 在一片晶圆上集成 44 GB [SRAM](../../glossary.md#sram)，带宽 
 </details>
 
 > [!NOTE]
-> **🐂 看多观点。** 内存规格只是入场门槛，任何 HBM 买家都能追平；短期内无法追平的是约 60% 的 CoWoS 份额、对三家 HBM 厂商的优先认领权（仅 SK 海力士预计就将供应英伟达 2026 年 HBM 的 50% 以上）[[S90039]](../../../sources/bibliography.md#s90039)，以及截至 Q3 FY2027 的 $390B 承诺 🟡 [[S407]](../../../sources/bibliography.md#s407)[[S91005]](../../../sources/bibliography.md#s91005)。Rubin Ultra 的 1 TB [HBM4E](../../glossary.md#hbm4e) 将在 2027 年夺回容量领先地位 [[S110]](../../../sources/bibliography.md#s110)。
+> **🐂 看多观点。** 内存规格只是入场门槛，任何 HBM 买家都能追平；短期内无法追平的是约 60% 的 CoWoS 份额、对三家 HBM 厂商的优先认领权（仅 SK 海力士预计就将供应英伟达 2026 年 HBM 的 50% 以上）[[S90039]](../../../sources/bibliography.md#s90039)，以及截至 Q3 FY2027 的 $390B 承诺 [[S92002]](../../../sources/bibliography.md#s92002)。Rubin Ultra 的 1 TB [HBM4E](../../glossary.md#hbm4e) 将在 2027 年夺回容量领先地位 [[S110]](../../../sources/bibliography.md#s110)。
 
 > [!WARNING]
-> **🐻 看空观点。** 英伟达不得不下调已发布的规格，而 AMD 没有 [[S90006]](../../../sources/bibliography.md#s90006)；增长最快的 HBM 供应商三星正优先供应 AMD [[S3512]](../../../sources/bibliography.md#s3512)；CoWoS 产能到 2028 年可能翻倍 [[S3002]](../../../sources/bibliography.md#s3002)，这将削弱配额作为护城河的作用，而恰在此时，据报道 Rubin Ultra 将缩减为双裸片 [[S509]](../../../sources/bibliography.md#s509)。
+> **🐻 看空观点。** 英伟达不得不下调已发布的规格，而 AMD 没有 [[S90006]](../../../sources/bibliography.md#s90006)；增长最快的 HBM 供应商三星正优先供应 AMD [[S3512]](../../../sources/bibliography.md#s3512)；CoWoS 产能到 2028 年可能接近翻倍 [[S3002]](../../../sources/bibliography.md#s3002)[[S92262]](../../../sources/bibliography.md#s92262)，这将削弱配额作为护城河的作用，而恰在此时，据报道 Rubin Ultra 将缩减为双裸片 [[S509]](../../../sources/bibliography.md#s509)。DIGITIMES 预计，随着定制芯片增长，英伟达占 HBM 位元需求的份额将在 2027 年从 59.7% 降至 38.6% 🟡（预测）[[S92180]](../../../sources/bibliography.md#s92180)。
 
 ## 🎯 企业发展视角
 
@@ -135,7 +135,6 @@ Cerebras 在一片晶圆上集成 44 GB [SRAM](../../glossary.md#sram)，带宽 
 - [**S344**](../../../sources/bibliography.md#s344) AMD, *AMD Helios rack-scale AI infrastructure (product page)*, 2026. [Link](https://www.amd.com/ja/products/rackscale-solutions/helios.html)
 - [**S353**](../../../sources/bibliography.md#s353) AWS, *Announcing Amazon EC2 Trn3 UltraServers for faster, lower-cost generative AI training*, 2025-12-02. [Link](https://aws.amazon.com/about-aws/whats-new/2025/12/amazon-ec2-trn3-ultraservers/)
 - [**S379**](../../../sources/bibliography.md#s379) TrendForce News, *TSMC CoWoS capacity and customer allocation estimates (TrendForce / Morgan Stanley, as reported)*, 2025. [Link](https://www.trendforce.com/news/)
-- [**S407**](../../../sources/bibliography.md#s407) NVIDIA Corporation via SEC EDGAR, *NVIDIA Corporation Form 10-Q for quarter ended July 26, 2026*, 2026-08-28. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm)
 - [**S509**](../../../sources/bibliography.md#s509) TrendForce, *NVIDIA Rubin Ultra four-die single-package design not adopted amid advanced-packaging constraints*, 2026-04-01. [Link](https://www.trendforce.com/news/?p=55442)
 - [**S538**](../../../sources/bibliography.md#s538) AMD Investor Relations, *AAI 2026: AMD Delivers Full-Stack Compute for the Agentic AI Era*, 2026-07-23. [Link](https://ir.amd.com/news-events/press-releases/detail/1294/aai-2026-amd-delivers-full-stack-compute-for-the-agentic-ai-era)
 - [**S546**](../../../sources/bibliography.md#s546) TechWire Asia, *AMD Advancing AI 2026: Helios, OpenAI, Meta, Anthropic*, 2026-07. [Link](https://techwireasia.com/2026/07/amd-advancing-ai-2026-helios-openai-meta-anthropic/)
@@ -156,6 +155,10 @@ Cerebras 在一片晶圆上集成 44 GB [SRAM](../../glossary.md#sram)，带宽 
 - [**S90039**](../../../sources/bibliography.md#s90039) TrendForce, *Samsung, SK hynix reportedly tapped as NVIDIA Rubin HBM4 suppliers; shipments could start in March*, 2026-03-09. [Link](https://www.trendforce.com/news/2026/03/09/news-samsung-sk%E2%80%AFhynix-reportedly-tapped-as-nvidia-rubin-hbm4-suppliers-shipments-could-start-in-march/)
 - [**S90042**](../../../sources/bibliography.md#s90042) TrendForce, *Huawei unveils Ascend 950 with in-house HBM in 2026, touts SuperPoD to rival NVIDIA*, 2025-09-18. [Link](https://www.trendforce.com/news/2025/09/18/news-huawei-unveils-ascend-950-with-in-house-hbm-in-2026-touts-superpod-to-rival-nvidia/)
 - [**S90093**](../../../sources/bibliography.md#s90093) Tom's Hardware, *AMD takes the wraps off its Instinct MI455X AI accelerator: CDNA 5 and Helios rack-scale architecture*, 2026. [Link](https://www.tomshardware.com/pc-components/gpus/amd-takes-the-wraps-off-its-instinct-mi455x-ai-accelerator-cdna-5-and-helios-rack-scale-architecture-combine-to-take-the-fight-to-nvidia-in-the-data-center)
-- [**S91005**](../../../sources/bibliography.md#s91005) Carrying Value (Substack), *Nvidia's Quarter: A First Read, While We Wait for the 10-Q*, 2026-11-18. [Link](https://carryingvalue.substack.com/p/nvidias-quarter-a-first-read-while)
 - [**S91085**](../../../sources/bibliography.md#s91085) Google, *Introducing TPU 8tx and TPU 8i Max*, 2026-11-09. [Link](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/tpu-8i-max-and-8tx/)
 - [**S91086**](../../../sources/bibliography.md#s91086) TrendForce, *Google Marks First 4-TPU Year with 8tx and 8i Max…*, 2026-11-10. [Link](https://www.trendforce.com/news/2026/11/10/news-google-marks-first-ever-4-tpu-year-with-8tx-and-8i-max-as-8i-max-doubles-hbm-bandwidth-to-tackle-memory-wall/)
+- [**S92002**](../../../sources/bibliography.md#s92002) U.S. SEC (EDGAR), *NVIDIA Form 10-Q for the quarter ended October 25, 2026 (Q3 FY2027)*, 2026-12-09. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm)
+- [**S92123**](../../../sources/bibliography.md#s92123) Huawei Ascend (hiascend.com), *Atlas 950 SuperPoD product page*, 2026-12. [Link](https://www.hiascend.com/en/hardware/cluster?tag=950)
+- [**S92130**](../../../sources/bibliography.md#s92130) NeoTeo (DIGITIMES, Morgan Stanley, Reuters), *CXMT reportedly began HBM3E production in November at a 40% initial yield*, 2026-12-07. [Link](https://www.neoteo.com/en/cxmt-reportedly-began-hbm3e-production-in-november-at-a-40-initial-yield)
+- [**S92180**](../../../sources/bibliography.md#s92180) BigGo Finance, *AI Chip Landscape Set for Shakeup: Research Firm Forecasts ASIC Shipments to Surpass GPUs for First Time in 2027*, 2026-12. [Link](https://finance.biggo.com/news/fc88455b-8899-4a8f-b01b-70715901c3b4)
+- [**S92262**](../../../sources/bibliography.md#s92262) vlsi.kr, *JPMorgan cuts CoWoS demand estimates through 2028 (summary)*, 2026-12. [Link](https://www.vlsi.kr/en/jpmorgan-cowos-demand-cut-2028-en/)

@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/05-scale-up-nvlink-nvswitch/index.md "English original")为准。
 
-<sub>第 05 层（共 12 层）· NVLink 链路、NVSwitch 芯片及其构建的机架级域 · 约 6 分钟阅读 · 最后核实：2026-12-03</sub>
+<sub>第 05 层（共 12 层）· NVLink 链路、NVSwitch 芯片及其构建的机架级域 · 约 6 分钟阅读 · 最后核实：2026-12-23</sub>
 
 ## ⚡ 要点速览
 
@@ -12,7 +12,7 @@
 - **为何当下尤为重要：** [混合专家模型（MoE）](../../glossary.md#mixture-of-experts)与推理型模型让每一层都变成[全交换（all-to-all）](../../glossary.md#all-to-all)。英伟达称其 MoE 推理性能相较 [HGX](../../glossary.md#hgx) H200 提升约 10 倍 [[S5002]](../../../sources/bibliography.md#s5002)；基于相同芯片的数据显示，在偏重吞吐量的工作点上提升约 3 倍 [[S630]](../../../sources/bibliography.md#s630)。
 - **铜缆是不显山露水的护城河：** 每个机架可省去约 19 kW 功耗和约 $0.7M 的光学器件（估计）[[S5000]](../../../sources/bibliography.md#s5000)[[S5016]](../../../sources/bibliography.md#s5016)；但 200G 铜缆传输距离仅约 1 m [[S5010]](../../../sources/bibliography.md#s5010)，因此在共封装光学随 Feynman 到来之前，域的边界止于机架 🟢 [[S109]](../../../sources/bibliography.md#s109)。
 - **弱点与最强挑战者：** 72 颗 GPU 的规模落后于谷歌 9,216 芯片的 TPU pod [[S232]](../../../sources/bibliography.md#s232)；AMD 的 Helios 宣称 260 TB/s，高于 Rubin 下调后的 216 [[S226]](../../../sources/bibliography.md#s226)；[UALink](../../glossary.md#ualink) 与 [ESUN](../../glossary.md#esun) 旨在让这一层走向开放 [[S574]](../../../sources/bibliography.md#s574)[[S576]](../../../sources/bibliography.md#s576)，不过美满电子（Marvell）现称专用 UALink 交换机已无市场，正把客户转向基于以太网的 UALink 🟡 [[S91074]](../../../sources/bibliography.md#s91074)。
-- **[NVLink Fusion](../../glossary.md#nvlink-fusion) 开放了链路，但没有开放交换芯片：** 13 家合作伙伴，包括高通（Qualcomm）、富士通（Fujitsu）、英特尔（Intel）和 AWS Trainium4，且每套系统都必须包含英伟达芯片 🟡 [[S131]](../../../sources/bibliography.md#s131)[[S518]](../../../sources/bibliography.md#s518)[[S5018]](../../../sources/bibliography.md#s5018)。
+- **[NVLink Fusion](../../glossary.md#nvlink-fusion) 开放了链路，但没有开放交换芯片：** 15 家合作伙伴，包括高通（Qualcomm）、富士通（Fujitsu）、英特尔（Intel）、AWS Trainium4，以及 2026 年 11 月新增的 Rebellions（与 SK Telecom 合作）[[S92199]](../../../sources/bibliography.md#s92199) 和据报道加入的 d-Matrix [[S91059]](../../../sources/bibliography.md#s91059)，且每套系统都必须包含英伟达芯片 🟡 [[S131]](../../../sources/bibliography.md#s131)[[S518]](../../../sources/bibliography.md#s518)[[S5018]](../../../sources/bibliography.md#s5018)。
 
 ![对数刻度柱状图，展示每个纵向扩展域的 NVLink 总带宽：DGX-1 P100 为 1.28 TB/s（8 颗 GPU），DGX-1 V100 为 2.4，DGX-2 为 4.8（16 颗），HGX A100 为 4.8，HGX H100 为 7.2，HGX B200 为 14.4，GB200 与 GB300 NVL72 约 130 TB/s（72 颗 GPU），Vera Rubin NVL72 按下调后的量产规格为 216 TB/s（发布规格为 259），2027 年路线图上的 Kyber NVL144 约 518 TB/s（144 颗 GPU）。DGX GH200 在 256 颗 GPU 间达到 230 TB/s，但部署有限。](../../../assets/charts/05-nvlink-domain-bandwidth-by-system.svg)
 
@@ -136,4 +136,6 @@ mindmap
 - [**S90051**](../../../sources/bibliography.md#s90051) SDxCentral, *UALink Consortium takes another swing at Nvidia's NVLink supremacy with specification 2.0*, 2026-04. [Link](https://www.sdxcentral.com/news/ualink-consortium-takes-another-swing-at-nvidias-nvlink-supremacy-with-specification-20/)
 - [**S90060**](../../../sources/bibliography.md#s90060) Qualcomm, *Qualcomm Dragonfly AI300 (product page)*, 2026-06. [Link](https://www.qualcomm.com/data-center/products/qualcomm-dragonfly-ai300)
 - [**S91001**](../../../sources/bibliography.md#s91001) NVIDIA Newsroom, *NVIDIA Announces Financial Results for Third Quarter Fiscal 2027*, 2026-11-17. [Link](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027)
+- [**S91059**](../../../sources/bibliography.md#s91059) SiliconANGLE, *Raptor chip stacks 3D DRAM to tackle inference memory limits*, 2026-11-19. [Link](https://siliconangle.com/2026/11/19/raptor-chip-stacks-3d-dram-tackle-inference-memory-limits-sc26/)
 - [**S91074**](../../../sources/bibliography.md#s91074) 24/7 Wall St., *Astera Labs Stock Sinks After Marvell's CEO Says There's "No Longer a Market" for UALink Switches*, 2026-12-01. [Link](https://247wallst.com/investing/2026/12/02/astera-labs-stock-sinks-after-marvells-ceo-says-theres-no-longer-a-market-for-ualink-switches/)
+- [**S92199**](../../../sources/bibliography.md#s92199) NVIDIA Newsroom, *NVIDIA, Rebellions and SK Telecom Announce Collaboration to Advance Sovereign AI Infrastructure With NVIDIA NVLink Fusion*, 2026-11-08. [Link](https://nvidianews.nvidia.com/news/nvidia-rebellions-and-sk-telecom-announce-collaboration-to-advance-sovereign-ai-infrastructure-with-nvidia-nvlink-fusion)

@@ -3,18 +3,18 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/05-scale-up-nvlink-nvswitch/value-chain-and-corp-dev.md "English original")为准。
 
-<sub>第 05 层 · 纵向扩展（NVLink、NVSwitch）· 约 12 分钟阅读 · 最后核实：2026-12-03</sub>
+<sub>第 05 层 · 纵向扩展（NVLink、NVSwitch）· 约 12 分钟阅读 · 最后核实：2026-12-23</sub>
 
 ## ⚡ 要点速览
 
 - **英伟达保留了[纵向扩展（scale-up）](../../glossary.md#scale-up)的大部分价值：** 网络业务在 Q4 FY2026 达到约 $11B，增长主要由 [NVLink](../../glossary.md#nvlink) 交换芯片驱动；在 Q2 FY2027 约为 $17.5B（估计），占数据中心收入的五分之一 [[S402]](../../../sources/bibliography.md#s402)[[S5514]](../../../sources/bibliography.md#s5514)[[S408]](../../../sources/bibliography.md#s408)[[S90013]](../../../sources/bibliography.md#s90013)；Q3 电话会称其已超过 $21B [[S91004]](../../../sources/bibliography.md#s91004)。
 - **Rubin 让每机架的交换芯片含量翻倍：** 每台 [NVL72](../../glossary.md#nvl72) 有 36 颗 NVLink 交换芯片，GB300 为 18 颗。在一台 $7.8M 的 Vera Rubin 机架中，除 GPU、内存、CPU、散热和 ODM 利润之外约 19% 的部分包含了这些芯片（估计，摩根士丹利（Morgan Stanley）；本资料库推算余项）[[S332]](../../../sources/bibliography.md#s332)[[S330]](../../../sources/bibliography.md#s330)。
-- **铜缆供应商同样增长迅猛。** 安费诺（Amphenol）2026 年第三季度销售额增长 65% 至 $10.2B，AI 约占 IT 数据通信业务的四分之三 [[S5503]](../../../sources/bibliography.md#s5503)。Credo 凭借[有源电缆（AEC）](../../glossary.md#active-electrical-cable)，FY2026 收入增长两倍至 $1.335B [[S5504]](../../../sources/bibliography.md#s5504)。Astera Labs 季度收入翻倍至 $392M [[S3524]](../../../sources/bibliography.md#s3524)。
+- **铜缆供应商同样增长迅猛。** 安费诺（Amphenol）2026 年第三季度销售额增长 65% 至 $10.2B，AI 约占 IT 数据通信业务的四分之三 [[S5503]](../../../sources/bibliography.md#s5503)。Credo 最近一季收入为 $540M（+102%）[[S92174]](../../../sources/bibliography.md#s92174)；凭借[有源电缆（AEC）](../../glossary.md#active-electrical-cable)，FY2026 收入增长两倍至 $1.335B [[S5504]](../../../sources/bibliography.md#s5504)。Astera Labs 季度收入翻倍至 $392M [[S3524]](../../../sources/bibliography.md#s3524)。
 - **[SerDes](../../glossary.md#serdes) IP 正在整合：** 高通（Qualcomm）于 2025-12-18 完成对 Alphawave Semi 约 $2.4B 的收购。新思科技（Synopsys）与楷登电子（Cadence）向 [NVLink Fusion](../../glossary.md#nvlink-fusion) 授权 IP [[S4514]](../../../sources/bibliography.md#s4514)[[S4513]](../../../sources/bibliography.md#s4513)[[S217]](../../../sources/bibliography.md#s217)。
 - **光学与交换芯片初创公司正被收购：** 美满电子（Marvell）于 2026 年 2 月完成对 Celestial AI（首付 $3.25B）和 XConn 的收购，英伟达则以超过 $900M 招揽了 Enfabrica 的团队 [[S2513]](../../../sources/bibliography.md#s2513)[[S5508]](../../../sources/bibliography.md#s5508)[[S475]](../../../sources/bibliography.md#s475)。
 - **[Q8 · 价值池与并购机会]** 共有四个价值池：交换芯片、SerDes IP、铜缆互连与[光 I/O](../../glossary.md#optical-io)。英伟达在其机架中独占第一个；[UALink](../../glossary.md#ualink) 与以太网纵向扩展将于 2027 年向商用芯片厂商开放这一价值池 🟡 [[S90051]](../../../sources/bibliography.md#s90051)[[S275]](../../../sources/bibliography.md#s275)，不过美满电子称专用 UALink 交换机已不再有市场 🟡 [[S91074]](../../../sources/bibliography.md#s91074)。
 
-![季度收入横向柱状图：英伟达网络业务在 Q2 FY2027 约 $17.5B（根据 CFO 所称在 $14.8B 基础上环比增长 18% 估算；Q4 FY2026 的增长主要由 NVLink 纵向扩展交换芯片驱动），安费诺 2026 年第三季度 AI 相关 IT 数据通信约 $3.7B（推算：$10.2B 销售额的 48%，其中四分之三为 AI），Credo $0.48B（截至 2026 年 8 月的季度），Astera Labs $0.39B（2026 年第二季度，第三季度指引约 $0.55B）。三家供应商合计约 $4.6B，约为英伟达网络业务的四分之一。](../../../assets/charts/05-scale-up-supplier-revenue.svg)
+![季度收入横向柱状图：英伟达网络业务在 Q3 FY2027 超过 $21.0B（CFO 给出的下限；Q4 FY2026 的增长主要由 NVLink 纵向扩展交换机驱动），安费诺 2026 年 Q3 AI 相关 IT 数据通信约 $3.7B（推算：$10.2B 销售额的 48%，其中四分之三为 AI），Credo $0.48B（截至 2026 年 8 月的季度），Astera Labs $0.39B（2026 年 Q2，Q3 指引约 $0.55B）。三家供应商合计约 $4.6B，约为英伟达网络业务的 22%。](../../../assets/charts/05-scale-up-supplier-revenue.svg)
 
 ## 纵向扩展域中的收益由谁获取
 
@@ -44,7 +44,7 @@
 
 ## 供应商、合作伙伴与私营公司
 
-**NVLink Fusion 首发合作伙伴**包括联发科（MediaTek）、美满电子、世芯（Alchip）和 Astera Labs（定制芯片与互连），新思科技和楷登电子（IP），以及高通和富士通（Fujitsu）（CPU）[[S217]](../../../sources/bibliography.md#s217)[[S90031]](../../../sources/bibliography.md#s90031)。随后又有 Arm Neoverse 支持（2025 年 11 月）、AWS Trainium4（2025 年 12 月）以及英伟达对美满电子 $2B 的入股（2026 年 3 月）[[S219]](../../../sources/bibliography.md#s219)[[S518]](../../../sources/bibliography.md#s518)[[S218]](../../../sources/bibliography.md#s218)；d-Matrix 也称其 Raptor 芯片通过 Fusion 挂接 🟡 [[S91059]](../../../sources/bibliography.md#s91059)。其中多家同时支持开放阵营：Astera Labs 是 UALink 董事会成员 [[S5520]](../../../sources/bibliography.md#s5520)，美满电子则收购了 XConn 的 [PCIe](../../glossary.md#pcie)/CXL 交换芯片团队，为 UALink 时代的交换业务布局 [[S5508]](../../../sources/bibliography.md#s5508)[[S5510]](../../../sources/bibliography.md#s5510)；此后美满电子已把 UALink 团队转向以太网，称专用 UALink 交换机已不再有市场 🟡 [[S91074]](../../../sources/bibliography.md#s91074)。
+**NVLink Fusion 首发合作伙伴**包括联发科（MediaTek）、美满电子、世芯（Alchip）和 Astera Labs（定制芯片与互连），新思科技和楷登电子（IP），以及高通和富士通（Fujitsu）（CPU）[[S217]](../../../sources/bibliography.md#s217)[[S90031]](../../../sources/bibliography.md#s90031)。随后又有 Arm Neoverse 支持（2025 年 11 月）、AWS Trainium4（2025 年 12 月）以及英伟达对美满电子 $2B 的入股（2026 年 3 月）[[S219]](../../../sources/bibliography.md#s219)[[S518]](../../../sources/bibliography.md#s518)[[S218]](../../../sources/bibliography.md#s218)；2026 年 11 月，与 SK Telecom 合作的 Rebellions 加入（系统 2028 年就绪）[[S92199]](../../../sources/bibliography.md#s92199)；d-Matrix 也称其 Raptor 芯片通过 Fusion 挂接 🟡 [[S91059]](../../../sources/bibliography.md#s91059)。其中多家同时支持开放阵营：Astera Labs 是 UALink 董事会成员 [[S5520]](../../../sources/bibliography.md#s5520)，美满电子则收购了 XConn 的 [PCIe](../../glossary.md#pcie)/CXL 交换芯片团队，为 UALink 时代的交换业务布局 [[S5508]](../../../sources/bibliography.md#s5508)[[S5510]](../../../sources/bibliography.md#s5510)；此后美满电子已把 UALink 团队转向以太网，称专用 UALink 交换机已不再有市场 🟡 [[S91074]](../../../sources/bibliography.md#s91074)。
 
 | 私营公司 | 业务 | 最近一次公开融资 | 为何重要 |
 |---|---|---|---|
@@ -144,3 +144,5 @@ flowchart LR
 - [**S91059**](../../../sources/bibliography.md#s91059) SiliconANGLE, *Raptor chip stacks 3D DRAM to tackle inference memory limits*, 2026-11-19. [Link](https://siliconangle.com/2026/11/19/raptor-chip-stacks-3d-dram-tackle-inference-memory-limits-sc26/)
 - [**S91074**](../../../sources/bibliography.md#s91074) 24/7 Wall St., *Astera Labs Stock Sinks After Marvell's CEO Says There's "No Longer a Market" for UALink Switches*, 2026-12-01. [Link](https://247wallst.com/investing/2026/12/02/astera-labs-stock-sinks-after-marvells-ceo-says-theres-no-longer-a-market-for-ualink-switches/)
 - [**S91076**](../../../sources/bibliography.md#s91076) U.S. SEC (EDGAR), *Lumentum Form 8-K exhibit 99.1: Marvell to acquire Lumentum (joint press release)*, 2026-11-02. [Link](https://www.sec.gov/Archives/edgar/data/0001633978/000119312526442758/d163169dex991.htm)
+- [**S92174**](../../../sources/bibliography.md#s92174) U.S. SEC (EDGAR), *Credo Form 8-K exhibit 99.1: second quarter fiscal 2027 results*, 2026-12-01. [Link](https://www.sec.gov/Archives/edgar/data/0001807794/000162828026076473/credoq22027ex-991.htm)
+- [**S92199**](../../../sources/bibliography.md#s92199) NVIDIA Newsroom, *NVIDIA, Rebellions and SK Telecom Announce Collaboration to Advance Sovereign AI Infrastructure With NVIDIA NVLink Fusion*, 2026-11-08. [Link](https://nvidianews.nvidia.com/news/nvidia-rebellions-and-sk-telecom-announce-collaboration-to-advance-sovereign-ai-infrastructure-with-nvidia-nvlink-fusion)

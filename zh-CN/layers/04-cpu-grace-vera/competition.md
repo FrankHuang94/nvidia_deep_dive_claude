@@ -3,19 +3,19 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/04-cpu-grace-vera/competition.md "English original")为准。
 
-<sub>第 04 层 · CPU（Grace、Vera）· 阅读约 12 分钟 · 最近核实：2026-12-03</sub>
+<sub>第 04 层 · CPU（Grace、Vera）· 阅读约 12 分钟 · 最近核实：2026-12-23</sub>
 
 ## ⚡ 要点速览
 
 - **是两场竞赛，而不是一场。** 在自家 GPU 机架内部，英伟达（NVIDIA）几乎理所当然地赢得[主机 CPU](../../glossary.md#host-cpu) 插槽；但在规模大得多的通用服务器 CPU 市场上，它只是新入局者——2025 年 x86 仍占约 90% 的出货量 [[S4500]](../../../sources/bibliography.md#s4500)。
-- **[Arm](../../glossary.md#arm-isa) 的份额取决于统计口径：**2026 年第一季度占服务器 CPU 出货量的 13.2%（Mercury）至 17.7%（UBS），但非 x86 系统占服务器*收入*的 47.9%，因为 Grace 是装在价格极高的 GPU 机架里出货的 [[S4502]](../../../sources/bibliography.md#s4502)[[S4503]](../../../sources/bibliography.md#s4503)[[S4501]](../../../sources/bibliography.md#s4501)。
+- **[Arm](../../glossary.md#arm-isa) 的份额取决于统计口径：**2026 年第一季度占服务器 CPU 出货量的 13.2%（Mercury）至 17.7%（UBS），但非 x86 系统在 2026 年第三季度占服务器*收入*的 48.7%（第一季度为 47.9%），因为 Grace 是装在价格极高的 GPU 机架里出货的 [[S4502]](../../../sources/bibliography.md#s4502)[[S4503]](../../../sources/bibliography.md#s4503)[[S4501]](../../../sources/bibliography.md#s4501)[[S92270]](../../../sources/bibliography.md#s92270)。
 - **英伟达不拼核心数。** Vera 有 88 核；EPYC Venice 最多 256 核，Graviton5 192 核，Xeon 6+ 有 288 个能效核（E-core）[[S100]](../../../sources/bibliography.md#s100)[[S144]](../../../sources/bibliography.md#s144)[[S4526]](../../../sources/bibliography.md#s4526)[[S4525]](../../../sources/bibliography.md#s4525)。
 - **Vera 的领先之处在于 GPU 链路：**1.8 TB/s 的缓存一致 [NVLink-C2C](../../glossary.md#nvlink-c2c)，对比 [PCIe](../../glossary.md#pcie) Gen6 x16 主机链路的约 256 GB/s，约为 7 倍 [[S100]](../../../sources/bibliography.md#s100)[[S144]](../../../sources/bibliography.md#s144)。其内存带宽优势（1.2 TB/s）已被 Venice 宣称的 1.6 TB/s 追平 [[S144]](../../../sources/bibliography.md#s144)。
 - **[Q5 · 最强挑战者]** 以 AMD 为首的 x86 在位者：2026 年 AMD 占 x86 服务器出货量的 34.5%、按金额计约 46%，且是 AMD Helios 机架的主机 CPU [[S4505]](../../../sources/bibliography.md#s4505)[[S4503]](../../../sources/bibliography.md#s4503)[[S538]](../../../sources/bibliography.md#s538)。
 - **[超大规模云厂商](../../glossary.md#hyperscaler)的自研 Arm**（Graviton、Axion、Cobalt）限制了英伟达在最大买家通用集群中所能赢得的份额：AWS 表示其新增 CPU 容量中超过一半是 Graviton [[S4527]](../../../sources/bibliography.md#s4527)。
 - **英伟达机架内部的插槽正在变得可争夺：**经 [NVLink Fusion](../../glossary.md#nvlink-fusion) 接入的高通（Qualcomm）与富士通 CPU、带 [NVLink](../../glossary.md#nvlink) 的英特尔（Intel）x86，以及 Arm 自己的 AGI CPU 🟡 [[S90031]](../../../sources/bibliography.md#s90031)[[S468]](../../../sources/bibliography.md#s468)[[S4510]](../../../sources/bibliography.md#s4510)。
 
-![Arm 在服务器 CPU 出货量中份额的折线图：Mercury Research 为 12.5%（2025 年第四季度）和 13.2%（2026 年第一季度）；UBS 为 11.5%（2025 年第一季度）和 17.7%（2026 年第一季度），预测 2030 年达 40–45%；TrendForce 2025 年约 10%，预测 2026 年超过 20%、2027 年约 30%。IDC 认为非 x86（主要为 Arm）占 2026 年第一季度服务器收入的 47.9%，但该数字被基于英伟达 Grace 的 GPU 机架抬高，因为 CPU 只占这些机架成本的一小部分。](../../../assets/charts/04-arm-server-cpu-share-trackers.svg)
+![Arm 在服务器 CPU 出货量中份额的折线图：Mercury Research 为 12.5%（2025 年 Q4）和 13.2%（2026 年 Q1）；UBS 为 11.5%（2025 年 Q1）和 17.7%（2026 年 Q1），预测 2030 年达 40-45%；TrendForce 2025 年约 10%，预测 2026 年超过 20%、2027 年约 30%。IDC 认为非 x86（主要为 Arm）占服务器收入的比重在 2026 年 Q1 为 47.9%、2026 年 Q3 为 48.7%，但该数字被基于英伟达 Grace 的 GPU 机架抬高，因为 CPU 只占这些机架成本的一小部分。](../../../assets/charts/04-arm-server-cpu-share-trackers.svg)
 
 ## CPU 竞赛如何计分
 
@@ -163,3 +163,4 @@ quadrantChart
 - [**S91038**](../../../sources/bibliography.md#s91038) The Motley Fool, *QUALCOMM (QCOM) Q4 2026 Earnings Call Transcript*, 2026-11-04. [Link](https://www.fool.com/earnings/call-transcripts/2026/11/05/qualcomm-qcom-q4-2026-earnings-call-transcript/)
 - [**S91091**](../../../sources/bibliography.md#s91091) Microsoft (Official Blog), *Ignite 2026: Building the frontier ecosystem*, 2026-11-17. [Link](https://blogs.microsoft.com/blog/2026/11/17/ignite-2026-building-the-frontier-ecosystem/)
 - [**S91092**](../../../sources/bibliography.md#s91092) AMD Newsroom, *Microsoft Running Workload Validation with AMD Helios Rackscale Solution*, 2026-11-23. [Link](https://newsroom.amd.com/news/microsoft-running-workload-validation-amd-helios-rackscale-solution/)
+- [**S92270**](../../../sources/bibliography.md#s92270) IDC, *Worldwide Server Market Revenue Nearly Doubles to a Record $227.6 Billion in Q3 2026*, 2026-12-10. [Link](https://idc.com/resource-center/press-releases/worldwide-server-market-revenue-nearly-doubles-to-a-record-227-6-billion-in-q3-2026-as-ai-infrastructure-investment-accelerates-according-to-idc/)

@@ -1,13 +1,13 @@
 # Inference and AI software: History and how NVIDIA built it
 
-<sub>Layer 11 · Inference and AI software · ~11 min read · Last verified: 2026-11-05</sub>
+<sub>Layer 11 · Inference and AI software · ~11 min read · Last verified: 2026-12-23</sub>
 
 ## ⚡ The Executive Take
 
 - **Four moves in ten years:** TensorRT (2016), [Triton](../../glossary.md#triton) (2018), [TensorRT-LLM](../../glossary.md#tensorrt-llm) and NIM (2023–24), then Dynamo (2025; 1.0 in March 2026) [[S11505]](../../sources/bibliography.md#s11505)[[S11009]](../../sources/bibliography.md#s11009)[[S522]](../../sources/bibliography.md#s522)[[S11014]](../../sources/bibliography.md#s11014)[[S32015]](../../sources/bibliography.md#s32015)[[S90066]](../../sources/bibliography.md#s90066).
 - **Talent bought where short:** Deci, Run:ai, OctoAI and CentML, ~$1.65B in 14 months 🟡 [[S478]](../../sources/bibliography.md#s478)[[S476]](../../sources/bibliography.md#s476)[[S11510]](../../sources/bibliography.md#s11510)[[S11509]](../../sources/bibliography.md#s11509).
 - **A hardware hedge:** the ~$20B Groq licence and team became the Groq 3 LPX decode rack, in production from August 2026 [[S90019]](../../sources/bibliography.md#s90019)[[S506]](../../sources/bibliography.md#s506).
-- **Distribution:** a ~$12.9B Hugging Face agreement (September 2026) awaits regulatory review 🟡 [[S11026]](../../sources/bibliography.md#s11026)[[S11500]](../../sources/bibliography.md#s11500).
+- **Distribution:** a ~$12.9B Hugging Face agreement (September 2026) cannot close before a European Commission review [[S11026]](../../sources/bibliography.md#s11026)[[S11500]](../../sources/bibliography.md#s11500)[[S92038]](../../sources/bibliography.md#s92038).
 - **[Q4 · Source of advantage]** Integration and speed: software lifted GB300 [NVL72](../../glossary.md#nvl72)'s MLPerf DeepSeek-R1 Server result ~2.9× in a year, and 72-GPU [NVLink](../../glossary.md#nvlink) domains serve giant [MoE](../../glossary.md#mixture-of-experts) models [[S601]](../../sources/bibliography.md#s601)[[S603]](../../sources/bibliography.md#s603).
 - **[Q6 · Replication cost]** 🔴 Est. ~3–5 years, ~$1–3B and ~500–1,000 engineers on new silicon that rides open engines; rack-scale serving adds hardware years.
 
@@ -19,7 +19,7 @@ timeline
     2023 : TensorRT-LLM open-sourced
     2024 : NIM microservices : Deci, Run:ai, OctoAI bought
     2025 : Dynamo open-sourced, Triton folded in : CentML bought : Groq licence and team
-    2026 : Dynamo 1.0 and Groq 3 LPX : Hugging Face deal signed, pending
+    2026 : Dynamo 1.0 and Groq 3 LPX : Poolside licence and team : Hugging Face deal signed, pending
 ```
 
 ## From one fast GPU to an inference factory
@@ -36,17 +36,18 @@ timeline
 | 2025-03-18 | Dynamo open-sourced (Apache 2.0) | Sits above vLLM and SGLang instead of fighting them | [[S32015]](../../sources/bibliography.md#s32015)[[S11001]](../../sources/bibliography.md#s11001) |
 | 2025-12-24 | Groq licence + team (~$20B) | SRAM decode tier without merger review | [[S90018]](../../sources/bibliography.md#s90018)[[S90019]](../../sources/bibliography.md#s90019) |
 | 2026-03-16 | Dynamo 1.0; Groq 3 LPX unveiled | Production "inference OS" plus a decode rack | [[S90066]](../../sources/bibliography.md#s90066)[[S90003]](../../sources/bibliography.md#s90003) |
+| 2026-08 | Poolside licence + team ($6.6B) | Bought a coding-model team without a full acquisition | [[S92002]](../../sources/bibliography.md#s92002) |
 | 2026-09-03 | Hugging Face (~$12.9B, pending) | Owns the hub where open models are found | [[S11026]](../../sources/bibliography.md#s11026)[[S11500]](../../sources/bibliography.md#s11500) |
 
 > [!TIP]
 > **Worked example — buy vs build, in R&D terms.** Deci, OctoAI and CentML cost ~$950M combined (press-reported) [[S478]](../../sources/bibliography.md#s478)[[S11510]](../../sources/bibliography.md#s11510)[[S11509]](../../sources/bibliography.md#s11509), about 5% of NVIDIA's $18.5B FY2026 R&D budget [[S401]](../../sources/bibliography.md#s401). The Groq deal (~$20B) equals ~1.1 years of that R&D [[S90019]](../../sources/bibliography.md#s90019). Small teams sped up software NVIDIA was building anyway; the big cheques bought hardware and distribution it lacked.
 
-![Log-scale horizontal bar chart of inference-related deals. NVIDIA: Groq licence and team (~$20,000M reported, Dec 2025), Hugging Face ($12,930M announced Sep 2026, pending, close expected H1 2027), Run:ai (~$700M, 2024), CentML (up to ~$400M incl. earn-outs, 2025), Deci (~$300M, 2024), OctoAI (~$250M, 2024). Qualcomm: Modular ($3,900M, 2026). AMD: Silo AI ($665M, 2024) plus undisclosed Nod.ai, Brium, the Untether AI team and MK1. Intel's ~$1.6B SambaNova talks did not complete; Red Hat's Neural Magic purchase was undisclosed (5 deals in total without a price).](../../assets/charts/11-inference-deal-values.svg)
+![Log-scale horizontal bar chart of inference-related deals. NVIDIA: Groq licence and team (~$20,000M reported, Dec 2025), Hugging Face ($12,930M announced Sep 2026, pending, close expected H1 2027), Poolside licence and team ($6,600M, Aug 2026), Run:ai (~$700M, 2024), CentML (up to ~$400M incl. earn-outs, 2025), Deci (~$300M, 2024), OctoAI (~$250M, 2024). Qualcomm: Modular ($3,900M, 2026). AMD: Silo AI ($665M, 2024) plus undisclosed Nod.ai, Brium, the Untether AI team and MK1. Intel's ~$1.6B SambaNova talks did not complete; Red Hat's Neural Magic purchase was undisclosed (5 deals in total without a price).](../../assets/charts/11-inference-deal-values.svg)
 
 <details>
 <summary>🔧 Under the hood: why a "licence plus team" instead of an acquisition</summary>
 
-The Groq deal was a non-exclusive licence plus hiring (founder Jonathan Ross, president Sunny Madra and much of the team); Groq kept GroqCloud under a new CEO [[S90018]](../../sources/bibliography.md#s90018). Analysts read it as a way to get technology and people without a merger review [[S90019]](../../sources/bibliography.md#s90019)[[S474]](../../sources/bibliography.md#s474); former Groq engineers later sued Groq's board [[S118]](../../sources/bibliography.md#s118). Hugging Face, by contrast, is a full acquisition awaiting approval, expected to close in H1 2027 [[S11026]](../../sources/bibliography.md#s11026)[[S11027]](../../sources/bibliography.md#s11027).
+The Groq deal was a non-exclusive licence plus hiring (founder Jonathan Ross, president Sunny Madra and much of the team); Groq kept GroqCloud under a new CEO [[S90018]](../../sources/bibliography.md#s90018). Analysts read it as a way to get technology and people without a merger review [[S90019]](../../sources/bibliography.md#s90019)[[S474]](../../sources/bibliography.md#s474); former Groq engineers later sued Groq's board [[S118]](../../sources/bibliography.md#s118). Hugging Face, by contrast, is a full acquisition: the European Commission will review it, and it is expected to close in H1 2027 [[S11026]](../../sources/bibliography.md#s11026)[[S11027]](../../sources/bibliography.md#s11027)[[S92038]](../../sources/bibliography.md#s92038).
 
 </details>
 
@@ -149,3 +150,5 @@ Three sources compound. **Software on fixed silicon:** the same GB300 NVL72 went
 - [**S90019**](../../sources/bibliography.md#s90019) TechSpot, *Nvidia's $20 billion Groq deal looks a lot like an acquisition*, 2025-12. [Link](https://www.techspot.com/news/110723-nvidia-20-billion-groq-deal-looks-lot-like.html)
 - [**S90051**](../../sources/bibliography.md#s90051) SDxCentral, *UALink Consortium takes another swing at Nvidia's NVLink supremacy with specification 2.0*, 2026-04. [Link](https://www.sdxcentral.com/news/ualink-consortium-takes-another-swing-at-nvidias-nvlink-supremacy-with-specification-20/)
 - [**S90066**](../../sources/bibliography.md#s90066) HPCwire (NVIDIA press release), *NVIDIA enters production with Dynamo, the broadly adopted inference operating system for AI factories*, 2026-03-17. [Link](https://www.hpcwire.com/aiwire/tag/dynamo-1-0/)
+- [**S92002**](../../sources/bibliography.md#s92002) U.S. SEC (EDGAR), *NVIDIA Form 10-Q for the quarter ended October 25, 2026 (Q3 FY2027)*, 2026-12-09. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm)
+- [**S92038**](../../sources/bibliography.md#s92038) The Brussels Times, *EU Commission takes control of NVIDIA's AI deal with Hugging Face*, 2026-12-21. [Link](https://www.brusselstimes.com/2459809/eu-commission-takes-control-of-nvidias-ai-deal-with-hugging-face)

@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/10-libraries-cuda-x/history-and-how-built.md "English original")为准。
 
-<sub>第 10 层 · 软件库（CUDA-X） · 约 11 分钟阅读 · 最近核实：2026-11-05</sub>
+<sub>第 10 层 · 软件库（CUDA-X） · 约 11 分钟阅读 · 最近核实：2026-12-23</sub>
 
 ## ⚡ 要点速览
 
@@ -56,6 +56,7 @@ timeline
 | 2023-05 | >3,000 个应用 | [[S533]](../../../sources/bibliography.md#s533) |
 | 2025-10 | 约 350 个 CUDA-X 软件库 | [[S10501]](../../../sources/bibliography.md#s10501) |
 | 2026-03 | “数以百计”的软件库；cuDF 和 cuVS 被定位为基础 | [[S10047]](../../../sources/bibliography.md#s10047)[[S10504]](../../../sources/bibliography.md#s10504) |
+| 2026-12 | 1,100 万 CUDA 开发者，下载量 >9 亿次（统计口径均未说明） | [[S91017]](../../../sources/bibliography.md#s91017) |
 
 > [!TIP]
 > **算例 —— 为什么软件库数量不是 KPI。** 英伟达对外宣传的数字从 550 个“SDK 和 AI 模型”（2022 年 9 月）降至约 350 个“软件库”（2025 年 10 月），降幅 36%；而加速应用数量从 2,000 个（2021 年）增至 3,000 个（2023 年），增长 50% [[S532]](../../../sources/bibliography.md#s532)[[S10501]](../../../sources/bibliography.md#s10501)[[S537]](../../../sources/bibliography.md#s537)[[S533]](../../../sources/bibliography.md#s533)。前一个序列改变了口径（剔除了模型）；后一个衡量的是采用程度。做尽职调查时，应统计第三方集成（Snowflake、Spark、Faiss），而不是英伟达自己的计数。
@@ -149,3 +150,4 @@ timeline
 - [**S10526**](../../../sources/bibliography.md#s10526) Benzinga, *Jensen Huang Predicts Every Enterprise On The Planet Will Eventually Run On Nvidia's 'Operating System For AI'*, 2024-02. [Link](https://in.benzinga.com/markets/equities/24/02/37255204/jensen-huang-predicts-every-enterprise-on-the-planet-will-eventually-run-on-nvidias-operating-sy)
 - [**S10531**](../../../sources/bibliography.md#s10531) Converge Digest, *AMD completes $665 million acquisition of Silo AI*, 2024-08-12. [Link](https://convergedigest.com/amd-completes-665-million-acquisition-of-silo-ai/?amp=1)
 - [**S10535**](../../../sources/bibliography.md#s10535) SemiAnalysis, *AMD 2.0 – New Sense of Urgency / MI450X Chance to Beat Nvidia / Nvidia's New Moat*, 2025-04. [Link](https://newsletter.semianalysis.com/p/amd-2-0-new-sense-of-urgency-mi450x-chance-to-beat-nvidia-nvidias-new-moat)
+- [**S91017**](../../../sources/bibliography.md#s91017) NVIDIA Blog, *NVIDIA's Ian Buck: America's AI Factories Are Being Built at Home and Headed to Orbit*, 2026-12-01. [Link](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/)

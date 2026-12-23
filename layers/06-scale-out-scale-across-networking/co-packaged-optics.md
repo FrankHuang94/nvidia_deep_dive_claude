@@ -1,6 +1,6 @@
 # Co-packaged optics
 
-<sub>Layer 06 · Scale-out and scale-across networking · ~7 min read · Last verified: 2026-12-03</sub>
+<sub>Layer 06 · Scale-out and scale-across networking · ~7 min read · Last verified: 2026-12-23</sub>
 
 ## ⚡ The Executive Take
 
@@ -8,7 +8,7 @@
 - **[Co-packaged optics](../../glossary.md#co-packaged-optics) (CPO)** moves the optical engines from front-panel [pluggable transceivers](../../glossary.md#pluggable-transceiver) onto the switch package; by repo estimate that saves ~5–11 MW of optics power per 100,000 GPUs (Est.).
 - **NVIDIA claimed 3.5× better power efficiency and 10× resiliency (March 2025),** and 5× lower power with 4× fewer lasers for [Spectrum-X](../../glossary.md#spectrum-x) Photonics in 2026 [[S265]](../../sources/bibliography.md#s265)[[S6020]](../../sources/bibliography.md#s6020).
 - **Products:** Quantum-X Photonics ([InfiniBand](../../glossary.md#infiniband), 144 × 800G) and Spectrum-X Photonics (Ethernet, up to ~400 Tb/s across 2,048 × 200G ports), built on TSMC's COUPE process with [micro-ring modulators](../../glossary.md#micro-ring-modulator) [[S90048]](../../sources/bibliography.md#s90048)[[S90049]](../../sources/bibliography.md#s90049).
-- **Timing:** first InfiniBand CPO deployments were reported for early 2026 (CoreWeave, Lambda, TACC) 🟡 [[S6022]](../../sources/bibliography.md#s6022); NVIDIA began shipping Spectrum-X CPO switches to select partners in June 2026 and announced full production in August 🟡 [[S6019]](../../sources/bibliography.md#s6019)[[S6020]](../../sources/bibliography.md#s6020). Volume evidence is thin 🔴 [[S6021]](../../sources/bibliography.md#s6021).
+- **Timing:** first InfiniBand CPO deployments were reported for early 2026 (CoreWeave, Lambda, TACC) 🟡 [[S6022]](../../sources/bibliography.md#s6022); NVIDIA began shipping Spectrum-X CPO switches to select partners in June 2026 and announced full production in August 🟡 [[S6019]](../../sources/bibliography.md#s6019)[[S6020]](../../sources/bibliography.md#s6020). The CEO's December 2026 letter confirms the first co-packaged silicon photonics have shipped 🟢 [[S92056]](../../sources/bibliography.md#s92056)[[S92057]](../../sources/bibliography.md#s92057); volume evidence is still thin 🔴 [[S6021]](../../sources/bibliography.md#s6021).
 - **The catch is serviceability:** a failed pluggable is a hot-swap; a failed co-packaged engine can mean replacing a switch; Huang said copper stays more reliable for GPU-to-GPU links [[S6018]](../../sources/bibliography.md#s6018).
 
 ![Two-panel bar chart. Left: DSP pluggable optics about 19 pJ/bit (~15 W per 800G; NVIDIA cites ~30 W per 1.6T module), linear pluggables about 11 pJ/bit, co-packaged optics 5.4-5.6 pJ/bit derived from NVIDIA's 3.5x and Broadcom's ~70% savings claims. Right: in a 3-tier 800G fat tree optics draw about 90 W per GPU with pluggables vs 36 W with CPO switches, roughly 5.3 MW saved per 100,000 GPUs (estimate).](../../assets/charts/06-cpo-vs-pluggable-power.svg)
@@ -41,7 +41,7 @@ A middle path, [linear pluggable optics](../../glossary.md#linear-pluggable-opti
 
 ## 2. NVIDIA's photonics switches
 
-| Switch | Fabric | Ports × speed | Capacity | Status (2026-11) |
+| Switch | Fabric | Ports × speed | Capacity | Status (2026-12) |
 |---|---|---|---|---|
 | Quantum-X Photonics Q3450 | InfiniBand XDR | 144 × 800G | 115.2 Tb/s, liquid-cooled | Targeted late 2025 [[S265]](../../sources/bibliography.md#s265); moved to early 2026 [[S515]](../../sources/bibliography.md#s515); first deployments reported 🟡 [[S6022]](../../sources/bibliography.md#s6022) |
 | Spectrum-X Photonics SN6810 | Ethernet (Spectrum-6) | 128 × 800G or 512 × 200G | 102.4 Tb/s | Shipping to select partners from June 2026 🟡 [[S6019]](../../sources/bibliography.md#s6019) |
@@ -51,7 +51,7 @@ A middle path, [linear pluggable optics](../../glossary.md#linear-pluggable-opti
 Specs: [[S265]](../../sources/bibliography.md#s265)[[S90048]](../../sources/bibliography.md#s90048). Partners include TSMC, Coherent, Corning, Foxconn, Lumentum and SENKO [[S90049]](../../sources/bibliography.md#s90049).
 
 > [!WARNING]
-> **Conflicting timelines:** Quantum-X Photonics was targeted for late 2025 [[S265]](../../sources/bibliography.md#s265)[[S90048]](../../sources/bibliography.md#s90048) and later reported for early 2026 [[S515]](../../sources/bibliography.md#s515); the repo's fact sheet found no confirmed 2026 customer shipments, while June–August 2026 reports describe shipments and "full production" [[S6019]](../../sources/bibliography.md#s6019)[[S6020]](../../sources/bibliography.md#s6020), and analysts call the volume evidence thin [[S6021]](../../sources/bibliography.md#s6021). Treat 2026 volumes as 🟡 reported.
+> **Conflicting timelines:** Quantum-X Photonics was targeted for late 2025 [[S265]](../../sources/bibliography.md#s265)[[S90048]](../../sources/bibliography.md#s90048) and later reported for early 2026 [[S515]](../../sources/bibliography.md#s515); June–August 2026 reports describe Spectrum-X shipments and "full production" [[S6019]](../../sources/bibliography.md#s6019)[[S6020]](../../sources/bibliography.md#s6020), and the CEO's year-end letter says the first co-packaged photonics shipped [[S92056]](../../sources/bibliography.md#s92056). The repo has no volume figure, and analysts have called the volume evidence thin [[S6021]](../../sources/bibliography.md#s6021). Treat shipping as 🟢 and 2026 volumes as 🟡 reported.
 
 ## 3. The reliability and serviceability debate
 
@@ -80,7 +80,7 @@ Micro-ring modulators are rings a few micrometres across that switch light by sh
 ## 🎯 Corp Dev Lens
 
 1. **Value shifts from module makers to the switch package.** If CPO wins, part of the ~$6,000 of pluggable optics per GPU [[S6016]](../../sources/bibliography.md#s6016) moves to switch vendors and their photonics suppliers [[S90049]](../../sources/bibliography.md#s90049); pluggable-module vendors face mix risk.
-2. **Lasers are the new choke point:** the replaceable, failure-prone, supply-constrained part; who has the indium-phosphide laser capacity? Marvell's pending ~$115B all-stock bid for Lumentum (announced November 2026) is one answer [[S91076]](../../sources/bibliography.md#s91076).
+2. **Lasers are the new choke point:** the replaceable, failure-prone, supply-constrained part; who has the indium-phosphide laser capacity? Marvell's pending ~$115B all-stock bid for Lumentum (announced November 2026) is one answer [[S91076]](../../sources/bibliography.md#s91076), now under an extended FTC review with closing targeted for the end of 2027 [[S92169]](../../sources/bibliography.md#s92169); Coherent signed a second multibillion-dollar optics deal in December 🟡 [[S92171]](../../sources/bibliography.md#s92171).
 3. **Broadcom ships CPO too** [[S282]](../../sources/bibliography.md#s282)[[S281]](../../sources/bibliography.md#s281), so CPO alone is no NVIDIA moat; the edge is integration with its switch-plus-NIC platform and Vera Rubin timing.
 4. **Qualcomm question (public information only):** with NVIDIA itself backing optical-I/O start-ups such as Ayar Labs [[S482]](../../sources/bibliography.md#s482), is photonics a field where partnerships or minority stakes are the cheaper way for a datacenter entrant to stay current?
 
@@ -107,3 +107,7 @@ Micro-ring modulators are rings a few micrometres across that switch light by sh
 - [**S90048**](../../sources/bibliography.md#s90048) Converge Digest, *NVIDIA debuts Spectrum-X and Quantum-X Photonics switches*, 2025-03-18. [Link](https://convergedigest.com/nvidia-debuts-spectrum-x-and-quantum-x-photonics-switches/)
 - [**S90049**](../../sources/bibliography.md#s90049) Tom's Hardware, *Nvidia outlines plans for using light for communication between AI GPUs by 2026*, 2025-03. [Link](https://www.tomshardware.com/networking/nvidia-outlines-plans-for-using-light-for-communication-between-ai-gpus-by-2026-silicon-photonics-and-co-packaged-optics-may-become-mandatory-for-next-gen-ai-data-centers)
 - [**S91076**](../../sources/bibliography.md#s91076) U.S. SEC (EDGAR), *Lumentum Form 8-K exhibit 99.1: Marvell to acquire Lumentum (joint press release)*, 2026-11-02. [Link](https://www.sec.gov/Archives/edgar/data/0001633978/000119312526442758/d163169dex991.htm)
+- [**S92056**](../../sources/bibliography.md#s92056) Yahoo Finance, *NVIDIA CEO's year-end letter to employees (report)*, 2026-12-21. [Link](https://finance.yahoo.com/technology/ai/articles/jensen-huang-end-letter-promises-150851586.html)
+- [**S92057**](../../sources/bibliography.md#s92057) BigGo Finance, *NVIDIA CEO year-end letter: Vera Rubin in full production, CPO silicon photonics products shipping*, 2026-12-21. [Link](https://finance.biggo.com/news/4ee75bb9-a6a1-47fc-85cd-781d47166aa5)
+- [**S92169**](../../sources/bibliography.md#s92169) U.S. SEC (EDGAR), *Lumentum Form DEFM14A: joint proxy statement for the Marvell merger*, 2026-12-22. [Link](https://www.sec.gov/Archives/edgar/data/0001633978/000110465926140133/tm2632407-1_defm14a.htm)
+- [**S92171**](../../sources/bibliography.md#s92171) The Inference, *Coherent signs a second multibillion-dollar PhotonLink optics deal*, 2026-12-11. [Link](https://theinference.org/article/coherent-signs-second-multibillion-dollar-optics-win-on-top-of-20-billion-deal-targets-1-billion-run-rate)

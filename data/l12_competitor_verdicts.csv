@@ -14,7 +14,7 @@ Microsoft Azure,Foundry + AKS + Maia,Owned capacity,leads,own + >$60B rented neo
 Microsoft Azure,Foundry + AKS + Maia,Accelerator control,behind,Maia 200 small; Maia 300 2027,speculative,S90044;S90046,
 Microsoft Azure,Foundry + AKS + Maia,Scheduling & orchestration,parity,AKS / CycleCloud,speculative,S90044,
 Microsoft Azure,Foundry + AKS + Maia,Hardware neutrality,behind,single cloud,speculative,S90044,
-CoreWeave,CKS + SUNK + Weights & Biases,Customer ownership,leads,$104B backlog,speculative,S12500,
+CoreWeave,CKS + SUNK + Weights & Biases,Customer ownership,leads,$132.5B backlog,speculative,S92252,
 CoreWeave,CKS + SUNK + Weights & Biases,Owned capacity,leads,1.5 GW active; 3.7 GW contracted,speculative,S12501,
 CoreWeave,CKS + SUNK + Weights & Biases,Accelerator control,behind,NVIDIA-only fleet,speculative,S12500,
 CoreWeave,CKS + SUNK + Weights & Biases,Scheduling & orchestration,parity,SUNK (Slurm on K8s); 96% goodput claim,speculative,S12530,Vendor claim

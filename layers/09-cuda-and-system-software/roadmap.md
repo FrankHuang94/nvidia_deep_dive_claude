@@ -1,10 +1,10 @@
 # CUDA and system software: Roadmap
 
-<sub>Layer 09 · CUDA and system software · ~10 min read · Last verified: 2026-12-03</sub>
+<sub>Layer 09 · CUDA and system software · ~10 min read · Last verified: 2026-12-23</sub>
 
 ## ⚡ The Executive Take
 
-- **CUDA now ships on a quarterly train.** [CUDA](../../glossary.md#cuda) 13.0 arrived on 2025-08-04 and five 13.x minor releases followed, with 13.5 on 2026-11-04 [[S523]](../../sources/bibliography.md#s523). CUDA 13 drops Maxwell, Pascal and Volta 🟡 [[S90065]](../../sources/bibliography.md#s90065).
+- **CUDA now ships on a quarterly train.** [CUDA](../../glossary.md#cuda) 13.0 arrived on 2025-08-04 and five 13.x minor releases followed, with 13.5 on 2026-11-04 [[S523]](../../sources/bibliography.md#s523) and its first update, 13.5.1, on 2026-12-07 [[S92060]](../../sources/bibliography.md#s92060)[[S92061]](../../sources/bibliography.md#s92061). CUDA 13 drops Maxwell, Pascal and Volta 🟡 [[S90065]](../../sources/bibliography.md#s90065).
 - **NVIDIA is moving its front door to Python.** CUDA 13.1 introduced CUDA Tile and cuTile Python, and 13.2 extended tile programming to Ampere and Ada [[S9521]](../../sources/bibliography.md#s9521)[[S527]](../../sources/bibliography.md#s527). [Dynamo](../../glossary.md#dynamo), the serving layer, went 1.0 under Apache 2.0 in March 2026 [[S90066]](../../sources/bibliography.md#s90066).
 - **AMD has matched the cadence, not the content.** [ROCm](../../glossary.md#rocm) went from 7.0 (September 2025) through the new Core SDK stream to 10.0 on 2026-08-26, then 10.1.0 (2026-10-05) and 10.2.0 (2026-11-18) [[S586]](../../sources/bibliography.md#s586)[[S91033]](../../sources/bibliography.md#s91033). The lag behind CUDA on new features has shrunk from about nine years to weeks, but the long tail still trails ([competition](competition.md); cadence chart in [erosion vectors](erosion-vectors.md)).
 - **Rivals' 2026 moves are about openness.** Google's TorchTPU replaced [PyTorch](../../glossary.md#pytorch)/XLA, archived 2026-11-15; AWS's TorchNeuron is in public beta; [Mojo](../../glossary.md#mojo)'s compiler went open source in August 2026 [[S553]](../../sources/bibliography.md#s553)[[S595]](../../sources/bibliography.md#s595)[[S9525]](../../sources/bibliography.md#s9525)[[S9512]](../../sources/bibliography.md#s9512).
@@ -22,18 +22,18 @@ gantt
     tickInterval 12month
     section NVIDIA
     CUDA 12.4 to 12.9 🟢           :done, 2024-03-06, 2025-05-01
-    CUDA 13.0 to 13.5 🟢           :active, 2025-08-04, 2026-11-04
-    CUDA Tile and cuTile Python 🟢 :active, 2025-12-05, 2026-12-03
+    CUDA 13.0 to 13.5 🟢           :active, 2025-08-04, 2026-12-07
+    CUDA Tile and cuTile Python 🟢 :active, 2025-12-05, 2026-12-23
     Dynamo launch to 1.0 🟢        :done, 2025-03-18, 2026-03-16
     Next CUDA major 🔴             :2027-01-01, 2027-12-31
     section AMD
     ROCm 6.1 to 6.4 🟢             :done, 2024-04-16, 2025-04-11
     ROCm 7.0 to 7.2 🟢             :done, 2025-09-16, 2026-01-21
-    ROCm Core SDK 7.14 to 10.2 🟢  :active, 2026-07-15, 2026-12-03
+    ROCm Core SDK 7.14 to 10.2 🟢  :active, 2026-07-15, 2026-12-23
     ROCm for MI500 era 🔴          :2027-01-01, 2027-12-31
     section Hyperscalers and Huawei
     CANN open-sourced 🟢           :done, 2025-08-05, 2025-09-01
-    TorchNeuron beta 🟢            :active, 2025-12-02, 2026-12-03
+    TorchNeuron beta 🟢            :active, 2025-12-02, 2026-12-23
     TorchTPU replaces PyTorch XLA 🟢 :active, 2026-10-01, 2026-11-15
     section Portable layers
     Helion into PyTorch Foundation 🟢 :done, 2026-03-01, 2026-04-15
@@ -46,9 +46,9 @@ gantt
 
 | Item | Window | Status | Confidence | Source |
 |---|---|---|---|---|
-| CUDA 13.x minor releases, roughly one per quarter | 2025-08 → 2026-11 (13.5) | shipping | 🟢 | [[S523]](../../sources/bibliography.md#s523) |
+| CUDA 13.x minor releases, roughly one per quarter | 2025-08 → 2026-12 (13.5.1) | shipping | 🟢 | [[S523]](../../sources/bibliography.md#s523)[[S92060]](../../sources/bibliography.md#s92060) |
 | CUDA Tile / cuTile Python; extended to Ampere and Ada in 13.2 | 2025-12 → 2026-03 | shipping | 🟢 | [[S9521]](../../sources/bibliography.md#s9521)[[S527]](../../sources/bibliography.md#s527) |
-| Dynamo 1.0; 1.5.1 is the first release with enterprise support | 2026-03 → 2026-10 | shipping | 🟢 | [[S90066]](../../sources/bibliography.md#s90066)[[S521]](../../sources/bibliography.md#s521) |
+| Dynamo 1.0 to 1.8.0; 1.5.1 is the first release with enterprise support, and 1.6.2 fixes a CVSS 9.8 remote-code flaw (CVE-2026-67467) | 2026-03 → 2026-12 | shipping | 🟢 | [[S90066]](../../sources/bibliography.md#s90066)[[S521]](../../sources/bibliography.md#s521)[[S92061]](../../sources/bibliography.md#s92061)[[S92067]](../../sources/bibliography.md#s92067) |
 | ROCm 10.0, validated with PyTorch 2.13 and vLLM 0.27 | 2026-08-26 | shipping | 🟢 | [[S586]](../../sources/bibliography.md#s586) |
 | ROCm 10.1.0 and 10.2.0 (~six-week cadence) | 2026-10-05 / 2026-11-18 | shipping | 🟢 | [[S91033]](../../sources/bibliography.md#s91033) |
 | TorchTPU replaces PyTorch/XLA (archived 2026-11-15) | 2026-10 → 2026-11 | shipping | 🟢 | [[S553]](../../sources/bibliography.md#s553)[[S595]](../../sources/bibliography.md#s595) |
@@ -129,3 +129,6 @@ Software alone moves delivered performance on fixed silicon, for both vendors:
 - [**S91017**](../../sources/bibliography.md#s91017) NVIDIA Blog, *NVIDIA's Ian Buck: America's AI Factories Are Being Built at Home and Headed to Orbit*, 2026-12-01. [Link](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/)
 - [**S91019**](../../sources/bibliography.md#s91019) AI Magazine, *NVIDIA GTC DC: Open Models, Cerebras and Agent Skills*, 2026-12-02. [Link](https://aimagazine.com/news/nvidia-gtc-dc-open-models-cerebras-and-agent-skills)
 - [**S91033**](../../sources/bibliography.md#s91033) AMD (ROCm documentation), *ROCm release history*, 2026-11-18. [Link](https://rocm.docs.amd.com/en/latest/release/versions.html)
+- [**S92060**](../../sources/bibliography.md#s92060) NVIDIA Documentation, *CUDA Toolkit 13.5 Update 1 release notes*, 2026-12. [Link](https://docs.nvidia.com/cuda/cuda-toolkit-release-notes/index.html)
+- [**S92061**](../../sources/bibliography.md#s92061) Python Package Index, *PyPI JSON release histories read on 2026-12-23 (cuda-toolkit, ai-dynamo, tensorrt-llm, vllm, sglang, megatron-core, nemo-toolkit, nixl)*, 2026-12-23. [Link](https://pypi.org/pypi/ai-dynamo/json)
+- [**S92067**](../../sources/bibliography.md#s92067) NVIDIA Product Security (GitHub), *Security Bulletin 5916: NVIDIA Dynamo, December 2026*, 2026-12-22. [Link](https://github.com/NVIDIA/product-security/blob/main/2026/5916/5916.md)

@@ -1,6 +1,6 @@
 # Power and cooling: the physics that now sets the pace
 
-<sub>Layer 08 · Systems, racks and AI factories · ~11 min read · Last verified: 2026-11-05</sub>
+<sub>Layer 08 · Systems, racks and AI factories · ~11 min read · Last verified: 2026-12-23</sub>
 
 ## ⚡ The Executive Take
 
@@ -82,7 +82,7 @@ Status (🟢 announced): ~20 partners including Delta, Schneider, Vertiv, ABB, E
 
 ## 4. Grid constraints and time to power
 
-A datacenter can be built in months; its electricity can take years ([AI factories](ai-factories.md)). In the US, the median new power plant took **over four years** from interconnection request to operation for projects built 2018–2024, up from under two years in 2000–2007 [[S8009]](../../sources/bibliography.md#s8009). Dominion told large (>100 MW) data-center customers in Northern Virginia to expect **up to seven years** [[S8010]](../../sources/bibliography.md#s8010); ERCOT was tracking **~410 GW** of large-load requests, ~87% of them data centers, in April 2026 [[S8011]](../../sources/bibliography.md#s8011); PJM forecast ~32 GW of summer-peak growth over 2024–2030, mainly from data centers [[S33018]](../../sources/bibliography.md#s33018).
+A datacenter can be built in months; its electricity can take years ([AI factories](ai-factories.md)). In the US, the median new power plant took **over four years** from interconnection request to operation for projects built 2018–2024, up from under two years in 2000–2007 [[S8009]](../../sources/bibliography.md#s8009). Dominion told large (>100 MW) data-center customers in Northern Virginia to expect **up to seven years** [[S8010]](../../sources/bibliography.md#s8010); ERCOT was tracking **~410 GW** of large-load requests, ~87% of them data centers, in April 2026 [[S8011]](../../sources/bibliography.md#s8011); PJM forecast ~32 GW of summer-peak growth over 2024–2030, mainly from data centers [[S33018]](../../sources/bibliography.md#s33018), and its 2029/2030 capacity auction in December 2026 cleared at the price cap, 16.3 GW short of its reliability requirement [[S92278]](../../sources/bibliography.md#s92278). A US law signed on 2026-12-03 has the federal regulator write rules on data centers' transmission costs [[S92280]](../../sources/bibliography.md#s92280).
 
 Builders respond with [behind-the-meter](../../glossary.md#behind-the-meter) generation, trading [time to power](../../glossary.md#time-to-power) for fuel cost, permits and local opposition: xAI's Colossus 2 runs on on-site gas turbines while sources disagree on its utility supply (🟡) [[S8015]](../../sources/bibliography.md#s8015).
 
@@ -137,3 +137,5 @@ Builders respond with [behind-the-meter](../../glossary.md#behind-the-meter) gen
 - [**S90061**](../../sources/bibliography.md#s90061) DatacenterDynamics, *NVIDIA prepares data center industry for 1MW racks and 800 volt DC power architectures*, 2025-10. [Link](https://www.datacenterdynamics.com/en/news/nvidia-prepares-data-center-industry-for-1mw-racks-and-800-volt-dc-power-architectures/)
 - [**S90062**](../../sources/bibliography.md#s90062) Dell'Oro Group, *GTC 2026: moving from chip launches to infrastructure architecture*, 2026-03. [Link](https://www.delloro.com/gtc-2026-moving-from-chip-launches-to-infrastructure-architecture/)
 - [**S90063**](../../sources/bibliography.md#s90063) Converge Digest, *The megawatt shift: NVIDIA's 800 VDC strategy*, 2026. [Link](https://convergedigest.com/the-megawatt-shift-nvidias-800-vdc-strategy/)
+- [**S92278**](../../sources/bibliography.md#s92278) Utility Dive, *PJM auction falls 16 GW short of reliability requirement as prices hit cap*, 2026-12-22. [Link](https://www.utilitydive.com/news/pjm-auction-falls-16-gw-short-of-reliability-requirement-prices-hit-cap-ag/886687/)
+- [**S92280**](../../sources/bibliography.md#s92280) National Law Review, *Bipartisan American Affordability and Jobs Act of 2026: key data center power and grid provisions*, 2026-12. [Link](https://natlawreview.com/article/bipartisan-american-affordability-and-jobs-act-2026-key-data-center-power-and-grid)

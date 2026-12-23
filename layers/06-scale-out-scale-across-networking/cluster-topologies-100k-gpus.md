@@ -1,6 +1,6 @@
 # Cluster topologies for 100,000 GPUs
 
-<sub>Layer 06 · Scale-out and scale-across networking · ~8 min read · Last verified: 2026-12-03</sub>
+<sub>Layer 06 · Scale-out and scale-across networking · ~8 min read · Last verified: 2026-12-23</sub>
 
 ## ⚡ The Executive Take
 
@@ -75,7 +75,7 @@ Counted as port-ends, three tiers need six per GPU, matching Huang's "six transc
 | Meta GenAI clusters (2024) | 2 × 24,576 H100 | RoCE (Arista 7800) and Quantum-2 InfiniBand; 400G | Llama 3 trained on RoCE [[S6002]](../../sources/bibliography.md#s6002)[[S34006]](../../sources/bibliography.md#s34006) |
 | xAI Colossus (2024) | 100,000 H100; 200,000 reported 🟡 | Spectrum-X, three tiers, 400G | 95% throughput claim [[S6000]](../../sources/bibliography.md#s6000)[[S6001]](../../sources/bibliography.md#s6001) |
 | Microsoft Fairwater (2025) | GB200/GB300 NVL72; undisclosed | 800G InfiniBand and Ethernet; two-tier Ethernet (SONiC) in Atlanta | AI WAN joins sites [[S6004]](../../sources/bibliography.md#s6004)[[S6005]](../../sources/bibliography.md#s6005) |
-| Oracle Zettascale10 (H2 2026 target) | Up to 800,000 🟢 announced | Acceleron RoCE, multi-plane | First built at Stargate Abilene [[S6008]](../../sources/bibliography.md#s6008) |
+| Oracle Zettascale10 (H2 2026 target) | Up to 800,000 🟢 announced | Acceleron RoCE, multi-plane | First built at Stargate Abilene [[S6008]](../../sources/bibliography.md#s6008); that site is now complete with 455,000 GB200 GPUs [[S92231]](../../sources/bibliography.md#s92231) |
 
 ## 🎯 Corp Dev Lens
 
@@ -112,3 +112,4 @@ Counted as port-ends, three tiers need six per GPU, matching Huang's "six transc
 - [**S90056**](../../sources/bibliography.md#s90056) HPCwire (Qualcomm press release), *Qualcomm unveils data center roadmap for the agentic AI era with new Dragonfly portfolio*, 2026-06-24. [Link](https://www.hpcwire.com/off-the-wire/qualcomm-unveils-data-center-roadmap-for-the-agentic-ai-era-with-new-dragonfly-portfolio/)
 - [**S91001**](../../sources/bibliography.md#s91001) NVIDIA Newsroom, *NVIDIA Announces Financial Results for Third Quarter Fiscal 2027*, 2026-11-17. [Link](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027)
 - [**S91004**](../../sources/bibliography.md#s91004) Yahoo Finance, *NVIDIA (NVDA) Q3 2027 Earnings Call Transcript*, 2026-11-18. [Link](https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-q3-2027-earnings-152811353.html)
+- [**S92231**](../../sources/bibliography.md#s92231) Investing.com, *Earnings call transcript: Oracle tops Q2 2027 estimates as cloud growth accelerates*, 2026-12-15. [Link](https://uk.investing.com/news/stock-market-news/earnings-call-transcript-oracle-tops-q2-2027-estimates-as-cloud-growth-accelerates-93CH-5036031)

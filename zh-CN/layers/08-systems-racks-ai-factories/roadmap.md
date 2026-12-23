@@ -3,11 +3,11 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/08-systems-racks-ai-factories/roadmap.md "English original")为准。
 
-<sub>第 08 层 · 系统、机架与 AI 工厂 · 约 10 分钟阅读 · 最后核实：2026-12-03</sub>
+<sub>第 08 层 · 系统、机架与 AI 工厂 · 约 10 分钟阅读 · 最后核实：2026-12-23</sub>
 
 ## ⚡ 要点速览
 
-- **Vera Rubin [NVL72](../../glossary.md#nvl72) 是 2026 年的主力机架。** 量产出货于 2026 年 8 月开始，第四季度放量 🟢 [[S500]](../../../sources/bibliography.md#s500)[[S90009]](../../../sources/bibliography.md#s90009)；首个季度（Q3 FY2027）Rubin 即带来约 $20B 收入 🟢 [[S91001]](../../../sources/bibliography.md#s91001)[[S91004]](../../../sources/bibliography.md#s91004)。AWS 的 P7-VeraRubin UltraServer（72 颗 GPU）和 P7-Rubin 实例已全面上市 [[S91079]](../../../sources/bibliography.md#s91079)；谷歌云（Google Cloud）曾预计基于它的 A5X 实例于 2026 年 11 月全面上市 [[S554]](../../../sources/bibliography.md#s554)。
+- **Vera Rubin [NVL72](../../glossary.md#nvl72) 是 2026 年的主力机架。** 量产出货于 2026 年 8 月开始，目前每月超过 1,000 个机架 🟢 [[S500]](../../../sources/bibliography.md#s500)[[S91017]](../../../sources/bibliography.md#s91017)；首个季度（Q3 FY2027）Rubin 即带来约 $20B 收入 🟢 [[S91001]](../../../sources/bibliography.md#s91001)[[S91004]](../../../sources/bibliography.md#s91004)。AWS 的 P7-VeraRubin UltraServer（72 颗 GPU）和 P7-Rubin 实例已全面上市 [[S91079]](../../../sources/bibliography.md#s91079)，谷歌云（Google Cloud）的 A5X 和甲骨文的 Vera Rubin 实例也已全面上市 [[S92089]](../../../sources/bibliography.md#s92089)。
 - **Kyber 的时间点存在争议。** 这款 144 个封装、约 600 kW 的 Rubin Ultra 机架官方定于 2027 年下半年。SemiAnalysis 报道称，由于中板（midplane）的可制造性问题，其将推迟 12 个月以上，英伟达（NVIDIA）予以否认 🟡 [[S510]](../../../sources/bibliography.md#s510)[[S507]](../../../sources/bibliography.md#s507)[[S508]](../../../sources/bibliography.md#s508)。
 - **按每机架计，从 GB200 到 Kyber，功耗约增至 5 倍（120 → 约 600 kW），换来约 14 倍的稠密 [FP8](../../glossary.md#fp8) 算力和约 10 倍的 [HBM](../../glossary.md#hbm)**（按已发布数据）[[S121]](../../../sources/bibliography.md#s121)[[S336]](../../../sources/bibliography.md#s336)[[S305]](../../../sources/bibliography.md#s305)。
 - **[800 V 直流](../../glossary.md#hvdc-800v)是起支撑作用的路线图。** 兼容 MGX 的 800 V 直流电源机架将于 2026 年下半年推出，机柜排级电力中心（每排最高 2 MW）将于 2027 年推出 [[S90063]](../../../sources/bibliography.md#s90063)。Dell'Oro 认为它目前是一种参考架构，尚非标准 [[S90062]](../../../sources/bibliography.md#s90062)。
@@ -54,18 +54,19 @@ gantt
 | 项目 | 时间窗口 | 状态 | 置信度 | 来源 |
 |---|---|---|---|---|
 | GB300 NVL72 | 2025 年下半年 → 2026 年 | 出货中 | 🟢 | [[S32004]](../../../sources/bibliography.md#s32004)[[S554]](../../../sources/bibliography.md#s554) |
-| Vera Rubin NVL72（72 颗 Rubin + 36 颗 Vera，20.7 TB HBM4） | 2026 年 8 月量产；Q3 FY2027 收入约 $20B；2026 年第四季度放量 | 出货中 | 🟢 | [[S500]](../../../sources/bibliography.md#s500)[[S102]](../../../sources/bibliography.md#s102)[[S91001]](../../../sources/bibliography.md#s91001) |
-| 与 Vera Rubin 并列部署的 Groq 3 LPX 机架 | 2026 年下半年；GTC DC 上定位于实时智能体安全 | 已发布 | 🟢 | [[S113]](../../../sources/bibliography.md#s113)[[S114]](../../../sources/bibliography.md#s114)[[S91019]](../../../sources/bibliography.md#s91019) |
+| Vera Rubin NVL72（72 颗 Rubin + 36 颗 Vera，20.7 TB HBM4） | 2026 年 8 月量产；Q3 FY2027 收入约 $20B；2026 年 12 月每月超过 1,000 个机架 | 出货中 | 🟢 | [[S500]](../../../sources/bibliography.md#s500)[[S102]](../../../sources/bibliography.md#s102)[[S91001]](../../../sources/bibliography.md#s91001)[[S91017]](../../../sources/bibliography.md#s91017) |
+| 与 Vera Rubin 并列部署的 Groq 3 LPX 机架 | 2026 年下半年；GTC DC 上定位于实时智能体安全 | 出货中 | 🟢 | [[S113]](../../../sources/bibliography.md#s113)[[S114]](../../../sources/bibliography.md#s114)[[S91019]](../../../sources/bibliography.md#s91019)[[S91017]](../../../sources/bibliography.md#s91017) |
 | Vera RTX PRO Server（面向智能体工具与数据） | 2026-12-01 于 GTC DC 发布 | 已发布 | 🟢 | [[S91017]](../../../sources/bibliography.md#s91017)[[S91019]](../../../sources/bibliography.md#s91019) |
 | 800 V 直流 MGX 电源机架 / 机柜排级电力中心 | 2026 年下半年 / 2027 年 | 路线图 | 🟢 | [[S90063]](../../../sources/bibliography.md#s90063) |
 | Kyber NVL144（Rubin Ultra，约 600 kW） | 官方为 2027 年下半年；有报道称 2028 年 | 存在争议 | 🟡 | [[S510]](../../../sources/bibliography.md#s510)[[S507]](../../../sources/bibliography.md#s507)[[S508]](../../../sources/bibliography.md#s508) |
-| Kyber Galaxy 轨道 Vera Rubin 机架（与 SpaceX 合作设计；体积约为 NVL72 机架的三分之一，能力相近） | 计划自 2027 年起发射 | 已发布 | 🟢 / 🔴 时间 | [[S91017]](../../../sources/bibliography.md#s91017)[[S91018]](../../../sources/bibliography.md#s91018) |
+| Kyber Galaxy 轨道 Vera Rubin 机架（与 SpaceX 合作设计；体积约为 NVL72 机架的三分之一，能力相近） | 首次发射预计在 2027 年第四季度 | 已发布 | 🟢 / 🔴 时间 | [[S91017]](../../../sources/bibliography.md#s91017)[[S91018]](../../../sources/bibliography.md#s91018)[[S92056]](../../../sources/bibliography.md#s92056) |
+| DSX POD（装入集装箱的七个 Vera Rubin 机架，称 14 天完成部署） | 2027 年交付 | 已发布 | 🟢 | [[S91017]](../../../sources/bibliography.md#s91017)[[S92056]](../../../sources/bibliography.md#s92056) |
 | Feynman、Kyber NVL1152（铜缆 + 光互连） | 2028 年 | 路线图 | 🟢 | [[S108]](../../../sources/bibliography.md#s108)[[S109]](../../../sources/bibliography.md#s109) |
 | AMD Helios → Helios 500 → Helios 600 | 2026 / 2027 / 2028 | 出货中 / 路线图 | 🟢 | [[S538]](../../../sources/bibliography.md#s538)[[S90020]](../../../sources/bibliography.md#s90020) |
 | 谷歌 TPU 8t pod（9,600 颗芯片，121 EF FP4） | 2026 年底 | 已发布 | 🟢 | [[S550]](../../../sources/bibliography.md#s550) |
 | 采用 NVLink Fusion 和 MGX 的 AWS Trainium4 | 2027 年下半年（AWS，2026-12-01） | 已发布 | 🟢 时间 / 🟡 MGX | [[S518]](../../../sources/bibliography.md#s518)[[S156]](../../../sources/bibliography.md#s156)[[S91077]](../../../sources/bibliography.md#s91077) |
 | 微软 Maia 300 | 2027 年 | 已发布 | 🟢 | [[S90046]](../../../sources/bibliography.md#s90046) |
-| 华为 Atlas 950 → Atlas 960 SuperPoD | 2026 年第四季度 / 2027 年第四季度 | 出货未经证实 | 🔴 / 🟢 | [[S341]](../../../sources/bibliography.md#s341)[[S567]](../../../sources/bibliography.md#s567) |
+| 华为 Atlas 950 → Atlas 960 SuperPoD | 2026 年第四季度 / 2027 年第四季度 | Atlas 950 产品页面列出的上限为 1,024 颗芯片（发布时为 8,192 颗）；出货未经证实 | 🔴 / 🟢 | [[S341]](../../../sources/bibliography.md#s341)[[S567]](../../../sources/bibliography.md#s567)[[S92123]](../../../sources/bibliography.md#s92123) |
 | 高通 AI200 → AI250 → AI300（公开信息） | 2026 / 2027 / 2028 | 已发布；AI200 已在 Cirrascale 开放客户评估（2026-11-17）；2026 年量产未经证实 | 🟢 / 🔴 | [[S173]](../../../sources/bibliography.md#s173)[[S90060]](../../../sources/bibliography.md#s90060)[[S90028]](../../../sources/bibliography.md#s90028)[[S91039]](../../../sources/bibliography.md#s91039) |
 
 > [!TIP]
@@ -142,7 +143,6 @@ gantt
 - [**S8528**](../../../sources/bibliography.md#s8528) TrendForce, *Liquid cooling to reach 53% of high-end AI infrastructure in 2026 (TrendForce press release)*, 2026-08-17. [Link](https://www.trendforce.com/presscenter/news/20260817-13183.html)
 - [**S32004**](../../../sources/bibliography.md#s32004) NVIDIA, *NVIDIA GB300 NVL72 / Blackwell Ultra (product page)*, 2025-03. [Link](https://www.nvidia.com/en-us/data-center/gb300-nvl72/)
 - [**S33019**](../../../sources/bibliography.md#s33019) NVIDIA Technical Blog, *NVIDIA 800 V HVDC Architecture Will Power the Next Generation of AI Factories*, 2025-05-20. [Link](https://developer.nvidia.com/blog/nvidia-800-v-hvdc-architecture-will-power-the-next-generation-of-ai-factories/)
-- [**S90009**](../../../sources/bibliography.md#s90009) GamesBeat, *Nvidia Vera Rubin ramps into full production for fall launch*, 2026. [Link](https://gamesbeat.com/nvidia-vera-rubin-ramps-into-full-production-for-fall-launch-again/)
 - [**S90020**](../../../sources/bibliography.md#s90020) Shacknews, *AMD Helios AI rack system on track for initial shipments in Q3 2026*, 2026. [Link](https://www.shacknews.com/article/150249/amd-helios-ai-system-shipping-q3-2026)
 - [**S90028**](../../../sources/bibliography.md#s90028) TechRepublic, *Qualcomm unveils AI chips to rival Nvidia, AMD*, 2025-10-27. [Link](https://techrepublic.com/article/news-qualcomm-unveils-ai-chips-to-rival-nvidia-amd)
 - [**S90046**](../../../sources/bibliography.md#s90046) IT Brief UK, *Microsoft unveils Maia 300 for 2027 AI deployments*, 2026-10. [Link](https://itbrief.co.uk/story/microsoft-unveils-maia-300-for-2027-ai-deployments)
@@ -161,3 +161,6 @@ gantt
 - [**S91075**](../../../sources/bibliography.md#s91075) Marvell IR, *Marvell Technology, Inc. Reports Third Quarter of Fiscal Year 2027 Financial Results…*, 2026-12-01. [Link](https://investor.marvell.com/news-events/press-releases/detail/1045/marvell-technology-inc-reports-third-quarter-of-fiscal-year-2027-financial-results-and-provides-update-on-lumentum-transaction)
 - [**S91077**](../../../sources/bibliography.md#s91077) Amazon, *AWS Trainium3SR AI inference chip (re:Invent 2026 explainer)*, 2026-12-01. [Link](https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip)
 - [**S91079**](../../../sources/bibliography.md#s91079) AWS What's New, *Amazon EC2 P7-VeraRubin and P7-Rubin now available*, 2026-12-01. [Link](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/)
+- [**S92056**](../../../sources/bibliography.md#s92056) Yahoo Finance, *NVIDIA CEO's year-end letter to employees (report)*, 2026-12-21. [Link](https://finance.yahoo.com/technology/ai/articles/jensen-huang-end-letter-promises-150851586.html)
+- [**S92089**](../../../sources/bibliography.md#s92089) shattered.io, *NVIDIA Vera Rubin: five clouds live, AWS eyes 2M GPUs*, 2026-12. [Link](https://shattered.io/vera-rubin-five-clouds-aws-2-million-gpu-mix-2026/)
+- [**S92123**](../../../sources/bibliography.md#s92123) Huawei Ascend (hiascend.com), *Atlas 950 SuperPoD product page*, 2026-12. [Link](https://www.hiascend.com/en/hardware/cluster?tag=950)

@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/02-gpu-silicon/history-and-how-built.md "English original")为准。
 
-<sub>第 02 层 · GPU 芯片 · 约 11 分钟阅读 · 最后核实：2026-12-03</sub>
+<sub>第 02 层 · GPU 芯片 · 约 11 分钟阅读 · 最后核实：2026-12-23</sub>
 
 ## ⚡ 要点速览
 
@@ -50,7 +50,7 @@ timeline
 
 | 时间 | 决策 | 为何重要 | 来源 |
 |---|---|---|---|
-| 2006 | 让 GPU 可以用 C 语言编程（G80 + CUDA） | 到 2026 年约有 600 万开发者，这是对手所缺乏的基础 | [[S2503]](../../../sources/bibliography.md#s2503)[[S528]](../../../sources/bibliography.md#s528) |
+| 2006 | 让 GPU 可以用 C 语言编程（G80 + CUDA） | 英伟达称截至 2026 年 12 月有 1,100 万 CUDA 开发者，这是对手所缺乏的基础 | [[S2503]](../../../sources/bibliography.md#s2503)[[S91017]](../../../sources/bibliography.md#s91017) |
 | 2016 | 率先采用 HBM2 和 NVLink（P100） | 732 GB/s 内存带宽，160 GB/s 的 GPU 间互连 | [[S125]](../../../sources/bibliography.md#s125) |
 | 2017 | 加入张量核心（V100） | 张量 FP16 算力 125 TFLOPS，FP32 为 15.7 TFLOPS | [[S126]](../../../sources/bibliography.md#s126)[[S33010]](../../../sources/bibliography.md#s33010) |
 | 2022 | Transformer Engine 与 FP8（H100） | 稠密 FP8 算力 1,979 TFLOPS，为 BF16 的 2 倍 | [[S35011]](../../../sources/bibliography.md#s35011)[[S33002]](../../../sources/bibliography.md#s33002) |
@@ -164,7 +164,6 @@ GB，23.3 对 19.2 TB/s [[S144]](../../../sources/bibliography.md#s144)[[S90093]
 - [**S405**](../../../sources/bibliography.md#s405) NVIDIA Corporation via SEC EDGAR, *NVIDIA Announces Financial Results for Second Quarter Fiscal 2027 (Form 8-K exhibit 99.1)*, 2026-08-26. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000073/q2fy27pr.htm)
 - [**S450**](../../../sources/bibliography.md#s450) U.S. Securities and Exchange Commission (EDGAR), *Advanced Micro Devices Form 10-K / 10-Q filings (EDGAR index)*, 2025-02-05. [Link](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000002488&type=10-&dateb=&owner=include&count=40)
 - [**S525**](../../../sources/bibliography.md#s525) NVIDIA Developer, *CUDA Toolkit Archive*, 2026. [Link](https://developer.nvidia.com/cuda-toolkit-archive)
-- [**S528**](../../../sources/bibliography.md#s528) NVIDIA Developer Forums, *20 Years of CUDA: Honoring the Architects of the Accelerated Age*, 2026-03. [Link](https://forums.developer.nvidia.com/t/20-years-of-cuda-honoring-the-architects-of-the-accelerated-age/364654)
 - [**S529**](../../../sources/bibliography.md#s529) NVIDIA Blog (Will Ramey), *2 Million Registered Developers, Countless Breakthroughs*, 2020. [Link](https://blogs.nvidia.com/blog/2-million-registered-developers-breakthroughs/)
 - [**S538**](../../../sources/bibliography.md#s538) AMD Investor Relations, *AAI 2026: AMD Delivers Full-Stack Compute for the Agentic AI Era*, 2026-07-23. [Link](https://ir.amd.com/news-events/press-releases/detail/1294/aai-2026-amd-delivers-full-stack-compute-for-the-agentic-ai-era)
 - [**S550**](../../../sources/bibliography.md#s550) SiliconANGLE, *Google Cloud unveils eighth-generation TPUs (TPU 8t and TPU 8i)*, 2026-04-22. [Link](https://siliconangle.com/?p=740999)
@@ -197,3 +196,4 @@ GB，23.3 对 19.2 TB/s [[S144]](../../../sources/bibliography.md#s144)[[S90093]
 - [**S90046**](../../../sources/bibliography.md#s90046) IT Brief UK, *Microsoft unveils Maia 300 for 2027 AI deployments*, 2026-10. [Link](https://itbrief.co.uk/story/microsoft-unveils-maia-300-for-2027-ai-deployments)
 - [**S90093**](../../../sources/bibliography.md#s90093) Tom's Hardware, *AMD takes the wraps off its Instinct MI455X AI accelerator: CDNA 5 and Helios rack-scale architecture*, 2026. [Link](https://www.tomshardware.com/pc-components/gpus/amd-takes-the-wraps-off-its-instinct-mi455x-ai-accelerator-cdna-5-and-helios-rack-scale-architecture-combine-to-take-the-fight-to-nvidia-in-the-data-center)
 - [**S91001**](../../../sources/bibliography.md#s91001) NVIDIA Newsroom, *NVIDIA Announces Financial Results for Third Quarter Fiscal 2027*, 2026-11-17. [Link](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027)
+- [**S91017**](../../../sources/bibliography.md#s91017) NVIDIA Blog, *NVIDIA's Ian Buck: America's AI Factories Are Being Built at Home and Headed to Orbit*, 2026-12-01. [Link](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/)

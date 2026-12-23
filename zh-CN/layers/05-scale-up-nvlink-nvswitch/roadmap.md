@@ -3,12 +3,12 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/05-scale-up-nvlink-nvswitch/roadmap.md "English original")为准。
 
-<sub>第 05 层 · 纵向扩展（NVLink、NVSwitch）· 约 10 分钟阅读 · 最后核实：2026-12-03</sub>
+<sub>第 05 层 · 纵向扩展（NVLink、NVSwitch）· 约 10 分钟阅读 · 最后核实：2026-12-23</sub>
 
 ## ⚡ 要点速览
 
 - **当前：** 自 2026 年 8 月起，[NVLink](../../glossary.md#nvlink) 6 已随 Vera Rubin [NVL72](../../glossary.md#nvl72) 出货：72 颗 GPU、36 颗交换芯片、每 GPU 3.0 TB/s——此前已从发布时的 3.6 TB/s 悄然下调 🟢 [[S500]](../../../sources/bibliography.md#s500)[[S332]](../../../sources/bibliography.md#s332)[[S200]](../../../sources/bibliography.md#s200)[[S201]](../../../sources/bibliography.md#s201)。
-- **2027 年：** Rubin Ultra 转向 NVLink 7 和 144 GPU 的 Kyber 机架，据报道每 GPU 约 3.6 TB/s。SemiAnalysis 报道称将推迟 12 个月以上至 2028 年，英伟达予以否认 🟡 [[S108]](../../../sources/bibliography.md#s108)[[S210]](../../../sources/bibliography.md#s210)[[S507]](../../../sources/bibliography.md#s507)[[S508]](../../../sources/bibliography.md#s508)；Q3 FY2027 电话会重申 Vera Rubin Ultra 于 2027 年、Feynman 于 2028 年推出 [[S91004]](../../../sources/bibliography.md#s91004)。GTC DC 上展示的“Kyber Galaxy”机架是面向轨道数据中心的小型 Vera Rubin NVL72 级设计（计划自 2027 年起发射 🔴），并非 144 GPU 的 Kyber [[S91017]](../../../sources/bibliography.md#s91017)[[S91018]](../../../sources/bibliography.md#s91018)。
+- **2027 年：** Rubin Ultra 转向 NVLink 7 和 144 GPU 的 Kyber 机架，据报道每 GPU 约 3.6 TB/s。SemiAnalysis 报道称将推迟 12 个月以上至 2028 年，英伟达予以否认 🟡 [[S108]](../../../sources/bibliography.md#s108)[[S210]](../../../sources/bibliography.md#s210)[[S507]](../../../sources/bibliography.md#s507)[[S508]](../../../sources/bibliography.md#s508)；Q3 FY2027 电话会重申 Vera Rubin Ultra 于 2027 年、Feynman 于 2028 年推出 [[S91004]](../../../sources/bibliography.md#s91004)。GTC DC 上展示的“Kyber Galaxy”机架是面向轨道数据中心的小型 Vera Rubin NVL72 级设计（首次发射预计在 2027 年第四季度 🔴），并非 144 GPU 的 Kyber [[S91017]](../../../sources/bibliography.md#s91017)[[S91018]](../../../sources/bibliography.md#s91018)[[S92056]](../../../sources/bibliography.md#s92056)。
 - **2028 年：** Feynman 的 Kyber NVL1152 采用铜缆加[共封装光学（CPO）](../../glossary.md#co-packaged-optics)，把八个机架连接成一个 NVLink 域；带宽尚未公布 🟡 [[S108]](../../../sources/bibliography.md#s108)[[S109]](../../../sources/bibliography.md#s109)。
 - **开放标准：** [UALink](../../glossary.md#ualink) 2.0 于 2026-04-07 获批。芯片将于 2026 年下半年进入实验室，产品于 2027 年跟进 🟡 [[S574]](../../../sources/bibliography.md#s574)[[S90051]](../../../sources/bibliography.md#s90051)，但美满电子（Marvell）现称专用 UALink 交换机已无市场，正把客户转向基于以太网的 UALink 🟡 [[S91074]](../../../sources/bibliography.md#s91074)。[ESUN](../../glossary.md#esun) 1.0（2026 年 3 月）与 UE 1.1（2026 年 10 月）让以太网走上了[纵向扩展（scale-up）](../../glossary.md#scale-up)的轨道 🟢 [[S576]](../../../sources/bibliography.md#s576)[[S575]](../../../sources/bibliography.md#s575)。
 - **竞争对手的时间表：** AMD 计划推出 Helios（2026 年）、Helios 500（2027 年）和 Helios 600（2028 年）🟢 [[S538]](../../../sources/bibliography.md#s538)。谷歌的 TPU 8t 将于 2026 年底带来 9,600 芯片的 pod 🟢 [[S238]](../../../sources/bibliography.md#s238)。华为 Atlas 960 的目标是在 2027 年第四季度实现 15,488 颗 NPU 🟡 [[S249]](../../../sources/bibliography.md#s249)。高通的 AI300（2028 年）采用 UALink 与 ESUN 🟢 [[S90060]](../../../sources/bibliography.md#s90060)。
@@ -50,7 +50,7 @@ gantt
     Trn3 UltraServer 144 颗芯片 🟢        :2025-12, 2027-06
     section 华为
     CloudMatrix 384 🟢                    :2025-04, 2026-12
-    Atlas 950 SuperPoD 8192 🟡            :2026-10, 2027-12
+    Atlas 950 SuperPoD 产品页 1024 🟡      :2026-10, 2027-12
     Atlas 960 SuperPoD 15488 🟡           :2027-10, 2028-12
     section 高通
     Dragonfly AI300 UALink 与 ESUN 🟢     :2028-01, 2028-12
@@ -73,7 +73,7 @@ gantt
 | AWS NeuronSwitch-v1（144 颗芯片） | 2025-12 → | 已出货 | 🟢 | [[S556]](../../../sources/bibliography.md#s556) |
 | AMD Helios / Helios 500 / Helios 600 | 2026 / 2027 / 2028 | 已出货 / 路线图 | 🟢 | [[S538]](../../../sources/bibliography.md#s538)[[S539]](../../../sources/bibliography.md#s539)[[S542]](../../../sources/bibliography.md#s542) |
 | 谷歌 TPU 8t pod（9,600 颗芯片） | 2026-Q4 | 已发布 | 🟢 | [[S550]](../../../sources/bibliography.md#s550)[[S551]](../../../sources/bibliography.md#s551) |
-| 华为 UB：Atlas 950 / Atlas 960 SuperPoD | 2026-Q4 / 2027-Q4 | 已出货（据报道）/ 路线图 | 🟡 | [[S163]](../../../sources/bibliography.md#s163)[[S567]](../../../sources/bibliography.md#s567)[[S568]](../../../sources/bibliography.md#s568) |
+| 华为 UB：Atlas 950 / Atlas 960 SuperPoD | 2026-Q4 / 2027-Q4 | 已出货（据报道；宣布 8,192 颗 NPU，产品页最多列 1,024 颗）/ 路线图 | 🟡 | [[S163]](../../../sources/bibliography.md#s163)[[S567]](../../../sources/bibliography.md#s567)[[S568]](../../../sources/bibliography.md#s568)[[S92123]](../../../sources/bibliography.md#s92123) |
 
 <sub>各行与 `data/roadmap.csv`（第 05 层与第 08 层）保持一致；本页不修改该文件。</sub>
 
@@ -180,3 +180,5 @@ NVLink 5、NVLink 6、UALink 1.0/2.0 和 Tomahawk 6 都采用 200G 级通道 [[S
 - [**S91018**](../../../sources/bibliography.md#s91018) Yahoo Finance, *Nvidia debuts space-based AI server for orbital data centers designed with SpaceX*, 2026-12-01. [Link](https://finance.yahoo.com/technology/article/nvidia-debuts-space-based-ai-server-for-orbital-data-centers-at-gtc-dc-event-100000888.html)
 - [**S91074**](../../../sources/bibliography.md#s91074) 24/7 Wall St., *Astera Labs Stock Sinks After Marvell's CEO Says There's "No Longer a Market" for UALink Switches*, 2026-12-01. [Link](https://247wallst.com/investing/2026/12/02/astera-labs-stock-sinks-after-marvells-ceo-says-theres-no-longer-a-market-for-ualink-switches/)
 - [**S91077**](../../../sources/bibliography.md#s91077) Amazon, *AWS Trainium3SR AI inference chip (re:Invent 2026 explainer)*, 2026-12-01. [Link](https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip)
+- [**S92056**](../../../sources/bibliography.md#s92056) Yahoo Finance, *NVIDIA CEO's year-end letter to employees (report)*, 2026-12-21. [Link](https://finance.yahoo.com/technology/ai/articles/jensen-huang-end-letter-promises-150851586.html)
+- [**S92123**](../../../sources/bibliography.md#s92123) Huawei Ascend (hiascend.com), *Atlas 950 SuperPoD product page*, 2026-12. [Link](https://www.hiascend.com/en/hardware/cluster?tag=950)

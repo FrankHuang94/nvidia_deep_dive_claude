@@ -3,14 +3,14 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/11-inference-and-ai-software/the-inference-shift.md "English original")为准。
 
-<sub>第 11 层 · 推理与 AI 软件 · 约 8 分钟阅读 · 最近核实：2026-12-03</sub>
+<sub>第 11 层 · 推理与 AI 软件 · 约 8 分钟阅读 · 最近核实：2026-12-23</sub>
 
 ## ⚡ 要点速览
 
 - **驱动需求的是每项任务的 token 数，而非用户数。** 一次推理型回答生成的 token 为普通聊天回复的 ~21×；一个 30 轮的编程智能体处理的总量为 ~1,100×（估计）[[S32025]](../../../sources/bibliography.md#s32025)。谷歌（Google）的月度 token 量在 18 个月内增长 ~134× [[S32018]](../../../sources/bibliography.md#s32018)[[S32020]](../../../sources/bibliography.md#s32020)。
 - **推理按延迟曲线定价销售。** 运行 DeepSeek-R1 时，GB300 [NVL72](../../glossary.md#nvl72) 在每用户 50 tokens/s 下每 GPU 可输出 ~6,261 tokens/s，而在每用户 100 tokens/s 下仅为 ~562 [[S621]](../../../sources/bibliography.md#s621)。更快的档位每 token 成本高出 ~11×（估计）[[S622]](../../../sources/bibliography.md#s622)。
 - **电力是硬约束。** 在每用户 50 tokens/s 下，按全口径功耗计，GB300 NVL72 每兆瓦产出 ~3.0M tokens/s，H200 仅 ~225k，相差 ~13× [[S621]](../../../sources/bibliography.md#s621)[[S622]](../../../sources/bibliography.md#s622)。🟡 英伟达（NVIDIA）宣称 Vera Rubin 搭配 Groq LPX 可将每瓦 token 数提升 35× [[S113]](../../../sources/bibliography.md#s113)[[S90003]](../../../sources/bibliography.md#s90003)。MLPerf Endpoints v1.0（2026-11-23）首次强制测量供电功率；英伟达宣称 Vera Rubin NVL72 在智能体推理上的每瓦吞吐量较上一代提升 >10×，部分结果仍为暂定 🟡 [[S91069]](../../../sources/bibliography.md#s91069)[[S91070]](../../../sources/bibliography.md#s91070)。
-- **英伟达最后一次披露的数字：截至 Q2 FY2025 的一年中，推理占数据中心收入 >40%**，意味着 ≥$33B [[S11011]](../../../sources/bibliography.md#s11011)[[S441]](../../../sources/bibliography.md#s441)。🔴 若维持这一占比，截至 Q2 FY2027 的一年 $277.7B 的数据中心收入中将有 ~$111B 来自推理，但此后从未再披露拆分 [[S405]](../../../sources/bibliography.md#s405)；仅 Q3 FY2027 一个季度的数据中心收入就达 $107.6B [[S91002]](../../../sources/bibliography.md#s91002)。
+- **英伟达最后一次披露的数字：截至 Q2 FY2025 的一年中，推理占数据中心收入 >40%**，意味着 ≥$33B [[S11011]](../../../sources/bibliography.md#s11011)[[S441]](../../../sources/bibliography.md#s441)。🔴 若维持这一占比，截至 Q3 FY2027 的一年 $334.1B 的数据中心收入中将有 ~$134B 来自推理，但此后从未再披露拆分 [[S405]](../../../sources/bibliography.md#s405)；仅 Q3 FY2027 一个季度的数据中心收入就达 $107.6B [[S91002]](../../../sources/bibliography.md#s91002)。
 - **管理层如今只作定性表述。** 其提到“推理需求出现拐点”，以及截至 2027 年 Blackwell 加 Rubin 合计 $1T 的需求 [[S409]](../../../sources/bibliography.md#s409)[[S90001]](../../../sources/bibliography.md#s90001)。
 - **看空要点：推理比训练更容易被争夺。** 推理请求彼此独立，每 token 成本也容易做基准测试。谷歌 TPU 运行 Qwen3.5 397B 的成本为每百万 token ~$0.18，而 B200 为 ~$0.22 [[S625]](../../../sources/bibliography.md#s625)。
 
@@ -79,10 +79,10 @@ SemiAnalysis 的 InferenceX 每晚在各系统上跑遍不同引擎、并行设�
 
 ## 英伟达收入中有多少来自推理？
 
-![英伟达数据中心收入滚动十二个月柱状图。截至 Q4 FY2024 为 $47.5B，据管理层估计其中约 40%（~$19B）为推理；截至 Q2 FY2025 为 $81.8B，其中推理占 40% 以上（至少 ~$33B）。之后的柱子——FY2025 $115.2B、FY2026 $193.7B、截至 Q2 FY2027 的一年 $277.7B——均无披露拆分；虚线标记仅为示意规模，显示 40% 对应的数值（最近一年为 $111B）。管理层如今称推理为主要增长动力，但不再给出百分比。](../../../assets/charts/11-inference-share-of-dc-revenue.svg)
+![英伟达数据中心收入滚动十二个月柱状图。截至 Q4 FY2024 为 $47.5B，据管理层估计其中约 40%（约 $19B）为推理；截至 Q2 FY2025 为 $81.8B，其中推理占 40% 以上（至少约 $33B）。之后的柱子——FY2025 $115.2B、FY2026 $193.7B、截至 Q3 FY2027 的一年 $334.1B——均无披露拆分；虚线标记仅为示意规模，显示 40% 对应的数值（最近一年为 $134B）。管理层如今称推理为主要增长动力，但不再给出百分比。](../../../assets/charts/11-inference-share-of-dc-revenue.svg)
 
 > [!TIP]
-> **算例 —— 隐含的推理收入。** CFO 估计，截至 Q4 FY2024 的一年（~$47.5B）中 ~40% 为推理，约合 $19B [[S9516]](../../../sources/bibliography.md#s9516)[[S439]](../../../sources/bibliography.md#s439)。对于截至 Q2 FY2025 的一年，她称 ~$81.8B 中“超过 40%”来自推理，即至少 ~$33B [[S11011]](../../../sources/bibliography.md#s11011)[[S441]](../../../sources/bibliography.md#s441)。此后，截至 Q2 FY2027 的一年数据中心收入达到 $277.7B [[S405]](../../../sources/bibliography.md#s405)[[S403]](../../../sources/bibliography.md#s403)[[S402]](../../../sources/bibliography.md#s402)。🔴 即便占比仅维持不变，推理收入也将达 ~$111B。**商业解读：**方向很清楚；规模则是模型推算，而非公司披露。
+> **算例 —— 隐含的推理收入。** CFO 估计，截至 Q4 FY2024 的一年（~$47.5B）中 ~40% 为推理，约合 $19B [[S9516]](../../../sources/bibliography.md#s9516)[[S439]](../../../sources/bibliography.md#s439)。对于截至 Q2 FY2025 的一年，她称 ~$81.8B 中“超过 40%”来自推理，即至少 ~$33B [[S11011]](../../../sources/bibliography.md#s11011)[[S441]](../../../sources/bibliography.md#s441)。此后，截至 Q3 FY2027 的一年数据中心收入达到 $334.1B [[S91002]](../../../sources/bibliography.md#s91002)[[S405]](../../../sources/bibliography.md#s405)[[S403]](../../../sources/bibliography.md#s403)[[S402]](../../../sources/bibliography.md#s402)。🔴 即便占比仅维持不变，推理收入也将达 ~$134B。**商业解读：**方向很清楚；规模则是模型推算，而非公司披露。
 
 这一拆分本身并不精确。同一批 GPU 既做训练又做推理服务，而强化学习后训练会生成海量的 rollout token：这是被记作训练的推理工作（🔴 本资料库分析）。
 

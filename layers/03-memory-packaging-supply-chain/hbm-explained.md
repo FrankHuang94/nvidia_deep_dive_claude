@@ -1,6 +1,6 @@
 # HBM explained
 
-<sub>Layer 03 · Memory, packaging and supply chain · ~9 min read · Last verified: 2026-12-03</sub>
+<sub>Layer 03 · Memory, packaging and supply chain · ~9 min read · Last verified: 2026-12-23</sub>
 
 ## ⚡ The Executive Take
 
@@ -8,7 +8,7 @@
 - **[Q3 · Generational progress]** Per-stack peak bandwidth rose 16×, from 128 GB/s (2013) to 2,048 GB/s (JEDEC HBM4) [[S370]](../../sources/bibliography.md#s370)[[S369]](../../sources/bibliography.md#s369). Per GPU, P100 → Rubin went 0.73 → 19.2 TB/s (26×) and 16 → 288 GB (18×), with 16 stacks planned for Rubin Ultra [[S125]](../../sources/bibliography.md#s125)[[S33007]](../../sources/bibliography.md#s33007)[[S35041]](../../sources/bibliography.md#s35041).
 - **HBM is costly because it is wasteful to make.** HBM3E needs ~3× DDR5's wafer area per GB (Micron) [[S3006]](../../sources/bibliography.md#s3006), and one bad die scraps a whole stack. HBM was ~45% of a B200's build cost (Est.) [[S35020]](../../sources/bibliography.md#s35020).
 - 🟡 **HBM4 moves the base die to a logic process, often at TSMC** [[S3011]](../../sources/bibliography.md#s3011)[[S3007]](../../sources/bibliography.md#s3007), shifting part of the value pool to the foundry and the GPU designer.
-- 🟡 **Three suppliers, one leader.** SK hynix is expected to supply over half of NVIDIA's 2026 HBM; Samsung joined it on the Rubin HBM4 list [[S90039]](../../sources/bibliography.md#s90039)[[S90041]](../../sources/bibliography.md#s90041). Samsung's HBM4 revenue reportedly rose ≥3× q/q to ~60% of its HBM revenue, and SK hynix is shipping 12-high HBM4 [[S91064]](../../sources/bibliography.md#s91064).
+- 🟡 **Three suppliers, and a narrowing lead.** By HBM revenue in Q3 2026, SK hynix held 44%, Samsung 35% and Micron 21% [[S92225]](../../sources/bibliography.md#s92225). SK hynix is expected to supply over half of NVIDIA's 2026 HBM; Samsung joined it on the Rubin HBM4 list [[S90039]](../../sources/bibliography.md#s90039)[[S90041]](../../sources/bibliography.md#s90041). Samsung's HBM4 revenue reportedly rose ≥3× q/q to ~60% of its HBM revenue, and SK hynix is shipping 12-high HBM4 [[S91064]](../../sources/bibliography.md#s91064).
 
 ![Original schematic cross-section comparing an HBM3E and an HBM4 stack: each has a mold cap, 12 DRAM core dies joined by through-silicon vias and micro-bumps, and a base die. HBM3E's base die is made in the DRAM maker's process with 1,024 data wires at about 9.2 to 9.8 Gb/s, about 1.2 TB/s per stack. HBM4's base die moves to a logic process such as TSMC 12 nm, with 2,048 wires at about 9.4 Gb/s in Rubin, about 2.4 TB/s per stack, and an optional custom base die from HBM4E. Stacks connect to the GPU through a silicon interposer or CoWoS-L bridge only 1 to 2 mm away; eight stacks give 8 TB/s on B200 and 19.2 TB/s on Rubin. A footer explains why HBM is expensive: about 3 times DDR5's wafer area per GB, stack-level yield loss and known-good-die testing.](../../assets/diagrams/03-hbm-stack-cross-section.svg)
 
@@ -33,7 +33,7 @@ Bandwidth per stack = [pin speed](../../glossary.md#pin-speed) × bus width ÷ 8
 | HBM3 | 2022 | 6.4 Gb/s | 1,024 | ~819 GB/s | 24 GB | H100 [[S368]](../../sources/bibliography.md#s368) |
 | HBM3E | 2024 | 9.2–9.8 Gb/s | 1,024 | ~1.2–1.28 TB/s | 36 GB (48 GB sampled) | H200, B200, B300 [[S371]](../../sources/bibliography.md#s371)[[S372]](../../sources/bibliography.md#s372)[[S375]](../../sources/bibliography.md#s375) |
 | HBM4 | 2026 | 8 (JEDEC) to >10; ~9.4 in Rubin | 2,048 | 2.0–2.56 TB/s | 36 GB in Rubin; 64 GB max | Rubin [[S369]](../../sources/bibliography.md#s369)[[S374]](../../sources/bibliography.md#s374)[[S33007]](../../sources/bibliography.md#s33007) |
-| HBM4E | 🟡 2027 | up to ~12.8 GT/s targeted | 2,048 | not published | ~64 GB planned | Rubin Ultra [[S3009]](../../sources/bibliography.md#s3009)[[S35041]](../../sources/bibliography.md#s35041) |
+| HBM4E | 🟡 2027 | up to ~12.8 GT/s targeted | 2,048 | not published | ~64 GB planned | Rubin Ultra; 8-high HBM4 reported instead 🟡 [[S3009]](../../sources/bibliography.md#s3009)[[S35041]](../../sources/bibliography.md#s35041)[[S92085]](../../sources/bibliography.md#s92085) |
 
 ![Bar chart of peak bandwidth per HBM stack: HBM 128 GB/s (2013), HBM2 256, HBM2E 460, HBM3 819, HBM3E about 1,280, JEDEC HBM4 2,048 and SK hynix HBM4 at over 10 Gb/s about 2,560 GB/s, a 16-fold rise. Diamonds show NVIDIA's as-shipped rates per stack, from about 183 GB/s on P100 to about 2,400 GB/s on Rubin; HBM4 doubled the interface from 1,024 to 2,048 bits.](../../assets/charts/03-hbm-stack-bandwidth-by-generation.svg)
 
@@ -59,7 +59,7 @@ GPU-level gains multiply pin speed, bus width and stack count: 4 stacks on P100,
 
 ## HBM4's custom base die: logic moves into the memory stack
 
-To drive 2,048 wires, the HBM4 base die moves from a DRAM process to a logic process [[S3009]](../../sources/bibliography.md#s3009). 🟡 SK hynix reportedly uses TSMC 12 nm; Samsung uses its own 4 nm [[S3011]](../../sources/bibliography.md#s3011). Micron says TSMC will make its [HBM4E](../../glossary.md#hbm4e) base dies from 2027, with custom designs for customers who pay a premium [[S3007]](../../sources/bibliography.md#s3007). TSMC offers custom HBM4E base dies on N3P [[S3008]](../../sources/bibliography.md#s3008).
+To drive 2,048 wires, the HBM4 base die moves from a DRAM process to a logic process [[S3009]](../../sources/bibliography.md#s3009). 🟡 SK hynix reportedly uses TSMC 12 nm; Samsung uses its own 4 nm [[S3011]](../../sources/bibliography.md#s3011). Micron says TSMC will make its [HBM4E](../../glossary.md#hbm4e) base dies from 2027, with custom designs for customers who pay a premium [[S3007]](../../sources/bibliography.md#s3007); 🟢 it is developing NVHBM, a custom HBM4E, with NVIDIA [[S92221]](../../sources/bibliography.md#s92221). TSMC offers custom HBM4E base dies on N3P [[S3008]](../../sources/bibliography.md#s3008).
 
 > [!TIP]
 > **Worked example — wider and slower beats narrow and fast.** JEDEC HBM4 at only 8 Gb/s gives 8 × 2,048 ÷ 8 = 2,048 GB/s; the fastest HBM3E, 9.8 Gb/s on 1,024 wires, gives ~1,280 GB/s [[S369]](../../sources/bibliography.md#s369)[[S372]](../../sources/bibliography.md#s372). That is +60% bandwidth at an 18% lower pin speed, easing power and signal integrity. **Business reading:** the base die now decides speed, so whoever designs it gains leverage.
@@ -116,3 +116,6 @@ To drive 2,048 wires, the HBM4 base die moves from a DRAM process to a logic pro
 - [**S90041**](../../sources/bibliography.md#s90041) I-Connect007 (TrendForce), *NVIDIA seeks to raise HBM4 specs in response to AMD competition; SK hynix expected to remain largest supplier in 2026*, 2025-09. [Link](https://iconnect007.com/article/146969/nvidia-seeks-to-raise-hbm4-specs-in-response-to-amd-competition-sk-hynix-expected-to-remain-largest-supplier-in-2026/146966/aep)
 - [**S91063**](../../sources/bibliography.md#s91063) Tech Times, *HBM4 Memory Price Forecast: TrendForce Sees $3 to $5.50 Per Gigabit Next Year*, 2026-11-18. [Link](https://www.techtimes.com/articles/331031/20261118/hbm4-memory-price-forecast-trendforce-sees-3-550-per-gigabit-next-year-205-now.htm)
 - [**S91064**](../../sources/bibliography.md#s91064) Financial News (Korea), *NVIDIA Continues to Secure Long-Term Memory Supply… HBM4 Supply From Samsung and SK hynix Gains Momentum*, 2026-11-18. [Link](https://en.fnnews.com/news/202611181452113938)
+- [**S92085**](../../sources/bibliography.md#s92085) TrendForce, *NVIDIA's Memory Shake-Up: Rubin Ultra Rethinks 12-Hi HBM4E for 8-Hi HBM4*, 2026-10-27. [Link](https://www.trendforce.com/news/2026/10/27/news-nvidias-memory-shake-up-rubin-ultra-rethinks-12-hi-hbm4e-for-8-hi-hbm4-rubin-gpu-bandwidth-cut-13/)
+- [**S92221**](../../sources/bibliography.md#s92221) Micron Technology, *Micron fiscal Q1 2027 prepared remarks (PDF)*, 2026-12-17. [Link](https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf)
+- [**S92225**](../../sources/bibliography.md#s92225) The Korea Times, *Samsung forecast to overtake SK hynix in global HBM market in 2027*, 2026-12-21. [Link](https://www.koreatimes.co.kr/business/companies/20261221/samsung-forecast-to-overtake-sk-hynix-in-global-hbm-market-in-2027)

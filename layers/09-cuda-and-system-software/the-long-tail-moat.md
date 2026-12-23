@@ -1,6 +1,6 @@
 # Why the moat is the long tail
 
-<sub>Layer 09 · CUDA and system software · ~10 min read · Last verified: 2026-11-05</sub>
+<sub>Layer 09 · CUDA and system software · ~10 min read · Last verified: 2026-12-23</sub>
 
 ## ⚡ The Executive Take
 
@@ -9,7 +9,7 @@
 - **Rivals now catch up in weeks, not quarters.** AMD lifted MI355X throughput 110× in 26 days with 31 pull requests, yet B200 stayed ~5× ahead at equal interactivity [[S631]](../../sources/bibliography.md#s631).
 - **Research lands on NVIDIA first.** FlashAttention 1–4 all launched on NVIDIA GPUs. FA4 targets Hopper and Blackwell and runs up to 2.7× faster than [Triton](../../glossary.md#triton) on B200; AMD has FA2-class kernels and no FA4 [[S9000]](../../sources/bibliography.md#s9000)[[S9004]](../../sources/bibliography.md#s9004).
 - **Porting is mostly tuning.** 🔴 Est.: one FlashAttention-class kernel needs ~1.8–5.5 engineer-years per new chip, plus yearly re-tuning.
-- **Weakness:** NVIDIA's developer count has been flat at ~6M since GTC 2025 [[S536]](../../sources/bibliography.md#s536)[[S528]](../../sources/bibliography.md#s528), and the tail thins where budgets are large. AMD's MiniMax-M3 disaggregated serving landed on day 0; DeepSeek-R1 parity had taken months [[S627]](../../sources/bibliography.md#s627).
+- **Weakness:** NVIDIA's developer count is a soft measure: it stood at ~6M from GTC 2025 to March 2026 [[S536]](../../sources/bibliography.md#s536)[[S528]](../../sources/bibliography.md#s528), then became 11M in December 2026 with no stated definition [[S91017]](../../sources/bibliography.md#s91017). The tail also thins where budgets are large. AMD's MiniMax-M3 disaggregated serving landed on day 0; DeepSeek-R1 parity had taken months [[S627]](../../sources/bibliography.md#s627).
 
 ![Heatmap of 12 frameworks by 7 vendor stacks: NVIDIA CUDA is native (3) everywhere (36/36); AMD ROCm 26, Intel 18, Huawei CANN 17, Google TPU 14, AWS Neuron 7 and Qualcomm Cloud AI 4. TensorRT-LLM is NVIDIA-only; Ray and vLLM have the broadest hardware coverage. Each cell is labelled with its level.](../../assets/charts/09-framework-support-heatmap.svg)
 
@@ -80,10 +80,10 @@ timeline
 3. **Framework breadth:** CUDA 36/36 vs ROCm 26/36 (chart above).
 4. **Gap at equal interactivity:** MI355X ~5× behind B200 on day 27 [[S631]](../../sources/bibliography.md#s631).
 5. **Re-tune lag:** ~15–20 months from GPU volume shipments to a tuned frontier kernel.
-6. **Developers and cadence:** ~6M developers [[S528]](../../sources/bibliography.md#s528); 3–4 feature releases a year for CUDA and ROCm alike [[S523]](../../sources/bibliography.md#s523)[[S586]](../../sources/bibliography.md#s586).
+6. **Developers and cadence:** 11M developers, definition not stated [[S91017]](../../sources/bibliography.md#s91017); 3–4 feature releases a year for CUDA and ROCm alike [[S523]](../../sources/bibliography.md#s523)[[S586]](../../sources/bibliography.md#s586).
 
 > [!TIP]
-> **Worked example — reading the developer chart.** NVIDIA took 13 years to reach 1M developers and had 2M by 2020 [[S529]](../../sources/bibliography.md#s529), then tripled to ~6M by 2025 [[S536]](../../sources/bibliography.md#s536). It has quoted ~6M since [[S528]](../../sources/bibliography.md#s528). **Conclusion:** the headline funnel has stopped growing, possibly because new AI developers write [PyTorch](../../glossary.md#pytorch) and never register for CUDA. 🔴
+> **Worked example — reading the developer chart.** NVIDIA took 13 years to reach 1M developers and had 2M by 2020 [[S529]](../../sources/bibliography.md#s529), then tripled to ~6M by 2025 [[S536]](../../sources/bibliography.md#s536). It repeated ~6M in March 2026 [[S528]](../../sources/bibliography.md#s528), then said 11M in December, alongside more than 900M CUDA downloads [[S91017]](../../sources/bibliography.md#s91017). **Conclusion:** five million new developers in nine months, after a flat year, looks more like a wider definition than faster growth, and NVIDIA has not said which. Many new AI developers write [PyTorch](../../glossary.md#pytorch) and never touch CUDA directly. 🔴
 
 ## 4. Worked example: porting one new attention kernel
 
@@ -138,3 +138,4 @@ timeline
 - [**S32011**](../../sources/bibliography.md#s32011) SOSP 2023 (arXiv 2309.06180) (Kwon et al.), *Efficient Memory Management for Large Language Model Serving with PagedAttention (vLLM)*, 2023-09. [Link](https://arxiv.org/abs/2309.06180)
 - [**S33002**](../../sources/bibliography.md#s33002) NVIDIA, *NVIDIA H100 Tensor Core GPU (product page and datasheet)*, 2022-03-22. [Link](https://www.nvidia.com/en-us/data-center/h100/)
 - [**S33003**](../../sources/bibliography.md#s33003) Lenovo Press, *ThinkSystem NVIDIA B200 180GB 1000W GPU product guide*, 2025. [Link](https://lenovopress.lenovo.com/lp2226-thinksystem-nvidia-b200-180gb-1000w-gpu)
+- [**S91017**](../../sources/bibliography.md#s91017) NVIDIA Blog, *NVIDIA's Ian Buck: America's AI Factories Are Being Built at Home and Headed to Orbit*, 2026-12-01. [Link](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/)

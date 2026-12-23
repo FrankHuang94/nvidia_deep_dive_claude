@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/08-systems-racks-ai-factories/history-and-how-built.md "English original")为准。
 
-<sub>第 08 层 · 系统、机架与 AI 工厂 · 约 11 分钟阅读 · 最后核实：2026-12-03</sub>
+<sub>第 08 层 · 系统、机架与 AI 工厂 · 约 11 分钟阅读 · 最后核实：2026-12-23</sub>
 
 ## ⚡ 要点速览
 
@@ -46,7 +46,7 @@ timeline
 | 2024-10 | 将 NVL72 设计贡献给 OCP | 培育兼容的供应链 | [[S5001]](../../../sources/bibliography.md#s5001)[[S336]](../../../sources/bibliography.md#s336) |
 | 2025-05 | 800 V 直流供电架构 | 为约 600 kW–1 MW 的机架做好站点准备 | [[S33019]](../../../sources/bibliography.md#s33019)[[S90061]](../../../sources/bibliography.md#s90061) |
 | 2026-03 | Vera Rubin POD、Kyber、Groq 3 LPX 机架 | 出售 40 个机架组成的“AI 工厂”单元 | [[S511]](../../../sources/bibliography.md#s511)[[S90003]](../../../sources/bibliography.md#s90003) |
-| 2026-12 | Kyber Galaxy：与 SpaceX 合作设计、面向轨道数据中心的 Vera Rubin 机架 | 将机架设计延伸到地球之外；计划自 2027 年起发射 🔴 | [[S91017]](../../../sources/bibliography.md#s91017)[[S91018]](../../../sources/bibliography.md#s91018) |
+| 2026-12 | Kyber Galaxy：与 SpaceX 合作设计、面向轨道数据中心的 Vera Rubin 机架；DSX POD：装入集装箱的七个 Vera Rubin 机架 | 将机架设计延伸到轨道（首次发射预计在 2027 年第四季度 🔴）和预制式站点（2027 年交付） | [[S91017]](../../../sources/bibliography.md#s91017)[[S91018]](../../../sources/bibliography.md#s91018)[[S92056]](../../../sources/bibliography.md#s92056) |
 
 > [!TIP]
 > **算例 —— 从 DGX-1 到 NVL72 发生了什么变化。** 一台 DGX-1 为 8 颗 GPU 消耗 3.2 kW（每 GPU 0.4 kW），售价 $129,000，即每 GPU 约 $16,000 [[S310]](../../../sources/bibliography.md#s310)。一台 GB200 NVL72 为 72 颗 GPU 消耗约 120 kW（每 GPU 约 1.7 kW），售价约 $3.0M（估计，汇丰），即每 GPU 约 $42,000 [[S336]](../../../sources/bibliography.md#s336)[[S326]](../../../sources/bibliography.md#s326)。每 GPU 功耗上升约 4 倍，每 GPU 价格上升约 2.6 倍。按美元计，采购单元扩大了约 23 倍；在这种规模下，散热、供电和布线成了英伟达而非 OEM 的设计问题。
@@ -63,7 +63,7 @@ timeline
 **[Q4 · 优势来源]** 英伟达在这一层的领先建立在三项相互强化的能力之上：
 
 1. **系统集成。** 英伟达规定托盘、铜缆背板、电源架和冷却回路；ODM 按此设计制造。一台 Vera Rubin NVL72 包含 72 颗 Rubin GPU、36 颗 Vera CPU 和 36 颗 [NVLink](../../glossary.md#nvlink) 交换芯片，全部是英伟达芯片 [[S102]](../../../sources/bibliography.md#s102)[[S332]](../../../sources/bibliography.md#s332)。
-2. **供应链统筹。** 英伟达的供应与产能承诺从 2026 年年中的 $279B 增至 Q3 FY2027 的 $390B，主要是多年期内存采购 🟡 [[S407]](../../../sources/bibliography.md#s407)[[S91005]](../../../sources/bibliography.md#s91005)[[S91006]](../../../sources/bibliography.md#s91006)。它在富士康（约占 AI 服务器的 40%）等 ODM 之间分配稀缺的、基于 [CoWoS](../../glossary.md#cowos) 封装的 GPU [[S3014]](../../../sources/bibliography.md#s3014)。约 20 家合作伙伴按其路线图打造了 800 V 直流部件 [[S90061]](../../../sources/bibliography.md#s90061)。
+2. **供应链统筹。** 英伟达的供应与产能承诺从 2026 年年中的 $279B 增至 Q3 FY2027 的 $390B，主要是内存与制造产能 🟢 [[S407]](../../../sources/bibliography.md#s407)[[S92002]](../../../sources/bibliography.md#s92002)[[S92003]](../../../sources/bibliography.md#s92003)。它在富士康（约占 AI 服务器的 40%）等 ODM 之间分配稀缺的、基于 [CoWoS](../../glossary.md#cowos) 封装的 GPU [[S3014]](../../../sources/bibliography.md#s3014)。约 20 家合作伙伴按其路线图打造了 800 V 直流部件 [[S90061]](../../../sources/bibliography.md#s90061)。
 3. **协同设计的网络。** 拥有 NVLink、网卡和交换机，使英伟达能够对机架和集群进行协同调优。Q3 FY2027 网络业务收入超过 $21B，创下纪录（财报电话会）[[S91004]](../../../sources/bibliography.md#s91004)[[S464]](../../../sources/bibliography.md#s464)。
 
 单纯的技术*不是*护城河：Helios 在纸面上已追平或超越 Vera Rubin NVL72 [[S344]](../../../sources/bibliography.md#s344)。执行速度才是：英伟达大约每年推出新一代机架 [[S500]](../../../sources/bibliography.md#s500)。
@@ -81,7 +81,7 @@ timeline
 |---|---|---|---|---|
 | 已有具竞争力的加速器、CPU 和网卡（类似 AMD） | 2–3 年 | $2–4B | 数百至一两千名系统、散热、电源和信号工程师，外加一家 ODM | ZT 净成本约 $2B；Helios 在交易后约 2 年出货 [[S5527]](../../../sources/bibliography.md#s5527)[[S90020]](../../../sources/bibliography.md#s90020) |
 | 有加速器，但没有纵向扩展网络或机架团队 | 4–5 年 | $5–10B | 同上，另需交换芯片 | 首先需要纵向扩展交换机 [[S5524]](../../../sources/bibliography.md#s5524) |
-| 希望达到英伟达的年度节奏与供应覆盖面 | 短期内不可能 | $100B+ 的承诺 | 数百家供应商 | 英伟达持有 $390B 🟡 [[S91005]](../../../sources/bibliography.md#s91005) |
+| 希望达到英伟达的年度节奏与供应覆盖面 | 短期内不可能 | $100B+ 的承诺 | 数百家供应商 | 英伟达持有 $390B 🟢 [[S92002]](../../../sources/bibliography.md#s92002) |
 
 <sub>所有估计均为基于所引事实的 🔴 本资料库分析。</sub>
 
@@ -147,7 +147,8 @@ timeline
 - [**S90020**](../../../sources/bibliography.md#s90020) Shacknews, *AMD Helios AI rack system on track for initial shipments in Q3 2026*, 2026. [Link](https://www.shacknews.com/article/150249/amd-helios-ai-system-shipping-q3-2026)
 - [**S90061**](../../../sources/bibliography.md#s90061) DatacenterDynamics, *NVIDIA prepares data center industry for 1MW racks and 800 volt DC power architectures*, 2025-10. [Link](https://www.datacenterdynamics.com/en/news/nvidia-prepares-data-center-industry-for-1mw-racks-and-800-volt-dc-power-architectures/)
 - [**S91004**](../../../sources/bibliography.md#s91004) Yahoo Finance, *NVIDIA (NVDA) Q3 2027 Earnings Call Transcript*, 2026-11-18. [Link](https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-q3-2027-earnings-152811353.html)
-- [**S91005**](../../../sources/bibliography.md#s91005) Carrying Value (Substack), *Nvidia's Quarter: A First Read, While We Wait for the 10-Q*, 2026-11-18. [Link](https://carryingvalue.substack.com/p/nvidias-quarter-a-first-read-while)
-- [**S91006**](../../../sources/bibliography.md#s91006) BigGo Finance, *NVIDIA Q3 FY2027 Earnings: $115.8B Revenue and Guidance (summary of call)*, 2026-11-17. [Link](https://finance.biggo.com/news/US_NVDA_2026-11-17)
 - [**S91017**](../../../sources/bibliography.md#s91017) NVIDIA Blog, *NVIDIA's Ian Buck: America's AI Factories Are Being Built at Home and Headed to Orbit*, 2026-12-01. [Link](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/)
 - [**S91018**](../../../sources/bibliography.md#s91018) Yahoo Finance, *Nvidia debuts space-based AI server for orbital data centers designed with SpaceX*, 2026-12-01. [Link](https://finance.yahoo.com/technology/article/nvidia-debuts-space-based-ai-server-for-orbital-data-centers-at-gtc-dc-event-100000888.html)
+- [**S92002**](../../../sources/bibliography.md#s92002) U.S. SEC (EDGAR), *NVIDIA Form 10-Q for the quarter ended October 25, 2026 (Q3 FY2027)*, 2026-12-09. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm)
+- [**S92003**](../../../sources/bibliography.md#s92003) U.S. SEC (EDGAR), *NVIDIA 10-Q Q3 FY2027 - Note: Commitments and Contingencies (XBRL page R17)*, 2026-12-09. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/R17.htm)
+- [**S92056**](../../../sources/bibliography.md#s92056) Yahoo Finance, *NVIDIA CEO's year-end letter to employees (report)*, 2026-12-21. [Link](https://finance.yahoo.com/technology/ai/articles/jensen-huang-end-letter-promises-150851586.html)

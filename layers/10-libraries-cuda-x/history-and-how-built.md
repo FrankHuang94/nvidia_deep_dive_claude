@@ -1,6 +1,6 @@
 # Libraries (CUDA-X): History and how NVIDIA built it
 
-<sub>Layer 10 · Libraries (CUDA-X) · ~11 min read · Last verified: 2026-11-05</sub>
+<sub>Layer 10 · Libraries (CUDA-X) · ~11 min read · Last verified: 2026-12-23</sub>
 
 ## ⚡ The Executive Take
 
@@ -53,6 +53,7 @@ Three habits recur. **Ship a library with the chip:** cuBLAS arrived with the fi
 | 2023-05 | >3,000 applications | [[S533]](../../sources/bibliography.md#s533) |
 | 2025-10 | ~350 CUDA-X libraries | [[S10501]](../../sources/bibliography.md#s10501) |
 | 2026-03 | "Hundreds" of libraries; cuDF and cuVS billed as foundations | [[S10047]](../../sources/bibliography.md#s10047)[[S10504]](../../sources/bibliography.md#s10504) |
+| 2026-12 | 11M CUDA developers and >900M downloads (definitions not stated) | [[S91017]](../../sources/bibliography.md#s91017) |
 
 > [!TIP]
 > **Worked example — why the library count is not a KPI.** NVIDIA's headline fell from 550 "SDKs and AI models" (September 2022) to ~350 "libraries" (October 2025), a 36% drop, while accelerated applications rose 50% from 2,000 (2021) to 3,000 (2023) [[S532]](../../sources/bibliography.md#s532)[[S10501]](../../sources/bibliography.md#s10501)[[S537]](../../sources/bibliography.md#s537)[[S533]](../../sources/bibliography.md#s533). The first series changed definition (models were dropped); the second measures adoption. For diligence, count third-party integrations (Snowflake, Spark, Faiss) rather than NVIDIA's own tally.
@@ -146,3 +147,4 @@ Libraries ship three ways: inside the CUDA Toolkit (cuBLAS, cuFFT; versioned wit
 - [**S10526**](../../sources/bibliography.md#s10526) Benzinga, *Jensen Huang Predicts Every Enterprise On The Planet Will Eventually Run On Nvidia's 'Operating System For AI'*, 2024-02. [Link](https://in.benzinga.com/markets/equities/24/02/37255204/jensen-huang-predicts-every-enterprise-on-the-planet-will-eventually-run-on-nvidias-operating-sy)
 - [**S10531**](../../sources/bibliography.md#s10531) Converge Digest, *AMD completes $665 million acquisition of Silo AI*, 2024-08-12. [Link](https://convergedigest.com/amd-completes-665-million-acquisition-of-silo-ai/?amp=1)
 - [**S10535**](../../sources/bibliography.md#s10535) SemiAnalysis, *AMD 2.0 – New Sense of Urgency / MI450X Chance to Beat Nvidia / Nvidia's New Moat*, 2025-04. [Link](https://newsletter.semianalysis.com/p/amd-2-0-new-sense-of-urgency-mi450x-chance-to-beat-nvidia-nvidias-new-moat)
+- [**S91017**](../../sources/bibliography.md#s91017) NVIDIA Blog, *NVIDIA's Ian Buck: America's AI Factories Are Being Built at Home and Headed to Orbit*, 2026-12-01. [Link](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/)

@@ -1,15 +1,15 @@
 # Layer 13 — Ecosystem, go-to-market and capital
 
-<sub>Layer 13 · top of the 12-layer stack · developers, start-ups, sovereign and enterprise channels, capital deployment · ~8 min read · Last verified: 2026-12-03</sub>
+<sub>Layer 13 · top of the 12-layer stack · developers, start-ups, sovereign and enterprise channels, capital deployment · ~8 min read · Last verified: 2026-12-23</sub>
 
 ## ⚡ The Executive Take
 
-- **This layer turns NVIDIA's technology into orders:** developers on [CUDA](../../glossary.md#cuda) (~6M, flat since GTC 2025 [[S536]](../../sources/bibliography.md#s536)[[S528]](../../sources/bibliography.md#s528)), start-ups, governments, enterprises and the capital that funds buyers.
+- **This layer turns NVIDIA's technology into orders:** developers on [CUDA](../../glossary.md#cuda) (11M by NVIDIA's December 2026 count [[S91017]](../../sources/bibliography.md#s91017), which may be defined more broadly than the earlier ~6M [[S528]](../../sources/bibliography.md#s528)), start-ups, governments, enterprises and the capital that funds buyers.
 - **The developer funnel keeps widening at the top:** GTC grew from ~1,500 attendees in 2009 to >30,000 expected in 2026 from >190 countries [[S13024]](../../sources/bibliography.md#s13024)[[S13533]](../../sources/bibliography.md#s13533); [NVIDIA Inception](../../glossary.md#nvidia-inception) reached ~10,000 start-ups by 2022 [[S531]](../../sources/bibliography.md#s531) and, per secondary sources, >22,000 by 2025 [[S13536]](../../sources/bibliography.md#s13536).
 - **[Sovereign AI](../../glossary.md#sovereign-ai) is now a demand pillar:** > ~$30B of FY2026 revenue (+80%) [[S90071]](../../sources/bibliography.md#s90071), ~14% of $215.9B [[S1]](../../sources/bibliography.md#s1). Announced country deals name ~1.03M NVIDIA GPUs, led by HUMAIN (up to 600,000) and South Korea (260,000) [[S13003]](../../sources/bibliography.md#s13003)[[S13000]](../../sources/bibliography.md#s13000).
 - **Nearly half of Data Center demand arrives without a [hyperscaler](../../glossary.md#hyperscaler):** AI clouds, industrial and enterprise buyers were ~$47.5B, 44% of Q3 FY2027 Data Center revenue [[S91002]](../../sources/bibliography.md#s91002), reached through OEMs, integrators and [neoclouds](../../glossary.md#neocloud), not a large direct salesforce.
-- **NVIDIA has become a capital allocator:** private stakes rose ~19× in 21 months, from $3.4B (Jan 2025) to ~$65.5B (Oct 2026) 🟡, and all stakes reached ~$99B in July 2026 [[S13043]](../../sources/bibliography.md#s13043)[[S91021]](../../sources/bibliography.md#s91021)[[S90072]](../../sources/bibliography.md#s90072)[[S90073]](../../sources/bibliography.md#s90073), led by ~$30B in OpenAI (🟡 reported) [[S90015]](../../sources/bibliography.md#s90015) and up to $10B in Anthropic [[S90075]](../../sources/bibliography.md#s90075). In November 2026 it bought 4.13% of Naver for ~$1B and reportedly ~$10B of Anthropic's Class N shares at its IPO 🟡 [[S91022]](../../sources/bibliography.md#s91022)[[S91024]](../../sources/bibliography.md#s91024).
-- **Weakness and bear case:** the loop is circular and concentrated. One direct customer was 16% of Q2 FY2027 revenue [[S90069]](../../sources/bibliography.md#s90069); H1 FY2027 net equity gains of $23.7B flatter earnings [[S90072]](../../sources/bibliography.md#s90072); sovereign GPU plans far exceed firm orders [[S13514]](../../sources/bibliography.md#s13514)[[S13516]](../../sources/bibliography.md#s13516).
+- **NVIDIA has become a capital allocator:** private stakes rose ~19× in 21 months, from $3.4B (Jan 2025) to $65.5B (Oct 2026) 🟢, and all stakes reached ~$114B [[S13043]](../../sources/bibliography.md#s13043)[[S92002]](../../sources/bibliography.md#s92002), led by ~$30B in OpenAI (🟡 reported) [[S90015]](../../sources/bibliography.md#s90015) and up to $10B in Anthropic [[S90075]](../../sources/bibliography.md#s90075). In November 2026 it bought 4.13% of Naver for ~$1B and reportedly ~$10B of Anthropic's Class N shares at its IPO 🟡 [[S91022]](../../sources/bibliography.md#s91022)[[S91024]](../../sources/bibliography.md#s91024).
+- **Weakness and bear case:** the loop is circular and concentrated. One direct customer was 14% of Q3 FY2027 revenue [[S92004]](../../sources/bibliography.md#s92004); NVIDIA has guaranteed up to $118B of partners' obligations, with nothing paid so far [[S92003]](../../sources/bibliography.md#s92003); H1 FY2027 net equity gains of $23.7B flatter earnings [[S90072]](../../sources/bibliography.md#s90072); sovereign GPU plans far exceed firm orders [[S13514]](../../sources/bibliography.md#s13514)[[S13516]](../../sources/bibliography.md#s13516).
 - **Strongest challenger here:** rivals compete with capital and ecosystems too. AMD gave OpenAI a warrant for up to 160M shares tied to 6 GW [[S13506]](../../sources/bibliography.md#s13506); Google is supplying Anthropic with up to 1M TPUs [[S90026]](../../sources/bibliography.md#s90026); HUMAIN also signed AMD (500 MW) and Qualcomm (200 MW) [[S13517]](../../sources/bibliography.md#s13517)[[S90030]](../../sources/bibliography.md#s90030).
 
 ![Stacked bar chart of NVIDIA Data Center revenue by customer type (hyperscale vs AI clouds, industrial and enterprise, ACIE): Q1 FY2027 hyperscale about $38.0B and ACIE about $37.0B (49%); Q2 FY2027 hyperscale about $48.7B and ACIE about $40.3B (45%); Q3 FY2027 hyperscale about $60.1B and ACIE about $47.5B (44%). Non-hyperscale buyers reached through partners and neoclouds are close to half of Data Center demand.](../../assets/charts/13-dc-revenue-by-customer-type.svg)
@@ -27,9 +27,9 @@
 |---|---|---|
 | Non-hyperscale share of Data Center revenue | ~44% (Q3 FY2027) [[S91002]](../../sources/bibliography.md#s91002) | Diversification away from buyers who design their own chips |
 | Sovereign revenue | > ~$30B, +80% (FY2026) [[S90071]](../../sources/bibliography.md#s90071) | A demand source that is political as well as economic |
-| Largest direct customer | 16% of Q2 FY2027 revenue [[S90069]](../../sources/bibliography.md#s90069) | Concentration and bargaining-power risk |
-| Equity stakes held | ~$99B (Jul 2026); private stakes ~$65.5B (Oct 2026) 🟡 [[S90073]](../../sources/bibliography.md#s90073)[[S91021]](../../sources/bibliography.md#s91021) | Size of the circular-financing exposure |
-| Registered CUDA developers | ~6M, flat since 2025 [[S528]](../../sources/bibliography.md#s528) | Leading indicator of software lock-in |
+| Largest direct customer | 14% of Q3 FY2027 revenue (16% in Q2) [[S92004]](../../sources/bibliography.md#s92004)[[S90069]](../../sources/bibliography.md#s90069) | Concentration and bargaining-power risk |
+| Equity stakes held | ~$114B, of which $65.5B private (Oct 2026) [[S92002]](../../sources/bibliography.md#s92002) | Size of the circular-financing exposure |
+| CUDA developers | 11M (Dec 2026; definition may differ from the earlier ~6M) [[S91017]](../../sources/bibliography.md#s91017)[[S528]](../../sources/bibliography.md#s528) | Leading indicator of software lock-in |
 
 ## Where this layer sits in the stack
 
@@ -62,7 +62,7 @@ flowchart TB
 mindmap
   root((Ecosystem, GTM, capital))
     Developers
-      CUDA 6M developers
+      CUDA 11M developers
       GTC
       Deep Learning Institute
       Inception start-ups
@@ -89,7 +89,7 @@ mindmap
 |---|---|---|---|
 | Q1 | What job does this layer do, and what breaks if it is weak? | Converts technology into financed demand; weakness strands supply and concentrates revenue | This page; [Developer ecosystem](developer-ecosystem-and-inception.md) |
 | Q2 | What are the metrics that matter? | Non-hyperscale share, sovereign revenue, top-customer share, equity book, developers | This page; [Capital deployment](capital-deployment.md) |
-| Q3 | How has NVIDIA's offering improved? | GTC ~20×, Inception 5× to 2022, deal dollars from ~$10B (all pre-2025) to ~$51B in 2025 | [Developer ecosystem](developer-ecosystem-and-inception.md); [Capital deployment](capital-deployment.md) |
+| Q3 | How has NVIDIA's offering improved? | GTC ~20×, Inception 5× to 2022, deal dollars from ~$10B (all pre-2025) to ~$51B in 2025 and ~$58B in 2026 | [Developer ecosystem](developer-ecosystem-and-inception.md); [Capital deployment](capital-deployment.md) |
 | Q4 | Source of advantage? | Installed-base ecosystem plus a balance sheet rivals cannot match | [History and how built](history-and-how-built.md) |
 | Q5 | Strongest challenger? | Hyperscaler ecosystems (Google TPU) and AMD's equity-for-gigawatts offer | [Competition](competition.md) |
 | Q6 | Replication cost? | Decades of developer relations plus ~$100B of deployable capital | [History and how built](history-and-how-built.md) |
@@ -121,9 +121,9 @@ mindmap
 ## 🎯 Corp Dev Lens
 
 1. **The moat is moving up the stack.** Where rivals near hardware parity, channel, developers and balance sheet carry the defence. Which can a challenger rent (cloud credits, integrator practices) and which must it build?
-2. **Financing is now part of the product.** NVIDIA's ~$99B of stakes [[S90073]](../../sources/bibliography.md#s90073) and the August 2026 platforms to mobilise >$500B of third-party capital [[S12528]](../../sources/bibliography.md#s12528) change how deals are won. What vendor-financing posture suits a smaller balance sheet?
+2. **Financing is now part of the product.** NVIDIA's ~$114B of stakes [[S92002]](../../sources/bibliography.md#s92002) and the August 2026 platforms to mobilise >$500B of third-party capital [[S12528]](../../sources/bibliography.md#s12528) change how deals are won. What vendor-financing posture suits a smaller balance sheet?
 3. **Sovereign buyers multi-source.** HUMAIN signed NVIDIA, AMD and Qualcomm [[S13003]](../../sources/bibliography.md#s13003)[[S13517]](../../sources/bibliography.md#s13517)[[S90030]](../../sources/bibliography.md#s90030). Where do sovereign tenders reward a second source rather than the incumbent stack?
-4. **Concentration cuts both ways.** A 16% direct customer [[S90069]](../../sources/bibliography.md#s90069) gives that customer leverage too. Which mid-market channels (OEMs, integrators, regional clouds) are under-served?
+4. **Concentration cuts both ways.** A 14% direct customer [[S92004]](../../sources/bibliography.md#s92004) gives that customer leverage too. Which mid-market channels (OEMs, integrators, regional clouds) are under-served?
 
 ## 📚 Sources
 
@@ -134,7 +134,6 @@ mindmap
 - [**S406**](../../sources/bibliography.md#s406) NVIDIA Corporation (Colette Kress), *CFO Commentary on Second Quarter Fiscal 2027 Results*, 2026-08-26. [Link](https://s201.q4cdn.com/141608511/files/doc_financials/2027/Q227/Q2FY27-CFO-Commentary.pdf)
 - [**S528**](../../sources/bibliography.md#s528) NVIDIA Developer Forums, *20 Years of CUDA: Honoring the Architects of the Accelerated Age*, 2026-03. [Link](https://forums.developer.nvidia.com/t/20-years-of-cuda-honoring-the-architects-of-the-accelerated-age/364654)
 - [**S531**](../../sources/bibliography.md#s531) TechRadar, *Nvidia GTC 2022 keynote: all the latest news, releases and more (live blog)*, 2022-03-22. [Link](https://www.techradar.com/news/live/nvidia-gtc-2022-keynote-all-the-latest-news-and-annoucnements)
-- [**S536**](../../sources/bibliography.md#s536) TechRadar, *Nvidia GTC 2025 — all the news and updates from Jensen Huang's keynote (live blog)*, 2025-03-18. [Link](https://www.techradar.com/pro/live/nvidia-gtc-2025-all-the-news-and-updates-from-jensen-huang-keynote-as-it-happens)
 - [**S12528**](../../sources/bibliography.md#s12528) NVIDIA Newsroom, *NVIDIA Partners With Apollo, BlackRock, Blackstone, Brookfield, Goldman Sachs and KKR to Establish AI Compute Infrastructure Financing Platforms to Mobilize Over $500 Billion of Third-Party Capital*, 2026-08-10. [Link](https://nvidianews.nvidia.com/news/nvidia-partners-with-apollo-blackrock-blackstone-brookfield-goldman-sachs-and-kkr-to-establish-ai-compute-infrastructure-financing-platforms-to-mobilize-over-500-billion-of-third-party-capital)
 - [**S13000**](../../sources/bibliography.md#s13000) The Korea Times, *Nvidia to supply 260,000 chips to Korea for AI factories with Samsung, SK, Hyundai*, 2025-10-31. [Link](https://www.koreatimes.co.kr/amp/business/tech-science/20251031/nvidia-to-supply-260000-chips-to-korea-for-ai-factories-with-samsung-sk-hyundai)
 - [**S13003**](../../sources/bibliography.md#s13003) Middle East AI News, *HUMAIN to deploy 600,000 NVIDIA GPUs across KSA, USA*, 2025-11-19. [Link](https://www.middleeastainews.com/p/humain-to-deploy-600000-nvidia-gpus)
@@ -153,9 +152,11 @@ mindmap
 - [**S90069**](../../sources/bibliography.md#s90069) NVIDIA Corporation via SEC EDGAR, *NVIDIA Form 10-Q for the quarter ended July 26, 2026 (Q2 FY2027)*, 2026-08. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000075/nvda-20260726.htm)
 - [**S90071**](../../sources/bibliography.md#s90071) Crypto Briefing, *Nvidia CFO emphasizes neutral partnership with AI customers as company diversifies beyond hyperscalers*, 2026. [Link](https://cryptobriefing.com/nvidia-cfo-neutral-ai-partnership/)
 - [**S90072**](../../sources/bibliography.md#s90072) Unite.AI, *Nvidia's AI sector equity stakes grow, SEC filing shows*, 2026-08. [Link](https://unite.ai/nvidias-ai-sector-equity-stakes-grow-sec-filing-shows)
-- [**S90073**](../../sources/bibliography.md#s90073) FourWeekMBA, *NVIDIA's $99 billion investment portfolio and the circular financing loop at the center of AI*, 2026-08. [Link](https://fourweekmba.com/ai-nvidia-99-billion-investment-portfolio-circular-financing-ai/)
 - [**S90075**](../../sources/bibliography.md#s90075) Windows Central, *NVIDIA joins Microsoft's push on Claude — piling billions into Anthropic's future*, 2025-11-18. [Link](https://www.windowscentral.com/microsoft/nvidia-joins-microsofts-push-on-claude-piling-billions-into-anthropics-future)
 - [**S91002**](../../sources/bibliography.md#s91002) U.S. SEC (EDGAR), *NVIDIA Form 8-K exhibit: Q3 FY2027 press release*, 2026-11-17. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000088/q3fy27pr.htm)
-- [**S91021**](../../sources/bibliography.md#s91021) TechCrunch, *Nvidia's startup stakes ballooned to $65B but Huang's exit puts future deals in doubt*, 2026-11-17. [Link](https://techcrunch.com/2026/11/17/nvidias-startup-stakes-ballooned-to-65b-but-huangs-exit-puts-future-deals-in-doubt/)
+- [**S91017**](../../sources/bibliography.md#s91017) NVIDIA Blog, *NVIDIA's Ian Buck: America's AI Factories Are Being Built at Home and Headed to Orbit*, 2026-12-01. [Link](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/)
 - [**S91022**](../../sources/bibliography.md#s91022) Korea JoongAng Daily, *Nvidia completes $1 billion investment for 4.13% stake in Naver*, 2026-11-06. [Link](https://www.koreajoongangdaily.com/business/nvidia-finalizes-payment-of-1-billion-acquires-over-4-stake-in-naver/12960143)
 - [**S91024**](../../sources/bibliography.md#s91024) Futurum Group, *Anthropic IPO makes its biggest suppliers shareholders*, 2026-11-19. [Link](https://futurumgroup.com/insights/anthropic-ipo-makes-its-biggest-suppliers-shareholders/)
+- [**S92002**](../../sources/bibliography.md#s92002) U.S. SEC (EDGAR), *NVIDIA Form 10-Q for the quarter ended October 25, 2026 (Q3 FY2027)*, 2026-12-09. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm)
+- [**S92003**](../../sources/bibliography.md#s92003) U.S. SEC (EDGAR), *NVIDIA 10-Q Q3 FY2027 - Note: Commitments and Contingencies (XBRL page R17)*, 2026-12-09. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/R17.htm)
+- [**S92004**](../../sources/bibliography.md#s92004) U.S. SEC (EDGAR), *NVIDIA 10-Q Q3 FY2027 - Note: Segment Information (XBRL page R20)*, 2026-12-09. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/R20.htm)

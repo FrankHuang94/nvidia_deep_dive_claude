@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../case-studies/CS5-deepseek-moment-and-efficiency-shock.md "English original")为准。
 
-<sub>案例研究 · 阅读约 14 分钟 · 最后核实：2026-12-03</sub>
+<sub>案例研究 · 阅读约 14 分钟 · 最后核实：2026-12-23</sub>
 
 ## ⚡ 要点速览
 
@@ -11,9 +11,9 @@
 - **冲击：** 2025-01-27，英伟达（NVIDIA）股价下跌约 17 %，市值蒸发约 $589B，创下有记录以来单一公司最大单日市值损失 [[S25000]](../../sources/bibliography.md#s25000)[[S25001]](../../sources/bibliography.md#s25001)。担忧很简单：如果前沿 AI 所需算力减少 10 倍，GPU 需求就会下降。
 - **标题数字的口径很窄：** $5.6M 仅涵盖最后一次训练运行。SemiAnalysis 估计 DeepSeek 拥有约 50,000 个 Hopper GPU，服务器资本开支约 $1.6B [[S25006]](../../sources/bibliography.md#s25006)[[S31013]](../../sources/bibliography.md#s31013)。
 - **英伟达的回应是[杰文斯悖论（Jevons paradox）](../glossary.md#jevons-paradox)：** 智能越便宜，用得越多。英伟达表示，推理“需要大量英伟达 GPU” [[S25003]](../../sources/bibliography.md#s25003)。其 CEO 表示，推理模型和[智能体（agentic）](../glossary.md#agentic-ai) AI 所需的算力比一年前的预期高约 100 倍 [[S25005]](../../sources/bibliography.md#s25005)。
-- **迄今为止的结果对英伟达有利：** 数据中心收入从 $35.6B（Q4 FY2025）增至 $107.6B（Q3 FY2027），增长 3.0 倍 [[S443]](../../sources/bibliography.md#s443)[[S91002]](../../sources/bibliography.md#s91002)。2025-10-29，英伟达成为首家市值达 $5T 的公司 [[S25010]](../../sources/bibliography.md#s25010)；经历 2026 年 11 月的抛售后，其市值在 2026-12-01 约为 $3.8T（🟡）[[S91013]](../../sources/bibliography.md#s91013)。谷歌（Google）每月处理的 token 数在 18 个月内增长约 134 倍 [[S32018]](../../sources/bibliography.md#s32018)[[S32020]](../../sources/bibliography.md#s32020)。
+- **迄今为止的结果对英伟达有利：** 数据中心收入从 $35.6B（Q4 FY2025）增至 $107.6B（Q3 FY2027），增长 3.0 倍 [[S443]](../../sources/bibliography.md#s443)[[S91002]](../../sources/bibliography.md#s91002)。2025-10-29，英伟达成为首家市值达 $5T 的公司 [[S25010]](../../sources/bibliography.md#s25010)；经历 2026 年底的抛售后，其市值在 2026-12-23 约为 $3.38T（🟡）[[S92030]](../../sources/bibliography.md#s92030)。谷歌（Google）每月处理的 token 数在 18 个月内增长约 134 倍 [[S32018]](../../sources/bibliography.md#s32018)[[S32020]](../../sources/bibliography.md#s32020)。
 - **但这一机制有其限度：** 只有当 token 需求的[价格弹性](../glossary.md#price-elasticity)大于 1 时，支出才会上升。token 便宜 10 倍，仅为维持支出不变就需要 ≥ 10 倍的 token 用量（🔴 本资料库模型）。
-- **出口管制的转折：** H800 的限制迫使 DeepSeek 追求效率。DeepSeek V4（2026 年 4 月）部分在华为昇腾（Ascend）上训练，DeepSeek 也提及算力受限 🟢/🟡 [[S90079]](../../sources/bibliography.md#s90079)[[S90080]](../../sources/bibliography.md#s90080)。
+- **出口管制的转折：** H800 的限制迫使 DeepSeek 追求效率。DeepSeek V4（2026 年 4 月）和 V4.1-Flash-1214（2026 年 12 月）均部分在华为昇腾（Ascend）上训练，DeepSeek 也提及算力受限 🟢/🟡 [[S90079]](../../sources/bibliography.md#s90079)[[S90080]](../../sources/bibliography.md#s90080)[[S92126]](../../sources/bibliography.md#s92126)。
 
 ![英伟达数据中心收入（按财季，Q1FY24 至 Q3FY27）柱状图。2025-01-27 DeepSeek 引发抛售之前，收入已从 $4.3B 攀升至 $35.6B（Q4FY25）；抛售后的 7 个季度中，收入继续升至 $107.6B（Q3FY27），为冲击前季度的 3.0 倍。效率冲击并未削弱已报告的需求。](../../assets/charts/CS5-nvidia-dc-revenue-around-deepseek.svg)
 
@@ -42,6 +42,7 @@ timeline
     2025 年 10 月 29 日 : 英伟达成为首家 $5T 公司
     2026 年 4 月 24 日 : DeepSeek V4，部分在华为昇腾上训练
     2026 年 11 月 : 英伟达 Q3 FY2027 收入 $115.8B
+    2026 年 12 月 : V4.1-Flash 在英伟达和昇腾 950DT 上训练
 ```
 
 ## 2. 决策
@@ -53,7 +54,7 @@ timeline
 **英伟达及其最大客户坚持原有路线。** 英伟达没有下调价格或业绩指引。其声明称 DeepSeek 是“一项出色的 AI 进展”，也是[测试时计算（test-time compute）](../glossary.md#test-time-compute)扩展的一个例证。声明指出，DeepSeek 使用的是符合出口管制的硬件，而部署此类模型需要大量 GPU [[S25003]](../../sources/bibliography.md#s25003)。一个月后，英伟达将下一季度指引定为 $43B，高于上一季度的 $39.3B [[S443]](../../sources/bibliography.md#s443)。微软（Microsoft）CEO 发帖称“杰文斯悖论再次应验” [[S25004]](../../sources/bibliography.md#s25004)。在 GTC 2025 上，英伟达发布了 [Dynamo](../glossary.md#dynamo)，宣称在 GB200 [NVL72](../glossary.md#nvl72) 上处理的 DeepSeek-R1 请求数最多可提升 30 倍（厂商宣称）[[S32015]](../../sources/bibliography.md#s32015)。
 
 > [!TIP]
-> **算例 —— 抛售实际计入了什么。** 约 17 % 的跌幅对应约 $589B 的损失，意味着英伟达前一天的市值约为 $3.5T（$589B ÷ 0.17；本资料库计算）[[S25000]](../../sources/bibliography.md#s25000)。假如看空逻辑成立、前沿算力需求下降约 10 倍，英伟达未来现金流的价值跌幅将远超 17 %。因此，市场定价的要么是需求大幅削减的小概率事件，要么是一次小幅的永久性削减，而非标题所暗示的崩塌。七个季度后，数据中心收入增长了 3.0 倍 [[S443]](../../sources/bibliography.md#s443)[[S91002]](../../sources/bibliography.md#s91002)。英伟达市值于 2025 年 10 月突破 $5T [[S25010]](../../sources/bibliography.md#s25010)，在 2026 年 11 月的抛售之后，2026-12-01 仍约为 $3.8T（🟡）[[S91013]](../../sources/bibliography.md#s91013)。🔴 本资料库测算。
+> **算例 —— 抛售实际计入了什么。** 约 17 % 的跌幅对应约 $589B 的损失，意味着英伟达前一天的市值约为 $3.5T（$589B ÷ 0.17；本资料库计算）[[S25000]](../../sources/bibliography.md#s25000)。假如看空逻辑成立、前沿算力需求下降约 10 倍，英伟达未来现金流的价值跌幅将远超 17 %。因此，市场定价的要么是需求大幅削减的小概率事件，要么是一次小幅的永久性削减，而非标题所暗示的崩塌。七个季度后，数据中心收入增长了 3.0 倍 [[S443]](../../sources/bibliography.md#s443)[[S91002]](../../sources/bibliography.md#s91002)。英伟达市值于 2025 年 10 月突破 $5T [[S25010]](../../sources/bibliography.md#s25010)，2026-12-23 回落至约 $3.38T，接近冲击前的水平；这轮 2026 年底的抛售另有原因（见第 3 节）（🟡）[[S92030]](../../sources/bibliography.md#s92030)。🔴 本资料库测算。
 
 ![对数坐标水平条形图：DeepSeek R1 强化学习运行成本约 $0.29M（《自然》论文，512 张 H800 运行约 80 小时），V3 最终预训练运行 $5.58M（278.8 万 H800 GPU 小时 × $2），两者均为公司口径；SemiAnalysis 估计其 GPU 投资超过 $500M，约 50,000 个 Hopper GPU 集群的服务器资本开支约 $1.6B，因此标题数字约为集群成本的 0.35%；2025-01-27 英伟达市值蒸发约 $589B，约为标题训练成本的 100,000 倍。](../../assets/charts/CS5-deepseek-cost-headline-vs-fleet.svg)
 
@@ -82,7 +83,7 @@ flowchart TD
 
 ## 3. 结果（用数据说话）
 
-**英伟达的收入并未受挫。** 抛售后已披露的七个季度中，数据中心收入逐季增长，Q3 FY2027 达到 $107.6B [[S91002]](../../sources/bibliography.md#s91002)。总收入达到 $115.8B，Q4 FY2027 指引为 $130B ± 3 % [[S91001]](../../sources/bibliography.md#s91001)。超大规模云厂商 2026 年资本开支指引合计超过 $700B 🟡 [[S12518]](../../sources/bibliography.md#s12518)[[S12519]](../../sources/bibliography.md#s12519)。股价在数月内收复失地：2025-10-29，英伟达收于 $207.04，市值 $5.03T [[S25010]](../../sources/bibliography.md#s25010)。2026-10-06 其收盘价创下 $239.24 的纪录，随后在 2026 年 11 月因市场质疑 AI 资本开支回报及公司领导层震荡而下跌约 25–27 %（🟡）[[S91013]](../../sources/bibliography.md#s91013)[[S91012]](../../sources/bibliography.md#s91012)。
+**英伟达的收入并未受挫。** 抛售后已披露的七个季度中，数据中心收入逐季增长，Q3 FY2027 达到 $107.6B [[S91002]](../../sources/bibliography.md#s91002)。总收入达到 $115.8B，Q4 FY2027 指引为 $130B ± 3 % [[S91001]](../../sources/bibliography.md#s91001)。超大规模云厂商 2026 年资本开支指引合计超过 $700B 🟡 [[S12518]](../../sources/bibliography.md#s12518)[[S12519]](../../sources/bibliography.md#s12519)。股价在数月内收复失地：2025-10-29，英伟达收于 $207.04，市值 $5.03T [[S25010]](../../sources/bibliography.md#s25010)。2026-10-06 其收盘价创下 $239.24 的纪录，随后因市场质疑 AI 资本开支回报、公司领导层震荡以及其后的调查而下跌。2026-12-15 收于 $119.22，为 2025 年 5 月以来最低；2026-12-23 收于 $140.81，较纪录低约 41 %（🟡）[[S91013]](../../sources/bibliography.md#s91013)[[S91012]](../../sources/bibliography.md#s91012)[[S92030]](../../sources/bibliography.md#s92030)[[S92031]](../../sources/bibliography.md#s92031)。
 
 **token 需求呈爆发式增长。** 谷歌每月处理的 token 从 9.7T（2024 年 4 月）增至超过 1.3 千万亿（2025 年 10 月）[[S32018]](../../sources/bibliography.md#s32018)[[S32020]](../../sources/bibliography.md#s32020)。
 
@@ -92,7 +93,9 @@ flowchart TD
 
 ![对数坐标折线图：在英伟达硬件不变、仅软件改进的情况下每百万 token 的估计成本，各 GPU 的所有者 TCO 固定不变（SemiAnalysis：GB300 $2.31、GB200 $1.86、B200 $1.73、H100 $1.17 每 GPU 小时）。GB300 NVL72 · DeepSeek-R1（MLPerf Server）：$0.221 降至 $0.077（降低 65%，2025 年 9 月至 2026 年 9 月）；GB200 NVL72 · DeepSeek-R1（MLPerf Server）：$0.222 降至 $0.094（降低 58%，2025 年 9 月至 2026 年 9 月）；H100 · Llama 2 70B（MLPerf Server）：$0.126 降至 $0.084（降低 34%，2024 年 3 月至 2025 年 4 月）；B200 · DeepSeek-R1 最大吞吐量（TensorRT-LLM 博客）：$0.240 降至 $0.104（降低 57%，2025 年 2 月至 2025 年 5 月）；B200 · DeepSeek-R1，SGLang 并发 128（InferenceX）：$0.269 降至 $0.201（降低 25%，2025 年 12 月至 2026 年 5 月）。硬件账单不变，每 GPU 吞吐量提升，因此每 token 成本下降。](../../assets/charts/11-cost-per-m-tokens-software-releases.svg)
 
-**DeepSeek V4（2026-04-24）**提供两种规格：V4-Pro（约 1.6T 参数）和 V4-Flash（284B），均为开放权重。Flash 的部分训练在华为昇腾上完成，昇腾超节点（SuperNode）也已适配推理 [[S90079]](../../sources/bibliography.md#s90079)。V4-Pro 的定价约为每百万输出 token $3.48。DeepSeek 表示，在昇腾 950 超节点于 2026 年下半年规模化出货之前，吞吐量将持续受限 [[S90080]](../../sources/bibliography.md#s90080)。V4 首日仍可在 [CUDA](../glossary.md#cuda) 上运行，而 AMD 的 MI355X 则需要数周 [[S633]](../../sources/bibliography.md#s633)。另有爆料称 DeepSeek 计划在约 160,000 颗昇腾 950DT 芯片上预训练 V5，但 DeepSeek 和华为均未证实（🔴）[[S91053]](../../sources/bibliography.md#s91053)。
+**DeepSeek V4（2026-04-24）**提供两种规格：V4-Pro（约 1.6T 参数）和 V4-Flash（284B），均为开放权重。Flash 的部分训练在华为昇腾上完成，昇腾超节点（SuperNode）也已适配推理 [[S90079]](../../sources/bibliography.md#s90079)。V4-Pro 的定价约为每百万输出 token $3.48。DeepSeek 表示，在昇腾 950 超节点于 2026 年下半年规模化出货之前，吞吐量将持续受限 [[S90080]](../../sources/bibliography.md#s90080)。V4 首日仍可在 [CUDA](../glossary.md#cuda) 上运行，而 AMD 的 MI355X 则需要数周 [[S633]](../../sources/bibliography.md#s633)。
+
+**V4.1-Flash-1214（2026 年 12 月）**同时在英伟达和昇腾 950DT 芯片上训练，DeepSeek 未披露两者比例 [[S92126]](../../sources/bibliography.md#s92126)[[S92127]](../../sources/bibliography.md#s92127)。在 V4.1 Flash 上，经 ROCm 更新后，AMD 的 MI355X 达到了 Blackwell 的区间（🟡）[[S92163]](../../sources/bibliography.md#s92163)。V5 尚未发布。另有爆料称 DeepSeek 计划在约 160,000 颗昇腾 950DT 芯片上预训练 V5，但 DeepSeek 和华为均未证实（🔴）[[S91053]](../../sources/bibliography.md#s91053)。
 
 > [!TIP]
 > **算例 —— 每 token 成本下降 10 倍，以及支出上升所需的弹性。** 某买家每年在推理上支出 $1B，价格为每百万 token $1.00：即 1 千万亿 token。效率提升使价格降至 $0.10。在弹性恒定的需求下，token 用量增加 10^ε 倍，支出变化为 10^(ε−1) 倍。
@@ -127,7 +130,7 @@ flowchart TD
 > [!TIP]
 > **算例 —— 杰文斯悖论失效时：既定的建设计划。** 某云厂商计划采购 $10B 的推理 GPU 以满足其需求预测。一种新的模型架构使每 token 所需的 GPU 小时减少 3 倍。如果 token 需求仅增长 2 倍（相对于便宜 3 倍的 token，ε ≈ 0.63），该云厂商只需要计划中三分之二的 GPU：约 $6.7B，采购额下降约 33 %。如果需求增长 3 倍，采购额持平；增长 6 倍，采购额翻倍。效率提升本身并不决定结果，决定结果的是需求增长相对于效率提升的幅度。🔴 本资料库测算。
 
-**出口管制的角度。** H800 是英伟达针对中国市场推出的 Hopper 版本，旨在符合 2022 年 10 月的规则；它本身又被 2023 年 10 月的规则所限制 [[S25011]](../../sources/bibliography.md#s25011)。[出口管制](../glossary.md#export-controls)塑造了 DeepSeek 的工程路线。DeepSeek 测得每张 H800 仅有约 160 GB/s 的 [NVLink](../glossary.md#nvlink) 带宽和约 50 GB/s 的 [InfiniBand](../glossary.md#infiniband) 带宽 [[S34007]](../../sources/bibliography.md#s34007)[[S5005]](../../sources/bibliography.md#s5005)。因此 V3 避免使用张量并行，并让通信与计算重叠（见下文）。随后推出的 [H20](../glossary.md#h20) 于 2025 年 4 月被纳入许可要求，英伟达为此计提约 $4.5B 费用 [[S90081]](../../sources/bibliography.md#s90081)[[S90082]](../../sources/bibliography.md#s90082)。H200 后来获准销售，但需将收入的 25 % 上缴美国政府；然而截至 2026 年年中，尚未确认任何 H200 收入 [[S90081]](../../sources/bibliography.md#s90081)[[S90032]](../../sources/bibliography.md#s90032)。随后，英伟达在 Q3 FY2027 确认了 $2.4B 获许可的 Hopper 对华销售，并停止了出货 [[S91043]](../../sources/bibliography.md#s91043)。管制减缓了 DeepSeek 获取算力的速度，也迫使其更加努力地优化，并在 2026 年前移植到昇腾：这是 CUDA [转换成本](../glossary.md#switching-cost)上的一处慢性渗漏。参见 [CS6](CS6-china-export-controls-h20-and-beyond.md)。
+**出口管制的角度。** H800 是英伟达针对中国市场推出的 Hopper 版本，旨在符合 2022 年 10 月的规则；它本身又被 2023 年 10 月的规则所限制 [[S25011]](../../sources/bibliography.md#s25011)。[出口管制](../glossary.md#export-controls)塑造了 DeepSeek 的工程路线。DeepSeek 测得每张 H800 仅有约 160 GB/s 的 [NVLink](../glossary.md#nvlink) 带宽和约 50 GB/s 的 [InfiniBand](../glossary.md#infiniband) 带宽 [[S34007]](../../sources/bibliography.md#s34007)[[S5005]](../../sources/bibliography.md#s5005)。因此 V3 避免使用张量并行，并让通信与计算重叠（见下文）。随后推出的 [H20](../glossary.md#h20) 于 2025 年 4 月被纳入许可要求，英伟达为此计提约 $4.5B 费用 [[S90081]](../../sources/bibliography.md#s90081)[[S90082]](../../sources/bibliography.md#s90082)。H200 后来获准销售，但需将收入的 25 % 上缴美国政府；然而截至 2026 年年中，尚未确认任何 H200 收入 [[S90081]](../../sources/bibliography.md#s90081)[[S90032]](../../sources/bibliography.md#s90032)。随后，英伟达在 Q3 FY2027 确认了 $2.4B 获许可的 Hopper 对华销售，并于 11 月终止了出货 [[S91043]](../../sources/bibliography.md#s91043)[[S92002]](../../sources/bibliography.md#s92002)。管制减缓了 DeepSeek 获取算力的速度，也迫使其更加努力地优化，并在 2026 年前移植到昇腾：这是 CUDA [转换成本](../glossary.md#switching-cost)上的一处慢性渗漏。参见 [CS6](CS6-china-export-controls-h20-and-beyond.md)。
 
 > [!WARNING]
 > **🐻 看空观点。** 杰文斯式反弹之所以成立，是因为三个条件同时满足：买家资本充裕、供应紧张、高效模型运行在 CUDA 上。这三者都可能逆转。超大规模云厂商的资本开支如今越来越依赖债务和合作伙伴资本，例如据报道英伟达与私募资本机构合作的规模超过 $500B 的项目 [[S90074]](../../sources/bibliography.md#s90074)。随着 [CoWoS](../glossary.md#cowos) 产能扩张，GPU 供应正在快速增加 [[S90039]](../../sources/bibliography.md#s90039)。中国实验室正在构建昇腾工具链 [[S9009]](../../sources/bibliography.md#s9009)[[S9011]](../../sources/bibliography.md#s9011)。如果第二次效率冲击在供过于求的环境下到来，对这一论点的考验将远比 2025 年 1 月严峻。
@@ -159,7 +162,7 @@ flowchart TD
 | 2. 弹性 | 在*该*细分市场（编程智能体、消费级聊天、批处理）中 ε 是否大于 1？ | 2025–26 年整体大于 1；分细分市场尚未得到证实 |
 | 3. 供应状态 | 受限还是过剩？前者会吸收效率提升，后者会带来通缩 | 受限 [[S90012]](../../sources/bibliography.md#s90012) |
 | 4. 价值获取 | 谁保留了节省：实验室、云厂商、芯片厂商还是用户？ | 实验室与用户；英伟达通过软件获取 |
-| 5. 外溢 | 高效模型是否仍在你的平台上运行得最好？ | V4 首日即可运行；昇腾份额在增长 [[S633]](../../sources/bibliography.md#s633)[[S90079]](../../sources/bibliography.md#s90079) |
+| 5. 外溢 | 高效模型是否仍在你的平台上运行得最好？ | V4 首日即可运行；昇腾份额在增长 [[S633]](../../sources/bibliography.md#s633)[[S90079]](../../sources/bibliography.md#s90079)[[S92126]](../../sources/bibliography.md#s92126) |
 | 6. 解读标题数字 | 最终运行成本 vs 集群资本开支 vs 运营开支 | $5.6M vs 约 $1.6B 集群 [[S34007]](../../sources/bibliography.md#s34007)[[S25006]](../../sources/bibliography.md#s25006) |
 
 1. **区分标题数字与成本基础。** 一个“$6M 的模型”背后是约 $1.6B 的硬件（估计）[[S25006]](../../sources/bibliography.md#s25006)。对任何“便宜 10 倍”的说法进行尽职调查时，都应追问哪些成本被排除在外。
@@ -235,3 +238,9 @@ flowchart TD
 - [**S91013**](../../sources/bibliography.md#s91013) StockAnalysis, *NVDA stock price history*, 2026-12-02. [Link](https://stockanalysis.com/stocks/nvda/history/)
 - [**S91043**](../../sources/bibliography.md#s91043) The Motley Fool, *NVIDIA (NVDA) Q3 2027 Earnings Call Transcript*, 2026-11-17. [Link](https://www.fool.com/earnings/call-transcripts/2026/11/18/nvidia-nvda-q3-2027-earnings-call-transcript/)
 - [**S91053**](../../sources/bibliography.md#s91053) Dataconomy, *DeepSeek Plans To Train V5 Using 160,000 Huawei Chips*, 2026-11-04. [Link](https://dataconomy.com/2026/11/04/deepseek-plans-to-train-v5-using-160000-huawei-chips/)
+- [**S92002**](../../sources/bibliography.md#s92002) U.S. SEC (EDGAR), *NVIDIA Form 10-Q for the quarter ended October 25, 2026 (Q3 FY2027)*, 2026-12-09. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm)
+- [**S92030**](../../sources/bibliography.md#s92030) StockTitan, *Largest Companies by Market Cap (data through 2026-12-23)*, 2026-12-23. [Link](https://www.stocktitan.net/rankings/companies-market-cap)
+- [**S92031**](../../sources/bibliography.md#s92031) Yahoo Finance (Ines Ferré), *Nvidia stock sinks further, erases 50% of its market cap value since October peak*, 2026-12-15. [Link](https://finance.yahoo.com/markets/article/nvidia-stock-falls-2-stock-hits-new-2026-low-as-headwinds-mount-162034358.html)
+- [**S92126**](../../sources/bibliography.md#s92126) DeepSeek, *DeepSeek API changelog: V4.1-Flash-1214*, 2026-12-14. [Link](https://api-docs.deepseek.com/updates)
+- [**S92127**](../../sources/bibliography.md#s92127) Caixin Global, *DeepSeek uses Nvidia, Huawei chips to train latest AI model*, 2026-12-15. [Link](https://www.caixinglobal.com/2026-12-15/deepseek-uses-nvidia-huawei-chips-to-train-latest-ai-model-102515685.html)
+- [**S92163**](../../sources/bibliography.md#s92163) KuCoin News, *AMD MI355X Efficiency Surpasses 2.6x in 2 Months on AA-AgentPerf*, 2026-12. [Link](https://www.kucoin.com/news/flash/amd-mi355x-efficiency-surpasses-2-6x-in-2-months-on-aa-agentperf)

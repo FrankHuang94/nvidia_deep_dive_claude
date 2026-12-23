@@ -3,17 +3,17 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/13-ecosystem-gtm-and-capital/history-and-how-built.md "English original")为准。
 
-<sub>第 13 层 · 生态、市场进入与资本 · 约 12 分钟阅读 · 最近核实：2026-12-03</sub>
+<sub>第 13 层 · 生态、市场进入与资本 · 约 12 分钟阅读 · 最近核实：2026-12-23</sub>
 
 ## ⚡ 要点速览
 
 - **四个时代。** 开发者平台（2009 年起的 GTC、2016 年起的 Inception、2017 年提出培训 100,000 名开发者的目标）、平台型并购（Mellanox、失败的 Arm 收购要约）、软件补强收购，以及 2023 年起的股权投资、授权和融资交易浪潮 [[S13024]](../../../sources/bibliography.md#s13024)[[S13027]](../../../sources/bibliography.md#s13027)[[S13031]](../../../sources/bibliography.md#s13031)[[S464]](../../../sources/bibliography.md#s464)[[S465]](../../../sources/bibliography.md#s465)。
-- **交易结构发生逆转。** 自 2023 年以来，英伟达已记录的 72 笔交易中只有 18% 是收购；49 笔是对客户、供应商和合作伙伴的股权投资（见下图）。
+- **交易结构发生逆转。** 自 2023 年以来，英伟达已记录的 71 笔交易中只有 18% 是收购；55 笔是对客户、供应商和合作伙伴的入股或合作投资，其中 47 笔为单纯的股权投资（见下图）。
 - **2026 年 8 月，英伟达转向动用他人的资金：**与六家资产管理公司签署谅解备忘录，为其客户撬动 >$500B 的第三方资本 [[S12528]](../../../sources/bibliography.md#s12528)。
-- **[Q4 · 优势来源]** 现金流加上生态中心地位：Q1 FY2027 $48.6B、Q3 $43.8B 的自由现金流 [[S403]](../../../sources/bibliography.md#s403)[[S91027]](../../../sources/bibliography.md#s91027)、~6M [CUDA](../../glossary.md#cuda) 开发者，以及 FY2026 > $30B 的主权 AI 收入（见[竞争格局](competition.md)），使英伟达能够同时扮演开发者平台、融资方和主权合作伙伴三重角色，这一组合目前没有任何竞争对手能够匹敌（🔴 本资料库判断）。
+- **[Q4 · 优势来源]** 现金流加上生态中心地位：Q1 FY2027 $48.6B、Q3 $43.8B 的自由现金流 [[S403]](../../../sources/bibliography.md#s403)[[S91027]](../../../sources/bibliography.md#s91027)、11M [CUDA](../../glossary.md#cuda) 开发者，以及 FY2026 > $30B 的主权 AI 收入（见[竞争格局](competition.md)），使英伟达能够同时扮演开发者平台、融资方和主权合作伙伴三重角色，这一组合目前没有任何竞争对手能够匹敌（🔴 本资料库判断）。
 - **[Q6 · 复制成本]** 资本层面，[超大规模云厂商](../../glossary.md#hyperscaler)可在数年内复制；开发者与合作伙伴生态则是一个需要 7–10 年、耗资数百亿美元的工程（🔴 本资料库估计）。
 
-![2019 年至 2026 年英伟达按年份和交易结构划分的交易堆叠柱状图。2019-2022 年，7 笔交易全部为收购（Mellanox、Cumulus、Bright、失败的 Arm 收购要约）。2023-2026 年共 72 笔交易，收购占比降至 18%：34 笔是对 OpenAI、Anthropic、xAI、CoreWeave 和 Mistral 等客户的股权投资，15 笔是对英特尔、诺基亚、Synopsys、美满电子、Lumentum 和 Coherent 等供应商和合作伙伴的股权投资，2 笔为“授权加收购式招聘”交易（Enfabrica、Groq），8 笔为算力或融资承诺，包括 CoreWeave 兜底承诺和 2026 年的融资平台。](../../../assets/charts/13-deal-structure-mix.svg)
+![2019 年至 2026 年英伟达按年份和交易结构划分的交易堆叠柱状图。2019-2022 年共 7 笔交易，100% 为收购（Mellanox、Cumulus、Bright、失败的 Arm 收购要约）。2023-2026 年共 71 笔交易，收购占比降至 18%：33 笔是对 OpenAI、Anthropic、xAI、CoreWeave 和 Mistral 等客户的股权投资，14 笔是对英特尔、诺基亚、新思科技、美满电子、Lumentum 和 Coherent 等供应商和合作伙伴的股权投资，3 笔为“授权加收购式招聘”交易（Enfabrica、Groq、Poolside），8 笔为算力或融资承诺，包括 CoreWeave 兜底承诺和 2026 年的融资平台。](../../../assets/charts/13-deal-structure-mix.svg)
 
 ## 时间线：从开发者大会到资本配置者
 
@@ -29,7 +29,7 @@ timeline
     2023 : 首批新兴云服务商与实验室股权（CoreWeave、Inflection）
     2024 : Run:ai 及其他软件补强收购
     2025 : 英特尔 $5B、诺基亚 $1B、Anthropic、OpenAI 意向书 : Enfabrica 与 Groq 授权交易
-    2026 : OpenAI ~$30B 股权 : 光器件股权投资 : >$500B 融资平台
+    2026 : OpenAI ~$30B 股权 : 光器件股权投资 : >$500B 融资平台 : Poolside 授权，$6.6B : SB Energy 担保，最高 $105B
 ```
 
 | 日期 | 决策 | 为何重要 | 来源 |
@@ -39,13 +39,15 @@ timeline
 | 2019-03 | Mellanox，$6.9B 现金 | 成为网络业务（FY2026 收入 >$31B） | [[S464]](../../../sources/bibliography.md#s464)[[S402]](../../../sources/bibliography.md#s402) |
 | 2020-09 → 2022-02 | Arm，$40B 收购要约，最终放弃 | 被监管机构阻止；英伟达将 $1.36B 预付款计入费用，并保留一份 20 年授权 | [[S465]](../../../sources/bibliography.md#s465)[[S466]](../../../sources/bibliography.md#s466)[[S418]](../../../sources/bibliography.md#s418) |
 | 2023 | 首批新兴云服务商与实验室股权投资 | 在超大规模云厂商之外培育 GPU 买方 | [[S481]](../../../sources/bibliography.md#s481) |
-| 2024-04 → 2024-12 | Run:ai，~$700M | 经欧盟审查后才完成交割：补强收购如今也会受到审查 | [[S476]](../../../sources/bibliography.md#s476) |
+| 2024-04 → 2024-12 | Run:ai，~$700M | 经欧盟审查后才完成交割：补强收购如今也会受到审查。2026 年 12 月，欧盟普通法院以逾期为由撤销了当年的移交；交易本身不受影响 | [[S476]](../../../sources/bibliography.md#s476)[[S92040]](../../../sources/bibliography.md#s92040) |
 | 2025-09 | 对 CoreWeave 截至 2032 年的算力[兜底承诺](../../glossary.md#capacity-backstop) | 最多 $6.3B 的未售出算力风险转由英伟达承担 | [[S90067]](../../../sources/bibliography.md#s90067) |
 | 2025-09 → 12 | 英特尔 $5B（~4%） | 一笔合作伙伴股权投资，同时锁定一家美国供应商 | [[S468]](../../../sources/bibliography.md#s468)[[S4009]](../../../sources/bibliography.md#s4009) |
 | 2025-09 → 12 | Enfabrica、Groq [授权加收购式招聘](../../glossary.md#licence-plus-acquihire) | 无需并购申报即可获得团队和知识产权 | [[S475]](../../../sources/bibliography.md#s475)[[S474]](../../../sources/bibliography.md#s474) |
 | 2025-09 → 2026-02 | OpenAI：最多 $100B 意向书 → ~$30B 股权 | 从与里程碑挂钩转为普通股权投资 | [[S467]](../../../sources/bibliography.md#s467)[[S90015]](../../../sources/bibliography.md#s90015)[[S13526]](../../../sources/bibliography.md#s13526) |
 | 2026-03 | Lumentum 和 Coherent 各 $2B | 股权投资加上激光器产能的采购承诺 | [[S13529]](../../../sources/bibliography.md#s13529) |
 | 2026-08 | 融资平台（目标 >$500B） | 将资产负债表风险转移给第三方 | [[S12528]](../../../sources/bibliography.md#s12528) |
+| 2026-08 | Poolside 授权与团队，$6.6B | 将授权加收购式招聘的结构用于一家 AI 实验室 | [[S92002]](../../../sources/bibliography.md#s92002) |
+| 2026-12 | 为 SB Energy 俄亥俄园区提供最高 $105.0B 的担保；Vera Rubin 对区域性云服务商只租不售 | 英伟达开始为站点提供信用支持，并把系统留在自己账上；担保迄今未发生赔付 | [[S92003]](../../../sources/bibliography.md#s92003)[[S92017]](../../../sources/bibliography.md#s92017) |
 
 <details>
 <summary>🔧 技术细节：股权投资为何始于 2023 年</summary>
@@ -70,16 +72,16 @@ timeline
 
 | 组成部分 | 英伟达拥有什么 | 复制所需时间 | 资金（🔴 本资料库估计） | 人才 |
 |---|---|---|---|---|
-| 开发者基础 | ~6M CUDA 开发者，CUDA 已有 20 年历史 [[S528]](../../../sources/bibliography.md#s528) | 7–10 年 | 每年 ~$1–2B | 数千名工程师 |
+| 开发者基础 | 按英伟达 2026 年 12 月的统计为 11M CUDA 开发者（此前注册数为 ~6M），CUDA 已有 20 年历史 [[S91017]](../../../sources/bibliography.md#s91017)[[S528]](../../../sources/bibliography.md#s528) | 7–10 年 | 每年 ~$1–2B | 数千名工程师 |
 | 初创企业计划 | Inception，~22,000 家会员（二手估计）[[S13536]](../../../sources/bibliography.md#s13536) | 3–5 年 | 不高；需要云合作伙伴 | 面向风投的团队 |
 | 活动与培训 | GTC 30,000+ 名参会者；DLI 到 2020 年已培训 >200,000 人 [[S13533]](../../../sources/bibliography.md#s13533)[[S13032]](../../../sources/bibliography.md#s13032) | 3–5 年 | <$1B | 内容与讲师 |
-| 资本组合 | ~$99B 股权持仓（2026 年 7 月）；私募股权 ~$65.5B（2026 年 10 月）🟡 [[S90073]](../../../sources/bibliography.md#s90073)[[S91021]](../../../sources/bibliography.md#s91021) | 若有现金则 1–2 年 | $50–100B 资产负债表 | 小型交易团队 |
+| 资本组合 | ~$114B 股权持仓，其中私有公司股权 $65.5B（2026 年 10 月）[[S92002]](../../../sources/bibliography.md#s92002) | 若有现金则 1–2 年 | $50–100B 资产负债表 | 小型交易团队 |
 | 主权关系 | FY2026 主权收入 >$30B [[S90071]](../../../sources/bibliography.md#s90071) | 3–5 年 | 由合作伙伴融资 | 政策团队与本地合作伙伴 |
 
 **结论。** 超大规模云厂商可以在一到两年内匹配资本（Alphabet、亚马逊和 Meta 最初对 2026 年资本开支的指引约为 ~$505B，之后上调至 ~$560B [[S12518]](../../../sources/bibliography.md#s12518)[[S12519]](../../../sources/bibliography.md#s12519)[[S91094]](../../../sources/bibliography.md#s91094) [[S460]](../../../sources/bibliography.md#s460)[[S461]](../../../sources/bibliography.md#s461)[[S462]](../../../sources/bibliography.md#s462)），但无法保持中立，因为其云业务与其所资助的实验室存在竞争。AMD 以股权替代现金。高通持有 $7.7B 现金且处于净负债状态 [[S13503]](../../../sources/bibliography.md#s13503)，需要合作伙伴提供资本，并借助 Modular 这类可移植层来缩小开发者差距 [[S9511]](../../../sources/bibliography.md#s9511)。总体 🔴 估计：**7–10 年、$50–100B 的可部署资本外加 ~$10–20B 的累计生态投入，以及数千名面向开发者的工程师**；真正的约束条件是开发者基础，而非资金。
 
 > [!TIP]
-> **算例 —— 以年为单位的开发者差距。** CUDA 用了 ~20 年才达到 ~6M 开发者 [[S528]](../../../sources/bibliography.md#s528)，平均每年 ~300,000 人。一家竞争对手若从较小的基数出发、以同样的平均速度增加开发者，需要 ~7 年才能达到 2M（🔴 本资料库测算）；资金可以加快活动和云额度的投放，却无法加速习惯的养成。
+> **算例 —— 以年为单位的开发者差距。** CUDA 用了 ~20 年才达到 ~6M 注册开发者 [[S528]](../../../sources/bibliography.md#s528)，平均每年 ~300,000 人。一家竞争对手若从较小的基数出发、以同样的平均速度增加开发者，需要 ~7 年才能达到 2M（🔴 本资料库测算）。若按口径更宽的 11M [[S91017]](../../../sources/bibliography.md#s91017) 计算，则为每年 ~550,000 人，需要 ~4 年。资金可以加快活动和云额度的投放，却无法加速习惯的养成。
 
 ## 反事实推演：如果英伟达当初没有……
 
@@ -142,8 +144,11 @@ timeline
 - [**S90036**](../../../sources/bibliography.md#s90036) Converge Digest, *Arm extends Neoverse with NVIDIA NVLink Fusion*, 2025-11. [Link](https://convergedigest.com/arm-extends-neoverse-with-nvidia-nvlink-fusion/)
 - [**S90067**](../../../sources/bibliography.md#s90067) DatacenterDynamics, *Nvidia to purchase unsold compute capacity from CoreWeave for $6.3bn*, 2025-09-16. [Link](https://www.datacenterdynamics.com/en/news/nvidia-to-purchase-unsold-compute-capacity-from-coreweave-for-63bn/)
 - [**S90071**](../../../sources/bibliography.md#s90071) Crypto Briefing, *Nvidia CFO emphasizes neutral partnership with AI customers as company diversifies beyond hyperscalers*, 2026. [Link](https://cryptobriefing.com/nvidia-cfo-neutral-ai-partnership/)
-- [**S90073**](../../../sources/bibliography.md#s90073) FourWeekMBA, *NVIDIA's $99 billion investment portfolio and the circular financing loop at the center of AI*, 2026-08. [Link](https://fourweekmba.com/ai-nvidia-99-billion-investment-portfolio-circular-financing-ai/)
 - [**S91004**](../../../sources/bibliography.md#s91004) Yahoo Finance, *NVIDIA (NVDA) Q3 2027 Earnings Call Transcript*, 2026-11-18. [Link](https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-q3-2027-earnings-152811353.html)
-- [**S91021**](../../../sources/bibliography.md#s91021) TechCrunch, *Nvidia's startup stakes ballooned to $65B but Huang's exit puts future deals in doubt*, 2026-11-17. [Link](https://techcrunch.com/2026/11/17/nvidias-startup-stakes-ballooned-to-65b-but-huangs-exit-puts-future-deals-in-doubt/)
+- [**S91017**](../../../sources/bibliography.md#s91017) NVIDIA Blog, *NVIDIA's Ian Buck: America's AI Factories Are Being Built at Home and Headed to Orbit*, 2026-12-01. [Link](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/)
 - [**S91027**](../../../sources/bibliography.md#s91027) MarketScreener (copy of NVIDIA CFO commentary) (Colette Kress), *NVIDIA: Third Quarter 2027 CFO Commentary*, 2026-11-17. [Link](https://www.marketscreener.com/news/nvidia-third-quarter-2027-cfo-commentary-ce785edcdc81f420)
 - [**S91094**](../../../sources/bibliography.md#s91094) U.S. SEC (EDGAR), *Meta Q3 2026 results (8-K Ex. 99.1)*, 2026-10-29. [Link](https://www.sec.gov/Archives/edgar/data/0001326801/000162828026066700/meta-09302026xexhibit991.htm)
+- [**S92002**](../../../sources/bibliography.md#s92002) U.S. SEC (EDGAR), *NVIDIA Form 10-Q for the quarter ended October 25, 2026 (Q3 FY2027)*, 2026-12-09. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm)
+- [**S92003**](../../../sources/bibliography.md#s92003) U.S. SEC (EDGAR), *NVIDIA 10-Q Q3 FY2027 - Note: Commitments and Contingencies (XBRL page R17)*, 2026-12-09. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/R17.htm)
+- [**S92017**](../../../sources/bibliography.md#s92017) GSM Global News, *Full text of Huang's statement to the House Intelligence Committee (headline shortened)*, 2026-12-10. [Link](https://gsmglobalnews.com/article/d20261210-huangintel2.html)
+- [**S92040**](../../../sources/bibliography.md#s92040) Freshfields, *Out of time, not out of bounds: General Court backs Article 22 call-in referrals in NVIDIA/Run:ai*, 2026-12-17. [Link](https://www.freshfields.com/en/our-thinking/blogs/transactions/out-of-time-not-out-of-bounds-general-court-backs-article-22-call-in-referrals-102of42)

@@ -3,15 +3,15 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/06-scale-out-scale-across-networking/roadmap.md "English original")为准。
 
-<sub>第 06 层 · 横向扩展与跨数据中心网络 · 约 9 分钟阅读 · 最后核实：2026-12-03</sub>
+<sub>第 06 层 · 横向扩展与跨数据中心网络 · 约 9 分钟阅读 · 最后核实：2026-12-23</sub>
 
 ## ⚡ 要点速览
 
-- **2026 年是英伟达迈入 1.6 Tb/s 与光互连的一年。** 每颗 Vera Rubin GPU 都配一块 1.6 Tb/s 的 ConnectX-9 [[S33004]](../../../sources/bibliography.md#s33004)。Spectrum-6 [共封装光学（CPO）](../../glossary.md#co-packaged-optics)交换机于 2026 年 6 月送达部分合作伙伴，并自 2026 年秋季起随 Vera Rubin 全面量产 [[S6019]](../../../sources/bibliography.md#s6019)[[S6020]](../../../sources/bibliography.md#s6020)。
+- **2026 年是英伟达迈入 1.6 Tb/s 与光互连的一年。** 每颗 Vera Rubin GPU 都配一块 1.6 Tb/s 的 ConnectX-9 [[S33004]](../../../sources/bibliography.md#s33004)。Spectrum-6 [共封装光学（CPO）](../../glossary.md#co-packaged-optics)交换机于 2026 年 6 月送达部分合作伙伴，并自 2026 年秋季起随 Vera Rubin 全面量产 [[S6019]](../../../sources/bibliography.md#s6019)[[S6020]](../../../sources/bibliography.md#s6020)；CEO 12 月的信确认首批共封装光子产品已出货 [[S92056]](../../../sources/bibliography.md#s92056)。
 - **[InfiniBand](../../glossary.md#infiniband) 率先走向光互连。** CoreWeave、Lambda 和 TACC 在 2026 年初开始部署 Quantum-X Photonics 交换机，此前该产品已从 2025 年底推迟 [[S6022]](../../../sources/bibliography.md#s6022)[[S515]](../../../sources/bibliography.md#s515)。
 - **2027–28（🟡 有报道）：** Feynman 将搭配 ConnectX-10（据报道每端口 1.6 Tb/s）、BlueField-5 以及采用 CPO 的第七代 [Spectrum-X](../../glossary.md#spectrum-x) [[S90004]](../../../sources/bibliography.md#s90004)[[S6524]](../../../sources/bibliography.md#s6524)[[S502]](../../../sources/bibliography.md#s502)。英伟达表示铜缆将与 CPO 并存 [[S6527]](../../../sources/bibliography.md#s6527)。
-- **博通（Broadcom）主导交换机迭代节奏。** Tomahawk 6（102.4 Tb/s）于 2025 年 6 月出货 [[S274]](../../../sources/bibliography.md#s274)。若其约 2 年翻一番的节奏延续，约 204.8 Tb/s 的产品将在 2027 年前后推出 🔴 [[S283]](../../../sources/bibliography.md#s283)。
-- **AMD 目前在每 GPU [横向扩展（scale-out）](../../glossary.md#scale-out)带宽上领先。** 自约 2026 年第三季度末起，Helios 通过三块 [UEC](../../glossary.md#ultra-ethernet) 网卡为每颗 MI455X 提供 2.4 Tb/s [[S228]](../../../sources/bibliography.md#s228)[[S90020]](../../../sources/bibliography.md#s90020)。AMD 已公布用于 2027 和 2028 年机架的网络芯片 [[S538]](../../../sources/bibliography.md#s538)。
+- **博通（Broadcom）主导交换机迭代节奏。** Tomahawk 6（102.4 Tb/s）于 2025 年 6 月出货 [[S274]](../../../sources/bibliography.md#s274)。Tomahawk 7 预计 2027 年末推出 🟡 [[S92151]](../../../sources/bibliography.md#s92151)[[S92152]](../../../sources/bibliography.md#s92152)；若其约 2 年翻一番的节奏延续，容量将达约 204.8 Tb/s 🔴 [[S283]](../../../sources/bibliography.md#s283)。
+- **AMD 目前在每 GPU [横向扩展（scale-out）](../../glossary.md#scale-out)带宽上领先。** Helios 自 2026 年第三季度起量产出货 🟡，通过三块 [UEC](../../glossary.md#ultra-ethernet) 网卡为每颗 MI455X 提供 2.4 Tb/s [[S228]](../../../sources/bibliography.md#s228)[[S92155]](../../../sources/bibliography.md#s92155)。AMD 已公布用于 2027 和 2028 年机架的网络芯片 [[S538]](../../../sources/bibliography.md#s538)。
 - **各类标准全面向以太网收敛。** UEC 1.1（2026 年 10 月）延伸至[纵向扩展（scale-up）](../../glossary.md#scale-up)；[ESUN](../../glossary.md#esun) 1.0 于 2026 年 3 月发布，[UALink](../../glossary.md#ualink) 2.0 于 2026 年 4 月发布 [[S575]](../../../sources/bibliography.md#s575)[[S576]](../../../sources/bibliography.md#s576)[[S90050]](../../../sources/bibliography.md#s90050)；美满电子（Marvell）现称专用 UALink 交换机已无市场，正把客户转向基于以太网的 UALink 🟡 [[S91074]](../../../sources/bibliography.md#s91074)。
 - **光学器件供应是下一个瓶颈。** 1.6T 交换机端口在 2H 2026 放量 [[S6523]](../../../sources/bibliography.md#s6523)。矽品（SPIL）的 CPO 光引擎产能计划到 2027 年年中扩大约 15 倍 [[S6525]](../../../sources/bibliography.md#s6525)。
 
@@ -37,7 +37,7 @@ gantt
     Jericho4 跨数据中心扩展 🟢            :2025-08, 2027-06
     TH6-Davisson CPO 🟢                   :2025-10, 2027-06
     Thor Ultra 800G 网卡 🟢               :2025-10, 2027-06
-    下一代 Tomahawk 约 204.8T 🔴          :2027-06, 2028-12
+    Tomahawk 7 🟡                         :2027-10, 2028-12
     section 其他厂商与标准
     UEC 1.0 至 1.1 🟢                     :2025-06, 2026-10
     思科 G300 102.4T 🟢                   :2026-07, 2027-12
@@ -51,14 +51,14 @@ gantt
 | 项目 | 时间窗口 | 状态 | 置信度 | 来源 |
 |---|---|---|---|---|
 | ConnectX-9 SuperNIC，每 GPU 1.6 Tb/s | 2026-Q3 → | 随 Vera Rubin 出货 | 🟢 | [[S33004]](../../../sources/bibliography.md#s33004) |
-| Spectrum-6 / Spectrum-X Photonics，102.4T CPO | 2026 年 6 月送达合作伙伴；2026 年秋季上量 | 已出货（有限） | 🟢 / 🟡 上量 | [[S6019]](../../../sources/bibliography.md#s6019)[[S6020]](../../../sources/bibliography.md#s6020)[[S6507]](../../../sources/bibliography.md#s6507) |
+| Spectrum-6 / Spectrum-X Photonics，102.4T CPO | 2026 年 6 月送达合作伙伴；2026 年秋季上量 | 已出货（2026 年 12 月确认首批） | 🟢 / 🟡 上量 | [[S6019]](../../../sources/bibliography.md#s6019)[[S6020]](../../../sources/bibliography.md#s6020)[[S6507]](../../../sources/bibliography.md#s6507)[[S92056]](../../../sources/bibliography.md#s92056) |
 | Quantum-X Photonics（InfiniBand CPO） | 2026 年初 → | 首批部署；从 2025 年底推迟 | 🟢 | [[S6022]](../../../sources/bibliography.md#s6022)[[S515]](../../../sources/bibliography.md#s515) |
 | Spectrum-XGS 跨数据中心扩展 | 2025 年 8 月 → | 已出货；CoreWeave 首家采用 | 🟢 | [[S268]](../../../sources/bibliography.md#s268) |
 | ConnectX-10、BlueField-5、采用 CPO 的 Spectrum-X 第 7 代 | 2028 | 路线图；据报道每端口 1.6 Tb/s | 🟡 | [[S90004]](../../../sources/bibliography.md#s90004)[[S6524]](../../../sources/bibliography.md#s6524)[[S502]](../../../sources/bibliography.md#s502) |
 | 博通 Tomahawk 6（102.4T） | 2025 年 6 月 → | 已部署于其几乎所有 AI 超大规模云客户 | 🟢 | [[S274]](../../../sources/bibliography.md#s274)[[S6505]](../../../sources/bibliography.md#s6505) |
-| 博通下一代 Tomahawk（约 204.8T） | 约 2027 | 依迭代节奏推断 | 🔴 | [[S283]](../../../sources/bibliography.md#s283) |
+| 博通 Tomahawk 7（推断约 204.8T） | 2027 年末 | 据博通第四财季电话会；容量依迭代节奏推断 | 🟡 日期 / 🔴 容量 | [[S92151]](../../../sources/bibliography.md#s92151)[[S92152]](../../../sources/bibliography.md#s92152)[[S283]](../../../sources/bibliography.md#s283) |
 | 思科 Silicon One G300（102.4T） | H2 2026 | 2026 年 2 月发布 | 🟢 / 🟡 日期 | [[S6503]](../../../sources/bibliography.md#s6503) |
-| AMD Helios：每 GPU 3 × 800G Vulcano | 约 2026 年第三季度末 → | 首批出货 | 🟢 | [[S228]](../../../sources/bibliography.md#s228)[[S90020]](../../../sources/bibliography.md#s90020) |
+| AMD Helios：每 GPU 3 × 800G Vulcano | 2026-Q3 → | 量产出货，第四季度大幅爬坡 | 🟢 / 🟡 放量 | [[S228]](../../../sources/bibliography.md#s228)[[S90020]](../../../sources/bibliography.md#s90020)[[S92155]](../../../sources/bibliography.md#s92155) |
 | 美满电子–Celestial AI 光子互连 | 至 Q4 FY2028 | 目标年化收入运行率 $500M | 🟢 目标 | [[S2513]](../../../sources/bibliography.md#s2513) |
 | UEC 1.1：纵向扩展、可编程拥塞控制 | 2026 年 10 月 | 已发布 | 🟢 | [[S575]](../../../sources/bibliography.md#s575) |
 
@@ -145,3 +145,7 @@ gantt
 - [**S91074**](../../../sources/bibliography.md#s91074) 24/7 Wall St., *Astera Labs Stock Sinks After Marvell's CEO Says There's "No Longer a Market" for UALink Switches*, 2026-12-01. [Link](https://247wallst.com/investing/2026/12/02/astera-labs-stock-sinks-after-marvells-ceo-says-theres-no-longer-a-market-for-ualink-switches/)
 - [**S91076**](../../../sources/bibliography.md#s91076) U.S. SEC (EDGAR), *Lumentum Form 8-K exhibit 99.1: Marvell to acquire Lumentum (joint press release)*, 2026-11-02. [Link](https://www.sec.gov/Archives/edgar/data/0001633978/000119312526442758/d163169dex991.htm)
 - [**S91077**](../../../sources/bibliography.md#s91077) Amazon, *AWS Trainium3SR AI inference chip (re:Invent 2026 explainer)*, 2026-12-01. [Link](https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip)
+- [**S92056**](../../../sources/bibliography.md#s92056) Yahoo Finance, *NVIDIA CEO's year-end letter to employees (report)*, 2026-12-21. [Link](https://finance.yahoo.com/technology/ai/articles/jensen-huang-end-letter-promises-150851586.html)
+- [**S92151**](../../../sources/bibliography.md#s92151) Motley Fool (via Yahoo Finance), *Broadcom (AVGO) Q4 2026 Earnings Call Transcript*, 2026-12-09. [Link](https://finance.yahoo.com/markets/stocks/articles/broadcom-avgo-q4-2026-earnings-153026247.html)
+- [**S92152**](../../../sources/bibliography.md#s92152) Investing.com, *Earnings call transcript: Broadcom tops Q4 2026 forecasts, lifts AI outlook*, 2026-12-10. [Link](https://in.investing.com/news/stock-market-news/earnings-call-transcript-broadcom-tops-q4-2026-forecasts-lifts-ai-outlook-93CH-5749875)
+- [**S92155**](../../../sources/bibliography.md#s92155) Investing.com, *AMD at Barclays tech conference: AI demand outruns supply*, 2026-12-09. [Link](https://www.investing.com/news/transcripts/amd-at-barclays-tech-conference-ai-demand-outruns-supply-93CH-5077160)

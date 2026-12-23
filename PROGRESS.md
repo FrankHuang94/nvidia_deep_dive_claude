@@ -6,7 +6,7 @@
 
 **Repository:** `FrankHuang94/nvidia_deep_dive_claude` (the spec's `nvidia-full-stack-deep-dive`;
 built here at the owner's instruction). **Branch:** `main`, direct pushes (owner instruction: no PR,
-no feature branch). **As-of date for data and charts:** 2026-11-05 (`AS_OF` in `scripts/charts/style.py`).
+no feature branch). **As-of date for data and charts:** 2026-12-23 (`AS_OF` in `scripts/charts/style.py`).
 
 ## How to resume
 
@@ -47,39 +47,39 @@ no feature branch). **As-of date for data and charts:** 2026-11-05 (`AS_OF` in `
 <!-- STATS:START -->
 | Unit | Title | Phase | Status | Words | Visuals | Charts (data) | Diagrams | Mermaid | Tables | Data-chart share | Sources | QA |
 |---|---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---|
-| SYN | README + Executive Summary + Cheat Sheet | 8 | complete | 8,639 | 46 | 28 (28) | 2 | 5 | 11 | 61% | 206 | passed |
-| 01 | The NVIDIA flywheel | 2 | complete | 4,711 | 23 | 10 (10) | 1 | 7 | 5 | 43% | 124 | passed |
+| SYN | README + Executive Summary + Cheat Sheet | 8 | complete | 9,285 | 46 | 28 (28) | 2 | 5 | 11 | 61% | 225 | passed |
+| 01 | The NVIDIA flywheel | 2 | complete | 4,933 | 23 | 10 (10) | 1 | 7 | 5 | 43% | 135 | passed |
 | P1 | How AI training works | 2 | complete | 3,449 | 18 | 7 (7) | 0 | 6 | 5 | 39% | 26 | passed |
 | P2 | How AI inference works | 2 | complete | 3,602 | 15 | 7 (7) | 0 | 3 | 5 | 47% | 32 | passed |
 | P3 | The four bottlenecks | 2 | complete | 4,264 | 16 | 9 (9) | 0 | 3 | 4 | 56% | 40 | passed |
 | P4 | Parallelism explained | 2 | complete | 4,031 | 20 | 6 (6) | 0 | 8 | 6 | 30% | 28 | passed |
 | P5 | Chip economics 101 | 2 | complete | 4,480 | 19 | 10 (10) | 0 | 2 | 7 | 53% | 66 | passed |
-| 02 | GPU silicon | 3 | complete | 10,652 | 63 | 33 (33) | 1 | 11 | 18 | 52% | 225 | passed |
-| 03 | Memory, packaging and supply chain | 3 | complete | 10,773 | 57 | 27 (27) | 1 | 10 | 19 | 47% | 199 | passed |
-| 04 | CPU (Grace, Vera) | 3 | complete | 10,206 | 43 | 19 (19) | 1 | 10 | 13 | 44% | 159 | passed |
-| 05 | Scale-up (NVLink, NVSwitch) | 4 | complete | 10,493 | 56 | 26 (26) | 3 | 12 | 15 | 46% | 192 | passed |
-| 06 | Scale-out and scale-across networking | 4 | complete | 10,345 | 50 | 21 (21) | 1 | 12 | 16 | 42% | 132 | passed |
-| 07 | DPU, SuperNIC, storage, security | 4 | complete | 10,148 | 40 | 17 (17) | 1 | 9 | 13 | 42% | 130 | passed |
-| 08 | Systems, racks and AI factories | 5 | complete | 10,824 | 46 | 23 (23) | 2 | 10 | 11 | 50% | 191 | passed |
-| 09 | CUDA and system software | 5 | complete | 10,150 | 42 | 18 (18) | 1 | 10 | 13 | 43% | 145 | passed |
-| 10 | Libraries (CUDA-X) | 5 | complete | 10,667 | 50 | 22 (22) | 0 | 11 | 17 | 44% | 164 | passed |
-| 11 | Inference and AI software | 6 | complete | 10,677 | 47 | 26 (26) | 0 | 9 | 12 | 55% | 215 | passed |
-| 12 | Orchestration and cloud services | 6 | complete | 10,779 | 48 | 22 (22) | 0 | 13 | 13 | 46% | 143 | passed |
-| 13 | Ecosystem, go-to-market and capital | 6 | complete | 10,653 | 52 | 25 (25) | 0 | 12 | 15 | 48% | 208 | passed |
-| 14 | Training vs. inference economics | 7 | complete | 6,440 | 31 | 20 (20) | 0 | 4 | 7 | 65% | 85 | passed |
-| 15 | Competitive landscape | 7 | complete | 24,017 | 120 | 68 (68) | 0 | 15 | 37 | 57% | 438 | passed |
-| 16 | How NVIDIA built it (timeline) | 7 | complete | 4,751 | 24 | 12 (12) | 0 | 7 | 5 | 50% | 119 | passed |
-| 17 | Roadmap 2025–2028 | 7 | complete | 5,151 | 25 | 14 (14) | 0 | 5 | 6 | 56% | 129 | passed |
-| 18 | Vulnerabilities and bear case | 7 | complete | 8,119 | 29 | 21 (21) | 0 | 4 | 4 | 72% | 209 | passed |
-| 19 | Implications for Qualcomm | 8 | complete | 6,022 | 29 | 19 (19) | 0 | 4 | 6 | 66% | 147 | passed |
-| CS1 | Mellanox: the best deal | 7 | complete | 2,146 | 12 | 5 (5) | 0 | 3 | 4 | 42% | 49 | passed |
-| CS2 | CUDA: the 15-year bet | 7 | complete | 2,191 | 12 | 7 (7) | 0 | 2 | 3 | 58% | 54 | passed |
-| CS3 | Google TPU: the credible alternative | 7 | complete | 2,421 | 10 | 6 (6) | 0 | 2 | 2 | 60% | 58 | passed |
-| CS4 | AMD, OpenAI and the second source | 7 | complete | 2,770 | 10 | 4 (4) | 0 | 3 | 3 | 40% | 75 | passed |
-| CS5 | The DeepSeek moment and the efficiency shock | 7 | complete | 2,452 | 9 | 5 (5) | 0 | 2 | 2 | 56% | 56 | passed |
-| CS6 | China export controls: H20 and beyond | 7 | complete | 2,951 | 10 | 5 (5) | 0 | 3 | 2 | 50% | 71 | passed |
-| CS7 | Gigawatt AI factories: xAI, Stargate and others | 7 | complete | 2,562 | 10 | 6 (6) | 0 | 3 | 1 | 60% | 67 | passed |
-| **Total** | | | | **231,536** | **1082** | | | | | | **1670** unique | |
+| 02 | GPU silicon | 3 | complete | 10,896 | 63 | 33 (33) | 1 | 11 | 18 | 52% | 240 | passed |
+| 03 | Memory, packaging and supply chain | 3 | complete | 11,038 | 57 | 27 (27) | 1 | 10 | 19 | 47% | 209 | passed |
+| 04 | CPU (Grace, Vera) | 3 | complete | 10,219 | 43 | 19 (19) | 1 | 10 | 13 | 44% | 161 | passed |
+| 05 | Scale-up (NVLink, NVSwitch) | 4 | complete | 10,599 | 56 | 26 (26) | 3 | 12 | 15 | 46% | 197 | passed |
+| 06 | Scale-out and scale-across networking | 4 | complete | 10,555 | 50 | 21 (21) | 1 | 12 | 16 | 42% | 145 | passed |
+| 07 | DPU, SuperNIC, storage, security | 4 | complete | 10,182 | 40 | 17 (17) | 1 | 9 | 13 | 42% | 131 | passed |
+| 08 | Systems, racks and AI factories | 5 | complete | 11,187 | 46 | 23 (23) | 2 | 10 | 11 | 50% | 205 | passed |
+| 09 | CUDA and system software | 5 | complete | 10,337 | 42 | 18 (18) | 1 | 10 | 13 | 43% | 152 | passed |
+| 10 | Libraries (CUDA-X) | 5 | complete | 10,725 | 50 | 22 (22) | 0 | 11 | 17 | 44% | 166 | passed |
+| 11 | Inference and AI software | 6 | complete | 11,010 | 47 | 26 (26) | 0 | 9 | 12 | 55% | 237 | passed |
+| 12 | Orchestration and cloud services | 6 | complete | 11,639 | 48 | 22 (22) | 0 | 13 | 13 | 46% | 170 | passed |
+| 13 | Ecosystem, go-to-market and capital | 6 | complete | 11,691 | 52 | 25 (25) | 0 | 12 | 15 | 48% | 245 | passed |
+| 14 | Training vs. inference economics | 7 | complete | 6,649 | 31 | 20 (20) | 0 | 4 | 7 | 65% | 97 | passed |
+| 15 | Competitive landscape | 7 | complete | 24,785 | 120 | 68 (68) | 0 | 15 | 37 | 57% | 483 | passed |
+| 16 | How NVIDIA built it (timeline) | 7 | complete | 4,895 | 24 | 12 (12) | 0 | 7 | 5 | 50% | 124 | passed |
+| 17 | Roadmap 2025–2028 | 7 | complete | 5,263 | 25 | 14 (14) | 0 | 5 | 6 | 56% | 142 | passed |
+| 18 | Vulnerabilities and bear case | 7 | complete | 8,979 | 29 | 21 (21) | 0 | 4 | 4 | 72% | 241 | passed |
+| 19 | Implications for Qualcomm | 8 | complete | 6,228 | 29 | 19 (19) | 0 | 4 | 6 | 66% | 165 | passed |
+| CS1 | Mellanox: the best deal | 7 | complete | 2,162 | 12 | 5 (5) | 0 | 3 | 4 | 42% | 49 | passed |
+| CS2 | CUDA: the 15-year bet | 7 | complete | 2,275 | 12 | 7 (7) | 0 | 2 | 3 | 58% | 56 | passed |
+| CS3 | Google TPU: the credible alternative | 7 | complete | 2,460 | 10 | 6 (6) | 0 | 2 | 2 | 60% | 61 | passed |
+| CS4 | AMD, OpenAI and the second source | 7 | complete | 2,834 | 10 | 4 (4) | 0 | 3 | 3 | 40% | 78 | passed |
+| CS5 | The DeepSeek moment and the efficiency shock | 7 | complete | 2,522 | 9 | 5 (5) | 0 | 2 | 2 | 56% | 62 | passed |
+| CS6 | China export controls: H20 and beyond | 7 | complete | 3,499 | 10 | 5 (5) | 0 | 3 | 2 | 50% | 95 | passed |
+| CS7 | Gigawatt AI factories: xAI, Stargate and others | 7 | complete | 2,781 | 10 | 6 (6) | 0 | 3 | 1 | 60% | 79 | passed |
+| **Total** | | | | **239,454** | **1082** | | | | | | **1798** unique | |
 
 Charts in library (`assets/charts/catalog.json`): **357**. Visual = chart/diagram image, Mermaid block, or table with ≥ 2 rows (unique per unit).
 <!-- STATS:END -->
@@ -112,7 +112,7 @@ Charts in library (`assets/charts/catalog.json`): **357**. Visual = chart/diagra
   sources and capped subagent web searches, so many Phase 1 data rows were entered from memory and flagged.
   The orchestrator verified the most volatile 2026 facts by search (docs/research/2026-fact-sheet.md, sources
   S90001–S90095) and QA spot-checked 89 claims (77 ✅, 9 ⚠️ fixed, 2 ❌ fixed, 1 ❓ resolved — the MI455X
-  bandwidth correction). **811 data rows / 160 sources remain flagged** in [`docs/VERIFY_QUEUE.md`](docs/VERIFY_QUEUE.md).
+  bandwidth correction). **808 data rows / 161 sources remain flagged** (2026-12-23) in [`docs/VERIFY_QUEUE.md`](docs/VERIFY_QUEUE.md).
   Fix: run a verification pass in a session with full network access (sec.gov, nvidia.com, amd.com, analysts).
 - **Tags** could not be pushed (proxy HTTP 403) — see note above.
 - **GitHub Pages:** not deployed. `make site` builds the MkDocs site strictly (5 s, ~68 MB into `./site`,
@@ -123,13 +123,14 @@ Charts in library (`assets/charts/catalog.json`): **357**. Visual = chart/diagra
 
 ## Next steps
 
-- **Refresh after GTC DC (keynote 2026-12-01) and NVIDIA Q3 FY2027 results (2026-11-17)** using the
-  "Refresh after a new NVIDIA event" prompt in docs/MASTER_PROMPT.md; update data/*.csv, regenerate charts,
-  update roadmap pages and the fact sheet, add CHANGELOG.md, tag `refresh-2026-12`.
+- **Refresh after NVIDIA's Q4 FY2027 results** (date not announced as of 2026-12-23) using the "Refresh after a new NVIDIA
+  event" prompt in docs/MASTER_PROMPT.md. Last refresh: `refresh-2026-12-23` (see CHANGELOG.md; facts in
+  docs/research/2026-12-23-refresh.md). Check first: whether S. 6088 was signed (decision due by 2027-01-01), the Marvell–Lumentum
+  vote (2027-02-09), the EU review of Hugging Face, and the scope of the Vera Rubin rental-only policy.
 - Work down docs/VERIFY_QUEUE.md with full network access (start with data/financials.csv and
   data/acquisitions_investments.csv).
 - After any English content change, re-translate the affected `zh-CN/` page(s), then `make build zh-check zh-pdf`
-  (the Chinese edition is a snapshot of v1.0; `make zh-check` reports skeleton drift).
+  (the Chinese edition was last synced on 2026-12-23; `make zh-check` reports skeleton drift).
 - Optional: deepen individual layers to ≥ 10,000 words / ≥ 15 visuals with the "Deepen a single layer" prompt.
 
 ## Agent assignment log

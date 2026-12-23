@@ -1,6 +1,6 @@
 # CUDA and system software: Value chain and corp dev angles
 
-<sub>Layer 09 · CUDA and system software · ~11 min read · Last verified: 2026-12-03</sub>
+<sub>Layer 09 · CUDA and system software · ~11 min read · Last verified: 2026-12-23</sub>
 
 ## ⚡ The Executive Take
 
@@ -46,7 +46,7 @@ flowchart LR
 <details>
 <summary>🔧 Under the hood: what AI Enterprise actually sells</summary>
 
-The licence bundles supported, security-patched builds of NVIDIA's AI software with enterprise support, priced per GPU [[S9515]](../../sources/bibliography.md#s9515). CUDA, cuDNN and the open-source projects ([Dynamo](../../glossary.md#dynamo), [TensorRT-LLM](../../glossary.md#tensorrt-llm), Megatron) stay free to download. Enterprises pay for the *support and certification*, as they do with Red Hat Linux, not for the code. So the buyers are likely enterprises and sovereign projects rather than [hyperscalers](../../glossary.md#hyperscaler), who support themselves 🔴.
+The licence bundles supported, security-patched builds of NVIDIA's AI software with enterprise support, priced per GPU [[S9515]](../../sources/bibliography.md#s9515). Patching matters: Dynamo versions before 1.6.2 carry a CVSS 9.8 remote-code flaw (CVE-2026-67467, disclosed 2026-12-22) [[S92067]](../../sources/bibliography.md#s92067), and South Korea's national AI data centre was breached through an NVIDIA GPU-driver flaw 🟡 [[S92068]](../../sources/bibliography.md#s92068). CUDA, cuDNN and the open-source projects ([Dynamo](../../glossary.md#dynamo), [TensorRT-LLM](../../glossary.md#tensorrt-llm), Megatron) stay free to download. Enterprises pay for the *support and certification*, as they do with Red Hat Linux, not for the code. So the buyers are likely enterprises and sovereign projects rather than [hyperscalers](../../glossary.md#hyperscaler), who support themselves 🔴.
 
 </details>
 
@@ -123,3 +123,5 @@ The three acquirers follow different playbooks:
 - [**S90019**](../../sources/bibliography.md#s90019) TechSpot, *Nvidia's $20 billion Groq deal looks a lot like an acquisition*, 2025-12. [Link](https://www.techspot.com/news/110723-nvidia-20-billion-groq-deal-looks-lot-like.html)
 - [**S90057**](../../sources/bibliography.md#s90057) StorageReview, *Qualcomm unveils Dragonfly data center roadmap: C1000 CPU, AI300 accelerator and Modular acquisition*, 2026-06-24. [Link](https://www.storagereview.com/es/news/qualcomm-unveils-dragonfly-data-center-roadmap-c1000-cpu-ai300-accelerator-and-modular-acquisition)
 - [**S91084**](../../sources/bibliography.md#s91084) TechCrunch, *Amazon's Decart acquisition is a bet on using software to narrow the silicon gap with Nvidia*, 2026-11-24. [Link](https://techcrunch.com/2026/11/24/amazons-decart-acquisition-is-a-bet-on-using-software-to-narrow-the-gap-with-nvidia-in-the-ai-chip-race/)
+- [**S92067**](../../sources/bibliography.md#s92067) NVIDIA Product Security (GitHub), *Security Bulletin 5916: NVIDIA Dynamo, December 2026*, 2026-12-22. [Link](https://github.com/NVIDIA/product-security/blob/main/2026/5916/5916.md)
+- [**S92068**](../../sources/bibliography.md#s92068) The Next Web (Ana Maria Constantin), *South Korea's national AI data centre hacked through an NVIDIA GPU driver*, 2026-12-10. [Link](https://thenextweb.com/news/nhn-cloud-breach-nvidia-gpu-driver-korea-national-ai-data-centre)

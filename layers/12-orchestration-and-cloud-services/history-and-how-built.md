@@ -1,6 +1,6 @@
 # Orchestration and cloud services: History and how NVIDIA built it
 
-<sub>Layer 12 · Orchestration and cloud services · ~11 min read · Last verified: 2026-12-03</sub>
+<sub>Layer 12 · Orchestration and cloud services · ~11 min read · Last verified: 2026-12-23</sub>
 
 ## ⚡ The Executive Take
 
@@ -19,37 +19,38 @@ timeline
     2023 : DGX Cloud launches on OCI, Azure, GCP : NVIDIA stake and capacity deal with CoreWeave
     2024 : Run:ai bought (~700M dollars reported) : Shoreline and Brev.dev tuck-ins
     2025 : Mission Control at GTC : CoreWeave IPO with NVIDIA anchor : Lepton marketplace : DGX Cloud refocused inward : 6.3B dollar CoreWeave backstop : SchedMD (Slurm) bought
-    2026 : 2B dollars more in CoreWeave : Dynamo 1.0 and DSX OS : 500B dollar financing platforms : Run:ai fully open source
+    2026 : 2B dollars more in CoreWeave : Dynamo 1.0 and DSX OS : 500B dollar financing platforms : Run:ai fully open source : Vera Rubin rental-only for regional clouds
 ```
 
 ## From selling boxes to shaping clouds
 
-NVIDIA's first orchestration software ran customers' own DGX SuperPODs; Bright Computing's cluster manager became Base Command Manager, now inside [Mission Control](../../glossary.md#mission-control) [[S478]](../../sources/bibliography.md#s478)[[S12004]](../../sources/bibliography.md#s12004). The harder question was who would rent GPUs to buyers who could not own a SuperPOD. NVIDIA tried three answers: its own cloud, a marketplace, and financing other clouds.
+NVIDIA's first orchestration software ran customers' own DGX SuperPODs; Bright Computing's cluster manager became Base Command Manager, now inside [Mission Control](../../glossary.md#mission-control) [[S478]](../../sources/bibliography.md#s478)[[S12004]](../../sources/bibliography.md#s12004). The harder question was who would rent GPUs to buyers who could not own a SuperPOD. NVIDIA tried three answers: its own cloud, a marketplace, and financing other clouds. In December 2026 it added a fourth: renting out systems it keeps owning.
 
 | Date | Decision | Why it mattered | Source |
 |---|---|---|---|
 | 2022-01 | Buy Bright Computing | Cluster provisioning; later Base Command Manager | [[S478]](../../sources/bibliography.md#s478) |
 | 2023-03 | DGX Cloud inside OCI, Azure, Google Cloud | Sells cloud time directly on rented hyperscaler capacity | [[S12007]](../../sources/bibliography.md#s12007) |
 | 2023-04 | Stake and capacity deal with CoreWeave | Seeds an NVIDIA-only cloud outside the hyperscalers | [[S481]](../../sources/bibliography.md#s481)[[S90067]](../../sources/bibliography.md#s90067) |
-| 2024-04 → 12 | Buy Run:ai (~$700M reported) | GPU pooling and fractional GPUs on Kubernetes | [[S476]](../../sources/bibliography.md#s476) |
+| 2024-04 → 12 | Buy Run:ai (~$700M reported) | GPU pooling and fractional GPUs on Kubernetes; in December 2026 the EU General Court annulled the referral behind the 2024 review, leaving the cleared deal unaffected | [[S476]](../../sources/bibliography.md#s476)[[S92040]](../../sources/bibliography.md#s92040) |
 | 2025-03 | Mission Control; anchor CoreWeave IPO (~$250M) | One ops stack for AI factories; public capital for its largest neocloud | [[S12005]](../../sources/bibliography.md#s12005)[[S473]](../../sources/bibliography.md#s473) |
 | 2025-05 | DGX Cloud Lepton marketplace | Routes developers to partner GPUs instead of competing | [[S598]](../../sources/bibliography.md#s598)[[S12009]](../../sources/bibliography.md#s12009) |
 | 2025-09 | DGX Cloud inward; $6.3B CoreWeave backstop | Exits head-on cloud competition; de-risks partner capacity | [[S90068]](../../sources/bibliography.md#s90068)[[S90067]](../../sources/bibliography.md#s90067) |
 | 2025-12 | Buy SchedMD (Slurm) | Secures the default training job queue; pledged neutral | [[S12000]](../../sources/bibliography.md#s12000) |
 | 2026-08 | Financing platforms with six asset managers | Targets >$500B of third-party capital for NVIDIA buyers | [[S12528]](../../sources/bibliography.md#s12528) |
 | 2026-10 | Open-source the full Run:ai platform | Commoditizes orchestration; Crusoe and Nebius adopt it | [[S12510]](../../sources/bibliography.md#s12510)[[S12512]](../../sources/bibliography.md#s12512) |
+| 2026-12 | Rent, not sell, Vera Rubin to "regional" clouds | NVIDIA keeps title and adds inspections and end-user checks; scope unclear 🔴 | [[S92017]](../../sources/bibliography.md#s92017)[[S92052]](../../sources/bibliography.md#s92052) |
 
 > [!TIP]
 > **Worked example — why NVIDIA stopped selling DGX Cloud head-on.** The launch price of $36,999 per 8-GPU instance-month is ~$6.33 per [GPU-hour](../../glossary.md#gpu-hour) [[S12007]](../../sources/bibliography.md#s12007). NVIDIA rented that capacity from Oracle, Microsoft and Google and resold it against them. [Hyperscalers](../../glossary.md#hyperscaler) bought ~$60.1B of NVIDIA's $107.6B Q3 FY2027 Data Center revenue [[S91002]](../../sources/bibliography.md#s91002). Competing with buyers of more than half your core revenue is a poor trade, so DGX Cloud became an internal resource and Lepton a traffic router 🟡 [[S90068]](../../sources/bibliography.md#s90068).
 
 ## The CoreWeave relationship (2020 → 2026)
 
-CoreWeave pivoted from crypto mining to GPU cloud with early access to new NVIDIA generations. By end-2024 it had >250,000 GPUs, >360 MW active power and ~1.3 GW contracted, with Microsoft at 62% of 2024 revenue [[S12011]](../../sources/bibliography.md#s12011)[[S386]](../../sources/bibliography.md#s386). NVIDIA supported every funding step, and by June 2026 CoreWeave held a $104.2B revenue backlog [[S12500]](../../sources/bibliography.md#s12500). Capital commitments, not software, now make up most of NVIDIA's deal dollars:
+CoreWeave pivoted from crypto mining to GPU cloud with early access to new NVIDIA generations. By end-2024 it had >250,000 GPUs, >360 MW active power and ~1.3 GW contracted, with Microsoft at 62% of 2024 revenue [[S12011]](../../sources/bibliography.md#s12011)[[S386]](../../sources/bibliography.md#s386). NVIDIA supported every funding step, and by September 2026 CoreWeave held a $132.5B revenue backlog [[S92252]](../../sources/bibliography.md#s92252). Capital commitments, not software, now make up most of NVIDIA's deal dollars:
 
 ![Stacked bar chart of NVIDIA deal dollars by year 2019–2026: Mellanox ($6.9B) dominates 2019, small software tuck-ins follow, then ~$51B in 2025 (Groq licence ~$20B, Anthropic up to $10B, CoreWeave $6.3B backstop, Intel $5B, Synopsys $2B, xAI up to $2B, Nokia $1B) and ~$58B in 2026 (OpenAI ~$30B, CoreWeave $2B); all pre-2025 deals total about $10B.](../../assets/charts/13-investment-dollars-by-year.svg)
 
 > [!TIP]
-> **Worked example — what a backstop costs the giver vs the receiver.** The $6.3B backstop obliges NVIDIA to buy CoreWeave capacity left unsold until 2032-04-13 [[S90067]](../../sources/bibliography.md#s90067). That is ≤$1B a year over ~6.5 years, and ~10% of one quarter's operating income ($63.7B in Q2 FY2027) [[S405]](../../sources/bibliography.md#s405). CoreWeave's lenders can treat that capacity as partly pre-sold and lend cheaper. Cheap for the giver, valuable for the receiver: that asymmetry is the moat.
+> **Worked example — what a backstop costs the giver vs the receiver.** The $6.3B backstop obliges NVIDIA to buy CoreWeave capacity left unsold until 2032-04-13 [[S90067]](../../sources/bibliography.md#s90067). That is ≤$1B a year over ~6.5 years, and ~8% of one quarter's operating income ($77.5B in Q3 FY2027) [[S92002]](../../sources/bibliography.md#s92002). CoreWeave's lenders can treat that capacity as partly pre-sold and lend cheaper. Cheap for the giver, valuable for the receiver: that asymmetry is the moat.
 
 ## [Q4 · Source of advantage] Allocation, ecosystem and equity
 
@@ -71,7 +72,7 @@ flowchart LR
 
 1. **Allocation.** When demand exceeds supply, whoever gets GPUs first wins customers; NVIDIA's FY2028 outlook is supply-constrained and new H100 capacity was booked through September 2026 🟡 [[S90012]](../../sources/bibliography.md#s90012)[[S12516]](../../sources/bibliography.md#s12516).
 2. **Ecosystem.** Lepton, [Dynamo](../../glossary.md#dynamo) and open Run:ai make a new [neocloud](../../glossary.md#neocloud) credible on day one; Dynamo 1.0 adopters include CoreWeave, Nebius and Together AI [[S12009]](../../sources/bibliography.md#s12009)[[S90066]](../../sources/bibliography.md#s90066)[[S12510]](../../sources/bibliography.md#s12510).
-3. **Equity and credit.** NVIDIA's support lowers its buyers' cost of capital: its 10-Q lists $36B of AI-cloud capacity agreements and $29B of cloud service agreements [[S407]](../../sources/bibliography.md#s407).
+3. **Equity and credit.** NVIDIA's support lowers its buyers' cost of capital: its Q3 FY2027 10-Q lists $32B of AI-cloud capacity agreements, $28B of cloud service agreements and guarantees of up to $118B, none of them paid on so far [[S92003]](../../sources/bibliography.md#s92003).
 
 > [!TIP]
 > **Worked example — why early allocation beat any software feature in 2023.** An H100 rented for ~$8 per GPU-hour in 2023 and cost ~$25–30K [[S393]](../../sources/bibliography.md#s393)[[S356]](../../sources/bibliography.md#s356). Rented 24/7, the GPU alone paid back in ~4–5 months. A cloud that received H100s a quarter before its rival collected most of the purchase price in rent, which is why neoclouds organized themselves around NVIDIA's allocation queue.
@@ -81,7 +82,7 @@ flowchart LR
 | Component | What NVIDIA spent or committed | Time to replicate (Est.) | Who could |
 |---|---|---|---|
 | Orchestration software | Run:ai ~$0.7B, Shoreline ~$0.1B, Lepton "several hundred million" (reported); Bright, Brev.dev, SchedMD undisclosed [[S479]](../../sources/bibliography.md#s479)[[S478]](../../sources/bibliography.md#s478) | 2–3 years, a few hundred engineers | Anyone; Kueue, Ray, SkyPilot are free [[S12533]](../../sources/bibliography.md#s12533)[[S12535]](../../sources/bibliography.md#s12535)[[S12534]](../../sources/bibliography.md#s12534) |
-| Neocloud financing support | CoreWeave ~$2.35B equity + $6.3B backstop; Lambda lease-back ~$1.5B; $36B AI-cloud agreements [[S472]](../../sources/bibliography.md#s472)[[S90067]](../../sources/bibliography.md#s90067)[[S483]](../../sources/bibliography.md#s483)[[S407]](../../sources/bibliography.md#s407) | 3–5 years | Cash-rich firms; Google already backstops Fluidstack [[S12525]](../../sources/bibliography.md#s12525) |
+| Neocloud financing support | CoreWeave ~$2.35B equity + $6.3B backstop; Lambda lease-back ~$1.5B; $32B AI-cloud agreements [[S472]](../../sources/bibliography.md#s472)[[S90067]](../../sources/bibliography.md#s90067)[[S483]](../../sources/bibliography.md#s483)[[S92003]](../../sources/bibliography.md#s92003) | 3–5 years | Cash-rich firms; Google already backstops Fluidstack [[S12525]](../../sources/bibliography.md#s12525) |
 | Allocation power | Needs a supply-constrained product at ~75% gross margin [[S405]](../../sources/bibliography.md#s405) | While demand outruns supply | Nobody by spending alone |
 | Developer pull | CUDA and libraries, 15+ years ([layer 09](../09-cuda-and-system-software/index.md)) | A decade | Hyperscalers, partly |
 
@@ -120,7 +121,6 @@ Run:ai pools GPUs: fractional GPUs, quotas and pre-emption that raise utilizatio
 - [**S398**](../../sources/bibliography.md#s398) NVIDIA Investor Relations, *NVIDIA Q2 FY2026 earnings call (2025-08-27): AI factory economics commentary*, 2025-08-27. [Link](https://investor.nvidia.com/events-and-presentations/events-and-presentations/default.aspx)
 - [**S403**](../../sources/bibliography.md#s403) NVIDIA Corporation via SEC EDGAR, *NVIDIA Announces Financial Results for First Quarter Fiscal 2027 (Form 8-K exhibit 99.1)*, 2026-05-20. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000051/q1fy27pr.htm)
 - [**S405**](../../sources/bibliography.md#s405) NVIDIA Corporation via SEC EDGAR, *NVIDIA Announces Financial Results for Second Quarter Fiscal 2027 (Form 8-K exhibit 99.1)*, 2026-08-26. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000073/q2fy27pr.htm)
-- [**S407**](../../sources/bibliography.md#s407) NVIDIA Corporation via SEC EDGAR, *NVIDIA Corporation Form 10-Q for quarter ended July 26, 2026*, 2026-08-28. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm)
 - [**S472**](../../sources/bibliography.md#s472) CoreWeave Newsroom, *CoreWeave and NVIDIA expand partnership; NVIDIA invests $2B in CoreWeave Class A stock*, 2026-01-26. [Link](https://www.coreweave.com/news)
 - [**S473**](../../sources/bibliography.md#s473) U.S. Securities and Exchange Commission (EDGAR), *CoreWeave Inc. Form 8-K / S-1 filings (EDGAR index): NVIDIA capacity agreement and IPO participation*, 2025-09-15. [Link](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001769628&type=8-K&dateb=&owner=include&count=40)
 - [**S476**](../../sources/bibliography.md#s476) NVIDIA Blog, *NVIDIA to Acquire GPU Orchestration Software Provider Run:ai*, 2024-04-24. [Link](https://blogs.nvidia.com/blog/runai/)
@@ -135,7 +135,6 @@ Run:ai pools GPUs: fractional GPUs, quotas and pre-emption that raise utilizatio
 - [**S12007**](../../sources/bibliography.md#s12007) NVIDIA Newsroom, *NVIDIA Launches DGX Cloud, Giving Every Enterprise Instant Access to AI Supercomputer From a Browser*, 2023-03-21. [Link](https://nvidianews.nvidia.com/news/nvidia-launches-dgx-cloud-giving-every-enterprise-instant-access-to-ai-supercomputer-from-a-browser)
 - [**S12009**](../../sources/bibliography.md#s12009) DatacenterDynamics, *Nvidia launches Lepton AI platform connecting GPU cloud providers' resources*, 2025-05. [Link](https://www.datacenterdynamics.com/en/news/nvidia-launches-lepton-ai-platform-connecting-gpu-cloud-providers-resources/)
 - [**S12011**](../../sources/bibliography.md#s12011) DatacenterDynamics, *CoreWeave files for IPO on Nasdaq stock market*, 2025-03. [Link](https://www.datacenterdynamics.com/en/news/coreweave-files-for-ipo-on-nasdaq-stock-market/)
-- [**S12500**](../../sources/bibliography.md#s12500) CoreWeave (press release via Seeking Alpha), *CoreWeave Reports Strong Second Quarter 2026 Results*, 2026-08. [Link](https://seekingalpha.com/pr/20615715)
 - [**S12509**](../../sources/bibliography.md#s12509) NVIDIA Technical Blog, *NVIDIA open sources Run:ai Scheduler to foster community collaboration (KAI Scheduler)*, 2025-04. [Link](https://developer.nvidia.com/blog/nvidia-open-sources-runai-scheduler-to-foster-community-collaboration/)
 - [**S12510**](../../sources/bibliography.md#s12510) NVIDIA Technical Blog, *NVIDIA Run:ai is now open source as part of NVIDIA DSX AI Factory platform*, 2026-10. [Link](https://developer.nvidia.com/blog/nvidia-runai-is-now-open-source-as-part-of-nvidia-dsx-ai-factory-platform/)
 - [**S12511**](../../sources/bibliography.md#s12511) TechRepublic, *Nvidia Run:ai is now open source: what's free and paid*, 2026-10-15. [Link](https://www.techrepublic.com/article/news-nvidia-runai-open-source-free-paid/)
@@ -153,3 +152,9 @@ Run:ai pools GPUs: fractional GPUs, quotas and pre-emption that raise utilizatio
 - [**S90067**](../../sources/bibliography.md#s90067) DatacenterDynamics, *Nvidia to purchase unsold compute capacity from CoreWeave for $6.3bn*, 2025-09-16. [Link](https://www.datacenterdynamics.com/en/news/nvidia-to-purchase-unsold-compute-capacity-from-coreweave-for-63bn/)
 - [**S90068**](../../sources/bibliography.md#s90068) Tom's Hardware, *Nvidia steps back from DGX Cloud — stops trying to compete with AWS and Azure*, 2025-09. [Link](https://www.tomshardware.com/tech-industry/nvidia-steps-back-from-dgx-cloud)
 - [**S91002**](../../sources/bibliography.md#s91002) U.S. SEC (EDGAR), *NVIDIA Form 8-K exhibit: Q3 FY2027 press release*, 2026-11-17. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000088/q3fy27pr.htm)
+- [**S92002**](../../sources/bibliography.md#s92002) U.S. SEC (EDGAR), *NVIDIA Form 10-Q for the quarter ended October 25, 2026 (Q3 FY2027)*, 2026-12-09. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm)
+- [**S92003**](../../sources/bibliography.md#s92003) U.S. SEC (EDGAR), *NVIDIA 10-Q Q3 FY2027 - Note: Commitments and Contingencies (XBRL page R17)*, 2026-12-09. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/R17.htm)
+- [**S92017**](../../sources/bibliography.md#s92017) GSM Global News, *Full text of Huang's statement to the House Intelligence Committee (headline shortened)*, 2026-12-10. [Link](https://gsmglobalnews.com/article/d20261210-huangintel2.html)
+- [**S92040**](../../sources/bibliography.md#s92040) Freshfields, *Out of time, not out of bounds: General Court backs Article 22 call-in referrals in NVIDIA/Run:ai*, 2026-12-17. [Link](https://www.freshfields.com/en/our-thinking/blogs/transactions/out-of-time-not-out-of-bounds-general-court-backs-article-22-call-in-referrals-102of42)
+- [**S92052**](../../sources/bibliography.md#s92052) TrendForce, *NVIDIA Eyes Shift to AI Hardware Rentals for Regional Clouds: What's at Stake for Neoclouds*, 2026-12-11. [Link](https://www.trendforce.com/news/2026/12/11/news-nvidia-eyes-shift-to-ai-hardware-rentals-for-regional-clouds-whats-at-stake-for-neoclouds-and-team-green/)
+- [**S92252**](../../sources/bibliography.md#s92252) Pulse 2.0, *CoreWeave record Q3 revenue reaches $3.66 billion as backlog grows to $132.5 billion*, 2026-11. [Link](https://pulse2.com/coreweave-record-q3-revenue-reaches-3-66-billion-as-backlog-grows-to-132-5-billion/)

@@ -3,12 +3,12 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../cross-cutting/15-competitive-landscape/amd.md "English original")为准。
 
-<sub>跨层专题 15 · 竞争格局 · AMD Instinct、ROCm、Helios · 约 16 分钟阅读 · 最后核实：2026-12-03</sub>
+<sub>跨层专题 15 · 竞争格局 · AMD Instinct、ROCm、Helios · 约 16 分钟阅读 · 最后核实：2026-12-23</sub>
 
 ## ⚡ 要点速览
 
 - **纸面上 AMD 已经追平。** 自 MI300X 以来，每款 Instinct GPU 在 [HBM](../../glossary.md#hbm) 容量和稠密 FP8 上都持平或超过英伟达（NVIDIA）的同年旗舰（本资料库对比）[[S15014]](../../../sources/bibliography.md#s15014)。MI455X 标称 432 GB [HBM4](../../glossary.md#hbm4)、23.3 TB/s 带宽和 20 [PFLOPS](../../glossary.md#flops) FP8（口径未说明），而 Rubin 为 288 GB、19.2 TB/s 和 17.5 PFLOPS [[S144]](../../../sources/bibliography.md#s144)[[S90093]](../../../sources/bibliography.md#s90093)[[S33005]](../../../sources/bibliography.md#s33005)[[S90006]](../../../sources/bibliography.md#s90006)。
-- **AMD 如今卖的是机架，而不只是 GPU。** [Helios](../../glossary.md#amd-helios) 将 72 颗 MI455X 与 EPYC “Venice” CPU 和 Pensando 网卡整合在一起：2.9 EF [FP4](../../glossary.md#fp4)、1.4 EF FP8 和 31 TB HBM4。它已投入生产，首批出货约从 2026 年 Q3 末开始（🟢/🟡）[[S90021]](../../../sources/bibliography.md#s90021)[[S90020]](../../../sources/bibliography.md#s90020)。其设计团队来自 [ZT Systems](../../glossary.md#zt-systems)（$4.9B，2025 年 3 月完成交割）[[S8527]](../../../sources/bibliography.md#s8527)。
+- **AMD 如今卖的是机架，而不只是 GPU。** [Helios](../../glossary.md#amd-helios) 将 72 颗 MI455X 与 EPYC “Venice” CPU 和 Pensando 网卡整合在一起：2.9 EF [FP4](../../glossary.md#fp4)、1.4 EF FP8 和 31 TB HBM4。它已投入生产；AMD 首席财务官称，MI450 系列已于 2026 年 Q3 开始量产出货，Q4 将大幅爬坡（🟢/🟡）[[S90021]](../../../sources/bibliography.md#s90021)[[S90020]](../../../sources/bibliography.md#s90020)[[S92155]](../../../sources/bibliography.md#s92155)。其设计团队来自 [ZT Systems](../../glossary.md#zt-systems)（$4.9B，2025 年 3 月完成交割）[[S8527]](../../../sources/bibliography.md#s8527)。
 - **前沿买家承诺了最多 14 GW。** OpenAI（6 GW）和 Meta（6 GW）的部分对价以 AMD [认股权证](../../glossary.md#warrant)支付；Anthropic 追加了最多 2 GW [[S24000]](../../../sources/bibliography.md#s24000)[[S24004]](../../../sources/bibliography.md#s24004)[[S9538]](../../../sources/bibliography.md#s9538)。按每 GW $10–20B 的硬件计算，未来数年合计约 $140–280B（估计）[[S15014]](../../../sources/bibliography.md#s15014)。
 - **收入增长迅速，但差距反而更大。** 数据中心收入在 2026 年 Q2 同比增长 107%，Q3 同比增长 97%，达到创纪录的 $8.5B；AMD 预计 Q4 收入约 $17B ± 3 % [[S543]](../../../sources/bibliography.md#s543)[[S542]](../../../sources/bibliography.md#s542)[[S91030]](../../../sources/bibliography.md#s91030)。然而，英伟达的数据中心收入从 2023 年初为 AMD 的 3.3× 扩大到 2026 年 Q3 的约 12.6×（$107.6B vs $8.5B，本资料库测算）[[S450]](../../../sources/bibliography.md#s450)[[S91002]](../../../sources/bibliography.md#s91002)[[S91030]](../../../sources/bibliography.md#s91030)。
 - **软件是关键约束。** [ROCm](../../glossary.md#rocm) 从 7.0（2025 年 9 月）升级到 10.0（2026 年 8 月）和 10.2（2026 年 11 月），目前大约每六周发布一个版本 [[S586]](../../../sources/bibliography.md#s586)[[S91033]](../../../sources/bibliography.md#s91033)。即便如此，DeepSeek-V4-Pro 在 MI355X 上用了 27 天才能有效提供服务，而在 CUDA 上首日即可 [[S633]](../../../sources/bibliography.md#s633)。
@@ -25,11 +25,11 @@ AMD 的数据中心 GPU 采用 [CDNA](../../glossary.md#cdna) 架构和[小芯�
 | MI300X | 2023 年 12 月 | 192 GB HBM3 | 5.3 TB/s | 2.6 PF | — | 8 颗 GPU，Infinity Fabric | 🟢 已出货 | [[S141]](../../../sources/bibliography.md#s141) |
 | MI325X | 2024 年 10 月 | 256 GB HBM3E | 6.0 TB/s | 2.6 PF | — | 8 颗 GPU | 🟢 已出货 | [[S142]](../../../sources/bibliography.md#s142) |
 | MI355X | 2025 年 6 月 | 288 GB HBM3E | 8.0 TB/s | 5.0 PF | 10.1 PF | 8 颗 GPU，1,075 GB/s | 🟢 已出货 | [[S143]](../../../sources/bibliography.md#s143)[[S229]](../../../sources/bibliography.md#s229) |
-| MI455X（MI450 系列） | 2026 年 7 月 | 432 GB HBM4 | 23.3 TB/s | 20 PF（口径未说明） | 40 PF | 72 颗 GPU，每颗 3.6 TB/s | 🟢 已量产 | [[S144]](../../../sources/bibliography.md#s144)[[S90093]](../../../sources/bibliography.md#s90093)[[S538]](../../../sources/bibliography.md#s538)[[S5522]](../../../sources/bibliography.md#s5522) |
+| MI455X（MI450 系列） | 2026 年 7 月 | 432 GB HBM4 | 23.3 TB/s | 20 PF（口径未说明） | 40 PF | 72 颗 GPU，每颗 3.6 TB/s | 🟢 已量产；🟡 自 2026 年 Q3 起出货 | [[S144]](../../../sources/bibliography.md#s144)[[S90093]](../../../sources/bibliography.md#s90093)[[S538]](../../../sources/bibliography.md#s538)[[S5522]](../../../sources/bibliography.md#s5522)[[S92155]](../../../sources/bibliography.md#s92155) |
 | MI500（CDNA 6） | 2027 | HBM4E（有报道） | n/a | n/a | n/a | Helios 500 机架 | 🟢 已发布 | [[S541]](../../../sources/bibliography.md#s541)[[S538]](../../../sources/bibliography.md#s538) |
 | MI600 | 2028 | n/a | n/a | n/a | n/a | Helios 600 机架 | 🟢 已发布 | [[S538]](../../../sources/bibliography.md#s538) |
 
-MI450 系列包括 MI455X（Helios）、MI440X（8-GPU 服务器）和 MI430X（FP64 高性能计算）[[S544]](../../../sources/bibliography.md#s544)。Meta 的首个吉瓦采用一款基于 MI450 的定制部件 [[S24004]](../../../sources/bibliography.md#s24004)。AMD 宣称 MI500 的 AI 性能最高可达 MI300X 的 1,000× [[S544]](../../../sources/bibliography.md#s544)，这是一项混合了精度与系统层面增益的厂商说法。
+MI450 系列包括 MI455X（Helios）、MI440X（8-GPU 服务器）和 MI430X（FP64 高性能计算）[[S544]](../../../sources/bibliography.md#s544)。Meta 的首个吉瓦采用一款基于 MI450 的定制部件 [[S24004]](../../../sources/bibliography.md#s24004)。AMD 宣称 MI500 的 AI 性能最高可达 MI300X 的 1,000× [[S544]](../../../sources/bibliography.md#s544)，这是一项混合了精度与系统层面增益的厂商说法。11 月，AMD 还完成了两项收购：Taalas（约 $2.9B，面向特定模型的推理芯片）和 World Labs（约 $8.2B，以股票支付）[[S92160]](../../../sources/bibliography.md#s92160)[[S92207]](../../../sources/bibliography.md#s92207)[[S92161]](../../../sources/bibliography.md#s92161)。
 
 ```mermaid
 gantt
@@ -101,7 +101,7 @@ ZT Systems 提供了机架设计能力。AMD 支付 $4.9B，于 2025-03-31 完�
 > [!TIP]
 > **算例 —— AMD 为机架技术诀窍付出了多少。** 净成本 = $4.9B − $2.25B − $0.3B = **$2.35B**；若或有对价全额支付，则为 $1.9B [[S5527]](../../../sources/bibliography.md#s5527)。这约为 AMD 约 $34B 年化数据中心收入（2026 年 Q3，估计）的 7% [[S15014]](../../../sources/bibliography.md#s15014)。它支撑了最多 14 GW 的承诺，未来数年价值约 $140–280B（估计）[[S15014]](../../../sources/bibliography.md#s15014)。**结论：** 对挑战者而言，一支经过验证的机架集成团队的价值远超其资产价值——英伟达收购 Mellanox 时就确立了这一模式（[CS1](../../case-studies/CS1-mellanox-the-best-deal.md)）。
 
-时间进度仍是悬而未决的问题。AMD 表示 Helios 已投入生产，约从 2026 年 Q3 末开始出货，OpenAI 的大规模部署自 2026 年 Q4 开始 [[S90020]](../../../sources/bibliography.md#s90020)[[S90021]](../../../sources/bibliography.md#s90021)。AMD 否认了 2026 年 2 月关于 MI455X 延期的报道 [[S2521]](../../../sources/bibliography.md#s2521)[[S2524]](../../../sources/bibliography.md#s2524)。SemiAnalysis 预计首批生产级 token 要到 2027 年 Q2 才会出现（🟡）[[S624]](../../../sources/bibliography.md#s624)。到 11 月，AMD 表示 Anthropic、Meta、微软、OpenAI 和 OCI 已在首批 Helios 机架上运行工作负载 [[S91030]](../../../sources/bibliography.md#s91030)。微软已在实验室中为其首个机架通电，用于验证而非生产 [[S91092]](../../../sources/bibliography.md#s91092)；HPE 表示其经过验证的 Helios 机架已可供货，但也有报道称此类机架尚未出货（🟡）[[S91034]](../../../sources/bibliography.md#s91034)。本资料库仍将 Helios 的规模化出货视为 2027 年的事件。
+时间进度仍是悬而未决的问题。AMD 表示 Helios 已投入生产，MI450 系列自 2026 年 Q3 起量产出货，OpenAI 的大规模部署自 2026 年 Q4 开始 [[S90020]](../../../sources/bibliography.md#s90020)[[S90021]](../../../sources/bibliography.md#s90021)[[S92155]](../../../sources/bibliography.md#s92155)；截至 2026-12-23，OpenAI 的首个吉瓦仍未确认完成部署。AMD 否认了 2026 年 2 月关于 MI455X 延期的报道 [[S2521]](../../../sources/bibliography.md#s2521)[[S2524]](../../../sources/bibliography.md#s2524)。SemiAnalysis 预计首批生产级 token 要到 2027 年 Q2 才会出现（🟡）[[S624]](../../../sources/bibliography.md#s624)。到 11 月，AMD 表示 Anthropic、Meta、微软、OpenAI 和 OCI 已在首批 Helios 机架上运行工作负载 [[S91030]](../../../sources/bibliography.md#s91030)。微软已在实验室中为其首个机架通电，用于验证而非生产 [[S91092]](../../../sources/bibliography.md#s91092)；HPE 表示其经过验证的 Helios 机架已可供货，但也有报道称此类机架尚未出货（🟡）[[S91034]](../../../sources/bibliography.md#s91034)。本资料库仍将 Helios 的规模化出货视为 2027 年的事件。
 
 ## OpenAI 与 Meta 的认股权证交易
 
@@ -109,7 +109,7 @@ AMD 的商业突破来自一种[股权换产能](../../glossary.md#equity-for-ca
 
 | 客户（日期） | 算力规模 | 对价 | 状态 | 来源 |
 |---|---|---|---|---|
-| OpenAI（2025-10-06） | 最多 6 GW，自 2026 年下半年起采用 MI450 | 认股权证，160M 股 | 🟢 自 2026 年 Q4 起爬坡 | [[S24000]](../../../sources/bibliography.md#s24000)[[S90021]](../../../sources/bibliography.md#s90021) |
+| OpenAI（2025-10-06） | 最多 6 GW，自 2026 年下半年起采用 MI450 | 认股权证，160M 股 | 🟢 自 2026 年 Q4 起爬坡；🟡 首个吉瓦未确认完成部署 | [[S24000]](../../../sources/bibliography.md#s24000)[[S90021]](../../../sources/bibliography.md#s90021)[[S92155]](../../../sources/bibliography.md#s92155) |
 | 甲骨文（Oracle）（2025-10） | 50,000 颗 MI450 | 采购 | 🟢 自 2026 年起 | [[S90022]](../../../sources/bibliography.md#s90022) |
 | Meta（2026-02-24） | 最多 6 GW，首批为定制 MI450 | 认股权证，160M 股 | 🟢 首个 GW 在 2026 年下半年 | [[S24004]](../../../sources/bibliography.md#s24004) |
 | Anthropic（2026） | 最多 2 GW 的 Helios | AMD 投资最多 $5B | 🟡 有报道；S-1 列有 Helios 供货，但无固定金额 | [[S9538]](../../../sources/bibliography.md#s9538)[[S538]](../../../sources/bibliography.md#s538)[[S91096]](../../../sources/bibliography.md#s91096) |
@@ -125,7 +125,7 @@ AMD 的商业突破来自一种[股权换产能](../../glossary.md#equity-for-ca
 
 ## 财务：增长迅速，但美元差距进一步拉大
 
-AMD 数据中心分部（包括 EPYC CPU 和 Pensando 网卡）的收入从 2023 年的 $6.5B 增至 2024 年的 $12.6B 和 2025 年的约 $16.7B [[S450]](../../../sources/bibliography.md#s450)。2026 年，Q1 为 $5.8B（+57%），Q2 为 $6.7B（+107%），Q3 为创纪录的 $8.546B（+97%）[[S24009]](../../../sources/bibliography.md#s24009)[[S543]](../../../sources/bibliography.md#s543)[[S542]](../../../sources/bibliography.md#s542)[[S91030]](../../../sources/bibliography.md#s91030)。AMD 预计 Q4 收入约 $17B ± 3 %，其中数据中心环比增长约 50 %，并预计 2027 年收入增长超过 80 %（🟡，电话会摘要）[[S91030]](../../../sources/bibliography.md#s91030)[[S91031]](../../../sources/bibliography.md#s91031)。AMD 不披露 Instinct 收入；它曾表示 2024 年数据中心 GPU 收入超过 $5B [[S663]](../../../sources/bibliography.md#s663)。
+AMD 数据中心分部（包括 EPYC CPU 和 Pensando 网卡）的收入从 2023 年的 $6.5B 增至 2024 年的 $12.6B 和 2025 年的约 $16.7B [[S450]](../../../sources/bibliography.md#s450)。2026 年，Q1 为 $5.8B（+57%），Q2 为 $6.7B（+107%），Q3 为创纪录的 $8.546B（+97%）[[S24009]](../../../sources/bibliography.md#s24009)[[S543]](../../../sources/bibliography.md#s543)[[S542]](../../../sources/bibliography.md#s542)[[S91030]](../../../sources/bibliography.md#s91030)。AMD 预计 Q4 收入约 $17B ± 3 %，其中数据中心环比增长约 50 %，并预计 2027 年收入增长超过 80 %（🟡，电话会摘要）[[S91030]](../../../sources/bibliography.md#s91030)[[S91031]](../../../sources/bibliography.md#s91031)；AMD 在 12 月重申了这一 2027 年展望，并于 2026-12-08 任命了新的数据中心业务负责人 [[S92155]](../../../sources/bibliography.md#s92155)[[S92157]](../../../sources/bibliography.md#s92157)。AMD 不披露 Instinct 收入；它曾表示 2024 年数据中心 GPU 收入超过 $5B [[S663]](../../../sources/bibliography.md#s663)。
 
 ![双面板图，自然年 2023-Q1 至 2026-Q3。左：AMD 数据中心分部季度收入从 $1.3B 增至 $8.5B（2026-Q3 为已报告数据），约 6.6 倍；同期英伟达数据中心收入从 $4.3B 增至 $107.6B（2026-Q3）。右：英伟达数据中心收入在 2023-Q1 为 AMD 的 3.3 倍，2024-Q4 为 9.2 倍，2026-Q3 为 12.6 倍：第二供应商尚未缩小收入差距。AMD 的数据包含 EPYC 服务器 CPU，因此仅就 GPU 而言差距更大。](../../../assets/charts/CS4-amd-vs-nvidia-dc-revenue.svg)
 
@@ -151,7 +151,7 @@ AMD 数据中心分部（包括 EPYC CPU 和 Pensando 网卡）的收入从 2023
 | 08 系统与机架 | 🟥 落后 | Helios 是第一代产品 [[S8527]](../../../sources/bibliography.md#s8527) |
 | 09 系统软件 | 🟥 落后 | ROCm 框架指数 26/36；存在首日支持缺口 [[S586]](../../../sources/bibliography.md#s586)[[S633]](../../../sources/bibliography.md#s633) |
 | 10 软件库 | 🟥 落后 | RCCL 落后 NCCL 约 3 个月；FP4 推理内核滞后 [[S10509]](../../../sources/bibliography.md#s10509)[[S624]](../../../sources/bibliography.md#s624) |
-| 11 推理软件 | 🟥 落后 | 在部分每美元性能指标上胜出（GLM-5 比 B200 最多便宜 29.6%），但在每用户 150 tokens/s 下成本最高可达 5× [[S637]](../../../sources/bibliography.md#s637)[[S636]](../../../sources/bibliography.md#s636) |
+| 11 推理软件 | 🟥 落后 | 在部分每美元性能指标上胜出（GLM-5 比 B200 最多便宜 29.6%），但在每用户 150 tokens/s 下成本最高可达 5× [[S637]](../../../sources/bibliography.md#s637)[[S636]](../../../sources/bibliography.md#s636)；ROCm 更新后，MI355X 在 DeepSeek V4.1 Flash 上已达到 Blackwell 的水平区间，但在 Kimi K3.1 Pro 上仍被 GB300 NVL72 领先约 2.9×（🟡）[[S92163]](../../../sources/bibliography.md#s92163)[[S92164]](../../../sources/bibliography.md#s92164) |
 | 12 编排与云 | 🟦 路线不同 | 没有自营云；通过甲骨文、Azure 和新兴云服务商销售 [[S90022]](../../../sources/bibliography.md#s90022)[[S90024]](../../../sources/bibliography.md#s90024) |
 | 13 生态与资本 | 🟥 落后 | 认股权证赢得了 12 GW，但现金约 $15.8B，远低于英伟达 [[S13501]](../../../sources/bibliography.md#s13501) |
 
@@ -176,7 +176,7 @@ AMD 数据中心分部（包括 EPYC CPU 和 Pensando 网卡）的收入从 2023
 硬件差距已经弥合；软件差距已从数年缩短到数周；收入差距则在扩大。
 
 > [!NOTE]
-> **🐂 看多观点（对 AMD 而言）。** AMD 是唯一同时拥有商用 GPU、机架、CPU 和网卡的对手，且如今已跟上英伟达一年一代的节奏。凭借 14 GW 的承诺和 HBM 领先优势，它只需在约 $436B 的市场（2026E）中拿下几个百分点，即可让其 AI 业务翻倍：每个百分点约值 $4.4B（估计）[[S15014]](../../../sources/bibliography.md#s15014)。若实现其金融分析师日（FAD）提出的年增速 >80% 目标，Instinct 收入将在 2030 年前超过约 $100B（本资料库测算）[[S15012]](../../../sources/bibliography.md#s15012)。
+> **🐂 看多观点（对 AMD 而言）。** AMD 是唯一同时拥有商用 GPU、机架、CPU 和网卡的对手，且如今已跟上英伟达一年一代的节奏。凭借 14 GW 的承诺和 HBM 领先优势，它只需在约 $470B 的市场（2026E）中拿下几个百分点，即可让其 AI 业务翻倍：每个百分点约值 $4.7B（估计）[[S15014]](../../../sources/bibliography.md#s15014)。若实现其金融分析师日（FAD）提出的年增速 >80% 目标，Instinct 收入将在 2030 年前超过约 $100B（本资料库测算）[[S15012]](../../../sources/bibliography.md#s15012)。
 
 > [!WARNING]
 > **🐻 看空观点（对 AMD 而言）。** 规格不等于部署。Helios 尚未经过规模化验证，ROCm 在每个新模型上仍要落后数周，与英伟达的收入差距扩大到约 12.6× [[S633]](../../../sources/bibliography.md#s633)[[S91002]](../../../sources/bibliography.md#s91002)[[S91030]](../../../sources/bibliography.md#s91030)。认股权证交易将 2027–28 年的收入与两家客户的融资能力绑定，并使现有股东最多被稀释约 20% [[S24003]](../../../sources/bibliography.md#s24003)。如果 MI450 表现不及预期，OpenAI 和 Meta 完全可以少部署几个吉瓦。
@@ -276,3 +276,10 @@ AMD 数据中心分部（包括 EPYC CPU 和 Pensando 网卡）的收入从 2023
 - [**S91070**](../../../sources/bibliography.md#s91070) NVIDIA Blog, *NVIDIA Sweeps MLPerf Training and Endpoints…*, 2026-11-23. [Link](https://blogs.nvidia.com/blog/mlperf-training-endpoints-vera-rubin/)
 - [**S91092**](../../../sources/bibliography.md#s91092) AMD Newsroom, *Microsoft Running Workload Validation with AMD Helios Rackscale Solution*, 2026-11-23. [Link](https://newsroom.amd.com/news/microsoft-running-workload-validation-amd-helios-rackscale-solution/)
 - [**S91096**](../../../sources/bibliography.md#s91096) U.S. SEC (EDGAR), *Anthropic, PBC Form S-1/A (Amendment No. 3)*, 2026-11-17. [Link](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm)
+- [**S92155**](../../../sources/bibliography.md#s92155) Investing.com, *AMD at Barclays tech conference: AI demand outruns supply*, 2026-12-09. [Link](https://www.investing.com/news/transcripts/amd-at-barclays-tech-conference-ai-demand-outruns-supply-93CH-5077160)
+- [**S92157**](../../../sources/bibliography.md#s92157) AMD Newsroom, *AMD executive appointments and leadership transitions*, 2026-12-08. [Link](https://newsroom.amd.com/news/amd-executive-appointments-leadership-transitions/)
+- [**S92160**](../../../sources/bibliography.md#s92160) AMD Newsroom, *AMD completes acquisition of Taalas to advance AI inference innovation*, 2026-11-17. [Link](https://newsroom.amd.com/news/amd-completes-acquisition-taalas-advance-ai-inference-innovation/)
+- [**S92161**](../../../sources/bibliography.md#s92161) U.S. SEC (EDGAR), *AMD Form 10-Q for the quarter ended 2026-09-26*, 2026-11-03. [Link](https://www.sec.gov/Archives/edgar/data/0000002488/000000248826000191/amd-20260926.htm)
+- [**S92163**](../../../sources/bibliography.md#s92163) KuCoin News, *AMD MI355X Efficiency Surpasses 2.6x in 2 Months on AA-AgentPerf*, 2026-12. [Link](https://www.kucoin.com/news/flash/amd-mi355x-efficiency-surpasses-2-6x-in-2-months-on-aa-agentperf)
+- [**S92164**](../../../sources/bibliography.md#s92164) OrcaRouter, *Kimi K3.1 Pro on AA-AgentPerf: GB300 Leads the Three Systems*, 2026-12-22. [Link](https://www.orcarouter.ai/blog/kimi-k3-1-pro-agentperf-gb300-mi355x-sn50)
+- [**S92207**](../../../sources/bibliography.md#s92207) AMD Newsroom, *AMD Completes Acquisition of World Labs*, 2026-11-16. [Link](https://newsroom.amd.com/news/amd-completes-acquisition-world-labs/)

@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/06-scale-out-scale-across-networking/cluster-topologies-100k-gpus.md "English original")为准。
 
-<sub>第 06 层 · 横向扩展与跨数据中心网络 · 约 8 分钟阅读 · 最后核实：2026-12-03</sub>
+<sub>第 06 层 · 横向扩展与跨数据中心网络 · 约 8 分钟阅读 · 最后核实：2026-12-23</sub>
 
 ## ⚡ 要点速览
 
@@ -78,7 +78,7 @@
 | Meta GenAI 集群（2024） | 2 × 24,576 颗 H100 | RoCE（Arista 7800）与 Quantum-2 InfiniBand；400G | Llama 3 在 RoCE 上训练 [[S6002]](../../../sources/bibliography.md#s6002)[[S34006]](../../../sources/bibliography.md#s34006) |
 | xAI Colossus（2024） | 100,000 颗 H100；据报道达 200,000 颗 🟡 | Spectrum-X，三层，400G | 宣称吞吐量达 95% [[S6000]](../../../sources/bibliography.md#s6000)[[S6001]](../../../sources/bibliography.md#s6001) |
 | 微软 Fairwater（2025） | GB200/GB300 NVL72；数量未披露 | 800G InfiniBand 与以太网；亚特兰大采用两层以太网（SONiC） | AI 广域网连接各站点 [[S6004]](../../../sources/bibliography.md#s6004)[[S6005]](../../../sources/bibliography.md#s6005) |
-| 甲骨文 Zettascale10（目标 H2 2026） | 最多 800,000 颗 🟢 已宣布 | Acceleron RoCE，多平面 | 首个在 Stargate Abilene 建设 [[S6008]](../../../sources/bibliography.md#s6008) |
+| 甲骨文 Zettascale10（目标 H2 2026） | 最多 800,000 颗 🟢 已宣布 | Acceleron RoCE，多平面 | 首个在 Stargate Abilene 建设 [[S6008]](../../../sources/bibliography.md#s6008)；该站点现已建成，共 455,000 颗 GB200 GPU [[S92231]](../../../sources/bibliography.md#s92231) |
 
 ## 🎯 企业发展视角
 
@@ -115,3 +115,4 @@
 - [**S90056**](../../../sources/bibliography.md#s90056) HPCwire (Qualcomm press release), *Qualcomm unveils data center roadmap for the agentic AI era with new Dragonfly portfolio*, 2026-06-24. [Link](https://www.hpcwire.com/off-the-wire/qualcomm-unveils-data-center-roadmap-for-the-agentic-ai-era-with-new-dragonfly-portfolio/)
 - [**S91001**](../../../sources/bibliography.md#s91001) NVIDIA Newsroom, *NVIDIA Announces Financial Results for Third Quarter Fiscal 2027*, 2026-11-17. [Link](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027)
 - [**S91004**](../../../sources/bibliography.md#s91004) Yahoo Finance, *NVIDIA (NVDA) Q3 2027 Earnings Call Transcript*, 2026-11-18. [Link](https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-q3-2027-earnings-152811353.html)
+- [**S92231**](../../../sources/bibliography.md#s92231) Investing.com, *Earnings call transcript: Oracle tops Q2 2027 estimates as cloud growth accelerates*, 2026-12-15. [Link](https://uk.investing.com/news/stock-market-news/earnings-call-transcript-oracle-tops-q2-2027-estimates-as-cloud-growth-accelerates-93CH-5036031)

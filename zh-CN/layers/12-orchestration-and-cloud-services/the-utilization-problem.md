@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/12-orchestration-and-cloud-services/the-utilization-problem.md "English original")为准。
 
-<sub>第 12 层 · 编排与云服务 · 约 9 分钟阅读 · 最后核实：2026-11-05</sub>
+<sub>第 12 层 · 编排与云服务 · 约 9 分钟阅读 · 最后核实：2026-12-23</sub>
 
 ## ⚡ 要点速览
 
@@ -26,7 +26,7 @@
 ![单 GPU 资本开支柱状图：DGX-1 P100 约 $16K（2016 年），DGX-1 V100 $19K，DGX-2 $25K，DGX A100 $25K，HGX H200 OEM 约 $40K，DGX H200 约 $58K，DGX B200 约 $46K，GB200 NVL72 约 $42K，GB300 NVL72 约 $55K，Vera Rubin NVL72 约 $108K（每 GPU），另以圆点标示约 $39K 至 $126K 的其他分析师估计。AMD、谷歌或 AWS 机架没有公开的系统价格。](../../../assets/charts/14-capex-per-accelerator-by-system.svg)
 
 > [!TIP]
-> **算例 —— 一颗 GB300 GPU 一小时的成本。** 摩根士丹利估计一台 GB300 NVL72 机架为 $3.99M [[S332]](../../../sources/bibliography.md#s332) → 每 GPU $55.4K。SemiAnalysis 的 GB200 数据意味着[横向扩展（scale-out）](../../glossary.md#scale-out)网络与存储另需约 26% [[S324]](../../../sources/bibliography.md#s324) → 约 $69.8K。按六年摊销（微软、Alphabet、CoreWeave 的会计政策）[[S382]](../../../sources/bibliography.md#s382)[[S383]](../../../sources/bibliography.md#s383)[[S386]](../../../sources/bibliography.md#s386)，即 $69.8K ÷ 6 ÷ 8,760 h = **$1.33/h**。电力：132 kW ÷ 72 颗 GPU [[S337]](../../../sources/bibliography.md#s337) × 1.15 [PUE](../../glossary.md#pue) × $0.081/kWh [[S389]](../../../sources/bibliography.md#s389) = **$0.17/h**。合计 ≈ **每已安装小时 $1.50**。再除以利用率：30% 时 $5.00，60% 时 $2.50，90% 时 $1.67。一颗 Vera Rubin NVL72 GPU（每机架约 $7.8M [[S330]](../../../sources/bibliography.md#s330)）每已安装小时约 $2.89，因此闲置造成的美元损失是前者的两倍。**结论：** 在 30% 利用率下，GB300 所有者每有效小时付出的成本，高于在[新兴云服务商（neocloud）](../../glossary.md#neocloud)上租用 H100 约 $2–3/h 的目录价 [[S393]](../../../sources/bibliography.md#s393)[[S395]](../../../sources/bibliography.md#s395)。
+> **算例 —— 一颗 GB300 GPU 一小时的成本。** 摩根士丹利估计一台 GB300 NVL72 机架为 $3.99M [[S332]](../../../sources/bibliography.md#s332) → 每 GPU $55.4K。SemiAnalysis 的 GB200 数据意味着[横向扩展（scale-out）](../../glossary.md#scale-out)网络与存储另需约 26% [[S324]](../../../sources/bibliography.md#s324) → 约 $69.8K。按六年摊销（微软、Alphabet、CoreWeave 的会计政策）[[S382]](../../../sources/bibliography.md#s382)[[S383]](../../../sources/bibliography.md#s383)[[S386]](../../../sources/bibliography.md#s386)，即 $69.8K ÷ 6 ÷ 8,760 h = **$1.33/h**。电力：132 kW ÷ 72 颗 GPU [[S337]](../../../sources/bibliography.md#s337) × 1.15 [PUE](../../glossary.md#pue) × $0.081/kWh [[S389]](../../../sources/bibliography.md#s389) = **$0.17/h**。合计 ≈ **每已安装小时 $1.50**。再除以利用率：30% 时 $5.00，60% 时 $2.50，90% 时 $1.67。一颗 Vera Rubin NVL72 GPU（每机架约 $7.8M [[S330]](../../../sources/bibliography.md#s330)）每已安装小时约 $2.89，因此闲置造成的美元损失是前者的两倍。**结论：** 在 30% 利用率下，GB300 所有者每有效小时付出的成本，高于在[新兴云服务商（neocloud）](../../glossary.md#neocloud)上租用 H100 的价格：2025 年目录价约 $2–3/h [[S393]](../../../sources/bibliography.md#s393)[[S395]](../../../sources/bibliography.md#s395)，2026 年 12 月按需价中位数为 $3.57 🟡 [[S92079]](../../../sources/bibliography.md#s92079)。
 
 ![每有效 GPU 小时估计成本随利用率变化的折线图。一颗 GB300 NVL72 GPU 每个已安装小时约 $1.50（资本开支 $70K，含网络与存储，6 年寿命，电力 $0.17/h），因此利用率 30% 时每有效小时 $5.00，60% 时 $2.50，90% 时 $1.67；若按 5 年寿命则为 $5.88、$2.94 和 $1.96。Vera Rubin NVL72（每已安装小时约 $2.89）分别为 $9.65、$4.82 和 $3.22；DGX H200 每已安装小时约 $1.54。每有效小时成本与 1/利用率成正比。](../../../assets/charts/12-cost-per-useful-gpu-hour.svg)
 
@@ -114,3 +114,4 @@
 - [**S34006**](../../../sources/bibliography.md#s34006) arXiv:2407.21783 (Llama Team (AI @ Meta)), *The Llama 3 Herd of Models*, 2024-07-31. [Link](https://arxiv.org/abs/2407.21783)
 - [**S90028**](../../../sources/bibliography.md#s90028) TechRepublic, *Qualcomm unveils AI chips to rival Nvidia, AMD*, 2025-10-27. [Link](https://techrepublic.com/article/news-qualcomm-unveils-ai-chips-to-rival-nvidia-amd)
 - [**S90067**](../../../sources/bibliography.md#s90067) DatacenterDynamics, *Nvidia to purchase unsold compute capacity from CoreWeave for $6.3bn*, 2025-09-16. [Link](https://www.datacenterdynamics.com/en/news/nvidia-to-purchase-unsold-compute-capacity-from-coreweave-for-63bn/)
+- [**S92079**](../../../sources/bibliography.md#s92079) Compute Census, *GPU prices: median on-demand and reserved rates*, 2026-12-16. [Link](https://computecensus.com/gpu-prices/)

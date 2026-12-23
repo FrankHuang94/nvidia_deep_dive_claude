@@ -5,14 +5,14 @@ notes say it was entered from memory or needs re-verification. Phase 1–2 resea
 whose network policy blocked direct page fetches (sec.gov, nvidia.com, vendor and analyst sites) and capped
 web searches, so these items should be re-checked first in any session with full network access.
 
-**809 data rows** and **161 sources** flagged.
+**808 data rows** and **161 sources** flagged.
 
 ## Flagged rows by file
 
 | File | Flagged rows |
 |---|---:|
 | `data/financials.csv` | 455 |
-| `data/hbm_and_packaging.csv` | 79 |
+| `data/hbm_and_packaging.csv` | 78 |
 | `data/acquisitions_investments.csv` | 64 |
 | `data/peer_financials.csv` | 60 |
 | `data/l10_library_timeline.csv` | 18 |
@@ -829,7 +829,6 @@ web searches, so these items should be re-checked first in any session with full
 | `hbm_and_packaging.csv` | 62 | hbm_market_share · HBM supplier revenue share · 2025-Q3 | S377 | Counterpoint HBM revenue share; Samsung recovering on HBM3E 12-high / HBM4 qualification. QA: recheck (from prior knowledge; not re-verified |
 | `hbm_and_packaging.csv` | 63 | hbm_market_share · HBM supplier revenue share · 2025-Q3 | S377 | Counterpoint HBM revenue share. QA: recheck (from prior knowledge; not re-verified 2026-11-05). |
 | `hbm_and_packaging.csv` | 65 | hbm_market_size · HBM total addressable market · 2025 | S399 | Micron estimate. QA: recheck (from prior knowledge; not re-verified 2026-11-05). |
-| `hbm_and_packaging.csv` | 66 | hbm_market_size · HBM total addressable market · 2028 | S399 | Micron forecast (~$100B by CY2028, pulled in from 2030). QA: recheck (from prior knowledge; not re-verified 2026-11-05). |
 | `hbm_and_packaging.csv` | 73 | hbm_per_gpu · NVIDIA A100 40GB · 2020 | S365 | HBM2. 5 active stacks on 6 sites. QA: recheck (from prior knowledge; not re-verified 2026-11-05). |
 | `hbm_and_packaging.csv` | 74 | hbm_per_gpu · NVIDIA A100 40GB · 2020 | S365 | HBM2. 5 active stacks on 6 sites. QA: recheck (from prior knowledge; not re-verified 2026-11-05). |
 | `hbm_and_packaging.csv` | 75 | hbm_per_gpu · NVIDIA A100 40GB · 2020 | S365 | HBM2. 5 active stacks on 6 sites. QA: recheck (from prior knowledge; not re-verified 2026-11-05). |
@@ -858,7 +857,7 @@ web searches, so these items should be re-checked first in any session with full
 | `interconnect_specs.csv` | 69 | Ultra Ethernet · UEC 1.0 transport · 2025 | S257 | Spec 1.0 released 2025-06-11; design target of up to ~1M endpoints (recalled). |
 | `investments_in_customers.csv` | 3 | OpenAI · 2026-02 · 30.0 | S480 | [recall] equity in 2026 round |
 | `investments_in_customers.csv` | 6 | xAI · 2025-10 · 2.0 | S483 | [recall] |
-| `investments_in_customers.csv` | 7 | Poolside · 2025-10 · 1.0 | S483 | [recall] |
+| `investments_in_customers.csv` | 7 | Poolside · 2025-10 · 1.0 | S483;S92002 | [recall] NVIDIA then paid $6.6B for a licence and the team in August 2026 (10-Q). |
 | `l04_host_attach.csv` | 2 | NVIDIA · DGX-1 (V100) · 2017 | S189;S312;S222 | 2 x 20-core Xeon E5-2698 v4 with Hyper-Threading. 512 GB DDR4 system memory per the DGX-1 user guide [recall; re-verify]. GPUs reach the CPU |
 | `l04_host_attach.csv` | 3 | NVIDIA · DGX-2 · 2018 | S313;S314;S222 | 2 x 24-core Xeon Platinum 8168; 1.5 TB system memory (upgradeable to 3 TB) per the DGX-2 datasheet [recall; re-verify]. |
 | `l04_host_attach.csv` | 4 | NVIDIA · DGX A100 · 2020 | S188;S315;S222 | 2 x 64-core EPYC 7742 with SMT; 1 TB system memory (2 TB on the 640 GB model) [recall; re-verify]. |
@@ -996,9 +995,9 @@ web searches, so these items should be re-checked first in any session with full
 | `peer_financials.csv` | 61 | Oracle · FY2024 · FY | S459 | [recall] |
 | `peer_financials.csv` | 62 | Oracle · FY2025 · FY | S459 | [recall] |
 | `peer_financials.csv` | 63 | Oracle · FY2026 · FY | S463 | [recall] outlook raised to ~$50B in Dec 2025; actual not captured |
-| `software_ecosystem.csv` | 47 | time_series · 2016-04 · AMD ROCm | S586 | major; First ROCm release (Boltzmann Initiative). Date from prior knowledge of ROCm GitHub releases (re-verify). |
-| `software_ecosystem.csv` | 48 | time_series · 2018-12 · AMD ROCm | S586 | major. Date from prior knowledge of ROCm GitHub releases (re-verify). |
-| `software_ecosystem.csv` | 49 | time_series · 2019-12 · AMD ROCm | S586 | major. Date from prior knowledge of ROCm GitHub releases (re-verify). |
+| `software_ecosystem.csv` | 49 | time_series · 2016-04 · AMD ROCm | S586 | major; First ROCm release (Boltzmann Initiative). Date from prior knowledge of ROCm GitHub releases (re-verify). |
+| `software_ecosystem.csv` | 50 | time_series · 2018-12 · AMD ROCm | S586 | major. Date from prior knowledge of ROCm GitHub releases (re-verify). |
+| `software_ecosystem.csv` | 51 | time_series · 2019-12 · AMD ROCm | S586 | major. Date from prior knowledge of ROCm GitHub releases (re-verify). |
 | `system_specs.csv` | 3 | NVIDIA · DGX-1 (V100) · server-8gpu | S312;S126 | 960 TFLOPS FP16 tensor. Price $149,000 (AnandTech). Power 3.5 kW and weight (same 3U chassis as the P100 version) from the NVIDIA DGX-1 data |
 | `system_specs.csv` | 21 | AMD · Helios (72x MI455X) · rack | S344;S345;S361;S144;S145;S346;S90093 | As announced (Advancing AI, Jun 2025; CES, Jan 2026): 72 MI455X x 432 GB HBM4 = 31.1 TB at ~1.7 PB/s (72 x 23.3 TB/s = 1,678 TB/s; corrected |
 | `system_specs.csv` | 28 | Huawei · CloudMatrix 384 · multi-rack | S340;S163 | 16 racks (12 compute + 4 network, reported) with all-optical scale-up. 300 PF dense BF16 (910C lacks FP8, so fp8 is blank; BF16 is recorded  |

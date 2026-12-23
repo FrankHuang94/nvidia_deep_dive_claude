@@ -3,14 +3,14 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/12-orchestration-and-cloud-services/hyperscalers-vs-neoclouds.md "English original")为准。
 
-<sub>第 12 层 · 编排与云服务 · 约 8 分钟阅读 · 最后核实：2026-12-03</sub>
+<sub>第 12 层 · 编排与云服务 · 约 8 分钟阅读 · 最后核实：2026-12-23</sub>
 
 ## ⚡ 要点速览
 
 - **[超大规模云厂商](../../glossary.md#hyperscaler)既是英伟达最大的客户，也是最有实力的对手。** 在 Q3 FY2027 数据中心收入中，超大规模云厂商约贡献 $60.1B [[S91002]](../../../sources/bibliography.md#s91002)；2024 年，微软、亚马逊和谷歌在约 173 万颗可追踪的 Hopper GPU 中买下了约 85 万颗（Omdia 估计）[[S12014]](../../../sources/bibliography.md#s12014)。每家也都在自研加速器：TPU、Trainium、Maia、MTIA [[S90026]](../../../sources/bibliography.md#s90026)[[S90035]](../../../sources/bibliography.md#s90035)[[S90044]](../../../sources/bibliography.md#s90044)[[S160]](../../../sources/bibliography.md#s160)。
 - **[新兴云服务商（neocloud）](../../glossary.md#neocloud)以英伟达为先。** 截至 2026 年 8 月，CoreWeave 在运行功率约 1.5 GW，[签约功率](../../glossary.md#contracted-power) 4.2 GW [[S12010]](../../../sources/bibliography.md#s12010)；Nebius 的目标是到 2026 年底签约约 5 GW [[S12010]](../../../sources/bibliography.md#s12010)。Synergy 估计 2025 年新兴云服务商收入超过 $25B，到 2030 年将达到约 $180B（二手引用）[[S12022]](../../../sources/bibliography.md#s12022)。
-- **甲骨文是准新兴云服务商：** 其 Zettascale10 集群目标最多容纳 800,000 颗英伟达 GPU [[S6008]](../../../sources/bibliography.md#s6008)，但它同时也订购了 50,000 颗 AMD MI450 [[S90022]](../../../sources/bibliography.md#s90022)。甲骨文称，其约 $300B、4.5 GW 的 OpenAI 合同在完成约 $20B 融资后已“资金全部到位”，Vera Rubin 机架将在数周内交付（2026 年 11 月）[[S91097]](../../../sources/bibliography.md#s91097)。
-- **英伟达用资本引导需求：** 对 CoreWeave 的 $2B 入股（2026 年 1 月）[[S472]](../../../sources/bibliography.md#s472)，对 Nebius、Crusoe、Lambda、Together AI 和 Nscale 的持股 [[S481]](../../../sources/bibliography.md#s481)，$6.3B 的 CoreWeave 兜底承诺 [[S90067]](../../../sources/bibliography.md#s90067)，以及 Lepton 的需求路由 [[S598]](../../../sources/bibliography.md#s598)。
+- **甲骨文是准新兴云服务商：** 其 Zettascale10 集群目标最多容纳 800,000 颗英伟达 GPU [[S6008]](../../../sources/bibliography.md#s6008)，但它同时也订购了 50,000 颗 AMD MI450 [[S90022]](../../../sources/bibliography.md#s90022)。2026 年 12 月，甲骨文公布的积压订单为 $638B（已剔除受远程访问规则影响的合同），给出 $90–95B 的 FY2027 资本开支指引，并已建成 Abilene 园区（IT 负载 832 MW）[[S92230]](../../../sources/bibliography.md#s92230)[[S92231]](../../../sources/bibliography.md#s92231)。它还计划在 2027 年提供谷歌 TPU 🟡 [[S92183]](../../../sources/bibliography.md#s92183)。
+- **英伟达用资本引导需求，如今还动用所有权：** 对 CoreWeave 的 $2B 入股（2026 年 1 月）[[S472]](../../../sources/bibliography.md#s472)，对 Nebius、Crusoe、Lambda、Together AI 和 Nscale 的持股 [[S481]](../../../sources/bibliography.md#s481)，$6.3B 的 CoreWeave 兜底承诺 [[S90067]](../../../sources/bibliography.md#s90067)，以及 Lepton 的需求路由 [[S598]](../../../sources/bibliography.md#s598)。自 2026-12-10 起，“区域性云服务商”只能以**英伟达保留所有权并对外出租的系统**形式获得 Vera Rubin [[S92017]](../../../sources/bibliography.md#s92017)[[S92016]](../../../sources/bibliography.md#s92016)；美国的新兴云服务商是否在内尚不明确 🔴 [[S92052]](../../../sources/bibliography.md#s92052)。
 - **客户结构正在变化，但并不均衡：** [主权 AI](../../glossary.md#sovereign-ai) 在 FY2026 超过约 $30B；Q1 FY2027 中 [ACIE](../../glossary.md#acie)（约 $37B）与超大规模云厂商大致持平；Q2 FY2027 区域性新兴云服务商环比增长 35% [[S90071]](../../../sources/bibliography.md#s90071)。然而超大规模云厂商占数据中心收入的比例却从 Q1 的约 51% 升至 Q2 的约 55% 和 Q3 FY2027 的约 56% [[S403]](../../../sources/bibliography.md#s403)[[S90011]](../../../sources/bibliography.md#s90011)[[S91002]](../../../sources/bibliography.md#s91002)。
 - **弱点：** 新兴云服务商最大的租户正是超大规模云厂商和 AI 实验室（微软签下了超过 $60B 的新兴云服务商合同 [[S12526]](../../../sources/bibliography.md#s12526)；Meta 与 CoreWeave 签约 $14.2B [[S12527]](../../../sources/bibliography.md#s12527)），因此许多所谓“多元化”的需求其实是超大规模云厂商的溢出需求。微软如今计划减少合作的新兴云服务商数量 🟡 [[S91093]](../../../sources/bibliography.md#s91093)。
 
@@ -33,7 +33,7 @@
 
 ## 新兴云服务商：借助外部资产负债表的纯 GPU 云
 
-新兴云服务商购买英伟达系统（常以举债方式），并以多年期合同出租：CoreWeave（客户包括微软、OpenAI、Meta）、Lambda、Nebius、Crusoe、Together AI、Nscale 和 Fluidstack。它们的优势在于速度：由于不运行其他任何业务，英伟达的新一代产品能很快进入它们的机架。
+新兴云服务商购买英伟达系统（常以举债方式），并以多年期合同出租：CoreWeave（客户包括微软、OpenAI、Meta）、Lambda、Nebius、Crusoe、Together AI、Nscale 和 Fluidstack。它们的优势在于速度：由于不运行其他任何业务，英伟达的新一代产品能很快进入它们的机架。按照 2026 年 12 月的租赁政策，其中一部分公司将向英伟达租用而非购买 Vera Rubin 机架（详见下文）。
 
 ![两个面板。左图为 CoreWeave：在运行功率 2024 年底 0.36 GW、2025 年底 0.85 GW、2026 年中 1.5 GW，2026 年底目标约 1.85 GW；签约功率从 1.3 GW 升至 3.1 GW，到 2026 年 8 月达 4.2 GW。右图为签约与在运行功率对比：CoreWeave 4.2 GW 对 1.5 GW；Nebius 目标到 2026 年底签约约 5 GW；Crusoe 在 Abilene 签约约 4.9 GW，已通电 0.2 GW（二手估计）。](../../../assets/charts/12-neocloud-power-active-vs-contracted.svg)
 
@@ -62,20 +62,24 @@ quadrantChart
 <details>
 <summary>🔧 技术细节：供应紧张时英伟达如何分配</summary>
 
-英伟达不公布其供货分配规则。可观察到的杠杆包括：股权（以每股 $87.20 向 CoreWeave 投资 $2B [[S472]](../../../sources/bibliography.md#s472)）、容量担保（兜底承诺 [[S90067]](../../../sources/bibliography.md#s90067)）、需求路由（Lepton [[S598]](../../../sources/bibliography.md#s598)）以及优先获得参考设计。供应依然紧张，首席财务官称 FY2028 将“受供应约束” [[S90012]](../../../sources/bibliography.md#s90012)，因此供货分配是一种战略工具，而不仅仅是接单。关于股权、兜底承诺与[循环融资](../../glossary.md#circular-financing)的问题，详见[价值链与企业发展视角](value-chain-and-corp-dev.md)。
+英伟达不公布其供货分配规则。可观察到的杠杆包括：股权（以每股 $87.20 向 CoreWeave 投资 $2B [[S472]](../../../sources/bibliography.md#s472)）、容量担保（兜底承诺 [[S90067]](../../../sources/bibliography.md#s90067)）、需求路由（Lepton [[S598]](../../../sources/bibliography.md#s598)）以及优先获得参考设计。供应依然紧张，首席财务官称 FY2028 将“受供应约束” [[S90012]](../../../sources/bibliography.md#s90012)，因此供货分配是一种战略工具，而不仅仅是接单。
+
+**Vera Rubin 只租不卖（自 2026-12-10 起）。** 英伟达在整机系统的使用寿命内保留所有权；云服务商必须披露最终用户、在需要时持有美国商务部许可证、接受实地检查，并运行英伟达的 Fleet Intelligence 软件 [[S92017]](../../../sources/bibliography.md#s92017)。“区域性”没有定义，对于美国新兴云服务商是否在内，各方报道不一 🔴 [[S92052]](../../../sources/bibliography.md#s92052)[[S92093]](../../../sources/bibliography.md#s92093)。据报道，美国以外的条款尚未最终确定：每 GPU 小时约前 $5 归英伟达，其后约 $3 归云服务商，再往上由双方分成 🟡 [[S92036]](../../../sources/bibliography.md#s92036)[[S92053]](../../../sources/bibliography.md#s92053)。黄仁勋称，受信任的合作伙伴仍可购买 [[S92053]](../../../sources/bibliography.md#s92053)。
+
+关于股权、兜底承诺与[循环融资](../../glossary.md#circular-financing)的问题，详见[价值链与企业发展视角](value-chain-and-corp-dev.md)。
 
 </details>
 
 ## 租来的一个 GPU 小时能买到什么：逐代对比
 
-**[Q3 · 代际进步]**（云端视角）。2023 年短缺之后，每 [GPU 小时](../../glossary.md#gpu-hour)的目录价快速下跌：H100 从新兴云服务商的约 $8 和 AWS 的 $12.29，降至 2025 年的约 $2–3 [[S393]](../../../sources/bibliography.md#s393)[[S391]](../../../sources/bibliography.md#s391)[[S395]](../../../sources/bibliography.md#s395)。按单位算力计，每一代 Blackwell 都更便宜。
+**[Q3 · 代际进步]**（云端视角）。2023 年短缺之后，每 [GPU 小时](../../glossary.md#gpu-hour)的目录价快速下跌：H100 从新兴云服务商的约 $8 和 AWS 的 $12.29，降至 2025 年的约 $2–3 [[S393]](../../../sources/bibliography.md#s393)[[S391]](../../../sources/bibliography.md#s391)[[S395]](../../../sources/bibliography.md#s395)；2026 年 12 月，H100 按需价中位数回升至 $3.57 🟡 [[S92079]](../../../sources/bibliography.md#s92079)。首批 Rubin 价格为：AWS 短期容量块每 GPU 小时 $28.93，24–60 个月的报价为 $6.15–11.67 [[S92076]](../../../sources/bibliography.md#s92076)[[S92080]](../../../sources/bibliography.md#s92080)。按单位算力计，每一代 Blackwell 都更便宜。
 
-![GPU 租赁价格随时间变化的散点图。H100：AWS p5 按需实例 2023 年 7 月推出时为 $12.29/GPU 小时，2025 年 6 月降价后为 $6.88；新兴云服务商 H100 在 2023 年约 $8，至 2024 年底各交易平台低于 $2，2025 年 Lambda 目录价 $2.99、CoreWeave $6.16。2025 年 Blackwell 目录价：B200 从 $4.99（Lambda）到 $8.60（CoreWeave），GB200 $10.50（CoreWeave）。](../../../assets/charts/14-gpu-rental-price-trend.svg)
+![GPU 租赁价格随时间变化的散点图。H100：AWS p5 按需价格在 2023 年 7 月上市时为每 GPU 小时 $12.29，2025 年 6 月降价后为 $6.88；新兴云服务商 H100 在 2023 年约 $8，到 2024 年底交易平台价格低于 $2，2025 年 Lambda 标价 $2.99、CoreWeave 标价 $6.16。2025 年 Blackwell 标价：B200 从 $4.99（Lambda）到 $8.60（CoreWeave），GB200 为 $10.50（CoreWeave）。2026 年 12 月：按需价格中位数为 H100 $3.57、B200 $8.34、GB200 $13.25；AWS 容量块（Capacity Blocks）价格依次为 $5.97、$14.21 和 $10.58。](../../../assets/charts/14-gpu-rental-price-trend.svg)
 
 ![每稠密 PFLOPS 小时租赁价格的分组水平柱状图（2025 年目录价）。CoreWeave：H100 $6.16/GPU 小时 = 每 FP8 PFLOPS 小时 $3.11；B200 $8.60 = FP8 下 $1.91、FP4 下 $0.96；GB200 $10.50 = FP8 下 $2.10、FP4 下 $1.05。Lambda：H100 $2.99 = $1.51；B200 $4.99 = FP8 下 $1.11、FP4 下 $0.55。在相同精度下，Blackwell 每 FLOP 便宜 1.4-1.6 倍，使用 FP4 则便宜 2.7-3.3 倍。](../../../assets/charts/12-rental-cost-per-pflops-hour.svg)
 
 > [!TIP]
-> **算例 —— 同一服务商的 B200 与 H100。** CoreWeave 的 H100 目录价为 $6.16/GPU 小时，B200 为 $8.60 [[S394]](../../../sources/bibliography.md#s394)：多花 40% 的钱，换来 2.27 倍的稠密 [FP8](../../glossary.md#fp8) 算力（4.5 对 1.98 [PFLOPS](../../glossary.md#flops)）[[S33003]](../../../sources/bibliography.md#s33003)[[S33002]](../../../sources/bibliography.md#s33002)，因此每 FP8 PFLOPS 小时便宜 1.6 倍。若使用 H100 不支持的 [FP4](../../glossary.md#fp4)，则便宜 3.3 倍。**结论：** 只有当租户的软件采用新的数值格式时，大部分代际收益才能真正惠及租户。旧 GPU 也并非单纯贬值：由于推理需求超过供给，H100 一年期合同价从 $1.70（2025 年 10 月）反弹约 38% 至 $2.35（2026 年 3 月）[[S12516]](../../../sources/bibliography.md#s12516)。
+> **算例 —— 同一服务商的 B200 与 H100。** CoreWeave 的 H100 目录价为 $6.16/GPU 小时，B200 为 $8.60 [[S394]](../../../sources/bibliography.md#s394)：多花 40% 的钱，换来 2.27 倍的稠密 [FP8](../../glossary.md#fp8) 算力（4.5 对 1.98 [PFLOPS](../../glossary.md#flops)）[[S33003]](../../../sources/bibliography.md#s33003)[[S33002]](../../../sources/bibliography.md#s33002)，因此每 FP8 PFLOPS 小时便宜 1.6 倍。若使用 H100 不支持的 [FP4](../../glossary.md#fp4)，则便宜 3.3 倍。**结论：** 只有当租户的软件采用新的数值格式时，大部分代际收益才能真正惠及租户。旧 GPU 也并非单纯贬值：由于推理需求超过供给，H100 一年期合同价从 $1.70（2025 年 10 月）反弹约 38% 至 $2.35（2026 年 3 月）[[S12516]](../../../sources/bibliography.md#s12516)。2026 年 12 月，Silicon Data 指数为 $3.19，Ornn 的实际成交价为 $2.79；两者方法不同，不能拼接比较 🟡 [[S92077]](../../../sources/bibliography.md#s92077)[[S92078]](../../../sources/bibliography.md#s92078)。
 
 > [!NOTE]
 > **🐂 看多观点：** 更多类型的买方（主权客户、新兴云服务商、企业）稀释了四大超大规模云厂商的议价能力，使英伟达的定价得以维持。
@@ -86,8 +90,8 @@ quadrantChart
 ## 🎯 企业发展视角
 
 1. **客户质量与客户数量同样重要。** 应追踪新兴云服务商的积压订单中有多少最终来自微软、OpenAI 和 Meta [[S12526]](../../../sources/bibliography.md#s12526)[[S12527]](../../../sources/bibliography.md#s12527)。
-2. **甲骨文的双源采购（英伟达加 AMD MI450）[[S6008]](../../../sources/bibliography.md#s6008)[[S90022]](../../../sources/bibliography.md#s90022)是一个范本**，一旦 AMD 机架开始出货，其他准新兴云服务商可能会效仿。
-3. **新兴云服务商的股权是对利用率和融资利差的看涨期权**，而非对技术的押注；私营公司（Crusoe、Lambda、Nscale）在高估值下承担着这一风险。
+2. **甲骨文的多源采购（英伟达、AMD MI450，以及 2027 年起的谷歌 TPU 🟡）[[S6008]](../../../sources/bibliography.md#s6008)[[S90022]](../../../sources/bibliography.md#s90022)[[S92183]](../../../sources/bibliography.md#s92183)是一个范本**，其他准新兴云服务商可能会效仿；MI450 系列已于 2026 年第三季度开始量产出货 🟡 [[S92155]](../../../sources/bibliography.md#s92155)。
+3. **新兴云服务商的股权是对利用率和融资利差的看涨期权**，而非对技术的押注；私营公司（Crusoe、Lambda、Nscale）在高估值下承担着这一风险。Nscale 已于 2026 年 12 月暂停其位于西弗吉尼亚州的 Monarch 园区 [[S92254]](../../../sources/bibliography.md#s92254)。
 4. **高通的问题（仅基于公开信息）：** HUMAIN 计划部署的 200 MW AI200/AI250 [[S90030]](../../../sources/bibliography.md#s90030)是一个主权型锚定客户；哪些新兴云服务商或主权买方足够重视第二推理供应源，从而愿意双源采购？
 
 ## 📚 来源（Sources）
@@ -132,4 +136,19 @@ quadrantChart
 - [**S91079**](../../../sources/bibliography.md#s91079) AWS What's New, *Amazon EC2 P7-VeraRubin and P7-Rubin now available*, 2026-12-01. [Link](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/)
 - [**S91080**](../../../sources/bibliography.md#s91080) NVIDIA Newsroom, *AWS and NVIDIA to deliver 2 million additional GPUs…*, 2026-08-26. [Link](https://nvidianews.nvidia.com/news/aws-and-nvidia-to-deliver-2-million-additional-gpus-and-next-generation-infrastructure-for-agentic-and-physical-ai)
 - [**S91093**](../../../sources/bibliography.md#s91093) CNBC, *Microsoft plans to use fewer neoclouds as AI buildout shows signs of strain*, 2026-11-06. [Link](https://www.cnbc.com/2026/11/06/microsoft-moves-to-consolidate-its-relationships-with-neoclouds-in-ai.html)
-- [**S91097**](../../../sources/bibliography.md#s91097) The Next Web, *Oracle says its OpenAI contract is fully funded…*, 2026-11-20. [Link](https://thenextweb.com/news/oracle-openai-contract-fully-funded-20bn-raise)
+- [**S92016**](../../../sources/bibliography.md#s92016) CNBC, *Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing*, 2026-12-10. [Link](https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html)
+- [**S92017**](../../../sources/bibliography.md#s92017) GSM Global News, *Full text of Huang's statement to the House Intelligence Committee (headline shortened)*, 2026-12-10. [Link](https://gsmglobalnews.com/article/d20261210-huangintel2.html)
+- [**S92036**](../../../sources/bibliography.md#s92036) Yahoo Finance (TIKR), *Nvidia Reportedly Wants the First $5 an Hour From Cloud Partners' GPUs*, 2026-12-19. [Link](https://finance.yahoo.com/technology/articles/nvidia-reportedly-wants-first-5-133625484.html)
+- [**S92052**](../../../sources/bibliography.md#s92052) TrendForce, *NVIDIA Eyes Shift to AI Hardware Rentals for Regional Clouds: What's at Stake for Neoclouds*, 2026-12-11. [Link](https://www.trendforce.com/news/2026/12/11/news-nvidia-eyes-shift-to-ai-hardware-rentals-for-regional-clouds-whats-at-stake-for-neoclouds-and-team-green/)
+- [**S92053**](../../../sources/bibliography.md#s92053) Yahoo Finance / Investing.com, *NVIDIA got rich selling AI chips; now it wants to rent them*, 2026-12-22. [Link](https://finance.yahoo.com/technology/ai/articles/nvidia-got-rich-selling-ai-173553525.html)
+- [**S92076**](../../../sources/bibliography.md#s92076) Amazon Web Services, *Amazon EC2 Capacity Blocks for ML pricing*, 2026-12-23. [Link](https://aws.amazon.com/ec2/capacityblocks/pricing/)
+- [**S92077**](../../../sources/bibliography.md#s92077) Silicon Data, *Silicon Index (GPU rental indices)*, 2026-12-23. [Link](https://www.silicondata.com/products/silicon-index)
+- [**S92078**](../../../sources/bibliography.md#s92078) Ornn, *Ornn Compute Price Index comparison*, 2026-12-22. [Link](https://data.ornn.com/gpu-cloud-price-comparison)
+- [**S92079**](../../../sources/bibliography.md#s92079) Compute Census, *GPU prices: median on-demand and reserved rates*, 2026-12-16. [Link](https://computecensus.com/gpu-prices/)
+- [**S92080**](../../../sources/bibliography.md#s92080) GetDeploying, *NVIDIA Vera Rubin cloud pricing*, 2026-12-23. [Link](https://getdeploying.com/gpus/nvidia-vera-rubin)
+- [**S92093**](../../../sources/bibliography.md#s92093) Yahoo Finance (Wiltone Asuncion), *Core Scientific has more to lose than CoreWeave as NVIDIA leases Vera Rubin directly*, 2026-12-14. [Link](https://finance.yahoo.com/markets/stocks/articles/forget-coreweave-core-scientific-more-130445799.html)
+- [**S92155**](../../../sources/bibliography.md#s92155) Investing.com, *AMD at Barclays tech conference: AI demand outruns supply*, 2026-12-09. [Link](https://www.investing.com/news/transcripts/amd-at-barclays-tech-conference-ai-demand-outruns-supply-93CH-5077160)
+- [**S92183**](../../../sources/bibliography.md#s92183) N Global News, *Google expects to sign more partners to sell its homegrown AI chip, the TPU*, 2026-12-03. [Link](https://nglobenews.com/en/article/us-google-tpu-more-partners-distribution-2026-12-03)
+- [**S92230**](../../../sources/bibliography.md#s92230) Oracle via Finviz, *Oracle Announces Fiscal Year 2027 Second Quarter Financial Results (release copy)*, 2026-12-14. [Link](https://finviz.com/news/433350/oracle-announces-strong-q2-results-beating-revenue-guidance-by-nearly-1-billion)
+- [**S92231**](../../../sources/bibliography.md#s92231) Investing.com, *Earnings call transcript: Oracle tops Q2 2027 estimates as cloud growth accelerates*, 2026-12-15. [Link](https://uk.investing.com/news/stock-market-news/earnings-call-transcript-oracle-tops-q2-2027-estimates-as-cloud-growth-accelerates-93CH-5036031)
+- [**S92254**](../../../sources/bibliography.md#s92254) Yahoo Finance, *Nscale begins managed ramp-down at data center Anthropic promised $45B toward*, 2026-12-10. [Link](https://finance.yahoo.com/technology/article/nscale-begins-managed-ramp-down-at-data-center-anthropic-promised-45b-toward-160310846.html)

@@ -1,6 +1,6 @@
 # 19 — Implications for Qualcomm
 
-<sub>Cross-cutting 19 · What NVIDIA's position means for a challenger with Qualcomm's public assets · ~32 min read · Last verified: 2026-12-03</sub>
+<sub>Cross-cutting 19 · What NVIDIA's position means for a challenger with Qualcomm's public assets · ~32 min read · Last verified: 2026-12-23</sub>
 
 > [!IMPORTANT]
 > **Public information only; questions and options, not recommendations.** Every statement about Qualcomm on this page
@@ -23,7 +23,7 @@
   purchases through 2036 [[S90030]](../sources/bibliography.md#s90030)[[S90058]](../sources/bibliography.md#s90058)[[S90087]](../sources/bibliography.md#s90087). Qualcomm guided >$650M of datacenter revenue for Q1 FY2027,
   from custom-silicon shipments [[S91038]](../sources/bibliography.md#s91038). The Dragonfly AI200 rack opened for customer evaluation on Cirrascale in
   November without performance data, volumes or dates [[S91039]](../sources/bibliography.md#s91039); no AI200 volume shipment or MLPerf/InferenceX result was public
-  🔴 [[S90028]](../sources/bibliography.md#s90028)[[S602]](../sources/bibliography.md#s602)[[S620]](../sources/bibliography.md#s620).
+  by 2026-12-23 🔴 [[S90028]](../sources/bibliography.md#s90028)[[S602]](../sources/bibliography.md#s602)[[S620]](../sources/bibliography.md#s620).
 - **🔴 Where a challenger can win:** the repo scores [hyperscaler](../glossary.md#hyperscaler) custom silicon and agentic head-node CPUs as the most open
   segments; in custom silicon the main rival is Broadcom, not NVIDIA. Chat-speed [MoE](../glossary.md#mixture-of-experts)
   serving per megawatt is NVIDIA's fortress: GB300 [NVL72](../glossary.md#nvl72) serves ~2.6M tokens/s per MW against ≤0.7M for shipping rivals
@@ -47,9 +47,9 @@ The other chapters describe NVIDIA as a [full-stack merchant](../glossary.md#ful
 networking and free software to every buyer, refreshes the platform every year and supports new models on day zero
 ([chapter 15](15-competitive-landscape/index.md), [chapter 16](16-how-nvidia-built-it-timeline.md),
 [chapter 17](17-roadmap-2025-2028.md)). The same chapters list the weak points. The 75% gross margin is a
-[price umbrella](../glossary.md#price-umbrella) that rivals can price under. Three direct customers were 16%, 15% and 13% of
-H1 FY2027 revenue [[S90069]](../sources/bibliography.md#s90069), and those buyers build their own chips: Broadcom's AI revenue already equals ~19% of NVIDIA's
-data-center revenue [[S2516]](../sources/bibliography.md#s2516)[[S405]](../sources/bibliography.md#s405). Power, not money, binds many sites
+[price umbrella](../glossary.md#price-umbrella) that rivals can price under. Three direct customers were 14%, 11% and 11% of
+Q3 FY2027 revenue [[S92002]](../sources/bibliography.md#s92002), and the largest end buyers build their own chips: Broadcom's AI revenue already equals ~21% of NVIDIA's
+data-center revenue [[S92150]](../sources/bibliography.md#s92150)[[S91001]](../sources/bibliography.md#s91001). Power, not money, binds many sites
 ([chapter 18](18-vulnerabilities-and-bear-case.md)).
 
 That leaves a challenger three broad routes, and Qualcomm's public moves take all three at once:
@@ -91,10 +91,10 @@ least, plus independent evidence that the product wins there.
 | Oryon CPU cores (NUVIA) | Custom Arm cores, bought for $1.4B in 2021 | In Snapdragon devices; datacenter CPU for NVLink Fusion announced May 2025 | [[S4538]](../sources/bibliography.md#s4538)[[S4516]](../sources/bibliography.md#s4516)[[S90031]](../sources/bibliography.md#s90031) |
 | Dragonfly C1000 | >250-core chiplet CPU, >5 GHz target, PCIe Gen 7, [CXL](../glossary.md#cxl); for agentic head nodes | Meta first customer; deployments from H2 2028 🟢 | [[S90056]](../sources/bibliography.md#s90056)[[S90058]](../sources/bibliography.md#s90058) |
 | Hexagon NPU lineage: Cloud AI 100 Ultra | 150 W PCIe card, 128 GB LPDDR4x at 0.548 TB/s, 870 TOPS INT8 | Shipping since 2023 | [[S172]](../sources/bibliography.md#s172)[[S4514]](../sources/bibliography.md#s4514) |
-| AI200 / AI250 | 768 GB of [LPDDR](../glossary.md#lpddr) per card in 160 kW liquid-cooled racks; AI250 adds [near-memory compute](../glossary.md#near-memory-compute) | AI200 sampling with initial deployments H2 2026 🟡; rack open for customer evaluation on Cirrascale since 2026-11-17 🟢; no volume shipment confirmed 🔴 | [[S173]](../sources/bibliography.md#s173)[[S4030]](../sources/bibliography.md#s4030)[[S91039]](../sources/bibliography.md#s91039) |
+| AI200 / AI250 | 768 GB of [LPDDR](../glossary.md#lpddr) per card in 160 kW liquid-cooled racks; AI250 adds [near-memory compute](../glossary.md#near-memory-compute) | AI200 sampling with initial deployments H2 2026 🟡; rack open for customer evaluation on Cirrascale since 2026-11-17 🟢; no volume shipment confirmed by 2026-12-23 🔴 | [[S173]](../sources/bibliography.md#s173)[[S4030]](../sources/bibliography.md#s4030)[[S91039]](../sources/bibliography.md#s91039) |
 | Dragonfly AI300 | [High Bandwidth Compute](../glossary.md#high-bandwidth-compute) Gen 2; "54×" AI200's bandwidth (vendor claim); [UALink](../glossary.md#ualink) and [ESUN](../glossary.md#esun) scale-up | Sampling 2028 🟢 | [[S90060]](../sources/bibliography.md#s90060)[[S4029]](../sources/bibliography.md#s4029) |
 | Ventana | RISC-V server CPU team | Acquired Dec 2025, terms undisclosed | [[S4512]](../sources/bibliography.md#s4512) |
-| Alphawave Semi | [SerDes](../glossary.md#serdes), chiplet and optical-connectivity IP, ~$2.4B | Closed 2025-12-18 🟢 | [[S4513]](../sources/bibliography.md#s4513)[[S4514]](../sources/bibliography.md#s4514) |
+| Alphawave Semi | [SerDes](../glossary.md#serdes), chiplet and optical-connectivity IP, ~$2.4B | Closed 2025-12-18 🟢; job cuts confirmed in December 2026 reportedly include ~5% of its former staff 🟡 | [[S4513]](../sources/bibliography.md#s4513)[[S4514]](../sources/bibliography.md#s4514)[[S92185]](../sources/bibliography.md#s92185)[[S92186]](../sources/bibliography.md#s92186) |
 | Modular | [Mojo](../glossary.md#mojo) language and MAX inference engine, $3.9B | Closed 2026-07-29; Mojo open-sourced Aug 2026 | [[S9511]](../sources/bibliography.md#s9511)[[S9512]](../sources/bibliography.md#s9512) |
 | Edge installed base | Chips for handsets ($5.09B), IoT ($1.83B) and automotive ($1.59B) in one quarter | Shipping | [[S19002]](../sources/bibliography.md#s19002) |
 | Datacenter customers | HUMAIN 200 MW; Meta (C1000); AWS custom silicon and 1.6T optics | Signed; Q1 FY2027 datacenter guide >$650M from custom silicon; CEO says most revenue comes from two hyperscalers, Amazon the majority 🟡 | [[S90030]](../sources/bibliography.md#s90030)[[S90058]](../sources/bibliography.md#s90058)[[S90087]](../sources/bibliography.md#s90087)[[S91038]](../sources/bibliography.md#s91038)[[S91040]](../sources/bibliography.md#s91040) |
@@ -105,7 +105,8 @@ least, plus independent evidence that the product wins there.
 > [!TIP]
 > **Worked example — sizing the goal against the incumbent.** NVIDIA's Data Center platform booked $107.6B in the 13
 > weeks to 2026-10-25 [[S91001]](../sources/bibliography.md#s91001), ~$8.3B a week. Qualcomm's $15B FY2029 goal [[S90059]](../sources/bibliography.md#s90059) equals ~1.8 weeks of that run-rate,
-> and ~35% of Qualcomm's own FY2026 revenue of $43.1B [[S15513]](../sources/bibliography.md#s15513). The FY2027 step is $5B, reiterated on 2026-11-04 and
+> and ~35% of Qualcomm's own FY2026 revenue of $43.1B [[S15513]](../sources/bibliography.md#s15513). The FY2027 step is $5B, reiterated on 2026-11-04, unchanged in December
+> with supply named as the limit 🟡 [[S92187]](../sources/bibliography.md#s92187), and
 > including at least $1B from two hyperscaler custom-silicon contracts [[S15513]](../sources/bibliography.md#s15513)[[S15511]](../sources/bibliography.md#s15511); Qualcomm guides >$650M in Q1 FY2027
 > and a ~$7B annual run-rate by the end of FY2027 [[S91038]](../sources/bibliography.md#s91038). **Conclusion:** the goal does not
 > require displacing NVIDIA. It requires ~2–8% of a market where NVIDIA holds ~87%. The question is which slice.
@@ -229,7 +230,7 @@ quadrantChart
 | Small and medium dense models | 3.25 | 2 | NVL72 adds little; competitors are old GPUs and AMD on price | [Ch. 14](14-training-vs-inference-economics.md) [[S623]](../sources/bibliography.md#s623)[[S12516]](../sources/bibliography.md#s12516) |
 | Sovereign multi-vendor programmes | 3.5 | 3.5 | Buyers multi-source, but NVIDIA holds most named sovereign GPUs | [Sovereign AI](../layers/13-ecosystem-gtm-and-capital/sovereign-ai.md) [[S13003]](../sources/bibliography.md#s13003) |
 | Edge-to-cloud continuity | 2.5 | 2 | Qualcomm's base is larger than NVIDIA's edge business; the datacenter payoff is unproven | Section 3.4 [[S19002]](../sources/bibliography.md#s19002) |
-| Hyperscaler custom silicon | 4.5 | 1.5 | Fastest-growing pool; NVIDIA co-opts (Fusion) but cannot block; Broadcom is the rival | [ASIC houses](15-competitive-landscape/custom-asic-houses.md) [[S2516]](../sources/bibliography.md#s2516) |
+| Hyperscaler custom silicon | 4.5 | 1.5 | Fastest-growing pool; NVIDIA co-opts (Fusion) but cannot block; Broadcom is the rival | [ASIC houses](15-competitive-landscape/custom-asic-houses.md) [[S92150]](../sources/bibliography.md#s92150) |
 | Frontier pre-training (reference) | 2.5 | 5 | Six or so buyers needing large scale-up domains; no Qualcomm product | [Ch. 14](14-training-vs-inference-economics.md) [[S14000]](../sources/bibliography.md#s14000) |
 
 ### 3.1 Inference efficiency: tokens per watt and LPDDR capacity per dollar
@@ -267,8 +268,8 @@ compete at is therefore a strategic decision, not a benchmark detail.
 > [!WARNING]
 > **Myth vs. reality: "memory capacity is Qualcomm's moat."** Capacity is shared ground. Each Vera CPU carries ~1.5 TB of
 > LPDDR5X (54 TB per rack) [[S362]](../sources/bibliography.md#s362) and reaches its GPUs coherently over [NVLink-C2C](../glossary.md#nvlink-c2c) at 1.8 TB/s [[S209]](../sources/bibliography.md#s209). Rubin
-> Ultra targets 1 TB of [HBM4E](../glossary.md#hbm4e) per package in H2 2027 [[S305]](../sources/bibliography.md#s305). Intel's inference GPU carries 160 GB of LPDDR5X and samples
-> in H2 2026 [[S162]](../sources/bibliography.md#s162), and d-Matrix pairs [SRAM](../glossary.md#sram) with LPDDR [[S2511]](../sources/bibliography.md#s2511). A capacity position is defensible only together with
+> Ultra targets 1 TB of [HBM4E](../glossary.md#hbm4e) per package in H2 2027 [[S305]](../sources/bibliography.md#s305). Intel's inference GPU carries 160 GB of LPDDR5X [[S162]](../sources/bibliography.md#s162)
+> and is due in volume in Q2 2027, with non-binding Chinese commitments reported for >2M units 🟡 [[S92202]](../sources/bibliography.md#s92202), and d-Matrix pairs [SRAM](../glossary.md#sram) with LPDDR [[S2511]](../sources/bibliography.md#s2511). A capacity position is defensible only together with
 > software, cost and a published cost-per-token result at a named operating point.
 
 ### 3.2 Power-constrained deployments
@@ -278,8 +279,8 @@ is the cap, a buyer maximises tokens per MW. That is NVIDIA's strongest metric, 
 timing risk for NVIDIA rather than a loss of share [[S18027]](../sources/bibliography.md#s18027). When the **site envelope** is the cap, the rack never
 arrives. Air-cooled halls, older enterprise rooms and telecom edge sites cannot take a ~238 kW all-in Vera Rubin rack
 (Est.) [[S622]](../sources/bibliography.md#s622). There the contest is between PCIe cards measured on performance per watt. Grid scarcity is real: PJM's
-capacity price rose from $28.92 to $333.44 per MW-day in three auctions, and new US projects wait more than 48 months
-in the [interconnection queue](../glossary.md#interconnection-queue) [[S18016]](../sources/bibliography.md#s18016)[[S8009]](../sources/bibliography.md#s8009).
+capacity price rose from $28.92 per MW-day for 2024/25 to a capped $337.83 for 2029/30, and new US projects wait more than 48 months
+in the [interconnection queue](../glossary.md#interconnection-queue) [[S18016]](../sources/bibliography.md#s18016)[[S92278]](../sources/bibliography.md#s92278)[[S8009]](../sources/bibliography.md#s8009).
 
 > [!TIP]
 > **Worked example — two kinds of megawatt.** On a new 100 MW site, chapter 14's model gives GB300 NVL72 ~5.7 quadrillion
@@ -295,7 +296,7 @@ in the [interconnection queue](../glossary.md#interconnection-queue) [[S18016]](
 model calls, and much of that work runs on CPUs. NVIDIA reported visibility to nearly $20B of standalone CPU revenue
 this fiscal year and cited a "$200B" CPU opportunity 🟡 [[S4522]](../sources/bibliography.md#s4522). The C1000's >250 cores are ~2.8× Vera's 88 and level
 with AMD's 256-core EPYC Venice [[S90056]](../sources/bibliography.md#s90056)[[S100]](../sources/bibliography.md#s100)[[S144]](../sources/bibliography.md#s144). The market is crowded: AMD holds ~46% of [x86](../glossary.md#x86) server CPU revenue,
-and Arm now sells its own 136-core AGI CPU to Meta [[S4503]](../sources/bibliography.md#s4503)[[S4510]](../sources/bibliography.md#s4510). Meta is also the C1000's first customer [[S90058]](../sources/bibliography.md#s90058).
+non-x86 systems were 48.7% of all server revenue in Q3 2026 🟡 [[S92270]](../sources/bibliography.md#s92270), and Arm now sells its own 136-core AGI CPU to Meta [[S4503]](../sources/bibliography.md#s4503)[[S4510]](../sources/bibliography.md#s4510). Meta is also the C1000's first customer [[S90058]](../sources/bibliography.md#s90058).
 
 > [!TIP]
 > **Worked example — two very different CPU pools.** Inside NVIDIA's rack, 36 Vera CPUs are worth ~$0.18M of a ~$7.8M
@@ -312,8 +313,8 @@ lies with second-tier platforms and enterprises, a smaller and less visible pool
 **Small and medium dense models.** A 70B-parameter model in [FP8](../glossary.md#fp8) (~70 GB) fits on one Cloud AI 100 Ultra with ~58 GB left
 for KV cache. Because LPDDR is slow per gigabyte, one user would see only ~8 tokens/s, against ~274 on a Rubin GPU
 [[S172]](../sources/bibliography.md#s172)[[S90006]](../sources/bibliography.md#s90006). Batching many users recovers throughput per card. Dense models also gain little from a 72-GPU domain. In
-SemiAnalysis tests MI355X beat B200 on vLLM cost per token below 225 tokens/s per user [[S623]](../sources/bibliography.md#s623), and a depreciated H100 rents
-for ~$2.35 an hour [[S12516]](../sources/bibliography.md#s12516). This is a cost-per-token contest against old GPUs, in a market where fixed-capability token
+SemiAnalysis tests MI355X beat B200 on vLLM cost per token below 225 tokens/s per user [[S623]](../sources/bibliography.md#s623), and a depreciated H100 rented
+for ~$2.35 an hour in March 2026 [[S12516]](../sources/bibliography.md#s12516) and ~$2.79–3.19 in December, depending on the index 🟡 [[S92077]](../sources/bibliography.md#s92077)[[S92078]](../sources/bibliography.md#s92078). This is a cost-per-token contest against old GPUs, in a market where fixed-capability token
 prices fell ~286× in two years ([token price deflation](../glossary.md#token-price-deflation)) [[S11526]](../sources/bibliography.md#s11526).
 
 **Sovereign programmes.** Sovereign buyers want local control and multiple suppliers. NVIDIA counted more than ~$30B of sovereign
@@ -363,18 +364,18 @@ value-chain pages, with their last public valuation. These are examples of what 
 
 | Layer | Build question | Buy question (public examples) | Partner question | Evidence that would answer it |
 |---|---|---|---|---|
-| 02 Accelerators | Can one team sustain a yearly merchant cadence (AI200 → AI250 → AI300) and AWS custom silicon at once? | Would SRAM or near-memory decode IP add a fast tier? d-Matrix ($2B), Positron ($5B), Etched ($21B after an August 2026 round 🟡) [[S2511]](../sources/bibliography.md#s2511)[[S11521]](../sources/bibliography.md#s11521)[[S2507]](../sources/bibliography.md#s2507)[[S91058]](../sources/bibliography.md#s91058) | Is a design-services partner needed for TSMC capacity, as Alchip is for Trainium3? [[S2517]](../sources/bibliography.md#s2517) | AI200 volume shipments; MLPerf or InferenceX submissions; AWS revenue from fiscal Q1 2027 |
-| 03 Memory & supply | How far can near-memory compute and HBC close the bandwidth gap? | Is a capacity tier worth owning? Panmnesia (CXL, >$250M) [[S3523]](../sources/bibliography.md#s3523); Celestial AI went to Marvell for $3.25B [[S2513]](../sources/bibliography.md#s2513) | LTAs or prepayments with DRAM makers while contract prices rose 93–98% in a quarter? [[S3518]](../sources/bibliography.md#s3518) A second packaging source, now that Microsoft is the first public customer for Intel's EMIB? [[S91036]](../sources/bibliography.md#s91036) | LPDDR contract prices; measured AI250 effective bandwidth |
+| 02 Accelerators | Can one team sustain a yearly merchant cadence (AI200 → AI250 → AI300) and AWS custom silicon at once? | Would SRAM or near-memory decode IP add a fast tier? d-Matrix ($2B), Positron ($5B), Etched ($21B after an August 2026 round 🟡); Taalas went to AMD (~$2.9B, part contingent) [[S2511]](../sources/bibliography.md#s2511)[[S11521]](../sources/bibliography.md#s11521)[[S2507]](../sources/bibliography.md#s2507)[[S91058]](../sources/bibliography.md#s91058)[[S92161]](../sources/bibliography.md#s92161) | Is a design-services partner needed for TSMC capacity, as Alchip is for Trainium3? [[S2517]](../sources/bibliography.md#s2517) | AI200 volume shipments; MLPerf or InferenceX submissions; AWS revenue from fiscal Q1 2027 |
+| 03 Memory & supply | How far can near-memory compute and HBC close the bandwidth gap? | Is a capacity tier worth owning? Panmnesia (CXL, >$250M) [[S3523]](../sources/bibliography.md#s3523); Celestial AI went to Marvell for $3.25B [[S2513]](../sources/bibliography.md#s2513) | LTAs or prepayments with DRAM makers, now that contract prices are forecast to rise only 3–8% in Q1 2027 🟡 after 93–98% in Q1 2026? [[S92229]](../sources/bibliography.md#s92229)[[S3518]](../sources/bibliography.md#s3518) A second packaging source, now that Microsoft is the first public customer for Intel's EMIB? [[S91036]](../sources/bibliography.md#s91036) | LPDDR contract prices; measured AI250 effective bandwidth |
 | 04 CPU | Can the C1000 meet H2 2028 against the next Vera and EPYC? | Most independent CPU teams are gone: Ampere to SoftBank ($6.5B), Rivos to Meta [[S4530]](../sources/bibliography.md#s4530)[[S4518]](../sources/bibliography.md#s4518) | Fusion socket inside NVIDIA racks, or standalone head nodes only? | Fusion CPU ship date; C1000 sampling; Meta deployment volumes |
 | 05 Scale-up | Build a UALink/ESUN switch, or rely on merchants for AI300? | Upscale AI (~$2B, UALink switch), Ayar Labs (~$3.75B, optical I/O), Lightmatter ($4.4B) [[S6518]](../sources/bibliography.md#s6518)[[S5511]](../sources/bibliography.md#s5511)[[S2510]](../sources/bibliography.md#s2510) | NVLink Fusion (NVIDIA silicon and switches required) vs UALink (products 2027) vs ESUN [[S5018]](../sources/bibliography.md#s5018)[[S90051]](../sources/bibliography.md#s90051)[[S576]](../sources/bibliography.md#s576) | First UALink switches in volume; Fusion licence terms |
-| 06 Scale-out & optics | How far can Alphawave IP go beyond 1.6T optics for AWS? | Nexthop AI ($4.2B), Xscape Photonics (lasers) [[S6517]](../sources/bibliography.md#s6517)[[S6520]](../sources/bibliography.md#s6520) | Merchant Ethernet and [Ultra Ethernet](../glossary.md#ultra-ethernet) partners for AI200 racks? | AWS optics revenue; laser supply after NVIDIA's $2B stakes in Lumentum and Coherent [[S6511]](../sources/bibliography.md#s6511), and after Marvell's all-stock deal for Lumentum (~$115B EV, close expected H1 2028), which would turn NVIDIA's stake into Marvell shares [[S91076]](../sources/bibliography.md#s91076) |
+| 06 Scale-out & optics | How far can Alphawave IP go beyond 1.6T optics for AWS? | Nexthop AI ($4.2B), Xscape Photonics (lasers) [[S6517]](../sources/bibliography.md#s6517)[[S6520]](../sources/bibliography.md#s6520) | Merchant Ethernet and [Ultra Ethernet](../glossary.md#ultra-ethernet) partners for AI200 racks? | AWS optics revenue; laser supply after NVIDIA's $2B stakes in Lumentum and Coherent [[S6511]](../sources/bibliography.md#s6511), and after Marvell's all-stock deal for Lumentum (~$115B EV; second FTC request, closing goal end-2027), under which NVIDIA may take Marvell preferred stock for its stake [[S91076]](../sources/bibliography.md#s91076)[[S92168]](../sources/bibliography.md#s92168)[[S92169]](../sources/bibliography.md#s92169) |
 | 07 DPU & NIC | Build a UEC NIC on Alphawave SerDes? | Xsight Labs ($2.8B); an Enfabrica-style licence and team (>$900M) [[S7517]](../sources/bibliography.md#s7517)[[S475]](../sources/bibliography.md#s475) | Broadcom, AMD or NVIDIA NICs in Qualcomm racks? | Whether inference buyers require a vendor NIC; NIC cost per rack |
 | 08 Racks | Keep rack design in-house (AI200) or hand it to OEMs? | ZT-style design team (~$2B net to AMD); cooling and 800 V power start-ups [[S5527]](../sources/bibliography.md#s5527)[[S8519]](../sources/bibliography.md#s8519) | ODM/EMS (Sanmina model) or OEM brands? [[S5528]](../sources/bibliography.md#s5528) | HUMAIN rack deliveries; OEM listings of AI200 systems |
 | 09 System software | Grow Mojo adoption, or also ship Triton and vLLM back ends? | Small compiler teams remain (Luminal, seed) [[S9534]](../sources/bibliography.md#s9534) | Upstream PyTorch and Triton maintainers | Day-zero model support on Qualcomm silicon; framework support (4 of 36 today) |
 | 10 Libraries | Match only the AI core (GEMM, attention, collectives)? | Domain libraries are rarely for sale; vendor-neutral Voltron Data, Anyscale [[S10561]](../sources/bibliography.md#s10561)[[S10562]](../sources/bibliography.md#s10562) | Open data engines instead of CUDA-X clones ([layer 10](../layers/10-libraries-cuda-x/competition.md)) | Which CUDA-X domains inference buyers actually require |
-| 11 Inference software | Make MAX the differentiator or lean on upstream vLLM? | Engine companies: Inferact ($800M, vLLM), RadixArk ($400M, SGLang) [[S11511]](../sources/bibliography.md#s11511)[[S11513]](../sources/bibliography.md#s11513) | Inference clouds (Together AI $8.3B, Baseten $5B) as launch customers? [[S11516]](../sources/bibliography.md#s11516)[[S11518]](../sources/bibliography.md#s11518) | InferenceX results; providers listing Qualcomm capacity |
-| 12 Orchestration & cloud | Is rack software enough without capacity of its own? | Neocloud equity, as NVIDIA holds | Neoclouds with contracted but unbuilt power; Google-style lease backstops [[S12525]](../sources/bibliography.md#s12525) | A neocloud offering Qualcomm capacity publicly |
-| 13 Ecosystem & capital | A developer programme to match CUDA's reach? | Equity-for-capacity (warrants) and sovereign co-investment | HUMAIN, Meta, AWS; asset-manager financing platforms | Warrant vesting disclosures; MW deployed; a reported datacenter segment line |
+| 11 Inference software | Make MAX the differentiator or lean on upstream vLLM? | Engine companies: Inferact ($800M, vLLM), RadixArk ($400M, SGLang) [[S11511]](../sources/bibliography.md#s11511)[[S11513]](../sources/bibliography.md#s11513) | Inference clouds (Together AI $8.3B, Baseten $30B) as launch customers? [[S11516]](../sources/bibliography.md#s11516)[[S92215]](../sources/bibliography.md#s92215) | InferenceX results; providers listing Qualcomm capacity |
+| 12 Orchestration & cloud | Is rack software enough without capacity of its own? | Neocloud equity, as NVIDIA holds | Neoclouds with contracted but unbuilt power; Google-style lease backstops [[S12525]](../sources/bibliography.md#s12525). Would regional clouds that can now only rent Vera Rubin value hardware they can own? [[S92017]](../sources/bibliography.md#s92017) | A neocloud offering Qualcomm capacity publicly |
+| 13 Ecosystem & capital | A developer programme to match CUDA's reach? | Equity-for-capacity (warrants) and sovereign co-investment | HUMAIN, Meta, AWS; asset-manager financing platforms | Warrant vesting disclosures; MW deployed; the datacenter line Qualcomm says it will report from FY2027 [[S91038]](../sources/bibliography.md#s91038) |
 
 ![Log-scale horizontal bar chart of datacenter capability deals. Qualcomm (indigo): NUVIA CPU cores $1.4B (2021), Alphawave SerDes and connectivity IP ~$2.4B (2025) and Modular portable AI software $3.9B (2026), $7.7B in total; Ventana (RISC-V) was undisclosed. For comparison: NVIDIA's Groq licence and team ~$20B, Mellanox $6.9B, Enfabrica >$0.9B and Run:ai ~$0.7B; SoftBank-Ampere $6.5B; AMD's ZT Systems $4.9B (~$2B net), Pensando ~$1.9B and Silo AI $0.665B; Marvell-Celestial AI $3.25B upfront; Intel-Habana ~$2B; Amazon-Annapurna ~$0.36B; Microsoft-Fungible ~$0.19B. Capabilities Qualcomm has not publicly bought, such as NIC, DPU and rack-design teams, changed hands for $0.19-4.9B (layers 07 and 08).](../assets/charts/19-capability-price-points.svg)
 
@@ -427,16 +428,17 @@ flowchart TD
 | Scenario 🔴 | What would have to be true | What it implies for a challenger with Qualcomm's public assets | Signposts (chapter 18) | Reading in Dec 2026 |
 |---|---|---|---|---|
 | **S1 Inference fragments** | Open serving engines reach day-zero parity across silicon; buyers choose per workload on cost per token; NVIDIA gross margin drifts toward the mid-60s | Merchant inference niches and portable software (Mojo, MAX) gain value. Prices fall, so published benchmarks and operating cost matter most | AMD's day-0 lag below 7 days (26 today) [[S631]](../sources/bibliography.md#s631); NVIDIA GM below 70% (74.8% in Q3 FY2027; 71–72% guided for Q4, 72–73% for FY2028) [[S91001]](../sources/bibliography.md#s91001)[[S91004]](../sources/bibliography.md#s91004); H100 index below $1.70 | Moving: lag shrinking, margin guided down |
-| **S2 NVIDIA full-stack consolidates** | NVL72 and Kyber keep the tokens-per-MW lead; Groq 3 LPX covers the fast tier; Fusion pulls custom chips into NVIDIA racks | Partner roles (Fusion CPU, SerDes IP, optics) are worth more than merchant accelerators. Niches survive at low power and at the edge | Trainium4 ships with NVLink, now targeted for H2 2027 [[S518]](../sources/bibliography.md#s518)[[S91077]](../sources/bibliography.md#s91077); UALink volume slips past 2027 [[S90051]](../sources/bibliography.md#s90051); hyperscale stays ~56% of Data Center (Q3 FY2027) [[S91002]](../sources/bibliography.md#s91002) | Partly: Fusion adoption growing; UALink silicon in labs, and Marvell sees no market for dedicated UALink switches 🟡 [[S91074]](../sources/bibliography.md#s91074) |
-| **S3 Hyperscaler custom silicon takes the growth** | ASIC unit share heads toward ~40% by 2030; Broadcom reaches its ~$115B FY2027 target [[S2517]](../sources/bibliography.md#s2517)[[S15501]](../sources/bibliography.md#s15501) | Design services, IP and CPUs for hyperscalers form the main pool. The AWS deal is the template. Margins per unit are lower and buyers are concentrated | Broadcom AI ÷ NVIDIA Data Center above 25% (~19% last quarter) [[S2516]](../sources/bibliography.md#s2516); TPU sales outside Google; AWS warrant vesting pace [[S15510]](../sources/bibliography.md#s15510) | Moving fastest; Anthropic's filing lists $161.2B of Broadcom TPU equipment leases [[S91096]](../sources/bibliography.md#s91096) |
-| **Variant: power-bound and edge-heavy** | Grid limits stay binding; more inference moves to devices and small sites | Low-power cards and the device base gain value, but gigawatt sites still favour tokens per MW | PJM price at its cap [[S18016]](../sources/bibliography.md#s18016); neocloud active vs contracted power [[S12010]](../sources/bibliography.md#s12010); on-device backends [[S579]](../sources/bibliography.md#s579) | Grid tight; edge pull unproven |
+| **S2 NVIDIA full-stack consolidates** | NVL72 and Kyber keep the tokens-per-MW lead; Groq 3 LPX covers the fast tier; Fusion pulls custom chips into NVIDIA racks | Partner roles (Fusion CPU, SerDes IP, optics) are worth more than merchant accelerators. Niches survive at low power and at the edge | Trainium4 ships with NVLink, now targeted for H2 2027 [[S518]](../sources/bibliography.md#s518)[[S91077]](../sources/bibliography.md#s91077); UALink volume slips past 2027 [[S90051]](../sources/bibliography.md#s90051); hyperscale stays ~56% of Data Center (Q3 FY2027) [[S91002]](../sources/bibliography.md#s91002) | Partly: Fusion adoption growing (Rebellions, SK Telecom) [[S92199]](../sources/bibliography.md#s92199); NVIDIA now owns the Vera Rubin systems it supplies to regional clouds [[S92017]](../sources/bibliography.md#s92017); UALink silicon in labs, and Marvell sees no market for dedicated UALink switches 🟡 [[S91074]](../sources/bibliography.md#s91074) |
+| **S3 Hyperscaler custom silicon takes the growth** | ASIC unit share heads toward ~40% by 2030; Broadcom reaches its FY2027 AI outlook, raised to $125B [[S2517]](../sources/bibliography.md#s2517)[[S92151]](../sources/bibliography.md#s92151) | Design services, IP and CPUs for hyperscalers form the main pool. The AWS deal is the template. Margins per unit are lower and buyers are concentrated | Broadcom AI ÷ NVIDIA Data Center above 25% (~21% last quarter) [[S92150]](../sources/bibliography.md#s92150); TPU sales outside Google; AWS warrant vesting pace [[S15510]](../sources/bibliography.md#s15510) | Moving fastest; DIGITIMES forecasts custom ASICs outshipping GPUs in 2027 🟡 [[S92179]](../sources/bibliography.md#s92179); Anthropic's filing lists $161.2B of Broadcom TPU equipment leases [[S91096]](../sources/bibliography.md#s91096) |
+| **Variant: power-bound and edge-heavy** | Grid limits stay binding; more inference moves to devices and small sites | Low-power cards and the device base gain value, but gigawatt sites still favour tokens per MW | PJM price at its cap [[S92278]](../sources/bibliography.md#s92278); neocloud active vs contracted power [[S12010]](../sources/bibliography.md#s12010); on-device backends [[S579]](../sources/bibliography.md#s579) | Grid tight (cap reached four auctions running); edge pull unproven |
 
 > [!TIP]
-> **Worked example — how close is the custom-silicon signpost?** Broadcom guided $21.7B of AI revenue for its quarter to
-> early November 2026 [[S2516]](../sources/bibliography.md#s2516). NVIDIA's Data Center revenue for the overlapping quarter to 2026-10-25 was
-> $107.6B [[S91001]](../sources/bibliography.md#s91001), so the ratio is ~20%, close to the ~19% of a quarter earlier. **Conclusion:** NVIDIA's Q3 beat moved
-> chapter 18's 25% threshold further away; Broadcom's AI revenue would now have to outgrow NVIDIA's Data Center revenue by
-> ~25% cumulatively (🔴) before S3's signpost flashes.
+> **Worked example — how close is the custom-silicon signpost?** Broadcom reported $22.3B of AI revenue for its quarter to
+> early November 2026 [[S92150]](../sources/bibliography.md#s92150). NVIDIA's Data Center revenue for the overlapping quarter to 2026-10-25 was
+> $107.6B [[S91001]](../sources/bibliography.md#s91001), so the ratio is ~21%, up from ~19% a quarter earlier. Broadcom guides $26.0B for its next quarter [[S92150]](../sources/bibliography.md#s92150); set
+> against NVIDIA's $130B total guide at Q3's ~93% Data Center share, that is ~21–22% (🔴). **Conclusion:** the ratio is
+> drifting toward chapter 18's 25% threshold, not jumping. Broadcom's AI revenue would still have to outgrow NVIDIA's
+> Data Center revenue by ~21% cumulatively (🔴) before S3's signpost flashes.
 
 ![Bar chart: Broadcom's quarterly AI semiconductor revenue held at about 11-14% of NVIDIA's data-center revenue from 2024-Q1 to 2026-Q1, then rose to 14% in 2026-Q2 (derived), 19% in 2026-Q3 and 21% in 2026-Q4, when Broadcom booked $22.3B against NVIDIA's $107.6B. Broadcom guides $26.0B for its next quarter.](../assets/charts/02-broadcom-ai-vs-nvidia-dc.svg)
 
@@ -457,9 +459,9 @@ evidence from those pages. The right-hand column turns it into a question, not a
 | 5 | Speed is a deal structure | Groq's [licence plus acquihire](../glossary.md#licence-plus-acquihire) closed in days; Run:ai took eight months [[S474]](../sources/bibliography.md#s474)[[S476]](../sources/bibliography.md#s476) | Is the speed worth the regulatory scrutiny the structure now draws? [[S13511]](../sources/bibliography.md#s13511) |
 | 6 | Give software away; monetise hardware | Software ~$1B run-rate vs $193.7B Data Center revenue [[S9516]](../sources/bibliography.md#s9516)[[S1]](../sources/bibliography.md#s1) | Should Mojo and MAX be priced, or treated as cost of entry? |
 | 7 | Use equity to reserve supply | $2B stakes each in Lumentum and Coherent, tied to purchase commitments [[S6511]](../sources/bibliography.md#s6511); Lumentum has since agreed to an all-stock sale to Marvell [[S91076]](../sources/bibliography.md#s91076) | Is LPDDR or packaging supply scarce enough to justify a prepayment? |
-| 8 | Step back where you would compete with your buyers | DGX Cloud refocused inward; Lepton routes demand to partner clouds 🟡 [[S90068]](../sources/bibliography.md#s90068) | How do AWS custom silicon and merchant AI200 sales to AWS's rivals coexist? |
+| 8 | Step back where you would compete with your buyers | DGX Cloud refocused inward; Lepton routes demand to partner clouds 🟡 [[S90068]](../sources/bibliography.md#s90068). The December 2026 rental rule points the other way: NVIDIA keeps the systems regional clouds run [[S92017]](../sources/bibliography.md#s92017) | How do AWS custom silicon and merchant AI200 sales to AWS's rivals coexist? |
 | 9 | AMD: pay for capacity with equity | 160M-share penny warrants to OpenAI and Meta; AMD rose from ~$165 to ~$612 [[S24000]](../sources/bibliography.md#s24000)[[S24004]](../sources/bibliography.md#s24004)[[S24005]](../sources/bibliography.md#s24005) | Does an [at-the-money](../glossary.md#at-the-money) warrant buy enough commitment? |
-| 10 | Broadcom: custom silicon as a service | ~$58B FY2026 AI revenue; moat in SerDes, packaging and integration [[S15501]](../sources/bibliography.md#s15501) | Is Alphawave plus the AWS deal a "Broadcom-lite" model, and at what margin? |
+| 10 | Broadcom: custom silicon as a service | ~$58B FY2026 AI revenue; moat in SerDes, packaging and integration; it now also guarantees customer leases, capped at $43B and $29B [[S15501]](../sources/bibliography.md#s15501)[[S92151]](../sources/bibliography.md#s92151)[[S92204]](../sources/bibliography.md#s92204) | Is Alphawave plus the AWS deal a "Broadcom-lite" model, at what margin, and with how much balance sheet? |
 | 11 | Google: owner economics need scale | In-house break-even ~130,000 chips per generation (🔴) [[S23010]](../sources/bibliography.md#s23010) | Can a merchant reach the volume an in-house program needs? |
 | 12 | Intel–Habana: buying an accelerator is not enough | Gaudi missed its 2024 revenue target after a ~$2B purchase [[S2514]](../sources/bibliography.md#s2514)[[S668]](../sources/bibliography.md#s668) | What milestones would show early whether AI200–AI300 is on a different path? |
 
@@ -481,16 +483,16 @@ evidence from those pages. The right-hand column turns it into a question, not a
 ![Two-panel bar chart. Left: cash and liquid securities at the latest quarter end: NVIDIA $53.5B of cash and debt securities (October 2026) plus $44.2B of listed equity stakes, Broadcom $24.0B (August 2026), AMD $15.8B (September 2026, debt $7.1B) and Qualcomm $7.7B (September 2026, debt $15.1B), so the three peers together hold about $47B. Right: latest quarterly free cash flow: NVIDIA $43.8B (Q3 FY2027), Broadcom $13.3B, AMD about $2.6B and Qualcomm about $1.9B (aggregator estimates).](../assets/charts/13-deployable-capital-vs-peers.svg)
 
 > [!NOTE]
-> **🐂 Bull view (for the challenger).** The buyers that matter most are already multi-sourcing. Meta buys NVIDIA, AMD
-> and TPUs and signed for the C1000. AWS chose Qualcomm for custom inference silicon. HUMAIN buys from all three merchants
-> [[S4006]](../sources/bibliography.md#s4006)[[S24004]](../sources/bibliography.md#s24004)[[S90025]](../sources/bibliography.md#s90025)[[S90058]](../sources/bibliography.md#s90058)[[S90087]](../sources/bibliography.md#s90087)[[S13517]](../sources/bibliography.md#s13517). The fastest-growing pool, custom silicon, is one NVIDIA can co-opt but not block [[S2516]](../sources/bibliography.md#s2516).
+> **🐂 Bull view (for the challenger).** The buyers that matter most are already multi-sourcing. Meta buys NVIDIA and AMD,
+> rents TPUs and signed for the C1000. AWS chose Qualcomm for custom inference silicon. HUMAIN buys from all three merchants
+> [[S4006]](../sources/bibliography.md#s4006)[[S24004]](../sources/bibliography.md#s24004)[[S90025]](../sources/bibliography.md#s90025)[[S90058]](../sources/bibliography.md#s90058)[[S90087]](../sources/bibliography.md#s90087)[[S13517]](../sources/bibliography.md#s13517). The fastest-growing pool, custom silicon, is one NVIDIA can co-opt but not block [[S92150]](../sources/bibliography.md#s92150).
 > Qualcomm already owns the hardest-to-buy pieces of a Broadcom-style model (SerDes IP, CPU cores, portable software).
 
 > [!WARNING]
 > **🐻 Bear view (for the challenger).** Everything that ships today is a 2023 card plus software. The rack, CPU, fabric
-> and AWS chips land in 2026–2028 against Rubin, Rubin Ultra and Feynman [[S90003]](../sources/bibliography.md#s90003)[[S90004]](../sources/bibliography.md#s90004). NVIDIA holds ~$57B of cash
-> against Qualcomm's $7.7B, and Qualcomm carries $15.1B of debt [[S13500]](../sources/bibliography.md#s13500)[[S13503]](../sources/bibliography.md#s13503). It cannot match NVIDIA's customer
-> financing, and its warrant buys less commitment than AMD's. The first attempt ended ~7 months after launch [[S4543]](../sources/bibliography.md#s4543).
+> and AWS chips land in 2026–2028 against Rubin, Rubin Ultra and Feynman [[S90003]](../sources/bibliography.md#s90003)[[S90004]](../sources/bibliography.md#s90004). NVIDIA holds $53.5B of cash and debt securities
+> against Qualcomm's $7.7B, and Qualcomm carries $15.1B of debt [[S92002]](../sources/bibliography.md#s92002)[[S13503]](../sources/bibliography.md#s13503). It cannot match NVIDIA's customer
+> financing (guarantees alone reach up to $118.0B [[S92003]](../sources/bibliography.md#s92003)), and its warrant buys less commitment than AMD's. The first attempt ended ~7 months after launch [[S4543]](../sources/bibliography.md#s4543).
 
 ## 7. Questions for leadership
 
@@ -499,18 +501,18 @@ evidence from those pages. The right-hand column turns it into a question, not a
    and the CEO says most revenue comes from two hyperscalers, Amazon the majority 🟡. Which public disclosures would reveal
    how the mix broadens? [[S90059]](../sources/bibliography.md#s90059)[[S15511]](../sources/bibliography.md#s15511)[[S91038]](../sources/bibliography.md#s91038)[[S91040]](../sources/bibliography.md#s91040)
 2. At which operating points (model size, batch, tokens/s per user) does AI200 beat a GB300 on cost per token, or a
-   depreciated H100 at ~$2.35 an hour? The Cirrascale evaluation rack opened without performance data; when will independent
-   results (MLPerf, InferenceX) show it? [[S12516]](../sources/bibliography.md#s12516)[[S602]](../sources/bibliography.md#s602)[[S620]](../sources/bibliography.md#s620)[[S91039]](../sources/bibliography.md#s91039)
+   depreciated H100 at ~$2.79–3.19 an hour? The Cirrascale evaluation rack opened without performance data; when will independent
+   results (MLPerf, InferenceX) show it? [[S92077]](../sources/bibliography.md#s92077)[[S92078]](../sources/bibliography.md#s92078)[[S602]](../sources/bibliography.md#s602)[[S620]](../sources/bibliography.md#s620)[[S91039]](../sources/bibliography.md#s91039)
 3. Does the dual track (NVLink Fusion for CPUs, UALink and ESUN for AI300) keep options open, or split engineering? Which
    signpost (UALink switch volume, Fusion terms) would settle it?
 4. LPDDR is exposed to the same DRAM upcycle that coincided with a 20% fall in Qualcomm's handset revenue [[S19002]](../sources/bibliography.md#s19002)[[S3518]](../sources/bibliography.md#s3518).
-   The CEO says supply, not demand, limits the FY2027 target 🟡 [[S91040]](../sources/bibliography.md#s91040). What contracts or prepayments secure supply
+   The CEO says supply, not demand, limits the FY2027 target 🟡 [[S91040]](../sources/bibliography.md#s91040)[[S92187]](../sources/bibliography.md#s92187). What contracts or prepayments secure supply
    for AI200 and AI250?
 5. Which absent layers (NIC/DPU, domain libraries, cloud capacity) would need filling before [neoclouds](../glossary.md#neocloud) and sovereigns buy
    AI200 racks? Is the answer build, buy (precedents at $0.2–4.9B) or partner?
 6. How do custom chips for AWS and merchant AI200 sales to AWS's competitors coexist without channel conflict?
 7. Which milestones would show that this attempt has passed the point where Centriq stopped, ~7 months after launch:
-   shipments, a customer count, a reported datacenter segment? [[S4543]](../sources/bibliography.md#s4543)
+   shipments, a customer count, the datacenter line promised from FY2027? [[S4543]](../sources/bibliography.md#s4543)[[S91038]](../sources/bibliography.md#s91038)
 8. Is Modular worth more as a neutral, cross-vendor stack that also runs on NVIDIA and AMD, or as Qualcomm's
    differentiation? Which adoption metrics would tell?
 9. Where is edge-to-cloud continuity an actual buying criterion, and for whom (OEMs, telcos, automotive, sovereigns)?
@@ -528,7 +530,7 @@ evidence from those pages. The right-hand column turns it into a question, not a
 ## 🎯 Corp Dev Lens
 
 1. **Value pools.** The pool most open to a challenger is custom silicon, where NVIDIA co-opts but cannot block and
-   Broadcom booked $16.7B in one quarter [[S2516]](../sources/bibliography.md#s2516). The merchant inference pool is larger but defended by tokens per MW
+   Broadcom booked $22.3B in one quarter [[S92150]](../sources/bibliography.md#s92150). The merchant inference pool is larger but defended by tokens per MW
    (🔴). Which pool does each Qualcomm program primarily serve, and do they compete for the same engineers?
 2. **Complement roles may be the cheapest leverage.** Alphawave IP, optics and Mojo sell to both camps and gain under
    every scenario in section 5 (🔴). What public metrics (licence revenue, optics shipments, third-party Mojo use) would
@@ -628,14 +630,12 @@ evidence from those pages. The right-hand column turns it into a question, not a
 - [**S11511**](../sources/bibliography.md#s11511) TechCrunch, *Inference startup Inferact lands $150M to commercialize vLLM*, 2026-01-22. [Link](https://techcrunch.com/2026/01/22/inference-startup-inferact-lands-150m-to-commercialize-vllm/)
 - [**S11513**](../sources/bibliography.md#s11513) Doolpa, *RadixArk raises $100M seed to grow the SGLang inference engine*, 2026-05-05. [Link](https://doolpa.com/news/radixark-100m-seed-accel-spark-nvidia-amd-sglang-may-5-2026)
 - [**S11516**](../sources/bibliography.md#s11516) DatacenterDynamics, *Together AI raises $800m in Series C funding round*, 2026-07. [Link](https://www.datacenterdynamics.com/en/news/together-ai-raises-800m-in-series-c-funding-round/)
-- [**S11518**](../sources/bibliography.md#s11518) Pulse (venture deals aggregator), *Baseten Labs raises $300M in growth-stage round, valuation hits $5B*, 2026-01-23. [Link](https://www.pulse.bot/ai/deals/baseten-labs-raises-300m-in-growth-stage-round-valuation-hits-5b-7b6470b8-a313-4df3-a2a6-7cb9d288dd92/)
 - [**S11521**](../sources/bibliography.md#s11521) Latham & Watkins, *Latham & Watkins advises Positron AI on Series C*, 2026-09. [Link](https://www.lw.com/en/news/2026/09/latham-watkins-advises-positron-ai-on-series-c)
 - [**S11526**](../sources/bibliography.md#s11526) Stanford HAI, *The 2025 AI Index Report*, 2025-04. [Link](https://hai.stanford.edu/ai-index/2025-ai-index-report)
 - [**S12010**](../sources/bibliography.md#s12010) DatacenterDynamics, *Neocloud results Q2 2026: CoreWeave, Nebius, Cerebras*, 2026-08. [Link](https://www.datacenterdynamics.com/en/news/neocloud-results-q2-2026-coreweave-nebius-cerebras/)
 - [**S12516**](../sources/bibliography.md#s12516) SemiAnalysis, *The Great GPU Shortage - Rental Capacity - Launching our H100 1 Year Rental Price Index*, 2026-03. [Link](https://newsletter.semianalysis.com/p/the-great-gpu-shortage-rental-capacity)
 - [**S12525**](../sources/bibliography.md#s12525) The Energy Mag, *Fluidstack seeks $700M at $7B valuation; TeraWulf and Cipher leases backstopped by Google*, 2025-12-07. [Link](https://theenergymag.com/news/2025-12-07/fluidstack-ai-terawulf-cipher)
 - [**S13003**](../sources/bibliography.md#s13003) Middle East AI News, *HUMAIN to deploy 600,000 NVIDIA GPUs across KSA, USA*, 2025-11-19. [Link](https://www.middleeastainews.com/p/humain-to-deploy-600000-nvidia-gpus)
-- [**S13500**](../sources/bibliography.md#s13500) Securities.io, *Nvidia board adds $150 billion to share repurchase program*, 2026-08. [Link](https://www.securities.io/nvidia-board-adds-150-billion-to-share-repurchase-program/)
 - [**S13503**](../sources/bibliography.md#s13503) Qualcomm via SEC EDGAR, *Qualcomm Form 10-K for fiscal year ended September 27, 2026*, 2026-11. [Link](https://www.sec.gov/Archives/edgar/data/0000804328/000080432826000128/qcom-20260927.htm)
 - [**S13511**](../sources/bibliography.md#s13511) Kavout, *Is Nvidia's Groq deal a masterstroke or an antitrust minefield?*, 2026. [Link](https://www.kavout.com/market-lens/is-nvidia-s-groq-deal-a-masterstroke-or-an-antitrust-minefield)
 - [**S13517**](../sources/bibliography.md#s13517) Futuriom, *NVIDIA and AMD score AI hub deals in Saudi Arabia*, 2025-05. [Link](https://www.futuriom.com/articles/news/nvidia-amd-score-deals-for-the-saudi-ai-hub/2025/05)
@@ -677,7 +677,6 @@ evidence from those pages. The right-hand column turns it into a question, not a
 - [**S90059**](../sources/bibliography.md#s90059) Counterpoint Research, *Qualcomm unveils data center roadmap at Investor Day 2026*, 2026-06. [Link](https://counterpointresearch.com/cn/reports/qualcomm-unveils-data-center-roadmap-at-investor-day-2026)
 - [**S90060**](../sources/bibliography.md#s90060) Qualcomm, *Qualcomm Dragonfly AI300 (product page)*, 2026-06. [Link](https://www.qualcomm.com/data-center/products/qualcomm-dragonfly-ai300)
 - [**S90068**](../sources/bibliography.md#s90068) Tom's Hardware, *Nvidia steps back from DGX Cloud — stops trying to compete with AWS and Azure*, 2025-09. [Link](https://www.tomshardware.com/tech-industry/nvidia-steps-back-from-dgx-cloud)
-- [**S90069**](../sources/bibliography.md#s90069) NVIDIA Corporation via SEC EDGAR, *NVIDIA Form 10-Q for the quarter ended July 26, 2026 (Q2 FY2027)*, 2026-08. [Link](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000075/nvda-20260726.htm)
 - [**S90071**](../sources/bibliography.md#s90071) Crypto Briefing, *Nvidia CFO emphasizes neutral partnership with AI customers as company diversifies beyond hyperscalers*, 2026. [Link](https://cryptobriefing.com/nvidia-cfo-neutral-ai-partnership/)
 - [**S90087**](../sources/bibliography.md#s90087) HotHardware, *Qualcomm strikes major Amazon AWS deal for custom AI data center chips*, 2026-09-08. [Link](https://hothardware.com/news/qualcomm-strikes-deal-amazon-custom-ai-data-center-chips)
 - [**S91001**](../sources/bibliography.md#s91001) NVIDIA Newsroom, *NVIDIA Announces Financial Results for Third Quarter Fiscal 2027*, 2026-11-17. [Link](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027)
@@ -692,3 +691,24 @@ evidence from those pages. The right-hand column turns it into a question, not a
 - [**S91076**](../sources/bibliography.md#s91076) U.S. SEC (EDGAR), *Lumentum Form 8-K exhibit 99.1: Marvell to acquire Lumentum (joint press release)*, 2026-11-02. [Link](https://www.sec.gov/Archives/edgar/data/0001633978/000119312526442758/d163169dex991.htm)
 - [**S91077**](../sources/bibliography.md#s91077) Amazon, *AWS Trainium3SR AI inference chip (re:Invent 2026 explainer)*, 2026-12-01. [Link](https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip)
 - [**S91096**](../sources/bibliography.md#s91096) U.S. SEC (EDGAR), *Anthropic, PBC Form S-1/A (Amendment No. 3)*, 2026-11-17. [Link](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm)
+- [**S92002**](../sources/bibliography.md#s92002) U.S. SEC (EDGAR), *NVIDIA Form 10-Q for the quarter ended October 25, 2026 (Q3 FY2027)*, 2026-12-09. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm)
+- [**S92003**](../sources/bibliography.md#s92003) U.S. SEC (EDGAR), *NVIDIA 10-Q Q3 FY2027 - Note: Commitments and Contingencies (XBRL page R17)*, 2026-12-09. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/R17.htm)
+- [**S92017**](../sources/bibliography.md#s92017) GSM Global News, *Full text of Huang's statement to the House Intelligence Committee (headline shortened)*, 2026-12-10. [Link](https://gsmglobalnews.com/article/d20261210-huangintel2.html)
+- [**S92077**](../sources/bibliography.md#s92077) Silicon Data, *Silicon Index (GPU rental indices)*, 2026-12-23. [Link](https://www.silicondata.com/products/silicon-index)
+- [**S92078**](../sources/bibliography.md#s92078) Ornn, *Ornn Compute Price Index comparison*, 2026-12-22. [Link](https://data.ornn.com/gpu-cloud-price-comparison)
+- [**S92150**](../sources/bibliography.md#s92150) U.S. SEC (EDGAR), *Broadcom Form 8-K exhibit 99.1: fourth quarter and fiscal year 2026 results*, 2026-12-09. [Link](https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm)
+- [**S92151**](../sources/bibliography.md#s92151) Motley Fool (via Yahoo Finance), *Broadcom (AVGO) Q4 2026 Earnings Call Transcript*, 2026-12-09. [Link](https://finance.yahoo.com/markets/stocks/articles/broadcom-avgo-q4-2026-earnings-153026247.html)
+- [**S92161**](../sources/bibliography.md#s92161) U.S. SEC (EDGAR), *AMD Form 10-Q for the quarter ended 2026-09-26*, 2026-11-03. [Link](https://www.sec.gov/Archives/edgar/data/0000002488/000000248826000191/amd-20260926.htm)
+- [**S92168**](../sources/bibliography.md#s92168) U.S. SEC (EDGAR), *Marvell Technology Form S-4/A: proposed merger with Lumentum*, 2026-12-17. [Link](https://www.sec.gov/Archives/edgar/data/1835632/000110465926138474/tm2630233-6_s4a.htm)
+- [**S92169**](../sources/bibliography.md#s92169) U.S. SEC (EDGAR), *Lumentum Form DEFM14A: joint proxy statement for the Marvell merger*, 2026-12-22. [Link](https://www.sec.gov/Archives/edgar/data/0001633978/000110465926140133/tm2632407-1_defm14a.htm)
+- [**S92179**](../sources/bibliography.md#s92179) Dataconomy, *Custom AI Chips Set To Outsell GPUs In 2027*, 2026-12-23. [Link](https://dataconomy.com/2026/12/23/custom-ai-chips-set-to-outsell-gpus-in-2027-digitimes-says/)
+- [**S92185**](../sources/bibliography.md#s92185) Reuters (via Investing.com), *Qualcomm confirms job cuts amid smartphone chip slump*, 2026-12-18. [Link](https://www.investing.com/news/stock-market-news/qualcomm-confirms-it-is-cutting-jobs-5094386)
+- [**S92186**](../sources/bibliography.md#s92186) DIGITIMES, *Qualcomm expects global job cuts to affect 5% of ex-Alphawave staff in data center unit*, 2026-12-21. [Link](https://www.digitimes.com/news/a20261221VL206/qualcomm-data-center-business-staff-acquisition.html)
+- [**S92187**](../sources/bibliography.md#s92187) Investing.com, *Qualcomm at UBS global technology and AI conference: a broader platform push*, 2026-12-01. [Link](https://www.investing.com/news/transcripts/qualcomm-at-ubs-global-technology-and-ai-conference-a-broader-platform-push-93CH-5059924)
+- [**S92199**](../sources/bibliography.md#s92199) NVIDIA Newsroom, *NVIDIA, Rebellions and SK Telecom Announce Collaboration to Advance Sovereign AI Infrastructure With NVIDIA NVLink Fusion*, 2026-11-08. [Link](https://nvidianews.nvidia.com/news/nvidia-rebellions-and-sk-telecom-announce-collaboration-to-advance-sovereign-ai-infrastructure-with-nvidia-nvlink-fusion)
+- [**S92202**](../sources/bibliography.md#s92202) Reuters (via Investing.com), *Exclusive: Intel wins major China AI chip commitments as Nvidia falters*, 2026-12-22. [Link](https://www.investing.com/news/stock-market-news/exclusiveintel-wins-major-china-ai-chip-commitments-as-nvidia-falters-5099561)
+- [**S92204**](../sources/bibliography.md#s92204) U.S. SEC (EDGAR), *Broadcom Form 10-K for fiscal year 2026*, 2026-12-16. [Link](https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm)
+- [**S92215**](../sources/bibliography.md#s92215) Baseten, *Announcing our Series G*, 2026-12-03. [Link](https://www.baseten.co/blog/announcing-our-series-g/)
+- [**S92229**](../sources/bibliography.md#s92229) vlsi.kr, *TrendForce cuts 2027 memory demand forecast (summary of TrendForce report)*, 2026-12-21. [Link](https://www.vlsi.kr/en/trendforce-2027-memory-demand-cut-en/)
+- [**S92270**](../sources/bibliography.md#s92270) IDC, *Worldwide Server Market Revenue Nearly Doubles to a Record $227.6 Billion in Q3 2026*, 2026-12-10. [Link](https://idc.com/resource-center/press-releases/worldwide-server-market-revenue-nearly-doubles-to-a-record-227-6-billion-in-q3-2026-as-ai-infrastructure-investment-accelerates-according-to-idc/)
+- [**S92278**](../sources/bibliography.md#s92278) Utility Dive, *PJM auction falls 16 GW short of reliability requirement as prices hit cap*, 2026-12-22. [Link](https://www.utilitydive.com/news/pjm-auction-falls-16-gw-short-of-reliability-requirement-prices-hit-cap-ag/886687/)

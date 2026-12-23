@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/08-systems-racks-ai-factories/index.md "English original")为准。
 
-<sub>第 08 层（共 12 层）· 芯片如何组成机架、机架如何组成 AI 工厂，以及为何电力如今决定节奏 · 约 8 分钟阅读 · 最后核实：2026-12-03</sub>
+<sub>第 08 层（共 12 层）· 芯片如何组成机架、机架如何组成 AI 工厂，以及为何电力如今决定节奏 · 约 8 分钟阅读 · 最后核实：2026-12-23</sub>
 
 ## ⚡ 要点速览
 
@@ -12,7 +12,7 @@
 - **单系统功耗十年间上升约 190 倍：** 从 3.2 kW（DGX-1）到约 132 kW（GB300 NVL72）、约 190–230 kW（Vera Rubin，🟡 有报道），以及 2027 年 Kyber 计划的约 600 kW（🟢 已发布）；因此[液冷](../../glossary.md#liquid-cooling)成为必选项，并催生了 [800 V 直流](../../glossary.md#hvdc-800v)供电标准 [[S310]](../../../sources/bibliography.md#s310)[[S337]](../../../sources/bibliography.md#s337)[[S303]](../../../sources/bibliography.md#s303)[[S305]](../../../sources/bibliography.md#s305)[[S90063]](../../../sources/bibliography.md#s90063)。
 - **产出指标是[每兆瓦 token 数](../../glossary.md#tokens-per-megawatt)：** 在每用户 50 tokens/s 的速度下，GB300 NVL72 运行 DeepSeek-R1 的每兆瓦 token 数约为 H200 的 13 倍（本资料库根据 InferenceX 估计）；在中等速度下，Vera Rubin 还能再提升约 2 倍 [[S621]](../../../sources/bibliography.md#s621)[[S622]](../../../sources/bibliography.md#s622)[[S626]](../../../sources/bibliography.md#s626)。
 - **真正的约束往往是电力而非芯片：** 文中引用的 AI 工厂在 4–15 个月内建成，但美国新增发电项目在并网排队中要等待四年以上，北弗吉尼亚的接电等待期最长可达七年 [[S6000]](../../../sources/bibliography.md#s6000)[[S8013]](../../../sources/bibliography.md#s8013)[[S8009]](../../../sources/bibliography.md#s8009)[[S8010]](../../../sources/bibliography.md#s8010)。
-- **英伟达如今出售整座 [AI 工厂](../../glossary.md#ai-factory)：** 包括 DGX SuperPOD、Vera Rubin DSX 参考设计、Omniverse DSX 数字孪生以及 Mission Control 软件 [[S396]](../../../sources/bibliography.md#s396)[[S8017]](../../../sources/bibliography.md#s8017)[[S8019]](../../../sources/bibliography.md#s8019)。
+- **英伟达如今出售整座 [AI 工厂](../../glossary.md#ai-factory)：** 包括 DGX SuperPOD、Vera Rubin DSX 参考设计、Omniverse DSX 数字孪生以及 Mission Control 软件，2027 年起还有内装七个 Vera Rubin 机架的集装箱式 DSX POD [[S396]](../../../sources/bibliography.md#s396)[[S8017]](../../../sources/bibliography.md#s8017)[[S8019]](../../../sources/bibliography.md#s8019)[[S91017]](../../../sources/bibliography.md#s91017)。
 - **弱点与最强挑战者：** 72 颗 GPU 的机架是一个巨大的故障域，并被锁定在英伟达的物料清单（BOM）上。AMD 的 Helios 机架（72 颗 MI455X、31 TB [HBM4](../../glossary.md#hbm4)，约为 Vera Rubin [HBM](../../glossary.md#hbm) 容量的 1.5 倍）约从 2026 年第三季度末开始出货；谷歌（Google）的 TPU pod 可扩展至 9,216 颗芯片 [[S90021]](../../../sources/bibliography.md#s90021)[[S90020]](../../../sources/bibliography.md#s90020)[[S350]](../../../sources/bibliography.md#s350)。
 
 ![英伟达各代系统最大功耗柱状图：DGX-1 为 3.2 kW（2016），DGX-2 为 10 kW，DGX A100 为 6.5 kW，DGX H100 为 10.2 kW，DGX B200 为 14.3 kW；随后进入机架级：GB200 NVL72 约 120 kW，GB300 NVL72 约 132 kW，Vera Rubin NVL72 约 190-230 kW，Rubin Ultra Kyber 机架约 600 kW，约为 DGX-1 的 190 倍。](../../../assets/charts/08-kw-per-rack-by-generation.svg)
@@ -89,7 +89,7 @@ mindmap
 | Q4 | 优势来源？ | 将芯片、NVLink、供电与散热整合进每年一代的机架设计，并有一个围绕该设计进行制造的 ODM 生态 [[S3014]](../../../sources/bibliography.md#s3014) | [历史与构建过程](history-and-how-built.md) |
 | Q5 | 最强挑战者？ | AMD Helios 机架（72 颗 MI455X、31 TB HBM4），2026 年下半年起供货；谷歌 TPU pod 达 9,216 颗芯片 [[S90021]](../../../sources/bibliography.md#s90021)[[S350]](../../../sources/bibliography.md#s350) | [竞争](competition.md) |
 | Q6 | 复制成本？ | 需要数年时间和数十亿美元：AMD 为 ZT Systems 的机架设计团队支付了 $4.9B [[S8527]](../../../sources/bibliography.md#s8527) | [历史与构建过程](history-and-how-built.md) |
-| Q7 | 路线图？ | Vera Rubin 已出货（Q3 FY2027 约 $20B），2026 年第四季度上量；Kyber NVL144（约 600 kW）定于 2027 年下半年（有推迟的报道）；800 V 直流机柜排于 2027 年落地；轨道机架 Kyber Galaxy 自 2027 年起 🔴 [[S90009]](../../../sources/bibliography.md#s90009)[[S305]](../../../sources/bibliography.md#s305)[[S309]](../../../sources/bibliography.md#s309)[[S90063]](../../../sources/bibliography.md#s90063)[[S91001]](../../../sources/bibliography.md#s91001)[[S91017]](../../../sources/bibliography.md#s91017) | [路线图](roadmap.md) |
+| Q7 | 路线图？ | Vera Rubin 已全面量产（Q3 FY2027 约 $20B，目前每月超过 1,000 个机架）；Kyber NVL144（约 600 kW）定于 2027 年下半年（有推迟的报道）；800 V 直流机柜排于 2027 年落地；轨道机架 Kyber Galaxy 首次发射预计在 2027 年第四季度 🔴 [[S91001]](../../../sources/bibliography.md#s91001)[[S91017]](../../../sources/bibliography.md#s91017)[[S92056]](../../../sources/bibliography.md#s92056)[[S305]](../../../sources/bibliography.md#s305)[[S309]](../../../sources/bibliography.md#s309)[[S90063]](../../../sources/bibliography.md#s90063) | [路线图](roadmap.md) |
 | Q8 | 价值池与并购？ | 在 $50–60B 的 1 吉瓦工厂中英伟达约占 $35B；ODM 利润率约 2–3%；其余归电力、散热与设施供应商 [[S398]](../../../sources/bibliography.md#s398)[[S332]](../../../sources/bibliography.md#s332) | [价值链与企业发展](value-chain-and-corp-dev.md) |
 
 ## 本层页面
@@ -149,10 +149,10 @@ mindmap
 - [**S8017**](../../../sources/bibliography.md#s8017) NVIDIA Newsroom, *NVIDIA Releases Vera Rubin DSX AI Factory Reference Design and Omniverse DSX Digital Twin Blueprint With Broad Industry Support*, 2026-03. [Link](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Releases-Vera-Rubin-DSX-AI-Factory-Reference-Design-and-Omniverse-DSX-Digital-Twin-Blueprint-With-Broad-Industry-Support/default.aspx)
 - [**S8019**](../../../sources/bibliography.md#s8019) NVIDIA Blog, *New NVIDIA Software for Blackwell Infrastructure Runs AI Factories at Light Speed (Mission Control)*, 2025-03-18. [Link](https://blogs.nvidia.com/blog/mission-control-software)
 - [**S8527**](../../../sources/bibliography.md#s8527) AMD Investor Relations, *AMD completes acquisition of ZT Systems*, 2025-03-31. [Link](https://ir.amd.com/news-events/press-releases/detail/1240/amd-completes-acquisition-of-zt-systems)
-- [**S90009**](../../../sources/bibliography.md#s90009) GamesBeat, *Nvidia Vera Rubin ramps into full production for fall launch*, 2026. [Link](https://gamesbeat.com/nvidia-vera-rubin-ramps-into-full-production-for-fall-launch-again/)
 - [**S90020**](../../../sources/bibliography.md#s90020) Shacknews, *AMD Helios AI rack system on track for initial shipments in Q3 2026*, 2026. [Link](https://www.shacknews.com/article/150249/amd-helios-ai-system-shipping-q3-2026)
 - [**S90021**](../../../sources/bibliography.md#s90021) Igor's Lab, *AMD Helios in production: MI455X, EPYC Venice and OpenAI challenge Nvidia AI racks*, 2026. [Link](https://www.igorslab.de/en/amd-helios-in-production-mi455x-epyc-venice-openai-challenge-nvidia-ai-racks/)
 - [**S90061**](../../../sources/bibliography.md#s90061) DatacenterDynamics, *NVIDIA prepares data center industry for 1MW racks and 800 volt DC power architectures*, 2025-10. [Link](https://www.datacenterdynamics.com/en/news/nvidia-prepares-data-center-industry-for-1mw-racks-and-800-volt-dc-power-architectures/)
 - [**S90063**](../../../sources/bibliography.md#s90063) Converge Digest, *The megawatt shift: NVIDIA's 800 VDC strategy*, 2026. [Link](https://convergedigest.com/the-megawatt-shift-nvidias-800-vdc-strategy/)
 - [**S91001**](../../../sources/bibliography.md#s91001) NVIDIA Newsroom, *NVIDIA Announces Financial Results for Third Quarter Fiscal 2027*, 2026-11-17. [Link](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027)
 - [**S91017**](../../../sources/bibliography.md#s91017) NVIDIA Blog, *NVIDIA's Ian Buck: America's AI Factories Are Being Built at Home and Headed to Orbit*, 2026-12-01. [Link](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/)
+- [**S92056**](../../../sources/bibliography.md#s92056) Yahoo Finance, *NVIDIA CEO's year-end letter to employees (report)*, 2026-12-21. [Link](https://finance.yahoo.com/technology/ai/articles/jensen-huang-end-letter-promises-150851586.html)

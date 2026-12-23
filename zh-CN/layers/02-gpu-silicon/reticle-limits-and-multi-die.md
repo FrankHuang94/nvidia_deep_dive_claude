@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页为英文原文的简体中文参考译文，仅供参考；如有出入，以[英文原文](../../../layers/02-gpu-silicon/reticle-limits-and-multi-die.md "English original")为准。
 
-<sub>第 02 层 · GPU 芯片 · 858 mm² 之墙、良率经济学、NV-HBI 与 AMD 的芯粒替代方案 · 约 7 分钟阅读 · 最后核实：2026-12-03</sub>
+<sub>第 02 层 · GPU 芯片 · 858 mm² 之墙、良率经济学、NV-HBI 与 AMD 的芯粒替代方案 · 约 7 分钟阅读 · 最后核实：2026-12-23</sub>
 
 ## ⚡ 要点速览
 
@@ -53,7 +53,7 @@
 |---|---|---|---|---|---|
 | 英伟达 B200（2024） | 2 × 约 800 mm²（估计） | 台积电 4NP | 208B | NV-HBI，10 TB/s | 8 个 HBM3E 堆栈 [[S35014]](../../../sources/bibliography.md#s35014)[[S358]](../../../sources/bibliography.md#s358) |
 | 英伟达 Rubin（2026） | 2 颗光罩尺寸裸片 | 台积电 3 nm 级 | 336B | NV-HBI，未披露 | 8 个 HBM4，288 GB [[S100]](../../../sources/bibliography.md#s100)[[S106]](../../../sources/bibliography.md#s106) |
-| 英伟达 Rubin Ultra（2027 年下半年） | 4 颗 🟢，有报道称改为双裸片版本 🟡 | 3 nm 级（据报道） | 未披露 | 未披露 | 16 个 HBM4E，约 1 TB [[S35018]](../../../sources/bibliography.md#s35018)[[S509]](../../../sources/bibliography.md#s509) |
+| 英伟达 Rubin Ultra（2027 年下半年） | 4 颗 🟢，有报道称改为双裸片版本 🟡 | 3 nm 级（据报道） | 未披露 | 未披露 | 16 个 HBM4E，约 1 TB；有报道称改用 8 层 HBM4 🟡 [[S35018]](../../../sources/bibliography.md#s35018)[[S509]](../../../sources/bibliography.md#s509)[[S92085]](../../../sources/bibliography.md#s92085) |
 | AMD MI355X（2025） | 8 颗 XCD 位于 2 颗 I/O 裸片之上 | N3P + N6 | 185B | 3D 堆叠 + Infinity Fabric | 288 GB HBM3E [[S2019]](../../../sources/bibliography.md#s2019)[[S143]](../../../sources/bibliography.md#s143) |
 | AMD MI455X（2026） | 芯粒，计算部分采用 N2（据报道） | N2 + N3 | 320B（据报道） | 未披露 | 432 GB HBM4 [[S144]](../../../sources/bibliography.md#s144)[[S145]](../../../sources/bibliography.md#s145) |
 
@@ -72,7 +72,7 @@ TrendForce 于 2026 年 4 月报道称，受先进封装产能限制，四裸片
 采用；SemiAnalysis（2026 年 6 月）则描述了一个性能约为原方案一半的
 双裸片替代方案 🟡 [[S509]](../../../sources/bibliography.md#s509)[[S2018]](../../../sources/bibliography.md#s2018)。7 月，SemiAnalysis 还报道称，由于中板（midplane）
 可制造性问题，Kyber 推迟至 2028 年 🟡 [[S507]](../../../sources/bibliography.md#s507)；英伟达回应称其路线图不变 [[S508]](../../../sources/bibliography.md#s508)。在 GTC DC（2026 年 12 月 1 日）上，
-英伟达展示的 Kyber Galaxy 是轨道用 Vera Rubin 机架，而非 144 封装的 Kyber；Q3 财报电话会则重申 Rubin Ultra 定于 2027 年；两者都未回答裸片数量问题 [[S90047]](../../../sources/bibliography.md#s90047)[[S91017]](../../../sources/bibliography.md#s91017)[[S91018]](../../../sources/bibliography.md#s91018)[[S91004]](../../../sources/bibliography.md#s91004)。跟踪表见[路线图](roadmap.md)。
+英伟达展示的 Kyber Galaxy 是轨道用 Vera Rubin 机架，而非 144 封装的 Kyber；Q3 财报电话会则重申 Rubin Ultra 定于 2027 年；两者都未回答裸片数量问题 [[S90047]](../../../sources/bibliography.md#s90047)[[S91017]](../../../sources/bibliography.md#s91017)[[S91018]](../../../sources/bibliography.md#s91018)[[S91004]](../../../sources/bibliography.md#s91004)。摩根大通（JPMorgan）的模型也按双裸片计算 🟡 [[S92262]](../../../sources/bibliography.md#s92262)。跟踪表见[路线图](roadmap.md)。
 
 </details>
 
@@ -120,3 +120,5 @@ TrendForce 于 2026 年 4 月报道称，受先进封装产能限制，四裸片
 - [**S91004**](../../../sources/bibliography.md#s91004) Yahoo Finance, *NVIDIA (NVDA) Q3 2027 Earnings Call Transcript*, 2026-11-18. [Link](https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-q3-2027-earnings-152811353.html)
 - [**S91017**](../../../sources/bibliography.md#s91017) NVIDIA Blog, *NVIDIA's Ian Buck: America's AI Factories Are Being Built at Home and Headed to Orbit*, 2026-12-01. [Link](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/)
 - [**S91018**](../../../sources/bibliography.md#s91018) Yahoo Finance, *Nvidia debuts space-based AI server for orbital data centers designed with SpaceX*, 2026-12-01. [Link](https://finance.yahoo.com/technology/article/nvidia-debuts-space-based-ai-server-for-orbital-data-centers-at-gtc-dc-event-100000888.html)
+- [**S92085**](../../../sources/bibliography.md#s92085) TrendForce, *NVIDIA's Memory Shake-Up: Rubin Ultra Rethinks 12-Hi HBM4E for 8-Hi HBM4*, 2026-10-27. [Link](https://www.trendforce.com/news/2026/10/27/news-nvidias-memory-shake-up-rubin-ultra-rethinks-12-hi-hbm4e-for-8-hi-hbm4-rubin-gpu-bandwidth-cut-13/)
+- [**S92262**](../../../sources/bibliography.md#s92262) vlsi.kr, *JPMorgan cuts CoWoS demand estimates through 2028 (summary)*, 2026-12. [Link](https://www.vlsi.kr/en/jpmorgan-cowos-demand-cut-2028-en/)

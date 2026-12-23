@@ -1,6 +1,6 @@
 # Systems, racks and AI factories: History and how NVIDIA built it
 
-<sub>Layer 08 · Systems, racks and AI factories · ~11 min read · Last verified: 2026-12-03</sub>
+<sub>Layer 08 · Systems, racks and AI factories · ~11 min read · Last verified: 2026-12-23</sub>
 
 ## ⚡ The Executive Take
 
@@ -43,7 +43,7 @@ timeline
 | 2024-10 | Contribute the NVL72 design to OCP | Seeds a compatible supply chain | [[S5001]](../../sources/bibliography.md#s5001)[[S336]](../../sources/bibliography.md#s336) |
 | 2025-05 | 800 V DC power architecture | Prepares sites for ~600 kW–1 MW racks | [[S33019]](../../sources/bibliography.md#s33019)[[S90061]](../../sources/bibliography.md#s90061) |
 | 2026-03 | Vera Rubin POD, Kyber, Groq 3 LPX rack | Sells a 40-rack "AI factory" unit | [[S511]](../../sources/bibliography.md#s511)[[S90003]](../../sources/bibliography.md#s90003) |
-| 2026-12 | Kyber Galaxy: a Vera Rubin rack for orbital data centers, designed with SpaceX | Extends the rack design beyond Earth; launches planned from 2027 🔴 | [[S91017]](../../sources/bibliography.md#s91017)[[S91018]](../../sources/bibliography.md#s91018) |
+| 2026-12 | Kyber Galaxy, a Vera Rubin rack for orbital data centers designed with SpaceX, and DSX POD, seven Vera Rubin racks in a container | Extends the rack design to orbit (first launch expected Q4 2027 🔴) and to prefabricated sites (deliveries 2027) | [[S91017]](../../sources/bibliography.md#s91017)[[S91018]](../../sources/bibliography.md#s91018)[[S92056]](../../sources/bibliography.md#s92056) |
 
 > [!TIP]
 > **Worked example — what changed between a DGX-1 and an NVL72.** A DGX-1 drew 3.2 kW for 8 GPUs (0.4 kW per GPU) at $129,000, or ~$16,000 per GPU [[S310]](../../sources/bibliography.md#s310). A GB200 NVL72 draws ~120 kW for 72 GPUs (~1.7 kW per GPU) at ~$3.0M (Est., HSBC), ~$42,000 per GPU [[S336]](../../sources/bibliography.md#s336)[[S326]](../../sources/bibliography.md#s326). Power per GPU rose ~4× and price per GPU ~2.6×. The unit of purchase grew ~23× in dollars, and at that size cooling, power and cabling became NVIDIA's design problem, not the OEM's.
@@ -60,7 +60,7 @@ January 2025 reports said the first GB200 NVL72 racks overheated and had chip-to
 **[Q4 · Source of advantage]** NVIDIA's lead in this layer rests on three things that reinforce each other:
 
 1. **System integration.** NVIDIA specifies trays, copper spine, power shelves and cooling loops; ODMs build to that design. A Vera Rubin NVL72 holds 72 Rubin GPUs, 36 Vera CPUs and 36 [NVLink](../../glossary.md#nvlink) switch chips, all NVIDIA silicon [[S102]](../../sources/bibliography.md#s102)[[S332]](../../sources/bibliography.md#s332).
-2. **Supply-chain orchestration.** NVIDIA's supply and capacity commitments rose from $279B in mid-2026 to $390B at Q3 FY2027, mainly multiyear memory procurement 🟡 [[S407]](../../sources/bibliography.md#s407)[[S91005]](../../sources/bibliography.md#s91005)[[S91006]](../../sources/bibliography.md#s91006). It allocates scarce [CoWoS](../../glossary.md#cowos)-built GPUs across ODMs such as Foxconn (~40% of AI servers) [[S3014]](../../sources/bibliography.md#s3014). ~20 partners built 800 V DC parts to its roadmap [[S90061]](../../sources/bibliography.md#s90061).
+2. **Supply-chain orchestration.** NVIDIA's supply and capacity commitments rose from $279B in mid-2026 to $390B at Q3 FY2027, mainly memory and manufacturing capacity 🟢 [[S407]](../../sources/bibliography.md#s407)[[S92002]](../../sources/bibliography.md#s92002)[[S92003]](../../sources/bibliography.md#s92003). It allocates scarce [CoWoS](../../glossary.md#cowos)-built GPUs across ODMs such as Foxconn (~40% of AI servers) [[S3014]](../../sources/bibliography.md#s3014). ~20 partners built 800 V DC parts to its roadmap [[S90061]](../../sources/bibliography.md#s90061).
 3. **Co-designed networking.** Owning NVLink, NICs and switches lets NVIDIA tune rack and cluster together. Networking revenue topped a record $21B in Q3 FY2027 (call) [[S91004]](../../sources/bibliography.md#s91004)[[S464]](../../sources/bibliography.md#s464).
 
 Raw technology is *not* the moat: Helios matches or beats Vera Rubin NVL72 on paper [[S344]](../../sources/bibliography.md#s344). Speed of execution is: NVIDIA ships a new rack generation roughly every year [[S500]](../../sources/bibliography.md#s500).
@@ -78,7 +78,7 @@ Raw technology is *not* the moat: Helios matches or beats Vera Rubin NVL72 on pa
 |---|---|---|---|---|
 | Has competitive accelerators, CPUs and NICs (AMD-like) | 2–3 years | $2–4B | Hundreds to low thousands of system, thermal, power and signal engineers, plus an ODM | ZT net ~$2B; Helios ~2 years after the deal [[S5527]](../../sources/bibliography.md#s5527)[[S90020]](../../sources/bibliography.md#s90020) |
 | Has an accelerator but no scale-up fabric or rack team | 4–5 years | $5–10B | As above, plus switch silicon | Needs a scale-up switch first [[S5524]](../../sources/bibliography.md#s5524) |
-| Wants NVIDIA's annual cadence and supply reach | Not near term | $100B+ of commitments | Hundreds of suppliers | NVIDIA holds $390B 🟡 [[S91005]](../../sources/bibliography.md#s91005) |
+| Wants NVIDIA's annual cadence and supply reach | Not near term | $100B+ of commitments | Hundreds of suppliers | NVIDIA holds $390B 🟢 [[S92002]](../../sources/bibliography.md#s92002) |
 
 <sub>All estimates are 🔴 repo analysis built on the cited facts.</sub>
 
@@ -144,7 +144,8 @@ Raw technology is *not* the moat: Helios matches or beats Vera Rubin NVL72 on pa
 - [**S90020**](../../sources/bibliography.md#s90020) Shacknews, *AMD Helios AI rack system on track for initial shipments in Q3 2026*, 2026. [Link](https://www.shacknews.com/article/150249/amd-helios-ai-system-shipping-q3-2026)
 - [**S90061**](../../sources/bibliography.md#s90061) DatacenterDynamics, *NVIDIA prepares data center industry for 1MW racks and 800 volt DC power architectures*, 2025-10. [Link](https://www.datacenterdynamics.com/en/news/nvidia-prepares-data-center-industry-for-1mw-racks-and-800-volt-dc-power-architectures/)
 - [**S91004**](../../sources/bibliography.md#s91004) Yahoo Finance, *NVIDIA (NVDA) Q3 2027 Earnings Call Transcript*, 2026-11-18. [Link](https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-q3-2027-earnings-152811353.html)
-- [**S91005**](../../sources/bibliography.md#s91005) Carrying Value (Substack), *Nvidia's Quarter: A First Read, While We Wait for the 10-Q*, 2026-11-18. [Link](https://carryingvalue.substack.com/p/nvidias-quarter-a-first-read-while)
-- [**S91006**](../../sources/bibliography.md#s91006) BigGo Finance, *NVIDIA Q3 FY2027 Earnings: $115.8B Revenue and Guidance (summary of call)*, 2026-11-17. [Link](https://finance.biggo.com/news/US_NVDA_2026-11-17)
 - [**S91017**](../../sources/bibliography.md#s91017) NVIDIA Blog, *NVIDIA's Ian Buck: America's AI Factories Are Being Built at Home and Headed to Orbit*, 2026-12-01. [Link](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/)
 - [**S91018**](../../sources/bibliography.md#s91018) Yahoo Finance, *Nvidia debuts space-based AI server for orbital data centers designed with SpaceX*, 2026-12-01. [Link](https://finance.yahoo.com/technology/article/nvidia-debuts-space-based-ai-server-for-orbital-data-centers-at-gtc-dc-event-100000888.html)
+- [**S92002**](../../sources/bibliography.md#s92002) U.S. SEC (EDGAR), *NVIDIA Form 10-Q for the quarter ended October 25, 2026 (Q3 FY2027)*, 2026-12-09. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm)
+- [**S92003**](../../sources/bibliography.md#s92003) U.S. SEC (EDGAR), *NVIDIA 10-Q Q3 FY2027 - Note: Commitments and Contingencies (XBRL page R17)*, 2026-12-09. [Link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/R17.htm)
+- [**S92056**](../../sources/bibliography.md#s92056) Yahoo Finance, *NVIDIA CEO's year-end letter to employees (report)*, 2026-12-21. [Link](https://finance.yahoo.com/technology/ai/articles/jensen-huang-end-letter-promises-150851586.html)
