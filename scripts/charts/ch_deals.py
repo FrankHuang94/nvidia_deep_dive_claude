@@ -75,7 +75,7 @@ def deals_timeline_by_layer():
     ypos = {k: len(order) - 1 - i for i, k in enumerate(order)}
     rng = np.random.default_rng(7)
     df["yj"] = [ypos[k] + rng.uniform(-0.28, 0.28) for k in df.layer]
-    for a, lo, hi in ((axl, 1999.5, 2014.5), (ax, 2018.8, 2028.6)):
+    for a, lo, hi in ((axl, 1999.5, 2014.5), (ax, 2018.8, 2029.3)):
         sub = df[(df.t >= lo) & (df.t <= hi)]
         for typ, st in TYPE_STYLE.items():
             s = sub[sub.deal_type == typ]
@@ -91,7 +91,7 @@ def deals_timeline_by_layer():
             a.scatter(unk.t, unk.yj, s=26, facecolor="#FFFFFF", edgecolor=st["color"], lw=1.3, marker=marker, zorder=2)
         a.set_xlim(lo, hi)
         a.grid(axis="x", color=INK["grid"], lw=0.6)
-    ax.spines["bottom"].set_bounds(2018.8, 2026.6)
+    ax.spines["bottom"].set_bounds(2018.8, 2027.0)
     axl.set_xticks([2000, 2005, 2010])
     ax.set_xticks(range(2019, 2027))
     axl.set_yticks([ypos[k] for k in order])
@@ -111,7 +111,8 @@ def deals_timeline_by_layer():
         r = df[df.counterparty == name].iloc[0]
         ax.annotate(txt, (r.t, r.yj), xytext=(dx, dy), textcoords="offset points", fontsize=8, color=INK["title"],
                     arrowprops=dict(arrowstyle="-", color=INK["muted"], lw=0.6))
-    margin = [("Intel", "Intel $5B", 0.0), ("Synopsys", "Synopsys $2B", 0.0), ("Groq", "Groq licence ~$20B", 0.0),
+    margin = [("Intel", "Intel $5B", 0.0), ("Synopsys", "Synopsys $2B", 0.0), ("Groq", "Groq licence ~$20B", 0.22),
+              ("Poolside (licence and hire)", "Poolside licence ~$6.6B", -0.22),
               ("CoreWeave capacity backstop", "CoreWeave backstop $6.3B", 0.25), ("CoreWeave (2026)", "CoreWeave $2B", -0.2),
               ("Anthropic", "Anthropic ≤$10B", 0.42), ("OpenAI (10 GW letter of intent)", "OpenAI LOI ≤$100B", 0.0),
               ("OpenAI (2026 round)", "OpenAI ~$30B (2026)", -0.42)]
@@ -120,7 +121,7 @@ def deals_timeline_by_layer():
         if r.empty:
             continue
         r = r.iloc[0]
-        ax.annotate(txt, (r.t, r.yj), xytext=(2026.72, ypos[r.layer] + off), textcoords="data", fontsize=8,
+        ax.annotate(txt, (r.t, r.yj), xytext=(2027.15, ypos[r.layer] + off), textcoords="data", fontsize=8,
                     color=INK["title"], va="center", arrowprops=dict(arrowstyle="-", color=INK["muted"], lw=0.6))
     for name, (dx, dy) in {"PortalPlayer": (2, 8), "Icera": (-30, -14), "3dfx Interactive (graphics assets)": (-4, -14)}.items():
         r = df[df.counterparty == name].iloc[0]

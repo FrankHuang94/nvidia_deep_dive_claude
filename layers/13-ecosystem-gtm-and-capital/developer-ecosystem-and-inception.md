@@ -11,7 +11,7 @@
 - **NVentures is the equity arm, and it sped up:** ~30 deals in 2025 against 1 in 2022; NVIDIA as a whole joined ~67 venture rounds in 2025 vs 54 in 2024 (PitchBook via press) 🟡 [[S13029]](../../sources/bibliography.md#s13029).
 - **Bear case:** frameworks such as [PyTorch](../../glossary.md#pytorch), [Triton](../../glossary.md#triton) and Mojo abstract CUDA away. Qualcomm closed its ~$3.9B all-stock Modular acquisition in July 2026 to own such a stack [[S9511]](../../sources/bibliography.md#s9511)[[S90057]](../../sources/bibliography.md#s90057).
 
-![Line chart of NVIDIA-stated CUDA developers: about 1M around 2018 (estimate), 2M in 2020, 3M in March 2022, 4M in May 2023, 5M in June 2024, 5.9M in February 2025 and about 6M at GTC 2025 and again at GTC 2026 — a plateau in the rounded headline figure.](../../assets/charts/09-cuda-developers-over-time.svg)
+![Line chart of NVIDIA-stated CUDA developers: about 1M around 2018 (estimate), 2M in 2020, 3M in March 2022, 4M in May 2023, 5M in June 2024, 5.9M in February 2025 and about 6M at GTC 2025 and again at GTC in March 2026, then 11M at GTC DC in December 2026. NVIDIA did not say whether the definition changed.](../../assets/charts/09-cuda-developers-over-time.svg)
 
 ## How the developer flywheel works
 

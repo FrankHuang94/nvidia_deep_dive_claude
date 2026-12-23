@@ -2915,7 +2915,7 @@ z
    </g>
   </g>
   <g id="text_36">
-   <!-- Source: data from TrendForce, Morgan Stanley via trade press, TSMC [S379] [S378]; chart by repo · As of 2026-12-03 -->
+   <!-- Source: data from TrendForce, Morgan Stanley via trade press, TSMC [S379] [S378]; chart by repo · As of 2026-12-23 -->
    <g style="fill: #898781" transform="translate(9.936 424.846078) scale(0.082 -0.082)">
     <defs>
      <path id="DejaVuSans-29" d="M 628 4666 
@@ -3144,7 +3144,7 @@ z
     <use xlink:href="#DejaVuSans-14" transform="translate(5574.875 0)"/>
     <use xlink:href="#DejaVuSans-15" transform="translate(5638.5 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(5702.125 0)"/>
-    <use xlink:href="#DejaVuSans-13" transform="translate(5738.203125 0)"/>
+    <use xlink:href="#DejaVuSans-15" transform="translate(5738.203125 0)"/>
     <use xlink:href="#DejaVuSans-16" transform="translate(5801.828125 0)"/>
    </g>
   </g>

@@ -2703,7 +2703,7 @@ z
    </g>
   </g>
   <g id="text_21">
-   <!-- Source: data from repo Est.; HSBC, Morgan Stanley, listings [S266] [S326] [S7531] [S7532] [S264] [S332] …; chart by repo · As of 2026-12-03 -->
+   <!-- Source: data from repo Est.; HSBC, Morgan Stanley, listings [S266] [S326] [S7531] [S7532] [S264] [S332] …; chart by repo · As of 2026-12-23 -->
    <g style="fill: #898781" transform="translate(8.8128 410.618878) scale(0.082 -0.082)">
     <defs>
      <path id="DejaVuSans-1d" d="M 750 794 
@@ -2953,7 +2953,7 @@ z
     <use xlink:href="#DejaVuSans-14" transform="translate(6824.96875 0)"/>
     <use xlink:href="#DejaVuSans-15" transform="translate(6888.59375 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(6952.21875 0)"/>
-    <use xlink:href="#DejaVuSans-13" transform="translate(6988.296875 0)"/>
+    <use xlink:href="#DejaVuSans-15" transform="translate(6988.296875 0)"/>
     <use xlink:href="#DejaVuSans-16" transform="translate(7051.921875 0)"/>
    </g>
   </g>

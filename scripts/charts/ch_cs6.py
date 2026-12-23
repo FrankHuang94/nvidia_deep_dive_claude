@@ -25,21 +25,21 @@ def cs6_china_revenue_share():
     hq = fy[fy.basis == "headquarters"].sort_values("period_end")
     c = Chart(
         id="CS6-china-revenue-share",
-        title="China fell from ~26% of NVIDIA revenue (FY2022) to ~9% (FY2026) and 6–8% in FY2027",
+        title="China fell from ~26% of NVIDIA revenue (FY2022) to ~9% (FY2026) and 6–10% in FY2027",
         subtitle="China incl. Hong Kong as % of total revenue; left: fiscal years (two reporting bases); "
                  "right: quarters, customer-HQ basis (hatched = secondary reading of the 10-Q)",
         alt=("Two-panel chart of China's share of NVIDIA revenue. Left, by fiscal year on the old billing "
              "basis: 23.9% FY2019, 25.0% FY2020, 23.3% FY2021, 26.4% FY2022, 21.4% FY2023, 16.9% FY2024, "
              "13.1% FY2025; on the new customer-headquarters basis: 20.2% FY2024, 19.2% FY2025 ($25.0B, the "
              "dollar peak) and 9.1% FY2026 ($19.7B). Right, by quarter on the headquarters basis: 21.9% in "
-             "Q1 FY2026, 8.6% in Q2 FY2026 after the H20 licence requirement, 5.6% in Q1 FY2027 and 8.2% in "
-             "Q2 FY2027 (all platforms, including gaming)."),
+             "Q1 FY2026, 8.6% in Q2 FY2026 after the H20 licence requirement, 5.2% in Q3 FY2026, 5.6% in Q1 "
+             "FY2027, 8.2% in Q2 FY2027 and 9.5% ($11.05B) in Q3 FY2027 (all platforms, including gaming)."),
         data=["cs6_china_revenue.csv"],
         chapters=CH,
         source="NVIDIA 10-K and 10-Q geographic revenue notes",
         source_ids=sources_of(df),
     )
-    fig, axes = c.figure_grid(1, 2, width=11.5, height=6.0, gridspec_kw={"width_ratios": [2.3, 1]})
+    fig, axes = c.figure_grid(1, 2, width=11.5, height=6.0, gridspec_kw={"width_ratios": [1.9, 1.25]})
     ax, axq = axes
     xs_all = ["FY2019", "FY2020", "FY2021", "FY2022", "FY2023", "FY2024", "FY2025", "FY2026"]
     pos = {p: i for i, p in enumerate(xs_all)}
@@ -66,7 +66,7 @@ def cs6_china_revenue_share():
     ax.set_ylabel("China share of NVIDIA revenue (%)")
     ax.legend(loc="lower left", fontsize=8.5)
     qq = q.sort_values("period_end")
-    labels = ["Q1 FY26", "Q2 FY26", "Q1 FY27", "Q2 FY27"]
+    labels = [f"{x[:2]}\n{x[2:]}" for x in qq.period]
     bars = axq.bar(range(len(qq)), qq.china_share_pct, color=NV, width=0.62)
     for b, (_, r) in zip(bars, qq.iterrows()):
         if r.confidence != "confirmed":

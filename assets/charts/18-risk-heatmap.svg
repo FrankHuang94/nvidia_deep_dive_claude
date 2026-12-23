@@ -4209,7 +4209,7 @@ z
    </g>
   </g>
   <g id="text_87">
-   <!-- Source: data from repo scoring of cited evidence (see data/x18_risks.csv) [S18027] [S90069] [S2516] [S407] [S90072] [S379]; chart by repo · As of 2026-12-03 -->
+   <!-- Source: data from repo scoring of cited evidence (see data/x18_risks.csv) [S18027] [S90069] [S2516] [S407] [S90072] [S379]; chart by repo · As of 2026-12-23 -->
    <g style="fill: #898781" transform="translate(10.8864 467.527678) scale(0.082 -0.082)">
     <defs>
      <path id="DejaVuSans-1d" d="M 750 794 
@@ -4428,7 +4428,7 @@ z
     <use xlink:href="#DejaVuSans-14" transform="translate(7718.1875 0)"/>
     <use xlink:href="#DejaVuSans-15" transform="translate(7781.8125 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(7845.4375 0)"/>
-    <use xlink:href="#DejaVuSans-13" transform="translate(7881.515625 0)"/>
+    <use xlink:href="#DejaVuSans-15" transform="translate(7881.515625 0)"/>
     <use xlink:href="#DejaVuSans-16" transform="translate(7945.140625 0)"/>
    </g>
   </g>

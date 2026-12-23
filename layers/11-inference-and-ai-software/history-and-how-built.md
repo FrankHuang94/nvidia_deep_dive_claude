@@ -85,7 +85,7 @@ Three sources compound. **Software on fixed silicon:** the same GB300 NVL72 went
 > [!TIP]
 > **Worked example — AMD's catch-up bill.** After SemiAnalysis's December 2024 [ROCm](../../glossary.md#rocm) critique, AMD went into "wartime mode" on software [[S9537]](../../sources/bibliography.md#s9537), adding Brium, the Untether AI team and MK1 to Silo AI ($665M) [[S9506]](../../sources/bibliography.md#s9506)[[S9507]](../../sources/bibliography.md#s9507)[[S9509]](../../sources/bibliography.md#s9509). By April 2026 MI355X matched B200 on MLPerf Llama 2 70B (12,935 vs 12,994 tokens/s per GPU) [[S602]](../../sources/bibliography.md#s602), yet trailed by up to 5× at 150 tokens/s per user on [agentic](../../glossary.md#agentic-ai) serving [[S636]](../../sources/bibliography.md#s636). Per-chip parity took ~16 months; rack-scale parity is still open.
 
-![Horizontal stacked bar chart of 83 NVIDIA deals by layer: layer 13 (labs and ecosystem) has 25 deals, almost all equity stakes; layer 12 (orchestration and cloud) has 18 mixing tuck-ins like Run:ai with neocloud stakes; layer 11 (inference software) has 11, mostly acquisitions; silicon, CPU and networking layers have few but large deals (Mellanox, Arm, Intel).](../../assets/charts/13-deals-count-by-layer.svg)
+![Horizontal stacked bar chart of 87 NVIDIA deals by layer: layer 13 (labs and ecosystem) has 27 deals, almost all equity stakes; layer 12 (orchestration and cloud) has 18 mixing tuck-ins like Run:ai with neocloud stakes; layer 11 (inference software) has 12, mostly acquisitions; silicon, CPU and networking layers have few but large deals (Mellanox, Arm, Intel).](../../assets/charts/13-deals-count-by-layer.svg)
 
 ## Counterfactuals — what if NVIDIA hadn't…
 

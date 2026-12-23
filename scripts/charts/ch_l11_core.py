@@ -218,7 +218,7 @@ def l11_inference_share_of_dc_revenue():
     sh = load(SHARE)
     ttm = q.set_index("period").ttm
     bars = [("TTM to Q4 FY2024\n(= FY2024)", "Q4FY24", True), ("TTM to Q2 FY2025", "Q2FY25", True),
-            ("FY2025", "Q4FY25", False), ("FY2026", "Q4FY26", False), ("TTM to Q2 FY2027", "Q2FY27", False)]
+            ("FY2025", "Q4FY25", False), ("FY2026", "Q4FY26", False), ("TTM to Q3 FY2027", "Q3FY27", False)]
     rows = []
     for label, per, disclosed in bars:
         total = float(ttm[per])
@@ -234,7 +234,7 @@ def l11_inference_share_of_dc_revenue():
     fin = load(FIN)
     fin_ids = sources_of(fin[(fin.metric == "revenue_data_center") & fin.period.isin(
         ["Q1FY24", "Q2FY24", "Q3FY24", "Q4FY24", "Q1FY25", "Q2FY25", "Q3FY25", "Q4FY25", "Q1FY26", "Q2FY26", "Q3FY26",
-         "Q4FY26", "Q1FY27", "Q2FY27"])])
+         "Q4FY26", "Q1FY27", "Q2FY27", "Q3FY27"])])
     c = Chart(
         id="11-inference-share-of-dc-revenue",
         title=(f"NVIDIA last sized inference at >40% of Data Center revenue in mid-2024: ≥${inf2:.0f}B a year"),
@@ -243,7 +243,7 @@ def l11_inference_share_of_dc_revenue():
         alt=(f"Bar chart of trailing-twelve-month NVIDIA Data Center revenue. To Q4 FY2024 ${r.iloc[0].total:.1f}B, of which "
              f"about 40% (~${inf1:.0f}B) was inference by management's estimate; to Q2 FY2025 ${r.iloc[1].total:.1f}B with "
              f"more than 40% (at least ~${inf2:.0f}B) inference. Later bars, FY2025 ${r.iloc[2].total:.1f}B, FY2026 "
-             f"${r.iloc[3].total:.1f}B and the year to Q2 FY2027 ${last:.1f}B, have no disclosed split; a dotted marker shows "
+             f"${r.iloc[3].total:.1f}B and the year to Q3 FY2027 ${last:.1f}B, have no disclosed split; a dotted marker shows "
              f"what 40% would be (${last * 0.4:.0f}B for the latest year) purely for scale. Management now calls inference "
              "the main growth driver without giving a percentage."),
         data=[SHARE, FIN], chapters=["11", "14", "13"],
@@ -289,6 +289,7 @@ def l11_inference_share_of_dc_revenue():
 @register
 def l11_nemotron_total_vs_active():
     d = load(NEMO)
+    d = d[d.active_params_b.notna()].copy()  # Nemotron 3.5 Decision 8B: active count not disclosed
     d["pct"] = d.active_params_b / d.total_params_b * 100
     sparse = d[d.family != "Nemotron-4"]
     ultra = d[d.model.str.contains("Ultra")].iloc[0]

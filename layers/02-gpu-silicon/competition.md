@@ -21,7 +21,7 @@
 - **China is a separate market:** Huawei's Ascend 950 (1 PFLOPS FP8) is ~17× behind Rubin per chip but ships into
   8,192-chip SuperPoD designs [[S163]](../../sources/bibliography.md#s163)[[S90042]](../../sources/bibliography.md#s90042).
 
-![Log-log bubble chart of AI accelerators: NVIDIA Rubin (17.5 PFLOPS dense FP8, 19.2 TB/s, 288 GB) and AMD's announced MI455X (20 PFLOPS, 23.3 TB/s, 432 GB) sit far up and to the right; shipping custom ASICs - Google Ironwood, AWS Trainium3 and Microsoft Maia 200 - cluster at 2.5-5 PFLOPS and 4.9-7.4 TB/s, level with GB300 and MI355X; Huawei's Ascend 950DT and Intel Gaudi 3 trail.](../../assets/charts/15-accelerator-landscape-bubble.svg)
+![Log-log bubble chart of AI accelerators: NVIDIA Rubin (17.5 PFLOPS dense FP8, 19.2 TB/s, 288 GB) and AMD's MI455X (in production shipments since Q3 2026; 20 PFLOPS, 23.3 TB/s, 432 GB) sit far up and to the right; shipping custom ASICs - Google Ironwood, AWS Trainium3 and Microsoft Maia 200 - cluster at 2.5-5 PFLOPS and 4.9-7.4 TB/s, level with GB300 and MI355X; Huawei's Ascend 950DT and Intel Gaudi 3 trail.](../../assets/charts/15-accelerator-landscape-bubble.svg)
 
 ## The scorecard: five metrics, nine challengers
 
@@ -46,7 +46,7 @@ credit).
 > four MI455X hold 1,728 GB, leaving ~728 GB: **4.8× the room for concurrent conversations** on the same GPU
 > count. Bigger [decode](../../glossary.md#decode) batches mean more tokens per [GPU-hour](../../glossary.md#gpu-hour), AMD's best economic argument.
 
-![Horizontal bar chart of memory per accelerator: Qualcomm AI200 768 GB of LPDDR per card (announced for 2026), AMD MI455X 432 GB HBM4 (announced), NVIDIA Rubin 288 GB HBM4, Microsoft Maia 200 216 GB, Google Ironwood 192 GB, AWS Trainium3 and Huawei Ascend 950DT 144 GB, Intel Gaudi 3 128 GB, SambaNova SN40L 64 GB HBM and Cerebras WSE-3 44 GB of on-wafer SRAM; capacity leadership has passed to AMD and to LPDDR-based designs, which trade bandwidth for size.](../../assets/charts/15-memory-capacity-by-accelerator.svg)
+![Horizontal bar chart of memory per accelerator: Qualcomm AI200 768 GB of LPDDR per card (announced for 2026), AMD MI455X 432 GB HBM4, NVIDIA Rubin 288 GB HBM4, Microsoft Maia 200 216 GB, Google Ironwood 192 GB, AWS Trainium3 and Huawei Ascend 950DT 144 GB, Intel Gaudi 3 128 GB, SambaNova SN40L 64 GB HBM and Cerebras WSE-3 44 GB of on-wafer SRAM; capacity leadership has passed to AMD and to LPDDR-based designs, which trade bandwidth for size.](../../assets/charts/15-memory-capacity-by-accelerator.svg)
 
 ## Challenger by challenger
 
@@ -127,7 +127,7 @@ quadrantChart
 
 ![Heatmap of 12 competitors against NVIDIA's 12 stack layers. Google TPU is at parity or ahead in 5 of 12 layers, the most of any rival; 60% of all cells are 'behind', and 19 of 24 software and library cells are behind. Hyperscalers lead only in cloud services; Broadcom leads in Ethernet switching; Google's TPU leads on inference cost.](../../assets/charts/15-layer-competitor-heatmap.svg)
 
-![Stacked 100% bars of AI data-center silicon revenue share by vendor. NVIDIA 90% in 2023 and 87% in 2025; custom ASIC partners (Broadcom and Marvell) about 10% in 2025; AMD 1-4%. The pool grew from about $53B in 2023 to $224B in 2025 and an estimated $448B in 2026 (hatched).](../../assets/charts/15-ai-accelerator-market-share.svg)
+![Stacked 100% bars of AI data-center silicon revenue share by vendor. NVIDIA 90% in 2023 and 87% in 2025; custom ASIC partners (Broadcom and Marvell) about 10% in 2025; AMD 1-4%. The pool grew from about $53B in 2023 to $224B in 2025 and an estimated $470B in 2026 (hatched).](../../assets/charts/15-ai-accelerator-market-share.svg)
 
 > [!TIP]
 > **Worked example — what one point of share is worth.** The AI silicon pool was ~$224B in 2025 and is estimated

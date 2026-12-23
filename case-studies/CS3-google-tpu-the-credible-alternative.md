@@ -88,7 +88,7 @@ Ironwood marked a shift in emphasis. Google called it its first TPU "for the age
 
 The partner also benefited. Broadcom's AI revenue, which includes custom accelerators such as the TPU and AI Ethernet, grew from ~$3.8B in 2023 to ~$20.2B in fiscal 2025 (Est. from quarterly reports) [[S660]](../sources/bibliography.md#s660)[[S661]](../sources/bibliography.md#s661).
 
-![Two panels. Left: Broadcom quarterly AI semiconductor revenue climbs from $2.3B in fiscal Q1 2024 to $6.5B in fiscal Q4 2025, with Q1 2026 guidance of $8.2B hatched. Right: annual AI revenue, Broadcom about $3.8B (2023), $12.2B (2024), $20.2B (2025) and ~$57B for FY2026 (Q1 and Q4 guidance, Q2 derived, Q3 reported) vs Marvell $0.55B, $1.5B, $2.5B, ~$3.5B (2026E). Broadcom's figure includes AI Ethernet networking as well as custom XPUs such as Google's TPU.](../assets/charts/15-custom-asic-revenue-trend.svg)
+![Two panels. Left: Broadcom quarterly AI semiconductor revenue climbs from $2.3B in fiscal Q1 2024 to $22.3B in fiscal Q4 2026; Q1 2026 ($8.2B, guidance) and Q2 2026 (derived) are hatched. Right: annual AI revenue, Broadcom about $3.8B (2023), $12.2B (2024), $20.2B (2025) and ~$58B in FY2026 (stated on the December 2026 call) vs Marvell $0.55B, $1.5B, $2.5B, ~$3.5B (2026E). Broadcom's figure includes AI Ethernet networking as well as custom XPUs such as Google's TPU.](../assets/charts/15-custom-asic-revenue-trend.svg)
 
 ## 4. Why it worked (or didn't)
 

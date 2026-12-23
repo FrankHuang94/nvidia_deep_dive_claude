@@ -55,7 +55,8 @@ def _qdate(s: str) -> pd.Timestamp:
 def arm_server_cpu_share_trackers():
     df = load(SHARE)
     arm = df[df.entity.eq("Arm") & df.metric.eq("unit_share")].copy()
-    rev = df[df.metric.eq("revenue_share")].iloc[0]
+    revs = df[df.metric.eq("revenue_share")].sort_values("period_date")
+    rev = revs.iloc[-1]
     arm["t"] = arm.period_date.map(_qdate)
     m_last = arm[arm.tracker.eq("Mercury Research")].sort_values("t").iloc[-1]
     u_last = arm[arm.tracker.eq("UBS") & arm.basis.eq("actual")].sort_values("t").iloc[-1]
@@ -65,8 +66,8 @@ def arm_server_cpu_share_trackers():
         subtitle="Arm share of server CPU shipments (%) by tracker, 2025–2030; dashed/hollow = forecast; diamond = share of server system revenue",
         alt=(f"Line chart of Arm's share of server CPU units: Mercury Research 12.5% (Q4 2025) and {m_last.value}% (Q1 2026); "
              f"UBS 11.5% (Q1 2025) and {u_last.value}% (Q1 2026) with a 40-45% forecast for 2030; TrendForce about 10% in 2025, "
-             f"over 20% forecast for 2026 and about 30% for 2027. IDC puts non-x86 (mostly Arm) at {rev.value}% of Q1 2026 server "
-             "revenue, inflated by NVIDIA Grace-based GPU racks where the CPU is a small part of the cost."),
+             f"over 20% forecast for 2026 and about 30% for 2027. IDC puts non-x86 (mostly Arm) at {revs.value.iloc[0]}% of Q1 2026 and "
+             f"{rev.value}% of Q3 2026 server revenue, inflated by NVIDIA Grace-based GPU racks where the CPU is a small part of the cost."),
         data=[SHARE], chapters=["04", "15"],
         source="Mercury Research, UBS, TrendForce, IDC as reported", source_ids=sources_of(df[df.entity.isin(["Arm", "Non-x86 (mostly Arm)"])]),
         note="Forecasts dashed",
@@ -91,7 +92,7 @@ def arm_server_cpu_share_trackers():
                         fontsize=8.5, color=col if tr != "TrendForce" else "#256ABF")
     ax.scatter([_qdate(rev.period_date)], [rev.value], s=150, marker="D", color=INK["text"], zorder=4,
                label="IDC: non-x86 share of server revenue")
-    ax.annotate(f"IDC Q1 2026: {rev.value}% of server revenue\n(non-x86, >95% Arm; GPU racks dominate)",
+    ax.annotate(f"IDC Q3 2026: {rev.value}% of server revenue\n(non-x86, >95% Arm; GPU racks dominate)",
                 (_qdate(rev.period_date), rev.value), xytext=(14, -4), textcoords="offset points", fontsize=8.8,
                 color=INK["title"], va="center")
     ax.set_ylim(0, 60)

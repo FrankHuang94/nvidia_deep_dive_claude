@@ -576,7 +576,7 @@ z
    </g>
    <g id="line2d_15">
     <path d="M 168.8544 93.50208 
-L 447.6384 109.07136 
+L 447.6384 107.60256 
 " clip-path="url(#pa9c2ba1d35)" style="fill: none; stroke: #5f9e00; stroke-width: 2.4; stroke-linecap: square"/>
     <defs>
      <path id="m8b7935941f" d="M 0 4.5 
@@ -593,12 +593,12 @@ z
     </defs>
     <g clip-path="url(#pa9c2ba1d35)">
      <use xlink:href="#m8b7935941f" x="168.8544" y="93.50208" style="fill: #5f9e00; stroke: #5f9e00"/>
-     <use xlink:href="#m8b7935941f" x="447.6384" y="109.07136" style="fill: #5f9e00; stroke: #5f9e00"/>
+     <use xlink:href="#m8b7935941f" x="447.6384" y="107.60256" style="fill: #5f9e00; stroke: #5f9e00"/>
     </g>
    </g>
    <g id="line2d_16">
     <path d="M 168.8544 338.49792 
-L 447.6384 322.92864 
+L 447.6384 324.39744 
 " clip-path="url(#pa9c2ba1d35)" style="fill: none; stroke: #e0609a; stroke-width: 2.4; stroke-linecap: square"/>
     <defs>
      <path id="md1475150f5" d="M 0 4.5 
@@ -615,7 +615,7 @@ z
     </defs>
     <g clip-path="url(#pa9c2ba1d35)">
      <use xlink:href="#md1475150f5" x="168.8544" y="338.49792" style="fill: #e0609a; stroke: #e0609a"/>
-     <use xlink:href="#md1475150f5" x="447.6384" y="322.92864" style="fill: #e0609a; stroke: #e0609a"/>
+     <use xlink:href="#md1475150f5" x="447.6384" y="324.39744" style="fill: #e0609a; stroke: #e0609a"/>
     </g>
    </g>
    <g id="patch_3">
@@ -749,8 +749,8 @@ z
     </g>
    </g>
    <g id="text_11">
-    <!-- 86.4% (Est.)  Merchant GPU/accelerator, revenue -->
-    <g style="fill: #5f9e00" transform="translate(457.6384 111.669407) scale(0.1 -0.1)">
+    <!-- 86.9% (Est.)  Merchant GPU/accelerator, revenue -->
+    <g style="fill: #5f9e00" transform="translate(457.6384 110.200607) scale(0.1 -0.1)">
      <defs>
       <path id="DejaVuSans-Bold-1b" d="M 2228 2088 
 Q 1891 2088 1709 1903 
@@ -819,25 +819,6 @@ Q 397 3422 980 4083
 Q 1563 4744 2578 4744 
 Q 2900 4744 3203 4694 
 Q 3506 4644 3803 4544 
-z
-" transform="scale(0.015625)"/>
-      <path id="DejaVuSans-Bold-17" d="M 2356 3675 
-L 1038 1722 
-L 2356 1722 
-L 2356 3675 
-z
-M 2156 4666 
-L 3494 4666 
-L 3494 1722 
-L 4159 1722 
-L 4159 850 
-L 3494 850 
-L 3494 0 
-L 2356 0 
-L 2356 850 
-L 288 850 
-L 288 1881 
-L 2156 4666 
 z
 " transform="scale(0.015625)"/>
       <path id="DejaVuSans-Bold-3" transform="scale(0.015625)"/>
@@ -1234,7 +1215,7 @@ z
      <use xlink:href="#DejaVuSans-Bold-1b"/>
      <use xlink:href="#DejaVuSans-Bold-19" transform="translate(69.578125 0)"/>
      <use xlink:href="#DejaVuSans-Bold-11" transform="translate(139.15625 0)"/>
-     <use xlink:href="#DejaVuSans-Bold-17" transform="translate(177.140625 0)"/>
+     <use xlink:href="#DejaVuSans-Bold-1c" transform="translate(177.140625 0)"/>
      <use xlink:href="#DejaVuSans-Bold-8" transform="translate(246.71875 0)"/>
      <use xlink:href="#DejaVuSans-Bold-3" transform="translate(346.921875 0)"/>
      <use xlink:href="#DejaVuSans-Bold-b" transform="translate(381.734375 0)"/>
@@ -1324,8 +1305,8 @@ z
     </g>
    </g>
    <g id="text_13">
-    <!-- 13.6% (Est.)  Custom ASIC, revenue -->
-    <g style="fill: #e0609a" transform="translate(457.6384 325.526296) scale(0.1 -0.1)">
+    <!-- 13.1% (Est.)  Custom ASIC, revenue -->
+    <g style="fill: #e0609a" transform="translate(457.6384 326.995096) scale(0.1 -0.1)">
      <defs>
       <path id="DejaVuSans-Bold-26" d="M 4288 256 
 Q 3956 84 3597 -3 
@@ -1438,7 +1419,7 @@ z
      <use xlink:href="#DejaVuSans-Bold-14"/>
      <use xlink:href="#DejaVuSans-Bold-16" transform="translate(69.578125 0)"/>
      <use xlink:href="#DejaVuSans-Bold-11" transform="translate(139.15625 0)"/>
-     <use xlink:href="#DejaVuSans-Bold-19" transform="translate(177.140625 0)"/>
+     <use xlink:href="#DejaVuSans-Bold-14" transform="translate(177.140625 0)"/>
      <use xlink:href="#DejaVuSans-Bold-8" transform="translate(246.71875 0)"/>
      <use xlink:href="#DejaVuSans-Bold-3" transform="translate(346.921875 0)"/>
      <use xlink:href="#DejaVuSans-Bold-b" transform="translate(381.734375 0)"/>
@@ -2313,7 +2294,7 @@ z
    </g>
   </g>
   <g id="text_16">
-   <!-- Custom ASICs reach only ~14% of AI silicon revenue by 2026E, but perhaps ~28% of units -->
+   <!-- Custom ASICs reach only ~13% of AI silicon revenue by 2026E, but perhaps ~28% of units -->
    <g style="fill: #0b0b0b" transform="translate(9.504 17.497734) scale(0.145 -0.145)">
     <defs>
      <path id="DejaVuSans-Bold-5c" d="M 78 3500 
@@ -2510,7 +2491,7 @@ z
     <use xlink:href="#DejaVuSans-Bold-3" transform="translate(1403.203125 0)"/>
     <use xlink:href="#DejaVuSans-Bold-61" transform="translate(1438.015625 0)"/>
     <use xlink:href="#DejaVuSans-Bold-14" transform="translate(1521.8125 0)"/>
-    <use xlink:href="#DejaVuSans-Bold-17" transform="translate(1591.390625 0)"/>
+    <use xlink:href="#DejaVuSans-Bold-16" transform="translate(1591.390625 0)"/>
     <use xlink:href="#DejaVuSans-Bold-8" transform="translate(1660.96875 0)"/>
     <use xlink:href="#DejaVuSans-Bold-3" transform="translate(1761.171875 0)"/>
     <use xlink:href="#DejaVuSans-Bold-52" transform="translate(1795.984375 0)"/>
@@ -3102,7 +3083,7 @@ z
    </g>
   </g>
   <g id="text_18">
-   <!-- Source: data from vendor filings; TrendForce (as recalled) [S416] [S1] [S403] [S405] [S663] [S660] …; chart by repo · As of 2026-12-03 -->
+   <!-- Source: data from vendor filings; TrendForce (as recalled) [S416] [S1] [S403] [S405] [S663] [S660] …; chart by repo · As of 2026-12-23 -->
    <g style="fill: #898781" transform="translate(9.504 424.846078) scale(0.082 -0.082)">
     <defs>
      <path id="DejaVuSans-1d" d="M 750 794 
@@ -3481,7 +3462,7 @@ z
     <use xlink:href="#DejaVuSans-14" transform="translate(6464.265625 0)"/>
     <use xlink:href="#DejaVuSans-15" transform="translate(6527.890625 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(6591.515625 0)"/>
-    <use xlink:href="#DejaVuSans-13" transform="translate(6627.59375 0)"/>
+    <use xlink:href="#DejaVuSans-15" transform="translate(6627.59375 0)"/>
     <use xlink:href="#DejaVuSans-16" transform="translate(6691.21875 0)"/>
    </g>
   </g>

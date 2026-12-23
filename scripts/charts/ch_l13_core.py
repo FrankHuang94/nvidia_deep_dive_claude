@@ -311,10 +311,10 @@ def l13_equity_holdings_growth():
     d = load(EQ)
     nm = d[d.metric == "non_marketable_equity"].reset_index(drop=True)
     nm["date"] = pd.to_datetime(nm.period_end)
-    tot_p = "Q2FY27"  # latest quarter with the marketable and locked-up split
+    tot_p = "Q3FY27"  # latest quarter with the marketable and locked-up split
     last = d[d.period == tot_p].set_index("metric").value
     total = last["non_marketable_equity"] + last["marketable_equity"] + last["lockedup_public_equity"]
-    buys = d[d.metric == "equity_purchases_half_year"].set_index("period").value
+    buys = d[d.metric.isin(["equity_purchases_half_year", "equity_purchases_nine_months"])].set_index("period").value
     months = round((nm.date.iloc[-1] - nm.date.iloc[0]).days / 30.44)
     mult = nm.value.iloc[-1] / nm.value.iloc[0]
     lbl = {"FY2025": "(FY2025 end)", "FY2026": "(FY2026 end)"}
@@ -324,14 +324,14 @@ def l13_equity_holdings_growth():
     c = Chart(
         id="13-equity-holdings-growth",
         title=(f"NVIDIA's private stakes grew {mult:.0f}× in {months} months to ${nm.value.iloc[-1]:.0f}B; "
-               f"all stakes were ~${total:.0f}B in July 2026"),
+               f"all stakes were ~${total:.0f}B"),
         subtitle=(f"Carrying value of equity securities, US$ B, {nm.date.iloc[0]:%b %Y} - {nm.date.iloc[-1]:%b %Y}; "
                   "hatched = secondary reading of the 10-Q"),
         alt=(f"Bar chart of NVIDIA's non-marketable (private) equity securities: ${nm.value.iloc[0]:.1f}B at end-January "
              f"2025, then {steps}, about {mult:.0f} times in {months} months. A final stacked bar adds "
              f"${last['marketable_equity']:.1f}B of marketable equity and ${last['lockedup_public_equity']:.1f}B of "
-             f"locked-up public equity for about ${total:.0f}B in July 2026, the latest quarter with that split. Equity "
-             f"purchases were ${buys['H1FY27']:.1f}B in H1 FY2027 versus ${buys['H1FY26']:.1f}B a year earlier; much of "
+             f"locked-up public equity for about ${total:.0f}B in October 2026. Equity "
+             f"purchases were ${buys['9MFY27']:.1f}B in nine months of FY2027 (${buys['H1FY27']:.1f}B in the first half); much of "
              "the rest is mark-to-market gains."),
         data=[EQ], chapters=CH + ["12", "18"],
         source="NVIDIA 10-K/10-Q and secondary readings", source_ids=sources_of(d),
@@ -353,7 +353,7 @@ def l13_equity_holdings_growth():
            edgecolor=INK["text"], width=0.6, hatch="///", label="Locked-up public equity")
     ax.text(xt, total + 1.2, f"~${total:.0f}B", ha="center", va="bottom", fontsize=11, fontweight="bold")
     ax.text(xt + 0.34, b0 + last["marketable_equity"] / 2, f"${last['marketable_equity']:.1f}B", va="center", fontsize=9)
-    ax.set_xticks(list(x) + [xt], labels + ["Jul 2026\nall equity stakes"], fontsize=9)
+    ax.set_xticks(list(x) + [xt], labels + ["Oct 2026\nall equity stakes"], fontsize=9)
     ax.set_ylim(0, max(total, nm.value.max()) * 1.15)
     ax.set_axisbelow(True)
     ax.set_xlim(-0.6, xt + 0.9)

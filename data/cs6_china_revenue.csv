@@ -11,5 +11,7 @@ FY2025,FY,2025-01-26,headquarters,25.048,130.497,19.2,confirmed,S401;S26013,"Cus
 FY2026,FY,2026-01-25,headquarters,19.677,215.938,9.1,confirmed,S401,"Customer headquarters; H20 licence requirement from April 2025"
 Q1FY26,Q,2025-04-27,headquarters,9.66,44.062,21.9,confirmed,S90070,"Prior-year comparative in the Q1 FY2027 10-Q; quarter in which the H20 licence requirement hit"
 Q2FY26,Q,2025-07-27,headquarters,4.0,46.743,8.6,reported,S90069;S26014,"Prior-year comparative per a secondary reading of the Q2 FY2027 10-Q"
+Q3FY26,Q,2025-10-26,headquarters,2.97,57.006,5.2,confirmed,S92002;S92004,Prior-year comparative in the Q3 FY2027 10-Q
 Q1FY27,Q,2026-04-26,headquarters,4.55,81.6,5.6,confirmed,S90070,"All platforms (gaming, PC, automotive included); guidance excluded China DC compute"
 Q2FY27,Q,2026-07-26,headquarters,7.88,96.2,8.2,reported,S90069;S26014,"All platforms; H200 sales to China <1% of DC revenue; secondary reading of the 10-Q"
+Q3FY27,Q,2026-10-25,headquarters,11.05,115.8,9.5,confirmed,S92002;S92004,"All platforms; $2.4B of it was Data Center Hopper shipped to China, since halted"

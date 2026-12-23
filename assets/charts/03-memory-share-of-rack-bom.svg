@@ -2718,7 +2718,7 @@ z
    </g>
   </g>
   <g id="text_26">
-   <!-- Source: data from Morgan Stanley via PC Gamer, Wccftech, iTiger [S332] [S331] [S330]; chart by repo · As of 2026-12-03 -->
+   <!-- Source: data from Morgan Stanley via PC Gamer, Wccftech, iTiger [S332] [S331] [S330]; chart by repo · As of 2026-12-23 -->
    <g style="fill: #898781" transform="translate(9.072 410.618878) scale(0.082 -0.082)">
     <defs>
      <path id="DejaVuSans-1d" d="M 750 794 
@@ -2952,7 +2952,7 @@ z
     <use xlink:href="#DejaVuSans-14" transform="translate(5789.4375 0)"/>
     <use xlink:href="#DejaVuSans-15" transform="translate(5853.0625 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(5916.6875 0)"/>
-    <use xlink:href="#DejaVuSans-13" transform="translate(5952.765625 0)"/>
+    <use xlink:href="#DejaVuSans-15" transform="translate(5952.765625 0)"/>
     <use xlink:href="#DejaVuSans-16" transform="translate(6016.390625 0)"/>
    </g>
   </g>

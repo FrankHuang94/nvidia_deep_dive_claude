@@ -98,7 +98,7 @@ L 545.070423 100.728189
 L 545.070423 79.723636 
 L 180 79.723636 
 z
-" clip-path="url(#p84b2d780eb)" style="fill: url(#h8d298ab25b); opacity: 0.75"/>
+" clip-path="url(#p84b2d780eb)" style="fill: #c4314b"/>
    </g>
    <g id="matplotlib.axis_1">
     <g id="xtick_1">
@@ -1704,25 +1704,12 @@ z
     </g>
    </g>
    <g id="text_23">
-    <!-- 20.0  (announced) -->
-    <g style="fill: #52514e" transform="translate(548.721127 92.460233) scale(0.086 -0.086)">
+    <!-- 20.0 -->
+    <g style="fill: #52514e" transform="translate(548.721127 92.459897) scale(0.086 -0.086)">
      <use xlink:href="#DejaVuSans-15"/>
      <use xlink:href="#DejaVuSans-13" transform="translate(63.625 0)"/>
      <use xlink:href="#DejaVuSans-11" transform="translate(127.25 0)"/>
      <use xlink:href="#DejaVuSans-13" transform="translate(159.03125 0)"/>
-     <use xlink:href="#DejaVuSans-3" transform="translate(222.65625 0)"/>
-     <use xlink:href="#DejaVuSans-3" transform="translate(254.4375 0)"/>
-     <use xlink:href="#DejaVuSans-b" transform="translate(286.21875 0)"/>
-     <use xlink:href="#DejaVuSans-44" transform="translate(325.234375 0)"/>
-     <use xlink:href="#DejaVuSans-51" transform="translate(386.515625 0)"/>
-     <use xlink:href="#DejaVuSans-51" transform="translate(449.890625 0)"/>
-     <use xlink:href="#DejaVuSans-52" transform="translate(513.265625 0)"/>
-     <use xlink:href="#DejaVuSans-58" transform="translate(574.453125 0)"/>
-     <use xlink:href="#DejaVuSans-51" transform="translate(637.828125 0)"/>
-     <use xlink:href="#DejaVuSans-46" transform="translate(701.203125 0)"/>
-     <use xlink:href="#DejaVuSans-48" transform="translate(756.1875 0)"/>
-     <use xlink:href="#DejaVuSans-47" transform="translate(817.71875 0)"/>
-     <use xlink:href="#DejaVuSans-c" transform="translate(881.203125 0)"/>
     </g>
    </g>
   </g>
@@ -2619,7 +2606,7 @@ z
    </g>
   </g>
   <g id="text_26">
-   <!-- Source: data from vendor specs (dense) [S100] [S101] [S33005] [S33004] [S103] [S33007] …; chart by repo · As of 2026-12-03 -->
+   <!-- Source: data from vendor specs (dense) [S100] [S101] [S33005] [S33004] [S103] [S33007] …; chart by repo · As of 2026-12-23 -->
    <g style="fill: #898781" transform="translate(8.64 410.618878) scale(0.082 -0.082)">
     <defs>
      <path id="DejaVuSans-1d" d="M 750 794 
@@ -2830,7 +2817,7 @@ z
     <use xlink:href="#DejaVuSans-14" transform="translate(6109.828125 0)"/>
     <use xlink:href="#DejaVuSans-15" transform="translate(6173.453125 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(6237.078125 0)"/>
-    <use xlink:href="#DejaVuSans-13" transform="translate(6273.15625 0)"/>
+    <use xlink:href="#DejaVuSans-15" transform="translate(6273.15625 0)"/>
     <use xlink:href="#DejaVuSans-16" transform="translate(6336.78125 0)"/>
    </g>
   </g>
@@ -3260,48 +3247,6 @@ z
  <defs>
   <pattern id="hcff849a7c7" patternUnits="userSpaceOnUse" x="0" y="0" width="72" height="72">
    <rect x="0" y="0" width="73" height="73" fill="#9b3c9e"/>
-   <path d="M -36 36 
-L 36 -36 
-M -32 40 
-L 40 -32 
-M -28 44 
-L 44 -28 
-M -24 48 
-L 48 -24 
-M -20 52 
-L 52 -20 
-M -16 56 
-L 56 -16 
-M -12 60 
-L 60 -12 
-M -8 64 
-L 64 -8 
-M -4 68 
-L 68 -4 
-M 0 72 
-L 72 0 
-M 4 76 
-L 76 4 
-M 8 80 
-L 80 8 
-M 12 84 
-L 84 12 
-M 16 88 
-L 88 16 
-M 20 92 
-L 92 20 
-M 24 96 
-L 96 24 
-M 28 100 
-L 100 28 
-M 32 104 
-L 104 32 
-M 36 108 
-L 108 36 
-" style="fill: #ffffff; stroke: #ffffff; stroke-width: 1.0; stroke-linecap: butt; stroke-linejoin: miter; stroke-opacity: 0.75"/>
-  </pattern>
-  <pattern id="h8d298ab25b" patternUnits="userSpaceOnUse" x="0" y="0" width="72" height="72">
-   <rect x="0" y="0" width="73" height="73" fill="#c4314b"/>
    <path d="M -36 36 
 L 36 -36 
 M -32 40 

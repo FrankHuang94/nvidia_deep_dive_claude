@@ -2708,7 +2708,7 @@ z
    </g>
   </g>
   <g id="text_22">
-   <!-- Source: data from Megatron-LM, ZeRO and ring all-reduce formulas; repo arithmetic [S34002] [S34011] [S34012] [S34004] [S34005] [S34001]; chart by repo · As of 2026-12-03 -->
+   <!-- Source: data from Megatron-LM, ZeRO and ring all-reduce formulas; repo arithmetic [S34002] [S34011] [S34012] [S34004] [S34005] [S34001]; chart by repo · As of 2026-12-23 -->
    <g style="fill: #898781" transform="translate(9.072 382.359722) scale(0.073873 -0.073873)">
     <defs>
      <path id="DejaVuSans-1e" d="M 750 3309 
@@ -2932,7 +2932,7 @@ z
     <use xlink:href="#DejaVuSans-14" transform="translate(8558.703125 0)"/>
     <use xlink:href="#DejaVuSans-15" transform="translate(8622.328125 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(8685.953125 0)"/>
-    <use xlink:href="#DejaVuSans-13" transform="translate(8722.03125 0)"/>
+    <use xlink:href="#DejaVuSans-15" transform="translate(8722.03125 0)"/>
     <use xlink:href="#DejaVuSans-16" transform="translate(8785.65625 0)"/>
    </g>
   </g>

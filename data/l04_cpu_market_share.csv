@@ -10,6 +10,7 @@ period,period_date,tracker,metric,scope,entity,value,unit,basis,confidence,sourc
 2026,2026-07-01,TrendForce,unit_share,server CPU units (all ISAs),Arm,20,pct,forecast,estimate,S4500,TrendForce expects Arm above 20% in 2026 (forecast issued Oct 2026).
 2027,2027-07-01,TrendForce,unit_share,server CPU units (all ISAs),Arm,30,pct,forecast,estimate,S4500,TrendForce: approximately 30% in 2027; server CPU shipments to grow over 40% in 2027.
 2026-Q1,2026-02-15,IDC,revenue_share,server system revenue (all ISAs),Non-x86 (mostly Arm),47.9,pct,actual,reported,S4501,Non-x86 server revenue $58.7B (+107.6% y/y); Arm systems >95% of it. Measures whole-server revenue (GPU racks dominate) not CPU revenue.
+2026-Q3,2026-08-15,IDC,revenue_share,server system revenue (all ISAs),Non-x86 (mostly Arm),48.7,pct,actual,reported,S92270,Total server revenue $227.6B (+97.3% y/y); GPU servers $130.4B.
 2025-Q1,2025-02-15,Mercury Research,x86_unit_share,x86 server CPU units,AMD,27.2,pct,actual,reported,S4504,AMD share of x86 server CPU units.
 2026-Q1,2026-02-15,Mercury Research,x86_unit_share,x86 server CPU units,AMD,33.2,pct,actual,reported,S4503,Record at the time.
 2026-Q2,2026-05-15,Mercury Research,x86_unit_share,x86 server CPU units,AMD,34.5,pct,actual,reported,S4505,Mercury conventional published number.

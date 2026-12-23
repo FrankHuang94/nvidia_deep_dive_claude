@@ -2432,7 +2432,7 @@ z
    </g>
   </g>
   <g id="text_23">
-   <!-- Source: data from Mercury Research via press [S4504] [S4503] [S4505]; chart by repo · As of 2026-12-03 -->
+   <!-- Source: data from Mercury Research via press [S4504] [S4503] [S4505]; chart by repo · As of 2026-12-23 -->
    <g style="fill: #898781" transform="translate(8.64 382.164478) scale(0.082 -0.082)">
     <defs>
      <path id="DejaVuSans-36" d="M 3425 4513 
@@ -2639,7 +2639,7 @@ z
     <use xlink:href="#DejaVuSans-14" transform="translate(4992.765625 0)"/>
     <use xlink:href="#DejaVuSans-15" transform="translate(5056.390625 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(5120.015625 0)"/>
-    <use xlink:href="#DejaVuSans-13" transform="translate(5156.09375 0)"/>
+    <use xlink:href="#DejaVuSans-15" transform="translate(5156.09375 0)"/>
     <use xlink:href="#DejaVuSans-16" transform="translate(5219.71875 0)"/>
    </g>
   </g>

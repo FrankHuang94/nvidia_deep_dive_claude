@@ -100,29 +100,32 @@ def cloud_competitor_heatmap():
 def nvidia_customer_support_exposure():
     eq = load(EQ)
     fin = load(FIN)
-    q2 = eq[eq.period.eq("Q2FY27")].set_index("metric").value
+    per = "Q3FY27"
+    q2 = eq[eq.period.eq(per)].set_index("metric").value
     commit = q2["equity_commitments_outstanding"]
-    cloud = fin[(fin.period == "Q2FY27") & (fin.metric == "cloud_service_commitments")].value.item()
-    aicl = fin[(fin.period == "Q2FY27") & (fin.metric == "ai_cloud_capacity_agreements")].value.item()
-    rev = fin[(fin.period == "FY2026") & (fin.metric == "revenue_total")].value.item()
+    fv = fin[fin.period.eq(per)].set_index("metric").value
+    cloud, aicl = fv["cloud_service_commitments"], fv["ai_cloud_capacity_agreements"]
+    guar = fv["guarantees_max_exposure"]
+    ltm = fin[fin.period.isin(["Q4FY26", "Q1FY27", "Q2FY27", "Q3FY27"]) & fin.metric.eq("revenue_total")]
+    rev = ltm.value.sum()
     held = q2["marketable_equity"] + q2["non_marketable_equity"] + q2["locked_up_public_equity"]
-    total = held + commit + cloud + aicl
-    used = pd.concat([eq[eq.period.eq("Q2FY27")],
-                      fin[((fin.period == "Q2FY27") & fin.metric.isin(["cloud_service_commitments",
-                                                                       "ai_cloud_capacity_agreements"]))
-                          | ((fin.period == "FY2026") & (fin.metric == "revenue_total"))]])
+    total = held + commit + cloud + aicl + guar
+    used = pd.concat([eq[eq.period.eq(per)],
+                      fin[fin.period.eq(per) & fin.metric.isin(["cloud_service_commitments", "guarantees_max_exposure",
+                                                                "ai_cloud_capacity_agreements"])], ltm])
     c = Chart(
         id="12-nvidia-customer-support-exposure",
-        title=(f"NVIDIA's stakes, pledges and capacity buy-backs add up to ~${total:.0f}B vs ${rev:.0f}B FY2026 revenue"),
-        subtitle="US$ B at Jul 26, 2026 (Q2 FY2027): equity held plus multi-year commitments (a stock plus future obligations, not one year's cash)",
-        alt=(f"Horizontal stacked bar chart of NVIDIA's balance-sheet ties to the AI build-out at July 2026: equity securities "
+        title=(f"NVIDIA's stakes, pledges and guarantees reach up to ~${total:.0f}B, {total / rev:.0%} of a year's revenue"),
+        subtitle="US$ B at Oct 25, 2026 (Q3 FY2027): equity held, multi-year commitments and maximum guarantees (mostly not cash spent; an upper bound)",
+        alt=(f"Horizontal stacked bar chart of NVIDIA's balance-sheet ties to the AI build-out at October 2026: equity securities "
              f"held ${held:.0f}B (marketable ${q2['marketable_equity']:.1f}B, non-marketable ${q2['non_marketable_equity']:.1f}B, "
-             f"locked-up ${q2['locked_up_public_equity']:.0f}B), further equity commitments ${commit:.0f}B, AI-cloud capacity "
+             f"locked-up ${q2['locked_up_public_equity']:.1f}B), further equity commitments ${commit:.0f}B, AI-cloud capacity "
              f"agreements ${aicl:.0f}B (buying capacity partners cannot resell, including the $6.3B CoreWeave backstop) and "
-             f"multi-year cloud service agreements ${cloud:.0f}B, about ${total:.0f}B in all versus FY2026 revenue of "
-             f"${rev:.0f}B. The $500B financing platforms with six asset managers are third-party capital and not included."),
-        data=[EQ, FIN], chapters=["12", "13", "18"], source="NVIDIA filings; secondary readings",
-        source_ids=sources_of(used)[:5], note="Equity per secondary reading",
+             f"multi-year cloud service agreements ${cloud:.0f}B and guarantees of up to ${guar:.0f}B ($105B of it for the SB Energy "
+             f"campus leased for OpenAI), at most about ${total:.0f}B in all versus ${rev:.0f}B of revenue over the last four "
+             f"quarters. The $500B financing platforms with six asset managers are third-party capital and not included."),
+        data=[EQ, FIN], chapters=["12", "13", "18"], source="NVIDIA 10-Q; repo sum",
+        source_ids=sources_of(used)[:5], note="Guarantees at maximum exposure",
     )
     fig, ax = c.figure(width=11, height=5.6)
     rows = [
@@ -132,12 +135,13 @@ def nvidia_customer_support_exposure():
         ("Further equity commitments", [(commit, NV, None)]),
         ("AI-cloud capacity agreements\n(buy capacity partners can't resell)", [(aicl, NV, None)]),
         ("Multi-year cloud service\nagreements (rent-back)", [(cloud, NV, None)]),
+        ("Guarantees, maximum exposure\n(SB Energy, power, neoclouds)", [(guar, NV, None)]),
     ]
     y = np.arange(len(rows))[::-1]
     for yi, (lab, segs) in zip(y, rows):
         left = 0
         for v, col, seg in segs:
-            hatch = "///" if lab.startswith(("Further", "AI-cloud", "Multi")) else None
+            hatch = "///" if lab.startswith(("Further", "AI-cloud", "Multi", "Guarantees")) else None
             ax.barh(yi, v, 0.58, left=left, color=col if not hatch else "#CFE3B0", edgecolor=NV_DARK if hatch else col,
                     hatch=hatch, linewidth=1.2 if hatch else 0)
             if seg and v > 8:
@@ -148,17 +152,17 @@ def nvidia_customer_support_exposure():
     ax.annotate("incl. $6.3B CoreWeave backstop\n(through Apr 2032)", (6.3, y[2]), xytext=(60, y[2] + 0.42),
                 fontsize=8.4, color=INK["text"], va="center", arrowprops=dict(arrowstyle="->", color=INK["muted"]))
     ax.axvline(rev, color=INK["muted"], ls="--", lw=1.2)
-    ax.text(rev - 2, y[0] + 0.45, f"FY2026 revenue ${rev:.0f}B", ha="right", fontsize=9, color=INK["text"])
+    ax.text(rev - 2, y[0] + 0.45, f"Last four quarters' revenue ${rev:.0f}B", ha="right", fontsize=9, color=INK["text"])
     ax.text(rev - 2, y[-1] - 0.5, f"Sum ≈ ${total:.0f}B", ha="right", fontsize=10, color=INK["title"],
             fontweight="bold")
     ax.set_yticks(y, [r[0] for r in rows], fontsize=9)
-    ax.set_xlim(0, 240)
+    ax.set_xlim(0, 385)
     ax.set_ylim(-0.8, len(rows) - 0.3)
     ax.grid(axis="x")
     ax.grid(axis="y", visible=False)
     ax.set_axisbelow(True)
     _margins(fig, left=0.25, right=0.97)
-    c.save(fig, ax, xlabel="US$ B (hatched = commitments not yet paid)", legend=False)
+    c.save(fig, ax, xlabel="US$ B (hatched = commitments and contingent exposure, not yet paid)", legend=False)
 
 
 # --------------------------------------------------------------------------------------
@@ -178,7 +182,7 @@ def neocloud_capex_vs_revenue_2026():
         cl, ch = _rng(df, comp, "capex_guidance")
         rows.append((comp, rl, rh, cl, ch))
     ratios = {r[0]: ((r[3] + r[4]) / 2) / ((r[1] + r[2]) / 2) for r in rows}
-    bl = _rng(df, "CoreWeave", "revenue_backlog")[0]
+    bl = df[(df.company == "CoreWeave") & (df.metric == "revenue_backlog")].sort_values("period").iloc[-1].value_low
     c = Chart(
         id="12-neocloud-capex-vs-revenue-2026",
         title=(f"Neoclouds plan ${ratios['CoreWeave']:.1f} (CoreWeave) to ${ratios['Nebius']:.1f} (Nebius) of 2026 capex "
@@ -186,12 +190,12 @@ def neocloud_capex_vs_revenue_2026():
         subtitle="Company guidance for calendar 2026, US$ B (bar = midpoint, whisker = range); CoreWeave backlog shown for scale",
         alt=(f"Grouped bar chart of 2026 guidance: CoreWeave revenue ${rows[0][1]}–{rows[0][2]}B versus capex "
              f"${rows[0][3]:.0f}–{rows[0][4]:.0f}B (about {ratios['CoreWeave']:.1f} dollars of capex per dollar of revenue) with a "
-             f"${bl}B revenue backlog; Nebius revenue ${rows[1][1]}–{rows[1][2]}B versus capex ${rows[1][3]:.0f}–{rows[1][4]:.0f}B "
+             f"${bl}B revenue backlog; Nebius revenue ${rows[1][1]}–{rows[1][2]}B versus capex of about ${rows[1][4]:.0f}B "
              f"(about {ratios['Nebius']:.1f} to 1). The gap is funded by debt, customer prepayments and equity, which is why "
              "financing terms drive neocloud economics."),
-        data=[NEO], chapters=["12", "14", "18"], source="CoreWeave and Nebius Q2 2026 results",
+        data=[NEO], chapters=["12", "14", "18"], source="CoreWeave and Nebius Q3 2026 results",
         source_ids=sources_of(df[df.metric.isin(["revenue_guidance", "capex_guidance", "revenue_backlog"])]),
-        note="Guidance as of Aug 2026",
+        note="Guidance as of Dec 2026",
     )
     fig, ax = c.figure(width=10.5, height=5.8)
     x = np.arange(len(rows))
@@ -205,7 +209,7 @@ def neocloud_capex_vs_revenue_2026():
         ax.bar(i + w / 2, cm, w, color=col, label="2026 capex guidance" if i == 0 else None)
         ax.errorbar(i + w / 2, cm, yerr=[[cm - cl], [ch - cm]], color=INK["title"], capsize=4, lw=1.2)
         ax.text(i - w / 2, rh + 1.0, f"${rl:g}–{rh:g}B", ha="center", va="bottom", fontsize=9, color=INK["title"])
-        ax.text(i + w / 2, ch + 1.0, f"${cl:g}–{ch:g}B", ha="center", va="bottom", fontsize=9, color=INK["title"])
+        ax.text(i + w / 2, ch + 1.0, f"${cl:g}–{ch:g}B" if ch > cl else f"~${ch:g}B", ha="center", va="bottom", fontsize=9, color=INK["title"])
         ax.text(i, ch + 6.5, f"capex ÷ revenue ≈ {ratios[comp]:.1f}×", ha="center", fontsize=10, color=INK["title"],
                 fontweight="bold")
     ax.set_axisbelow(True)
@@ -229,12 +233,11 @@ def coreweave_backlog_growth():
     first, last = b.iloc[0].value_low, b.iloc[-1].value_low
     c = Chart(
         id="12-coreweave-backlog-growth",
-        title=(f"CoreWeave's contracted backlog rose {last / first:.1f}× in a year to ${last:.0f}B, "
+        title=(f"CoreWeave's backlog rose {last / first:.1f}× in 15 months to ${last:.1f}B, "
                f"~{last / ((rl + rh) / 2):.0f}× its 2026 revenue guide"),
         subtitle="Revenue backlog (remaining contracted revenue) at quarter end, US$ B; hatched = derived from reported growth rate",
         alt=(f"Bar chart of CoreWeave's revenue backlog: about ${first:.1f}B at June 2025 (derived from the reported 246% growth), "
-             f"$55.6B at September 2025, $66.8B at December 2025 and ${last}B at June 2026, with more than $25B of new "
-             f"commitments signed after quarter end; the June 2026 backlog equals about {last / ((rl + rh) / 2):.0f} years of "
+             f"$55.6B at September 2025, $66.8B at December 2025, $104.2B at June 2026 and ${last}B at September 2026; the latest backlog equals about {last / ((rl + rh) / 2):.0f} years of "
              f"its 2026 revenue guidance of ${rl}-{rh}B. Customers include OpenAI, Meta and Microsoft."),
         data=[NEO], chapters=["12", "17", "18"], source="CoreWeave results as reported",
         source_ids=sources_of(b), note="Backlog = signed contracts, not cash",
@@ -247,18 +250,16 @@ def coreweave_backlog_growth():
             p.set_hatch("///")
             p.set_alpha(0.7)
     for xi, v in zip(x, b.value_low):
-        inside = xi == x[-1]
+        inside = False
         ax.text(xi, v - 7 if inside else v + 2, f"${v:.1f}B", ha="center", va="bottom", fontsize=10,
                 color="#FFFFFF" if inside else INK["title"], fontweight="bold")
-    ax.bar(x[-1], 25, 0.6, bottom=last + 0.5, color="#CDE2FB", edgecolor=COREWEAVE, hatch="..", linewidth=1.2)
-    ax.text(x[-1] + 0.36, last + 12.5, ">$25B more signed\nafter quarter end", fontsize=8.6, color=INK["text"], va="center")
     ax.axhline((rl + rh) / 2, color=INK["muted"], ls="--", lw=1.2)
     ax.text(x[-1] + 0.34, (rl + rh) / 2 + 3, f"2026 revenue\nguide ~${(rl + rh) / 2:.1f}B", fontsize=8.6,
             color=INK["text"], ha="left")
     ax.set_axisbelow(True)
     ax.set_xticks(x, [t.strftime("%b %Y") for t in b.t])
     ax.set_xlim(-0.6, len(b) - 0.1)
-    ax.set_ylim(0, 145)
+    ax.set_ylim(0, 152)
     c.save(fig, ax, ylabel="Revenue backlog (US$ B)", legend=False)
 
 
@@ -271,17 +272,20 @@ def h100_rental_price_rebound():
     df["t"] = pd.to_datetime(df.date.astype(str).str.slice(0, 10), format="mixed")
     low = df[df.series.str.contains("1-year") & (df.date == "2025-10")].usd_per_gpu_hour.item()
     hi = df[df.series.str.contains("1-year") & (df.date == "2026-03")].usd_per_gpu_hour.item()
+    sd = df[df.series.eq("Silicon Data H100 index")].sort_values("t")
+    orn = df[df.series.str.startswith("Ornn")].iloc[-1]
     c = Chart(
         id="12-h100-rental-price-rebound",
-        title=(f"H100 rentals rose {(hi / low - 1) * 100:.0f}% from a ${low:.2f}/hr low (Oct 2025) "
-               f"to ${hi:.2f} by Mar 2026"),
+        title=(f"H100 rentals kept climbing through 2026: Silicon Data's index went from ${sd.usd_per_gpu_hour.iloc[0]:.2f} "
+               f"to ${sd.usd_per_gpu_hour.iloc[-1]:.2f} in a year"),
         subtitle="H100 rental price observations by series, US$ per GPU-hour (different contract types: compare within a series)",
         alt=(f"Line and scatter chart of H100 rental prices: about $8 per GPU-hour on neoclouds in September 2023 and $6.62 spot in "
              f"late 2023, about $2 on marketplaces by October 2024, then SemiAnalysis's one-year contract index at a ${low:.2f} low "
              f"in October 2025 rising to ${hi:.2f} in March 2026 (+{(hi / low - 1) * 100:.0f}%), Silicon Data's index rising from "
-             "$2.00 to $2.20 between December 2025 and January 2026, and a cited spot price of $2.83 in February 2026. Old GPUs "
-             "re-priced upward as inference demand outran supply."),
-        data=[RENT], chapters=["12", "14", "18"], source="SemiAnalysis, Silicon Data, Latent Space as cited",
+             f"$2.00 in December 2025 to $2.20 in January 2026 and ${sd.usd_per_gpu_hour.iloc[-1]:.2f} on 23 December 2026, a cited spot "
+             f"price of $2.83 in February 2026 and executed trades on Ornn at ${orn.usd_per_gpu_hour:.2f} on 22 December 2026 (down 4% in "
+             "30 days). Old GPUs re-priced upward as inference demand outran supply."),
+        data=[RENT], chapters=["12", "14", "18"], source="SemiAnalysis, Silicon Data, Ornn, Latent Space as cited",
         source_ids=sources_of(df), note="Mixed contract types; 2023–24 points are anecdotal",
     )
     fig, ax = c.figure(width=11.5, height=5.8)
@@ -291,20 +295,27 @@ def h100_rental_price_rebound():
         "GPU marketplaces (low end)": ("#7A7A7A", "o", "Marketplace low end (anecdotal)"),
         "SemiAnalysis 1-year contract index": (NV, "D", "SemiAnalysis H100 1-year contract index"),
         "Silicon Data H100 index": ("#256ABF", "^", "Silicon Data H100 rental index"),
+        "Ornn H100 (executed trades)": ("#104281", "s", "Ornn H100 executed trades"),
     }
     for s, (col, mk, lab) in styles.items():
         d = df[df.series == s].sort_values("t")
         ls = "-" if len(d) > 1 else "none"
         ax.plot(d.t, d.usd_per_gpu_hour, color=col, marker=mk, markersize=8, lw=2, ls=ls, label=lab)
         for r in d.itertuples():
-            dy = 10 if s != "Silicon Data H100 index" else -16
-            ax.annotate(f"${r.usd_per_gpu_hour:.2f}", (r.t, r.usd_per_gpu_hour), xytext=(0, dy), textcoords="offset points",
+            dx, dy = 0, 10
+            if s.startswith("Ornn"):
+                dy = -16
+            elif s.startswith("Silicon") and r.date < "2026-06":
+                dx, dy = (-4, -17) if r.usd_per_gpu_hour < 2.1 else (20, -13)
+            elif s.startswith("SemiAnalysis 1-year") and r.usd_per_gpu_hour > 2:
+                dx, dy = 24, -5
+            ax.annotate(f"${r.usd_per_gpu_hour:.2f}", (r.t, r.usd_per_gpu_hour), xytext=(dx, dy), textcoords="offset points",
                         ha="center", fontsize=8.6, color=INK["title"])
-    ax.axvspan(pd.Timestamp("2025-10-01"), pd.Timestamp("2026-03-31"), color="#E1E0D9", alpha=0.45, lw=0)
+    ax.axvspan(pd.Timestamp("2025-10-01"), pd.Timestamp("2026-12-31"), color="#E1E0D9", alpha=0.45, lw=0)
     ax.text(pd.Timestamp("2025-12-15"), 4.6, "Rebound:\ninference demand\n> supply", ha="center", fontsize=8.8,
             color=INK["text"])
     ax.set_ylim(0, 9)
-    ax.set_xlim(pd.Timestamp("2023-06-01"), pd.Timestamp("2026-06-30"))
+    ax.set_xlim(pd.Timestamp("2023-06-01"), pd.Timestamp("2027-02-28"))
     ax.legend(loc="upper center", fontsize=8.4)
     import matplotlib.dates as mdates
     ax.xaxis.set_major_formatter(mdates.DateFormatter("%b %Y"))
@@ -394,5 +405,5 @@ def hyperscaler_capex_guidance_drift():
     import matplotlib.dates as mdates
     ax.xaxis.set_major_formatter(mdates.DateFormatter("%b %Y"))
     axis_break(ax)
-    c.save(fig, ax, xlabel="Date guidance issued", ylabel="CY2026 capex guidance midpoint (US$ B; axis starts at 100)",
+    c.save(fig, ax, xlabel="Date guidance issued", ylabel="CY2026 capex guide (US$ B; axis from 100)",
            legend=False)

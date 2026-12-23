@@ -4798,7 +4798,7 @@ z
    </g>
   </g>
   <g id="text_69">
-   <!-- Source: data from repo analysis of vendor releases and Dell'Oro (l06_competitor_verdicts.csv) [S274] [S6507] [S277] [S279] [S271] [S280] …; chart by repo · As of 2026-12-03 -->
+   <!-- Source: data from repo analysis of vendor releases and Dell'Oro (l06_competitor_verdicts.csv) [S274] [S6507] [S277] [S279] [S271] [S280] …; chart by repo · As of 2026-12-23 -->
    <g style="fill: #898781" transform="translate(10.8 524.436478) scale(0.082 -0.082)">
     <defs>
      <path id="DejaVuSans-1d" d="M 750 794 
@@ -5073,7 +5073,7 @@ z
     <use xlink:href="#DejaVuSans-14" transform="translate(8493.84375 0)"/>
     <use xlink:href="#DejaVuSans-15" transform="translate(8557.46875 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(8621.09375 0)"/>
-    <use xlink:href="#DejaVuSans-13" transform="translate(8657.171875 0)"/>
+    <use xlink:href="#DejaVuSans-15" transform="translate(8657.171875 0)"/>
     <use xlink:href="#DejaVuSans-16" transform="translate(8720.796875 0)"/>
    </g>
   </g>

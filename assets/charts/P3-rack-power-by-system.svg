@@ -1216,7 +1216,7 @@ L 347.930049 99557.721022
 L 347.930049 165.710507 
 L 316.273611 165.710507 
 z
-" clip-path="url(#p54dfe3e021)" style="fill: url(#hca8b2099e0); opacity: 0.8"/>
+" clip-path="url(#p54dfe3e021)" style="fill: #5f9e00"/>
    </g>
    <g id="patch_9">
     <path d="M 364.237911 99557.721022 
@@ -1755,7 +1755,7 @@ L 685.959695 352.584
 L 685.959695 188.44128 
 L 662.510482 188.44128 
 z
-" clip-path="url(#p702b1074b1)" style="fill: url(#hca8b2099e0); opacity: 0.8"/>
+" clip-path="url(#p702b1074b1)" style="fill: #5f9e00"/>
    </g>
    <g id="patch_19">
     <path d="M 698.039593 352.584 
@@ -3330,7 +3330,7 @@ z
    </g>
   </g>
   <g id="text_47">
-   <!-- Source: data from NVIDIA datasheets, SemiAnalysis and press reports via system_specs.csv [S315] [S316] [S318] [S33022] [S33002] [S319] …; chart by repo · As of 2026-12-03 -->
+   <!-- Source: data from NVIDIA datasheets, SemiAnalysis and press reports via system_specs.csv [S315] [S316] [S318] [S33022] [S33002] [S319] …; chart by repo · As of 2026-12-23 -->
    <g style="fill: #898781" transform="translate(9.072 417.938161) scale(0.073438 -0.073438)">
     <defs>
      <path id="DejaVuSans-36" d="M 3425 4513 
@@ -3638,7 +3638,7 @@ z
     <use xlink:href="#DejaVuSans-14" transform="translate(8579.828125 0)"/>
     <use xlink:href="#DejaVuSans-15" transform="translate(8643.453125 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(8707.078125 0)"/>
-    <use xlink:href="#DejaVuSans-13" transform="translate(8743.15625 0)"/>
+    <use xlink:href="#DejaVuSans-15" transform="translate(8743.15625 0)"/>
     <use xlink:href="#DejaVuSans-16" transform="translate(8806.78125 0)"/>
    </g>
   </g>

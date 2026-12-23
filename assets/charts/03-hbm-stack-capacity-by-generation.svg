@@ -2549,7 +2549,7 @@ z
    </g>
   </g>
   <g id="text_30">
-   <!-- Source: data from JEDEC, SK hynix, Samsung, NVIDIA roadmap [S370] [S368] [S372] [S375] [S33006] [S360] …; chart by repo · As of 2026-12-03 -->
+   <!-- Source: data from JEDEC, SK hynix, Samsung, NVIDIA roadmap [S370] [S368] [S372] [S375] [S33006] [S360] …; chart by repo · As of 2026-12-23 -->
    <g style="fill: #898781" transform="translate(9.072 424.846078) scale(0.082 -0.082)">
     <defs>
      <path id="DejaVuSans-36" d="M 3425 4513 
@@ -2871,7 +2871,7 @@ z
     <use xlink:href="#DejaVuSans-14" transform="translate(6995.734375 0)"/>
     <use xlink:href="#DejaVuSans-15" transform="translate(7059.359375 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(7122.984375 0)"/>
-    <use xlink:href="#DejaVuSans-13" transform="translate(7159.0625 0)"/>
+    <use xlink:href="#DejaVuSans-15" transform="translate(7159.0625 0)"/>
     <use xlink:href="#DejaVuSans-16" transform="translate(7222.6875 0)"/>
    </g>
   </g>

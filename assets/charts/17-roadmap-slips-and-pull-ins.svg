@@ -37,8 +37,8 @@ z
 " style="fill: #ffffff"/>
    </g>
    <g id="line2d_1">
-    <path d="M 504.651992 325.728 
-L 504.651992 63.648 
+    <path d="M 511.590801 325.728 
+L 511.590801 63.648 
 " clip-path="url(#pac0418e1cd)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #52514e"/>
    </g>
    <g id="matplotlib.axis_1">
@@ -2418,7 +2418,7 @@ z
    </g>
   </g>
   <g id="text_18">
-   <!-- Source: data from Company statements, SemiAnalysis, TrendForce, trade press [S163] [S567] [S568] [S33023] [S115] [S116] …; chart by repo · As of 2026-12-03 -->
+   <!-- Source: data from Company statements, SemiAnalysis, TrendForce, trade press [S163] [S567] [S568] [S33023] [S115] [S116] …; chart by repo · As of 2026-12-23 -->
    <g style="fill: #898781" transform="translate(9.504 367.937278) scale(0.082 -0.082)">
     <defs>
      <path id="DejaVuSans-36" d="M 3425 4513 
@@ -2734,7 +2734,7 @@ z
     <use xlink:href="#DejaVuSans-14" transform="translate(7815.734375 0)"/>
     <use xlink:href="#DejaVuSans-15" transform="translate(7879.359375 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(7942.984375 0)"/>
-    <use xlink:href="#DejaVuSans-13" transform="translate(7979.0625 0)"/>
+    <use xlink:href="#DejaVuSans-15" transform="translate(7979.0625 0)"/>
     <use xlink:href="#DejaVuSans-16" transform="translate(8042.6875 0)"/>
    </g>
   </g>

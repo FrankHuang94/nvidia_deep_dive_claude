@@ -3428,7 +3428,7 @@ z
    </g>
   </g>
   <g id="text_33">
-   <!-- Source: data from vendor announcements and AWS documentation [S266] [S264] [S34015] [S33004] [S501] [S7535] …; chart by repo · As of 2026-12-03 -->
+   <!-- Source: data from vendor announcements and AWS documentation [S266] [S264] [S34015] [S33004] [S501] [S7535] …; chart by repo · As of 2026-12-23 -->
    <g style="fill: #898781" transform="translate(9.072 396.391678) scale(0.082 -0.082)">
     <defs>
      <path id="DejaVuSans-1d" d="M 750 794 
@@ -3651,7 +3651,7 @@ z
     <use xlink:href="#DejaVuSans-14" transform="translate(7422.4375 0)"/>
     <use xlink:href="#DejaVuSans-15" transform="translate(7486.0625 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(7549.6875 0)"/>
-    <use xlink:href="#DejaVuSans-13" transform="translate(7585.765625 0)"/>
+    <use xlink:href="#DejaVuSans-15" transform="translate(7585.765625 0)"/>
     <use xlink:href="#DejaVuSans-16" transform="translate(7649.390625 0)"/>
    </g>
   </g>

@@ -24,7 +24,7 @@ def _val(df, record_type, period, metric):
 
 
 def _networking_series():
-    """FY2021 (estimate), FY2022-FY2023 (floor assumption), FY2024-FY2026 (financials.csv) and H1 FY2027."""
+    """FY2021 (estimate), FY2022-FY2023 (floor assumption), FY2024-FY2026 (financials.csv) and nine months of FY2027."""
     d = _deal()
     fin = load(FIN)
     net = fin[fin.metric.eq("revenue_dc_networking")]
@@ -37,9 +37,9 @@ def _networking_series():
         ("FY2024", float(fy["FY2024"]), "estimate"),
         ("FY2025", float(fy["FY2025"]), "reported"),
         ("FY2026", float(fy["FY2026"]), "estimate"),
-        ("H1 FY2027", float(q["Q1FY27"] + q["Q2FY27"]), "estimate"),
+        ("9M FY2027", float(q["Q1FY27"] + q["Q2FY27"] + q["Q3FY27"]), "estimate"),
     ]
-    used = net[net.period.isin(["FY2024", "FY2025", "FY2026", "Q1FY27", "Q2FY27"])]
+    used = net[net.period.isin(["FY2024", "FY2025", "FY2026", "Q1FY27", "Q2FY27", "Q3FY27"])]
     return rows, used
 
 
@@ -53,7 +53,7 @@ def cs1_networking_before_after():
     m18 = _val(d, "mellanox_actual", "CY2018", "revenue")
     m19 = _val(d, "mellanox_actual", "CY2019", "revenue")
     fy26 = [v for p, v, _ in rows if p == "FY2026"][0]
-    h1 = [v for p, v, _ in rows if p == "H1 FY2027"][0]
+    h1 = [v for p, v, _ in rows if p == "9M FY2027"][0]
     mult = fy26 / m19
     c = Chart(
         id="CS1-networking-before-after",
@@ -62,7 +62,7 @@ def cs1_networking_before_after():
         alt=(f"Bar chart of networking revenue. Mellanox alone earned ${m18:.2f}B in 2018 and ${m19:.2f}B in 2019. "
              f"After the April 2020 close NVIDIA's networking line was about $1.67B in FY2021 (estimate: ~10% of revenue for "
              f"~9 months), was not disclosed for FY2022-FY2023, then reached about $8.6B in FY2024 (estimate), $13.0B in FY2025 "
-             f"and about ${fy26:.1f}B in FY2026, roughly {mult:.0f} times Mellanox's 2019 revenue; the first half of FY2027 alone "
+             f"and about ${fy26:.1f}B in FY2026, roughly {mult:.0f} times Mellanox's 2019 revenue; the first nine months of FY2027 "
              f"brought about ${h1:.1f}B. The line now also includes NVLink switches, which Mellanox never sold."),
         data=[DEAL, FIN], chapters=["CS1", "06", "13"],
         source="Mellanox 10-K; NVIDIA filings",
@@ -88,7 +88,7 @@ def cs1_networking_before_after():
     ax.axvline(1.5, color=INK["base"], lw=1.2, ls="--")
     ax.text(1.55, max(vals[i] for i in range(len(vals)) if not np.isnan(vals[i])) * 0.92,
             "Deal closes\n27 Apr 2020", fontsize=9, color=INK["text"], va="top")
-    ax.text(8.0, h1 * 0.55, "6 months\nonly", ha="center", fontsize=8.5, color="#FFFFFF", fontweight="bold")
+    ax.text(8.0, h1 * 0.55, "9 months\nonly", ha="center", fontsize=8.5, color="#FFFFFF", fontweight="bold")
     ax.set_xticks(x)
     ax.set_xticklabels(labels, fontsize=9)
     ax.set_ylim(0, max(v for v in vals if not np.isnan(v)) * 1.15)
@@ -109,7 +109,7 @@ def _scenarios():
     coc = _val(d, "model_assumption", "all", "cost_of_capital_pct") / 100
     price = _val(d, "deal_term", "2019-03-11", "price_equity")
     # years since close (2020-04-27) at each period end
-    t = np.array([0.76, 1.76, 2.76, 3.75, 4.75, 5.75, 6.25])
+    t = np.array([0.76, 1.76, 2.76, 3.75, 4.75, 5.75, 6.5])
     rev = np.array([v for _, v, _ in rows])
     scen = {
         f"Bull: {h_hi:.0%} of networking × {gm_hi:.0%} margin": np.cumsum(rev * h_hi * gm_hi),

@@ -2332,7 +2332,7 @@ z
    </g>
   </g>
   <g id="text_30">
-   <!-- Source: data from TrendForce press releases 2024-2026 [S8005] [S8004] [S8006] [S8528]; chart by repo · As of 2026-12-03 -->
+   <!-- Source: data from TrendForce press releases 2024-2026 [S8005] [S8004] [S8006] [S8528]; chart by repo · As of 2026-12-23 -->
    <g style="fill: #898781" transform="translate(8.64 410.618878) scale(0.082 -0.082)">
     <defs>
      <path id="DejaVuSans-1d" d="M 750 794 
@@ -2587,7 +2587,7 @@ z
     <use xlink:href="#DejaVuSans-14" transform="translate(5914.296875 0)"/>
     <use xlink:href="#DejaVuSans-15" transform="translate(5977.921875 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(6041.546875 0)"/>
-    <use xlink:href="#DejaVuSans-13" transform="translate(6077.625 0)"/>
+    <use xlink:href="#DejaVuSans-15" transform="translate(6077.625 0)"/>
     <use xlink:href="#DejaVuSans-16" transform="translate(6141.25 0)"/>
    </g>
   </g>

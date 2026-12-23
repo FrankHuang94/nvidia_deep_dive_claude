@@ -28,6 +28,7 @@ LINEAGE = [
     ("Rubin Ultra NVL144 Kyber (GTC 2025 name: NVL576)", "Rubin Ultra\nKyber · 2027"),
 ]
 FUTURE = {"announced", "roadmap"}
+VR_NVL72 = "Vera Rubin NVL72 (GTC 2025 name: Vera Rubin NVL144)"
 
 
 def log_ticks(ax, ticks, labels, axis="y"):
@@ -78,7 +79,7 @@ def _nv_colors(d: pd.DataFrame) -> list[str]:
     """Past NVIDIA generations in the light tint; shipping current racks and roadmap in full green."""
     cols = []
     for _, r in d.iterrows():
-        current = r["status"] in FUTURE or r["system"] in ("GB300 NVL72",)
+        current = r["status"] in FUTURE or r["system"] in ("GB300 NVL72", VR_NVL72)
         cols.append(NV if current else GEN_PAST)
     return cols
 

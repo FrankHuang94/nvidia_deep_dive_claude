@@ -2686,7 +2686,7 @@ z
    </g>
   </g>
   <g id="text_27">
-   <!-- Source: data from Dell'Oro Group (2025, 1Q26); directional estimates for other years; NVIDIA [S667] [S90053] [S90054]; chart by repo · As of 2026-12-03 -->
+   <!-- Source: data from Dell'Oro Group (2025, 1Q26); directional estimates for other years; NVIDIA [S667] [S90053] [S90054]; chart by repo · As of 2026-12-23 -->
    <g style="fill: #898781" transform="translate(9.504 410.618878) scale(0.082 -0.082)">
     <defs>
      <path id="DejaVuSans-1d" d="M 750 794 
@@ -2911,7 +2911,7 @@ z
     <use xlink:href="#DejaVuSans-14" transform="translate(7418.90625 0)"/>
     <use xlink:href="#DejaVuSans-15" transform="translate(7482.53125 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(7546.15625 0)"/>
-    <use xlink:href="#DejaVuSans-13" transform="translate(7582.234375 0)"/>
+    <use xlink:href="#DejaVuSans-15" transform="translate(7582.234375 0)"/>
     <use xlink:href="#DejaVuSans-16" transform="translate(7645.859375 0)"/>
    </g>
   </g>

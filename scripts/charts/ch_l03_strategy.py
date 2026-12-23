@@ -228,19 +228,20 @@ def hbm_share_shift_2025_2026():
     new = load("l03_hbm_share_2026.csv")
     act = pd.concat([old, new[new.kind == "actual"][["period", "supplier", "share_pct", "confidence", "source_id"]]])
     fc = new[new.kind == "forecast"].iloc[0]
-    periods = ["2025-Q2", "2025-Q3", "2026-Q1", "2026-Q2"]
-    labels = ["Q2 2025", "Q3 2025", "Q1 2026", "Q2 2026"]
+    periods = ["2025-Q2", "2025-Q3", "2026-Q1", "2026-Q2", "2026-Q3"]
+    labels = ["Q2 2025", "Q3 2025", "Q1 2026", "Q2 2026", "Q3 2026"]
     sam0 = act[(act.period == "2025-Q2") & (act.supplier == "Samsung")].share_pct.iloc[0]
-    sam1 = act[(act.period == "2026-Q2") & (act.supplier == "Samsung")].share_pct.iloc[0]
+    sam1 = act[(act.period == "2026-Q3") & (act.supplier == "Samsung")].share_pct.iloc[0]
     skh0 = act[(act.period == "2025-Q2") & (act.supplier == "SK hynix")].share_pct.iloc[0]
-    skh1 = act[(act.period == "2026-Q2") & (act.supplier == "SK hynix")].share_pct.iloc[0]
+    skh1 = act[(act.period == "2026-Q3") & (act.supplier == "SK hynix")].share_pct.iloc[0]
     c = Chart(
         id="03-hbm-share-shift-2025-2026",
-        title=(f"Samsung's HBM share nearly doubled to {sam1:.0f}% in a year; SK hynix fell from {skh0:.0f}% "
+        title=(f"Samsung's HBM share doubled to {sam1:.0f}% in five quarters; SK hynix fell from {skh0:.0f}% "
                f"to {skh1:.0f}%"),
         subtitle="Share of HBM revenue by supplier, % (Counterpoint Research); hatched bar = forecast for Samsung in Q4 2026",
         alt=(f"Stacked 100% bar chart of HBM revenue share. Q2 2025: SK hynix {skh0:.0f}%, Micron 21%, Samsung {sam0:.0f}%. Q3 2025: "
-             f"57/21/22. Q1 2026: SK hynix 58%, Samsung 21%, Micron 21%. Q2 2026: SK hynix {skh1:.0f}%, Samsung {sam1:.0f}%, Micron 18%. "
+             f"57/21/22. Q1 2026: SK hynix 58%, Samsung 21%, Micron 21%. Q2 2026: 50/33/18. "
+             f"Q3 2026: SK hynix {skh1:.0f}%, Samsung {sam1:.0f}%, Micron 21%. "
              f"A hatched bar shows the forecast of about {fc.share_pct:.0f}% for Samsung in Q4 2026 (KB Securities, echoed by Samsung)."),
         data=["hbm_and_packaging.csv", "l03_hbm_share_2026.csv"], chapters=["03", "18"],
         source="Counterpoint Research; KB Securities forecast",
@@ -266,7 +267,7 @@ def hbm_share_shift_2025_2026():
     ax.set_xticks(list(x) + [xf], labels + ["Q4 2026F"])
     ax.set_ylim(0, 102)
     ax.set_yticks([0, 25, 50, 75, 100], ["0%", "25%", "50%", "75%", "100%"])
-    ax.text(1.5, 103.5, "Q4 2025 and Q3 2026 splits not used (not found in the cited sources)", ha="center",
+    ax.text(1.5, 103.5, "Q4 2025 split not used (not found in the cited sources)", ha="center",
             fontsize=8.2, color=INK["muted"])
     c.save(fig, ax, ylabel="Share of HBM revenue", legend=False)
 
@@ -350,7 +351,7 @@ def cowos_capacity_outlook():
         subtitle="TSMC CoWoS capacity at year end, k wafers/month: midpoint and range of press-reported estimates (all Est.)",
         alt=("Bar chart with ranges of estimated TSMC CoWoS capacity at year end: 2023 about 15k wafers per month (13-15k), "
              "2024 about 35k (32-40k), 2025 about 75k (65-80k), 2026 about 120k (105-130k), 2027 projected 170-230k and 2028 "
-             "projected about 260k, roughly 17 times end-2023. All figures are analyst or press estimates; TSMC does not disclose "
+             "projected 220-260k, roughly 16 times end-2023. All figures are analyst or press estimates; TSMC does not disclose "
              "CoWoS capacity in wafers."),
         data=["l03_cowos_outlook.csv"], chapters=["03", "18"],
         source="analyst and press estimates",
@@ -393,7 +394,7 @@ def value_chain_margins():
         title=(f"Memory makers now out-earn NVIDIA: Micron's gross margin {mu.margin_pct:.1f}% vs NVIDIA's "
                f"{nv.margin_pct:.1f}%; ODMs ~2%"),
         subtitle="Latest margin by company in the AI-rack supply chain, %; hatched = operating margin (gross is higher) or estimate",
-        alt=("Horizontal bar chart of margins: Micron 86.8% GAAP gross margin (fiscal Q4 2026), SK hynix about 80% operating margin "
+        alt=("Horizontal bar chart of margins: Micron 86.7% GAAP gross margin (fiscal Q1 2027), SK hynix about 80% operating margin "
              f"(Q3 2026), NVIDIA {nv.margin_pct:.1f}% gross ({nv.period}), Astera Labs about 72% gross (guidance), "
              "TSMC 66.4% gross (Q3 2026), "
              "Advantest 51.9% operating (FY2026 forecast), Foxconn about 6.3% gross (Q2 2025) and rack ODMs an estimated 2.7% "

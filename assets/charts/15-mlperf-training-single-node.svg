@@ -2549,7 +2549,7 @@ z
    </g>
   </g>
   <g id="text_29">
-   <!-- Source: data from MLCommons MLPerf Training v5.0-v6.0 (repo-computed scores) [S607] [S611] [S608] [S609]; chart by repo · As of 2026-12-03 -->
+   <!-- Source: data from MLCommons MLPerf Training v5.0-v6.0 (repo-computed scores) [S607] [S611] [S608] [S609]; chart by repo · As of 2026-12-23 -->
    <g style="fill: #898781" transform="translate(9.504 424.846078) scale(0.082 -0.082)">
     <defs>
      <path id="DejaVuSans-36" d="M 3425 4513 
@@ -2834,7 +2834,7 @@ z
     <use xlink:href="#DejaVuSans-14" transform="translate(6961.171875 0)"/>
     <use xlink:href="#DejaVuSans-15" transform="translate(7024.796875 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(7088.421875 0)"/>
-    <use xlink:href="#DejaVuSans-13" transform="translate(7124.5 0)"/>
+    <use xlink:href="#DejaVuSans-15" transform="translate(7124.5 0)"/>
     <use xlink:href="#DejaVuSans-16" transform="translate(7188.125 0)"/>
    </g>
   </g>

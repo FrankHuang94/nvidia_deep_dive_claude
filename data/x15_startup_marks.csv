@@ -10,7 +10,7 @@ Tenstorrent,2024-12-02,2.7,private round,RISC-V + Tensix,,confirmed,S2509,"Post-
 Tenstorrent,2026-10-19,6.2,private round,RISC-V + Tensix,,reported,S15516,"Series E $1.5B"
 SambaNova,2021-04,5.0,private round,reconfigurable dataflow,,reported,S2512,"2021 valuation"
 SambaNova,2025-12,1.6,acquisition offer (stalled),reconfigurable dataflow,,reported,S2512,"Intel talks incl. debt; did not complete"
-SambaNova,2026-07,11.0,private round,reconfigurable dataflow,,speculative,S15518,"Series F reported at ~$11B; another outlet cites ~$2.4B (conflict)"
+SambaNova,2026-07,11.0,private round,reconfigurable dataflow,,speculative,S15518;S92196,Series F: Form D shows $969.5M sold (2026-12-04); the ~$11B valuation is reported only (another outlet cites ~$2.4B)
 Positron,2026-02-04,1.0,private round,memory-first inference,,reported,S11520,"Series B"
 Positron,2026-09,5.0,private round,memory-first inference,,reported,S11521,"Series C $875M"
 d-Matrix,2025-11-12,2.0,private round,digital in-memory compute,,reported,S2511,"Series C"
@@ -21,3 +21,5 @@ Celestial AI,2026-02-02,3.25,acquisition,photonic memory fabric,Marvell,confirme
 Etched,2026-08-18,21.0,private round,transformer-only ASIC,,reported,S91058,Series D $700M led by Jane Street (TechCrunch); refresh 2026-12
 Groq,2026-08,3.5,private round,SRAM LPU,,reported,S91056,~$3.15B pre / ~$3.5B post on a $350M Series A after the NVIDIA licence deal; seeking $8B pre-money in Nov 2026 (not closed)
 Fractile,2026-11-11,7.0,private round,DRAM stacked on logic,,reported,S91057,$720M Series C at a reported ~$7B; no chip shipped yet
+FuriosaAI,2026-11-09,2.9,private round,tensor-contraction NPU,,reported,S92210,$620M Series D (refresh 2026-12-23)
+Taalas,2026-11-17,2.9,acquisition,model-specific inference silicon,AMD,confirmed,S92160;S92161,~$2.9B including up to ~$1.4B contingent (AMD 10-Q) (refresh 2026-12-23)

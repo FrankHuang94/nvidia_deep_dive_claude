@@ -106,7 +106,7 @@ def amd_instinct_vs_nvidia():
         title=(f"On paper every Instinct since MI300X matched or beat NVIDIA's same-year flagship: "
                f"{last.a_gb:.0f} vs {last.n_gb:.0f} GB in 2026"),
         subtitle=("Per GPU: dense FP8 PFLOPS, HBM capacity (GB) and HBM bandwidth (TB/s); AMD vs the NVIDIA flagship "
-                  "shipping that year; MI455X announced, FP8 basis unstated"),
+                  "shipping that year; MI455X in production shipments since Q3 2026, FP8 basis unstated"),
         alt=("Three grouped-bar panels comparing AMD Instinct GPUs with NVIDIA's same-year flagship. Dense FP8: MI300X 2.6 vs "
              "H100 2.0 PFLOPS (2023), MI325X 2.6 vs H200 2.0 (2024), MI355X 5.0 vs GB300 5.0 (2025), MI455X 20 vs Rubin 17.5 "
              "(2026, AMD basis unstated). HBM capacity: 192 vs 80 GB, 256 vs 141, 288 vs 288 and 432 vs 288. HBM bandwidth: "
@@ -515,7 +515,7 @@ def hyperscaler_capex_vs_silicon():
         alt=(f"Horizontal bar chart. The four largest hyperscalers guide about ${cap_total:.0f}B of 2026 capex (Amazon ~${capv['Amazon']:.0f}B, "
              f"Alphabet ~${capv['Alphabet']:.0f}B, Microsoft ~${capv['Microsoft']:.0f}B, Meta ~${capv['Meta']:.0f}B, midpoints). "
              f"Against that, NVIDIA's hyperscale Data Center revenue annualizes to about ${nv:.0f}B ({nvq} times four), roughly {nv / cap_total * 100:.0f}% of the capex; "
-             f"Broadcom's AI semiconductor revenue annualizes to about ${avgo:.0f}B (Q3 FY2026 times four, including networking "
+             f"Broadcom's AI semiconductor revenue annualizes to about ${avgo:.0f}B (Q4 FY2026 times four, including networking "
              f"and non-hyperscaler customers); Amazon's own custom-silicon business passed a ${aws:.0f}B run rate; AMD's whole "
              f"Data Center segment annualizes to about ${amd:.0f}B. Most capex goes to buildings, power, networking and memory, "
              f"not accelerators."),
@@ -525,7 +525,7 @@ def hyperscaler_capex_vs_silicon():
     )
     fig, ax = c.figure(width=11.5, height=5.6)
     labels = ["Big-4 capex 2026 (guidance midpoints)", f"NVIDIA hyperscale DC revenue ({nvq.replace('FY20', 'FY')} ×4)",
-              "Broadcom AI semis (Q3 FY26 ×4)", "AMD Data Center segment (Q3 2026 ×4)", "Amazon custom silicon run-rate"]
+              "Broadcom AI semis (Q4 FY26 ×4)", "AMD Data Center segment (Q3 2026 ×4)", "Amazon custom silicon run-rate"]
     y = np.arange(len(labels))[::-1]
     # stacked capex bar
     left = 0

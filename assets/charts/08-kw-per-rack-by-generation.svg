@@ -1416,7 +1416,7 @@ L 632.104409 362.88
 L 632.104409 262.337143 
 L 585.487319 262.337143 
 z
-" clip-path="url(#p489b004261)" style="fill: url(#h68ba0710c6); opacity: 0.75"/>
+" clip-path="url(#p489b004261)" style="fill: #5f9e00"/>
    </g>
    <g id="patch_11">
     <path d="M 656.119274 362.88 
@@ -2973,7 +2973,7 @@ z
    </g>
   </g>
   <g id="text_34">
-   <!-- Source: data from NVIDIA, AnandTech, TweakTown, eeNews, Hashrate Index, DCD [S310] [S311] [S125] [S313] [S314] [S315] …; chart by repo · As of 2026-12-03 -->
+   <!-- Source: data from NVIDIA, AnandTech, TweakTown, eeNews, Hashrate Index, DCD [S310] [S311] [S125] [S313] [S314] [S315] …; chart by repo · As of 2026-12-23 -->
    <g style="fill: #898781" transform="translate(9.072 424.855735) scale(0.081598 -0.081598)">
     <defs>
      <path id="DejaVuSans-36" d="M 3425 4513 
@@ -3228,7 +3228,7 @@ z
     <use xlink:href="#DejaVuSans-14" transform="translate(7796.515625 0)"/>
     <use xlink:href="#DejaVuSans-15" transform="translate(7860.140625 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(7923.765625 0)"/>
-    <use xlink:href="#DejaVuSans-13" transform="translate(7959.84375 0)"/>
+    <use xlink:href="#DejaVuSans-15" transform="translate(7959.84375 0)"/>
     <use xlink:href="#DejaVuSans-16" transform="translate(8023.46875 0)"/>
    </g>
   </g>

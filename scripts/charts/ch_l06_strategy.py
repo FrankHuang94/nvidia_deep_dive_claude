@@ -285,8 +285,8 @@ def networking_value_pool_by_vendor():
                f"revenue and ~{nv.value_usd_b/ari.value_usd_b:.0f}× Arista's AI target"),
         subtitle="Latest annual revenue tied to AI networking, US$ B (period in label); hatched = annualized or includes non-networking",
         alt=(f"Horizontal bar chart of AI-networking-related revenue: NVIDIA networking ${nv.value_usd_b}B in FY2026 and a "
-             "~$70B annualized run-rate in Q2 FY2027 (both include NVLink switches); Broadcom AI semiconductors $20.2B in "
-             f"FY2025, which mixes custom XPUs with AI Ethernet; optics makers Innolight ${inno.value_usd_b}B and Eoptolink "
+             "~$84B annualized run-rate in Q3 FY2027 (both include NVLink switches); Broadcom AI semiconductors ~$58B in "
+             f"FY2026, which mixes custom XPUs with AI Ethernet; optics makers Innolight ${inno.value_usd_b}B and Eoptolink "
              f"$3.5B in 2025; Arista's 2026 AI networking target of at least ${ari.value_usd_b}B; Credo $1.34B in fiscal "
              "2026. NVIDIA alone books more networking revenue than the merchant switch, optics and cable specialists shown "
              "combined, excluding Broadcom."),
@@ -313,10 +313,10 @@ def networking_value_pool_by_vendor():
         elif r.metric == "ai_revenue_target":
             note = "  target (at least)"
         elif r.metric == "networking_annualized_run_rate":
-            note = "  (Q2 × 4)"
+            note = "  (Q3 × 4, lower bound)"
         ax.text(r.value_usd_b + 0.8, yi, f"${r.value_usd_b:,.1f}B{note}", va="center", fontsize=9, color=INK["title"])
     ax.set_yticks(y, d.label, fontsize=8.4)
-    ax.set_xlim(0, 92)
+    ax.set_xlim(0, 118)
     ax.grid(axis="x")
     ax.grid(axis="y", visible=False)
     _margins(fig, left=0.34, right=0.97)

@@ -111,15 +111,15 @@ def oem_ai_server_revenue_ramp():
     d27 = dell[dell.period.eq("FY2027E")].value.item()
     s26 = smci[smci.period.eq("FY2026")].value.item()
     s27 = smci[smci.period.eq("FY2027E")].value.item()
-    q2 = _fin("Dell (AI servers)", "Q2FY2027", "ai_server_revenue").value
+    q2 = _fin("Dell (AI servers)", "Q3FY2027", "ai_server_revenue").value
     c = Chart(
         id="08-oem-ai-server-revenue-ramp",
-        title=(f"Dell guides AI servers to ${d27:.0f}B in FY2027 ({d27/d26:.1f}×); Supermicro to $65–72B "
+        title=(f"Dell guides AI servers to ${d27:.0f}B in FY2027 ({d27/d26:.1f}×); Supermicro to $72–82B "
                f"({s27/s26:.2f}×)"),
         subtitle="US$ billions by fiscal year; Dell = AI-optimized server revenue; Supermicro = total net sales; hatched = guidance",
         alt=(f"Bar chart: Dell AI-server revenue ${d26}B in FY2026 (to Jan 2026) and ${d27:.0f}B guided for FY2027, with "
-             f"${q2}B in Q2 FY2027 alone and a $95B AI backlog; Supermicro net sales $22.0B (FY2025), ${s26}B (FY2026, to "
-             f"June 2026) and $65-72B guided for FY2027. OEM AI revenue is growing 2-3x a year, but on mid-single-digit "
+             f"${q2}B in Q3 FY2027 alone and a $132.3B AI backlog; Supermicro net sales $22.0B (FY2025), ${s26}B (FY2026, to "
+             f"June 2026) and $72-82B guided for FY2027. OEM AI revenue is growing 2-3x a year, but on mid-single-digit "
              "AI-server operating margins at Dell."),
         data=[FIN], chapters=["08", "13"], source="Dell and Supermicro results as reported",
         source_ids=sources_of(pd.concat([dell, smci])), note="Hatched = company guidance",
@@ -137,17 +137,17 @@ def oem_ai_server_revenue_ramp():
                        hatch="///" if guide else None)
             lab = f"${r.value:.0f}B" if r.value >= 10 else f"${r.value:.1f}B"
             if name.startswith("Super") and guide:
-                lab = "$65–72B"
-                ax.errorbar(xi, r.value, yerr=[[r.value - 65], [72 - r.value]], color=INK["title"], capsize=5, lw=1.2)
-            ax.annotate(lab, (xi, r.value), xytext=(0, 4 if not (name.startswith("Super") and guide) else 12),
+                lab = "$72–82B"
+                ax.errorbar(xi, r.value, yerr=[[r.value - 72], [82 - r.value]], color=INK["title"], capsize=5, lw=1.2)
+            ax.annotate(lab, (xi, 82 if name.startswith("Super") and guide else r.value), xytext=(0, 5),
                         textcoords="offset points", ha="center", fontsize=9.5, color=INK["title"], fontweight="bold")
             ticks.append(xi)
             ticklabels.append(r.period.replace("E", "\nguide"))
         ax.text(x0 + (len(d) - 1) / 2, -11, name, ha="center", fontsize=10, color=INK["title"], fontweight="bold")
         x0 += len(d) + 0.8
     ax.set_xticks(ticks, ticklabels)
-    ax.set_ylim(0, 85)
-    ax.text(2.1, 52, f"Dell Q2 FY2027\nalone: ${q2}B;\nAI backlog $95B", ha="center", fontsize=8.8,
+    ax.set_ylim(0, 95)
+    ax.text(2.1, 52, f"Dell Q3 FY2027\nalone: ${q2:.0f}B;\nAI backlog $132B", ha="center", fontsize=8.8,
             color=INK["text"], style="italic")
     c.save(fig, ax, ylabel="US$ billions", legend=False, bottom=0.2)
 
@@ -283,12 +283,12 @@ def rack_spec_roadmap():
 # 5. Margin ladder across the system value chain
 # --------------------------------------------------------------------------------------
 LADDER = [  # (company, period, metric, label)
-    ("NVIDIA", "Q2FY2027", "gross_margin_pct", "NVIDIA gross (Q2 FY2027)"),
+    ("NVIDIA", "Q3FY2027", "gross_margin_pct", "NVIDIA gross (Q3 FY2027)"),
     ("NVIDIA", "FY2026", "operating_margin_pct", "NVIDIA operating (FY2026)"),
     ("Vertiv", "Q3 2026", "operating_margin_pct", "Vertiv adj. operating (Q3 2026)"),
-    ("Supermicro", "Q4FY2026", "gross_margin_pct", "Supermicro gross (Q4 FY2026)"),
-    ("HPE (Cloud and AI)", "Q3FY2026", "operating_margin_pct", "HPE Cloud & AI operating (Q3 FY2026)"),
-    ("Dell (ISG)", "Q2FY2027", "operating_margin_pct", "Dell ISG operating (Q2 FY2027)"),
+    ("Supermicro", "Q1FY2027", "gross_margin_pct", "Supermicro gross (Q1 FY2027)"),
+    ("HPE (Cloud and AI)", "Q4FY2026", "operating_margin_pct", "HPE Cloud & AI operating (Q4 FY2026)"),
+    ("Dell (ISG)", "Q3FY2027", "operating_margin_pct", "Dell ISG operating (Q3 FY2027)"),
     ("Supermicro", "FY2026", "gross_margin_pct", "Supermicro gross (FY2026)"),
     ("Quanta", "Q4 2025", "gross_margin_pct", "Quanta gross (Q4 2025)"),
     ("Foxconn (Hon Hai)", "Q2 2025", "gross_margin_pct", "Foxconn gross (Q2 2025)"),
@@ -309,15 +309,17 @@ def system_layer_margin_ladder():
         role = "NVIDIA" if comp == "NVIDIA" else r.role
         rows.append(dict(label=lab, value=r.value, role=role, basis=str(r.profit_basis), conf=r.confidence,
                          source_id=r.source_id))
-    d = pd.DataFrame(rows).iloc[::-1].reset_index(drop=True)
+    d = pd.DataFrame(rows)
+    d["o"] = d.role.ne("NVIDIA")
+    d = d.sort_values(["o", "value"], ascending=[True, False], kind="stable").iloc[::-1].reset_index(drop=True)
     nv = d[d.label.str.startswith("NVIDIA gross")].value.item()
     c = Chart(
         id="08-system-layer-margin-ladder",
         title=f"NVIDIA keeps a {nv:.0f}% gross margin; the ODMs that assemble its racks keep ~2–5%",
         subtitle="Gross or operating margin (%), latest reported period per company; solid = gross, hatched = operating; light = estimate",
-        alt=("Horizontal bar chart of margins across the AI system value chain: NVIDIA gross margin 75.0% (Q2 FY2027) and "
-             "operating margin 60.4% (FY2026); Vertiv adjusted operating margin 25.2% (Q3 2026); Supermicro gross margin 17.5% in "
-             "Q4 FY2026 but 10.8% for FY2026; HPE Cloud and AI operating margin 17.0%; Dell ISG operating margin 15.0%; Quanta and "
+        alt=("Horizontal bar chart of margins across the AI system value chain: NVIDIA gross margin 74.8% (Q3 FY2027) and "
+             "operating margin 60.4% (FY2026); Vertiv adjusted operating margin 25.2% (Q3 2026); Supermicro gross margin 12.7% in "
+             "Q1 FY2027 and 10.8% for FY2026; HPE Cloud and AI operating margin 18.4%; Dell ISG operating margin 17.0%; Quanta and "
              "Foxconn gross margins 6.3%; Dell's AI-server operating margin target in the mid single digits (~5%); Quanta GB rack "
              "servers ~5% gross (KGI); ODM gross margin on a GB300 NVL72 rack 2.7% and on a Vera Rubin rack 1.9% (Morgan Stanley)."),
         data=[FIN], chapters=["08", "13", "03"], source="company results; KGI, MS estimates",
@@ -355,10 +357,10 @@ def system_layer_margin_ladder():
 @register
 def ai_hardware_profit_pool():
     pool = [  # (label, company, period, revenue metric, profit metric, profit label)
-        ("NVIDIA (Q2 FY2027, May–Jul 2026)", "NVIDIA", "Q2FY2027", "revenue", "gross_profit", "gross"),
-        ("Dell ISG (Q2 FY2027, May–Jul 2026)", "Dell (ISG)", "Q2FY2027", "segment_revenue", "operating_profit", "operating"),
-        ("Supermicro (Q4 FY2026, Apr–Jun 2026)", "Supermicro", "Q4FY2026", "revenue", "gross_profit", "gross"),
-        ("HPE Cloud & AI (Q3 FY2026, May–Jul 2026)", "HPE (Cloud and AI)", "Q3FY2026", "segment_revenue", "operating_profit", "operating"),
+        ("NVIDIA (Q3 FY2027, Aug–Oct 2026)", "NVIDIA", "Q3FY2027", "revenue", "gross_profit", "gross"),
+        ("Dell ISG (Q3 FY2027, Aug–Oct 2026)", "Dell (ISG)", "Q3FY2027", "segment_revenue", "operating_profit", "operating"),
+        ("Supermicro (Q1 FY2027, Jul–Sep 2026)", "Supermicro", "Q1FY2027", "revenue", "gross_profit", "gross"),
+        ("HPE Cloud & AI (Q4 FY2026, Aug–Oct 2026)", "HPE (Cloud and AI)", "Q4FY2026", "segment_revenue", "operating_profit", "operating"),
         ("Vertiv (Q3 2026, Jul–Sep 2026)", "Vertiv", "Q3 2026", "revenue", "operating_profit", "adj. operating"),
     ]
     rows = []
@@ -367,17 +369,17 @@ def ai_hardware_profit_pool():
         pro = _fin(comp, per, pm)
         rows.append(dict(label=lab, rev=rev.value, profit=pro.value, plab=pl, source_id=f"{rev.source_id};{pro.source_id}"))
     d = pd.DataFrame(rows)
-    nv_op = _fin("NVIDIA", "Q2FY2027", "operating_profit").value
+    nv_op = _fin("NVIDIA", "Q3FY2027", "operating_profit").value
     others = d.iloc[1:].profit.sum()
     nv_gp = d.iloc[0].profit
     c = Chart(
         id="08-ai-hardware-profit-pool",
-        title=(f"Mid-2026: NVIDIA's quarterly profit was {nv_op/others:.0f}–{nv_gp/others:.0f}× that of four system "
+        title=(f"Autumn 2026: NVIDIA's quarterly profit was {nv_op/others:.0f}–{nv_gp/others:.0f}× that of four system "
                "vendors combined"),
-        subtitle="One fiscal quarter ending Jun–Sep 2026, US$ billions: revenue (light) and profit (dark; gross or operating as labelled)",
-        alt=(f"Horizontal paired bars for one quarter in mid-2026. NVIDIA revenue $96.2B with about ${nv_gp:.1f}B gross profit "
-             f"(about ${nv_op:.0f}B operating profit, repo estimate); Dell ISG revenue $31.8B and $4.8B operating profit; Supermicro "
-             "revenue $11.1B and about $1.9B gross profit; HPE Cloud and AI revenue $9.0B and $1.5B operating profit; Vertiv revenue "
+        subtitle="One fiscal quarter ending Sep–Oct 2026, US$ billions: revenue (light) and profit (dark; gross or operating as labelled)",
+        alt=(f"Horizontal paired bars for one quarter ending September or October 2026. NVIDIA revenue $115.8B with about ${nv_gp:.1f}B gross profit "
+             f"(about ${nv_op:.1f}B operating profit); Dell ISG revenue about $41.8B and $7.1B operating profit; Supermicro "
+             "revenue $19.9B and about $2.5B gross profit; HPE Cloud and AI revenue $11.3B and $2.1B operating profit; Vertiv revenue "
              f"$4.3B and $1.1B adjusted operating profit. The four system and infrastructure vendors together earned about ${others:.1f}B."),
         data=[FIN], chapters=["08", "13", "18"], source="company results; repo calc",
         source_ids=sources_of(d), note="Profit bases differ (see labels)",
@@ -392,11 +394,11 @@ def ai_hardware_profit_pool():
         ax.text(r.profit + 0.8, yi - 0.18, f"${r.profit:.1f}B {r.plab} profit", va="center", fontsize=8.8,
                 color=INK["title"], fontweight="bold")
     ax.plot([nv_op, nv_op], [y[0] - 0.38, y[0] + 0.02], color="white", lw=2)
-    ax.text(nv_op, y[0] - 0.40, f"≈${nv_op:.0f}B operating (Est.)", fontsize=8.2, color=INK["text"], ha="center",
+    ax.text(nv_op, y[0] - 0.40, f"${nv_op:.1f}B operating", fontsize=8.2, color=INK["text"], ha="center",
             va="top", style="italic")
     ax.set_axisbelow(True)
     ax.set_yticks(y, d.label, fontsize=9)
-    ax.set_xlim(0, 125)
+    ax.set_xlim(0, 140)
     ax.grid(axis="x")
     ax.grid(axis="y", visible=False)
     _margins(fig, left=0.30, right=0.97)
@@ -477,11 +479,12 @@ def infra_deal_values():
         id="08-infra-deal-values",
         title=(f"Cooling and rack-hardware deals total ~${pc:.1f}B since 2024; Aligned (${top.value_usd_m/1000:.0f}B) "
                "is the largest"),
-        subtitle="Disclosed or reported deal value, US$ millions (log scale); AI-system, cooling, rack and datacenter deals announced 2024–2025",
+        subtitle="Disclosed or reported deal value, US$ millions (log scale); AI-system, cooling, rack and datacenter deals announced 2024–2026",
         alt=("Log-scale horizontal bar chart of rack-adjacent deals: AIP/GIP/MGX's $40B purchase of Aligned Data Centers (closed "
              "July 2026), HPE's $14B Juniper deal, Eaton's $9.5B Boyd Thermal (closed March 2026), AMD's $4.9B ZT Systems and "
              "Sanmina's up-to-$3.0B purchase of ZT's factories, Vertiv's ~$1.0B PurgeRite (plus earn-out) and $200M Great Lakes, "
-             f"and Schneider's $850M for 75% of Motivair. Cooling and rack-hardware deals sum to about ${pc:.1f}B."),
+             f"Schneider's $850M for 75% of Motivair, and two pending cooling deals from December 2026: Samsung's $14.5B Modexus and "
+             f"Trane's $6.75B Baltimore Aircoil. Cooling and rack-hardware deals sum to about ${pc:.1f}B."),
         data=[DEALS], chapters=["08", "13"], source="company releases and press", source_ids=sources_of(d),
         note="Hatched = up-to or reported value",
     )

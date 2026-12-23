@@ -446,20 +446,21 @@ def inference_startup_valuations():
     names = {"inference cloud": "Inference clouds", "serving engine": "Serving engines and software",
              "inference silicon": "Inference silicon"}
     fw = v[v.company.eq("Fireworks AI")].valuation_usd_m.item()
+    bt = v[v.company.eq("Baseten")].valuation_usd_m.item()
     tg = v[v.company.eq("Together AI")].valuation_usd_m.item()
     et = v[v.company.eq("Etched")].valuation_usd_m.item()
     cb = v[v.company.eq("Cerebras")].valuation_usd_m.item()
     c = Chart(
         id="11-inference-startup-valuations",
-        title=(f"Inference clouds price like chip start-ups: Fireworks ~${fw / 1000:.0f}B vs Etched ${et / 1000:.1f}B"),
+        title=(f"Inference clouds out-price most chip start-ups: Baseten ${bt / 1000:.0f}B vs Etched ${et / 1000:.0f}B"),
         subtitle="Last disclosed or reported valuation, US$ millions (log scale); Cerebras at IPO pricing; acquisitions at deal price",
         alt=(f"Log-scale horizontal bar chart of inference start-up valuations. Inference clouds: Fireworks AI ~${fw:,.0f}M "
-             f"(talks, May 2026), Together AI ${tg:,.0f}M (Jul 2026), Baseten $5,000M (Jan 2026), Modal ~$2,500M (talks). "
+             f"(talks, May 2026), Together AI ${tg:,.0f}M (Jul 2026), Baseten ${bt:,.0f}M (Dec 2026), Modal ~$2,500M (talks). "
              "Serving software: Hugging Face $12,930M (NVIDIA acquisition announced Sep 2026, pending), Modular $3,900M "
              "(acquired by Qualcomm, 2026), Inferact (vLLM) $800M and RadixArk (SGLang) $400M seed valuations. "
              f"Silicon: Cerebras ~${cb:,.0f}M at its May 2026 IPO, Etched ${et:,.0f}M, Groq "
-             "$6,900M before its ~$20B NVIDIA licence, Positron $5,000M, Tenstorrent ~$2,700M, d-Matrix $2,000M, "
-             "SambaNova ~$1,600M (Intel offer talks); MatX and FuriosaAI valuations undisclosed."),
+             "$6,900M before its ~$20B NVIDIA licence, Positron $5,000M, Tenstorrent $6,200M (Oct 2026), d-Matrix $2,000M, FuriosaAI $2,900M (Nov 2026), "
+             "SambaNova ~$11,000M (reported, disputed); MatX valuation undisclosed."),
         data=[PRIV], chapters=["11", "13", "15"], source="company announcements and press",
         source_ids=sources_of(v), note="Hatched = talks / offer",
     )

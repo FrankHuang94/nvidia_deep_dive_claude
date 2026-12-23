@@ -1051,7 +1051,7 @@ L 758.871628 87.870638
    </g>
    <g id="line2d_34">
     <path d="M 758.871628 87.870638 
-L 792.603 87.870638 
+L 801.364395 87.870638 
 " clip-path="url(#p9c5a841636)" style="fill: none; stroke: #5f9e00; stroke-width: 2.4; stroke-linecap: square"/>
    </g>
    <g id="line2d_35">
@@ -1082,7 +1082,7 @@ L 654.172953 150.372766
    </g>
    <g id="line2d_36">
     <path d="M 654.172953 150.372766 
-L 792.603 150.372766 
+L 801.364395 150.372766 
 " clip-path="url(#p9c5a841636)" style="fill: none; stroke-dasharray: 7.4,3.2; stroke-dashoffset: 0; stroke: #c4314b; stroke-width: 2"/>
    </g>
    <g id="patch_3">
@@ -2885,7 +2885,7 @@ z
    </g>
   </g>
   <g id="text_43">
-   <!-- Source: data from NCCL GitHub tags and release notes; RCCL changelog; ROCm releases [S10506] [S10507] [S10509] [S586] [S10510] [S10511]; chart by repo · As of 2026-12-03 -->
+   <!-- Source: data from NCCL GitHub tags and release notes; RCCL changelog; ROCm releases [S10506] [S10507] [S10509] [S586] [S10510] [S10511]; chart by repo · As of 2026-12-23 -->
    <g style="fill: #898781" transform="translate(9.936 424.872305) scale(0.080908 -0.080908)">
     <defs>
      <path id="DejaVuSans-36" d="M 3425 4513 
@@ -3161,7 +3161,7 @@ z
     <use xlink:href="#DejaVuSans-14" transform="translate(8683.796875 0)"/>
     <use xlink:href="#DejaVuSans-15" transform="translate(8747.421875 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(8811.046875 0)"/>
-    <use xlink:href="#DejaVuSans-13" transform="translate(8847.125 0)"/>
+    <use xlink:href="#DejaVuSans-15" transform="translate(8847.125 0)"/>
     <use xlink:href="#DejaVuSans-16" transform="translate(8910.75 0)"/>
    </g>
   </g>

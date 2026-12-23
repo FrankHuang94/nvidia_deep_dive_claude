@@ -3194,7 +3194,7 @@ z
    </g>
   </g>
   <g id="text_29">
-   <!-- Source: data from repo calculation; NVIDIA and Broadcom switch specs [S273] [S294] [S266] [S267] [S277] [S264] …; chart by repo · As of 2026-12-03 -->
+   <!-- Source: data from repo calculation; NVIDIA and Broadcom switch specs [S273] [S294] [S266] [S267] [S277] [S264] …; chart by repo · As of 2026-12-23 -->
    <g style="fill: #898781" transform="translate(10.8 453.300478) scale(0.082 -0.082)">
     <defs>
      <path id="DejaVuSans-36" d="M 3425 4513 
@@ -3511,7 +3511,7 @@ z
     <use xlink:href="#DejaVuSans-14" transform="translate(7289.125 0)"/>
     <use xlink:href="#DejaVuSans-15" transform="translate(7352.75 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(7416.375 0)"/>
-    <use xlink:href="#DejaVuSans-13" transform="translate(7452.453125 0)"/>
+    <use xlink:href="#DejaVuSans-15" transform="translate(7452.453125 0)"/>
     <use xlink:href="#DejaVuSans-16" transform="translate(7516.078125 0)"/>
    </g>
   </g>

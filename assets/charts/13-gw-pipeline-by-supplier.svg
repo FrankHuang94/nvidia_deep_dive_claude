@@ -2524,7 +2524,7 @@ z
    </g>
   </g>
   <g id="text_27">
-   <!-- Source: data from company announcements and press [S467] [S90016] [S174] [S13506] [S90020] [S90026] …; chart by repo · As of 2026-12-03 -->
+   <!-- Source: data from company announcements and press [S467] [S90016] [S174] [S13506] [S90020] [S90026] …; chart by repo · As of 2026-12-23 -->
    <g style="fill: #898781" transform="translate(9.504 382.164478) scale(0.082 -0.082)">
     <defs>
      <path id="DejaVuSans-36" d="M 3425 4513 
@@ -2840,7 +2840,7 @@ z
     <use xlink:href="#DejaVuSans-14" transform="translate(6978 0)"/>
     <use xlink:href="#DejaVuSans-15" transform="translate(7041.625 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(7105.25 0)"/>
-    <use xlink:href="#DejaVuSans-13" transform="translate(7141.328125 0)"/>
+    <use xlink:href="#DejaVuSans-15" transform="translate(7141.328125 0)"/>
     <use xlink:href="#DejaVuSans-16" transform="translate(7204.953125 0)"/>
    </g>
   </g>

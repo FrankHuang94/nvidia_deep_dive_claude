@@ -3114,7 +3114,7 @@ z
    </g>
   </g>
   <g id="text_39">
-   <!-- Source: data from vendor specifications (power partly reported) [S33002] [S35011] [S35013] [S32002] [S33003] [S35014] …; chart by repo · As of 2026-12-03 -->
+   <!-- Source: data from vendor specifications (power partly reported) [S33002] [S35011] [S35013] [S32002] [S33003] [S35014] …; chart by repo · As of 2026-12-23 -->
    <g style="fill: #898781" transform="translate(9.072 439.082935) scale(0.081598 -0.081598)">
     <defs>
      <path id="DejaVuSans-13af" d="M 3431 3500 
@@ -3345,7 +3345,7 @@ z
     <use xlink:href="#DejaVuSans-14" transform="translate(7683.28125 0)"/>
     <use xlink:href="#DejaVuSans-15" transform="translate(7746.90625 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(7810.53125 0)"/>
-    <use xlink:href="#DejaVuSans-13" transform="translate(7846.609375 0)"/>
+    <use xlink:href="#DejaVuSans-15" transform="translate(7846.609375 0)"/>
     <use xlink:href="#DejaVuSans-16" transform="translate(7910.234375 0)"/>
    </g>
   </g>

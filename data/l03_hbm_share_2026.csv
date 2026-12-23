@@ -5,4 +5,7 @@ period,supplier,share_pct,kind,confidence,source_id,notes
 2026-Q2,SK hynix,50,actual,reported,S3500;S3501,Counterpoint HBM revenue share; down 8 points q/q.
 2026-Q2,Samsung,33,actual,reported,S3500;S3501,Counterpoint HBM revenue share; up 12 points q/q; only major supplier to gain share.
 2026-Q2,Micron,18,actual,reported,S3500;S3501,Counterpoint HBM revenue share (shares sum to 101% from rounding).
+2026-Q3,SK hynix,44,actual,reported,S92225,Counterpoint HBM revenue share; down 6 points q/q.
+2026-Q3,Samsung,35,actual,reported,S92225,Counterpoint HBM revenue share; 2027E shipment forecast has Samsung first (40%).
+2026-Q3,Micron,21,actual,reported,S92225,Counterpoint HBM revenue share.
 2026-Q4,Samsung,40,forecast,speculative,S3501,"KB Securities forecast (~40%), echoed by Samsung; not a measured share."

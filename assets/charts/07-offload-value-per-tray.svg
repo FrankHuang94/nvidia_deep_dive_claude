@@ -2790,7 +2790,7 @@ z
    </g>
   </g>
   <g id="text_19">
-   <!-- Source: data from Morgan Stanley via press (Vera price), NVIDIA, EIA, Lambda; repo model [S100] [S33004] [S331] [S7005] [S7006] [S385] …; chart by repo · As of 2026-12-03 -->
+   <!-- Source: data from Morgan Stanley via press (Vera price), NVIDIA, EIA, Lambda; repo model [S100] [S33004] [S331] [S7005] [S7006] [S385] …; chart by repo · As of 2026-12-23 -->
    <g style="fill: #898781" transform="translate(9.6768 346.684545) scale(0.078334 -0.078334)">
     <defs>
      <path id="DejaVuSans-1d" d="M 750 794 
@@ -3118,7 +3118,7 @@ z
     <use xlink:href="#DejaVuSans-14" transform="translate(8518.28125 0)"/>
     <use xlink:href="#DejaVuSans-15" transform="translate(8581.90625 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(8645.53125 0)"/>
-    <use xlink:href="#DejaVuSans-13" transform="translate(8681.609375 0)"/>
+    <use xlink:href="#DejaVuSans-15" transform="translate(8681.609375 0)"/>
     <use xlink:href="#DejaVuSans-16" transform="translate(8745.234375 0)"/>
    </g>
   </g>

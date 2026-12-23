@@ -85,7 +85,7 @@ holds Trainium3 orders) [[S2517]](../../sources/bibliography.md#s2517); [NVLink 
 > [[S2516]](../../sources/bibliography.md#s2516)[[S405]](../../sources/bibliography.md#s405). Broadcom's $21.7B guide is ~3.3× its $6.5B of a year earlier [[S661]](../../sources/bibliography.md#s661): the custom pool compounds
 > from a smaller base, which is how share shifts begin.
 
-![Bar chart: Broadcom's quarterly AI semiconductor revenue held at about 11-14% of NVIDIA's data-center revenue from 2024-Q1 to 2026-Q1, then rose to 14% in 2026-Q2 (derived) and 19% in 2026-Q3, when Broadcom booked $16.7B against NVIDIA's $89.0B. Broadcom guides $21.7B for its next quarter.](../../assets/charts/02-broadcom-ai-vs-nvidia-dc.svg)
+![Bar chart: Broadcom's quarterly AI semiconductor revenue held at about 11-14% of NVIDIA's data-center revenue from 2024-Q1 to 2026-Q1, then rose to 14% in 2026-Q2 (derived), 19% in 2026-Q3 and 21% in 2026-Q4, when Broadcom booked $22.3B against NVIDIA's $107.6B. Broadcom guides $26.0B for its next quarter.](../../assets/charts/02-broadcom-ai-vs-nvidia-dc.svg)
 
 ## Private companies worth knowing
 
@@ -109,7 +109,7 @@ Public information only; values are not like-for-like.
 > to $10.3B (Jul 2026) doubled its value in six months on pre-orders, not shipped volume [[S2506]](../../sources/bibliography.md#s2506)[[S2507]](../../sources/bibliography.md#s2507);
 > $21B a month later (🟡) doubled it again [[S91058]](../../sources/bibliography.md#s91058).
 
-![Horizontal bar chart of AI-chip start-up values: Cerebras about $40B at its May 2026 IPO (reports up to ~$56B fully diluted); Etched $21B (Series D, Aug 2026, reported); Groq ~$20B NVIDIA licence and team deal (Dec 2025); Lightmatter $4.4B (Oct 2024); Celestial AI $3.25B upfront from Marvell (Feb 2026); Tenstorrent ~$2.7B post-money (Dec 2024); d-Matrix $2.0B (Nov 2025); SambaNova ~$1.6B in stalled Intel talks versus $5B in 2021.](../../assets/charts/02-chip-startup-valuations.svg)
+![Horizontal bar chart of AI-chip start-up values: Cerebras about $40B at its May 2026 IPO (reports up to ~$56B fully diluted); Etched $21B (Series D, Aug 2026, reported); Groq ~$20B NVIDIA licence and team deal (Dec 2025); Lightmatter $4.4B (Oct 2024); Celestial AI $3.25B upfront from Marvell (Feb 2026); Fractile ~$7B (Nov 2026, no chip yet); Tenstorrent $6.2B (Oct 2026); Taalas ~$2.9B, bought by AMD (Nov 2026); d-Matrix $2.0B (Nov 2025); SambaNova ~$11B as reported for its 2026 Series F, disputed by another outlet at ~$2.4B.](../../assets/charts/02-chip-startup-valuations.svg)
 
 ## M&A history in the layer
 

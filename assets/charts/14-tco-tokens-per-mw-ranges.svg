@@ -3256,7 +3256,7 @@ z
    </g>
   </g>
   <g id="text_28">
-   <!-- Source: data from repo TCO model on InferenceX throughput and SemiAnalysis power [S14000] [S621] [S622] [S332] [S625] [S626] …; chart by repo · As of 2026-12-03 -->
+   <!-- Source: data from repo TCO model on InferenceX throughput and SemiAnalysis power [S14000] [S621] [S622] [S332] [S625] [S626] …; chart by repo · As of 2026-12-23 -->
    <g style="fill: #898781" transform="translate(9.504 446.193034) scale(0.081744 -0.081744)">
     <defs>
      <path id="DejaVuSans-1d" d="M 750 794 
@@ -3545,7 +3545,7 @@ z
     <use xlink:href="#DejaVuSans-14" transform="translate(8153.578125 0)"/>
     <use xlink:href="#DejaVuSans-15" transform="translate(8217.203125 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(8280.828125 0)"/>
-    <use xlink:href="#DejaVuSans-13" transform="translate(8316.90625 0)"/>
+    <use xlink:href="#DejaVuSans-15" transform="translate(8316.90625 0)"/>
     <use xlink:href="#DejaVuSans-16" transform="translate(8380.53125 0)"/>
    </g>
   </g>

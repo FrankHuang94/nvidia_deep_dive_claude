@@ -2402,7 +2402,7 @@ z
    </g>
   </g>
   <g id="text_22">
-   <!-- Source: data from IEEE 802.3, SNIA, Keysight, vendor listings [S5013] [S5014] [S5012] [S5010] [S5011] [S5000]; chart by repo · As of 2026-12-03 -->
+   <!-- Source: data from IEEE 802.3, SNIA, Keysight, vendor listings [S5013] [S5014] [S5012] [S5010] [S5011] [S5000]; chart by repo · As of 2026-12-23 -->
    <g style="fill: #898781" transform="translate(9.072 382.164478) scale(0.082 -0.082)">
     <defs>
      <path id="DejaVuSans-1d" d="M 750 794 
@@ -2603,7 +2603,7 @@ z
     <use xlink:href="#DejaVuSans-14" transform="translate(7026.890625 0)"/>
     <use xlink:href="#DejaVuSans-15" transform="translate(7090.515625 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(7154.140625 0)"/>
-    <use xlink:href="#DejaVuSans-13" transform="translate(7190.21875 0)"/>
+    <use xlink:href="#DejaVuSans-15" transform="translate(7190.21875 0)"/>
     <use xlink:href="#DejaVuSans-16" transform="translate(7253.84375 0)"/>
    </g>
   </g>

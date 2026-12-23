@@ -28,7 +28,7 @@ What changed between the v1.0 as-of date (**2026-11-05**) and **2026-12-03**. It
 
 | Fact | Tag | Sources |
 |---|---|---|
-| **2026-11-12:** Jensen Huang resigned as President, CEO and director after press reports about his personal relationships; CFO **Colette Kress** became interim CEO and **Harvey C. Jones** became NVIDIA's first Chair of the Board. Reports connected one relationship to a person US officials reportedly suspect of involvement in diverting NVIDIA chips to China | 🟢 (8-K) / 🟡 (reports) | S91007, S91009, S91010 |
+| **2026-11-12:** Jensen Huang resigned as President, CEO and director after press reports about his personal relationships; CFO **Colette Kress** became interim CEO and **Harvey C. Jones** became NVIDIA's first Chair of the Board. Reports connected one relationship to a person US officials reportedly suspect of involvement in diverting NVIDIA chips to China | 🟢 (8-K) / 🟡 (reports) | S91007, S91010 |
 | **2026-11-17:** Kress led the Q3 FY2027 call as interim CEO | 🟢 | S91004 |
 | **2026-11-23:** the board unanimously **reinstated Huang** as President, CEO and director; Kress returned to CFO only. Reports say the US administration intervened | 🟢 (reinstatement) / 🟡 (intervention) | S91008, S91010 |
 | Shares: record close **$239.24** (2026-10-06); ~$1.2T of value lost after the resignation; **+31 %** on 2026-11-23 (close $165.05 vs $125.53, ~$950B regained); **$156.67** on 2026-12-01 ≈ **$3.8T** market value (repo: ~24.0B shares) | 🟢 (prices) / 🟡 (cap estimates) | S91011, S91013 |

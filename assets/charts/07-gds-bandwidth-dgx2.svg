@@ -2582,7 +2582,7 @@ z
    </g>
   </g>
   <g id="text_23">
-   <!-- Source: data from NVIDIA Technical Blog; Blocks and Files [S7009] [S7010]; chart by repo · As of 2026-12-03 -->
+   <!-- Source: data from NVIDIA Technical Blog; Blocks and Files [S7009] [S7010]; chart by repo · As of 2026-12-23 -->
    <g style="fill: #898781" transform="translate(8.9856 325.255678) scale(0.082 -0.082)">
     <defs>
      <path id="DejaVuSans-1d" d="M 750 794 
@@ -2781,7 +2781,7 @@ z
     <use xlink:href="#DejaVuSans-14" transform="translate(5139.78125 0)"/>
     <use xlink:href="#DejaVuSans-15" transform="translate(5203.40625 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(5267.03125 0)"/>
-    <use xlink:href="#DejaVuSans-13" transform="translate(5303.109375 0)"/>
+    <use xlink:href="#DejaVuSans-15" transform="translate(5303.109375 0)"/>
     <use xlink:href="#DejaVuSans-16" transform="translate(5366.734375 0)"/>
    </g>
   </g>

@@ -1888,7 +1888,7 @@ L 355.68 321.231744
 L 355.68 306.446976 
 L 194.4 306.446976 
 z
-" clip-path="url(#p7a3983a950)" style="fill: url(#h3e9c576a97)"/>
+" clip-path="url(#p7a3983a950)" style="fill: #5f9e00"/>
    </g>
    <g id="patch_13">
     <path d="M 194.4 345.078144 
@@ -3206,7 +3206,7 @@ z
    </g>
   </g>
   <g id="text_38">
-   <!-- Source: data from NVIDIA, AMD, Huawei system specs; Intel; TrendForce [S312] [S126] [S313] [S314] [S315] [S316] …; chart by repo · As of 2026-12-03 -->
+   <!-- Source: data from NVIDIA, AMD, Huawei system specs; Intel; TrendForce [S312] [S126] [S313] [S314] [S315] [S316] …; chart by repo · As of 2026-12-23 -->
    <g style="fill: #898781" transform="translate(8.64 424.87288) scale(0.080884 -0.080884)">
     <defs>
      <path id="DejaVuSans-36" d="M 3425 4513 
@@ -3455,7 +3455,7 @@ z
     <use xlink:href="#DejaVuSans-14" transform="translate(7333.625 0)"/>
     <use xlink:href="#DejaVuSans-15" transform="translate(7397.25 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(7460.875 0)"/>
-    <use xlink:href="#DejaVuSans-13" transform="translate(7496.953125 0)"/>
+    <use xlink:href="#DejaVuSans-15" transform="translate(7496.953125 0)"/>
     <use xlink:href="#DejaVuSans-16" transform="translate(7560.578125 0)"/>
    </g>
   </g>
@@ -3466,48 +3466,6 @@ z
   </clipPath>
  </defs>
  <defs>
-  <pattern id="h3e9c576a97" patternUnits="userSpaceOnUse" x="0" y="0" width="72" height="72">
-   <rect x="0" y="0" width="73" height="73" fill="#5f9e00"/>
-   <path d="M -36 36 
-L 36 -36 
-M -32 40 
-L 40 -32 
-M -28 44 
-L 44 -28 
-M -24 48 
-L 48 -24 
-M -20 52 
-L 52 -20 
-M -16 56 
-L 56 -16 
-M -12 60 
-L 60 -12 
-M -8 64 
-L 64 -8 
-M -4 68 
-L 68 -4 
-M 0 72 
-L 72 0 
-M 4 76 
-L 76 4 
-M 8 80 
-L 80 8 
-M 12 84 
-L 84 12 
-M 16 88 
-L 88 16 
-M 20 92 
-L 92 20 
-M 24 96 
-L 96 24 
-M 28 100 
-L 100 28 
-M 32 104 
-L 104 32 
-M 36 108 
-L 108 36 
-" style="fill: #ffffff; stroke: #ffffff; stroke-width: 1.0; stroke-linecap: butt; stroke-linejoin: miter"/>
-  </pattern>
   <pattern id="h9f1f5c6747" patternUnits="userSpaceOnUse" x="0" y="0" width="72" height="72">
    <rect x="0" y="0" width="73" height="73" fill="#c4314b"/>
    <path d="M -36 36 

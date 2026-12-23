@@ -85,7 +85,7 @@ The accelerator loads before `import pandas` (or `sklearn`) and installs proxy o
 > [!TIP]
 > **Worked example — reading the sample.** The sample grows from 2 libraries in 2007 (cuBLAS, cuFFT) to 11 by 2017 and 29 by 2025. Before 2018, 10 of 11 were math, AI or communication libraries; since 2018, 12 of 18 (67%) serve other markets. **Conclusion:** NVIDIA's library investment shifted from "make GPUs usable" to "make GPUs necessary in new industries", while ~6M registered developers remained the reported base [[S528]](../../sources/bibliography.md#s528).
 
-![Line chart of NVIDIA-reported CUDA developers: 2 million in 2020, 3 million in early 2022, 4 million in mid 2023, 5 million in mid 2024 and about 6 million in March 2025, with the same ~6 million cited again in March 2026; cumulative CUDA downloads reached about 40 million by 2023.](../../assets/charts/01-cuda-developers.svg)
+![Line chart of NVIDIA-reported CUDA developers: 2 million in 2020, 3 million in early 2022, 4 million in mid 2023, 5 million in mid 2024 and about 6 million in March 2025, with the same ~6 million cited again in March 2026, then 11 million in December 2026 without a stated definition; cumulative CUDA downloads were about 40 million by 2023 and more than 900 million, probably counted differently, by December 2026.](../../assets/charts/01-cuda-developers.svg)
 
 > [!NOTE]
 > **🐂 Bull view:** each library is cheap relative to the GPU demand it unlocks, rivals must match dozens of domains, and lithography, genomics and analytics budgets do not follow AI spending cycles.

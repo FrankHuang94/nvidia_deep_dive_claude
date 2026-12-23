@@ -63,7 +63,7 @@ hbm_market_share,HBM supplier revenue share,2025-Q3,share,22,pct,Samsung,reporte
 hbm_market_share,HBM supplier revenue share,2025-Q3,share,21,pct,Micron,reported,S377,Counterpoint HBM revenue share. QA: recheck (from prior knowledge; not re-verified 2026-11-05).
 hbm_market_share,NVIDIA share of HBM demand (proxy),2026,share,60,pct,,speculative,S379,"Repo inference: nearly all HBM is co-packaged on CoWoS, so NVIDIA's ~60% share of 2026 CoWoS bookings is used as a proxy for its share of HBM bit demand. No supplier discloses this."
 hbm_market_size,HBM total addressable market,2025,market_size,35,USD B,,reported,S399,Micron estimate. QA: recheck (from prior knowledge; not re-verified 2026-11-05).
-hbm_market_size,HBM total addressable market,2028,market_size,100,USD B,,estimate,S399,"Micron forecast (~$100B by CY2028, pulled in from 2030). QA: recheck (from prior knowledge; not re-verified 2026-11-05)."
+hbm_market_size,HBM total addressable market,2027,market_size,200,USD B,,reported,S92221;S399,Micron forecast (2026-12-17): HBM market to approach $200B in CY2027. Supersedes its earlier ~$100B-by-CY2028 forecast.
 hbm_per_gpu,NVIDIA P100,2016,stacks,4,stacks,,confirmed,S125,HBM2.
 hbm_per_gpu,NVIDIA P100,2016,capacity,16,GB,,confirmed,S125,HBM2.
 hbm_per_gpu,NVIDIA P100,2016,bandwidth,0.732,TB/s,,confirmed,S125,HBM2.

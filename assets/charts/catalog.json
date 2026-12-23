@@ -29,7 +29,7 @@
       "S401"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/00-annual-revenue-by-segment.svg",
     "html": null
   },
@@ -74,7 +74,7 @@
       "S18027"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/00-gross-margin-path-and-guide.svg",
     "html": null
   },
@@ -108,7 +108,7 @@
       "S1513"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/00-moat-strength-by-layer.svg",
     "html": null
   },
@@ -140,7 +140,7 @@
       "S1513"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/00-moat-vs-value-capture.svg",
     "html": null
   },
@@ -166,7 +166,7 @@
       "S401"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/00-nvidia-revenue-by-fiscal-year.svg",
     "html": null
   },
@@ -221,7 +221,7 @@
       "S91001"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/00-quarterly-revenue-and-guidance.svg",
     "html": null
   },
@@ -262,7 +262,7 @@
       "S547"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/00-rival-verdicts-by-layer.svg",
     "html": null
   },
@@ -270,7 +270,7 @@
     "id": "00-thesis-in-five-numbers",
     "title": "The thesis in five numbers: 20× rack throughput, 2.3× from software alone, $390B of supply, 19× more stakes, and rivals still gaining",
     "subtitle": "One then-vs-now pair per thesis point; each panel has its own units and scale",
-    "alt": "Five small bar-chart panels, one per thesis point. 1: DeepSeek-R1 tokens per second per GPU at 50 tokens/s per user rise from about 308 on H200 to about 6,261 on a GB300 NVL72 rack, about 20 times. 2: software alone lifted a B200 from about 2,000 to 4,600 tokens/s per GPU between February and May 2025, 2.3 times. 3: supply and capacity commitments rose from $119B (Q1 FY2027) to $390B (Q3 FY2027). 4: NVIDIA's private equity stakes rose from $3.4B (Jan 2025) to $65.5B (Oct 2026), about 19 times. 5: Broadcom's AI revenue rose from about 12% of NVIDIA's data-center revenue (2024-25 average) to about 19% in calendar Q3 2026.",
+    "alt": "Five small bar-chart panels, one per thesis point. 1: DeepSeek-R1 tokens per second per GPU at 50 tokens/s per user rise from about 308 on H200 to about 6,261 on a GB300 NVL72 rack, about 20 times. 2: software alone lifted a B200 from about 2,000 to 4,600 tokens/s per GPU between February and May 2025, 2.3 times. 3: supply and capacity commitments rose from $119B (Q1 FY2027) to $390B (Q3 FY2027). 4: NVIDIA's private equity stakes rose from $3.4B (Jan 2025) to $65.5B (Oct 2026), about 19 times. 5: Broadcom's AI revenue rose from about 12% of NVIDIA's data-center revenue (2024-25 average) to about 21% in calendar Q4 2026.",
     "data": [
       "x00_thesis_metrics.csv"
     ],
@@ -282,18 +282,17 @@
       "S621",
       "S646",
       "S404",
-      "S91005",
-      "S91006",
+      "S92002",
+      "S92003",
       "S13043",
-      "S91021",
       "S660",
       "S661",
       "S451",
-      "S2516",
-      "S405"
+      "S92150",
+      "S91001"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/00-thesis-in-five-numbers.svg",
     "html": null
   },
@@ -328,15 +327,15 @@
       "S404"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/01-capital-deployment.svg",
     "html": null
   },
   {
     "id": "01-cuda-developers",
-    "title": "CUDA developers tripled from 2M (2020) to ~6M, then NVIDIA's count went flat",
+    "title": "CUDA developers: 2M (2020), a plateau at ~6M, then a stated 11M (Dec 2026)",
     "subtitle": "Registered CUDA developers as cited by NVIDIA in keynotes, blogs and earnings calls, millions",
-    "alt": "Line chart of NVIDIA-reported CUDA developers: 2 million in 2020, 3 million in early 2022, 4 million in mid 2023, 5 million in mid 2024 and about 6 million in March 2025, with the same ~6 million cited again in March 2026; cumulative CUDA downloads reached about 40 million by 2023.",
+    "alt": "Line chart of NVIDIA-reported CUDA developers: 2 million in 2020, 3 million in early 2022, 4 million in mid 2023, 5 million in mid 2024 and about 6 million in March 2025, with the same ~6 million cited again in March 2026, then 11 million in December 2026 without a stated definition; cumulative CUDA downloads were about 40 million by 2023 and more than 900 million, probably counted differently, by December 2026.",
     "data": [
       "01_flywheel_ecosystem.csv"
     ],
@@ -355,10 +354,11 @@
       "S534",
       "S535",
       "S536",
-      "S528"
+      "S528",
+      "S91017"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/01-cuda-developers.svg",
     "html": null
   },
@@ -392,10 +392,11 @@
       "S534",
       "S535",
       "S536",
-      "S528"
+      "S528",
+      "S91017"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/01-loop-engines.svg",
     "html": null
   },
@@ -452,15 +453,15 @@
       "S91004"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/01-revenue-mix-stacked-area.svg",
     "html": null
   },
   {
     "id": "02-broadcom-ai-vs-nvidia-dc",
-    "title": "Broadcom's AI revenue rose from ~12% to ~19% of NVIDIA's data-center revenue in 2026",
+    "title": "Broadcom's AI revenue rose from ~12% to ~21% of NVIDIA's data-center revenue in 2026",
     "subtitle": "Broadcom AI semiconductor revenue ÷ NVIDIA Data Center revenue, same calendar quarter of quarter-end, %",
-    "alt": "Bar chart: Broadcom's quarterly AI semiconductor revenue held at about 11-14% of NVIDIA's data-center revenue from 2024-Q1 to 2026-Q1, then rose to 14% in 2026-Q2 (derived) and 19% in 2026-Q3, when Broadcom booked $16.7B against NVIDIA's $89.0B. Broadcom guides $21.7B for its next quarter.",
+    "alt": "Bar chart: Broadcom's quarterly AI semiconductor revenue held at about 11-14% of NVIDIA's data-center revenue from 2024-Q1 to 2026-Q1, then rose to 14% in 2026-Q2 (derived), 19% in 2026-Q3 and 21% in 2026-Q4, when Broadcom booked $22.3B against NVIDIA's $107.6B. Broadcom guides $26.0B for its next quarter.",
     "data": [
       "market_share.csv",
       "l02_custom_silicon_revenue.csv",
@@ -477,11 +478,13 @@
       "S661",
       "S451",
       "S2516",
+      "S92150",
       "S403",
-      "S405"
+      "S405",
+      "S91001"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/02-broadcom-ai-vs-nvidia-dc.svg",
     "html": null
   },
@@ -515,15 +518,15 @@
       "S474"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/02-chip-program-cost-ladder.svg",
     "html": null
   },
   {
     "id": "02-chip-startup-valuations",
-    "title": "AI-chip start-up values span ~$1.6B–$40B; Groq's ~$20B exit went to NVIDIA",
+    "title": "AI-chip start-up values span $2B–40B; Groq's ~$20B exit went to NVIDIA",
     "subtitle": "Latest disclosed valuation or deal value, US$ billions (basis varies: see labels)",
-    "alt": "Horizontal bar chart of AI-chip start-up values: Cerebras about $40B at its May 2026 IPO (reports up to ~$56B fully diluted); Etched $21B (Series D, Aug 2026, reported); Groq ~$20B NVIDIA licence and team deal (Dec 2025); Lightmatter $4.4B (Oct 2024); Celestial AI $3.25B upfront from Marvell (Feb 2026); Tenstorrent ~$2.7B post-money (Dec 2024); d-Matrix $2.0B (Nov 2025); SambaNova ~$1.6B in stalled Intel talks versus $5B in 2021.",
+    "alt": "Horizontal bar chart of AI-chip start-up values: Cerebras about $40B at its May 2026 IPO (reports up to ~$56B fully diluted); Etched $21B (Series D, Aug 2026, reported); Groq ~$20B NVIDIA licence and team deal (Dec 2025); Lightmatter $4.4B (Oct 2024); Celestial AI $3.25B upfront from Marvell (Feb 2026); Fractile ~$7B (Nov 2026, no chip yet); Tenstorrent $6.2B (Oct 2026); Taalas ~$2.9B, bought by AMD (Nov 2026); d-Matrix $2.0B (Nov 2025); SambaNova ~$11B as reported for its 2026 Series F, disputed by another outlet at ~$2.4B.",
     "data": [
       "l02_chip_startups.csv"
     ],
@@ -534,15 +537,22 @@
     ],
     "source": "company announcements, IPO and press reports",
     "source_ids": [
-      "S2512",
       "S2511",
-      "S2509",
+      "S92160",
+      "S92161",
       "S2513",
       "S2510",
+      "S15516",
+      "S2509",
+      "S91057",
+      "S92196",
+      "S15518",
+      "S2512",
       "S90018",
       "S90019",
       "S474",
       "S118",
+      "S91056",
       "S91058",
       "S2507",
       "S2506",
@@ -550,7 +560,7 @@
       "S2505"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/02-chip-startup-valuations.svg",
     "html": null
   },
@@ -597,7 +607,7 @@
       "S2008"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/02-decode-throughput-by-precision.svg",
     "html": null
   },
@@ -644,7 +654,7 @@
       "S35019"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/02-die-area-vs-reticle-limit.svg",
     "html": null
   },
@@ -691,7 +701,7 @@
       "S35019"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/02-flops-by-precision-log.svg",
     "html": "assets/interactive/02-flops-by-precision-log.html"
   },
@@ -723,7 +733,7 @@
       "S33002"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/02-flops-per-clock-cpu-gpu-asic.svg",
     "html": null
   },
@@ -765,7 +775,7 @@
       "S35015"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/02-fp64-per-gpu-by-generation.svg",
     "html": null
   },
@@ -810,7 +820,7 @@
       "S169"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/02-fp8-per-watt-vs-memory.svg",
     "html": null
   },
@@ -858,6 +868,7 @@
       "S144",
       "S145",
       "S90093",
+      "S92155",
       "S151",
       "S154",
       "S155",
@@ -865,10 +876,11 @@
       "S158",
       "S161",
       "S163",
+      "S92123",
       "S90034"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/02-fp8-roadmap-by-vendor.svg",
     "html": null
   },
@@ -902,7 +914,7 @@
       "S103"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/02-memory-hierarchy-capacity-vs-bandwidth.svg",
     "html": null
   },
@@ -928,7 +940,7 @@
       "S35009"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/02-multi-die-silicon-cost.svg",
     "html": null
   },
@@ -970,7 +982,7 @@
       "S35015"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/02-perf-per-watt-by-generation.svg",
     "html": null
   },
@@ -1005,7 +1017,7 @@
       "S226"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/02-rubin-spec-revision.svg",
     "html": null
   },
@@ -1055,7 +1067,7 @@
       "S35015"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/02-sms-and-throughput-per-sm.svg",
     "html": null
   },
@@ -1099,7 +1111,7 @@
       "S35015"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/02-tdp-by-generation.svg",
     "html": null
   },
@@ -1138,7 +1150,7 @@
       "S35015"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/02-throughput-multiple-vs-bf16.svg",
     "html": null
   },
@@ -1176,7 +1188,7 @@
       "S35015"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/02-transistor-count-by-generation.svg",
     "html": null
   },
@@ -1208,8 +1220,8 @@
       "S404",
       "S407",
       "S431",
-      "S91005",
-      "S91006",
+      "S92002",
+      "S92003",
       "S439",
       "S440",
       "S441",
@@ -1227,7 +1239,7 @@
       "S378"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/03-commitments-vs-cowos-and-revenue.svg",
     "html": null
   },
@@ -1276,7 +1288,7 @@
       "S35019"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/03-compute-vs-memory-bandwidth-growth.svg",
     "html": null
   },
@@ -1299,15 +1311,15 @@
       "S378"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/03-cowos-capacity-and-nvidia-share.svg",
     "html": null
   },
   {
     "id": "03-cowos-capacity-outlook-2028",
-    "title": "Reported plans would take CoWoS to ~260k wafers/month by 2028, ~17x end-2023",
+    "title": "Reported plans would take CoWoS to ~240k wafers/month by 2028, ~16x end-2023",
     "subtitle": "TSMC CoWoS capacity at year end, k wafers/month: midpoint and range of press-reported estimates (all Est.)",
-    "alt": "Bar chart with ranges of estimated TSMC CoWoS capacity at year end: 2023 about 15k wafers per month (13-15k), 2024 about 35k (32-40k), 2025 about 75k (65-80k), 2026 about 120k (105-130k), 2027 projected 170-230k and 2028 projected about 260k, roughly 17 times end-2023. All figures are analyst or press estimates; TSMC does not disclose CoWoS capacity in wafers.",
+    "alt": "Bar chart with ranges of estimated TSMC CoWoS capacity at year end: 2023 about 15k wafers per month (13-15k), 2024 about 35k (32-40k), 2025 about 75k (65-80k), 2026 about 120k (105-130k), 2027 projected 170-230k and 2028 projected 220-260k, roughly 16 times end-2023. All figures are analyst or press estimates; TSMC does not disclose CoWoS capacity in wafers.",
     "data": [
       "l03_cowos_outlook.csv"
     ],
@@ -1323,10 +1335,11 @@
       "S3002",
       "S3510",
       "S3001",
-      "S91067"
+      "S91067",
+      "S92262"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/03-cowos-capacity-outlook-2028.svg",
     "html": null
   },
@@ -1353,7 +1366,7 @@
       "S33007"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/03-decode-ceiling-vs-batch-32k.svg",
     "html": null
   },
@@ -1402,7 +1415,7 @@
       "S35019"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/03-hbm-bandwidth-per-gpu.svg",
     "html": null
   },
@@ -1452,7 +1465,7 @@
       "S35019"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/03-hbm-capacity-per-gpu.svg",
     "html": null
   },
@@ -1474,7 +1487,7 @@
       "S377"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/03-hbm-market-share-by-supplier.svg",
     "html": null
   },
@@ -1506,15 +1519,15 @@
       "S32004"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/03-hbm-needed-vs-per-gpu-hbm.svg",
     "html": null
   },
   {
     "id": "03-hbm-share-shift-2025-2026",
-    "title": "Samsung's HBM share nearly doubled to 33% in a year; SK hynix fell from 62% to 50%",
+    "title": "Samsung's HBM share doubled to 35% in five quarters; SK hynix fell from 62% to 44%",
     "subtitle": "Share of HBM revenue by supplier, % (Counterpoint Research); hatched bar = forecast for Samsung in Q4 2026",
-    "alt": "Stacked 100% bar chart of HBM revenue share. Q2 2025: SK hynix 62%, Micron 21%, Samsung 17%. Q3 2025: 57/21/22. Q1 2026: SK hynix 58%, Samsung 21%, Micron 21%. Q2 2026: SK hynix 50%, Samsung 33%, Micron 18%. A hatched bar shows the forecast of about 40% for Samsung in Q4 2026 (KB Securities, echoed by Samsung).",
+    "alt": "Stacked 100% bar chart of HBM revenue share. Q2 2025: SK hynix 62%, Micron 21%, Samsung 17%. Q3 2025: 57/21/22. Q1 2026: SK hynix 58%, Samsung 21%, Micron 21%. Q2 2026: 50/33/18. Q3 2026: SK hynix 44%, Samsung 35%, Micron 21%. A hatched bar shows the forecast of about 40% for Samsung in Q4 2026 (KB Securities, echoed by Samsung).",
     "data": [
       "hbm_and_packaging.csv",
       "l03_hbm_share_2026.csv"
@@ -1527,10 +1540,11 @@
     "source_ids": [
       "S377",
       "S3500",
-      "S3501"
+      "S3501",
+      "S92225"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/03-hbm-share-shift-2025-2026.svg",
     "html": null
   },
@@ -1566,7 +1580,7 @@
       "S360"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/03-hbm-stack-bandwidth-by-generation.svg",
     "html": null
   },
@@ -1595,7 +1609,7 @@
       "S369"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/03-hbm-stack-capacity-by-generation.svg",
     "html": null
   },
@@ -1637,7 +1651,7 @@
       "S35020"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/03-hbm-stacks-per-package.svg",
     "html": null
   },
@@ -1685,7 +1699,7 @@
       "S90034"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/03-memory-roadmap-by-vendor.svg",
     "html": null
   },
@@ -1709,7 +1723,7 @@
       "S330"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/03-memory-share-of-rack-bom.svg",
     "html": null
   },
@@ -1755,7 +1769,7 @@
       "S170"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/03-memory-supply-verdict-heatmap.svg",
     "html": null
   },
@@ -1798,6 +1812,7 @@
       "S144",
       "S145",
       "S90093",
+      "S92155",
       "S166",
       "S170",
       "S172",
@@ -1810,7 +1825,7 @@
       "S272"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/03-memory-tiers-bandwidth-vs-capacity.svg",
     "html": null
   },
@@ -1838,7 +1853,7 @@
       "S509"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/03-packages-per-cowos-wafer.svg",
     "html": null
   },
@@ -1895,13 +1910,13 @@
       "S407",
       "S431",
       "S405",
-      "S91005",
-      "S91006",
+      "S92002",
+      "S92003",
       "S91001",
       "S91027"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/03-purchase-obligations-over-time.svg",
     "html": null
   },
@@ -1937,7 +1952,7 @@
       "S163"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/03-rack-hbm-after-rubin-revision.svg",
     "html": null
   },
@@ -1970,15 +1985,15 @@
       "S337"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/03-supply-chain-value-sankey.svg",
     "html": "assets/interactive/03-supply-chain-value-sankey.html"
   },
   {
     "id": "03-value-chain-margins",
-    "title": "Memory makers now out-earn NVIDIA: Micron's gross margin 86.8% vs NVIDIA's 74.8%; ODMs ~2%",
+    "title": "Memory makers now out-earn NVIDIA: Micron's gross margin 86.7% vs NVIDIA's 74.8%; ODMs ~2%",
     "subtitle": "Latest margin by company in the AI-rack supply chain, %; hatched = operating margin (gross is higher) or estimate",
-    "alt": "Horizontal bar chart of margins: Micron 86.8% GAAP gross margin (fiscal Q4 2026), SK hynix about 80% operating margin (Q3 2026), NVIDIA 74.8% gross (Q3 FY2027), Astera Labs about 72% gross (guidance), TSMC 66.4% gross (Q3 2026), Advantest 51.9% operating (FY2026 forecast), Foxconn about 6.3% gross (Q2 2025) and rack ODMs an estimated 2.7% (GB300 NVL72) and 1.9% (Vera Rubin NVL72) gross margin on the rack.",
+    "alt": "Horizontal bar chart of margins: Micron 86.7% GAAP gross margin (fiscal Q1 2027), SK hynix about 80% operating margin (Q3 2026), NVIDIA 74.8% gross (Q3 FY2027), Astera Labs about 72% gross (guidance), TSMC 66.4% gross (Q3 2026), Advantest 51.9% operating (FY2026 forecast), Foxconn about 6.3% gross (Q2 2025) and rack ODMs an estimated 2.7% (GB300 NVL72) and 1.9% (Vera Rubin NVL72) gross margin on the rack.",
     "data": [
       "l03_value_chain_margins.csv"
     ],
@@ -1996,10 +2011,10 @@
       "S3525",
       "S91001",
       "S3502",
-      "S3533"
+      "S92220"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/03-value-chain-margins.svg",
     "html": null
   },
@@ -2022,7 +2037,7 @@
       "S4505"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/04-amd-x86-server-share-units-vs-revenue.svg",
     "html": null
   },
@@ -2044,15 +2059,15 @@
       "S4509"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/04-arm-royalty-rate-ladder.svg",
     "html": null
   },
   {
     "id": "04-arm-server-cpu-share-trackers",
-    "title": "Arm holds 13–18% of server CPU units but ~48% of server revenue",
+    "title": "Arm holds 13–18% of server CPU units but ~49% of server revenue",
     "subtitle": "Arm share of server CPU shipments (%) by tracker, 2025–2030; dashed/hollow = forecast; diamond = share of server system revenue",
-    "alt": "Line chart of Arm's share of server CPU units: Mercury Research 12.5% (Q4 2025) and 13.2% (Q1 2026); UBS 11.5% (Q1 2025) and 17.7% (Q1 2026) with a 40-45% forecast for 2030; TrendForce about 10% in 2025, over 20% forecast for 2026 and about 30% for 2027. IDC puts non-x86 (mostly Arm) at 47.9% of Q1 2026 server revenue, inflated by NVIDIA Grace-based GPU racks where the CPU is a small part of the cost.",
+    "alt": "Line chart of Arm's share of server CPU units: Mercury Research 12.5% (Q4 2025) and 13.2% (Q1 2026); UBS 11.5% (Q1 2025) and 17.7% (Q1 2026) with a 40-45% forecast for 2030; TrendForce about 10% in 2025, over 20% forecast for 2026 and about 30% for 2027. IDC puts non-x86 (mostly Arm) at 47.9% of Q1 2026 and 48.7% of Q3 2026 server revenue, inflated by NVIDIA Grace-based GPU racks where the CPU is a small part of the cost.",
     "data": [
       "l04_cpu_market_share.csv"
     ],
@@ -2065,10 +2080,11 @@
       "S4503",
       "S4502",
       "S4500",
-      "S4501"
+      "S4501",
+      "S92270"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/04-arm-server-cpu-share-trackers.svg",
     "html": null
   },
@@ -2114,7 +2130,7 @@
       "S4516"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/04-cpu-competitor-heatmap.svg",
     "html": null
   },
@@ -2155,7 +2171,7 @@
       "S186"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/04-cpu-cores-and-memory-bandwidth.svg",
     "html": null
   },
@@ -2188,7 +2204,7 @@
       "S466"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/04-cpu-deal-values.svg",
     "html": null
   },
@@ -2220,7 +2236,7 @@
       "S33004"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/04-cpu-gpu-bandwidth-pcie-vs-c2c.svg",
     "html": null
   },
@@ -2257,7 +2273,7 @@
       "S33004"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/04-cpu-memory-bandwidth-per-core.svg",
     "html": null
   },
@@ -2309,6 +2325,7 @@
       "S303",
       "S330",
       "S103",
+      "S91017",
       "S163",
       "S344",
       "S345",
@@ -2321,7 +2338,7 @@
       "S4012"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/04-cpus-per-8-gpus-by-system.svg",
     "html": null
   },
@@ -2344,7 +2361,7 @@
       "S314"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/04-dgx2-data-loading-bottleneck.svg",
     "html": null
   },
@@ -2373,7 +2390,7 @@
       "S4000"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/04-grace-to-vera-generational-gains.svg",
     "html": null
   },
@@ -2415,7 +2432,7 @@
       "S144"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/04-host-link-bandwidth-per-gpu.svg",
     "html": null
   },
@@ -2456,7 +2473,7 @@
       "S354"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/04-host-memory-per-accelerator.svg",
     "html": null
   },
@@ -2499,7 +2516,7 @@
       "S354"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/04-host-threads-per-accelerator.svg",
     "html": null
   },
@@ -2540,7 +2557,7 @@
       "S32002"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/04-kv-cache-reload-time.svg",
     "html": null
   },
@@ -2587,7 +2604,7 @@
       "S4515"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/04-server-cpu-core-count-roadmap.svg",
     "html": null
   },
@@ -2623,7 +2640,7 @@
       "S185"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/04-server-cpu-memory-bandwidth-roadmap.svg",
     "html": null
   },
@@ -2648,7 +2665,7 @@
       "S362"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/04-vera-rubin-rack-cpu-share.svg",
     "html": null
   },
@@ -2676,7 +2693,7 @@
       "S5000"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/05-copper-reach-vs-lane-rate.svg",
     "html": null
   },
@@ -2698,7 +2715,7 @@
       "S5005"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/05-deepep-nvlink-vs-rdma.svg",
     "html": null
   },
@@ -2733,7 +2750,7 @@
       "S102"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/05-moe-all-to-all-time-by-system.svg",
     "html": null
   },
@@ -2771,7 +2788,7 @@
       "S200"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/05-nvl72-spine-copper-vs-optics.svg",
     "html": null
   },
@@ -2793,7 +2810,7 @@
       "S622"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/05-nvl72-vs-nvl8-deepseek-frontier.svg",
     "html": null
   },
@@ -2839,15 +2856,15 @@
       "S508"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/05-nvlink-domain-bandwidth-by-system.svg",
     "html": null
   },
   {
     "id": "05-nvlink-fusion-partner-timeline",
-    "title": "NVLink Fusion: 8 launch partners, 13 by June 2026, one hyperscale XPU",
+    "title": "NVLink Fusion: 8 launch partners, 15 by November 2026, one hyperscale XPU",
     "subtitle": "Publicly announced NVLink Fusion partners by category and announcement date (filled = company-confirmed, hollow = reported)",
-    "alt": "Timeline dot chart of NVLink Fusion partners. At launch on 19 May 2025: MediaTek, Marvell and Alchip (design services), Synopsys and Cadence (EDA), Astera Labs (connectivity), Qualcomm and Fujitsu (CPUs). Later: Intel x86 CPUs (Sept 2025), Arm Neoverse (Nov 2025), AWS Trainium4 (Dec 2025, the only hyperscaler accelerator) and, as reported but not confirmed, Ayar Labs and Lightmatter for optics (June 2026). AMD, Broadcom and Google are absent.",
+    "alt": "Timeline dot chart of NVLink Fusion partners. At launch on 19 May 2025: MediaTek, Marvell and Alchip (design services), Synopsys and Cadence (EDA), Astera Labs (connectivity), Qualcomm and Fujitsu (CPUs). Later: Intel x86 CPUs (Sept 2025), Arm Neoverse (Nov 2025), AWS Trainium4 (Dec 2025, the only hyperscaler accelerator) and, as reported but not confirmed, Ayar Labs and Lightmatter for optics (June 2026). In November 2026 Rebellions with SK Telecom and d-Matrix added inference accelerators. AMD, Broadcom and Google are absent.",
     "data": [
       "l05_nvlink_fusion_partners.csv"
     ],
@@ -2870,10 +2887,12 @@
       "S219",
       "S518",
       "S156",
-      "S5022"
+      "S5022",
+      "S92199",
+      "S91059"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/05-nvlink-fusion-partner-timeline.svg",
     "html": null
   },
@@ -2908,7 +2927,7 @@
       "S212"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/05-nvlink-generations.svg",
     "html": null
   },
@@ -2949,7 +2968,7 @@
       "S508"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/05-nvlink-pairs-per-gpu-and-rate.svg",
     "html": null
   },
@@ -2989,7 +3008,7 @@
       "S221"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/05-nvlink-vs-pcie-bandwidth.svg",
     "html": null
   },
@@ -3019,7 +3038,7 @@
       "S211"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/05-nvswitch-generations.svg",
     "html": null
   },
@@ -3064,7 +3083,7 @@
       "S220"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/05-open-standards-time-to-silicon.svg",
     "html": null
   },
@@ -3114,7 +3133,7 @@
       "S296"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/05-scale-up-bandwidth-per-accelerator-by-vendor.svg",
     "html": null
   },
@@ -3171,7 +3190,7 @@
       "S90052"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/05-scale-up-competitor-heatmap.svg",
     "html": null
   },
@@ -3205,7 +3224,7 @@
       "S464"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/05-scale-up-deal-values.svg",
     "html": null
   },
@@ -3261,7 +3280,7 @@
       "S224"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/05-scale-up-domain-size-by-vendor.svg",
     "html": null
   },
@@ -3311,7 +3330,7 @@
       "S296"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/05-scale-up-domain-vs-bandwidth.svg",
     "html": null
   },
@@ -3370,15 +3389,15 @@
       "S213"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/05-scale-up-roadmap-progression.svg",
     "html": null
   },
   {
     "id": "05-scale-up-supplier-revenue",
-    "title": "NVIDIA networking books ~$17.5B a quarter, ~4× three connectivity suppliers combined",
+    "title": "NVIDIA networking books ~$21.0B a quarter, ~5× three connectivity suppliers combined",
     "subtitle": "Latest reported quarterly revenue (US$ B); hatched = repo-derived estimate; scopes differ (see labels)",
-    "alt": "Horizontal bar chart of quarterly revenue: NVIDIA networking about $17.5B in Q2 FY2027 (estimate from the CFO's +18% q/q on $14.8B; growth in Q4 FY2026 was driven primarily by NVLink scale-up switches), Amphenol AI-related IT datacom about $3.7B in Q3 2026 (derived: 48% of $10.2B sales, three-quarters AI), Credo $0.48B (quarter to August 2026) and Astera Labs $0.39B (Q2 2026, guiding ~$0.55B for Q3). Together the three suppliers book about $4.6B, roughly a quarter of NVIDIA's networking.",
+    "alt": "Horizontal bar chart of quarterly revenue: NVIDIA networking above $21.0B in Q3 FY2027 (a lower bound given by the CFO; growth in Q4 FY2026 was driven primarily by NVLink scale-up switches), Amphenol AI-related IT datacom about $3.7B in Q3 2026 (derived: 48% of $10.2B sales, three-quarters AI), Credo $0.48B (quarter to August 2026) and Astera Labs $0.39B (Q2 2026, guiding ~$0.55B for Q3). Together the three suppliers book about $4.6B, about 22% of NVIDIA's networking.",
     "data": [
       "l05_value_chain.csv"
     ],
@@ -3389,18 +3408,19 @@
     ],
     "source": "company filings and earnings coverage (l05_value_chain.csv)",
     "source_ids": [
-      "S408",
-      "S90012",
+      "S91004",
       "S5503",
       "S5505",
       "S3524",
       "S402",
       "S5514",
       "S403",
-      "S90014"
+      "S90014",
+      "S408",
+      "S90012"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/05-scale-up-supplier-revenue.svg",
     "html": null
   },
@@ -3436,7 +3456,7 @@
       "S204"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/05-scale-up-vs-scale-out-per-gpu.svg",
     "html": null
   },
@@ -3472,7 +3492,7 @@
       "S253"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/05-shard-transfer-time.svg",
     "html": null
   },
@@ -3512,7 +3532,7 @@
       "S508"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/05-switch-chips-and-copper-pairs.svg",
     "html": null
   },
@@ -3547,7 +3567,7 @@
       "S254"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/05-torus-vs-switched-all-to-all.svg",
     "html": null
   },
@@ -3574,7 +3594,7 @@
       "S6008"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/06-ai-cluster-fabrics.svg",
     "html": null
   },
@@ -3599,7 +3619,7 @@
       "S6015"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/06-allreduce-traffic-sharp.svg",
     "html": null
   },
@@ -3627,7 +3647,7 @@
       "S6023"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/06-cpo-power-100k-gpus.svg",
     "html": null
   },
@@ -3655,7 +3675,7 @@
       "S264"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/06-cpo-vs-pluggable-power.svg",
     "html": null
   },
@@ -3683,7 +3703,7 @@
       "S265"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/06-fat-tree-max-gpus-by-radix.svg",
     "html": null
   },
@@ -3706,7 +3726,7 @@
       "S90054"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/06-ib-vs-ethernet-ai-backend-share.svg",
     "html": null
   },
@@ -3734,7 +3754,7 @@
       "S324"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/06-network-share-of-cluster-capex.svg",
     "html": null
   },
@@ -3777,7 +3797,7 @@
       "S91004"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/06-networking-attach-per-compute.svg",
     "html": null
   },
@@ -3802,6 +3822,7 @@
       "S6521",
       "S6511",
       "S6512",
+      "S92168",
       "S218",
       "S4514",
       "S4513",
@@ -3809,10 +3830,12 @@
       "S464",
       "S6510",
       "S6522",
-      "S91076"
+      "S91076",
+      "S92169",
+      "S92170"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/06-networking-deal-values.svg",
     "html": null
   },
@@ -3864,7 +3887,7 @@
       "S91004"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/06-networking-revenue-and-share.svg",
     "html": null
   },
@@ -3872,7 +3895,7 @@
     "id": "06-networking-value-pool-by-vendor",
     "title": "NVIDIA's ~$31B networking line is ~6× Innolight's revenue and ~9× Arista's AI target",
     "subtitle": "Latest annual revenue tied to AI networking, US$ B (period in label); hatched = annualized or includes non-networking",
-    "alt": "Horizontal bar chart of AI-networking-related revenue: NVIDIA networking $31.4B in FY2026 and a ~$70B annualized run-rate in Q2 FY2027 (both include NVLink switches); Broadcom AI semiconductors $20.2B in FY2025, which mixes custom XPUs with AI Ethernet; optics makers Innolight $5.3B and Eoptolink $3.5B in 2025; Arista's 2026 AI networking target of at least $3.6B; Credo $1.34B in fiscal 2026. NVIDIA alone books more networking revenue than the merchant switch, optics and cable specialists shown combined, excluding Broadcom.",
+    "alt": "Horizontal bar chart of AI-networking-related revenue: NVIDIA networking $31.4B in FY2026 and a ~$84B annualized run-rate in Q3 FY2027 (both include NVLink switches); Broadcom AI semiconductors ~$58B in FY2026, which mixes custom XPUs with AI Ethernet; optics makers Innolight $5.3B and Eoptolink $3.5B in 2025; Arista's 2026 AI networking target of at least $3.6B; Credo $1.34B in fiscal 2026. NVIDIA alone books more networking revenue than the merchant switch, optics and cable specialists shown combined, excluding Broadcom.",
     "data": [
       "l06_networking_vendor_revenue.csv"
     ],
@@ -3885,9 +3908,9 @@
     "source_ids": [
       "S402",
       "S1",
-      "S408",
-      "S409",
-      "S661",
+      "S91004",
+      "S92151",
+      "S6504",
       "S6513",
       "S6500",
       "S6501",
@@ -3895,7 +3918,7 @@
       "S6514"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/06-networking-value-pool-by-vendor.svg",
     "html": null
   },
@@ -3921,7 +3944,7 @@
       "S264"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/06-optics-per-gpu.svg",
     "html": null
   },
@@ -3953,7 +3976,7 @@
       "S292"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/06-scale-out-bandwidth-per-accelerator.svg",
     "html": null
   },
@@ -4002,7 +4025,7 @@
       "S292"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/06-scale-out-competitor-heatmap.svg",
     "html": null
   },
@@ -4058,7 +4081,7 @@
       "S256"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/06-serdes-lane-rate-progression.svg",
     "html": null
   },
@@ -4081,7 +4104,7 @@
       "S6010"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/06-spectrum-x-effective-bandwidth.svg",
     "html": null
   },
@@ -4105,7 +4128,7 @@
       "S393"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/06-step-time-vs-tail-latency.svg",
     "html": null
   },
@@ -4139,7 +4162,7 @@
       "S284"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/06-switch-aggregate-bandwidth.svg",
     "html": null
   },
@@ -4171,7 +4194,7 @@
       "S264"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/06-switch-generation-race.svg",
     "html": null
   },
@@ -4197,7 +4220,7 @@
       "S254"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/06-switch-port-speed-by-generation.svg",
     "html": null
   },
@@ -4224,7 +4247,7 @@
       "S265"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/06-switches-for-100k-gpu-cluster.svg",
     "html": null
   },
@@ -4255,7 +4278,7 @@
       "S7506"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/07-ai-storage-and-dpu-valuations.svg",
     "html": null
   },
@@ -4282,7 +4305,7 @@
       "S501"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/07-bluefield-generations.svg",
     "html": null
   },
@@ -4311,7 +4334,7 @@
       "S34004"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/07-checkpoint-write-time.svg",
     "html": null
   },
@@ -4331,7 +4354,7 @@
       "S7011"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/07-confidential-computing-overhead.svg",
     "html": null
   },
@@ -4362,7 +4385,7 @@
       "S7510"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/07-dpu-nic-deal-values.svg",
     "html": null
   },
@@ -4383,7 +4406,7 @@
       "S7010"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/07-gds-bandwidth-dgx2.svg",
     "html": null
   },
@@ -4429,7 +4452,7 @@
       "S7000"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/07-gpudirect-host-memory-load.svg",
     "html": null
   },
@@ -4451,7 +4474,7 @@
       "S7007"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/07-infrastructure-tax-estimates.svg",
     "html": null
   },
@@ -4480,7 +4503,7 @@
       "S34006"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/07-kv-cache-reload-by-tier.svg",
     "html": null
   },
@@ -4514,7 +4537,7 @@
       "S291"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/07-nic-bandwidth-by-generation.svg",
     "html": null
   },
@@ -4557,7 +4580,7 @@
       "S512"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/07-nic-dpu-competitor-heatmap.svg",
     "html": null
   },
@@ -4587,7 +4610,7 @@
       "S512"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/07-nic-dpu-content-per-rack.svg",
     "html": null
   },
@@ -4626,7 +4649,7 @@
       "S7517"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/07-nic-dpu-roadmap-by-vendor.svg",
     "html": null
   },
@@ -4661,7 +4684,7 @@
       "S291"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/07-nic-speed-tier-arrival.svg",
     "html": null
   },
@@ -4691,7 +4714,7 @@
       "S7000"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/07-offload-value-per-tray.svg",
     "html": null
   },
@@ -4742,6 +4765,7 @@
       "S303",
       "S330",
       "S103",
+      "S91017",
       "S305",
       "S35041",
       "S110",
@@ -4751,15 +4775,15 @@
       "S111"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/08-accelerators-per-mw.svg",
     "html": null
   },
   {
     "id": "08-ai-hardware-profit-pool",
-    "title": "Mid-2026: NVIDIA's quarterly profit was 6–8× that of four system vendors combined",
-    "subtitle": "One fiscal quarter ending Jun–Sep 2026, US$ billions: revenue (light) and profit (dark; gross or operating as labelled)",
-    "alt": "Horizontal paired bars for one quarter in mid-2026. NVIDIA revenue $96.2B with about $72.2B gross profit (about $58B operating profit, repo estimate); Dell ISG revenue $31.8B and $4.8B operating profit; Supermicro revenue $11.1B and about $1.9B gross profit; HPE Cloud and AI revenue $9.0B and $1.5B operating profit; Vertiv revenue $4.3B and $1.1B adjusted operating profit. The four system and infrastructure vendors together earned about $9.3B.",
+    "title": "Autumn 2026: NVIDIA's quarterly profit was 6–7× that of four system vendors combined",
+    "subtitle": "One fiscal quarter ending Sep–Oct 2026, US$ billions: revenue (light) and profit (dark; gross or operating as labelled)",
+    "alt": "Horizontal paired bars for one quarter ending September or October 2026. NVIDIA revenue $115.8B with about $86.7B gross profit (about $77.5B operating profit); Dell ISG revenue about $41.8B and $7.1B operating profit; Supermicro revenue $19.9B and about $2.5B gross profit; HPE Cloud and AI revenue $11.3B and $2.1B operating profit; Vertiv revenue $4.3B and $1.1B adjusted operating profit. The four system and infrastructure vendors together earned about $12.8B.",
     "data": [
       "l08_system_vendor_financials.csv"
     ],
@@ -4770,18 +4794,15 @@
     ],
     "source": "company results; repo calc",
     "source_ids": [
-      "S405",
-      "S3",
-      "S90012",
-      "S8500",
-      "S8501",
-      "S8504",
-      "S8505",
-      "S8506",
+      "S91001",
+      "S92002",
+      "S92271",
+      "S92273",
+      "S92272",
       "S8507"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/08-ai-hardware-profit-pool.svg",
     "html": null
   },
@@ -4807,7 +4828,7 @@
       "S6000"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/08-build-vs-grid-timelines.svg",
     "html": null
   },
@@ -4858,6 +4879,7 @@
       "S303",
       "S330",
       "S103",
+      "S91017",
       "S387",
       "S388",
       "S389",
@@ -4868,7 +4890,7 @@
       "S386"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/08-capex-vs-power-per-gpu-hour.svg",
     "html": null
   },
@@ -4917,6 +4939,7 @@
       "S303",
       "S330",
       "S103",
+      "S91017",
       "S344",
       "S345",
       "S361",
@@ -4933,7 +4956,7 @@
       "S111"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/08-compute-per-kw-by-rack.svg",
     "html": null
   },
@@ -4972,7 +4995,7 @@
       "S390"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/08-facility-power-100k-gb300.svg",
     "html": null
   },
@@ -5014,15 +5037,15 @@
       "S35015"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/08-gpu-heat-flux-by-generation.svg",
     "html": null
   },
   {
     "id": "08-infra-deal-values",
-    "title": "Cooling and rack-hardware deals total ~$11.6B since 2024; Aligned ($40B) is the largest",
-    "subtitle": "Disclosed or reported deal value, US$ millions (log scale); AI-system, cooling, rack and datacenter deals announced 2024–2025",
-    "alt": "Log-scale horizontal bar chart of rack-adjacent deals: AIP/GIP/MGX's $40B purchase of Aligned Data Centers (closed July 2026), HPE's $14B Juniper deal, Eaton's $9.5B Boyd Thermal (closed March 2026), AMD's $4.9B ZT Systems and Sanmina's up-to-$3.0B purchase of ZT's factories, Vertiv's ~$1.0B PurgeRite (plus earn-out) and $200M Great Lakes, and Schneider's $850M for 75% of Motivair. Cooling and rack-hardware deals sum to about $11.6B.",
+    "title": "Cooling and rack-hardware deals total ~$26.1B since 2024; Aligned ($40B) is the largest",
+    "subtitle": "Disclosed or reported deal value, US$ millions (log scale); AI-system, cooling, rack and datacenter deals announced 2024–2026",
+    "alt": "Log-scale horizontal bar chart of rack-adjacent deals: AIP/GIP/MGX's $40B purchase of Aligned Data Centers (closed July 2026), HPE's $14B Juniper deal, Eaton's $9.5B Boyd Thermal (closed March 2026), AMD's $4.9B ZT Systems and Sanmina's up-to-$3.0B purchase of ZT's factories, Vertiv's ~$1.0B PurgeRite (plus earn-out) and $200M Great Lakes, Schneider's $850M for 75% of Motivair, and two pending cooling deals from December 2026: Samsung's $14.5B Modexus and Trane's $6.75B Baltimore Aircoil. Cooling and rack-hardware deals sum to about $26.1B.",
     "data": [
       "l08_infra_deals.csv"
     ],
@@ -5040,14 +5063,16 @@
       "S5527",
       "S5528",
       "S8527",
+      "S92285",
       "S8508",
       "S8509",
       "S6522",
       "S5523",
+      "S92284",
       "S8521"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/08-infra-deal-values.svg",
     "html": null
   },
@@ -5098,6 +5123,7 @@
       "S303",
       "S330",
       "S103",
+      "S91017",
       "S305",
       "S35041",
       "S110",
@@ -5107,7 +5133,7 @@
       "S111"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/08-kw-per-rack-by-generation.svg",
     "html": null
   },
@@ -5130,15 +5156,15 @@
       "S8528"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/08-liquid-cooling-penetration.svg",
     "html": null
   },
   {
     "id": "08-oem-ai-server-revenue-ramp",
-    "title": "Dell guides AI servers to $74B in FY2027 (2.9×); Supermicro to $65–72B (1.75×)",
+    "title": "Dell guides AI servers to $78B in FY2027 (3.1×); Supermicro to $72–82B (1.97×)",
     "subtitle": "US$ billions by fiscal year; Dell = AI-optimized server revenue; Supermicro = total net sales; hatched = guidance",
-    "alt": "Bar chart: Dell AI-server revenue $25.2B in FY2026 (to Jan 2026) and $74B guided for FY2027, with $16.4B in Q2 FY2027 alone and a $95B AI backlog; Supermicro net sales $22.0B (FY2025), $39.1B (FY2026, to June 2026) and $65-72B guided for FY2027. OEM AI revenue is growing 2-3x a year, but on mid-single-digit AI-server operating margins at Dell.",
+    "alt": "Bar chart: Dell AI-server revenue $25.2B in FY2026 (to Jan 2026) and $78B guided for FY2027, with $22.0B in Q3 FY2027 alone and a $132.3B AI backlog; Supermicro net sales $22.0B (FY2025), $39.1B (FY2026, to June 2026) and $72-82B guided for FY2027. OEM AI revenue is growing 2-3x a year, but on mid-single-digit AI-server operating margins at Dell.",
     "data": [
       "l08_system_vendor_financials.csv"
     ],
@@ -5150,11 +5176,13 @@
     "source_ids": [
       "S8502",
       "S8503",
+      "S92271",
       "S8500",
-      "S8504"
+      "S8504",
+      "S92273"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/08-oem-ai-server-revenue-ramp.svg",
     "html": null
   },
@@ -5181,7 +5209,7 @@
       "S35020"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/08-rack-bom-waterfall.svg",
     "html": null
   },
@@ -5219,6 +5247,7 @@
       "S303",
       "S330",
       "S103",
+      "S91017",
       "S305",
       "S35041",
       "S110",
@@ -5239,7 +5268,7 @@
       "S151"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/08-rack-spec-roadmap.svg",
     "html": null
   },
@@ -5297,7 +5326,7 @@
       "S2504"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/08-rack-system-verdict-heatmap.svg",
     "html": null
   },
@@ -5305,7 +5334,7 @@
     "id": "08-system-layer-margin-ladder",
     "title": "NVIDIA keeps a 75% gross margin; the ODMs that assemble its racks keep ~2–5%",
     "subtitle": "Gross or operating margin (%), latest reported period per company; solid = gross, hatched = operating; light = estimate",
-    "alt": "Horizontal bar chart of margins across the AI system value chain: NVIDIA gross margin 75.0% (Q2 FY2027) and operating margin 60.4% (FY2026); Vertiv adjusted operating margin 25.2% (Q3 2026); Supermicro gross margin 17.5% in Q4 FY2026 but 10.8% for FY2026; HPE Cloud and AI operating margin 17.0%; Dell ISG operating margin 15.0%; Quanta and Foxconn gross margins 6.3%; Dell's AI-server operating margin target in the mid single digits (~5%); Quanta GB rack servers ~5% gross (KGI); ODM gross margin on a GB300 NVL72 rack 2.7% and on a Vera Rubin rack 1.9% (Morgan Stanley).",
+    "alt": "Horizontal bar chart of margins across the AI system value chain: NVIDIA gross margin 74.8% (Q3 FY2027) and operating margin 60.4% (FY2026); Vertiv adjusted operating margin 25.2% (Q3 2026); Supermicro gross margin 12.7% in Q1 FY2027 and 10.8% for FY2026; HPE Cloud and AI operating margin 18.4%; Dell ISG operating margin 17.0%; Quanta and Foxconn gross margins 6.3%; Dell's AI-server operating margin target in the mid single digits (~5%); Quanta GB rack servers ~5% gross (KGI); ODM gross margin on a GB300 NVL72 rack 2.7% and on a Vera Rubin rack 1.9% (Morgan Stanley).",
     "data": [
       "l08_system_vendor_financials.csv"
     ],
@@ -5322,17 +5351,15 @@
       "S8503",
       "S3522",
       "S8504",
-      "S8500",
-      "S8501",
-      "S8505",
-      "S8506",
+      "S92273",
+      "S92271",
+      "S92272",
       "S8507",
       "S1",
-      "S405",
-      "S90012"
+      "S91001"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/08-system-layer-margin-ladder.svg",
     "html": null
   },
@@ -5372,6 +5399,7 @@
       "S303",
       "S330",
       "S103",
+      "S91017",
       "S305",
       "S35041",
       "S110",
@@ -5395,7 +5423,7 @@
       "S163"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/08-system-memory-and-compute-by-rack.svg",
     "html": "assets/interactive/08-system-memory-and-compute-by-rack.html"
   },
@@ -5447,10 +5475,11 @@
       "S302",
       "S303",
       "S330",
-      "S103"
+      "S103",
+      "S91017"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/08-system-price-by-generation.svg",
     "html": null
   },
@@ -5474,7 +5503,7 @@
       "S622"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/08-tokens-per-mw-by-system.svg",
     "html": null
   },
@@ -5504,7 +5533,7 @@
       "S8529"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/08-value-capture-by-generation.svg",
     "html": null
   },
@@ -5528,7 +5557,7 @@
       "S5528"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/08-zt-deal-net-cost.svg",
     "html": null
   },
@@ -5557,7 +5586,7 @@
       "S33003"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/09-attention-kernel-efficiency.svg",
     "html": null
   },
@@ -5585,15 +5614,15 @@
       "S9006"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/09-attention-kernel-port-effort.svg",
     "html": null
   },
   {
     "id": "09-cuda-developers-over-time",
-    "title": "CUDA developers tripled from 2M (2020) to ~6M (2025); NVIDIA still cited 6M in 2026",
+    "title": "CUDA developers tripled from 2M (2020) to ~6M (2025); NVIDIA now says 11M",
     "subtitle": "Registered CUDA / NVIDIA developer-program members as stated by NVIDIA, millions",
-    "alt": "Line chart of NVIDIA-stated CUDA developers: about 1M around 2018 (estimate), 2M in 2020, 3M in March 2022, 4M in May 2023, 5M in June 2024, 5.9M in February 2025 and about 6M at GTC 2025 and again at GTC 2026 — a plateau in the rounded headline figure.",
+    "alt": "Line chart of NVIDIA-stated CUDA developers: about 1M around 2018 (estimate), 2M in 2020, 3M in March 2022, 4M in May 2023, 5M in June 2024, 5.9M in February 2025 and about 6M at GTC 2025 and again at GTC in March 2026, then 11M at GTC DC in December 2026. NVIDIA did not say whether the definition changed.",
     "data": [
       "software_ecosystem.csv"
     ],
@@ -5612,10 +5641,11 @@
       "S534",
       "S535",
       "S536",
-      "S528"
+      "S528",
+      "S91017"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/09-cuda-developers-over-time.svg",
     "html": null
   },
@@ -5641,7 +5671,7 @@
       "S527"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/09-cuda-release-timeline.svg",
     "html": null
   },
@@ -5668,7 +5698,7 @@
       "S91033"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/09-cuda-vs-rocm-release-cadence.svg",
     "html": null
   },
@@ -5698,7 +5728,7 @@
       "S402"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/09-dc-revenue-vs-rd.svg",
     "html": null
   },
@@ -5721,7 +5751,7 @@
       "S631"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/09-dsv4-day0-readiness.svg",
     "html": null
   },
@@ -5743,7 +5773,7 @@
       "S631"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/09-dsv4-mi355x-bringup.svg",
     "html": null
   },
@@ -5787,7 +5817,7 @@
       "S584"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/09-framework-support-by-vendor.svg",
     "html": null
   },
@@ -5831,7 +5861,7 @@
       "S584"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/09-framework-support-heatmap.svg",
     "html": "assets/interactive/09-framework-support-heatmap.html"
   },
@@ -5855,7 +5885,7 @@
       "S622"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/09-mi355x-deepseek-v4-catchup.svg",
     "html": null
   },
@@ -5911,7 +5941,7 @@
       "S579"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/09-moat-strength-by-segment.svg",
     "html": "assets/interactive/09-moat-strength-by-segment.html"
   },
@@ -5938,7 +5968,7 @@
       "S631"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/09-rocm-lag-behind-cuda.svg",
     "html": null
   },
@@ -5967,7 +5997,7 @@
       "S9510"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/09-software-deal-values.svg",
     "html": null
   },
@@ -6000,7 +6030,7 @@
       "S9514"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/09-software-deals-timeline.svg",
     "html": null
   },
@@ -6024,7 +6054,7 @@
       "S622"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/09-software-price-per-gpu-year.svg",
     "html": null
   },
@@ -6076,7 +6106,7 @@
       "S10009"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/10-cuda-x-library-timeline.svg",
     "html": null
   },
@@ -6109,7 +6139,7 @@
       "S500"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/10-cutlass-architecture-lead-time.svg",
     "html": null
   },
@@ -6187,7 +6217,7 @@
       "S10550"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/10-library-coverage-heatmap.svg",
     "html": null
   },
@@ -6247,7 +6277,7 @@
       "S10550"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/10-library-coverage-tally.svg",
     "html": null
   },
@@ -6284,7 +6314,7 @@
       "S253"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/10-nccl-allreduce-70b-ring-vs-innetwork.svg",
     "html": null
   },
@@ -6306,7 +6336,7 @@
       "S10001"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/10-nccl-latency-ring-vs-tree.svg",
     "html": null
   },
@@ -6333,7 +6363,7 @@
       "S10511"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/10-nccl-rccl-version-progression.svg",
     "html": null
   },
@@ -6361,7 +6391,7 @@
       "S10000"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/10-nccl-release-cadence.svg",
     "html": null
   },
@@ -6388,7 +6418,7 @@
       "S10510"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/10-port-lag-amd-vs-nvidia.svg",
     "html": null
   },
@@ -6419,7 +6449,7 @@
       "S10014"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/10-published-library-speedups.svg",
     "html": null
   },
@@ -6447,7 +6477,7 @@
       "S9511"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/10-replication-cost-ladder.svg",
     "html": null
   },
@@ -6484,7 +6514,7 @@
       "S90084"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/10-software-deal-values.svg",
     "html": null
   },
@@ -6506,7 +6536,7 @@
       "S10020"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/10-spark-tpcds-time-vs-cost.svg",
     "html": null
   },
@@ -6538,7 +6568,7 @@
       "S11536"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/11-api-token-price-trend.svg",
     "html": null
   },
@@ -6569,7 +6599,7 @@
       "S622"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/11-cost-per-m-tokens-software-releases.svg",
     "html": null
   },
@@ -6620,6 +6650,7 @@
       "S144",
       "S145",
       "S90093",
+      "S92155",
       "S146",
       "S147",
       "S149",
@@ -6633,10 +6664,11 @@
       "S158",
       "S164",
       "S163",
+      "S92123",
       "S172"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/11-decode-bandwidth-by-vendor.svg",
     "html": null
   },
@@ -6659,7 +6691,7 @@
       "S622"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/11-disaggregation-vs-aggregated-b200.svg",
     "html": null
   },
@@ -6724,7 +6756,7 @@
       "S90030"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/11-inference-challenger-heatmap.svg",
     "html": null
   },
@@ -6767,15 +6799,15 @@
       "S9508"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/11-inference-deal-values.svg",
     "html": null
   },
   {
     "id": "11-inference-engine-release-velocity",
     "title": "vLLM ships a stable release every ~15 days; TensorRT-LLM mostly ships RCs",
-    "subtitle": "Versions first uploaded to PyPI per calendar year (solid = stable, hatched = rc/alpha/beta; nightlies excluded; 2026 to Nov 5)",
-    "alt": "Grouped bars of PyPI releases per year: vLLM 17, 30, 24 and 30 (2026 YTD) stable releases; SGLang 66 in 2024 and 63 in 2025; TensorRT-LLM 10 stable plus 28 release candidates in 2025; NVIDIA Dynamo 18 in 2025 and 23 in 2026 YTD.",
+    "subtitle": "Versions first uploaded to PyPI per calendar year (solid = stable, hatched = rc/alpha/beta; nightlies excluded; 2026 to Dec 23)",
+    "alt": "Grouped bars of PyPI releases per year: vLLM 17, 30, 24 and 32 (2026 YTD) stable releases; SGLang 66 in 2024 and 63 in 2025; TensorRT-LLM 10 stable plus 28 release candidates in 2025; NVIDIA Dynamo 18 in 2025 and 27 in 2026 YTD.",
     "data": [
       "software_ecosystem.csv"
     ],
@@ -6785,10 +6817,11 @@
     ],
     "source": "PyPI JSON API (vllm, sglang, tensorrt-llm, ai-dynamo)",
     "source_ids": [
-      "S522"
+      "S522",
+      "S92061"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/11-inference-engine-release-velocity.svg",
     "html": null
   },
@@ -6839,6 +6872,7 @@
       "S144",
       "S145",
       "S90093",
+      "S92155",
       "S151",
       "S153",
       "S155",
@@ -6852,7 +6886,7 @@
       "S173"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/11-inference-memory-tradeoff.svg",
     "html": null
   },
@@ -6860,7 +6894,7 @@
     "id": "11-inference-share-of-dc-revenue",
     "title": "NVIDIA last sized inference at >40% of Data Center revenue in mid-2024: ≥$33B a year",
     "subtitle": "Trailing-four-quarter Data Center revenue, US$ B; hatched = inference at management's estimate; dotted = 40% for scale only",
-    "alt": "Bar chart of trailing-twelve-month NVIDIA Data Center revenue. To Q4 FY2024 $47.5B, of which about 40% (~$19B) was inference by management's estimate; to Q2 FY2025 $81.8B with more than 40% (at least ~$33B) inference. Later bars, FY2025 $115.2B, FY2026 $193.7B and the year to Q2 FY2027 $277.7B, have no disclosed split; a dotted marker shows what 40% would be ($111B for the latest year) purely for scale. Management now calls inference the main growth driver without giving a percentage.",
+    "alt": "Bar chart of trailing-twelve-month NVIDIA Data Center revenue. To Q4 FY2024 $47.5B, of which about 40% (~$19B) was inference by management's estimate; to Q2 FY2025 $81.8B with more than 40% (at least ~$33B) inference. Later bars, FY2025 $115.2B, FY2026 $193.7B and the year to Q3 FY2027 $334.1B, have no disclosed split; a dotted marker shows what 40% would be ($134B for the latest year) purely for scale. Management now calls inference the main growth driver without giving a percentage.",
     "data": [
       "l11_inference_share.csv",
       "financials.csv"
@@ -6899,18 +6933,19 @@
       "S1",
       "S402",
       "S403",
-      "S405"
+      "S405",
+      "S91001"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/11-inference-share-of-dc-revenue.svg",
     "html": null
   },
   {
     "id": "11-inference-startup-valuations",
-    "title": "Inference clouds price like chip start-ups: Fireworks ~$15B vs Etched $21.0B",
+    "title": "Inference clouds out-price most chip start-ups: Baseten $30B vs Etched $21B",
     "subtitle": "Last disclosed or reported valuation, US$ millions (log scale); Cerebras at IPO pricing; acquisitions at deal price",
-    "alt": "Log-scale horizontal bar chart of inference start-up valuations. Inference clouds: Fireworks AI ~$15,000M (talks, May 2026), Together AI $8,300M (Jul 2026), Baseten $5,000M (Jan 2026), Modal ~$2,500M (talks). Serving software: Hugging Face $12,930M (NVIDIA acquisition announced Sep 2026, pending), Modular $3,900M (acquired by Qualcomm, 2026), Inferact (vLLM) $800M and RadixArk (SGLang) $400M seed valuations. Silicon: Cerebras ~$40,000M at its May 2026 IPO, Etched $21,000M, Groq $6,900M before its ~$20B NVIDIA licence, Positron $5,000M, Tenstorrent ~$2,700M, d-Matrix $2,000M, SambaNova ~$1,600M (Intel offer talks); MatX and FuriosaAI valuations undisclosed.",
+    "alt": "Log-scale horizontal bar chart of inference start-up valuations. Inference clouds: Fireworks AI ~$15,000M (talks, May 2026), Together AI $8,300M (Jul 2026), Baseten $30,000M (Dec 2026), Modal ~$2,500M (talks). Serving software: Hugging Face $12,930M (NVIDIA acquisition announced Sep 2026, pending), Modular $3,900M (acquired by Qualcomm, 2026), Inferact (vLLM) $800M and RadixArk (SGLang) $400M seed valuations. Silicon: Cerebras ~$40,000M at its May 2026 IPO, Etched $21,000M, Groq $6,900M before its ~$20B NVIDIA licence, Positron $5,000M, Tenstorrent $6,200M (Oct 2026), d-Matrix $2,000M, FuriosaAI $2,900M (Nov 2026), SambaNova ~$11,000M (reported, disputed); MatX valuation undisclosed.",
     "data": [
       "l11_private_companies.csv"
     ],
@@ -6924,6 +6959,7 @@
       "S11514",
       "S11516",
       "S11517",
+      "S92215",
       "S11518",
       "S11519",
       "S11511",
@@ -6937,10 +6973,14 @@
       "S90019",
       "S11521",
       "S11520",
+      "S15516",
       "S2509",
       "S2511",
+      "S92196",
+      "S15518",
       "S2512",
       "S2508",
+      "S92210",
       "S11522",
       "S90057",
       "S9511",
@@ -6948,7 +6988,7 @@
       "S11500"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/11-inference-startup-valuations.svg",
     "html": null
   },
@@ -6971,7 +7011,7 @@
       "S622"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/11-inferencex-same-hardware-history.svg",
     "html": null
   },
@@ -6999,7 +7039,7 @@
       "S600"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/11-mlperf-same-hardware-software-gains.svg",
     "html": null
   },
@@ -7023,7 +7063,7 @@
       "S11035"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/11-nemotron-total-vs-active-parameters.svg",
     "html": null
   },
@@ -7055,7 +7095,7 @@
       "S603"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/11-software-gains-same-gpu.svg",
     "html": null
   },
@@ -7079,7 +7119,7 @@
       "S622"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/11-throughput-vs-interactivity-pareto.svg",
     "html": null
   },
@@ -7108,7 +7148,7 @@
       "S3"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/11-token-revenue-value-pools.svg",
     "html": null
   },
@@ -7133,15 +7173,15 @@
       "S12533"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/12-cloud-competitor-heatmap.svg",
     "html": null
   },
   {
     "id": "12-coreweave-backlog-growth",
-    "title": "CoreWeave's contracted backlog rose 3.5× in a year to $104B, ~8× its 2026 revenue guide",
+    "title": "CoreWeave's backlog rose 4.4× in 15 months to $132.5B, ~10× its 2026 revenue guide",
     "subtitle": "Revenue backlog (remaining contracted revenue) at quarter end, US$ B; hatched = derived from reported growth rate",
-    "alt": "Bar chart of CoreWeave's revenue backlog: about $30.1B at June 2025 (derived from the reported 246% growth), $55.6B at September 2025, $66.8B at December 2025 and $104.2B at June 2026, with more than $25B of new commitments signed after quarter end; the June 2026 backlog equals about 8 years of its 2026 revenue guidance of $12.4-13.2B. Customers include OpenAI, Meta and Microsoft.",
+    "alt": "Bar chart of CoreWeave's revenue backlog: about $30.1B at June 2025 (derived from the reported 246% growth), $55.6B at September 2025, $66.8B at December 2025, $104.2B at June 2026 and $132.5B at September 2026; the latest backlog equals about 10 years of its 2026 revenue guidance of $13.0-13.3B. Customers include OpenAI, Meta and Microsoft.",
     "data": [
       "l12_neocloud_metrics.csv"
     ],
@@ -7154,10 +7194,11 @@
     "source_ids": [
       "S12500",
       "S12536",
-      "S12012"
+      "S12012",
+      "S92252"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/12-coreweave-backlog-growth.svg",
     "html": null
   },
@@ -7193,6 +7234,7 @@
       "S303",
       "S330",
       "S103",
+      "S91017",
       "S324",
       "S382",
       "S383",
@@ -7205,7 +7247,7 @@
       "S34006"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/12-cost-per-useful-gpu-hour.svg",
     "html": null
   },
@@ -7228,7 +7270,7 @@
       "S12017"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/12-fragmentation-whole-racks.svg",
     "html": null
   },
@@ -7250,15 +7292,15 @@
       "S12011"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/12-gpu-purchases-by-buyer-2024.svg",
     "html": null
   },
   {
     "id": "12-h100-rental-price-rebound",
-    "title": "H100 rentals rose 38% from a $1.70/hr low (Oct 2025) to $2.35 by Mar 2026",
+    "title": "H100 rentals kept climbing through 2026: Silicon Data's index went from $2.00 to $3.19 in a year",
     "subtitle": "H100 rental price observations by series, US$ per GPU-hour (different contract types: compare within a series)",
-    "alt": "Line and scatter chart of H100 rental prices: about $8 per GPU-hour on neoclouds in September 2023 and $6.62 spot in late 2023, about $2 on marketplaces by October 2024, then SemiAnalysis's one-year contract index at a $1.70 low in October 2025 rising to $2.35 in March 2026 (+38%), Silicon Data's index rising from $2.00 to $2.20 between December 2025 and January 2026, and a cited spot price of $2.83 in February 2026. Old GPUs re-priced upward as inference demand outran supply.",
+    "alt": "Line and scatter chart of H100 rental prices: about $8 per GPU-hour on neoclouds in September 2023 and $6.62 spot in late 2023, about $2 on marketplaces by October 2024, then SemiAnalysis's one-year contract index at a $1.70 low in October 2025 rising to $2.35 in March 2026 (+38%), Silicon Data's index rising from $2.00 in December 2025 to $2.20 in January 2026 and $3.19 on 23 December 2026, a cited spot price of $2.83 in February 2026 and executed trades on Ornn at $2.79 on 22 December 2026 (down 4% in 30 days). Old GPUs re-priced upward as inference demand outran supply.",
     "data": [
       "l12_gpu_rental_index.csv"
     ],
@@ -7267,15 +7309,17 @@
       "14",
       "18"
     ],
-    "source": "SemiAnalysis, Silicon Data, Latent Space as cited",
+    "source": "SemiAnalysis, Silicon Data, Ornn, Latent Space as cited",
     "source_ids": [
       "S393",
       "S12531",
       "S12516",
-      "S12517"
+      "S12517",
+      "S92078",
+      "S92077"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/12-h100-rental-price-rebound.svg",
     "html": null
   },
@@ -7299,10 +7343,11 @@
       "S461",
       "S12519",
       "S462",
-      "S91094"
+      "S91094",
+      "S92231"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/12-hyperscaler-capex-guidance-drift.svg",
     "html": null
   },
@@ -7328,18 +7373,19 @@
       "S469",
       "S472",
       "S473",
-      "S483"
+      "S483",
+      "S92002"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/12-investments-in-customers-bubble.svg",
     "html": null
   },
   {
     "id": "12-neocloud-capex-vs-revenue-2026",
-    "title": "Neoclouds plan $2.9 (CoreWeave) to $7.0 (Nebius) of 2026 capex per $1 of 2026 revenue",
+    "title": "Neoclouds plan $2.9 (CoreWeave) to $8.4 (Nebius) of 2026 capex per $1 of 2026 revenue",
     "subtitle": "Company guidance for calendar 2026, US$ B (bar = midpoint, whisker = range); CoreWeave backlog shown for scale",
-    "alt": "Grouped bar chart of 2026 guidance: CoreWeave revenue $12.4–13.2B versus capex $35–39B (about 2.9 dollars of capex per dollar of revenue) with a $104.2B revenue backlog; Nebius revenue $3.0–3.4B versus capex $20–25B (about 7.0 to 1). The gap is funded by debt, customer prepayments and equity, which is why financing terms drive neocloud economics.",
+    "alt": "Grouped bar chart of 2026 guidance: CoreWeave revenue $13.0–13.3B versus capex $37–39B (about 2.9 dollars of capex per dollar of revenue) with a $132.5B revenue backlog; Nebius revenue $3.0–3.4B versus capex of about $27B (about 8.4 to 1). The gap is funded by debt, customer prepayments and equity, which is why financing terms drive neocloud economics.",
     "data": [
       "l12_neocloud_metrics.csv"
     ],
@@ -7348,16 +7394,17 @@
       "14",
       "18"
     ],
-    "source": "CoreWeave and Nebius Q2 2026 results",
+    "source": "CoreWeave and Nebius Q3 2026 results",
     "source_ids": [
+      "S92250",
       "S12500",
-      "S12503",
-      "S12504",
+      "S92253",
       "S12536",
-      "S12012"
+      "S12012",
+      "S92252"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/12-neocloud-capex-vs-revenue-2026.svg",
     "html": null
   },
@@ -7381,7 +7428,7 @@
       "S12013"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/12-neocloud-power-active-vs-contracted.svg",
     "html": null
   },
@@ -7406,15 +7453,15 @@
       "S12525"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/12-neocloud-private-valuations.svg",
     "html": null
   },
   {
     "id": "12-nvidia-cloud-service-commitments",
-    "title": "NVIDIA's cloud-service commitments rose ~13× to $29B: it is now a big GPU-cloud tenant",
+    "title": "NVIDIA's cloud-service commitments rose ~13× to $28B: it is now a big GPU-cloud tenant",
     "subtitle": "Multi-year cloud service agreements disclosed in 10-K/10-Q filings, US$ B at period end (capacity NVIDIA rents from clouds)",
-    "alt": "Bar chart of NVIDIA's disclosed multi-year cloud service agreements: $2.23B at the end of FY2023 (January 2023, just before DGX Cloud launched), $10.6B at Q1 FY2026 (April 2025), $27.0B at FY2026 year-end (January 2026), $30B at Q1 FY2027 and $29B at Q2 FY2027 (July 2026). The commitments pay for capacity NVIDIA leases from cloud partners for DGX Cloud and, increasingly, its own research; they are separate from the $36B of AI-cloud capacity agreements disclosed in July 2026.",
+    "alt": "Bar chart of NVIDIA's disclosed multi-year cloud service agreements: $2.23B at the end of FY2023 (January 2023, just before DGX Cloud launched), $10.6B at Q1 FY2026 (April 2025), $27.0B at FY2026 year-end (January 2026), $30B at Q1 FY2027, $29B at Q2 and $28B at Q3 FY2027 (October 2026). The commitments pay for capacity NVIDIA leases from cloud partners for DGX Cloud and, increasingly, its own research; they are separate from the $32B of contingent AI-cloud capacity agreements at October 2026.",
     "data": [
       "financials.csv"
     ],
@@ -7428,18 +7475,19 @@
       "S414",
       "S401",
       "S404",
-      "S407"
+      "S407",
+      "S92003"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/12-nvidia-cloud-service-commitments.svg",
     "html": null
   },
   {
     "id": "12-nvidia-customer-support-exposure",
-    "title": "NVIDIA's stakes, pledges and capacity buy-backs add up to ~$189B vs $216B FY2026 revenue",
-    "subtitle": "US$ B at Jul 26, 2026 (Q2 FY2027): equity held plus multi-year commitments (a stock plus future obligations, not one year's cash)",
-    "alt": "Horizontal stacked bar chart of NVIDIA's balance-sheet ties to the AI build-out at July 2026: equity securities held $99B (marketable $42.8B, non-marketable $51.2B, locked-up $5B), further equity commitments $25B, AI-cloud capacity agreements $36B (buying capacity partners cannot resell, including the $6.3B CoreWeave backstop) and multi-year cloud service agreements $29B, about $189B in all versus FY2026 revenue of $216B. The $500B financing platforms with six asset managers are third-party capital and not included.",
+    "title": "NVIDIA's stakes, pledges and guarantees reach up to ~$312B, 86% of a year's revenue",
+    "subtitle": "US$ B at Oct 25, 2026 (Q3 FY2027): equity held, multi-year commitments and maximum guarantees (mostly not cash spent; an upper bound)",
+    "alt": "Horizontal stacked bar chart of NVIDIA's balance-sheet ties to the AI build-out at October 2026: equity securities held $114B (marketable $44.2B, non-marketable $65.5B, locked-up $4.7B), further equity commitments $20B, AI-cloud capacity agreements $32B (buying capacity partners cannot resell, including the $6.3B CoreWeave backstop) and multi-year cloud service agreements $28B and guarantees of up to $118B ($105B of it for the SB Energy campus leased for OpenAI), at most about $312B in all versus $362B of revenue over the last four quarters. The $500B financing platforms with six asset managers are third-party capital and not included.",
     "data": [
       "l12_equity_holdings.csv",
       "financials.csv"
@@ -7449,16 +7497,16 @@
       "13",
       "18"
     ],
-    "source": "NVIDIA filings; secondary readings",
+    "source": "NVIDIA 10-Q; repo sum",
     "source_ids": [
-      "S90072",
-      "S90069",
-      "S90073",
+      "S92002",
+      "S92003",
       "S1",
-      "S401"
+      "S402",
+      "S403"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/12-nvidia-customer-support-exposure.svg",
     "html": null
   },
@@ -7490,7 +7538,7 @@
       "S6008"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/12-recovery-loss-vs-job-size.svg",
     "html": null
   },
@@ -7520,7 +7568,7 @@
       "S395"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/12-rental-cost-per-pflops-hour.svg",
     "html": null
   },
@@ -7542,7 +7590,7 @@
       "S34006"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/12-utilization-funnel.svg",
     "html": null
   },
@@ -7577,7 +7625,7 @@
       "S9538"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/13-capital-per-gigawatt.svg",
     "html": null
   },
@@ -7604,7 +7652,7 @@
       "S412"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/13-customer-concentration-over-time.svg",
     "html": null
   },
@@ -7626,21 +7674,21 @@
       "S403",
       "S409",
       "S406",
+      "S92004",
       "S91002"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/13-dc-revenue-by-customer-type.svg",
     "html": null
   },
   {
     "id": "13-deal-structure-mix",
-    "title": "Since 2023 only 18% of NVIDIA's 72 logged deals were acquisitions; 49 were stakes",
+    "title": "Since 2023 only 18% of NVIDIA's 71 logged deals were acquisitions; 47 were stakes",
     "subtitle": "NVIDIA deals per year by structure (count, announce year), 2019–2026 YTD; pre-2023 venture stakes are under-recorded",
-    "alt": "Stacked bar chart of NVIDIA deals by year and structure, 2019 to 2026. In 2019-2022 acquisitions (Mellanox, Cumulus, Bright, the failed Arm bid) were 100% of 7 deals. In 2023-2026 there were 72 deals and acquisitions fell to 18%: 34 stakes in customers such as OpenAI, Anthropic, xAI, CoreWeave and Mistral, 15 stakes in suppliers and partners such as Intel, Nokia, Synopsys, Marvell, Lumentum and Coherent, 2 licence-plus-acquihire deals (Enfabrica, Groq) and 8 capacity or financing commitments including the CoreWeave backstop and the 2026 financing platforms.",
+    "alt": "Stacked bar chart of NVIDIA deals by year and structure, 2019 to 2026. In 2019-2022 acquisitions (Mellanox, Cumulus, Bright, the failed Arm bid) were 100% of 7 deals. In 2023-2026 there were 71 deals and acquisitions fell to 18%: 33 stakes in customers such as OpenAI, Anthropic, xAI, CoreWeave and Mistral, 14 stakes in suppliers and partners such as Intel, Nokia, Synopsys, Marvell, Lumentum and Coherent, 3 licence-plus-acquihire deals (Enfabrica, Groq, Poolside) and 8 capacity or financing commitments including the CoreWeave backstop and the 2026 financing platforms.",
     "data": [
-      "acquisitions_investments.csv",
-      "l13_strat_deals_2026_additions.csv"
+      "acquisitions_investments.csv"
     ],
     "chapters": [
       "13",
@@ -7657,6 +7705,7 @@
       "S418",
       "S476",
       "S479",
+      "S92040",
       "S475",
       "S474",
       "S481",
@@ -7679,27 +7728,32 @@
       "S90084",
       "S11027",
       "S11028",
+      "S92038",
+      "S92069",
       "S13039",
       "S13040",
-      "S13529",
       "S90037",
       "S91022",
       "S91024",
       "S91023",
-      "S13528",
+      "S13529",
+      "S6511",
+      "S6512",
       "S12528",
-      "S90074"
+      "S90074",
+      "S92002",
+      "S92003"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/13-deal-structure-mix.svg",
     "html": null
   },
   {
     "id": "13-deals-count-by-layer",
-    "title": "Layer 13 draws 25 of 83 deals, nearly all stakes; M&A concentrates in layer 11 (9)",
-    "subtitle": "Number of logged NVIDIA deals (83) by the stack layer each strengthens, split by M&A vs investment",
-    "alt": "Horizontal stacked bar chart of 83 NVIDIA deals by layer: layer 13 (labs and ecosystem) has 25 deals, almost all equity stakes; layer 12 (orchestration and cloud) has 18 mixing tuck-ins like Run:ai with neocloud stakes; layer 11 (inference software) has 11, mostly acquisitions; silicon, CPU and networking layers have few but large deals (Mellanox, Arm, Intel).",
+    "title": "Layer 13 draws 27 of 87 deals, nearly all stakes; M&A concentrates in layer 11 (10)",
+    "subtitle": "Number of logged NVIDIA deals (87) by the stack layer each strengthens, split by M&A vs investment",
+    "alt": "Horizontal stacked bar chart of 87 NVIDIA deals by layer: layer 13 (labs and ecosystem) has 27 deals, almost all equity stakes; layer 12 (orchestration and cloud) has 18 mixing tuck-ins like Run:ai with neocloud stakes; layer 11 (inference software) has 12, mostly acquisitions; silicon, CPU and networking layers have few but large deals (Mellanox, Arm, Intel).",
     "data": [
       "acquisitions_investments.csv"
     ],
@@ -7719,6 +7773,7 @@
       "S418",
       "S476",
       "S479",
+      "S92040",
       "S475",
       "S474",
       "S481",
@@ -7741,24 +7796,32 @@
       "S90084",
       "S11027",
       "S11028",
+      "S92038",
+      "S92069",
       "S13039",
       "S13040",
-      "S13529",
       "S90037",
       "S91022",
       "S91024",
-      "S91023"
+      "S91023",
+      "S13529",
+      "S6511",
+      "S6512",
+      "S12528",
+      "S90074",
+      "S92002",
+      "S92003"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/13-deals-count-by-layer.svg",
     "html": null
   },
   {
     "id": "13-deals-timeline-by-layer",
-    "title": "Since 2023, 52 of NVIDIA's 67 logged deals were stakes in customers and partners, not M&A",
+    "title": "Since 2023, 55 of NVIDIA's 71 logged deals were stakes in customers and partners, not M&A",
     "subtitle": "Each deal by announcement date and the stack layer it strengthens; marker area ∝ US$ amount (small hollow = undisclosed)",
-    "alt": "Timeline scatter of 83 NVIDIA acquisitions, acquihire-licence deals and strategic investments from 2000 to 2026, placed on the stack layer each strengthened. Early deals were GPU and mobile silicon tuck-ins; Mellanox ($6.9B, 2019) built the networking layer; since 2023 52 of 67 deals are equity stakes, led by OpenAI, Anthropic, Intel and CoreWeave, plus the ~$20B Groq licence.",
+    "alt": "Timeline scatter of 87 NVIDIA acquisitions, acquihire-licence deals and strategic investments from 2000 to 2026, placed on the stack layer each strengthened. Early deals were GPU and mobile silicon tuck-ins; Mellanox ($6.9B, 2019) built the networking layer; since 2023 55 of 71 deals are equity stakes, led by OpenAI, Anthropic, Intel and CoreWeave, plus the ~$20B Groq licence.",
     "data": [
       "acquisitions_investments.csv"
     ],
@@ -7779,6 +7842,7 @@
       "S418",
       "S476",
       "S479",
+      "S92040",
       "S475",
       "S474",
       "S481",
@@ -7801,24 +7865,32 @@
       "S90084",
       "S11027",
       "S11028",
+      "S92038",
+      "S92069",
       "S13039",
       "S13040",
-      "S13529",
       "S90037",
       "S91022",
       "S91024",
-      "S91023"
+      "S91023",
+      "S13529",
+      "S6511",
+      "S6512",
+      "S12528",
+      "S90074",
+      "S92002",
+      "S92003"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/13-deals-timeline-by-layer.svg",
     "html": "assets/interactive/13-deals-timeline-by-layer.html"
   },
   {
     "id": "13-deployable-capital-vs-peers",
-    "title": "NVIDIA's ~$57B cash pile beats AMD, Broadcom and Qualcomm combined (~$47B)",
+    "title": "NVIDIA's ~$54B cash pile beats AMD, Broadcom and Qualcomm combined (~$47B)",
     "subtitle": "Left: cash and liquid securities at latest quarter end (US$ B). Right: free cash flow in the latest quarter found (US$ B). Hatched = aggregator estimate",
-    "alt": "Two-panel bar chart. Left: cash and liquid securities at the latest quarter end: NVIDIA $56.6B of cash and debt securities (July 2026) plus $42.8B of listed equity stakes, Broadcom $24.0B (August 2026), AMD $15.8B (September 2026, debt $7.1B) and Qualcomm $7.7B (September 2026, debt $15.1B), so the three peers together hold about $47B. Right: latest quarterly free cash flow: NVIDIA $43.8B (Q3 FY2027), Broadcom $13.7B, AMD about $2.6B and Qualcomm about $1.9B (aggregator estimates).",
+    "alt": "Two-panel bar chart. Left: cash and liquid securities at the latest quarter end: NVIDIA $53.5B of cash and debt securities (October 2026) plus $44.2B of listed equity stakes, Broadcom $24.0B (August 2026), AMD $15.8B (September 2026, debt $7.1B) and Qualcomm $7.7B (September 2026, debt $15.1B), so the three peers together hold about $47B. Right: latest quarterly free cash flow: NVIDIA $43.8B (Q3 FY2027), Broadcom $13.3B, AMD about $2.6B and Qualcomm about $1.9B (aggregator estimates).",
     "data": [
       "l13_strat_peer_capital.csv"
     ],
@@ -7829,25 +7901,25 @@
     ],
     "source": "company filings and releases",
     "source_ids": [
-      "S13500",
-      "S90072",
+      "S92002",
       "S91027",
       "S13501",
       "S13505",
       "S2516",
+      "S92150",
       "S13503",
       "S13504"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/13-deployable-capital-vs-peers.svg",
     "html": null
   },
   {
     "id": "13-equity-holdings-growth",
-    "title": "NVIDIA's private stakes grew 19× in 21 months to $66B; all stakes were ~$99B in July 2026",
+    "title": "NVIDIA's private stakes grew 19× in 21 months to $66B; all stakes were ~$114B",
     "subtitle": "Carrying value of equity securities, US$ B, Jan 2025 - Oct 2026; hatched = secondary reading of the 10-Q",
-    "alt": "Bar chart of NVIDIA's non-marketable (private) equity securities: $3.4B at end-January 2025, then $22.3B in January 2026, $42.3B in April 2026, $51.2B in July 2026, $65.5B in October 2026, about 19 times in 21 months. A final stacked bar adds $42.8B of marketable equity and $5.0B of locked-up public equity for about $99B in July 2026, the latest quarter with that split. Equity purchases were $42.4B in H1 FY2027 versus $1.2B a year earlier; much of the rest is mark-to-market gains.",
+    "alt": "Bar chart of NVIDIA's non-marketable (private) equity securities: $3.4B at end-January 2025, then $22.3B in January 2026, $42.3B in April 2026, $51.2B in July 2026, $65.5B in October 2026, about 19 times in 21 months. A final stacked bar adds $44.2B of marketable equity and $4.7B of locked-up public equity for about $114B in October 2026. Equity purchases were $58.1B in nine months of FY2027 ($42.4B in the first half); much of the rest is mark-to-market gains.",
     "data": [
       "l13_equity_holdings.csv"
     ],
@@ -7863,18 +7935,18 @@
       "S90072",
       "S90069",
       "S90073",
-      "S91021"
+      "S92002"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/13-equity-holdings-growth.svg",
     "html": null
   },
   {
     "id": "13-equity-vs-shareholder-returns",
-    "title": "Equity buying hit 92% of NVIDIA's shareholder payouts in H1 FY2027: $42.4B vs $46.0B",
-    "subtitle": "Cash spent on purchases of equity securities vs buybacks + dividends, first half of each fiscal year (US$ B)",
-    "alt": "Grouped bar chart comparing NVIDIA's first-half cash uses. H1 FY2026: buybacks and dividends $24.3B, equity purchases $1.2B (5%). H1 FY2027: buybacks and dividends $46.0B, equity purchases $42.4B (92%), led by the ~$30B OpenAI stake. Net gains on equity securities in H1 FY2027 were $23.7B, largely unrealised, and further equity commitments were about $25B.",
+    "title": "NVIDIA spent $58B on equity stakes in nine months of FY2027, 78% of what it paid shareholders",
+    "subtitle": "Cash spent on purchases of equity securities vs buybacks + dividends, cumulative from the start of the fiscal year (US$ B)",
+    "alt": "Grouped bar chart comparing NVIDIA's year-to-date cash uses. H1 FY2026: buybacks and dividends $24.3B, equity purchases $1.2B (5%). H1 FY2027: buybacks and dividends $46.0B, equity purchases $42.4B (92%), led by the ~$30B OpenAI stake. Nine months of FY2027: $74.1B and $58.1B (78%). Net gains on equity securities in H1 FY2027 were $23.7B, largely unrealised, and further equity commitments were $20B at October 2026.",
     "data": [
       "l13_strat_equity_portfolio.csv",
       "financials.csv"
@@ -7890,15 +7962,17 @@
       "S90072",
       "S90069",
       "S90073",
+      "S92002",
       "S444",
       "S414",
       "S445",
       "S413",
       "S403",
-      "S405"
+      "S405",
+      "S91001"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/13-equity-vs-shareholder-returns.svg",
     "html": null
   },
@@ -7948,7 +8022,7 @@
       "S91027"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/13-free-cash-flow-and-buybacks.svg",
     "html": null
   },
@@ -8002,7 +8076,7 @@
       "S91001"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/13-gross-margin-trend.svg",
     "html": null
   },
@@ -8029,7 +8103,7 @@
       "S13023"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/13-gtc-attendance.svg",
     "html": null
   },
@@ -8084,7 +8158,7 @@
       "S91001"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/13-guidance-beat-history.svg",
     "html": null
   },
@@ -8122,7 +8196,7 @@
       "S9538"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/13-gw-pipeline-by-supplier.svg",
     "html": null
   },
@@ -8148,7 +8222,7 @@
       "S13536"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/13-inception-members.svg",
     "html": null
   },
@@ -8156,7 +8230,7 @@
     "id": "13-investment-dollars-by-year",
     "title": "NVIDIA's deal commitments jumped to ~$51B in 2025, 5× all its deals before 2025",
     "subtitle": "Disclosed or press-reported deal value by announcement year, US$ B; excludes blocked Arm and superseded OpenAI LOI",
-    "alt": "Stacked bar chart of NVIDIA deal dollars by year 2019–2026: Mellanox ($6.9B) dominates 2019, small software tuck-ins follow, then ~$51B in 2025 (Groq licence ~$20B, Anthropic up to $10B, CoreWeave $6.3B backstop, Intel $5B, Synopsys $2B, xAI up to $2B, Nokia $1B) and ~$52B in 2026 (OpenAI ~$30B, CoreWeave $2B); all pre-2025 deals total about $10B.",
+    "alt": "Stacked bar chart of NVIDIA deal dollars by year 2019–2026: Mellanox ($6.9B) dominates 2019, small software tuck-ins follow, then ~$51B in 2025 (Groq licence ~$20B, Anthropic up to $10B, CoreWeave $6.3B backstop, Intel $5B, Synopsys $2B, xAI up to $2B, Nokia $1B) and ~$58B in 2026 (OpenAI ~$30B, CoreWeave $2B); all pre-2025 deals total about $10B.",
     "data": [
       "acquisitions_investments.csv"
     ],
@@ -8171,6 +8245,7 @@
       "S2",
       "S476",
       "S479",
+      "S92040",
       "S478",
       "S475",
       "S474",
@@ -8192,12 +8267,17 @@
       "S90084",
       "S11027",
       "S11028",
-      "S13529",
+      "S92038",
+      "S92069",
       "S90037",
-      "S91022"
+      "S91022",
+      "S13529",
+      "S6511",
+      "S6512",
+      "S92002"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/13-investment-dollars-by-year.svg",
     "html": null
   },
@@ -8238,7 +8318,7 @@
       "S324"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/13-national-ai-factory-cost.svg",
     "html": null
   },
@@ -8266,7 +8346,7 @@
       "S401"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/13-operating-leverage.svg",
     "html": null
   },
@@ -8294,7 +8374,7 @@
       "S1"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/13-rd-expense-trend.svg",
     "html": null
   },
@@ -8323,7 +8403,7 @@
       "S416"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/13-rd-expense-vs-peers.svg",
     "html": null
   },
@@ -8363,7 +8443,7 @@
       "S13019"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/13-sovereign-gpu-commitments.svg",
     "html": null
   },
@@ -8418,6 +8498,7 @@
       "S303",
       "S330",
       "S103",
+      "S91017",
       "S324",
       "S325",
       "S327",
@@ -8426,7 +8507,7 @@
       "S329"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/14-capex-per-accelerator-by-system.svg",
     "html": null
   },
@@ -8470,6 +8551,7 @@
       "S303",
       "S330",
       "S103",
+      "S91017",
       "S382",
       "S389",
       "S390",
@@ -8477,7 +8559,7 @@
       "S388"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/14-capex-vs-power-cost-per-gpu-year.svg",
     "html": null
   },
@@ -8501,7 +8583,7 @@
       "S625"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/14-cost-per-million-tokens-by-system.svg",
     "html": null
   },
@@ -8527,15 +8609,15 @@
       "S386"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/14-depreciation-life-assumptions.svg",
     "html": null
   },
   {
     "id": "14-gpu-rental-price-trend",
-    "title": "H100 rentals fell ~75% from ~$8/GPU-hr (2023) to ~$2–3 on neoclouds; AWS list −44%",
+    "title": "H100 rentals fell ~75% from ~$8/hr (2023) to ~$2, then recovered to ~$3.57 (Dec 2026)",
     "subtitle": "On-demand list/observed prices, US$ per GPU-hour (instance ÷ GPUs) · marker = provider type · contract rates are lower",
-    "alt": "Scatter chart of GPU rental prices over time. H100: AWS p5 on-demand $12.29 per GPU-hour at launch in July 2023 and $6.88 after the June 2025 cut; neocloud H100 about $8 in 2023, marketplaces under $2 by late 2024, Lambda $2.99 and CoreWeave $6.16 list in 2025. Blackwell list prices in 2025: B200 $4.99 (Lambda) to $8.60 (CoreWeave), GB200 $10.50 (CoreWeave).",
+    "alt": "Scatter chart of GPU rental prices over time. H100: AWS p5 on-demand $12.29 per GPU-hour at launch in July 2023 and $6.88 after the June 2025 cut; neocloud H100 about $8 in 2023, marketplaces under $2 by late 2024, Lambda $2.99 and CoreWeave $6.16 list in 2025. Blackwell list prices in 2025: B200 $4.99 (Lambda) to $8.60 (CoreWeave), GB200 $10.50 (CoreWeave). December 2026: median on-demand H100 $3.57, B200 $8.34 and GB200 $13.25; AWS capacity blocks at $5.97, $14.21 and $10.58.",
     "data": [
       "gpu_rental_prices.csv"
     ],
@@ -8543,16 +8625,18 @@
       "14",
       "12"
     ],
-    "source": "AWS, CoreWeave, Lambda, Latent Space",
+    "source": "AWS, CoreWeave, Lambda, Latent Space, Compute Census",
     "source_ids": [
       "S391",
       "S393",
       "S395",
       "S394",
-      "S392"
+      "S392",
+      "S92076",
+      "S92079"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/14-gpu-rental-price-trend.svg",
     "html": null
   },
@@ -8582,7 +8666,7 @@
       "S329"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/14-rack-price-estimates-range.svg",
     "html": null
   },
@@ -8680,7 +8764,7 @@
       "S242"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/14-tco-cost-per-accelerator-hour.svg",
     "html": null
   },
@@ -8778,7 +8862,7 @@
       "S242"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/14-tco-cost-per-million-tokens-ranges.svg",
     "html": null
   },
@@ -8875,7 +8959,7 @@
       "S242"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/14-tco-cost-stack-waterfalls-by-system.svg",
     "html": null
   },
@@ -8973,7 +9057,7 @@
       "S242"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/14-tco-cost-vs-interactivity.svg",
     "html": null
   },
@@ -9071,7 +9155,7 @@
       "S242"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/14-tco-depreciation-life-sensitivity.svg",
     "html": null
   },
@@ -9170,7 +9254,7 @@
       "S14006"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/14-tco-free-chip-test.svg",
     "html": null
   },
@@ -9268,7 +9352,7 @@
       "S242"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/14-tco-gb300-cost-waterfall.svg",
     "html": null
   },
@@ -9365,7 +9449,7 @@
       "S242"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/14-tco-gb300-tornado.svg",
     "html": null
   },
@@ -9463,7 +9547,7 @@
       "S242"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/14-tco-gb300-vs-tpu-ratio-tornado.svg",
     "html": null
   },
@@ -9561,7 +9645,7 @@
       "S242"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/14-tco-tokens-per-mw-ranges.svg",
     "html": null
   },
@@ -9659,7 +9743,7 @@
       "S242"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/14-tco-training-run-cost.svg",
     "html": null
   },
@@ -9667,7 +9751,7 @@
     "id": "15-accelerator-landscape-bubble",
     "title": "Rubin and MI455X claim 17.5–20 PFLOPS FP8; shipping custom ASICs sit at 2.5–5",
     "subtitle": "Dense FP8 PFLOPS (x) vs memory bandwidth TB/s (y) per accelerator; bubble area = memory GB (log–log)",
-    "alt": "Log-log bubble chart of AI accelerators: NVIDIA Rubin (17.5 PFLOPS dense FP8, 19.2 TB/s, 288 GB) and AMD's announced MI455X (20 PFLOPS, 23.3 TB/s, 432 GB) sit far up and to the right; shipping custom ASICs - Google Ironwood, AWS Trainium3 and Microsoft Maia 200 - cluster at 2.5-5 PFLOPS and 4.9-7.4 TB/s, level with GB300 and MI355X; Huawei's Ascend 950DT and Intel Gaudi 3 trail.",
+    "alt": "Log-log bubble chart of AI accelerators: NVIDIA Rubin (17.5 PFLOPS dense FP8, 19.2 TB/s, 288 GB) and AMD's MI455X (in production shipments since Q3 2026; 20 PFLOPS, 23.3 TB/s, 432 GB) sit far up and to the right; shipping custom ASICs - Google Ironwood, AWS Trainium3 and Microsoft Maia 200 - cluster at 2.5-5 PFLOPS and 4.9-7.4 TB/s, level with GB300 and MI355X; Huawei's Ascend 950DT and Intel Gaudi 3 trail.",
     "data": [
       "competitor_accelerators.csv",
       "gpu_product_specs.csv"
@@ -9698,6 +9782,7 @@
       "S144",
       "S145",
       "S90093",
+      "S92155",
       "S151",
       "S154",
       "S155",
@@ -9705,10 +9790,11 @@
       "S158",
       "S161",
       "S163",
+      "S92123",
       "S169"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/15-accelerator-landscape-bubble.svg",
     "html": "assets/interactive/15-accelerator-landscape-bubble.html"
   },
@@ -9716,7 +9802,7 @@
     "id": "15-ai-accelerator-market-share",
     "title": "NVIDIA kept ~87% of AI silicon revenue in 2025 while the pool grew 4.2x from 2023",
     "subtitle": "Share of vendor-reported AI data-center revenue (NVIDIA DC, AMD Instinct, Broadcom AI, Marvell AI), %; labels = pool US$ B",
-    "alt": "Stacked 100% bars of AI data-center silicon revenue share by vendor. NVIDIA 90% in 2023 and 87% in 2025; custom ASIC partners (Broadcom and Marvell) about 10% in 2025; AMD 1-4%. The pool grew from about $53B in 2023 to $224B in 2025 and an estimated $448B in 2026 (hatched).",
+    "alt": "Stacked 100% bars of AI data-center silicon revenue share by vendor. NVIDIA 90% in 2023 and 87% in 2025; custom ASIC partners (Broadcom and Marvell) about 10% in 2025; AMD 1-4%. The pool grew from about $53B in 2023 to $224B in 2025 and an estimated $470B in 2026 (hatched).",
     "data": [
       "market_share.csv"
     ],
@@ -9738,6 +9824,8 @@
       "S662",
       "S663",
       "S668",
+      "S91001",
+      "S92151",
       "S418",
       "S2",
       "S402",
@@ -9746,14 +9834,14 @@
       "S542",
       "S538",
       "S451",
-      "S2516",
+      "S92150",
       "S453",
       "S218",
       "S113",
       "S173"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/15-ai-accelerator-market-share.svg",
     "html": null
   },
@@ -9783,14 +9871,14 @@
       "S15014"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/15-amd-gigawatt-commitments.svg",
     "html": null
   },
   {
     "id": "15-amd-instinct-vs-nvidia-generations",
     "title": "On paper every Instinct since MI300X matched or beat NVIDIA's same-year flagship: 432 vs 288 GB in 2026",
-    "subtitle": "Per GPU: dense FP8 PFLOPS, HBM capacity (GB) and HBM bandwidth (TB/s); AMD vs the NVIDIA flagship shipping that year; MI455X announced, FP8 basis unstated",
+    "subtitle": "Per GPU: dense FP8 PFLOPS, HBM capacity (GB) and HBM bandwidth (TB/s); AMD vs the NVIDIA flagship shipping that year; MI455X in production shipments since Q3 2026, FP8 basis unstated",
     "alt": "Three grouped-bar panels comparing AMD Instinct GPUs with NVIDIA's same-year flagship. Dense FP8: MI300X 2.6 vs H100 2.0 PFLOPS (2023), MI325X 2.6 vs H200 2.0 (2024), MI355X 5.0 vs GB300 5.0 (2025), MI455X 20 vs Rubin 17.5 (2026, AMD basis unstated). HBM capacity: 192 vs 80 GB, 256 vs 141, 288 vs 288 and 432 vs 288. HBM bandwidth: 5.3 vs 3.35 TB/s, 6.0 vs 4.8, 8.0 vs 8.0 and 23.3 vs 19.2 after NVIDIA's 2026 Rubin revision. AMD's gap to NVIDIA is therefore not on the spec sheet but in software, racks and revenue.",
     "data": [
       "competitor_accelerators.csv",
@@ -9809,6 +9897,7 @@
       "S144",
       "S145",
       "S90093",
+      "S92155",
       "S33002",
       "S35011",
       "S35013",
@@ -9826,7 +9915,7 @@
       "S35015"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/15-amd-instinct-vs-nvidia-generations.svg",
     "html": null
   },
@@ -9856,7 +9945,7 @@
       "S90042"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/15-ascend-vs-nvidia-china-parts.svg",
     "html": null
   },
@@ -9885,15 +9974,15 @@
       "S10535"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/15-asic-breakeven-volume.svg",
     "html": null
   },
   {
     "id": "15-asic-house-revenue-scale",
-    "title": "Broadcom's ~$58B AI year is ~5× Marvell's data-center run-rate and ~59× Alchip's whole revenue",
+    "title": "Broadcom's ~$58B AI year is ~5× Marvell's data-center run-rate, ~59× Alchip's revenue",
     "subtitle": "Latest annual (or annualised) revenue figure per custom-silicon house, US$ B (log scale); bases differ and are labelled",
-    "alt": "Horizontal log-scale bar chart of custom-silicon revenue scale: Broadcom about $58B of AI semiconductor revenue in FY2026 (custom XPUs about 73% of it); Marvell about $10.6B data-center revenue annualised from its Q3 FY2027 quarter; MediaTek a $2B AI-ASIC revenue target for 2026; GUC about $1.07B total 2025 revenue (NT$34.1B converted); Alchip $0.99B total 2025 revenue; and Qualcomm at least $1B of FY2027 custom-silicon revenue from two hyperscalers (target). Broadcom is roughly 5 times Marvell and almost 59 times Alchip.",
+    "alt": "Horizontal log-scale bar chart of custom-silicon revenue scale: Broadcom about $58B of AI semiconductor revenue in FY2026 (custom XPUs about three-quarters of it); Marvell about $10.6B data-center revenue annualised from its Q3 FY2027 quarter; MediaTek about $2.5B of AI-ASIC revenue expected in Q4 2026 alone; GUC about $1.07B total 2025 revenue (NT$34.1B converted); Alchip $0.99B total 2025 revenue; and Qualcomm at least $1B of FY2027 custom-silicon revenue from two hyperscalers (target). Broadcom is roughly 5 times Marvell and almost 59 times Alchip.",
     "data": [
       "x15_custom_silicon_scale.csv"
     ],
@@ -9909,20 +9998,21 @@
       "S15511",
       "S15512",
       "S15508",
-      "S2518",
+      "S92177",
+      "S92178",
       "S91075",
-      "S15501"
+      "S92151"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/15-asic-house-revenue-scale.svg",
     "html": null
   },
   {
     "id": "15-broadcom-ai-revenue-guidance",
-    "title": "Broadcom's AI revenue rose ~15× to ~$58B; its FY2027 goal is ~59% of NVIDIA's FY2026 DC",
+    "title": "Broadcom's AI revenue rose ~15× to ~$58B; its FY2027 goal is ~65% of NVIDIA's FY2026 DC",
     "subtitle": "US$ B per fiscal year, aligned by calendar year (Broadcom FY ends ~Nov; NVIDIA FY ends late Jan, so NVIDIA FY2026 ≈ CY2025)",
-    "alt": "Grouped bar chart aligned by calendar year. Broadcom AI semiconductor revenue: $3.8B (FY2023), $12.2B (FY2024), $20.2B (FY2025), about $58B in FY2026 (Q4 guided), a management target of about $115B for FY2027 and a 'line of sight' to about $230B in FY2028 (hatched). NVIDIA data-center revenue: $47.5B (FY2024), $115.2B (FY2025) and $193.7B (FY2026); NVIDIA booked $272B in the first nine months of FY2027 alone. Broadcom's FY2027 target equals about 59% of NVIDIA's FY2026 data-center revenue.",
+    "alt": "Grouped bar chart aligned by calendar year. Broadcom AI semiconductor revenue: $3.8B (FY2023), $12.2B (FY2024), $20.2B (FY2025), about $58B in FY2026, a management target of about $125B for FY2027 and a 'line of sight' to about $230B in FY2028 (hatched). NVIDIA data-center revenue: $47.5B (FY2024), $115.2B (FY2025) and $193.7B (FY2026); NVIDIA booked $272B in the first nine months of FY2027 alone. Broadcom's FY2027 target equals about 65% of NVIDIA's FY2026 data-center revenue.",
     "data": [
       "x15_custom_silicon_scale.csv"
     ],
@@ -9936,8 +10026,10 @@
       "S660",
       "S451",
       "S661",
+      "S92151",
+      "S92150",
+      "S92152",
       "S15501",
-      "S2516",
       "S417",
       "S2",
       "S416",
@@ -9948,7 +10040,7 @@
       "S91001"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/15-broadcom-ai-revenue-guidance.svg",
     "html": null
   },
@@ -9976,6 +10068,7 @@
       "S144",
       "S145",
       "S90093",
+      "S92155",
       "S146",
       "S147",
       "S149",
@@ -10013,7 +10106,7 @@
       "S15014"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/15-challenger-gap-to-nvidia.svg",
     "html": null
   },
@@ -10037,7 +10130,7 @@
       "S15530"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/15-china-advanced-node-capacity.svg",
     "html": null
   },
@@ -10057,6 +10150,7 @@
     "source": "company results and press reports",
     "source_ids": [
       "S15527",
+      "S92122",
       "S15525",
       "S15522",
       "S15521",
@@ -10064,7 +10158,7 @@
       "S15524"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/15-china-ai-chip-vendor-revenue.svg",
     "html": null
   },
@@ -10141,7 +10235,9 @@
       "S276",
       "S281",
       "S283",
+      "S92204",
       "S661",
+      "S92151",
       "S662",
       "S453",
       "S218",
@@ -10155,6 +10251,7 @@
       "S164",
       "S340",
       "S341",
+      "S92123",
       "S633",
       "S172",
       "S173",
@@ -10169,7 +10266,7 @@
       "S118"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/15-competitor-breadth-vs-depth.svg",
     "html": null
   },
@@ -10223,7 +10320,7 @@
       "S162"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/15-competitor-radar-small-multiples.svg",
     "html": null
   },
@@ -10276,17 +10373,18 @@
       "S474"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/15-competitor-radar-small-multiples-2.svg",
     "html": null
   },
   {
     "id": "15-custom-asic-revenue-trend",
-    "title": "Broadcom's AI revenue rose 2.8x in two years to $6.5B a quarter and tracks ~$57B for FY2026; Marvell's is ~1/8 the size",
+    "title": "Broadcom's AI revenue rose 9.7x in under three years to $22.3B a quarter and ~$58B in FY2026, ~17× Marvell's",
     "subtitle": "Left: Broadcom AI semiconductor revenue by fiscal quarter (US$ B). Right: annual AI revenue, Broadcom vs Marvell (US$ B)",
-    "alt": "Two panels. Left: Broadcom quarterly AI semiconductor revenue climbs from $2.3B in fiscal Q1 2024 to $6.5B in fiscal Q4 2025, with Q1 2026 guidance of $8.2B hatched. Right: annual AI revenue, Broadcom about $3.8B (2023), $12.2B (2024), $20.2B (2025) and ~$57B for FY2026 (Q1 and Q4 guidance, Q2 derived, Q3 reported) vs Marvell $0.55B, $1.5B, $2.5B, ~$3.5B (2026E). Broadcom's figure includes AI Ethernet networking as well as custom XPUs such as Google's TPU.",
+    "alt": "Two panels. Left: Broadcom quarterly AI semiconductor revenue climbs from $2.3B in fiscal Q1 2024 to $22.3B in fiscal Q4 2026; Q1 2026 ($8.2B, guidance) and Q2 2026 (derived) are hatched. Right: annual AI revenue, Broadcom about $3.8B (2023), $12.2B (2024), $20.2B (2025) and ~$58B in FY2026 (stated on the December 2026 call) vs Marvell $0.55B, $1.5B, $2.5B, ~$3.5B (2026E). Broadcom's figure includes AI Ethernet networking as well as custom XPUs such as Google's TPU.",
     "data": [
-      "market_share.csv"
+      "market_share.csv",
+      "l02_custom_silicon_revenue.csv"
     ],
     "chapters": [
       "15",
@@ -10299,12 +10397,14 @@
       "S661",
       "S451",
       "S2516",
+      "S92150",
+      "S92151",
       "S662",
       "S453",
       "S218"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/15-custom-asic-revenue-trend.svg",
     "html": null
   },
@@ -10312,7 +10412,7 @@
     "id": "15-fp8-compute-by-accelerator",
     "title": "On paper MI455X (20) edges Rubin (17.5 PFLOPS FP8); custom ASICs top out at ~5",
     "subtitle": "Dense FP8 PFLOPS per accelerator (no sparsity); current-generation flagship per vendor",
-    "alt": "Horizontal bar chart of dense FP8 compute: AMD MI455X 20 PFLOPS (announced for H2 2026) and NVIDIA Rubin 17.5 PFLOPS lead; Microsoft Maia 200 about 5, Google Ironwood 4.6, AWS Trainium3 2.5, Intel Gaudi 3 1.8, Huawei Ascend 950DT 1.0 and Tenstorrent Blackhole about 0.7 PFLOPS. Hyperscaler ASICs deliver roughly a quarter of a Rubin per chip and compete on cost per token instead.",
+    "alt": "Horizontal bar chart of dense FP8 compute: AMD MI455X 20 PFLOPS (shipping since Q3 2026) and NVIDIA Rubin 17.5 PFLOPS lead; Microsoft Maia 200 about 5, Google Ironwood 4.6, AWS Trainium3 2.5, Intel Gaudi 3 1.8, Huawei Ascend 950DT 1.0 and Tenstorrent Blackhole about 0.7 PFLOPS. Hyperscaler ASICs deliver roughly a quarter of a Rubin per chip and compete on cost per token instead.",
     "data": [
       "competitor_accelerators.csv",
       "gpu_product_specs.csv"
@@ -10335,16 +10435,18 @@
       "S144",
       "S145",
       "S90093",
+      "S92155",
       "S151",
       "S155",
       "S156",
       "S158",
       "S161",
       "S163",
+      "S92123",
       "S169"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/15-fp8-compute-by-accelerator.svg",
     "html": null
   },
@@ -10352,7 +10454,7 @@
     "id": "15-hyperscaler-capex-vs-silicon-2026",
     "title": "Est.: NVIDIA's ~$240B hyperscale run-rate equals ~33% of the Big-4's ~$730B 2026 capex",
     "subtitle": "US$ B per year, 2026: Big-4 capex guidance (midpoints) vs annualized supplier run-rates; scopes differ (see notes): an order-of-magnitude view of who captures the hyperscaler AI dollar",
-    "alt": "Horizontal bar chart. The four largest hyperscalers guide about $730B of 2026 capex (Amazon ~$220B, Alphabet ~$200B, Microsoft ~$170B, Meta ~$140B, midpoints). Against that, NVIDIA's hyperscale Data Center revenue annualizes to about $240B (Q3 FY2027 times four), roughly 33% of the capex; Broadcom's AI semiconductor revenue annualizes to about $67B (Q3 FY2026 times four, including networking and non-hyperscaler customers); Amazon's own custom-silicon business passed a $25B run rate; AMD's whole Data Center segment annualizes to about $34B. Most capex goes to buildings, power, networking and memory, not accelerators.",
+    "alt": "Horizontal bar chart. The four largest hyperscalers guide about $730B of 2026 capex (Amazon ~$220B, Alphabet ~$200B, Microsoft ~$170B, Meta ~$140B, midpoints). Against that, NVIDIA's hyperscale Data Center revenue annualizes to about $240B (Q3 FY2027 times four), roughly 33% of the capex; Broadcom's AI semiconductor revenue annualizes to about $89B (Q4 FY2026 times four, including networking and non-hyperscaler customers); Amazon's own custom-silicon business passed a $25B run rate; AMD's whole Data Center segment annualizes to about $34B. Most capex goes to buildings, power, networking and memory, not accelerators.",
     "data": [
       "x15a_competitor_metrics.csv"
     ],
@@ -10367,14 +10469,14 @@
       "S12519",
       "S91094",
       "S91002",
-      "S2516",
+      "S92150",
       "S91081",
       "S15000",
       "S91030",
       "S15014"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/15-hyperscaler-capex-vs-silicon-2026.svg",
     "html": null
   },
@@ -10407,15 +10509,15 @@
       "S644"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/15-intel-capability-profile.svg",
     "html": null
   },
   {
     "id": "15-latest-quarter-dc-revenue",
-    "title": "Intel's data-center segment ($7.3B a quarter) is ~7% of NVIDIA's and under half of Broadcom's AI revenue",
+    "title": "Intel's data-center segment ($7.3B a quarter) is ~7% of NVIDIA's and ~33% of Broadcom's AI revenue",
     "subtitle": "Latest reported quarter of data-center (or AI) revenue per vendor, US$ B; segment definitions differ and are labelled",
-    "alt": "Horizontal bar chart of the latest reported quarter: NVIDIA data center $107.6B (Q3 FY2027 (to 2026-10-25)); Broadcom AI semiconductors $16.7B (Q3 FY2026 (to 2026-08-02)); Intel Data Center and AI segment $7.3B (Q3 2026 (to 2026-09-26), mostly Xeon CPUs); AMD data center $8.5B (Q3 2026 (to 2026-09-26), EPYC plus Instinct); Marvell data center $2.6B (Q3 FY2027 (to 2026-10-31)). Intel's segment is about 7% of NVIDIA's.",
+    "alt": "Horizontal bar chart of the latest reported quarter: NVIDIA data center $107.6B (Q3 FY2027 (to 2026-10-25)); Broadcom AI semiconductors $22.3B (Q4 FY2026 (to 2026-11-01)); Intel Data Center and AI segment $7.3B (Q3 2026 (to 2026-09-26), mostly Xeon CPUs); AMD data center $8.5B (Q3 2026 (to 2026-09-26), EPYC plus Instinct); Marvell data center $2.6B (Q3 FY2027 (to 2026-10-31)). Intel's segment is about 7% of NVIDIA's.",
     "data": [
       "x15_dc_revenue_benchmarks.csv"
     ],
@@ -10430,12 +10532,12 @@
       "S15543",
       "S15542",
       "S91030",
-      "S2516",
+      "S92150",
       "S91001",
       "S91002"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/15-latest-quarter-dc-revenue.svg",
     "html": null
   },
@@ -10501,7 +10603,9 @@
       "S276",
       "S281",
       "S283",
+      "S92204",
       "S661",
+      "S92151",
       "S662",
       "S453",
       "S218",
@@ -10516,6 +10620,7 @@
       "S164",
       "S340",
       "S341",
+      "S92123",
       "S633",
       "S172",
       "S173",
@@ -10530,7 +10635,7 @@
       "S118"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/15-layer-competitor-heatmap.svg",
     "html": null
   },
@@ -10566,7 +10671,7 @@
       "S35015"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/15-maia-generations.svg",
     "html": null
   },
@@ -10574,7 +10679,7 @@
     "id": "15-memory-bandwidth-by-accelerator",
     "title": "MI455X leads at 23.3 TB/s per chip (~1.2× Rubin); Rubin is 2.6× the best custom ASIC",
     "subtitle": "Peak memory bandwidth per accelerator, TB/s; current-generation flagship per vendor (Rubin at revised 19.2 TB/s)",
-    "alt": "Horizontal bar chart of memory bandwidth: AMD MI455X 23.3 TB/s (announced) and NVIDIA Rubin 19.2 TB/s lead; Google Ironwood 7.37 TB/s is the best custom ASIC, about 2.6 times lower, followed by Microsoft Maia 200 7.0, AWS Trainium3 4.9, Huawei Ascend 950DT 4.0 and Intel Gaudi 3 3.7 TB/s; LPDDR and GDDR designs such as Qualcomm Cloud AI 100 Ultra and Tenstorrent Blackhole sit near 0.5 TB/s.",
+    "alt": "Horizontal bar chart of memory bandwidth: AMD MI455X 23.3 TB/s and NVIDIA Rubin 19.2 TB/s lead; Google Ironwood 7.37 TB/s is the best custom ASIC, about 2.6 times lower, followed by Microsoft Maia 200 7.0, AWS Trainium3 4.9, Huawei Ascend 950DT 4.0 and Intel Gaudi 3 3.7 TB/s; LPDDR and GDDR designs such as Qualcomm Cloud AI 100 Ultra and Tenstorrent Blackhole sit near 0.5 TB/s.",
     "data": [
       "competitor_accelerators.csv",
       "gpu_product_specs.csv"
@@ -10597,17 +10702,19 @@
       "S144",
       "S145",
       "S90093",
+      "S92155",
       "S151",
       "S155",
       "S156",
       "S158",
       "S161",
       "S163",
+      "S92123",
       "S172",
       "S169"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/15-memory-bandwidth-by-accelerator.svg",
     "html": null
   },
@@ -10615,7 +10722,7 @@
     "id": "15-memory-capacity-by-accelerator",
     "title": "Qualcomm AI200 (768 GB LPDDR) and MI455X (432 GB) out-pack Rubin's 288 GB",
     "subtitle": "Memory capacity per accelerator package or card, GB; current-generation flagship per vendor, memory type labeled",
-    "alt": "Horizontal bar chart of memory per accelerator: Qualcomm AI200 768 GB of LPDDR per card (announced for 2026), AMD MI455X 432 GB HBM4 (announced), NVIDIA Rubin 288 GB HBM4, Microsoft Maia 200 216 GB, Google Ironwood 192 GB, AWS Trainium3 and Huawei Ascend 950DT 144 GB, Intel Gaudi 3 128 GB, SambaNova SN40L 64 GB HBM and Cerebras WSE-3 44 GB of on-wafer SRAM; capacity leadership has passed to AMD and to LPDDR-based designs, which trade bandwidth for size.",
+    "alt": "Horizontal bar chart of memory per accelerator: Qualcomm AI200 768 GB of LPDDR per card (announced for 2026), AMD MI455X 432 GB HBM4, NVIDIA Rubin 288 GB HBM4, Microsoft Maia 200 216 GB, Google Ironwood 192 GB, AWS Trainium3 and Huawei Ascend 950DT 144 GB, Intel Gaudi 3 128 GB, SambaNova SN40L 64 GB HBM and Cerebras WSE-3 44 GB of on-wafer SRAM; capacity leadership has passed to AMD and to LPDDR-based designs, which trade bandwidth for size.",
     "data": [
       "competitor_accelerators.csv",
       "gpu_product_specs.csv"
@@ -10638,26 +10745,28 @@
       "S144",
       "S145",
       "S90093",
+      "S92155",
       "S151",
       "S155",
       "S156",
       "S158",
       "S161",
       "S163",
+      "S92123",
       "S173",
       "S168",
       "S166"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/15-memory-capacity-by-accelerator.svg",
     "html": null
   },
   {
     "id": "15-merchant-vs-custom-asic-share",
-    "title": "Custom ASICs reach only ~14% of AI silicon revenue by 2026E, but perhaps ~28% of units",
+    "title": "Custom ASICs reach only ~13% of AI silicon revenue by 2026E, but perhaps ~28% of units",
     "subtitle": "Merchant (NVIDIA, AMD, Intel) vs custom ASIC (Broadcom, Marvell) share, %, 2023 vs 2026E; revenue basis vs unit basis",
-    "alt": "Slope chart: merchant GPUs and accelerators fall from 92% to about 86% of AI data-center silicon revenue between 2023 and 2026E while custom ASICs rise from 8% to about 14%. On a unit basis, TrendForce-type estimates put ASIC-based servers near 28% of 2026 AI server shipments, because custom chips are far cheaper per unit.",
+    "alt": "Slope chart: merchant GPUs and accelerators fall from 92% to about 87% of AI data-center silicon revenue between 2023 and 2026E while custom ASICs rise from 8% to about 13%. On a unit basis, TrendForce-type estimates put ASIC-based servers near 28% of 2026 AI server shipments, because custom chips are far cheaper per unit.",
     "data": [
       "market_share.csv"
     ],
@@ -10680,7 +10789,7 @@
       "S666"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/15-merchant-vs-custom-asic-share.svg",
     "html": null
   },
@@ -10701,7 +10810,7 @@
       "S603"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/15-mlperf-gpt-oss-per-accelerator.svg",
     "html": null
   },
@@ -10723,7 +10832,7 @@
       "S602"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/15-mlperf-llm-inference-per-accelerator.svg",
     "html": null
   },
@@ -10751,7 +10860,7 @@
       "S609"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/15-mlperf-participation-by-vendor.svg",
     "html": null
   },
@@ -10775,7 +10884,7 @@
       "S609"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/15-mlperf-training-single-node.svg",
     "html": null
   },
@@ -10801,7 +10910,7 @@
       "S609"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/15-mlperf-training-time-at-scale.svg",
     "html": null
   },
@@ -10839,7 +10948,7 @@
       "S35015"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/15-mtia-generations.svg",
     "html": null
   },
@@ -10872,7 +10981,7 @@
       "S644"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/15-qualcomm-capability-profile.svg",
     "html": null
   },
@@ -10892,14 +11001,15 @@
     "source_ids": [
       "S1",
       "S402",
-      "S15501",
+      "S92151",
+      "S92150",
       "S450",
       "S15512",
       "S90059",
       "S15511"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/15-qualcomm-dc-revenue-targets.svg",
     "html": null
   },
@@ -10942,7 +11052,7 @@
       "S91039"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/15-qualcomm-dc-roadmap-timeline.svg",
     "html": null
   },
@@ -10977,7 +11087,7 @@
       "S627"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/15-radar-amd.svg",
     "html": null
   },
@@ -11011,7 +11121,7 @@
       "S154"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/15-radar-aws-trainium.svg",
     "html": null
   },
@@ -11046,7 +11156,7 @@
       "S552"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/15-radar-google-tpu.svg",
     "html": null
   },
@@ -11078,7 +11188,7 @@
       "S553"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/15-radar-meta-mtia.svg",
     "html": null
   },
@@ -11109,7 +11219,7 @@
       "S559"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/15-radar-microsoft-maia.svg",
     "html": null
   },
@@ -11117,7 +11227,7 @@
     "id": "15-startup-valuation-marks",
     "title": "AI-chip start-up marks re-rated 2–5× in 2026; Groq's own mark and Graphcore's exit show the downside",
     "subtitle": "Disclosed or reported valuation marks per company, US$ B (log scale); lines join marks of the same company",
-    "alt": "Log-scale timeline of AI-chip start-up valuation marks. Cerebras $8.1B (Sep 2025), ~$23B (Feb 2026) and ~$40B at its May 2026 IPO; Groq $6.9B (Sep 2025), a ~$20B NVIDIA licence-and-team deal (Dec 2025) and then its own ~$3.5B post-money mark (Aug 2026), with a round sought at $8B pre-money (Nov 2026, not closed); Etched >$5B (Jan 2026), $10.3B (Jul 2026) and $21B (Aug 2026); Fractile ~$7B (Nov 2026, no chip shipped yet); Tenstorrent ~$2.7B (Dec 2024) then $6.2B (Oct 2026); Positron ~$1B (Feb 2026) then $5B (Sep 2026); SambaNova $5B (2021), a ~$1.6B Intel offer including debt (Dec 2025, stalled) and a reported ~$11B Series F (Jul 2026, conflicting reports); d-Matrix $2B (Nov 2025); Lightmatter $4.4B (Oct 2024); Graphcore $2.77B (2020) sold to SoftBank for ~$0.6B (2024); Celestial AI acquired by Marvell for $3.25B upfront (Feb 2026).",
+    "alt": "Log-scale timeline of AI-chip start-up valuation marks. Cerebras $8.1B (Sep 2025), ~$23B (Feb 2026) and ~$40B at its May 2026 IPO; Groq $6.9B (Sep 2025), a ~$20B NVIDIA licence-and-team deal (Dec 2025) and then its own ~$3.5B post-money mark (Aug 2026), with a round sought at $8B pre-money (Nov 2026, not closed); Etched >$5B (Jan 2026), $10.3B (Jul 2026) and $21B (Aug 2026); Fractile ~$7B (Nov 2026, no chip shipped yet); Tenstorrent ~$2.7B (Dec 2024) then $6.2B (Oct 2026); FuriosaAI $2.9B (Nov 2026); Taalas ~$2.9B, bought by AMD (Nov 2026); Positron ~$1B (Feb 2026) then $5B (Sep 2026); SambaNova $5B (2021), a ~$1.6B Intel offer including debt (Dec 2025, stalled) and a reported ~$11B Series F (Jul 2026, conflicting reports); d-Matrix $2B (Nov 2025); Lightmatter $4.4B (Oct 2024); Graphcore $2.77B (2020) sold to SoftBank for ~$0.6B (2024); Celestial AI acquired by Marvell for $3.25B upfront (Feb 2026).",
     "data": [
       "x15_startup_marks.csv"
     ],
@@ -11140,6 +11250,7 @@
       "S15516",
       "S2512",
       "S15518",
+      "S92196",
       "S11520",
       "S11521",
       "S2511",
@@ -11148,10 +11259,13 @@
       "S2513",
       "S91058",
       "S91056",
-      "S91057"
+      "S91057",
+      "S92210",
+      "S92160",
+      "S92161"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/15-startup-valuation-marks.svg",
     "html": null
   },
@@ -11200,7 +11314,7 @@
       "S35015"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/15-tpu-memory-vs-nvidia.svg",
     "html": null
   },
@@ -11228,7 +11342,7 @@
       "S91077"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/15-trainium-generations.svg",
     "html": null
   },
@@ -11276,7 +11390,7 @@
       "S11028"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/16-bet-lag-to-payoff.svg",
     "html": null
   },
@@ -11310,7 +11424,7 @@
       "S16016"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/16-era-scorecard.svg",
     "html": null
   },
@@ -11340,7 +11454,7 @@
       "S1"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/16-revenue-by-era-log.svg",
     "html": null
   },
@@ -11366,7 +11480,7 @@
       "S16003"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/16-years-to-revenue-milestones.svg",
     "html": null
   },
@@ -11428,7 +11542,7 @@
       "S518"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/17-competitor-roadmap-alignment.svg",
     "html": null
   },
@@ -11482,7 +11596,7 @@
       "S500"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/17-dc-revenue-through-transitions.svg",
     "html": null
   },
@@ -11519,7 +11633,7 @@
       "S109"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/17-nvidia-release-cadence.svg",
     "html": null
   },
@@ -11571,7 +11685,7 @@
       "S550"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/17-preannouncement-horizon.svg",
     "html": null
   },
@@ -11579,7 +11693,7 @@
     "id": "17-roadmap-by-layer-small-multiples",
     "title": "NVIDIA has 2027–28 items in all 6 hardware layers; 71% of rivals' are chips or racks",
     "subtitle": "Roadmap items by layer group and vendor, plotted at the start of the availability window, 2024–2028",
-    "alt": "Seven small-multiple timelines (silicon, memory, CPU, scale-up, scale-out/NIC, systems, software) show NVIDIA with 16 items dated 2027 or later spread across all 6 hardware layers, while AMD, Google, AWS, Microsoft, Meta, Huawei, Intel, Qualcomm, Broadcom and the standards bodies have 24 such items, 71% of them accelerators or racks. Software and cloud items are mostly near-term (dated 2025–2026).",
+    "alt": "Seven small-multiple timelines (silicon, memory, CPU, scale-up, scale-out/NIC, systems, software) show NVIDIA with 17 items dated 2027 or later spread across all 6 hardware layers, while AMD, Google, AWS, Microsoft, Meta, Huawei, Intel, Qualcomm, Broadcom and the standards bodies have 24 such items, 71% of them accelerators or racks. Software and cloud items are mostly near-term (dated 2025–2026).",
     "data": [
       "roadmap.csv"
     ],
@@ -11605,6 +11719,7 @@
       "S113",
       "S114",
       "S506",
+      "S91017",
       "S108",
       "S118",
       "S35018",
@@ -11648,6 +11763,8 @@
       "S564",
       "S162",
       "S563",
+      "S91035",
+      "S92202",
       "S163",
       "S343",
       "S582",
@@ -11660,6 +11777,7 @@
       "S102",
       "S103",
       "S104",
+      "S92085",
       "S540",
       "S34014",
       "S510",
@@ -11674,6 +11792,7 @@
       "S501",
       "S514",
       "S515",
+      "S92056",
       "S516",
       "S570",
       "S571",
@@ -11690,10 +11809,12 @@
       "S112",
       "S33019",
       "S542",
-      "S91017",
+      "S92123",
       "S91018",
+      "S92057",
       "S523",
       "S527",
+      "S92060",
       "S586",
       "S553",
       "S595",
@@ -11704,16 +11825,21 @@
       "S521",
       "S581",
       "S598",
+      "S91001",
+      "S92089",
       "S91079",
       "S90056",
       "S90058",
       "S90060",
       "S91078",
       "S91085",
-      "S91086"
+      "S91086",
+      "S92061",
+      "S92062",
+      "S92067"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/17-roadmap-by-layer-small-multiples.svg",
     "html": null
   },
@@ -11721,7 +11847,7 @@
     "id": "17-roadmap-gantt-nvidia",
     "title": "NVIDIA's roadmap refreshes every layer about yearly to 2028; 3 items carry reported slips",
     "subtitle": "NVIDIA availability windows by product line, 2024–2028 (bar runs to the next generation; dot = confidence)",
-    "alt": "Gantt chart of NVIDIA data-center products 2024–2028 across 12 product lines: GPUs move from Blackwell (2024) to Blackwell Ultra (2025), Rubin (shipping since Aug 2026), Rubin Ultra (2H 2027) and Feynman (2028), with matching NVLink, NIC, CPU and rack generations. 15 items are announced or roadmap; 3 (Rubin CPX, its CPX rack and the Kyber NVL144 rack) carry reported slips shown against their original windows.",
+    "alt": "Gantt chart of NVIDIA data-center products 2024–2028 across 12 product lines: GPUs move from Blackwell (2024) to Blackwell Ultra (2025), Rubin (shipping since Aug 2026), Rubin Ultra (2H 2027) and Feynman (2028), with matching NVLink, NIC, CPU and rack generations. 13 items are announced or roadmap; 3 (Rubin CPX, its CPX rack and the Kyber NVL144 rack) carry reported slips shown against their original windows.",
     "data": [
       "roadmap.csv"
     ],
@@ -11752,6 +11878,7 @@
       "S113",
       "S114",
       "S506",
+      "S91017",
       "S118",
       "S33023",
       "S115",
@@ -11765,6 +11892,7 @@
       "S501",
       "S514",
       "S515",
+      "S92056",
       "S102",
       "S305",
       "S507",
@@ -11782,7 +11910,7 @@
       "S521"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/17-roadmap-gantt-nvidia.svg",
     "html": "assets/interactive/17-roadmap-gantt-nvidia.html"
   },
@@ -11809,6 +11937,7 @@
       "S117",
       "S514",
       "S515",
+      "S92056",
       "S304",
       "S305",
       "S502",
@@ -11818,7 +11947,7 @@
       "S309"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/17-roadmap-slips-and-pull-ins.svg",
     "html": null
   },
@@ -11866,15 +11995,15 @@
       "S119"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/17-spec-progression-small-multiples.svg",
     "html": null
   },
   {
     "id": "18-direct-customer-concentration",
-    "title": "Direct-buyer concentration peaked at 61% (Q3 FY2026); in Q2 FY2027 one buyer was 16%",
+    "title": "Direct-buyer concentration peaked at 61% (Q3 FY2026) and was 36% a year later",
     "subtitle": "Direct customers (mostly OEMs/ODMs building for hyperscalers) at ≥10% of NVIDIA revenue, % of revenue per period; hatched = quarterly rows pending re-verification against the 10-Q",
-    "alt": "Stacked bar chart of NVIDIA direct customers above 10% of revenue: FY2024 one customer at 13%; FY2025 three customers at 12%, 11% and 11% (34%); Q1 FY2026 16% and 14% (30%); Q2 FY2026 23% and 16% (39%); Q3 FY2026 four customers at 22%, 15%, 13% and 11% (61%); first half of FY2027 three customers at 16%, 15% and 13% (44%); Q2 FY2027 a single customer at 16%. Indirect buyers such as hyperscalers are larger than these direct ODM figures suggest.",
+    "alt": "Stacked bar chart of NVIDIA direct customers above 10% of revenue: FY2024 one customer at 13%; FY2025 three customers at 12%, 11% and 11% (34%); Q1 FY2026 16% and 14% (30%); Q2 FY2026 23% and 16% (39%); Q3 FY2026 four customers at 22%, 15%, 13% and 11% (61%); first half of FY2027 three customers at 16%, 15% and 13% (44%); Q2 FY2027 a single customer at 16%; Q3 FY2027 three at 14%, 11% and 11% (36%). Indirect buyers such as hyperscalers are larger than these direct ODM figures suggest.",
     "data": [
       "financials.csv",
       "x18_customer_concentration.csv"
@@ -11890,18 +12019,20 @@
       "S414",
       "S413",
       "S412",
-      "S90069"
+      "S90069",
+      "S92002",
+      "S92004"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/18-direct-customer-concentration.svg",
     "html": null
   },
   {
     "id": "18-financing-vs-lucent",
-    "title": "H1 FY2027 equity buying was 24% of NVIDIA revenue, Lucent's ratio at the 2000 peak",
-    "subtitle": "Financing extended to (or stakes held in) customers as % of revenue; Lucent 1999–2000 vs NVIDIA measures at July 2026 (LTM = last four quarters, $303B)",
-    "alt": "Horizontal bar chart of customer financing as a share of revenue. Lucent's vendor-financing commitments in 1999-2000 were $8.1B, 24% of $33.6B revenue. NVIDIA's purchases of equity securities in H1 FY2027 were $42.4B, 24% of $177.8B half-year revenue; its equity stakes of about $99B equal 33% of $303B last-four-quarter revenue; and all customer-support ties (stakes, further equity commitments, AI-cloud capacity and cloud service agreements, about $189B) equal 62%. NVIDIA funds these from operating cash flow, while Lucent lent to thinly capitalised carriers.",
+    "title": "NVIDIA's equity buying ran at 20% of revenue in nine months of FY2027; Lucent peaked at 24%",
+    "subtitle": "Financing extended to (or stakes held in) customers as % of revenue; Lucent 1999–2000 vs NVIDIA measures at October 2026 (LTM = last four quarters, $362B)",
+    "alt": "Horizontal bar chart of customer financing as a share of revenue. Lucent's vendor-financing commitments in 1999-2000 were $8.1B, 24% of $33.6B revenue. NVIDIA's purchases of equity securities in nine months of FY2027 were $58.1B, 20% of $293.7B revenue; its equity stakes of about $114B equal 32% of $362B last-four-quarter revenue; and all customer-support ties (stakes, equity commitments, AI-cloud capacity and cloud service agreements, plus up to $118B of guarantees, at most about $312B) equal 86%. NVIDIA funds these from operating cash flow, while Lucent lent to thinly capitalised carriers.",
     "data": [
       "x18_financing_comparison.csv"
     ],
@@ -11913,17 +12044,13 @@
     "source": "Tunguz (Lucent), NVIDIA 10-Q readings, repo calculation",
     "source_ids": [
       "S18007",
-      "S90072",
-      "S403",
-      "S405",
-      "S90073",
-      "S446",
+      "S92002",
       "S1",
-      "S90069",
-      "S407"
+      "S91001",
+      "S92003"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/18-financing-vs-lucent.svg",
     "html": null
   },
@@ -11957,15 +12084,15 @@
       "S91094"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/18-hyperscaler-capex-trend.svg",
     "html": null
   },
   {
     "id": "18-implied-pe-scenarios",
-    "title": "At ~$3.8T NVIDIA trades near 9× guided FY2028 earnings; the price already assumes profits shrink after FY2028",
+    "title": "At ~$3.4T NVIDIA trades near 8× guided FY2028 earnings; the price assumes profits shrink after that",
     "subtitle": "Market cap ÷ FY2028 net income under four revenue and margin paths (repo arithmetic, speculative; label = revenue · gross margin · net income · growth the price implies after FY2028)",
-    "alt": "Bar chart of NVIDIA's price-to-earnings multiple on FY2028 net income at a market value of about $3.8 trillion (1 December 2026 close). Guide delivered (+75% revenue to about $741B, 72.5% gross margin, about $415B net income): 9.2 times. Growth haircut (+45%, $614B, $344B): 11.0 times. Growth stalls (flat at $424B, 65% gross margin, $203B): 18.7 times. A 2001-style reset (revenue down 40% to $254B, 55% gross margin, $84B): 45.3 times. The S&P 500 traded near 21 times forward earnings in April 2026. On the guided path the price implies earnings falling about 2% a year after FY2028.",
+    "alt": "Bar chart of NVIDIA's price-to-earnings multiple on FY2028 net income at a market value of about $3.4 trillion (23 December 2026 close). Guide delivered (+75% revenue to about $741B, 72.5% gross margin, about $415B net income): 8.1 times. Growth haircut (+45%, $614B, $344B): 9.8 times. Growth stalls (flat at $424B, 65% gross margin, $203B): 16.7 times. A 2001-style reset (revenue down 40% to $254B, 55% gross margin, $84B): 40.2 times. The S&P 500 traded near 21 times forward earnings in April 2026. On the guided path the price implies earnings falling about 3% a year after FY2028.",
     "data": [
       "x18_valuation_scenarios.csv"
     ],
@@ -11981,10 +12108,11 @@
       "S91001",
       "S91004",
       "S91013",
+      "S92030",
       "S18006"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/18-implied-pe-scenarios.svg",
     "html": null
   },
@@ -12016,15 +12144,15 @@
       "S453"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/18-nvidia-vs-peers-dc-revenue.svg",
     "html": null
   },
   {
     "id": "18-pjm-capacity-price",
-    "title": "PJM's grid-capacity price rose ~11.5× in three auctions as data centers drove demand",
-    "subtitle": "PJM base residual auction clearing price, $ per MW-day of capacity, by delivery year; hatched = PJM's estimate without the negotiated price cap",
-    "alt": "Bar chart of PJM capacity auction clearing prices per megawatt-day: $28.92 for 2024/25, $269.92 for 2025/26, $329.17 for 2026/27 and $333.44 for 2027/28, both later auctions at a negotiated cap, about 11.5 times in three auctions. PJM estimates the 2027/28 price would have been about $530 without the cap; roughly 5,100 MW of the forecast load increase is tied to data centers and the region fell about 6,600 MW short of its reliability target.",
+    "title": "PJM's grid-capacity price has sat at its cap for four auctions, ~11.7× the 2024/25 price",
+    "subtitle": "PJM base residual auction clearing price, $ per MW-day of capacity, by delivery year; hatched = reported price without the cap",
+    "alt": "Bar chart of PJM capacity auction clearing prices per megawatt-day: $28.92 for 2024/25, $269.92 for 2025/26, $329.17 for 2026/27 and $333.44 for 2027/28, about $325 for 2028/29 and $337.83 for 2029/30, the last four all at a negotiated cap. The 2029/30 auction (December 2026) would have cleared near $594 without the cap and fell 16,313 MW short of the reliability requirement, against about 6,600 MW two auctions earlier; data centers drive most of the forecast load growth.",
     "data": [
       "x18_pjm_capacity_prices.csv"
     ],
@@ -12037,10 +12165,11 @@
       "S18018",
       "S18016",
       "S18017",
-      "S18019"
+      "S92279",
+      "S92278"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/18-pjm-capacity-price.svg",
     "html": null
   },
@@ -12065,7 +12194,7 @@
       "S379"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/18-risk-heatmap.svg",
     "html": null
   },
@@ -12106,7 +12235,7 @@
       "S90018"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/19-capability-price-points.svg",
     "html": null
   },
@@ -12162,7 +12291,7 @@
       "S31007"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/19-challenger-win-matrix.svg",
     "html": null
   },
@@ -12187,7 +12316,7 @@
       "S15513"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/19-edge-vs-datacenter-revenue.svg",
     "html": null
   },
@@ -12239,7 +12368,7 @@
       "S620"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/19-layer-relationship-heatmap.svg",
     "html": null
   },
@@ -12273,7 +12402,7 @@
       "S90006"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/19-rack-memory-capacity.svg",
     "html": null
   },
@@ -12300,7 +12429,7 @@
       "S90088"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/19-warrant-rebate-curves.svg",
     "html": null
   },
@@ -12308,7 +12437,7 @@
     "id": "CS1-networking-before-after",
     "title": "Networking revenue rose ~24× from Mellanox's $1.33B (2019) to ~$31.4B in FY2026",
     "subtitle": "Annual revenue, US$ B: Mellanox as a standalone company (CY2018–19) vs NVIDIA's networking line after the deal",
-    "alt": "Bar chart of networking revenue. Mellanox alone earned $1.09B in 2018 and $1.33B in 2019. After the April 2020 close NVIDIA's networking line was about $1.67B in FY2021 (estimate: ~10% of revenue for ~9 months), was not disclosed for FY2022-FY2023, then reached about $8.6B in FY2024 (estimate), $13.0B in FY2025 and about $31.4B in FY2026, roughly 24 times Mellanox's 2019 revenue; the first half of FY2027 alone brought about $32.3B. The line now also includes NVLink switches, which Mellanox never sold.",
+    "alt": "Bar chart of networking revenue. Mellanox alone earned $1.09B in 2018 and $1.33B in 2019. After the April 2020 close NVIDIA's networking line was about $1.67B in FY2021 (estimate: ~10% of revenue for ~9 months), was not disclosed for FY2022-FY2023, then reached about $8.6B in FY2024 (estimate), $13.0B in FY2025 and about $31.4B in FY2026, roughly 24 times Mellanox's 2019 revenue; the first nine months of FY2027 brought about $53.3B. The line now also includes NVLink switches, which Mellanox never sold.",
     "data": [
       "cs1_deal_economics.csv",
       "financials.csv"
@@ -12331,10 +12460,11 @@
       "S90091",
       "S403",
       "S409",
-      "S408"
+      "S408",
+      "S91004"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/CS1-networking-before-after.svg",
     "html": null
   },
@@ -12342,7 +12472,7 @@
     "id": "CS1-payback-scenarios",
     "title": "At half of networking and a 65% margin, Mellanox's $6.9B was repaid by FY2025",
     "subtitle": "Cumulative networking gross profit credited to the deal, US$ B, by fiscal year-end, three scenarios (repo model)",
-    "alt": "Line chart of cumulative networking gross profit attributed to the Mellanox deal from FY2021 to the first half of FY2027 under three repo scenarios, against the $6.9B price and the price compounded at 9% a year. Bull (100% of networking at 75% gross margin) passes the price in FY2024 and reaches about $68B; base (70% at 65%) reaches about $42B; bear (50% at 65%) passes the price in FY2025, clears the compounded hurdle in FY2026 and reaches about $30B, 4.3 times the price. FY2022-FY2023 networking revenue is not disclosed and is set to a conservative floor of $2.2B a year; gross profit is not cash flow, since networking R&D and SG&A are excluded.",
+    "alt": "Line chart of cumulative networking gross profit attributed to the Mellanox deal from FY2021 to the first half of FY2027 under three repo scenarios, against the $6.9B price and the price compounded at 9% a year. Bull (100% of networking at 75% gross margin) passes the price in FY2024 and reaches about $84B; base (70% at 65%) reaches about $51B; bear (50% at 65%) passes the price in FY2025, clears the compounded hurdle in FY2026 and reaches about $37B, 5.3 times the price. FY2022-FY2023 networking revenue is not disclosed and is set to a conservative floor of $2.2B a year; gross profit is not cash flow, since networking R&D and SG&A are excluded.",
     "data": [
       "cs1_deal_economics.csv",
       "financials.csv"
@@ -12374,10 +12504,11 @@
       "S90091",
       "S403",
       "S409",
-      "S408"
+      "S408",
+      "S91004"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/CS1-payback-scenarios.svg",
     "html": null
   },
@@ -12415,7 +12546,7 @@
       "S22009"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/CS2-dc-revenue-per-cuda-developer.svg",
     "html": null
   },
@@ -12456,7 +12587,7 @@
       "S310"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/CS2-margin-and-rd-through-cuda-years.svg",
     "html": null
   },
@@ -12478,7 +12609,7 @@
       "S622"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/CS3-owner-tco-per-chip-hour.svg",
     "html": null
   },
@@ -12515,7 +12646,7 @@
       "S151"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/CS3-tpu-generations.svg",
     "html": null
   },
@@ -12573,7 +12704,7 @@
       "S91030"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/CS4-amd-vs-nvidia-dc-revenue.svg",
     "html": null
   },
@@ -12603,7 +12734,7 @@
       "S24006"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/CS4-warrant-value-vs-hardware-spend.svg",
     "html": null
   },
@@ -12629,7 +12760,7 @@
       "S25001"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/CS5-deepseek-cost-headline-vs-fleet.svg",
     "html": null
   },
@@ -12677,7 +12808,7 @@
       "S91001"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/CS5-nvidia-dc-revenue-around-deepseek.svg",
     "html": null
   },
@@ -12699,7 +12830,7 @@
       "S11525"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/CS5-spend-multiple-vs-elasticity.svg",
     "html": null
   },
@@ -12734,15 +12865,15 @@
       "S90042"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/CS6-china-parts-tpp.svg",
     "html": null
   },
   {
     "id": "CS6-china-revenue-share",
-    "title": "China fell from ~26% of NVIDIA revenue (FY2022) to ~9% (FY2026) and 6–8% in FY2027",
+    "title": "China fell from ~26% of NVIDIA revenue (FY2022) to ~9% (FY2026) and 6–10% in FY2027",
     "subtitle": "China incl. Hong Kong as % of total revenue; left: fiscal years (two reporting bases); right: quarters, customer-HQ basis (hatched = secondary reading of the 10-Q)",
-    "alt": "Two-panel chart of China's share of NVIDIA revenue. Left, by fiscal year on the old billing basis: 23.9% FY2019, 25.0% FY2020, 23.3% FY2021, 26.4% FY2022, 21.4% FY2023, 16.9% FY2024, 13.1% FY2025; on the new customer-headquarters basis: 20.2% FY2024, 19.2% FY2025 ($25.0B, the dollar peak) and 9.1% FY2026 ($19.7B). Right, by quarter on the headquarters basis: 21.9% in Q1 FY2026, 8.6% in Q2 FY2026 after the H20 licence requirement, 5.6% in Q1 FY2027 and 8.2% in Q2 FY2027 (all platforms, including gaming).",
+    "alt": "Two-panel chart of China's share of NVIDIA revenue. Left, by fiscal year on the old billing basis: 23.9% FY2019, 25.0% FY2020, 23.3% FY2021, 26.4% FY2022, 21.4% FY2023, 16.9% FY2024, 13.1% FY2025; on the new customer-headquarters basis: 20.2% FY2024, 19.2% FY2025 ($25.0B, the dollar peak) and 9.1% FY2026 ($19.7B). Right, by quarter on the headquarters basis: 21.9% in Q1 FY2026, 8.6% in Q2 FY2026 after the H20 licence requirement, 5.2% in Q3 FY2026, 5.6% in Q1 FY2027, 8.2% in Q2 FY2027 and 9.5% ($11.05B) in Q3 FY2027 (all platforms, including gaming).",
     "data": [
       "cs6_china_revenue.csv"
     ],
@@ -12762,10 +12893,12 @@
       "S401",
       "S90070",
       "S90069",
-      "S26014"
+      "S26014",
+      "S92002",
+      "S92004"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/CS6-china-revenue-share.svg",
     "html": null
   },
@@ -12795,7 +12928,7 @@
       "S90082"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/CS6-levy-vs-ban-gross-profit.svg",
     "html": null
   },
@@ -12833,7 +12966,7 @@
       "S12501"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/CS7-breakeven-vs-utilization.svg",
     "html": null
   },
@@ -12876,15 +13009,15 @@
       "S12501"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/CS7-cost-per-gw-estimates.svg",
     "html": null
   },
   {
     "id": "CS7-site-scale-mw",
-    "title": "AI sites grew from ~150 MW (2024) to 0.35–0.74 GW in use in 2026; plans reach 1–5 GW",
+    "title": "AI sites grew from ~150 MW (2024) to 0.35–0.83 GW in use in 2026; plans reach 1–5 GW",
     "subtitle": "Site power (MW): solid = best public evidence of power in use (hatched = repo Est.); light = announced plan; ◆ = claim; gray = silicon undisclosed",
-    "alt": "Horizontal bar chart of AI site power. xAI Colossus 1 about 150 MW (repo estimate for 100,000 H100s in 2024, ~300 MW planned at 200,000 GPUs); Stargate Abilene 200+ MW live in Sept 2025 of a 1.2 GW campus; Microsoft Fairwater Wisconsin about 737 MW of IT power (Epoch estimate, 2026); xAI Colossus 2 about 350 MW of cooling seen by satellite in Jan 2026 against a 1 GW claim and a ~2 GW plan; Meta Prometheus 1 GW planned with its first phase complete in Oct 2026; Meta Hyperion up to 5 GW; Stargate UAE 1 GW (first 200 MW in 2026); HUMAIN's NVIDIA build up to 500 MW.",
+    "alt": "Horizontal bar chart of AI site power. xAI Colossus 1 about 150 MW (repo estimate for 100,000 H100s in 2024, ~300 MW planned at 200,000 GPUs); Stargate Abilene complete at 832 MW of IT load (Oracle, Dec 2026; 1.2 GW of site power); Microsoft Fairwater Wisconsin about 737 MW of IT power (Epoch estimate, 2026); xAI Colossus 2 about 350 MW of cooling seen by satellite in Jan 2026 against a 1 GW claim and a ~2 GW plan; Meta Prometheus 1 GW planned with its first phase complete in Oct 2026; Meta Hyperion up to 5 GW; Stargate UAE 1 GW (first 200 MW being commissioned); SB Energy's Pike County, Ohio campus leased for OpenAI ~4.25 GW (first phase FY2029); HUMAIN's NVIDIA build up to 500 MW.",
     "data": [
       "cs7_gigawatt_projects.csv"
     ],
@@ -12898,6 +13031,7 @@
       "S6000",
       "S6001",
       "S318",
+      "S92231",
       "S8013",
       "S27001",
       "S27003",
@@ -12912,15 +13046,19 @@
       "S27009",
       "S27010",
       "S27008",
+      "S92281",
       "S13007",
       "S13008",
+      "S92287",
       "S13514",
       "S13003",
       "S13006",
-      "S13516"
+      "S13516",
+      "S92002",
+      "S92255"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/CS7-site-scale-mw.svg",
     "html": null
   },
@@ -12951,7 +13089,7 @@
       "S31007"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/P1-frontier-training-compute-log.svg",
     "html": null
   },
@@ -12984,7 +13122,7 @@
       "S33005"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/P1-gpus-needed-by-model-size.svg",
     "html": null
   },
@@ -13007,7 +13145,7 @@
       "S34004"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/P1-memory-per-parameter-training.svg",
     "html": null
   },
@@ -13032,7 +13170,7 @@
       "S34007"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/P1-tokens-per-parameter-overtraining.svg",
     "html": null
   },
@@ -13057,7 +13195,7 @@
       "S31008"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/P1-training-run-cost.svg",
     "html": null
   },
@@ -13090,7 +13228,7 @@
       "S33013"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/P2-decode-tokens-per-second-bound-by-bandwidth.svg",
     "html": null
   },
@@ -13126,7 +13264,7 @@
       "S33006"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/P2-kv-cache-vs-context-length.svg",
     "html": null
   },
@@ -13151,7 +13289,7 @@
       "S32024"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/P2-reasoning-token-multiplier.svg",
     "html": null
   },
@@ -13186,7 +13324,7 @@
       "S32006"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/P2-throughput-interactivity-frontier-modeled.svg",
     "html": null
   },
@@ -13215,7 +13353,7 @@
       "S32022"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/P2-token-demand-growth.svg",
     "html": null
   },
@@ -13253,7 +13391,7 @@
       "S33004"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/P3-bottleneck-by-workload.svg",
     "html": null
   },
@@ -13277,7 +13415,7 @@
       "S33017"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/P3-datacenter-power-demand-forecast.svg",
     "html": null
   },
@@ -13323,6 +13461,7 @@
       "S303",
       "S330",
       "S103",
+      "S91017",
       "S305",
       "S35041",
       "S110",
@@ -13332,7 +13471,7 @@
       "S111"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/P3-rack-power-by-system.svg",
     "html": null
   },
@@ -13361,7 +13500,7 @@
       "S33013"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/P3-roofline-h100-b200-rubin.svg",
     "html": null
   },
@@ -13391,7 +13530,7 @@
       "S34001"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/P3-workload-arithmetic-intensity.svg",
     "html": null
   },
@@ -13427,7 +13566,7 @@
       "S34011"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/P4-allreduce-time-by-fabric.svg",
     "html": null
   },
@@ -13454,7 +13593,7 @@
       "S34001"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/P4-communication-volume-by-parallelism.svg",
     "html": null
   },
@@ -13483,7 +13622,7 @@
       "S34006"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/P4-parallelism-dimensions-frontier-runs.svg",
     "html": null
   },
@@ -13506,7 +13645,7 @@
       "S34003"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/P4-pipeline-bubble-fraction.svg",
     "html": null
   },
@@ -13547,7 +13686,7 @@
       "S102"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/P5-cost-per-flop-trend.svg",
     "html": null
   },
@@ -13571,7 +13710,7 @@
       "S35009"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/P5-cost-per-good-die.svg",
     "html": null
   },
@@ -13599,7 +13738,7 @@
       "S35027"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/P5-gpu-cost-build-up-waterfall.svg",
     "html": null
   },
@@ -13623,7 +13762,7 @@
       "S35021"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/P5-hbm-cost-share.svg",
     "html": null
   },
@@ -13650,7 +13789,7 @@
       "S35029"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/P5-tsmc-capex.svg",
     "html": null
   },
@@ -13678,7 +13817,7 @@
       "S35004"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/P5-wafer-price-by-node.svg",
     "html": null
   },
@@ -13704,7 +13843,7 @@
       "S35020"
     ],
     "kind": "data",
-    "asof": "2026-12-03",
+    "asof": "2026-12-23",
     "svg": "assets/charts/P5-yield-vs-die-area.svg",
     "html": null
   }

@@ -3166,7 +3166,7 @@ z
    </g>
   </g>
   <g id="text_49">
-   <!-- Source: data from NVIDIA whitepapers, NVLink page; SemiAnalysis [S259] [S200] [S260] [S261] [S205] [S262] …; chart by repo · As of 2026-12-03 -->
+   <!-- Source: data from NVIDIA whitepapers, NVLink page; SemiAnalysis [S259] [S200] [S260] [S261] [S205] [S262] …; chart by repo · As of 2026-12-23 -->
    <g style="fill: #898781" transform="translate(10.368 439.073278) scale(0.082 -0.082)">
     <defs>
      <path id="DejaVuSans-2c" d="M 628 4666 
@@ -3438,7 +3438,7 @@ z
     <use xlink:href="#DejaVuSans-14" transform="translate(7067.265625 0)"/>
     <use xlink:href="#DejaVuSans-15" transform="translate(7130.890625 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(7194.515625 0)"/>
-    <use xlink:href="#DejaVuSans-13" transform="translate(7230.59375 0)"/>
+    <use xlink:href="#DejaVuSans-15" transform="translate(7230.59375 0)"/>
     <use xlink:href="#DejaVuSans-16" transform="translate(7294.21875 0)"/>
    </g>
   </g>

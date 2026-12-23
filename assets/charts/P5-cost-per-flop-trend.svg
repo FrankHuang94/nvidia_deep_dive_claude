@@ -3291,7 +3291,7 @@ z
    </g>
   </g>
   <g id="text_34">
-   <!-- Source: data from NVIDIA, HSBC, Morgan Stanley, resellers via repo registry [S312] [S316] [S33009] [S322] [S33002] [S32002] …; chart by repo · As of 2026-12-03 -->
+   <!-- Source: data from NVIDIA, HSBC, Morgan Stanley, resellers via repo registry [S312] [S316] [S33009] [S322] [S33002] [S32002] …; chart by repo · As of 2026-12-23 -->
    <g style="fill: #898781" transform="translate(9.072 424.929707) scale(0.078519 -0.078519)">
     <defs>
      <path id="DejaVuSans-1d" d="M 750 794 
@@ -3597,7 +3597,7 @@ z
     <use xlink:href="#DejaVuSans-14" transform="translate(7904.796875 0)"/>
     <use xlink:href="#DejaVuSans-15" transform="translate(7968.421875 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(8032.046875 0)"/>
-    <use xlink:href="#DejaVuSans-13" transform="translate(8068.125 0)"/>
+    <use xlink:href="#DejaVuSans-15" transform="translate(8068.125 0)"/>
     <use xlink:href="#DejaVuSans-16" transform="translate(8131.75 0)"/>
    </g>
   </g>

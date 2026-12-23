@@ -3195,7 +3195,7 @@ z
    </g>
   </g>
   <g id="text_53">
-   <!-- Source: data from Microsoft announcements, press, NVIDIA specs [S157] [S158] [S15005] [S15006] [S90046] [S100] …; chart by repo · As of 2026-12-03 -->
+   <!-- Source: data from Microsoft announcements, press, NVIDIA specs [S157] [S158] [S15005] [S15006] [S90046] [S100] …; chart by repo · As of 2026-12-23 -->
    <g style="fill: #898781" transform="translate(10.8 382.164478) scale(0.082 -0.082)">
     <defs>
      <path id="DejaVuSans-50" d="M 3328 2828 
@@ -3421,7 +3421,7 @@ z
     <use xlink:href="#DejaVuSans-14" transform="translate(7383.9375 0)"/>
     <use xlink:href="#DejaVuSans-15" transform="translate(7447.5625 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(7511.1875 0)"/>
-    <use xlink:href="#DejaVuSans-13" transform="translate(7547.265625 0)"/>
+    <use xlink:href="#DejaVuSans-15" transform="translate(7547.265625 0)"/>
     <use xlink:href="#DejaVuSans-16" transform="translate(7610.890625 0)"/>
    </g>
   </g>

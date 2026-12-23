@@ -290,7 +290,7 @@ def syn_thesis_in_five_numbers():
              f"${r4.before_value:.1f}B ({r4.before_label}) to ${r4.after_value:.1f}B ({r4.after_label}), about "
              f"{r4.after_value / r4.before_value:.0f} times. 5: "
              "Broadcom's AI revenue rose from about 12% of NVIDIA's data-center revenue (2024-25 average) to about "
-             "19% in calendar Q3 2026."),
+             "21% in calendar Q4 2026."),
         data=["x00_thesis_metrics.csv"],
         chapters=CH,
         source="layer and chapter data (x00_thesis_metrics.csv)",

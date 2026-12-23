@@ -674,12 +674,13 @@ def l05_fusion_partner_timeline():
     d["yp"] = d.y + 0.2 * ((d.n - 1) / 2 - d.k)
     c = Chart(
         id="05-nvlink-fusion-partner-timeline",
-        title=f"NVLink Fusion: {launch} launch partners, {len(d)} by June 2026, one hyperscale XPU",
+        title=f"NVLink Fusion: {launch} launch partners, {len(d)} by November 2026, one hyperscale XPU",
         subtitle="Publicly announced NVLink Fusion partners by category and announcement date (filled = company-confirmed, hollow = reported)",
         alt=(f"Timeline dot chart of NVLink Fusion partners. At launch on 19 May 2025: MediaTek, Marvell and Alchip (design services), "
              f"Synopsys and Cadence (EDA), Astera Labs (connectivity), Qualcomm and Fujitsu (CPUs). Later: Intel x86 CPUs (Sept 2025), "
              f"Arm Neoverse (Nov 2025), AWS Trainium4 (Dec 2025, the only hyperscaler accelerator) and, as reported but not confirmed, "
-             f"Ayar Labs and Lightmatter for optics (June 2026). AMD, Broadcom and Google are absent."),
+             f"Ayar Labs and Lightmatter for optics (June 2026). In November 2026 Rebellions with SK Telecom and d-Matrix "
+             f"added inference accelerators. AMD, Broadcom and Google are absent."),
         data=[FUS], chapters=CH + ["13", "04"], source="NVIDIA; partner and press reports", source_ids=sources_of(d),
     )
     fig, ax = c.figure(width=10.5, height=5.4)
@@ -693,12 +694,12 @@ def l05_fusion_partner_timeline():
                     color=INK["title"], va="center")
     ax.set_yticks(range(len(cats)), cats[::-1], fontsize=9)
     ax.set_ylim(-0.7, len(cats) - 0.2)
-    ax.set_xlim(pd.Timestamp("2025-04-01"), pd.Timestamp("2026-10-01"))
+    ax.set_xlim(pd.Timestamp("2025-04-01"), pd.Timestamp("2027-04-15"))
     ax.axvline(pd.Timestamp("2025-05-19"), color=INK["grid"], linewidth=1, zorder=0)
     ax.grid(axis="x")
     ax.legend(handles=[Line2D([], [], marker="o", color="w", markerfacecolor=DARKGREY, markeredgecolor=DARKGREY, markersize=9,
                               label="Company-confirmed"),
                        Line2D([], [], marker="o", color="w", markerfacecolor="white", markeredgecolor=DARKGREY, markersize=9,
-                              label="Reported only")], loc="lower right", fontsize=8.6)
+                              label="Reported only")], loc="upper right", fontsize=8.6)
     _left_margin(fig, 0.2)
     c.save(fig, ax, xlabel="Announcement date", legend=False)

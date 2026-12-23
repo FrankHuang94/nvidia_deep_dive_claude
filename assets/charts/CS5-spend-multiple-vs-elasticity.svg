@@ -2686,7 +2686,7 @@ z
    </g>
   </g>
   <g id="text_28">
-   <!-- Source: data from repo model (Jevons-paradox arithmetic) [S25012] [S11525]; chart by repo · As of 2026-12-03 -->
+   <!-- Source: data from repo model (Jevons-paradox arithmetic) [S25012] [S11525]; chart by repo · As of 2026-12-23 -->
    <g style="fill: #898781" transform="translate(9.504 410.618878) scale(0.082 -0.082)">
     <defs>
      <path id="DejaVuSans-5b" d="M 3513 3500 
@@ -2933,7 +2933,7 @@ z
     <use xlink:href="#DejaVuSans-14" transform="translate(5310.859375 0)"/>
     <use xlink:href="#DejaVuSans-15" transform="translate(5374.484375 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(5438.109375 0)"/>
-    <use xlink:href="#DejaVuSans-13" transform="translate(5474.1875 0)"/>
+    <use xlink:href="#DejaVuSans-15" transform="translate(5474.1875 0)"/>
     <use xlink:href="#DejaVuSans-16" transform="translate(5537.8125 0)"/>
    </g>
   </g>

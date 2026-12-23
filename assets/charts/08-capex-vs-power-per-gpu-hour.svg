@@ -1201,7 +1201,7 @@ L 722.814545 349.92
 L 722.814545 145.440352 
 L 670.110957 145.440352 
 z
-" clip-path="url(#p7efa9f82d1)" style="fill: url(#h68ba0710c6); opacity: 0.75"/>
+" clip-path="url(#p7efa9f82d1)" style="fill: #5f9e00"/>
    </g>
    <g id="patch_11">
     <path d="M 93.665455 319.483991 
@@ -1265,7 +1265,7 @@ L 722.814545 145.440352
 L 722.814545 115.92 
 L 670.110957 115.92 
 z
-" clip-path="url(#p7efa9f82d1)" style="fill: url(#h46bd2e2195); opacity: 0.75"/>
+" clip-path="url(#p7efa9f82d1)" style="fill: #f2b33d"/>
    </g>
    <g id="patch_19">
     <path d="M 62.208 349.92 
@@ -2892,7 +2892,7 @@ z
    </g>
   </g>
   <g id="text_29">
-   <!-- Source: data from system_specs, tco_model_inputs [S310] [S311] [S125] [S313] [S314] [S315] …; chart by repo · As of 2026-12-03 -->
+   <!-- Source: data from system_specs, tco_model_inputs [S310] [S311] [S125] [S313] [S314] [S315] …; chart by repo · As of 2026-12-23 -->
    <g style="fill: #898781" transform="translate(9.3312 424.846078) scale(0.082 -0.082)">
     <defs>
      <path id="DejaVuSans-49" d="M 2375 4863 
@@ -3134,7 +3134,7 @@ z
     <use xlink:href="#DejaVuSans-14" transform="translate(6285.75 0)"/>
     <use xlink:href="#DejaVuSans-15" transform="translate(6349.375 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(6413 0)"/>
-    <use xlink:href="#DejaVuSans-13" transform="translate(6449.078125 0)"/>
+    <use xlink:href="#DejaVuSans-15" transform="translate(6449.078125 0)"/>
     <use xlink:href="#DejaVuSans-16" transform="translate(6512.703125 0)"/>
    </g>
   </g>
@@ -3653,91 +3653,5 @@ z
   <clipPath id="p7efa9f82d1">
    <rect x="62.208" y="69.12" width="692.064" height="280.8"/>
   </clipPath>
- </defs>
- <defs>
-  <pattern id="h68ba0710c6" patternUnits="userSpaceOnUse" x="0" y="0" width="72" height="72">
-   <rect x="0" y="0" width="73" height="73" fill="#5f9e00"/>
-   <path d="M -36 36 
-L 36 -36 
-M -32 40 
-L 40 -32 
-M -28 44 
-L 44 -28 
-M -24 48 
-L 48 -24 
-M -20 52 
-L 52 -20 
-M -16 56 
-L 56 -16 
-M -12 60 
-L 60 -12 
-M -8 64 
-L 64 -8 
-M -4 68 
-L 68 -4 
-M 0 72 
-L 72 0 
-M 4 76 
-L 76 4 
-M 8 80 
-L 80 8 
-M 12 84 
-L 84 12 
-M 16 88 
-L 88 16 
-M 20 92 
-L 92 20 
-M 24 96 
-L 96 24 
-M 28 100 
-L 100 28 
-M 32 104 
-L 104 32 
-M 36 108 
-L 108 36 
-" style="fill: #ffffff; stroke: #ffffff; stroke-width: 1.0; stroke-linecap: butt; stroke-linejoin: miter; stroke-opacity: 0.75"/>
-  </pattern>
-  <pattern id="h46bd2e2195" patternUnits="userSpaceOnUse" x="0" y="0" width="72" height="72">
-   <rect x="0" y="0" width="73" height="73" fill="#f2b33d"/>
-   <path d="M -36 36 
-L 36 -36 
-M -32 40 
-L 40 -32 
-M -28 44 
-L 44 -28 
-M -24 48 
-L 48 -24 
-M -20 52 
-L 52 -20 
-M -16 56 
-L 56 -16 
-M -12 60 
-L 60 -12 
-M -8 64 
-L 64 -8 
-M -4 68 
-L 68 -4 
-M 0 72 
-L 72 0 
-M 4 76 
-L 76 4 
-M 8 80 
-L 80 8 
-M 12 84 
-L 84 12 
-M 16 88 
-L 88 16 
-M 20 92 
-L 92 20 
-M 24 96 
-L 96 24 
-M 28 100 
-L 100 28 
-M 32 104 
-L 104 32 
-M 36 108 
-L 108 36 
-" style="fill: #ffffff; stroke: #ffffff; stroke-width: 1.0; stroke-linecap: butt; stroke-linejoin: miter; stroke-opacity: 0.75"/>
-  </pattern>
  </defs>
 </svg>

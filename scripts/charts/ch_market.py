@@ -7,6 +7,7 @@ third-party estimates are hatched and labelled.
 from __future__ import annotations
 
 import numpy as np
+import pandas as pd
 
 from style import Chart, INK, NV, entity_color, hatch_future, load, register, sources_of
 
@@ -171,7 +172,11 @@ def custom_asic_revenue_trend():
     q = df[(df.segment == "custom_asic_partner_revenue") & (df.entity == "Broadcom")].copy().sort_values("year")
     a = df[(df.segment == "ai_datacenter_vendor_revenue") & df.entity.isin(["Broadcom", "Marvell"]) &
            df.metric.isin(["ai_semiconductor_revenue", "ai_revenue"])].copy()
-    first, last_act = q.iloc[0], q[q.year == "2025-Q4"].iloc[0]
+    n = load("l02_custom_silicon_revenue.csv")
+    n = n[n.company.eq("Broadcom") & n.metric.eq("ai_semiconductor_revenue") & n.calendar_quarter.str.match(r"2026-Q")]
+    q = pd.concat([q, n.rename(columns={"calendar_quarter": "year"})[["year", "value", "confidence", "source_id"]]])
+    q["value"] = q.value.astype(float)
+    first, last_act = q.iloc[0], q.iloc[-1]
     guide = q[q.year == "2026-Q1"].iloc[0]
     b25 = a[(a.entity == "Broadcom") & (a.year == "2025")].value.iloc[0]
     m25 = a[(a.entity == "Marvell") & (a.year == "2025")].value.iloc[0]
@@ -179,40 +184,41 @@ def custom_asic_revenue_trend():
     m26 = a[(a.entity == "Marvell") & (a.year == "2026E")].value.iloc[0]
     c = Chart(
         id="15-custom-asic-revenue-trend",
-        title=(f"Broadcom's AI revenue rose {last_act.value / first.value:.1f}x in two years to ${last_act.value:.1f}B a quarter "
-               f"and tracks ~${b26:.0f}B for FY2026; Marvell's is ~1/{round(b25 / m25)} the size"),
+        title=(f"Broadcom's AI revenue rose {last_act.value / first.value:.1f}x in under three years to ${last_act.value:.1f}B a quarter "
+               f"and ~${b26:.0f}B in FY2026, ~{b26 / m26:.0f}× Marvell's"),
         subtitle="Left: Broadcom AI semiconductor revenue by fiscal quarter (US$ B). Right: annual AI revenue, Broadcom vs Marvell (US$ B)",
         alt=(f"Two panels. Left: Broadcom quarterly AI semiconductor revenue climbs from ${first.value:.1f}B in fiscal Q1 2024 to "
-             f"${last_act.value:.1f}B in fiscal Q4 2025, with Q1 2026 guidance of ${guide.value:.1f}B hatched. Right: annual AI revenue, "
-             f"Broadcom about $3.8B (2023), $12.2B (2024), ${b25:.1f}B (2025) and ~${b26:.0f}B for FY2026 (Q1 and Q4 guidance, "
-             f"Q2 derived, Q3 reported) vs Marvell $0.55B, $1.5B, $2.5B, ~${m26:.1f}B (2026E). Broadcom's figure includes AI "
+             f"${last_act.value:.1f}B in fiscal Q4 2026; Q1 2026 (${guide.value:.1f}B, guidance) and Q2 2026 (derived) are hatched. Right: annual AI revenue, "
+             f"Broadcom about $3.8B (2023), $12.2B (2024), ${b25:.1f}B (2025) and ~${b26:.0f}B in FY2026 (stated on the "
+             f"December 2026 call) vs Marvell $0.55B, $1.5B, $2.5B, ~${m26:.1f}B (2026E). Broadcom's figure includes AI "
              "Ethernet networking as well as custom XPUs such as Google's TPU."),
-        data=[DATA], chapters=["15", "13", "19"],
+        data=[DATA, "l02_custom_silicon_revenue.csv"], chapters=["15", "13", "19"],
         source="Broadcom, Marvell earnings releases", source_ids=_ids(q, a),
         note="Hatched = guidance or Est.",
     )
     fig, (ax1, ax2) = c.figure_grid(1, 2, width=12, height=5.8, gridspec_kw=dict(width_ratios=[1.35, 1]))
     labels = [f"Q{y[-1]}\nFY{y[2:4]}" for y in q.year]
     bars = ax1.bar(np.arange(len(q)), q.value, color=entity_color("Broadcom"), width=0.65)
-    hatch_future(bars, [y == "2026-Q1" for y in q.year])
+    hatch_future(bars, [y in ("2026-Q1", "2026-Q2") for y in q.year])
     for b, v in zip(bars, q.value):
         ax1.text(b.get_x() + b.get_width() / 2, v + 0.12, f"{v:.1f}", ha="center", va="bottom", fontsize=8.5, color=INK["text"])
     ax1.set_xticks(np.arange(len(q)))
     ax1.set_xticklabels(labels, fontsize=8.5)
     ax1.set_ylabel("Broadcom AI revenue per quarter (US$ B)")
     ax1.set_ylim(0, q.value.max() * 1.15)
-    ax1.text(len(q) - 1, guide.value * 0.5, "guide", ha="center", rotation=90, fontsize=8.5, color=INK["title"])
+    ax1.text(list(q.year).index("2026-Q1"), guide.value * 0.5, "guide", ha="center", rotation=90, fontsize=8.5, color=INK["title"])
     years = ["2023", "2024", "2025", "2026E"]
     w = 0.38
     for i, (ent, col) in enumerate([("Broadcom", entity_color("Broadcom")), ("Marvell", entity_color("Marvell"))]):
         vals = [a[(a.entity == ent) & (a.year == y)].value.iloc[0] for y in years]
         bb = ax2.bar(np.arange(4) + (i - 0.5) * w, vals, width=w, color=col, label=ent)
-        hatch_future(bb, [y.endswith("E") for y in years])
+        hatch_future(bb, [y.endswith("E") and ent == "Marvell" for y in years])
         for b, v in zip(bb, vals):
             ax2.text(b.get_x() + b.get_width() / 2, v + 0.6, f"{v:.1f}" if v < 10 else f"{v:.0f}", ha="center", va="bottom",
                      fontsize=8.5, color=INK["text"])
     ax2.set_xticks(np.arange(4))
-    ax2.set_xticklabels(["2023", "2024", "2025", "2026E"])
+    ax2.set_xticklabels(["2023", "2024", "2025", "2026"])
+    ax2.set_ylim(0, b26 * 1.12)
     ax2.set_ylabel("Annual AI revenue (US$ B)")
     ax2.legend(loc="upper left", fontsize=9, frameon=False)
     ax1.set_axisbelow(True)

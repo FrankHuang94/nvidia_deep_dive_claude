@@ -3102,7 +3102,7 @@ z
    </g>
   </g>
   <g id="text_29">
-   <!-- Source: data from NVIDIA Nemotron repository and reports; press for dates [S34020] [S11019] [S11021] [S11020] [S11035]; chart by repo · As of 2026-12-03 -->
+   <!-- Source: data from NVIDIA Nemotron repository and reports; press for dates [S34020] [S11019] [S11021] [S11020] [S11035]; chart by repo · As of 2026-12-23 -->
    <g style="fill: #898781" transform="translate(9.504 410.618878) scale(0.082 -0.082)">
     <defs>
      <path id="DejaVuSans-1e" d="M 750 3309 
@@ -3323,7 +3323,7 @@ z
     <use xlink:href="#DejaVuSans-14" transform="translate(7626.625 0)"/>
     <use xlink:href="#DejaVuSans-15" transform="translate(7690.25 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(7753.875 0)"/>
-    <use xlink:href="#DejaVuSans-13" transform="translate(7789.953125 0)"/>
+    <use xlink:href="#DejaVuSans-15" transform="translate(7789.953125 0)"/>
     <use xlink:href="#DejaVuSans-16" transform="translate(7853.578125 0)"/>
    </g>
   </g>

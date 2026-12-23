@@ -54,7 +54,7 @@ def broadcom_ai_revenue_guidance():
                f"its FY2027 goal is ~{ratio:.0%} of NVIDIA's FY2026 DC"),
         subtitle="US$ B per fiscal year, aligned by calendar year (Broadcom FY ends ~Nov; NVIDIA FY ends late Jan, so NVIDIA FY2026 ≈ CY2025)",
         alt=(f"Grouped bar chart aligned by calendar year. Broadcom AI semiconductor revenue: ${b['FY2023']:.1f}B (FY2023), "
-             f"${b['FY2024']:.1f}B (FY2024), ${b['FY2025']:.1f}B (FY2025), about ${b['FY2026']:.0f}B in FY2026 (Q4 guided), "
+             f"${b['FY2024']:.1f}B (FY2024), ${b['FY2025']:.1f}B (FY2025), about ${b['FY2026']:.0f}B in FY2026, "
              f"a management target of about ${b['FY2027']:.0f}B for FY2027 and a 'line of sight' to about ${b['FY2028']:.0f}B in FY2028 (hatched). "
              f"NVIDIA data-center revenue: ${n['FY2024']:.1f}B (FY2024), ${n['FY2025']:.1f}B (FY2025) and ${n['FY2026']:.1f}B (FY2026); "
              f"NVIDIA booked ${n['9M FY2027']:.0f}B in the first nine months of FY2027 alone. Broadcom's FY2027 target equals about {ratio:.0%} of NVIDIA's FY2026 data-center revenue."),
@@ -75,7 +75,7 @@ def broadcom_ai_revenue_guidance():
             p.set_hatch("///")
             p.set_alpha(0.7)
         lab = f"${bv[i]:.0f}B" if bv[i] >= 10 else f"${bv[i]:.1f}B"
-        tag = {"FY2026": " (Q4 guided)", "FY2027": " target", "FY2028": " aspiration"}.get(bfy[i], "")
+        tag = {"FY2027": " target", "FY2028": " aspiration"}.get(bfy[i], "")
         ax.annotate(f"{bfy[i]}\n{lab}{tag}", (p.get_x() + p.get_width() / 2, bv[i]), xytext=(0, 3),
                     textcoords="offset points", ha="center", va="bottom", fontsize=8, color=INK["text"])
     nv = [n[f] for f in nfy]
@@ -104,18 +104,18 @@ def asic_house_revenue_scale():
     alc = d[d.company == "Alchip"].value_usd_b.iloc[0]
     c = Chart(
         id="15-asic-house-revenue-scale",
-        title=(f"Broadcom's ~${bro:.0f}B AI year is ~{bro / mrv:.0f}× Marvell's data-center run-rate and "
-               f"~{bro / alc:.0f}× Alchip's whole revenue"),
+        title=(f"Broadcom's ~${bro:.0f}B AI year is ~{bro / mrv:.0f}× Marvell's data-center run-rate, "
+               f"~{bro / alc:.0f}× Alchip's revenue"),
         subtitle="Latest annual (or annualised) revenue figure per custom-silicon house, US$ B (log scale); bases differ and are labelled",
         alt=("Horizontal log-scale bar chart of custom-silicon revenue scale: Broadcom about $58B of AI semiconductor revenue "
-             f"in FY2026 (custom XPUs about 73% of it); Marvell about ${mrv:.1f}B data-center revenue annualised from its "
+             f"in FY2026 (custom XPUs about three-quarters of it); Marvell about ${mrv:.1f}B data-center revenue annualised from its "
              f"{d[d.company == 'Marvell'].period.iloc[0].split(' ')[0].replace('FY', ' FY')} quarter; "
-             "MediaTek a $2B AI-ASIC revenue target for 2026; GUC about $1.07B total 2025 revenue (NT$34.1B converted); Alchip "
+             "MediaTek about $2.5B of AI-ASIC revenue expected in Q4 2026 alone; GUC about $1.07B total 2025 revenue (NT$34.1B converted); Alchip "
              "$0.99B total 2025 revenue; and Qualcomm at least $1B of FY2027 custom-silicon revenue from two hyperscalers (target). "
              f"Broadcom is roughly {bro / mrv:.0f} times Marvell and almost {bro / alc:.0f} times Alchip."),
         data=["x15_custom_silicon_scale.csv"], chapters=CH + ["02", "13", "19"],
         source="company results, guidance and press reports", source_ids=sources_of(d),
-        note="Hatched = target or repo estimate (annualised / FX-converted)",
+        note="Hatched = target, outlook or repo estimate (annualised / FX-converted)",
     )
     fig, ax = c.figure(10.5, 5.4)
     names = list(d.company)
@@ -124,11 +124,11 @@ def asic_house_revenue_scale():
     y = np.arange(len(names))
     bars = ax.barh(y, vals, color=cols, height=0.6)
     for i, (p, conf, basis, per) in enumerate(zip(bars.patches, d.confidence, d.basis, d.period)):
-        if conf == "estimate" or "target" in basis:
+        if conf == "estimate" or "target" in basis or "outlook" in basis:
             p.set_hatch("///")
             p.set_alpha(0.75)
         lbl = {"ai_semiconductor_revenue": "AI semis", "data_center_revenue_annualised": "data center, annualised",
-               "ai_asic_revenue_target": "AI-ASIC target", "total_revenue": "total revenue",
+               "ai_asic_revenue_target": "AI-ASIC outlook (nearly all in Q4)", "total_revenue": "total revenue",
                "custom_silicon_revenue_floor": "custom silicon, floor target"}[d.metric.iloc[i]]
         _bar_label(ax, vals[i], i, f"${vals[i]:.2g}B · {per} {lbl}", fontsize=8.5)
     ax.set_yticks(y)
@@ -201,7 +201,7 @@ def latest_quarter_dc_revenue():
     c = Chart(
         id="15-latest-quarter-dc-revenue",
         title=(f"Intel's data-center segment (${it:.1f}B a quarter) is ~{it / nv:.0%} of NVIDIA's and "
-               f"under half of Broadcom's AI revenue"),
+               f"~{it / bro:.0%} of Broadcom's AI revenue"),
         subtitle="Latest reported quarter of data-center (or AI) revenue per vendor, US$ B; segment definitions differ and are labelled",
         alt=(f"Horizontal bar chart of the latest reported quarter: NVIDIA data center ${nv:.1f}B ({per['NVIDIA']}); "
              f"Broadcom AI semiconductors ${bro:.1f}B ({per['Broadcom']}); Intel Data Center and AI segment ${it:.1f}B "
@@ -220,7 +220,7 @@ def latest_quarter_dc_revenue():
         _bar_label(ax, r.value_usd_b, i, f"${r.value_usd_b:.1f}B · {lbl[r.metric]} · {r.period}", fontsize=8.5)
     ax.set_yticks(y)
     ax.set_yticklabels(d.entity)
-    ax.set_xlim(0, 135)
+    ax.set_xlim(0, 165)
     ax.grid(axis="x", color=INK["grid"])
     ax.grid(axis="y", visible=False)
     _widen(fig, left=0.10, right=0.97)
@@ -448,7 +448,7 @@ def startup_valuation_marks():
              "Groq $6.9B (Sep 2025), a ~$20B NVIDIA licence-and-team deal (Dec 2025) and then its own ~$3.5B post-money mark (Aug 2026), "
              "with a round sought at $8B pre-money (Nov 2026, not closed); Etched >$5B (Jan 2026), $10.3B (Jul 2026) and $21B (Aug 2026); "
              "Fractile ~$7B (Nov 2026, no chip shipped yet); "
-             "Tenstorrent ~$2.7B (Dec 2024) then $6.2B (Oct 2026); Positron ~$1B (Feb 2026) then $5B (Sep 2026); SambaNova $5B (2021), a ~$1.6B "
+             "Tenstorrent ~$2.7B (Dec 2024) then $6.2B (Oct 2026); FuriosaAI $2.9B (Nov 2026); Taalas ~$2.9B, bought by AMD (Nov 2026); Positron ~$1B (Feb 2026) then $5B (Sep 2026); SambaNova $5B (2021), a ~$1.6B "
              "Intel offer including debt (Dec 2025, stalled) and a reported ~$11B Series F (Jul 2026, conflicting reports); d-Matrix $2B (Nov 2025); "
              "Lightmatter $4.4B (Oct 2024); Graphcore $2.77B (2020) sold to SoftBank for ~$0.6B (2024); Celestial AI acquired by Marvell for $3.25B upfront (Feb 2026)."),
         data=["x15_startup_marks.csv"], chapters=CH + ["02", "11", "13", "19"],
@@ -460,7 +460,7 @@ def startup_valuation_marks():
               "acquisition offer (stalled)": "X"}
     label_dy = {"Cerebras": (7, 6), "Groq": (-9, 8), "Etched": (7, -10), "Tenstorrent": (7, -2), "SambaNova": (7, 10),
                 "Positron": (7, -10), "d-Matrix": (-7, 9), "Lightmatter": (7, 8), "Graphcore": (7, -6),
-                "Celestial AI": (7, -11), "Fractile": (7, 9)}
+                "Celestial AI": (-7, -11), "Fractile": (7, 9), "Taalas": (7, 7), "FuriosaAI": (7, -9)}
     for comp, g in df.groupby("company", sort=False):
         g = g.sort_values("d")
         ax.plot(g.d, g.value_usd_b, color=GRAY, lw=1.6, alpha=0.8, zorder=2)
@@ -479,12 +479,13 @@ def startup_valuation_marks():
                     fontsize=8.5, color=INK["title"], va="center", fontweight="bold", ha="left" if dx > 0 else "right")
     ax.set_yscale("log")
     ax.set_ylim(0.4, 70)
-    ax.set_xlim(pd.Timestamp("2020-07-01"), pd.Timestamp("2027-06-30"))
+    ax.set_xlim(pd.Timestamp("2020-07-01"), pd.Timestamp("2027-10-31"))
     ax.legend(handles=[Line2D([0], [0], marker="o", color="w", markerfacecolor=GRAY, markersize=7, label="private round"),
                        Line2D([0], [0], marker="s", color="w", markerfacecolor=GRAY, markersize=7, label="IPO"),
                        Line2D([0], [0], marker="X", color="w", markerfacecolor=GRAY, markersize=8, label="offer (not completed)"),
                        Line2D([0], [0], marker="D", color="w", markerfacecolor=NV, markersize=7, label="exit to NVIDIA"),
                        Line2D([0], [0], marker="D", color="w", markerfacecolor=entity_color("marvell"), markersize=7, label="exit to Marvell"),
+                       Line2D([0], [0], marker="D", color="w", markerfacecolor=entity_color("AMD"), markersize=7, label="exit to AMD"),
                        Line2D([0], [0], marker="D", color="w", markerfacecolor=LIGHT, markersize=7, label="exit to SoftBank")],
               loc="upper left", fontsize=8, ncol=2)
     c.save(fig, ax, ylabel="Valuation mark, US$ B", logy=True, xlabel="Date of mark", legend=False)

@@ -3,7 +3,7 @@ vendor capital per gigawatt of committed compute, NVIDIA deal-structure mix over
 buyers' gigawatt pipelines by supplier, and equity purchases vs shareholder returns.
 
 Owner: layer-13 STRATEGY agent. Data: data/l13_strat_peer_capital.csv, l13_strat_capital_per_gw.csv,
-l13_strat_deals_2026_additions.csv, l13_strat_gw_pipeline.csv, l13_strat_equity_portfolio.csv
+l13_strat_gw_pipeline.csv, l13_strat_equity_portfolio.csv
 (documented in data/README.md) plus the shared acquisitions_investments.csv and financials.csv (read only).
 """
 from __future__ import annotations
@@ -17,7 +17,6 @@ from style import GEN_PAST, INK, NV, Chart, entity_color, load, register, source
 PEER = "l13_strat_peer_capital.csv"
 PERGW = "l13_strat_capital_per_gw.csv"
 DEALS = "acquisitions_investments.csv"
-DEALS_ADD = "l13_strat_deals_2026_additions.csv"
 GWP = "l13_strat_gw_pipeline.csv"
 FIN = "financials.csv"
 EQ = "l13_strat_equity_portfolio.csv"
@@ -65,7 +64,7 @@ def deployable_capital_vs_peers():
         subtitle=("Left: cash and liquid securities at latest quarter end (US$ B). Right: free cash flow in the latest "
                   "quarter found (US$ B). Hatched = aggregator estimate"),
         alt=(f"Two-panel bar chart. Left: cash and liquid securities at the latest quarter end: NVIDIA "
-             f"${cash['NVIDIA']:.1f}B of cash and debt securities (July 2026) plus ${nv_eq:.1f}B of listed equity stakes, "
+             f"${cash['NVIDIA']:.1f}B of cash and debt securities (October 2026) plus ${nv_eq:.1f}B of listed equity stakes, "
              f"Broadcom ${cash['Broadcom']:.1f}B (August 2026), AMD ${cash['AMD']:.1f}B (September 2026, debt "
              f"${debt['AMD']:.1f}B) and Qualcomm ${cash['Qualcomm']:.1f}B (September 2026, debt ${debt['Qualcomm']:.1f}B), "
              f"so the three peers together hold about ${others:.0f}B. Right: latest quarterly free cash flow: NVIDIA "
@@ -206,9 +205,7 @@ def _structure(r) -> str:
 
 @register
 def deal_structure_mix():
-    base = load(DEALS, dtype={"layer_strengthened": str})
-    add = load(DEALS_ADD, dtype={"layer_strengthened": str})
-    df = pd.concat([base, add], ignore_index=True)
+    df = load(DEALS, dtype={"layer_strengthened": str})
     df["year"] = df.announce_date.astype(str).str[:4].astype(int)
     df["structure"] = df.apply(_structure, axis=1)
     d = df[df.year >= 2019]
@@ -230,10 +227,10 @@ def deal_structure_mix():
              f"2023-2026 there were {int(late.sum())} deals and acquisitions fell to {acq_late:.0f}%: {int(late[STRUCT_ORDER[2]])} "
              f"stakes in customers such as OpenAI, Anthropic, xAI, CoreWeave and Mistral, {int(late[STRUCT_ORDER[3]])} "
              f"stakes in suppliers and partners such as Intel, Nokia, Synopsys, Marvell, Lumentum and Coherent, "
-             f"{int(late[STRUCT_ORDER[1]])} licence-plus-acquihire deals (Enfabrica, Groq) and "
+             f"{int(late[STRUCT_ORDER[1]])} licence-plus-acquihire deals (Enfabrica, Groq, Poolside) and "
              f"{int(late[STRUCT_ORDER[4]])} capacity or financing commitments including the CoreWeave backstop and the "
              f"2026 financing platforms."),
-        data=[DEALS, DEALS_ADD], chapters=["13", "12", "19"],
+        data=[DEALS], chapters=["13", "12", "19"],
         source="repo deal files",
         source_ids=sources_of(d), note="Counts, not dollars",
     )
@@ -330,37 +327,40 @@ def equity_vs_shareholder_returns():
 
     r26, rows26 = ret(["Q1FY26", "Q2FY26"])
     r27, rows27 = ret(["Q1FY27", "Q2FY27"])
+    r9, rows9 = ret(["Q1FY27", "Q2FY27", "Q3FY27"])
     p26, p27 = ev("H1FY2026", "equity_purchases"), ev("H1FY2027", "equity_purchases")
+    p9 = ev("9MFY2027", "equity_purchases")
     gains = ev("H1FY2027", "net_equity_gains")
-    more = ev("Q2FY2027", "further_equity_commitments")
+    more = ev("Q3FY2027", "further_equity_commitments")
     c = Chart(
         id="13-equity-vs-shareholder-returns",
-        title=(f"Equity buying hit {p27 / r27:.0%} of NVIDIA's shareholder payouts in H1 FY2027: "
-               f"${p27:.1f}B vs ${r27:.1f}B"),
-        subtitle="Cash spent on purchases of equity securities vs buybacks + dividends, first half of each fiscal year (US$ B)",
-        alt=(f"Grouped bar chart comparing NVIDIA's first-half cash uses. H1 FY2026: buybacks and dividends ${r26:.1f}B, "
+        title=(f"NVIDIA spent ${p9:.0f}B on equity stakes in nine months of FY2027, {p9 / r9:.0%} of what it "
+               "paid shareholders"),
+        subtitle="Cash spent on purchases of equity securities vs buybacks + dividends, cumulative from the start of the fiscal year (US$ B)",
+        alt=(f"Grouped bar chart comparing NVIDIA's year-to-date cash uses. H1 FY2026: buybacks and dividends ${r26:.1f}B, "
              f"equity purchases ${p26:.1f}B ({p26 / r26:.0%}). H1 FY2027: buybacks and dividends ${r27:.1f}B, equity "
-             f"purchases ${p27:.1f}B ({p27 / r27:.0%}), led by the ~$30B OpenAI stake. Net gains on equity securities in "
-             f"H1 FY2027 were ${gains:.1f}B, largely unrealised, and further equity commitments were about ${more:.0f}B."),
+             f"purchases ${p27:.1f}B ({p27 / r27:.0%}), led by the ~$30B OpenAI stake. Nine months of FY2027: ${r9:.1f}B "
+             f"and ${p9:.1f}B ({p9 / r9:.0%}). Net gains on equity securities in "
+             f"H1 FY2027 were ${gains:.1f}B, largely unrealised, and further equity commitments were ${more:.0f}B at October 2026."),
         data=[EQ, FIN], chapters=["13", "12", "18"],
         source="NVIDIA filings, press readings",
-        source_ids=sources_of(eq) + [s for s in sources_of(pd.concat([rows26, rows27])) if s not in sources_of(eq)],
+        source_ids=sources_of(eq) + [s for s in sources_of(pd.concat([rows26, rows9])) if s not in sources_of(eq)],
         note="Gains are mark-to-market, not cash",
     )
     fig, ax = c.figure(width=11, height=5.6)
-    x = np.arange(2)
+    x = np.arange(3)
     w = 0.36
-    b1 = ax.bar(x - w / 2, [r26, r27], width=w, color=GEN_PAST, label="Buybacks + dividends")
-    b2 = ax.bar(x + w / 2, [p26, p27], width=w, color=NV, label="Purchases of equity securities")
+    b1 = ax.bar(x - w / 2, [r26, r27, r9], width=w, color=GEN_PAST, label="Buybacks + dividends")
+    b2 = ax.bar(x + w / 2, [p26, p27, p9], width=w, color=NV, label="Purchases of equity securities")
     for bars in (b1, b2):
         for b in bars.patches:
             h = b.get_height()
             ax.annotate(f"${h:.1f}B", (b.get_x() + b.get_width() / 2, h), xytext=(0, 3), textcoords="offset points",
                         ha="center", fontsize=9.5, color=INK["text"])
-    ax.text(0.99, 0.97, f"H1 FY2027 also: +${gains:.1f}B net equity gains (paper)\n"
-            f"and ~${more:.0f}B of further equity commitments", transform=ax.transAxes, ha="right", va="top",
+    ax.text(0.40, 0.97, f"H1 FY2027 also: +${gains:.1f}B net equity gains (paper)\n"
+            f"Oct 2026: ${more:.0f}B of further equity commitments", transform=ax.transAxes, ha="left", va="top",
             fontsize=9, color=INK["muted"])
-    ax.set_xticks(x, ["H1 FY2026\n(Feb–Jul 2025)", "H1 FY2027\n(Feb–Jul 2026)"])
-    ax.set_ylim(0, 58)
+    ax.set_xticks(x, ["H1 FY2026\n(Feb–Jul 2025)", "H1 FY2027\n(Feb–Jul 2026)", "Nine months FY2027\n(Feb–Oct 2026)"])
+    ax.set_ylim(0, 92)
     ax.legend(loc="upper left", fontsize=9, frameon=False)
     c.save(fig, ax, ylabel="US$ B", legend=False)

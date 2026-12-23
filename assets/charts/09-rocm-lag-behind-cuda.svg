@@ -2754,7 +2754,7 @@ z
    </g>
   </g>
   <g id="text_15">
-   <!-- Source: data from CUDA/ROCm release histories; SemiAnalysis InferenceX [S525] [S586] [S524] [S90064] [S633] [S631]; chart by repo · As of 2026-12-03 -->
+   <!-- Source: data from CUDA/ROCm release histories; SemiAnalysis InferenceX [S525] [S586] [S524] [S90064] [S633] [S631]; chart by repo · As of 2026-12-23 -->
    <g style="fill: #898781" transform="translate(9.072 325.255678) scale(0.082 -0.082)">
     <defs>
      <path id="DejaVuSans-1d" d="M 750 794 
@@ -2961,7 +2961,7 @@ z
     <use xlink:href="#DejaVuSans-14" transform="translate(7433.9375 0)"/>
     <use xlink:href="#DejaVuSans-15" transform="translate(7497.5625 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(7561.1875 0)"/>
-    <use xlink:href="#DejaVuSans-13" transform="translate(7597.265625 0)"/>
+    <use xlink:href="#DejaVuSans-15" transform="translate(7597.265625 0)"/>
     <use xlink:href="#DejaVuSans-16" transform="translate(7660.890625 0)"/>
    </g>
   </g>

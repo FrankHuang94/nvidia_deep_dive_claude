@@ -2840,7 +2840,7 @@ z
    </g>
   </g>
   <g id="text_29">
-   <!-- Source: data from AMD/OpenAI terms and AMD share prices [S24001] [S24002] [S24005] [S13507] [S24003] [S24000] …; chart by repo · As of 2026-12-03 -->
+   <!-- Source: data from AMD/OpenAI terms and AMD share prices [S24001] [S24002] [S24005] [S13507] [S24003] [S24000] …; chart by repo · As of 2026-12-23 -->
    <g style="fill: #898781" transform="translate(9.504 424.846078) scale(0.082 -0.082)">
     <defs>
      <path id="DejaVuSans-1d" d="M 750 794 
@@ -3055,7 +3055,7 @@ z
     <use xlink:href="#DejaVuSans-14" transform="translate(7490.796875 0)"/>
     <use xlink:href="#DejaVuSans-15" transform="translate(7554.421875 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(7618.046875 0)"/>
-    <use xlink:href="#DejaVuSans-13" transform="translate(7654.125 0)"/>
+    <use xlink:href="#DejaVuSans-15" transform="translate(7654.125 0)"/>
     <use xlink:href="#DejaVuSans-16" transform="translate(7717.75 0)"/>
    </g>
   </g>

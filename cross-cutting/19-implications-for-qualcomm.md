@@ -438,7 +438,7 @@ flowchart TD
 > chapter 18's 25% threshold further away; Broadcom's AI revenue would now have to outgrow NVIDIA's Data Center revenue by
 > ~25% cumulatively (🔴) before S3's signpost flashes.
 
-![Bar chart: Broadcom's quarterly AI semiconductor revenue held at about 11-14% of NVIDIA's data-center revenue from 2024-Q1 to 2026-Q1, then rose to 14% in 2026-Q2 (derived) and 19% in 2026-Q3, when Broadcom booked $16.7B against NVIDIA's $89.0B. Broadcom guides $21.7B for its next quarter.](../assets/charts/02-broadcom-ai-vs-nvidia-dc.svg)
+![Bar chart: Broadcom's quarterly AI semiconductor revenue held at about 11-14% of NVIDIA's data-center revenue from 2024-Q1 to 2026-Q1, then rose to 14% in 2026-Q2 (derived), 19% in 2026-Q3 and 21% in 2026-Q4, when Broadcom booked $22.3B against NVIDIA's $107.6B. Broadcom guides $26.0B for its next quarter.](../assets/charts/02-broadcom-ai-vs-nvidia-dc.svg)
 
 ## 6. Lessons from NVIDIA's playbook and from peers
 
@@ -478,7 +478,7 @@ evidence from those pages. The right-hand column turns it into a question, not a
 
 ![Line chart of a repo break-even model. Buying merchant GPUs costs $35K each, so cost rises in a straight line from zero. A custom ASIC starts with $1.19B of fixed cost (a ~$0.59B 3 nm design and a ~$0.6B software and systems team) and costs $15K per chip. If each chip does 70% of a GPU's useful work, the lines cross at about 87k GPU-equivalents; at 50% the crossover moves to about 237k; at 90% it falls to about 65k. Only buyers deploying hundreds of thousands of accelerators clear the bar comfortably.](../assets/charts/15-asic-breakeven-volume.svg)
 
-![Two-panel bar chart. Left: cash and liquid securities at the latest quarter end: NVIDIA $56.6B of cash and debt securities (July 2026) plus $42.8B of listed equity stakes, Broadcom $24.0B (August 2026), AMD $15.8B (September 2026, debt $7.1B) and Qualcomm $7.7B (September 2026, debt $15.1B), so the three peers together hold about $47B. Right: latest quarterly free cash flow: NVIDIA $43.8B (Q3 FY2027), Broadcom $13.7B, AMD about $2.6B and Qualcomm about $1.9B (aggregator estimates).](../assets/charts/13-deployable-capital-vs-peers.svg)
+![Two-panel bar chart. Left: cash and liquid securities at the latest quarter end: NVIDIA $53.5B of cash and debt securities (October 2026) plus $44.2B of listed equity stakes, Broadcom $24.0B (August 2026), AMD $15.8B (September 2026, debt $7.1B) and Qualcomm $7.7B (September 2026, debt $15.1B), so the three peers together hold about $47B. Right: latest quarterly free cash flow: NVIDIA $43.8B (Q3 FY2027), Broadcom $13.3B, AMD about $2.6B and Qualcomm about $1.9B (aggregator estimates).](../assets/charts/13-deployable-capital-vs-peers.svg)
 
 > [!NOTE]
 > **🐂 Bull view (for the challenger).** The buyers that matter most are already multi-sourcing. Meta buys NVIDIA, AMD
@@ -647,7 +647,7 @@ evidence from those pages. The right-hand column turns it into a question, not a
 - [**S15512**](../sources/bibliography.md#s15512) Nasdaq, *Qualcomm Q3 earnings call highlights*, 2026-07-29. [Link](https://www.nasdaq.com/articles/qualcomm-q3-earnings-call-highlights)
 - [**S15513**](../sources/bibliography.md#s15513) Qualcomm via SEC EDGAR, *Qualcomm announces fourth quarter and fiscal 2026 results (Form 8-K exhibit 99.1)*, 2026-11-04. [Link](https://www.sec.gov/Archives/edgar/data/0000804328/000080432826000127/qcom092726erex991.htm)
 - [**S18016**](../sources/bibliography.md#s18016) PJM Interconnection, *PJM auction procures 134,479 MW of generation resources (2027/2028 Base Residual Auction)*, 2025-12-17. [Link](https://www.pjm.com/-/media/DotCom/about-pjm/newsroom/2025-releases/20251217-pjm-auction-procures-134479-mw-of-generation-resources.pdf)
-- [**S18027**](../sources/bibliography.md#s18027) nvidia_deep_dive_claude repository, *Repo analysis: chapter 18 risk scores, financing ratios and valuation scenarios*, 2026-12-03. [Link](https://github.com/FrankHuang94/nvidia_deep_dive_claude/blob/main/cross-cutting/18-vulnerabilities-and-bear-case.md)
+- [**S18027**](../sources/bibliography.md#s18027) nvidia_deep_dive_claude repository, *Repo analysis: chapter 18 risk scores, financing ratios and valuation scenarios*, 2026-12-23. [Link](https://github.com/FrankHuang94/nvidia_deep_dive_claude/blob/main/cross-cutting/18-vulnerabilities-and-bear-case.md)
 - [**S19001**](../sources/bibliography.md#s19001) Qualcomm (OnQ blog), *AI inference that scales: Qualcomm AI200 Infrastructure Management Suite*, 2026-03. [Link](https://www.qualcomm.com/news/onq/2026/03/ai-inference-that-scales-qualcomm-ai200-infrastructure-management-suite)
 - [**S19002**](../sources/bibliography.md#s19002) Qualcomm via SEC EDGAR, *Qualcomm announces third quarter fiscal 2026 results (Form 8-K exhibit 99.1)*, 2026-07-29. [Link](https://www.sec.gov/Archives/edgar/data/804328/000080432826000085/qcom062826erex991.htm)
 - [**S19003**](../sources/bibliography.md#s19003) Serverflow (blog), *Qualcomm showed an AI rack with AI200 accelerators at MWC 2026 (Qualcomm pokazala II-stoyku s uskoritelyami AI200 na vystavke MWC 2026)*, 2026-03. [Link](https://serverflow.ru/blog/novosti/qualcomm-pokazala-ii-stoyku-s-uskoritelyami-ai200-na-vystavke-mwc-2026/)

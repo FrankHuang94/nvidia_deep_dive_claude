@@ -8,10 +8,12 @@ time_series,2024-06-02,NVIDIA,cuda_registered_developers,5000000,developers,repo
 time_series,2025-02-26,NVIDIA,cuda_registered_developers,5900000,developers,reported,S535,Q4 FY2025 earnings call.
 time_series,2025-03-18,NVIDIA,cuda_registered_developers,6000000,developers,reported,S536,GTC 2025 keynote video: ~6 million developers in 200 countries.
 time_series,2026-03-16,NVIDIA,cuda_registered_developers,6000000,developers,confirmed,S528,GTC 2026 '20 years of CUDA': 6 million developers (rounded; same figure as GTC 2025).
+time_series,2026-12-01,NVIDIA,cuda_registered_developers,11000000,developers,confirmed,S91017,GTC DC 2026: 11 million CUDA developers; the definition may be broader than the earlier registered-developer count.
 time_series,2020,NVIDIA,cuda_downloads_per_month,438000,downloads per month,reported,S529,Average monthly CUDA downloads cited with the 2M-developer milestone; registered developers ~100k of these.
 time_series,2021,NVIDIA,cuda_downloads_in_year,8000000,downloads,confirmed,S530,CUDA downloads in calendar 2021.
 time_series,2022-03-22,NVIDIA,cuda_downloads_cumulative,33000000,downloads,confirmed,S530,More than 33 million downloads since 2008.
 time_series,2023-05-29,NVIDIA,cuda_downloads_cumulative,40000000,downloads,reported,S533,~40 million cumulative downloads (Computex 2023).
+time_series,2026-12-01,NVIDIA,cuda_downloads_cumulative,900000000,downloads,confirmed,S91017,More than 900 million CUDA downloads (GTC DC 2026); definition not stated and probably broader than earlier counts.
 time_series,2021-04-12,NVIDIA,cuda_accelerated_applications,2000,applications,confirmed,S537,"CUDA and CUDA-X accelerate 'more than 2,000 GPU applications'."
 time_series,2023-05-29,NVIDIA,cuda_accelerated_applications,3000,applications,reported,S533,"'More than 3,000 applications'."
 time_series,2022-09-20,NVIDIA,cuda_x_sdks_and_models,550,SDKs and AI models,confirmed,S532,Count mixes SDKs/libraries and pretrained models; not comparable with library-only counts.
@@ -74,13 +76,13 @@ time_series,2024,vLLM,pypi_stable_releases,30,releases,confirmed,S522,PyPI packa
 time_series,2024,vLLM,pypi_prereleases,0,releases,confirmed,S522,PyPI package 'vllm': release candidates/alpha/beta first uploaded in 2024; dev/nightly uploads excluded (0 that year).
 time_series,2025,vLLM,pypi_stable_releases,24,releases,confirmed,S522,PyPI package 'vllm': stable releases (incl. .postN; excl. rc/alpha/beta/dev) first uploaded in 2025.
 time_series,2025,vLLM,pypi_prereleases,0,releases,confirmed,S522,PyPI package 'vllm': release candidates/alpha/beta first uploaded in 2025; dev/nightly uploads excluded (0 that year).
-time_series,2026,vLLM,pypi_stable_releases,30,releases,confirmed,S522,PyPI package 'vllm': stable releases (incl. .postN; excl. rc/alpha/beta/dev) first uploaded in 2026. 2026 = year to date (to 2026-11-05).
+time_series,2026,vLLM,pypi_stable_releases,32,releases,confirmed,S522;S92061,PyPI package 'vllm': stable releases (incl. .postN; excl. rc/alpha/beta/dev) first uploaded in 2026. 2026 = year to date (to 2026-12-23).
 time_series,2026,vLLM,pypi_prereleases,0,releases,confirmed,S522,PyPI package 'vllm': release candidates/alpha/beta first uploaded in 2026; dev/nightly uploads excluded (0 that year). 2026 = year to date (to 2026-11-05).
 time_series,2024,SGLang,pypi_stable_releases,66,releases,confirmed,S522,PyPI package 'sglang': stable releases (incl. .postN; excl. rc/alpha/beta/dev) first uploaded in 2024.
 time_series,2024,SGLang,pypi_prereleases,0,releases,confirmed,S522,PyPI package 'sglang': release candidates/alpha/beta first uploaded in 2024; dev/nightly uploads excluded (0 that year).
 time_series,2025,SGLang,pypi_stable_releases,63,releases,confirmed,S522,PyPI package 'sglang': stable releases (incl. .postN; excl. rc/alpha/beta/dev) first uploaded in 2025.
 time_series,2025,SGLang,pypi_prereleases,8,releases,confirmed,S522,PyPI package 'sglang': release candidates/alpha/beta first uploaded in 2025; dev/nightly uploads excluded (0 that year).
-time_series,2026,SGLang,pypi_stable_releases,22,releases,confirmed,S522,PyPI package 'sglang': stable releases (incl. .postN; excl. rc/alpha/beta/dev) first uploaded in 2026. 2026 = year to date (to 2026-11-05).
+time_series,2026,SGLang,pypi_stable_releases,24,releases,confirmed,S522;S92061,PyPI package 'sglang': stable releases (incl. .postN; excl. rc/alpha/beta/dev) first uploaded in 2026. 2026 = year to date (to 2026-12-23).
 time_series,2026,SGLang,pypi_prereleases,1,releases,confirmed,S522,PyPI package 'sglang': release candidates/alpha/beta first uploaded in 2026; dev/nightly uploads excluded (0 that year). 2026 = year to date (to 2026-11-05).
 time_series,2023,TensorRT-LLM,pypi_stable_releases,5,releases,confirmed,S522,PyPI package 'tensorrt-llm': stable releases (incl. .postN; excl. rc/alpha/beta/dev) first uploaded in 2023.
 time_series,2023,TensorRT-LLM,pypi_prereleases,0,releases,confirmed,S522,PyPI package 'tensorrt-llm': release candidates/alpha/beta first uploaded in 2023; dev/nightly uploads excluded (0 that year).
@@ -88,11 +90,11 @@ time_series,2024,TensorRT-LLM,pypi_stable_releases,9,releases,confirmed,S522,PyP
 time_series,2024,TensorRT-LLM,pypi_prereleases,0,releases,confirmed,S522,PyPI package 'tensorrt-llm': release candidates/alpha/beta first uploaded in 2024; dev/nightly uploads excluded (54 that year).
 time_series,2025,TensorRT-LLM,pypi_stable_releases,10,releases,confirmed,S522,PyPI package 'tensorrt-llm': stable releases (incl. .postN; excl. rc/alpha/beta/dev) first uploaded in 2025.
 time_series,2025,TensorRT-LLM,pypi_prereleases,28,releases,confirmed,S522,PyPI package 'tensorrt-llm': release candidates/alpha/beta first uploaded in 2025; dev/nightly uploads excluded (11 that year).
-time_series,2026,TensorRT-LLM,pypi_stable_releases,2,releases,confirmed,S522,PyPI package 'tensorrt-llm': stable releases (incl. .postN; excl. rc/alpha/beta/dev) first uploaded in 2026. 2026 = year to date (to 2026-11-05).
-time_series,2026,TensorRT-LLM,pypi_prereleases,38,releases,confirmed,S522,PyPI package 'tensorrt-llm': release candidates/alpha/beta first uploaded in 2026; dev/nightly uploads excluded (0 that year). 2026 = year to date (to 2026-11-05).
+time_series,2026,TensorRT-LLM,pypi_stable_releases,3,releases,confirmed,S522;S92061,PyPI package 'tensorrt-llm': stable releases (incl. .postN; excl. rc/alpha/beta/dev) first uploaded in 2026. 2026 = year to date (to 2026-12-23).
+time_series,2026,TensorRT-LLM,pypi_prereleases,44,releases,confirmed,S522;S92061,PyPI package 'tensorrt-llm': release candidates/alpha/beta first uploaded in 2026; dev/nightly uploads excluded (0 that year). 2026 = year to date (to 2026-12-23).
 time_series,2025,NVIDIA Dynamo,pypi_stable_releases,18,releases,confirmed,S522,PyPI package 'ai-dynamo': stable releases (incl. .postN; excl. rc/alpha/beta/dev) first uploaded in 2025.
 time_series,2025,NVIDIA Dynamo,pypi_prereleases,0,releases,confirmed,S522,PyPI package 'ai-dynamo': release candidates/alpha/beta first uploaded in 2025; dev/nightly uploads excluded (1 that year).
-time_series,2026,NVIDIA Dynamo,pypi_stable_releases,23,releases,confirmed,S522,PyPI package 'ai-dynamo': stable releases (incl. .postN; excl. rc/alpha/beta/dev) first uploaded in 2026. 2026 = year to date (to 2026-11-05).
+time_series,2026,NVIDIA Dynamo,pypi_stable_releases,27,releases,confirmed,S522;S92061,PyPI package 'ai-dynamo': stable releases (incl. .postN; excl. rc/alpha/beta/dev) first uploaded in 2026. 2026 = year to date (to 2026-12-23).
 time_series,2026,NVIDIA Dynamo,pypi_prereleases,1,releases,confirmed,S522,PyPI package 'ai-dynamo': release candidates/alpha/beta first uploaded in 2026; dev/nightly uploads excluded (84 that year). 2026 = year to date (to 2026-11-05).
 support_matrix,2026-11-05,PyTorch,support_nvidia_cuda,3,level_0_3,confirmed,S587,native/first-class: in-tree CUDA backend; reference platform
 support_matrix,2026-11-05,PyTorch,support_amd_rocm,3,level_0_3,confirmed,S587;S586,native/first-class: in-tree ROCm backend with official wheels (Linux); validated PyTorch 2.11-2.13 on ROCm 10; kernel/perf parity still lags in places

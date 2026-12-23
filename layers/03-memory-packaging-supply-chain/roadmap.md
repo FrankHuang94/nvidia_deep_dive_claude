@@ -67,7 +67,7 @@ gantt
 | CoPoS panel packaging volume | 2H 2028–2029 (or later) | pilot | 🔴 | [[S3004]](../../sources/bibliography.md#s3004)[[S3508]](../../sources/bibliography.md#s3508) |
 | Huawei Ascend 960 / 970 in-house HBM (960: 288 GB; 9.6 / 14.4 TB/s) | 2027 / 2028 | roadmap | 🟡 | [[S163]](../../sources/bibliography.md#s163) |
 
-![Bar chart with ranges of estimated TSMC CoWoS capacity at year end: 2023 about 15k wafers per month (13-15k), 2024 about 35k (32-40k), 2025 about 75k (65-80k), 2026 about 120k (105-130k), 2027 projected 170-230k and 2028 projected about 260k, roughly 17 times end-2023. All figures are analyst or press estimates; TSMC does not disclose CoWoS capacity in wafers.](../../assets/charts/03-cowos-capacity-outlook-2028.svg)
+![Bar chart with ranges of estimated TSMC CoWoS capacity at year end: 2023 about 15k wafers per month (13-15k), 2024 about 35k (32-40k), 2025 about 75k (65-80k), 2026 about 120k (105-130k), 2027 projected 170-230k and 2028 projected 220-260k, roughly 16 times end-2023. All figures are analyst or press estimates; TSMC does not disclose CoWoS capacity in wafers.](../../assets/charts/03-cowos-capacity-outlook-2028.svg)
 
 > [!TIP]
 > **Worked example — wafers are not packages.** CoWoS capacity may roughly double, from ~120–130k (end-2026) to ~260k wafers a month (2028) [[S3002]](../../sources/bibliography.md#s3002). But a 300 mm wafer fits ~11–16 Rubin packages and only ~4–6 four-die Rubin Ultra-class packages (repo estimate) [[S3000]](../../sources/bibliography.md#s3000). If output shifted to Ultra-class packages, twice the wafers would yield roughly the same number of GPUs or fewer (🔴), which is why bigger packages keep packaging tight even as capacity grows.

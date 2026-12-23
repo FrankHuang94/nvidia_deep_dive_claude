@@ -125,19 +125,19 @@ def x18_direct_customer_concentration():
     new = load("x18_customer_concentration.csv")
     new["rank"] = new.groupby("period").cumcount()
     new = new.rename(columns={"pct_revenue": "value"})
-    periods = ["FY2024", "FY2025", "Q1FY26", "Q2FY26", "Q3FY26", "H1FY27", "Q2FY27"]
-    labels = ["FY2024\n(year)", "FY2025\n(year)", "Q1 FY26", "Q2 FY26", "Q3 FY26", "H1 FY27\n(half)", "Q2 FY27"]
+    periods = ["FY2024", "FY2025", "Q1FY26", "Q2FY26", "Q3FY26", "H1FY27", "Q2FY27", "Q3FY27"]
+    labels = ["FY2024\n(year)", "FY2025\n(year)", "Q1 FY26", "Q2 FY26", "Q3 FY26", "H1 FY27\n(half)", "Q2 FY27", "Q3 FY27"]
     allrows = pd.concat([hist[["period", "rank", "value", "confidence", "source_id"]],
                          new[["period", "rank", "value", "confidence", "source_id"]]])
     c = Chart(
         id="18-direct-customer-concentration",
-        title="Direct-buyer concentration peaked at 61% (Q3 FY2026); in Q2 FY2027 one buyer was 16%",
+        title="Direct-buyer concentration peaked at 61% (Q3 FY2026) and was 36% a year later",
         subtitle="Direct customers (mostly OEMs/ODMs building for hyperscalers) at ≥10% of NVIDIA revenue, % of revenue "
                  "per period; hatched = quarterly rows pending re-verification against the 10-Q",
         alt=("Stacked bar chart of NVIDIA direct customers above 10% of revenue: FY2024 one customer at 13%; FY2025 three "
              "customers at 12%, 11% and 11% (34%); Q1 FY2026 16% and 14% (30%); Q2 FY2026 23% and 16% (39%); Q3 FY2026 "
              "four customers at 22%, 15%, 13% and 11% (61%); first half of FY2027 three customers at 16%, 15% and 13% "
-             "(44%); Q2 FY2027 a single customer at 16%. Indirect buyers such as hyperscalers are larger than these "
+             "(44%); Q2 FY2027 a single customer at 16%; Q3 FY2027 three at 14%, 11% and 11% (36%). Indirect buyers such as hyperscalers are larger than these "
              "direct ODM figures suggest."),
         data=["financials.csv", "x18_customer_concentration.csv"],
         chapters=["18", "13"],
@@ -175,14 +175,14 @@ def x18_financing_vs_lucent():
     df = load("x18_financing_comparison.csv")
     c = Chart(
         id="18-financing-vs-lucent",
-        title="H1 FY2027 equity buying was 24% of NVIDIA revenue, Lucent's ratio at the 2000 peak",
+        title="NVIDIA's equity buying ran at 20% of revenue in nine months of FY2027; Lucent peaked at 24%",
         subtitle="Financing extended to (or stakes held in) customers as % of revenue; Lucent 1999–2000 vs NVIDIA "
-                 "measures at July 2026 (LTM = last four quarters, $303B)",
+                 "measures at October 2026 (LTM = last four quarters, $362B)",
         alt=("Horizontal bar chart of customer financing as a share of revenue. Lucent's vendor-financing commitments in "
-             "1999-2000 were $8.1B, 24% of $33.6B revenue. NVIDIA's purchases of equity securities in H1 FY2027 were "
-             "$42.4B, 24% of $177.8B half-year revenue; its equity stakes of about $99B equal 33% of $303B "
-             "last-four-quarter revenue; and all customer-support ties (stakes, further equity commitments, AI-cloud "
-             "capacity and cloud service agreements, about $189B) equal 62%. NVIDIA funds these from operating cash "
+             "1999-2000 were $8.1B, 24% of $33.6B revenue. NVIDIA's purchases of equity securities in nine months of FY2027 were "
+             "$58.1B, 20% of $293.7B revenue; its equity stakes of about $114B equal 32% of $362B "
+             "last-four-quarter revenue; and all customer-support ties (stakes, equity commitments, AI-cloud capacity and "
+             "cloud service agreements, plus up to $118B of guarantees, at most about $312B) equal 86%. NVIDIA funds these from operating cash "
              "flow, while Lucent lent to thinly capitalised carriers."),
         data=["x18_financing_comparison.csv"],
         chapters=["18", "13", "12"],
@@ -192,8 +192,8 @@ def x18_financing_vs_lucent():
     d = df.iloc[::-1].reset_index(drop=True)
     labels = {
         "Vendor-financing commitments to customers": "Lucent: vendor financing,\n1999–2000 ($8.1B / $33.6B)",
-        "Purchases of equity securities (H1 FY2027)": "NVIDIA: equity purchases,\nH1 FY2027 ($42.4B / $177.8B)",
-        "Equity stakes held (Jul 2026)": "NVIDIA: equity stakes held,\nJul 2026 ($99B / $303B LTM)",
+        "Purchases of equity securities (nine months FY2027)": "NVIDIA: equity purchases,\n9M FY2027 ($58.1B / $293.7B)",
+        "Equity stakes held (Oct 2026)": "NVIDIA: equity stakes held,\nOct 2026 ($114B / $362B LTM)",
     }
     fig, ax0 = c.figure(width=11, height=5.6)
     ax0.remove()
@@ -205,7 +205,7 @@ def x18_financing_vs_lucent():
     names = []
     for b, (_, r) in zip(bars, d.iterrows()):
         if r.measure.startswith("All customer-support"):
-            names.append("NVIDIA: all customer-support\nties, Jul 2026 ($189B / $303B LTM)")
+            names.append("NVIDIA: all customer-support\nties incl. maximum guarantees,\nOct 2026 ($312B / $362B LTM)")
             b.set_alpha(0.55)
             b.set_hatch("///")
         else:
@@ -216,7 +216,7 @@ def x18_financing_vs_lucent():
     ax.set_yticklabels(names, fontsize=9)
     ax.axvline(24.1, color=INK["muted"], lw=1, ls="--")
     ax.text(24.6, len(d) - 0.45, "Lucent peak ratio", fontsize=8.4, color=INK["text"], va="center")
-    ax.set_xlim(0, 75)
+    ax.set_xlim(0, 100)
     ax.grid(axis="x", color=INK["grid"])
     ax.grid(axis="y", visible=False)
     ax.tick_params(length=0)
@@ -229,14 +229,14 @@ def x18_pjm_capacity_price():
     df = load("x18_pjm_capacity_prices.csv")
     c = Chart(
         id="18-pjm-capacity-price",
-        title="PJM's grid-capacity price rose ~11.5× in three auctions as data centers drove demand",
+        title="PJM's grid-capacity price has sat at its cap for four auctions, ~11.7× the 2024/25 price",
         subtitle="PJM base residual auction clearing price, $ per MW-day of capacity, by delivery year; "
-                 "hatched = PJM's estimate without the negotiated price cap",
+                 "hatched = reported price without the cap",
         alt=("Bar chart of PJM capacity auction clearing prices per megawatt-day: $28.92 for 2024/25, $269.92 for "
-             "2025/26, $329.17 for 2026/27 and $333.44 for 2027/28, both later auctions at a negotiated cap, about 11.5 "
-             "times in three auctions. PJM estimates the 2027/28 price would have been about $530 without the cap; "
-             "roughly 5,100 MW of the forecast load increase is tied to data centers and the region fell about "
-             "6,600 MW short of its reliability target."),
+             "2025/26, $329.17 for 2026/27 and $333.44 for 2027/28, about $325 for 2028/29 and $337.83 for 2029/30, the last four "
+             "all at a negotiated cap. The 2029/30 auction (December 2026) would have cleared near $594 without the cap and "
+             "fell 16,313 MW short of the reliability requirement, against about 6,600 MW two auctions earlier; data centers "
+             "drive most of the forecast load growth."),
         data=["x18_pjm_capacity_prices.csv"],
         chapters=["18", "08"],
         source="PJM, Utility Dive, Citizens Utility Board, Maryland OPC",
@@ -244,7 +244,7 @@ def x18_pjm_capacity_price():
     )
     fig, ax = c.figure(width=10, height=5.6)
     xs = range(len(df))
-    cols = [SEQ_BLUE[2], SEQ_BLUE[4], SEQ_BLUE[5], SEQ_BLUE[6], SEQ_BLUE[1]]
+    cols = [SEQ_BLUE[2], SEQ_BLUE[4], SEQ_BLUE[5], SEQ_BLUE[5], SEQ_BLUE[5], SEQ_BLUE[6], SEQ_BLUE[1]]
     bars = ax.bar(xs, df.clearing_price_usd_per_mw_day, color=cols, width=0.6)
     for b, (_, r) in zip(bars, df.iterrows()):
         if r.confidence == "estimate":
@@ -254,9 +254,10 @@ def x18_pjm_capacity_price():
                 if r.confidence != "estimate" else f"~${r.clearing_price_usd_per_mw_day:,.0f}", ha="center",
                 va="bottom", fontsize=9.5, color=INK["title"], fontweight="bold")
     ax.set_xticks(list(xs))
-    ax.set_xticklabels(["2024/25", "2025/26", "2026/27\n(at cap)", "2027/28\n(at cap)", "2027/28\nwithout cap (Est.)"],
+    ax.set_xticklabels(["2024/25", "2025/26", "2026/27\n(at cap)", "2027/28\n(at cap)", "2028/29\n(at cap)",
+                        "2029/30\n(at cap)", "2029/30\nwithout cap"],
                        fontsize=9)
-    ax.set_ylim(0, 620)
+    ax.set_ylim(0, 690)
     c.save(fig, ax, xlabel="Capacity delivery year (June–May)", ylabel="$ per MW-day", legend=False, top=0.84,
            bottom=0.16)
 
@@ -268,15 +269,15 @@ def x18_implied_pe_scenarios():
     ref = df[df.kind == "reference"].iloc[0]
     c = Chart(
         id="18-implied-pe-scenarios",
-        title="At ~$3.8T NVIDIA trades near 9× guided FY2028 earnings; the price already assumes profits shrink after FY2028",
+        title="At ~$3.4T NVIDIA trades near 8× guided FY2028 earnings; the price assumes profits shrink after that",
         subtitle="Market cap ÷ FY2028 net income under four revenue and margin paths (repo arithmetic, speculative; label = "
                  "revenue · gross margin · net income · growth the price implies after FY2028)",
-        alt=("Bar chart of NVIDIA's price-to-earnings multiple on FY2028 net income at a market value of about $3.8 "
-             "trillion (1 December 2026 close). Guide delivered (+75% revenue to about $741B, 72.5% gross margin, about "
-             "$415B net income): 9.2 times. Growth haircut (+45%, $614B, $344B): 11.0 times. Growth stalls (flat at "
-             "$424B, 65% gross margin, $203B): 18.7 times. A 2001-style reset (revenue down 40% to $254B, 55% gross "
-             "margin, $84B): 45.3 times. The S&P 500 traded near 21 times forward earnings in April 2026. On the guided "
-             "path the price implies earnings falling about 2% a year after FY2028."),
+        alt=("Bar chart of NVIDIA's price-to-earnings multiple on FY2028 net income at a market value of about $3.4 "
+             "trillion (23 December 2026 close). Guide delivered (+75% revenue to about $741B, 72.5% gross margin, about "
+             "$415B net income): 8.1 times. Growth haircut (+45%, $614B, $344B): 9.8 times. Growth stalls (flat at "
+             "$424B, 65% gross margin, $203B): 16.7 times. A 2001-style reset (revenue down 40% to $254B, 55% gross "
+             "margin, $84B): 40.2 times. The S&P 500 traded near 21 times forward earnings in April 2026. On the guided "
+             "path the price implies earnings falling about 3% a year after FY2028."),
         data=["x18_valuation_scenarios.csv"],
         chapters=["18"],
         source="NVIDIA results and guidance, market reports, repo scenarios",
@@ -290,9 +291,9 @@ def x18_implied_pe_scenarios():
         b.set_hatch("///")
         b.set_edgecolor("white")
     for b, (_, r) in zip(bars, sc.iterrows()):
-        ax.text(b.get_x() + b.get_width() / 2, b.get_height() + 1.2, f"{r.pe:.1f}×", ha="center", va="bottom",
+        ax.text(b.get_x() + b.get_width() / 2, b.get_height() + 0.7, f"{r.pe:.1f}×", ha="center", va="bottom",
                 fontsize=11, color=INK["title"], fontweight="bold")
-        ax.text(b.get_x() + b.get_width() / 2, -6.5,
+        ax.text(b.get_x() + b.get_width() / 2, -3.9,
                 f"${r.fy2028_revenue_usd_b:.0f}B · {r.gross_margin_pct:.1f}% GM\nNI ${r.net_income_usd_b:.0f}B · "
                 f"implied g {r.implied_perpetual_growth_pct:.1f}%", ha="center", va="top", fontsize=8.2,
                 color=INK["text"])
@@ -302,6 +303,6 @@ def x18_implied_pe_scenarios():
     ax.set_xticks(xs)
     ax.set_xticklabels(sc.scenario, fontsize=9.2)
     ax.tick_params(axis="x", pad=40)
-    ax.set_ylim(0, 80)
+    ax.set_ylim(0, 48)
     c.note = "All bars hatched: scenarios, not forecasts"
     c.save(fig, ax, ylabel="Market cap ÷ FY2028 net income (×)", legend=False, top=0.84, bottom=0.25)

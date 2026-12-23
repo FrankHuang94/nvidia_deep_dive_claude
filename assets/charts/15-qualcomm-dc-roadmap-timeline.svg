@@ -2002,8 +2002,8 @@ z
     </g>
    </g>
    <g id="line2d_43">
-    <path d="M 582.854502 380.16 
-L 582.854502 80.784 
+    <path d="M 589.901511 380.16 
+L 589.901511 80.784 
 " clip-path="url(#p6b1f071fc9)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #898781"/>
    </g>
    <g id="patch_6">
@@ -2859,8 +2859,8 @@ z
     </g>
    </g>
    <g id="text_38">
-    <!-- as of 2026-12-03 -->
-    <g style="fill: #898781" transform="translate(585.854502 91.478351) scale(0.075 -0.075)">
+    <!-- as of 2026-12-23 -->
+    <g style="fill: #898781" transform="translate(592.901511 91.478351) scale(0.075 -0.075)">
      <use xlink:href="#DejaVuSans-44"/>
      <use xlink:href="#DejaVuSans-56" transform="translate(61.28125 0)"/>
      <use xlink:href="#DejaVuSans-3" transform="translate(113.375 0)"/>
@@ -2875,7 +2875,7 @@ z
      <use xlink:href="#DejaVuSans-14" transform="translate(563.90625 0)"/>
      <use xlink:href="#DejaVuSans-15" transform="translate(627.53125 0)"/>
      <use xlink:href="#DejaVuSans-10" transform="translate(691.15625 0)"/>
-     <use xlink:href="#DejaVuSans-13" transform="translate(727.234375 0)"/>
+     <use xlink:href="#DejaVuSans-15" transform="translate(727.234375 0)"/>
      <use xlink:href="#DejaVuSans-16" transform="translate(790.859375 0)"/>
     </g>
    </g>
@@ -4025,7 +4025,7 @@ z
    </g>
   </g>
   <g id="text_47">
-   <!-- Source: data from Qualcomm releases, filings and press coverage (public information only) [S4542] [S4543] [S4544] [S4538] [S172] [S90031] …; chart by repo · As of 2026-12-03 -->
+   <!-- Source: data from Qualcomm releases, filings and press coverage (public information only) [S4542] [S4543] [S4544] [S4538] [S172] [S90031] …; chart by repo · As of 2026-12-23 -->
    <g style="fill: #898781" transform="translate(10.8 467.527678) scale(0.082 -0.082)">
     <defs>
      <path id="DejaVuSans-34" d="M 2522 4238 
@@ -4273,7 +4273,7 @@ z
     <use xlink:href="#DejaVuSans-14" transform="translate(8662.71875 0)"/>
     <use xlink:href="#DejaVuSans-15" transform="translate(8726.34375 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(8789.96875 0)"/>
-    <use xlink:href="#DejaVuSans-13" transform="translate(8826.046875 0)"/>
+    <use xlink:href="#DejaVuSans-15" transform="translate(8826.046875 0)"/>
     <use xlink:href="#DejaVuSans-16" transform="translate(8889.671875 0)"/>
    </g>
   </g>

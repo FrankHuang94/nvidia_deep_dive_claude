@@ -47,7 +47,7 @@ OUT_SVG = REPO / "assets" / "charts"
 OUT_HTML = REPO / "assets" / "interactive"
 
 # The "as of" date stamped on every chart. Bump it on a data refresh (or set CHART_ASOF).
-AS_OF = os.environ.get("CHART_ASOF", "2026-12-03")
+AS_OF = os.environ.get("CHART_ASOF", "2026-12-23")
 
 # --------------------------------------------------------------------------------------
 # Palette (fixed per entity; validated - see docs/STYLE_GUIDE.md section 5)
@@ -325,7 +325,9 @@ class Chart:
             template="plotly_white",
             height=height,
             font=dict(family="DejaVu Sans, Arial, sans-serif", size=12, color=INK["text"]),
-            title=dict(text=f"<b>{self.title}</b><br><span style='font-size:12px'>{self.subtitle}</span>",
+            # plotly renders text holding two "$" as LaTeX when MathJax is loaded; the entity keeps it a currency sign
+            title=dict(text=(f"<b>{self.title}</b><br><span style='font-size:12px'>{self.subtitle}</span>"
+                             ).replace("$", "&#36;"),
                        x=0.01, xanchor="left", font=dict(size=16, color=INK["title"])),
             paper_bgcolor=INK["bg"], plot_bgcolor=INK["bg"],
             margin=dict(l=60, r=30, t=90, b=70),

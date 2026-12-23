@@ -9,3 +9,8 @@ H1FY2027,2026-07-26,equity_purchases,42.4,USD_B,reported,S90072;S90069,Purchases
 H1FY2027,2026-07-26,net_equity_gains,23.7,USD_B,reported,S90069;S90072,Net gains on equity securities through other income; largely mark-to-market
 Q2FY2027,2026-07-26,net_equity_gains,7.8,USD_B,reported,S90069;S90072,
 Q2FY2027,2026-07-26,further_equity_commitments,25.0,USD_B,reported,S90069;S90073,Further equity investment commitments (approx.)
+Q3FY2027,2026-10-25,non_marketable_equity,65.5,USD_B,confirmed,S92002,"$65,528M (10-Q)"
+Q3FY2027,2026-10-25,marketable_equity,44.2,USD_B,confirmed,S92002,Fair value of listed stakes
+Q3FY2027,2026-10-25,locked_up_public_equity,4.7,USD_B,estimate,S92002,Repo sum to the $114B total in the 10-Q MD&A
+Q3FY2027,2026-10-25,further_equity_commitments,20.0,USD_B,confirmed,S92002,10-Q commitments table
+9MFY2027,2026-10-25,equity_purchases,58.1,USD_B,confirmed,S92002,Nine months of FY2027

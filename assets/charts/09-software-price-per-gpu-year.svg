@@ -2764,7 +2764,7 @@ z
    </g>
   </g>
   <g id="text_24">
-   <!-- Source: data from NVIDIA licensing guide as reported; SemiAnalysis TCO [S9515] [S9517] [S622]; chart by repo · As of 2026-12-03 -->
+   <!-- Source: data from NVIDIA licensing guide as reported; SemiAnalysis TCO [S9515] [S9517] [S622]; chart by repo · As of 2026-12-23 -->
    <g style="fill: #898781" transform="translate(9.504 382.164478) scale(0.082 -0.082)">
     <defs>
      <path id="DejaVuSans-1e" d="M 750 3309 
@@ -2967,7 +2967,7 @@ z
     <use xlink:href="#DejaVuSans-14" transform="translate(6256.984375 0)"/>
     <use xlink:href="#DejaVuSans-15" transform="translate(6320.609375 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(6384.234375 0)"/>
-    <use xlink:href="#DejaVuSans-13" transform="translate(6420.3125 0)"/>
+    <use xlink:href="#DejaVuSans-15" transform="translate(6420.3125 0)"/>
     <use xlink:href="#DejaVuSans-16" transform="translate(6483.9375 0)"/>
    </g>
   </g>

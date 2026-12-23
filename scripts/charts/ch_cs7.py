@@ -62,15 +62,16 @@ def cs7_site_scale():
     d = df.iloc[::-1].reset_index(drop=True)
     c = Chart(
         id="CS7-site-scale-mw",
-        title="AI sites grew from ~150 MW (2024) to 0.35–0.74 GW in use in 2026; plans reach 1–5 GW",
+        title="AI sites grew from ~150 MW (2024) to 0.35–0.83 GW in use in 2026; plans reach 1–5 GW",
         subtitle="Site power (MW): solid = best public evidence of power in use (hatched = repo Est.); light = "
                  "announced plan; ◆ = claim; gray = silicon undisclosed",
         alt=("Horizontal bar chart of AI site power. xAI Colossus 1 about 150 MW (repo estimate for 100,000 H100s "
-             "in 2024, ~300 MW planned at 200,000 GPUs); Stargate Abilene 200+ MW live in Sept 2025 of a 1.2 GW "
-             "campus; Microsoft Fairwater Wisconsin about 737 MW of IT power (Epoch estimate, 2026); xAI Colossus 2 "
+             "in 2024, ~300 MW planned at 200,000 GPUs); Stargate Abilene complete at 832 MW of IT load (Oracle, Dec 2026; 1.2 GW "
+             "of site power); Microsoft Fairwater Wisconsin about 737 MW of IT power (Epoch estimate, 2026); xAI Colossus 2 "
              "about 350 MW of cooling seen by satellite in Jan 2026 against a 1 GW claim and a ~2 GW plan; Meta "
              "Prometheus 1 GW planned with its first phase complete in Oct 2026; Meta Hyperion up to 5 GW; "
-             "Stargate UAE 1 GW (first 200 MW in 2026); HUMAIN's NVIDIA build up to 500 MW."),
+             "Stargate UAE 1 GW (first 200 MW being commissioned); SB Energy's Pike County, Ohio "
+             "campus leased for OpenAI ~4.25 GW (first phase FY2029); HUMAIN's NVIDIA build up to 500 MW."),
         data=["cs7_gigawatt_projects.csv"],
         chapters=["CS7", "08", "13"],
         source="company releases, Epoch AI, satellite analysis, repo estimates",
@@ -112,7 +113,7 @@ def cs7_site_scale():
     ax.grid(axis="x", color=INK["grid"])
     ax.grid(axis="y", visible=False)
     ax.tick_params(length=0)
-    ax.legend(loc="lower right", fontsize=8.5)
+    ax.legend(loc="upper right", fontsize=8.5)
     c.save(fig, ax, xlabel="Site power (MW)", legend=False, top=0.85, bottom=0.12)
 
 

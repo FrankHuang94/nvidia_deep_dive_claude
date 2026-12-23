@@ -25,7 +25,7 @@
   TrendForce expects ASIC-based servers to be 27.8% of 2026 AI server *shipments* [[S2517]](../../sources/bibliography.md#s2517). The dollar share understates the
   unit shift, and the largest buyers are the ones moving.
 
-![Grouped bar chart aligned by calendar year. Broadcom AI semiconductor revenue: $3.8B (FY2023), $12.2B (FY2024), $20.2B (FY2025), about $58B in FY2026 (Q4 guided), a management target of about $115B for FY2027 and a 'line of sight' to about $230B in FY2028 (hatched). NVIDIA data-center revenue: $47.5B (FY2024), $115.2B (FY2025) and $193.7B (FY2026); NVIDIA booked $272B in the first nine months of FY2027 alone. Broadcom's FY2027 target equals about 59% of NVIDIA's FY2026 data-center revenue.](../../assets/charts/15-broadcom-ai-revenue-guidance.svg)
+![Grouped bar chart aligned by calendar year. Broadcom AI semiconductor revenue: $3.8B (FY2023), $12.2B (FY2024), $20.2B (FY2025), about $58B in FY2026, a management target of about $125B for FY2027 and a 'line of sight' to about $230B in FY2028 (hatched). NVIDIA data-center revenue: $47.5B (FY2024), $115.2B (FY2025) and $193.7B (FY2026); NVIDIA booked $272B in the first nine months of FY2027 alone. Broadcom's FY2027 target equals about 65% of NVIDIA's FY2026 data-center revenue.](../../assets/charts/15-broadcom-ai-revenue-guidance.svg)
 
 ## How the custom-ASIC business works
 
@@ -113,14 +113,14 @@ Jalapeño and its successor 🟡 [[S15501]](../../sources/bibliography.md#s15501
 ~1M units of 2027 Broadcom-designed TPU volume in favour of MediaTek's 8t, and Broadcom shares fell ~9–11% that day
 (🔴 single analyst; sources differ on the drop) [[S91087]](../../sources/bibliography.md#s91087)[[S91088]](../../sources/bibliography.md#s91088).
 
-![Bar chart: Broadcom's quarterly AI semiconductor revenue held at about 11-14% of NVIDIA's data-center revenue from 2024-Q1 to 2026-Q1, then rose to 14% in 2026-Q2 (derived) and 19% in 2026-Q3, when Broadcom booked $16.7B against NVIDIA's $89.0B. Broadcom guides $21.7B for its next quarter.](../../assets/charts/02-broadcom-ai-vs-nvidia-dc.svg)
+![Bar chart: Broadcom's quarterly AI semiconductor revenue held at about 11-14% of NVIDIA's data-center revenue from 2024-Q1 to 2026-Q1, then rose to 14% in 2026-Q2 (derived), 19% in 2026-Q3 and 21% in 2026-Q4, when Broadcom booked $22.3B against NVIDIA's $107.6B. Broadcom guides $26.0B for its next quarter.](../../assets/charts/02-broadcom-ai-vs-nvidia-dc.svg)
 
 The ratio in that chart is the cleanest single gauge of custom silicon against NVIDIA. It sat at 11–14% for two years
 and jumped to 19% in calendar Q3 2026 [[S2516]](../../sources/bibliography.md#s2516)[[S405]](../../sources/bibliography.md#s405). An earlier repo scenario of ~$45B for Broadcom's FY2026 proved too low: guidance plus the reported
 quarters now sum to ~$57B, which the chart below uses, and Broadcom's CEO cited ~$58B [[S2516]](../../sources/bibliography.md#s2516)[[S15501]](../../sources/bibliography.md#s15501)
 ([GPU silicon competition](../../layers/02-gpu-silicon/competition.md)).
 
-![Two panels. Left: Broadcom quarterly AI semiconductor revenue climbs from $2.3B in fiscal Q1 2024 to $6.5B in fiscal Q4 2025, with Q1 2026 guidance of $8.2B hatched. Right: annual AI revenue, Broadcom about $3.8B (2023), $12.2B (2024), $20.2B (2025) and ~$57B for FY2026 (Q1 and Q4 guidance, Q2 derived, Q3 reported) vs Marvell $0.55B, $1.5B, $2.5B, ~$3.5B (2026E). Broadcom's figure includes AI Ethernet networking as well as custom XPUs such as Google's TPU.](../../assets/charts/15-custom-asic-revenue-trend.svg)
+![Two panels. Left: Broadcom quarterly AI semiconductor revenue climbs from $2.3B in fiscal Q1 2024 to $22.3B in fiscal Q4 2026; Q1 2026 ($8.2B, guidance) and Q2 2026 (derived) are hatched. Right: annual AI revenue, Broadcom about $3.8B (2023), $12.2B (2024), $20.2B (2025) and ~$58B in FY2026 (stated on the December 2026 call) vs Marvell $0.55B, $1.5B, $2.5B, ~$3.5B (2026E). Broadcom's figure includes AI Ethernet networking as well as custom XPUs such as Google's TPU.](../../assets/charts/15-custom-asic-revenue-trend.svg)
 
 > [!TIP]
 > **Worked example — reading the FY2027 target against NVIDIA.** Broadcom's ~$115B FY2027 goal is ~59% of NVIDIA's
@@ -131,7 +131,7 @@ quarters now sum to ~$57B, which the chart below uses, and Broadcom's CEO cited 
 
 ## Marvell, Alchip, GUC and MediaTek: the second tier
 
-![Horizontal log-scale bar chart of custom-silicon revenue scale: Broadcom about $58B of AI semiconductor revenue in FY2026 (custom XPUs about 73% of it); Marvell about $10.6B data-center revenue annualised from its Q3 FY2027 quarter; MediaTek a $2B AI-ASIC revenue target for 2026; GUC about $1.07B total 2025 revenue (NT$34.1B converted); Alchip $0.99B total 2025 revenue; and Qualcomm at least $1B of FY2027 custom-silicon revenue from two hyperscalers (target). Broadcom is roughly 5 times Marvell and almost 59 times Alchip.](../../assets/charts/15-asic-house-revenue-scale.svg)
+![Horizontal log-scale bar chart of custom-silicon revenue scale: Broadcom about $58B of AI semiconductor revenue in FY2026 (custom XPUs about three-quarters of it); Marvell about $10.6B data-center revenue annualised from its Q3 FY2027 quarter; MediaTek about $2.5B of AI-ASIC revenue expected in Q4 2026 alone; GUC about $1.07B total 2025 revenue (NT$34.1B converted); Alchip $0.99B total 2025 revenue; and Qualcomm at least $1B of FY2027 custom-silicon revenue from two hyperscalers (target). Broadcom is roughly 5 times Marvell and almost 59 times Alchip.](../../assets/charts/15-asic-house-revenue-scale.svg)
 
 **Marvell** sells custom XPUs, optical DSPs and switches. Revenue was $2.739B in its Q2 FY2027 quarter (+37%) and
 $3.155B in Q3, when data center reached $2.65B (+75% y/y, 84% of sales) [[S15504]](../../sources/bibliography.md#s15504)[[S91075]](../../sources/bibliography.md#s91075). It now guides FY2028 revenue
@@ -207,7 +207,7 @@ not sell, and the GW pipelines show it: of OpenAI's 26 announced GW, 10 are Broa
 estimate (likely low given Broadcom's run-rate) [[S660]](../../sources/bibliography.md#s660)[[S661]](../../sources/bibliography.md#s661); on Broadcom vs NVIDIA data center, from ~12% to ~19% of a
 quarter [[S2516]](../../sources/bibliography.md#s2516)[[S405]](../../sources/bibliography.md#s405); on units, much further (27.8% of 2026 AI servers) [[S2517]](../../sources/bibliography.md#s2517).
 
-![Slope chart: merchant GPUs and accelerators fall from 92% to about 86% of AI data-center silicon revenue between 2023 and 2026E while custom ASICs rise from 8% to about 14%. On a unit basis, TrendForce-type estimates put ASIC-based servers near 28% of 2026 AI server shipments, because custom chips are far cheaper per unit.](../../assets/charts/15-merchant-vs-custom-asic-share.svg)
+![Slope chart: merchant GPUs and accelerators fall from 92% to about 87% of AI data-center silicon revenue between 2023 and 2026E while custom ASICs rise from 8% to about 13%. On a unit basis, TrendForce-type estimates put ASIC-based servers near 28% of 2026 AI server shipments, because custom chips are far cheaper per unit.](../../assets/charts/15-merchant-vs-custom-asic-share.svg)
 
 > [!NOTE]
 > **🐂 Bull view (for NVIDIA).** Custom programs keep NVIDIA in the rack: Trainium4 will use NVLink Fusion and MGX, and

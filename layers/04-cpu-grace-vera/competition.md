@@ -12,7 +12,7 @@
 - **[Hyperscaler](../../glossary.md#hyperscaler) in-house Arm** (Graviton, Axion, Cobalt) caps how much of the largest buyers' general-purpose fleet NVIDIA can win: AWS says more than half its new CPU capacity is Graviton [[S4527]](../../sources/bibliography.md#s4527).
 - **The socket inside NVIDIA's rack is becoming contestable:** Qualcomm and Fujitsu CPUs via [NVLink Fusion](../../glossary.md#nvlink-fusion), Intel x86 with [NVLink](../../glossary.md#nvlink), and Arm's own AGI CPU 🟡 [[S90031]](../../sources/bibliography.md#s90031)[[S468]](../../sources/bibliography.md#s468)[[S4510]](../../sources/bibliography.md#s4510).
 
-![Line chart of Arm's share of server CPU units: Mercury Research 12.5% (Q4 2025) and 13.2% (Q1 2026); UBS 11.5% (Q1 2025) and 17.7% (Q1 2026) with a 40-45% forecast for 2030; TrendForce about 10% in 2025, over 20% forecast for 2026 and about 30% for 2027. IDC puts non-x86 (mostly Arm) at 47.9% of Q1 2026 server revenue, inflated by NVIDIA Grace-based GPU racks where the CPU is a small part of the cost.](../../assets/charts/04-arm-server-cpu-share-trackers.svg)
+![Line chart of Arm's share of server CPU units: Mercury Research 12.5% (Q4 2025) and 13.2% (Q1 2026); UBS 11.5% (Q1 2025) and 17.7% (Q1 2026) with a 40-45% forecast for 2030; TrendForce about 10% in 2025, over 20% forecast for 2026 and about 30% for 2027. IDC puts non-x86 (mostly Arm) at 47.9% of Q1 2026 and 48.7% of Q3 2026 server revenue, inflated by NVIDIA Grace-based GPU racks where the CPU is a small part of the cost.](../../assets/charts/04-arm-server-cpu-share-trackers.svg)
 
 ## How the CPU contest is scored
 

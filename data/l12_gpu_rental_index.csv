@@ -7,3 +7,5 @@ date,gpu,series,contract_type,usd_per_gpu_hour,confidence,source_id,notes
 2026-01-06,H100,Silicon Data H100 index,rental index,2.20,reported,S12517,+10% in four weeks
 2026-02,H100,SemiAnalysis spot (as cited),spot,2.83,reported,S12531,Cited by a competing marketplace's blog; indicative
 2026-03,H100,SemiAnalysis 1-year contract index,1-year contract,2.35,reported,S12516,~+40% from the Oct 2025 low; capacity through Aug-Sep 2026 already booked
+2026-12-22,H100,Ornn H100 (executed trades),on-demand trades,2.79,reported,S92078,-4% in 30 days; not comparable with the Silicon Data index
+2026-12-23,H100,Silicon Data H100 index,rental index,3.19,reported,S92077,"Neocloud index, +4% in four weeks; index definition may have changed since January"

@@ -60,7 +60,7 @@ gantt
 
 Here a roadmap is a schedule of **obligations and options**: tranches that vest per gigawatt, backstops that trigger on unsold capacity, stakes repriced by funding rounds. For each, ask who carries the risk if demand slows.
 
-![Grouped bar chart comparing NVIDIA's first-half cash uses. H1 FY2026: buybacks and dividends $24.3B, equity purchases $1.2B (5%). H1 FY2027: buybacks and dividends $46.0B, equity purchases $42.4B (92%), led by the ~$30B OpenAI stake. Net gains on equity securities in H1 FY2027 were $23.7B, largely unrealised, and further equity commitments were about $25B.](../../assets/charts/13-equity-vs-shareholder-returns.svg)
+![Grouped bar chart comparing NVIDIA's year-to-date cash uses. H1 FY2026: buybacks and dividends $24.3B, equity purchases $1.2B (5%). H1 FY2027: buybacks and dividends $46.0B, equity purchases $42.4B (92%), led by the ~$30B OpenAI stake. Nine months of FY2027: $74.1B and $58.1B (78%). Net gains on equity securities in H1 FY2027 were $23.7B, largely unrealised, and further equity commitments were $20B at October 2026.](../../assets/charts/13-equity-vs-shareholder-returns.svg)
 
 > [!TIP]
 > **Worked example — what a 30% markdown of private stakes would do.** NVIDIA held $51.2B of non-marketable equity in July 2026 [[S90072]](../../sources/bibliography.md#s90072) and ~$65.5B by end-October 🟡 [[S91021]](../../sources/bibliography.md#s91021). A 30% markdown, the kind of reset a down round or a stalled lab could cause, is ~$19.7B of losses through other income, about a third of Q2 FY2027 net income of $59.7B [[S405]](../../sources/bibliography.md#s405). Painful, not existential; the larger risk is that the same shock hits those customers' GPU orders.

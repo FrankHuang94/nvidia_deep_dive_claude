@@ -406,7 +406,7 @@ def scale_up_roadmap_progression():
 def scale_up_supplier_revenue():
     df = load(VALUE)
     pick = [
-        ("NVIDIA", "networking_revenue_quarter", "Q2FY27", "NVIDIA networking\n(NVLink switches, IB, Ethernet, NICs)"),
+        ("NVIDIA", "networking_revenue_quarter", "Q3FY27", "NVIDIA networking\n(NVLink switches, IB, Ethernet, NICs)"),
         ("Amphenol", "ai_datacom_sales_quarter", "Q3 2026", "Amphenol AI-related\nIT datacom (cables, connectors)"),
         ("Credo", "revenue_quarter", "Q1FY27", "Credo total revenue\n(mostly AECs)"),
         ("Astera Labs", "revenue_quarter", "Q2 2026", "Astera Labs total revenue\n(retimers, fabric switches)"),
@@ -424,11 +424,11 @@ def scale_up_supplier_revenue():
         id="05-scale-up-supplier-revenue",
         title=(f"NVIDIA networking books ~${nv:.1f}B a quarter, ~{nv / others:.0f}× three connectivity suppliers combined"),
         subtitle="Latest reported quarterly revenue (US$ B); hatched = repo-derived estimate; scopes differ (see labels)",
-        alt=(f"Horizontal bar chart of quarterly revenue: NVIDIA networking about ${nv:.1f}B in Q2 FY2027 (estimate from the "
-             f"CFO's +18% q/q on $14.8B; growth in Q4 FY2026 was driven primarily by NVLink scale-up switches), Amphenol "
+        alt=(f"Horizontal bar chart of quarterly revenue: NVIDIA networking above ${nv:.1f}B in Q3 FY2027 (a lower bound "
+             f"given by the CFO; growth in Q4 FY2026 was driven primarily by NVLink scale-up switches), Amphenol "
              f"AI-related IT datacom about ${d.value.iloc[1]:.1f}B in Q3 2026 (derived: 48% of $10.2B sales, three-quarters "
              f"AI), Credo ${d.value.iloc[2]:.2f}B (quarter to August 2026) and Astera Labs ${d.value.iloc[3]:.2f}B (Q2 2026, "
-             f"guiding ~$0.55B for Q3). Together the three suppliers book about ${others:.1f}B, roughly a quarter of NVIDIA's networking."),
+             f"guiding ~$0.55B for Q3). Together the three suppliers book about ${others:.1f}B, about {others / nv:.0%} of NVIDIA's networking."),
         data=[VALUE], chapters=["05", "06", "13"], source="company filings and earnings coverage (l05_value_chain.csv)",
         source_ids=sources_of(pd.concat([d, nv_hist])), note="Hatched = estimate",
     )

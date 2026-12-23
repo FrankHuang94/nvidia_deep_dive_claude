@@ -67,7 +67,7 @@ timeline
 > values continuity over peak speed, two Ascend chips per H200 can be the rational choice, and Huawei's SuperPoDs make
 > "more chips" an architecture rather than a penalty.
 
-![Two-panel chart of China's share of NVIDIA revenue. Left, by fiscal year on the old billing basis: 23.9% FY2019, 25.0% FY2020, 23.3% FY2021, 26.4% FY2022, 21.4% FY2023, 16.9% FY2024, 13.1% FY2025; on the new customer-headquarters basis: 20.2% FY2024, 19.2% FY2025 ($25.0B, the dollar peak) and 9.1% FY2026 ($19.7B). Right, by quarter on the headquarters basis: 21.9% in Q1 FY2026, 8.6% in Q2 FY2026 after the H20 licence requirement, 5.6% in Q1 FY2027 and 8.2% in Q2 FY2027 (all platforms, including gaming).](../../assets/charts/CS6-china-revenue-share.svg)
+![Two-panel chart of China's share of NVIDIA revenue. Left, by fiscal year on the old billing basis: 23.9% FY2019, 25.0% FY2020, 23.3% FY2021, 26.4% FY2022, 21.4% FY2023, 16.9% FY2024, 13.1% FY2025; on the new customer-headquarters basis: 20.2% FY2024, 19.2% FY2025 ($25.0B, the dollar peak) and 9.1% FY2026 ($19.7B). Right, by quarter on the headquarters basis: 21.9% in Q1 FY2026, 8.6% in Q2 FY2026 after the H20 licence requirement, 5.2% in Q3 FY2026, 5.6% in Q1 FY2027, 8.2% in Q2 FY2027 and 9.5% ($11.05B) in Q3 FY2027 (all platforms, including gaming).](../../assets/charts/CS6-china-revenue-share.svg)
 
 ## Huawei Ascend: chips, SuperPoDs and brute-force scale
 

@@ -609,10 +609,10 @@ Q2FY27,Q,2026-07-26,total_future_commitments,366.0,USD_B,reported,S430,Total of 
 Q3FY27,Q,2026-10-25,gross_margin_gaap_pct,74.8,pct,confirmed,S91001,Guide was 74.0% ±50 bp; checked via web search 2026-12-03
 Q3FY27,Q,2026-10-25,gross_margin_nongaap_pct,74.9,pct,confirmed,S91001,checked via web search 2026-12-03
 Q3FY27,Q,2026-10-25,guidance_next_q_revenue,130.0,USD_B,confirmed,S91001,Outlook for Q4FY27 ±3%; gross margin 71-72%; no China DC compute assumed; checked via web search 2026-12-03
-Q3FY27,Q,2026-10-25,purchase_obligations,390.0,USD_B,reported,S91005;S91006,"Supply commitments per call summaries, mainly multiyear memory procurement (~$203B reportedly due FY2028); not yet checked against the Q3 10-Q"
+Q3FY27,Q,2026-10-25,purchase_obligations,390.0,USD_B,confirmed,S92002;S92003,"Supply and capacity commitments per the 10-Q: rest of FY2027 $69B, FY2028 $203B, FY2029 $92B, FY2030 $10B, FY2031 $8B, later $8B; mainly memory and manufacturing facilities; checked 2026-12-23"
 Q3FY27,Q,2026-10-25,revenue_china_hopper_dc,2.4,USD_B,confirmed,S91002;S91004,Licensed Hopper Data Center products shipped to China; NVIDIA says it has since stopped shipping
 Q3FY27,Q,2026-10-25,revenue_data_center,107.6,USD_B,confirmed,S91001,"+110% y/y, +21% q/q; checked via web search 2026-12-03"
-Q3FY27,Q,2026-10-25,revenue_dc_acie,47.5,USD_B,estimate,S91002,Calc: Data Center $107.6B minus hyperscale $60.1B
+Q3FY27,Q,2026-10-25,revenue_dc_acie,47.5,USD_B,confirmed,S92004,"$47,474M per the 10-Q segment note; checked 2026-12-23"
 Q3FY27,Q,2026-10-25,revenue_dc_compute,86.6,USD_B,estimate,S91001;S91004,"Calc: Data Center $107.6B minus networking ~$21.0B (lower bound, so compute is an upper bound)"
 Q3FY27,Q,2026-10-25,revenue_dc_hyperscale,60.1,USD_B,confirmed,S91002,Hyperscale customers; checked via web search 2026-12-03
 Q3FY27,Q,2026-10-25,revenue_dc_networking,21.0,USD_B,reported,S91004,Lower bound: CFO said networking was 'above $21 billion'; CFO commentary no longer splits compute/networking
@@ -620,8 +620,16 @@ Q3FY27,Q,2026-10-25,revenue_edge_computing,8.2,USD_B,confirmed,S91001,"+42% y/y,
 Q3FY27,Q,2026-10-25,revenue_rubin,20.0,USD_B,reported,S91004,~$20B Vera Rubin revenue in its first quarter of production shipments (call)
 Q3FY27,Q,2026-10-25,revenue_total,115.8,USD_B,confirmed,S91001,"+103% y/y, +20% q/q; guide was $108B ±2%; checked via web search 2026-12-03"
 Q3FY27,Q,2026-10-25,shareholder_returns,28.1,USD_B,confirmed,S91001,Repurchases + dividends; checked via web search 2026-12-03
-Q3FY27,Q,2026-10-25,inventory,39.7,USD_B,confirmed,S91027,Up from $31.6B to support the Rubin ramp (CFO commentary); checked via web search 2026-12-03
+Q3FY27,Q,2026-10-25,inventory,39.7,USD_B,confirmed,S91027;S92002,"Raw materials $15.8B, work in process $17.8B, finished goods $6.2B (10-Q); up from $31.6B for the Rubin ramp; checked 2026-12-23"
 Q3FY27,Q,2026-10-25,operating_cash_flow,48.3,USD_B,confirmed,S91027,checked via web search 2026-12-03
 Q3FY27,Q,2026-10-25,free_cash_flow,43.8,USD_B,confirmed,S91027,As reported by NVIDIA (operating cash flow minus ~$4.4B purchases of PP&E and intangibles and small principal payments); checked via web search 2026-12-03
 Q3FY27,Q,2026-10-25,capex,4.4,USD_B,confirmed,S91027,"Purchases of property, equipment and intangible assets; about 2.7x the year-earlier quarter"
 Q2FY27,Q,2026-07-26,free_cash_flow,21.3,USD_B,estimate,S91027,Calc: nine-month FY2027 free cash flow $113.7B (Q3 FY2027 CFO commentary) minus Q1 ($48.6B) and Q3 ($43.8B)
+Q3FY27,Q,2026-10-25,net_income,65.287,USD_B,confirmed,S92002,10-Q; year-ago quarter $31.9B; checked 2026-12-23
+Q3FY27,Q,2026-10-25,operating_income,77.52,USD_B,confirmed,S92002,10-Q; operating expenses $9.156B; checked 2026-12-23
+Q3FY27,Q,2026-10-25,total_future_commitments,518.0,USD_B,confirmed,S92003,"10-Q: supply $390B, data-centre leases not yet started $74B, cloud service agreements $28B, equity $20B, capex $6B; checked 2026-12-23"
+Q3FY27,Q,2026-10-25,cloud_service_commitments,28.0,USD_B,confirmed,S92003,10-Q commitments table; checked 2026-12-23
+Q3FY27,Q,2026-10-25,ai_cloud_capacity_agreements,32.0,USD_B,confirmed,S92003,"Contingent cloud service agreements with neoclouds, typically six years; not in the $518B total; checked 2026-12-23"
+Q3FY27,Q,2026-10-25,guarantees_max_exposure,118.0,USD_B,confirmed,S92002;S92003,"Maximum gross exposure: $105.0B SB Energy (Ohio campus leased for OpenAI), $9.5B power and systems, $3.5B neocloud land, power and shell; nothing paid so far; checked 2026-12-23"
+Q3FY27,Q,2026-10-25,receivables,81.033,USD_B,confirmed,S92002,10-Q balance sheet; $63.1B at Q2; checked 2026-12-23
+Q3FY27,Q,2026-10-25,buyback_authorization_remaining,227.3,USD_B,confirmed,S92002,After additions of $80B (May 2026) and $150B (September 2026); checked 2026-12-23

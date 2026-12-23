@@ -2376,7 +2376,7 @@ z
    </g>
   </g>
   <g id="text_21">
-   <!-- Source: data from CSET, Tom's Hardware, TechNode, Epoch AI, others [S35001] [S35006] [S35005] [S35020] [S35002] [S35003] …; chart by repo · As of 2026-12-03 -->
+   <!-- Source: data from CSET, Tom's Hardware, TechNode, Epoch AI, others [S35001] [S35006] [S35005] [S35020] [S35002] [S35003] …; chart by repo · As of 2026-12-23 -->
    <g style="fill: #898781" transform="translate(8.64 410.757783) scale(0.076218 -0.076218)">
     <defs>
      <path id="DejaVuSans-1d" d="M 750 794 
@@ -2633,7 +2633,7 @@ z
     <use xlink:href="#DejaVuSans-14" transform="translate(7962.015625 0)"/>
     <use xlink:href="#DejaVuSans-15" transform="translate(8025.640625 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(8089.265625 0)"/>
-    <use xlink:href="#DejaVuSans-13" transform="translate(8125.34375 0)"/>
+    <use xlink:href="#DejaVuSans-15" transform="translate(8125.34375 0)"/>
     <use xlink:href="#DejaVuSans-16" transform="translate(8188.96875 0)"/>
    </g>
   </g>

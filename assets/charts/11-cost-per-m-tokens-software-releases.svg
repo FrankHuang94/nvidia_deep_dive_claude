@@ -3171,7 +3171,7 @@ z
    </g>
   </g>
   <g id="text_31">
-   <!-- Source: data from MLPerf Inference; TensorRT-LLM blog; InferenceX + TCO; repo math [S601] [S602] [S603] [S604] [S605] [S600] …; chart by repo · As of 2026-12-03 -->
+   <!-- Source: data from MLPerf Inference; TensorRT-LLM blog; InferenceX + TCO; repo math [S601] [S602] [S603] [S604] [S605] [S600] …; chart by repo · As of 2026-12-23 -->
    <g style="fill: #898781" transform="translate(9.504 453.306634) scale(0.081744 -0.081744)">
     <defs>
      <path id="DejaVuSans-1d" d="M 750 794 
@@ -3435,7 +3435,7 @@ z
     <use xlink:href="#DejaVuSans-14" transform="translate(8011.84375 0)"/>
     <use xlink:href="#DejaVuSans-15" transform="translate(8075.46875 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(8139.09375 0)"/>
-    <use xlink:href="#DejaVuSans-13" transform="translate(8175.171875 0)"/>
+    <use xlink:href="#DejaVuSans-15" transform="translate(8175.171875 0)"/>
     <use xlink:href="#DejaVuSans-16" transform="translate(8238.796875 0)"/>
    </g>
   </g>

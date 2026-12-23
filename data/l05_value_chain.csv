@@ -2,6 +2,7 @@ company,role_in_scale_up,metric,period,period_end,value_usd_b,basis,confidence,s
 NVIDIA,"NVLink switch silicon and trays (plus InfiniBand, Spectrum-X, NICs)",networking_revenue_quarter,Q4FY26,2026-01-25,11.0,disclosed,confirmed,S402;S5514,CFO: growth driven primarily by NVLink scale-up switches
 NVIDIA,"NVLink switch silicon and trays (plus InfiniBand, Spectrum-X, NICs)",networking_revenue_quarter,Q1FY27,2026-04-26,14.8,disclosed,confirmed,S403;S90014,
 NVIDIA,"NVLink switch silicon and trays (plus InfiniBand, Spectrum-X, NICs)",networking_revenue_quarter,Q2FY27,2026-07-26,17.5,derived,estimate,S408;S90012,Q1FY27 x 1.18 (CFO: +18% q/q)
+NVIDIA,"NVLink switch silicon and trays (plus InfiniBand, Spectrum-X, NICs)",networking_revenue_quarter,Q3FY27,2026-10-25,21.0,lower bound (call),reported,S91004,CFO: networking 'above $21 billion'
 Amphenol,"High-speed copper cables, backplane connectors, optics",total_sales_quarter,Q3 2026,2026-09-30,10.2,disclosed,confirmed,S5503;S5502,+65% y/y
 Amphenol,"High-speed copper cables, backplane connectors, optics",it_datacom_sales_quarter,Q3 2026,2026-09-30,4.9,derived,estimate,S5503,48% of $10.2B
 Amphenol,"High-speed copper cables, backplane connectors, optics",ai_datacom_sales_quarter,Q3 2026,2026-09-30,3.7,derived,estimate,S5503,About three-quarters of IT datacom per management; repo arithmetic

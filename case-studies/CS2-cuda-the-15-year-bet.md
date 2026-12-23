@@ -77,7 +77,7 @@ CUDA code compiles to [PTX](../glossary.md#ptx), a virtual instruction set. The 
 
 **The ecosystem today.** NVIDIA's [registered developer](../glossary.md#registered-developer) count tripled from 2M in 2020 to ~6M in 2025, and it still cited ~6M at GTC 2026 [[S529]](../sources/bibliography.md#s529)[[S528]](../sources/bibliography.md#s528). The plateau in the rounded figure is worth noting.
 
-![Line chart of NVIDIA-stated CUDA developers: about 1M around 2018 (estimate), 2M in 2020, 3M in March 2022, 4M in May 2023, 5M in June 2024, 5.9M in February 2025 and about 6M at GTC 2025 and again at GTC 2026 — a plateau in the rounded headline figure.](../assets/charts/09-cuda-developers-over-time.svg)
+![Line chart of NVIDIA-stated CUDA developers: about 1M around 2018 (estimate), 2M in 2020, 3M in March 2022, 4M in May 2023, 5M in June 2024, 5.9M in February 2025 and about 6M at GTC 2025 and again at GTC in March 2026, then 11M at GTC DC in December 2026. NVIDIA did not say whether the definition changed.](../assets/charts/09-cuda-developers-over-time.svg)
 
 Revenue grew far faster than developers. Dividing Data Center revenue by the developer count gives a rough measure of how much spending rides on the ecosystem.
 

@@ -156,7 +156,7 @@ month [[S529]](sources/bibliography.md#s529). By early 2022 CUDA had been downlo
 by mid-2023 ~40M times, with >3,000 accelerated applications [[S533]](sources/bibliography.md#s533). NVIDIA listed 550 SDKs and AI
 models in 2022 [[S532]](sources/bibliography.md#s532) and ~10,000 start-ups building on its platform [[S531]](sources/bibliography.md#s531).
 
-![Line chart of NVIDIA-reported CUDA developers: 2 million in 2020, 3 million in early 2022, 4 million in mid 2023, 5 million in mid 2024 and about 6 million in March 2025, with the same ~6 million cited again in March 2026; cumulative CUDA downloads reached about 40 million by 2023.](assets/charts/01-cuda-developers.svg)
+![Line chart of NVIDIA-reported CUDA developers: 2 million in 2020, 3 million in early 2022, 4 million in mid 2023, 5 million in mid 2024 and about 6 million in March 2025, with the same ~6 million cited again in March 2026, then 11 million in December 2026 without a stated definition; cumulative CUDA downloads were about 40 million by 2023 and more than 900 million, probably counted differently, by December 2026.](assets/charts/01-cuda-developers.svg)
 
 > [!TIP]
 > **Worked example — the switching cost a developer loop creates.** A lab that has tuned an inference

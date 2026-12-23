@@ -2759,7 +2759,7 @@ z
    </g>
   </g>
   <g id="text_18">
-   <!-- Source: data from Patarasuk &amp; Yuan (ring all-reduce); NCCL docs; NVIDIA SHARP docs [S34011] [S34012] [S34024] [S6015]; chart by repo · As of 2026-12-03 -->
+   <!-- Source: data from Patarasuk &amp; Yuan (ring all-reduce); NCCL docs; NVIDIA SHARP docs [S34011] [S34012] [S34024] [S6015]; chart by repo · As of 2026-12-23 -->
    <g style="fill: #898781" transform="translate(9.072 410.618878) scale(0.082 -0.082)">
     <defs>
      <path id="DejaVuSans-1d" d="M 750 794 
@@ -3195,7 +3195,7 @@ z
     <use xlink:href="#DejaVuSans-14" transform="translate(7586.734375 0)"/>
     <use xlink:href="#DejaVuSans-15" transform="translate(7650.359375 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(7713.984375 0)"/>
-    <use xlink:href="#DejaVuSans-13" transform="translate(7750.0625 0)"/>
+    <use xlink:href="#DejaVuSans-15" transform="translate(7750.0625 0)"/>
     <use xlink:href="#DejaVuSans-16" transform="translate(7813.6875 0)"/>
    </g>
   </g>

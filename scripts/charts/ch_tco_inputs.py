@@ -37,30 +37,32 @@ def _row(t, system, inp, basis=None):
 @register
 def gpu_rental_price_trend():
     r = load(RENT)
+    r = r[r.gpu.isin(["H100", "B200", "GB200"])].copy()  # newer GPUs have a single date; see the data file
     r["when"] = pd.to_datetime(r["date"] + "-15")
     h = r[r.gpu == "H100"]
+    med = h[h.provider_type == "market median"].iloc[0]
     peak = h[h.provider_type == "neocloud"].usd_per_gpu_hour.max()
     low = h[h.provider_type == "marketplace"].usd_per_gpu_hour.min()
-    aws = h[h.provider.str.startswith("AWS")].sort_values("when")
-    aws_cut = 1 - aws.usd_per_gpu_hour.iloc[-1] / aws.usd_per_gpu_hour.iloc[0]
+    aws = h[h.provider.str.startswith("AWS") & h.pricing_model.str.startswith("on-demand")].sort_values("when")
     c = Chart(
         id="14-gpu-rental-price-trend",
-        title=(f"H100 rentals fell ~{(1 - low / peak) * 100:.0f}% from ~${peak:.0f}/GPU-hr (2023) to ~${low:.0f}–3 on neoclouds; "
-               f"AWS list −{aws_cut * 100:.0f}%"),
+        title=(f"H100 rentals fell ~{(1 - low / peak) * 100:.0f}% from ~${peak:.0f}/hr (2023) to ~${low:.0f}, then recovered "
+               f"to ~${med.usd_per_gpu_hour:.2f} (Dec 2026)"),
         subtitle="On-demand list/observed prices, US$ per GPU-hour (instance ÷ GPUs) · marker = provider type · contract rates are lower",
         alt=(f"Scatter chart of GPU rental prices over time. H100: AWS p5 on-demand ${aws.usd_per_gpu_hour.iloc[0]:.2f} per GPU-hour at "
              f"launch in July 2023 and ${aws.usd_per_gpu_hour.iloc[-1]:.2f} after the June 2025 cut; neocloud H100 about ${peak:.0f} "
              f"in 2023, marketplaces under ${low:.0f} by late 2024, Lambda $2.99 and CoreWeave $6.16 list in 2025. Blackwell list "
-             f"prices in 2025: B200 $4.99 (Lambda) to $8.60 (CoreWeave), GB200 $10.50 (CoreWeave)."),
+             f"prices in 2025: B200 $4.99 (Lambda) to $8.60 (CoreWeave), GB200 $10.50 (CoreWeave). December 2026: median on-demand "
+             f"H100 ${med.usd_per_gpu_hour:.2f}, B200 $8.34 and GB200 $13.25; AWS capacity blocks at $5.97, $14.21 and $10.58."),
         data=[RENT], chapters=["14", "12"],
-        source="AWS, CoreWeave, Lambda, Latent Space",
+        source="AWS, CoreWeave, Lambda, Latent Space, Compute Census",
         source_ids=sources_of(r),
     )
     fig, ax = c.figure(width=10.5, height=6.0)
-    markers = {"hyperscaler": "s", "neocloud": "o", "marketplace": "^"}
+    markers = {"hyperscaler": "s", "neocloud": "o", "marketplace": "^", "market median": "D"}
     gcol = {"H100": GEN_PAST, "B200": NV, "GB200": NV_DARK}
     ax.plot(aws.when, aws.usd_per_gpu_hour, color=INK["muted"], lw=1.4, ls="--", zorder=1)
-    trend = h[h.provider_type.isin(["neocloud", "marketplace"]) & ~h.provider.str.startswith("CoreWeave")].sort_values("when")
+    trend = h[h.provider_type.isin(["neocloud", "marketplace", "market median"]) & ~h.provider.str.startswith("CoreWeave")].sort_values("when")
     ax.plot(trend.when, trend.usd_per_gpu_hour, color=GEN_PAST, lw=2, zorder=1)
     for _, row in r.iterrows():
         ax.scatter(row.when, row.usd_per_gpu_hour, marker=markers[row.provider_type], s=85, color=gcol[row.gpu],
@@ -74,8 +76,8 @@ def gpu_rental_price_trend():
             dy = -8
         ax.annotate(lab, (row.when, row.usd_per_gpu_hour), xytext=(dx, dy), textcoords="offset points", ha=ha,
                     va="center", fontsize=8.2, color=INK["title"] if row.gpu == "H100" else NV_DARK)
-    ax.set_ylim(0, 14)
-    ax.set_xlim(pd.Timestamp("2023-04-01"), pd.Timestamp("2025-12-31"))
+    ax.set_ylim(0, 18.5)
+    ax.set_xlim(pd.Timestamp("2023-04-01"), pd.Timestamp("2027-02-15"))
     handles = [Line2D([0], [0], marker=m, ls="", color="white", markeredgecolor=INK["title"], markerfacecolor=INK["grid"],
                       markersize=8, label=k.capitalize()) for k, m in markers.items()]
     handles += [Patch(facecolor=GEN_PAST, edgecolor=INK["title"], label="H100 (Hopper)"),

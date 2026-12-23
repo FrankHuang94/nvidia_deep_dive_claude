@@ -69,7 +69,7 @@ timeline
 - **Compatibility:** PTX keeps old code running on new GPUs ([What CUDA is](what-cuda-is.md)), and feature releases arrive roughly quarterly [[S523]](../../sources/bibliography.md#s523).
 - **Habits:** NVIDIA spent a decade seeding universities; its Deep Learning Institute had trained >10,000 developers by 2017 [[S9027]](../../sources/bibliography.md#s9027). Benchmarks for AI-written kernels start on CUDA [[S9016]](../../sources/bibliography.md#s9016). 🔴 AI coding assistants trained on public code may *reinforce* CUDA first.
 
-![Line chart of NVIDIA-stated CUDA developers: about 1M around 2018 (estimate), 2M in 2020, 3M in March 2022, 4M in May 2023, 5M in June 2024, 5.9M in February 2025 and about 6M at GTC 2025 and again at GTC 2026 — a plateau in the rounded headline figure.](../../assets/charts/09-cuda-developers-over-time.svg)
+![Line chart of NVIDIA-stated CUDA developers: about 1M around 2018 (estimate), 2M in 2020, 3M in March 2022, 4M in May 2023, 5M in June 2024, 5.9M in February 2025 and about 6M at GTC 2025 and again at GTC in March 2026, then 11M at GTC DC in December 2026. NVIDIA did not say whether the definition changed.](../../assets/charts/09-cuda-developers-over-time.svg)
 
 ![Timeline of CUDA major versions from 1.0 (June 2007) to 13.0 (August 2025): 13 majors, each tied to a GPU architecture or programming-model addition such as double precision (2.0), unified memory (6.0), Tensor Cores (9.0), CUDA Graphs (10.0), TF32/MIG (11.0) and Hopper (12.0); 5 13.x minor releases followed by November 2026, including CUDA Tile in 13.1.](../../assets/charts/09-cuda-release-timeline.svg)
 

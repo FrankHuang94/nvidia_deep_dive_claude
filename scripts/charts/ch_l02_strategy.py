@@ -139,12 +139,12 @@ def broadcom_vs_nvidia_dc():
                "data-center revenue in 2026"),
         subtitle="Broadcom AI semiconductor revenue ÷ NVIDIA Data Center revenue, same calendar quarter of quarter-end, %",
         alt=(f"Bar chart: Broadcom's quarterly AI semiconductor revenue held at about 11-14% of NVIDIA's data-center revenue "
-             f"from {first.q} to 2026-Q1, then rose to {m.ratio.iloc[-2]:.0f}% in 2026-Q2 (derived) and {last.ratio:.0f}% in "
-             f"2026-Q3, when Broadcom booked ${last.value_b:.1f}B against NVIDIA's ${last.value_nv:.1f}B. Broadcom guides "
-             "$21.7B for its next quarter."),
+             f"from {first.q} to 2026-Q1, then rose to {m.ratio.iloc[-3]:.0f}% in 2026-Q2 (derived), {m.ratio.iloc[-2]:.0f}% in 2026-Q3 and "
+             f"{last.ratio:.0f}% in 2026-Q4, when Broadcom booked ${last.value_b:.1f}B against NVIDIA's ${last.value_nv:.1f}B. "
+             "Broadcom guides $26.0B for its next quarter."),
         data=["market_share.csv", "l02_custom_silicon_revenue.csv", "financials.csv"], chapters=["02", "15", "18"],
         source="Broadcom and NVIDIA filings; repo calculation",
-        source_ids=_ids(b1, b2) + ["S403", "S405"],
+        source_ids=_ids(b1, b2) + ["S403", "S405", "S91001"],
     )
     fig, ax = c.figure(width=10.5, height=5.8)
     x = np.arange(len(m))
@@ -373,6 +373,7 @@ def rubin_spec_revision():
 # 6. Value chain: AI-chip start-up valuations and exits
 # ------------------------------------------------------------------------------------------
 STATUS_COLOR = {"public": "#3C3C3C", "licensed to NVIDIA": NV, "acquired": entity_color("Marvell"),
+                "acquired by AMD": entity_color("AMD"),
                 "private": "#7A7A7A"}
 
 
@@ -382,12 +383,13 @@ def chip_startup_valuations():
     top = d.iloc[-1]
     c = Chart(
         id="02-chip-startup-valuations",
-        title=f"AI-chip start-up values span ~$1.6B–${top.value_usd_b:.0f}B; Groq's ~$20B exit went to NVIDIA",
+        title=f"AI-chip start-up values span ${d.value_usd_b.iloc[0]:.0f}B–{top.value_usd_b:.0f}B; Groq's ~$20B exit went to NVIDIA",
         subtitle="Latest disclosed valuation or deal value, US$ billions (basis varies: see labels)",
         alt=("Horizontal bar chart of AI-chip start-up values: Cerebras about $40B at its May 2026 IPO (reports up to ~$56B fully "
              "diluted); Etched $21B (Series D, Aug 2026, reported); Groq ~$20B NVIDIA licence and team deal (Dec 2025); "
-             "Lightmatter $4.4B (Oct 2024); Celestial AI $3.25B upfront from Marvell (Feb 2026); Tenstorrent ~$2.7B post-money "
-             "(Dec 2024); d-Matrix $2.0B (Nov 2025); SambaNova ~$1.6B in stalled Intel talks versus $5B in 2021."),
+             "Lightmatter $4.4B (Oct 2024); Celestial AI $3.25B upfront from Marvell (Feb 2026); Fractile ~$7B (Nov 2026, no chip yet); "
+             "Tenstorrent $6.2B (Oct 2026); Taalas ~$2.9B, bought by AMD (Nov 2026); d-Matrix $2.0B (Nov 2025); SambaNova ~$11B "
+             "as reported for its 2026 Series F, disputed by another outlet at ~$2.4B."),
         data=["l02_chip_startups.csv"], chapters=["02", "13", "19"],
         source="company announcements, IPO and press reports",
         source_ids=sources_of(d),
@@ -406,8 +408,8 @@ def chip_startup_valuations():
     ax.set_axisbelow(True)
     ax.grid(axis="x", color=INK["grid"], lw=0.7)
     ax.grid(axis="y", visible=False)
-    ax.text(0.99, 0.30, "Not like-for-like: IPO pricing (low end of reports),\nround valuations, deal values and a reported offer",
+    ax.text(0.99, 0.30, "Not like-for-like: IPO pricing (low end of reports),\nround valuations and deal values",
             transform=ax.transAxes, ha="right", va="bottom", fontsize=8.2, color=INK["muted"])
-    handles = [Patch(color=v, label=k) for k, v in STATUS_COLOR.items()]
+    handles = [Patch(color=v, label="acquired by Marvell" if k == "acquired" else k) for k, v in STATUS_COLOR.items()]
     ax.legend(handles=handles, loc="lower right", fontsize=8.5)
     c.save(fig, ax, xlabel="US$ billions", legend=False)

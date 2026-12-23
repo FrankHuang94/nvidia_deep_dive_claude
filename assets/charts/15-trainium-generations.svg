@@ -3183,7 +3183,7 @@ z
    </g>
   </g>
   <g id="text_51">
-   <!-- Source: data from AWS Neuron docs, re:Invent 2025 and 2026 [S152] [S154] [S155] [S156] [S91077] [S90034] …; chart by repo · As of 2026-12-03 -->
+   <!-- Source: data from AWS Neuron docs, re:Invent 2025 and 2026 [S152] [S154] [S155] [S156] [S91077] [S90034] …; chart by repo · As of 2026-12-23 -->
    <g style="fill: #898781" transform="translate(10.8 382.164478) scale(0.082 -0.082)">
     <defs>
      <path id="DejaVuSans-2c" d="M 628 4666 
@@ -3397,7 +3397,7 @@ z
     <use xlink:href="#DejaVuSans-14" transform="translate(7095.046875 0)"/>
     <use xlink:href="#DejaVuSans-15" transform="translate(7158.671875 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(7222.296875 0)"/>
-    <use xlink:href="#DejaVuSans-13" transform="translate(7258.375 0)"/>
+    <use xlink:href="#DejaVuSans-15" transform="translate(7258.375 0)"/>
     <use xlink:href="#DejaVuSans-16" transform="translate(7322 0)"/>
    </g>
   </g>

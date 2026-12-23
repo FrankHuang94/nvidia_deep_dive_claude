@@ -2874,7 +2874,7 @@ z
    </g>
   </g>
   <g id="text_23">
-   <!-- Source: data from Llama 3 paper; layer-06 cluster data (repo model) [S34006] [S31003] [S12005] [S12006] [S6006] [S6007] …; chart by repo · As of 2026-12-03 -->
+   <!-- Source: data from Llama 3 paper; layer-06 cluster data (repo model) [S34006] [S31003] [S12005] [S12006] [S6006] [S6007] …; chart by repo · As of 2026-12-23 -->
    <g style="fill: #898781" transform="translate(9.504 439.073278) scale(0.082 -0.082)">
     <defs>
      <path id="DejaVuSans-36" d="M 3425 4513 
@@ -3177,7 +3177,7 @@ z
     <use xlink:href="#DejaVuSans-14" transform="translate(7788.484375 0)"/>
     <use xlink:href="#DejaVuSans-15" transform="translate(7852.109375 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(7915.734375 0)"/>
-    <use xlink:href="#DejaVuSans-13" transform="translate(7951.8125 0)"/>
+    <use xlink:href="#DejaVuSans-15" transform="translate(7951.8125 0)"/>
     <use xlink:href="#DejaVuSans-16" transform="translate(8015.4375 0)"/>
    </g>
   </g>

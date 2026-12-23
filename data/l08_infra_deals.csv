@@ -7,3 +7,5 @@ announce_date,close_date,acquirer,target,category,value_usd_m,value_basis,status
 2025-11-03,2025-12-04,Vertiv,PurgeRite,liquid-cooling services,1000,disclosed,closed,Fluid flushing and filtration services for liquid-cooled halls,confirmed,S8510;S8511;S8512,Plus up to $250M earn-out; ~10x 2026 EBITDA
 2025,,Vertiv,Great Lakes Data Racks,racks and enclosures,200,reported,closed,Rack and enclosure manufacturing,reported,S8512,Date and close not detailed in source
 2025-10,2026-07,"AIP, GIP and MGX consortium",Aligned Data Centers,datacenter developer,40000,disclosed,closed,AI-ready campuses (51 campuses; >6.4 GW operational and planned),confirmed,S8521,Plus $5B growth capital; AIP co-founded by NVIDIA
+2026-12-09,,Samsung,Modexus,liquid cooling,14500,disclosed,pending,Data-center cooling supply,confirmed,S92284,Close expected mid-2027
+2026-12,,Trane,Baltimore Aircoil,cooling,6750,disclosed,pending,Heat-rejection equipment for data centers,confirmed,S92285,Close expected late Q2 2027

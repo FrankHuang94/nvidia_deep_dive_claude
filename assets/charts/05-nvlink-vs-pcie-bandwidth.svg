@@ -3481,7 +3481,7 @@ z
    </g>
   </g>
   <g id="text_39">
-   <!-- Source: data from NVIDIA whitepapers and NVLink page; PCI-SIG [S259] [S200] [S260] [S261] [S205] [S262] …; chart by repo · As of 2026-12-03 -->
+   <!-- Source: data from NVIDIA whitepapers and NVLink page; PCI-SIG [S259] [S200] [S260] [S261] [S205] [S262] …; chart by repo · As of 2026-12-23 -->
    <g style="fill: #898781" transform="translate(10.368 439.073278) scale(0.082 -0.082)">
     <defs>
      <path id="DejaVuSans-49" d="M 2375 4863 
@@ -3710,7 +3710,7 @@ z
     <use xlink:href="#DejaVuSans-14" transform="translate(6959.375 0)"/>
     <use xlink:href="#DejaVuSans-15" transform="translate(7023 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(7086.625 0)"/>
-    <use xlink:href="#DejaVuSans-13" transform="translate(7122.703125 0)"/>
+    <use xlink:href="#DejaVuSans-15" transform="translate(7122.703125 0)"/>
     <use xlink:href="#DejaVuSans-16" transform="translate(7186.328125 0)"/>
    </g>
   </g>

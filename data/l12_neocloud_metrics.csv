@@ -1,6 +1,6 @@
 company,period,metric,value_low,value_high,unit,confidence,source_id,notes
-CoreWeave,FY2026,revenue_guidance,12.4,13.2,USD_B,confirmed,S12500,Raised with Q2 2026 results (Aug 2026)
-CoreWeave,FY2026,capex_guidance,35.0,39.0,USD_B,confirmed,S12500,Raised with Q2 2026 results; midpoint +12% vs prior guide while revenue midpoint +2.4% (analyst reading)
+CoreWeave,FY2026,revenue_guidance,13.0,13.3,USD_B,confirmed,S92250,Raised with Q3 2026 results; restated 2026-12-07
+CoreWeave,FY2026,capex_guidance,37.0,39.0,USD_B,confirmed,S92250,Narrowed with Q3 2026 results; restated 2026-12-07
 CoreWeave,Q2 2026,revenue,2.58,2.58,USD_B,confirmed,S12500;S12501,+112% y/y
 CoreWeave,2026-06-30,revenue_backlog,104.2,104.2,USD_B,confirmed,S12500,Excludes >$25B of net new commitments signed early in Q3 2026
 CoreWeave,2026-06-30,active_power,1.5,1.5,GW,reported,S12501,51 data centers
@@ -10,8 +10,8 @@ CoreWeave,2026-06-30,debt_carrying_amount,35.1,35.1,USD_B,reported,S12501,Net of
 CoreWeave,Q2 2026,net_interest_expense,0.64,0.64,USD_B,reported,S12501,vs $0.267B a year earlier
 CoreWeave,Q3 2026,interest_expense_guidance,0.86,0.94,USD_B,reported,S12502,
 CoreWeave,Q2 2026,net_loss,0.626,0.626,USD_B,reported,S12501,vs $0.29B a year earlier
-Nebius,FY2026,revenue_guidance,3.0,3.4,USD_B,reported,S12503;S12504,Reaffirmed Aug 2026
-Nebius,FY2026,capex_guidance,20.0,25.0,USD_B,reported,S12503;S12504,Reaffirmed Aug 2026
+Nebius,FY2026,revenue_guidance,3.0,3.4,USD_B,confirmed,S92253,Low end of the range expected (Q3 2026 letter)
+Nebius,FY2026,capex_guidance,27.0,27.0,USD_B,confirmed,S92253,~$27B (Q3 2026 letter; was $20-25B); 2027 outlook $40-45B
 Nebius,Q2 2026,revenue,0.582,0.582,USD_B,reported,S12503,+454% y/y
 Nebius,2026-06-30,annualized_run_rate,3.0,3.0,USD_B,reported,S12503,ARR target $7-9B by end-2026
 Nebius,2026-12-31,connected_power_target,0.8,1.0,GW,reported,S12503,Connected (live) power by end-2026
@@ -20,3 +20,8 @@ CoreWeave,2025-06-30,revenue_backlog,30.1,30.1,USD_B,estimate,S12500,Derived: $1
 CoreWeave,2025-09-30,revenue_backlog,55.6,55.6,USD_B,reported,S12536,
 CoreWeave,2025-12-31,revenue_backlog,66.8,66.8,USD_B,reported,S12012,
 CoreWeave,FY2025,revenue,5.1,5.1,USD_B,reported,S12012,Per coverage of FY2025 results
+CoreWeave,Q3 2026,revenue,3.66,3.66,USD_B,reported,S92252,+168% y/y
+CoreWeave,2026-09-30,revenue_backlog,132.5,132.5,USD_B,reported,S92252,Reported with Q3 2026 results
+CoreWeave,Q3 2026,net_loss,0.709,0.709,USD_B,reported,S92252,
+Nebius,Q3 2026,revenue,0.981,0.981,USD_B,confirmed,S92253,Includes ~$325M non-recurring
+Nebius,2026-09-30,annualized_run_rate,6.4,6.4,USD_B,confirmed,S92253,

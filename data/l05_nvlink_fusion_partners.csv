@@ -12,3 +12,5 @@ Arm,Neoverse compute-subsystem support,CPUs,2025-11-15,announced,confirmed,S9003
 AWS (Trainium4),Hyperscaler accelerator using NVLink 6 and MGX racks,Accelerators,2025-12-02,announced,confirmed,S518;S519;S156,First hyperscale XPU committed to NVLink Fusion; no product date.
 Ayar Labs,Co-packaged optical I/O,Connectivity and optics,2026-06-02,announced,reported,S5022,Single low-authority report; verify.
 Lightmatter,Photonic interconnect,Connectivity and optics,2026-06-03,announced,reported,S5022,Single low-authority report; verify.
+Rebellions / SK Telecom,R200 NPU for decode beside NVIDIA GPUs,Accelerators,2026-11-08,announced,confirmed,S92199,On MGX racks; systems expected ready in 2028.
+d-Matrix,Raptor inference accelerator on NVLink Fusion,Accelerators,2026-11-19,announced,reported,S91059,Date of the coverage; adoption may be earlier. Racks planned for Q4 2027.

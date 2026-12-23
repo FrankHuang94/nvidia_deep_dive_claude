@@ -136,7 +136,7 @@ def accelerator_landscape_bubble():
         title=f"Rubin and MI455X claim {rub.fp8_pf:.1f}–{mi.fp8_pf:.0f} PFLOPS FP8; shipping custom ASICs sit at {lo:.1f}–{hi:.0f}",
         subtitle="Dense FP8 PFLOPS (x) vs memory bandwidth TB/s (y) per accelerator; bubble area = memory GB (log–log)",
         alt=(f"Log-log bubble chart of AI accelerators: NVIDIA Rubin ({rub.fp8_pf:.1f} PFLOPS dense FP8, "
-             f"{rub.bw_tbs:.1f} TB/s, 288 GB) and AMD's announced MI455X ({mi.fp8_pf:.0f} PFLOPS, {mi.bw_tbs:.1f} TB/s, "
+             f"{rub.bw_tbs:.1f} TB/s, 288 GB) and AMD's MI455X (in production shipments since Q3 2026; {mi.fp8_pf:.0f} PFLOPS, {mi.bw_tbs:.1f} TB/s, "
              f"432 GB) sit far up and to the right; shipping custom ASICs - Google Ironwood, AWS Trainium3 and "
              f"Microsoft Maia 200 - cluster at {lo:.1f}-{hi:.0f} PFLOPS and 4.9-7.4 TB/s, level with GB300 and "
              f"MI355X; Huawei's Ascend 950DT and Intel Gaudi 3 trail."),
@@ -210,7 +210,7 @@ def memory_capacity_by_accelerator():
                f"{rub.mem_gb:.0f} GB"),
         subtitle="Memory capacity per accelerator package or card, GB; current-generation flagship per vendor, memory type labeled",
         alt=(f"Horizontal bar chart of memory per accelerator: Qualcomm AI200 {qc.mem_gb:.0f} GB of LPDDR per card "
-             f"(announced for 2026), AMD MI455X {mi.mem_gb:.0f} GB HBM4 (announced), NVIDIA Rubin {rub.mem_gb:.0f} GB "
+             f"(announced for 2026), AMD MI455X {mi.mem_gb:.0f} GB HBM4, NVIDIA Rubin {rub.mem_gb:.0f} GB "
              f"HBM4, Microsoft Maia 200 216 GB, Google Ironwood 192 GB, AWS Trainium3 and Huawei Ascend 950DT 144 GB, "
              f"Intel Gaudi 3 128 GB, SambaNova SN40L 64 GB HBM and Cerebras WSE-3 44 GB of on-wafer SRAM; "
              f"capacity leadership has passed to AMD and to LPDDR-based designs, which trade bandwidth for size."),
@@ -234,7 +234,7 @@ def fp8_compute_by_accelerator():
         title=(f"On paper MI455X ({mi.fp8_pf:.0f}) edges Rubin ({rub.fp8_pf:.1f} PFLOPS FP8); "
                f"custom ASICs top out at ~{asic_hi:.0f}"),
         subtitle="Dense FP8 PFLOPS per accelerator (no sparsity); current-generation flagship per vendor",
-        alt=(f"Horizontal bar chart of dense FP8 compute: AMD MI455X {mi.fp8_pf:.0f} PFLOPS (announced for H2 2026) and "
+        alt=(f"Horizontal bar chart of dense FP8 compute: AMD MI455X {mi.fp8_pf:.0f} PFLOPS (shipping since Q3 2026) and "
              f"NVIDIA Rubin {rub.fp8_pf:.1f} PFLOPS lead; Microsoft Maia 200 about 5, Google Ironwood 4.6, AWS "
              f"Trainium3 2.5, Intel Gaudi 3 1.8, Huawei Ascend 950DT 1.0 and Tenstorrent Blackhole about 0.7 PFLOPS. "
              f"Hyperscaler ASICs deliver roughly a quarter of a Rubin per chip and compete on cost per token instead."),
@@ -260,7 +260,7 @@ def memory_bandwidth_by_accelerator():
         title=(f"MI455X leads at {mi.bw_tbs:.1f} TB/s per chip (~{mi.bw_tbs / rub.bw_tbs:.1f}× Rubin); Rubin is "
                f"{rub.bw_tbs/asic.bw_tbs:.1f}× the best custom ASIC"),
         subtitle="Peak memory bandwidth per accelerator, TB/s; current-generation flagship per vendor (Rubin at revised 19.2 TB/s)",
-        alt=(f"Horizontal bar chart of memory bandwidth: AMD MI455X {mi.bw_tbs:.1f} TB/s (announced) and NVIDIA Rubin "
+        alt=(f"Horizontal bar chart of memory bandwidth: AMD MI455X {mi.bw_tbs:.1f} TB/s and NVIDIA Rubin "
              f"{rub.bw_tbs:.1f} TB/s lead; Google Ironwood {asic.bw_tbs:.2f} TB/s is the best custom ASIC, about "
              f"{rub.bw_tbs/asic.bw_tbs:.1f} times lower, followed by Microsoft Maia 200 7.0, AWS Trainium3 4.9, Huawei "
              f"Ascend 950DT 4.0 and Intel Gaudi 3 3.7 TB/s; LPDDR and GDDR designs such as Qualcomm Cloud AI 100 "

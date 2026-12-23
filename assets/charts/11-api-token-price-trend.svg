@@ -3114,7 +3114,7 @@ z
    </g>
   </g>
   <g id="text_32">
-   <!-- Source: data from OpenAI posts, AI Index 2025, press [S11526] [S11528] [S11529] [S11530] [S11541] [S11531] …; chart by repo · As of 2026-12-03 -->
+   <!-- Source: data from OpenAI posts, AI Index 2025, press [S11526] [S11528] [S11529] [S11530] [S11541] [S11531] …; chart by repo · As of 2026-12-23 -->
    <g style="fill: #898781" transform="translate(9.504 439.073278) scale(0.082 -0.082)">
     <defs>
      <path id="DejaVuSans-49" d="M 2375 4863 
@@ -3357,7 +3357,7 @@ z
     <use xlink:href="#DejaVuSans-14" transform="translate(7165.296875 0)"/>
     <use xlink:href="#DejaVuSans-15" transform="translate(7228.921875 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(7292.546875 0)"/>
-    <use xlink:href="#DejaVuSans-13" transform="translate(7328.625 0)"/>
+    <use xlink:href="#DejaVuSans-15" transform="translate(7328.625 0)"/>
     <use xlink:href="#DejaVuSans-16" transform="translate(7392.25 0)"/>
    </g>
   </g>

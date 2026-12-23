@@ -3422,7 +3422,7 @@ z
    </g>
   </g>
   <g id="text_43">
-   <!-- Source: data from vendor roadmaps; Trainium4 = repo Est. [S33003] [S101] [S123] [S102] [S103] [S104] …; chart by repo · As of 2026-12-03 -->
+   <!-- Source: data from vendor roadmaps; Trainium4 = repo Est. [S33003] [S101] [S123] [S102] [S103] [S104] …; chart by repo · As of 2026-12-23 -->
    <g style="fill: #898781" transform="translate(11.0592 439.073278) scale(0.082 -0.082)">
     <defs>
      <path id="DejaVuSans-36" d="M 3425 4513 
@@ -3684,7 +3684,7 @@ z
     <use xlink:href="#DejaVuSans-14" transform="translate(6806.53125 0)"/>
     <use xlink:href="#DejaVuSans-15" transform="translate(6870.15625 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(6933.78125 0)"/>
-    <use xlink:href="#DejaVuSans-13" transform="translate(6969.859375 0)"/>
+    <use xlink:href="#DejaVuSans-15" transform="translate(6969.859375 0)"/>
     <use xlink:href="#DejaVuSans-16" transform="translate(7033.484375 0)"/>
    </g>
   </g>

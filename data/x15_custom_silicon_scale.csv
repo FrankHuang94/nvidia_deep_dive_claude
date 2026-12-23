@@ -2,15 +2,15 @@ chart_group,company,period,metric,value_usd_b,basis,confidence,source_id,notes
 broadcom_trajectory,Broadcom,FY2023,ai_semiconductor_revenue,3.8,derived,estimate,S660,"Implied by FY2024 $12.2B being +220% y/y (market_share.csv)"
 broadcom_trajectory,Broadcom,FY2024,ai_semiconductor_revenue,12.2,reported,reported,S660;S451,"Fiscal year to 2024-11-03; custom XPUs plus AI Ethernet networking"
 broadcom_trajectory,Broadcom,FY2025,ai_semiconductor_revenue,20.2,reported,confirmed,S661,"Sum of fiscal quarters 4.1+4.4+5.2+6.5; Broadcom quoted ~$20B (+65%)"
-broadcom_trajectory,Broadcom,FY2026,ai_semiconductor_revenue,58.0,management estimate,reported,S15501;S2516,"~$58B per CEO on the Q3 FY2026 call; includes Q4 guidance of $21.7B (quarter to ~2026-11-01)"
-broadcom_trajectory,Broadcom,FY2027,ai_semiconductor_revenue,115.0,management target,reported,S15501,"~$115B: supply secured to double again (management target, not contracted revenue)"
-broadcom_trajectory,Broadcom,FY2028,ai_semiconductor_revenue,230.0,management line of sight,speculative,S15501,"~$230B 'line of sight' (management aspiration)"
+broadcom_trajectory,Broadcom,FY2026,ai_semiconductor_revenue,58.0,reported (call),reported,S92151;S92150,~$58B (+188%) stated on the Q4 FY2026 call; Q4 alone $22.3B (quarter to 2026-11-01)
+broadcom_trajectory,Broadcom,FY2027,ai_semiconductor_revenue,125.0,management target,reported,S92151;S92152,"Outlook raised from $115B to $125B on 2026-12-09 (management outlook, not contracted revenue)"
+broadcom_trajectory,Broadcom,FY2028,ai_semiconductor_revenue,230.0,management line of sight,speculative,S15501;S92151,~$230B 'line of sight' stated in September 2026; not reaffirmed on the 2026-12-09 call (S92151)
 broadcom_trajectory,NVIDIA,FY2024,data_center_revenue,47.525,reported,confirmed,S417;S2,"NVIDIA fiscal year to late January 2024 (financials.csv)"
 broadcom_trajectory,NVIDIA,FY2025,data_center_revenue,115.186,reported,confirmed,S416;S2,"Fiscal year to late January 2025 (financials.csv)"
 broadcom_trajectory,NVIDIA,FY2026,data_center_revenue,193.7,reported,confirmed,S1;S402,"Fiscal year to 2026-01-25 (financials.csv)"
-field_scale,Broadcom,FY2026,ai_semiconductor_revenue,58.0,management estimate (Q4 guided),reported,S15501,"Custom XPUs (~73% of AI revenue in Q3 FY2026) plus AI networking"
+field_scale,Broadcom,FY2026,ai_semiconductor_revenue,58.0,reported (call),reported,S92151,Custom XPUs (~75% of AI revenue in Q4 FY2026) plus AI networking
 field_scale,Marvell,Q3FY2027 x4,data_center_revenue_annualised,10.6,repo annualisation,estimate,S91075,"Q3 FY2027 data-center revenue $2.65B x 4 (refresh 2026-12); includes optics DSPs, switching and storage as well as custom XPUs"
-field_scale,MediaTek,CY2026,ai_asic_revenue_target,2.0,company target (reported),reported,S2518,"Raised from $1B (Feb 2026) to $2B (Apr 2026); customer widely reported as Google (TPU)"
+field_scale,MediaTek,CY2026,ai_asic_revenue_target,2.5,company outlook (reported),reported,S92177;S92178,~$2.5B expected in Q4 2026 alone after first small volumes in September 2026; ~$16B 2027 target; customer widely reported as Google (TPU)
 field_scale,GUC,CY2025,total_revenue,1.07,repo conversion,estimate,S15508,"NT$34.14B converted at ~32 NT$/US$ (repo assumption); all products, not only AI"
 field_scale,Alchip,CY2025,total_revenue,0.99,reported,reported,S15506,"FY2025 revenue ~$992M vs ~$1.6B in 2024; HPC/AI ~83%"
 field_scale,Qualcomm,FY2027,custom_silicon_revenue_floor,1.0,company target,reported,S15511;S15512,"At least $1B of the FY2027 $5B data-center target from two unnamed hyperscaler custom-silicon customers"

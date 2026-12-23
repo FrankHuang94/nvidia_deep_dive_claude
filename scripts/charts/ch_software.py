@@ -67,28 +67,28 @@ def cuda_developers_over_time():
     d = _ts("cuda_registered_developers")
     d["v"] = d.value.astype(float) / 1e6
     v2020 = d[d.date == "2020"].v.iloc[0]
-    peak = d.v.max()
-    first_peak = d[d.v == peak].iloc[0]
-    last = d.iloc[-1]
+    last, prev = d.iloc[-1], d.iloc[-2]
     c = Chart(
         id="09-cuda-developers-over-time",
-        title=(f"CUDA developers tripled from {v2020:.0f}M (2020) to ~{peak:.0f}M ({first_peak.date[:4]}); "
-               f"NVIDIA still cited {last.v:.0f}M in {last.date[:4]}"),
+        title=(f"CUDA developers tripled from {v2020:.0f}M (2020) to ~{prev.v:.0f}M (2025); NVIDIA now says {last.v:.0f}M"),
         subtitle="Registered CUDA / NVIDIA developer-program members as stated by NVIDIA, millions",
         alt=(f"Line chart of NVIDIA-stated CUDA developers: about 1M around 2018 (estimate), 2M in 2020, 3M in "
              f"March 2022, 4M in May 2023, 5M in June 2024, 5.9M in February 2025 and about 6M at GTC 2025 and "
-             f"again at GTC 2026 — a plateau in the rounded headline figure."),
+             f"again at GTC in March 2026, then 11M at GTC DC in December 2026. NVIDIA did not say whether the definition changed."),
         data=["software_ecosystem.csv"], chapters=["09", "CS2", "01"],
         source="NVIDIA keynotes, press releases and earnings calls", source_ids=sources_of(d),
     )
     fig, ax = c.figure(width=10, height=5.6)
     real = d[d.confidence != "estimate"]
     est = d[d.confidence == "estimate"]
-    ax.plot(d.x, d.v, color=NV, lw=2, zorder=2)
+    ax.plot(d.x.iloc[:-1], d.v.iloc[:-1], color=NV, lw=2, zorder=2)
+    ax.plot(d.x.iloc[-2:], d.v.iloc[-2:], color=NV, lw=1.6, ls="--", zorder=2)
     ax.plot(real.x, real.v, "o", ms=8, color=NV, mec=NV_DARK, zorder=3)
     ax.plot(est.x, est.v, "o", ms=8, mfc="white", mec=NV, mew=2, zorder=3)
     labels = {"2020": "2M\n(2020)", "2022-03-22": "3M\nGTC 2022", "2023-05-29": "4M\nComputex 2023",
               "2024-06-02": "5M\nComputex 2024", "2025-03-18": "6M\nGTC 2025", "2026-03-16": "6M\nGTC 2026"}
+    ax.annotate("11M, GTC DC\n(definition not stated)", (last.x, last.v), xytext=(-10, 0), textcoords="offset points",
+                ha="right", va="center", fontsize=8.3, color=INK["title"])
     for _, r in d.iterrows():
         if r.date in labels:
             ax.annotate(labels[r.date], (r.x, r.v), xytext=(0, 9), textcoords="offset points", ha="center",
@@ -96,8 +96,8 @@ def cuda_developers_over_time():
     ax.annotate("Est. ~1M (from NVIDIA's\n'13 years to 1M' remark)", (est.x.iloc[0], est.v.iloc[0]),
                 xytext=(10, -4), textcoords="offset points",
                 ha="left", va="top", fontsize=8.3, color=INK["text"])
-    ax.set_xlim(2017.5, 2026.8)
-    ax.set_ylim(0, 7.6)
+    ax.set_xlim(2017.5, 2027.2)
+    ax.set_ylim(0, 12)
     ax.set_xticks(range(2018, 2027))
     c.save(fig, ax, xlabel="Calendar year", ylabel="Developers (millions)", legend=False)
 
@@ -357,7 +357,7 @@ def inference_engine_release_velocity():
         id="11-inference-engine-release-velocity",
         title=f"vLLM ships a stable release every ~{365 // v25} days; TensorRT-LLM mostly ships RCs",
         subtitle=("Versions first uploaded to PyPI per calendar year (solid = stable, hatched = rc/alpha/beta; "
-                  "nightlies excluded; 2026 to Nov 5)"),
+                  "nightlies excluded; 2026 to Dec 23)"),
         alt=(f"Grouped bars of PyPI releases per year: vLLM {val(st, 'vLLM', '2023')}, {val(st, 'vLLM', '2024')}, "
              f"{v25} and {val(st, 'vLLM', '2026')} (2026 YTD) stable releases; SGLang {val(st, 'SGLang', '2024')} in "
              f"2024 and {val(st, 'SGLang', '2025')} in 2025; TensorRT-LLM {val(st, 'TensorRT-LLM', '2025')} stable plus "

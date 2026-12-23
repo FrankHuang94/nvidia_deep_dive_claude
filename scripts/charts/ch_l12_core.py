@@ -464,16 +464,17 @@ def nvidia_cloud_service_commitments():
         subtitle="Multi-year cloud service agreements disclosed in 10-K/10-Q filings, US$ B at period end (capacity NVIDIA rents from clouds)",
         alt=(f"Bar chart of NVIDIA's disclosed multi-year cloud service agreements: ${first.value:.2f}B at the end of FY2023 "
              f"(January 2023, just before DGX Cloud launched), $10.6B at Q1 FY2026 (April 2025), $27.0B at FY2026 year-end "
-             f"(January 2026), ${peak:.0f}B at Q1 FY2027 and ${last.value:.0f}B at Q2 FY2027 (July 2026). The commitments pay "
+             f"(January 2026), ${peak:.0f}B at Q1 FY2027, $29B at Q2 and ${last.value:.0f}B at Q3 FY2027 (October 2026). The commitments pay "
              f"for capacity NVIDIA leases from cloud partners for DGX Cloud and, increasingly, its own research; they are "
-             f"separate from the $36B of AI-cloud capacity agreements disclosed in July 2026."),
+             f"separate from the $32B of contingent AI-cloud capacity agreements at October 2026."),
         data=[FIN], chapters=["12", "13"],
         source="NVIDIA 10-K and 10-Q filings",
         source_ids=sources_of(d),
     )
     fig, ax = c.figure(width=11, height=5.8)
     lab = {"FY2023": "FY2023 end\n(Jan 2023)", "Q1FY26": "Q1 FY2026\n(Apr 2025)", "FY2026": "FY2026 end\n(Jan 2026)",
-           "Q4FY26": "FY2026 end\n(Jan 2026)", "Q1FY27": "Q1 FY2027\n(Apr 2026)", "Q2FY27": "Q2 FY2027\n(Jul 2026)"}
+           "Q4FY26": "FY2026 end\n(Jan 2026)", "Q1FY27": "Q1 FY2027\n(Apr 2026)", "Q2FY27": "Q2 FY2027\n(Jul 2026)",
+           "Q3FY27": "Q3 FY2027\n(Oct 2026)"}
     x = np.arange(len(d))
     cols = [GEN_PAST] * (len(d) - 1) + [NV]
     ax.bar(x, d.value, color=cols, width=0.6, zorder=2)

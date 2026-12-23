@@ -9,4 +9,8 @@ H1FY26,2025-07-27,equity_purchases_half_year,1.2,USD_B,reported,S90072,Purchases
 H1FY27,2026-07-26,equity_purchases_half_year,42.4,USD_B,reported,S90072,Purchases of equity securities in H1 FY2027
 Q2FY27,2026-07-26,net_equity_gains_quarter,7.8,USD_B,reported,S90072,H1 FY2027 net gains $23.7B
 Q2FY27,2026-07-26,further_equity_commitments,25,USD_B,reported,S90069;S90073,Approximate unfunded equity commitments
-Q3FY27,2026-10-25,non_marketable_equity,65.5,USD_B,reported,S91021,Secondary reading of the Q3 FY2027 filing (TechCrunch); about $16B invested in equities in the quarter
+Q3FY27,2026-10-25,non_marketable_equity,65.5,USD_B,confirmed,S92002,"$65,528M in the 10-Q: ~$61.7B private stakes plus ~$3.9B equity-method"
+Q3FY27,2026-10-25,marketable_equity,44.2,USD_B,confirmed,S92002,Publicly traded stakes (10-Q)
+Q3FY27,2026-10-25,lockedup_public_equity,4.7,USD_B,estimate,S92002,Repo sum: $114B total equity investments in the 10-Q MD&A less the two lines above
+Q3FY27,2026-10-25,further_equity_commitments,20,USD_B,confirmed,S92002,10-Q commitments table; a further $11B bought or committed by 2026-12-07
+9MFY27,2026-10-25,equity_purchases_nine_months,58.1,USD_B,confirmed,S92002,"Purchases of equity securities, nine months of FY2027"

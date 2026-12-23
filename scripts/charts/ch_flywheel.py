@@ -52,29 +52,32 @@ def cuda_developers():
     dl = eco[eco.metric == "cuda_downloads_cumulative"]
     c = Chart(
         id="01-cuda-developers",
-        title=f"CUDA developers tripled from {first.value:.0f}M ({first.date}) to ~{last.value:.0f}M, then NVIDIA's count went flat",
+        title=f"CUDA developers: {first.value:.0f}M ({first.date}), a plateau at ~6M, then a stated {last.value:.0f}M (Dec 2026)",
         subtitle="Registered CUDA developers as cited by NVIDIA in keynotes, blogs and earnings calls, millions",
         alt=(f"Line chart of NVIDIA-reported CUDA developers: {first.value:.0f} million in {first.date}, 3 million in early "
              f"2022, 4 million in mid 2023, 5 million in mid 2024 and about 6 million in March 2025, with the same "
-             f"~6 million cited again in March 2026; cumulative CUDA downloads reached about 40 million by 2023."),
+             f"~6 million cited again in March 2026, then 11 million in December 2026 without a stated definition; cumulative CUDA "
+             "downloads were about 40 million by 2023 and more than 900 million, probably counted differently, by December 2026."),
         data=["01_flywheel_ecosystem.csv"], chapters=CH + ["09", "10"],
         source="NVIDIA keynotes, blogs and earnings calls", source_ids=sources_of(pd.concat([d, dl])),
     )
     fig, ax = c.figure(width=10, height=5.6)
-    ax.plot(d.t, d.value, color=NV, lw=2.4, marker="o", ms=8, zorder=3)
+    ax.plot(d.t.iloc[:-1], d.value.iloc[:-1], color=NV, lw=2.4, marker="o", ms=8, zorder=3)
+    ax.plot(d.t.iloc[-2:], d.value.iloc[-2:], color=NV, lw=1.8, ls="--", marker="o", ms=8, zorder=3)
     for _, r in d.iterrows():
         if r.date in ("2025-02",):
             continue
         ax.annotate(f"{r.value:g}M", (r.t, r.value), xytext=(0, 9), textcoords="offset points", ha="center",
                     fontsize=9, color=NV_DARK, fontweight="bold")
-    ax.annotate("Same ~6M cited at\nGTC 2025 and GTC 2026", (d.t.iloc[-1], last.value), xytext=(-150, -55),
+    ax.annotate("Same ~6M cited at\nGTC 2025 and GTC 2026", (d.t.iloc[-2], d.value.iloc[-2]), xytext=(-150, -55),
                 textcoords="offset points", fontsize=8.8, color=INK["text"],
                 arrowprops=dict(arrowstyle="-", color=INK["muted"]))
-    for _, r in dl.iterrows():
-        pass
-    ax.text(d.t.iloc[0], 6.6, "Cumulative CUDA downloads: ~33M (Mar 2022) → ~40M (May 2023)", fontsize=8.8,
-            color=INK["text"])
-    ax.set_ylim(0, 7.2)
+    ax.annotate("Definition not stated;\nmay be a wider count", (last.t, last.value), xytext=(-14, -2),
+                textcoords="offset points", ha="right", va="center", fontsize=8.8, color=INK["text"])
+    ax.text(d.t.iloc[0], 10.9, "Cumulative CUDA downloads: ~33M (Mar 2022) → ~40M (May 2023) →\n"
+            ">900M (Dec 2026, probably counted differently)", fontsize=8.8, color=INK["text"], va="center")
+    ax.set_ylim(0, 12.5)
+    ax.set_xlim(pd.Timestamp("2020-02-01"), pd.Timestamp("2027-04-30"))
     import matplotlib.dates as mdates
     ax.xaxis.set_major_locator(mdates.YearLocator())
     ax.xaxis.set_major_formatter(mdates.DateFormatter("%Y"))

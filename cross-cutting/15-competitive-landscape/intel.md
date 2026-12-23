@@ -24,7 +24,7 @@
 - **Repo verdict 🔴:** low threat as an accelerator vendor; rising relevance as NVIDIA's x86 partner and as the only
   Western second source for advanced packaging.
 
-![Horizontal bar chart of the latest reported quarter: NVIDIA data center $107.6B (Q3 FY2027 (to 2026-10-25)); Broadcom AI semiconductors $16.7B (Q3 FY2026 (to 2026-08-02)); Intel Data Center and AI segment $7.3B (Q3 2026 (to 2026-09-26), mostly Xeon CPUs); AMD data center $8.5B (Q3 2026 (to 2026-09-26), EPYC plus Instinct); Marvell data center $2.6B (Q3 FY2027 (to 2026-10-31)). Intel's segment is about 7% of NVIDIA's.](../../assets/charts/15-latest-quarter-dc-revenue.svg)
+![Horizontal bar chart of the latest reported quarter: NVIDIA data center $107.6B (Q3 FY2027 (to 2026-10-25)); Broadcom AI semiconductors $22.3B (Q4 FY2026 (to 2026-11-01)); Intel Data Center and AI segment $7.3B (Q3 2026 (to 2026-09-26), mostly Xeon CPUs); AMD data center $8.5B (Q3 2026 (to 2026-09-26), EPYC plus Instinct); Marvell data center $2.6B (Q3 FY2027 (to 2026-10-31)). Intel's segment is about 7% of NVIDIA's.](../../assets/charts/15-latest-quarter-dc-revenue.svg)
 
 ## Three roles in one company
 
@@ -121,7 +121,7 @@ x86 server world it is Xeon or EPYC. The September 2025 agreement makes Intel a 
 integrates into its platforms over NVLink, alongside x86 PC SoCs with RTX chiplets [[S130]](../../sources/bibliography.md#s130)[[S468]](../../sources/bibliography.md#s468). Intel is also listed
 among [NVLink Fusion](../../glossary.md#nvlink-fusion)'s CPU partners [[S90031]](../../sources/bibliography.md#s90031).
 
-![Timeline dot chart of NVLink Fusion partners. At launch on 19 May 2025: MediaTek, Marvell and Alchip (design services), Synopsys and Cadence (EDA), Astera Labs (connectivity), Qualcomm and Fujitsu (CPUs). Later: Intel x86 CPUs (Sept 2025), Arm Neoverse (Nov 2025), AWS Trainium4 (Dec 2025, the only hyperscaler accelerator) and, as reported but not confirmed, Ayar Labs and Lightmatter for optics (June 2026). AMD, Broadcom and Google are absent.](../../assets/charts/05-nvlink-fusion-partner-timeline.svg)
+![Timeline dot chart of NVLink Fusion partners. At launch on 19 May 2025: MediaTek, Marvell and Alchip (design services), Synopsys and Cadence (EDA), Astera Labs (connectivity), Qualcomm and Fujitsu (CPUs). Later: Intel x86 CPUs (Sept 2025), Arm Neoverse (Nov 2025), AWS Trainium4 (Dec 2025, the only hyperscaler accelerator) and, as reported but not confirmed, Ayar Labs and Lightmatter for optics (June 2026). In November 2026 Rebellions with SK Telecom and d-Matrix added inference accelerators. AMD, Broadcom and Google are absent.](../../assets/charts/05-nvlink-fusion-partner-timeline.svg)
 
 > [!TIP]
 > **Worked example — why NVLink matters to an x86 host.** A [PCIe](../../glossary.md#pcie) Gen6 x16 host link carries ~256 GB/s; Vera's

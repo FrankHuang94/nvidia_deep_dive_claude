@@ -54,7 +54,7 @@ quadrantChart
 
 ## The challengers, one by one
 
-![Horizontal bar chart of memory per accelerator: Qualcomm AI200 768 GB of LPDDR per card (announced for 2026), AMD MI455X 432 GB HBM4 (announced), NVIDIA Rubin 288 GB HBM4, Microsoft Maia 200 216 GB, Google Ironwood 192 GB, AWS Trainium3 and Huawei Ascend 950DT 144 GB, Intel Gaudi 3 128 GB, SambaNova SN40L 64 GB HBM and Cerebras WSE-3 44 GB of on-wafer SRAM; capacity leadership has passed to AMD and to LPDDR-based designs, which trade bandwidth for size.](../../assets/charts/15-memory-capacity-by-accelerator.svg)
+![Horizontal bar chart of memory per accelerator: Qualcomm AI200 768 GB of LPDDR per card (announced for 2026), AMD MI455X 432 GB HBM4, NVIDIA Rubin 288 GB HBM4, Microsoft Maia 200 216 GB, Google Ironwood 192 GB, AWS Trainium3 and Huawei Ascend 950DT 144 GB, Intel Gaudi 3 128 GB, SambaNova SN40L 64 GB HBM and Cerebras WSE-3 44 GB of on-wafer SRAM; capacity leadership has passed to AMD and to LPDDR-based designs, which trade bandwidth for size.](../../assets/charts/15-memory-capacity-by-accelerator.svg)
 
 ### AMD — capacity first
 
@@ -85,7 +85,7 @@ Cerebras keeps 44 GB of [SRAM](../../glossary.md#sram) on a wafer at 21 PB/s [[S
 > [!TIP]
 > **Worked example — what the Rubin revision cost in [decode](../../glossary.md#decode) speed.** In memory-bound decode, each new token requires reading the model's weights and cache from HBM, so tokens per second scale with bandwidth (see [P3](../../primers/P3-the-four-bottlenecks.md)). Cutting 22 → 19.2 TB/s is −12.7% per GPU [[S103]](../../sources/bibliography.md#s103). MI455X's 23.3 TB/s is ~21% over Rubin (and above Rubin's 22 TB/s launch target) [[S90093]](../../sources/bibliography.md#s90093), so ~21% faster memory-bound decode per GPU on paper, and its 432 GB holds 50% more [KV cache](../../glossary.md#kv-cache): more concurrent long-context users per GPU.
 
-![Horizontal bar chart of memory bandwidth: AMD MI455X 23.3 TB/s (announced) and NVIDIA Rubin 19.2 TB/s lead; Google Ironwood 7.37 TB/s is the best custom ASIC, about 2.6 times lower, followed by Microsoft Maia 200 7.0, AWS Trainium3 4.9, Huawei Ascend 950DT 4.0 and Intel Gaudi 3 3.7 TB/s; LPDDR and GDDR designs such as Qualcomm Cloud AI 100 Ultra and Tenstorrent Blackhole sit near 0.5 TB/s.](../../assets/charts/15-memory-bandwidth-by-accelerator.svg)
+![Horizontal bar chart of memory bandwidth: AMD MI455X 23.3 TB/s and NVIDIA Rubin 19.2 TB/s lead; Google Ironwood 7.37 TB/s is the best custom ASIC, about 2.6 times lower, followed by Microsoft Maia 200 7.0, AWS Trainium3 4.9, Huawei Ascend 950DT 4.0 and Intel Gaudi 3 3.7 TB/s; LPDDR and GDDR designs such as Qualcomm Cloud AI 100 Ultra and Tenstorrent Blackhole sit near 0.5 TB/s.](../../assets/charts/15-memory-bandwidth-by-accelerator.svg)
 
 <details>
 <summary>🔧 Under the hood: why rack bandwidth comparisons are slippery</summary>

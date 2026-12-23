@@ -12,7 +12,7 @@
 - **Why not a full public cloud:** hyperscale customers were ~$60.1B of NVIDIA's $107.6B Q3 FY2027 Data Center revenue [[S91002]](../../sources/bibliography.md#s91002). Competing with them would invite channel conflict and accelerate their own chips.
 - **Weakness:** NVIDIA now carries cloud-style commitments (~$65B combined) on a hardware balance sheet [[S407]](../../sources/bibliography.md#s407); if demand softens, they turn from support into cost.
 
-![Bar chart of NVIDIA's disclosed multi-year cloud service agreements: $2.23B at the end of FY2023 (January 2023, just before DGX Cloud launched), $10.6B at Q1 FY2026 (April 2025), $27.0B at FY2026 year-end (January 2026), $30B at Q1 FY2027 and $29B at Q2 FY2027 (July 2026). The commitments pay for capacity NVIDIA leases from cloud partners for DGX Cloud and, increasingly, its own research; they are separate from the $36B of AI-cloud capacity agreements disclosed in July 2026.](../../assets/charts/12-nvidia-cloud-service-commitments.svg)
+![Bar chart of NVIDIA's disclosed multi-year cloud service agreements: $2.23B at the end of FY2023 (January 2023, just before DGX Cloud launched), $10.6B at Q1 FY2026 (April 2025), $27.0B at FY2026 year-end (January 2026), $30B at Q1 FY2027, $29B at Q2 and $28B at Q3 FY2027 (October 2026). The commitments pay for capacity NVIDIA leases from cloud partners for DGX Cloud and, increasingly, its own research; they are separate from the $32B of contingent AI-cloud capacity agreements at October 2026.](../../assets/charts/12-nvidia-cloud-service-commitments.svg)
 
 ## DGX Cloud 1.0: a shop inside the department store
 

@@ -2177,19 +2177,19 @@ z
    </g>
    <g id="patch_13">
     <path d="M 233.28 103.716364 
-L 659.252736 103.716364 
-L 659.252736 83.061818 
+L 658.761984 103.716364 
+L 658.761984 83.061818 
 L 233.28 83.061818 
 z
 " clip-path="url(#p4add544c73)" style="fill: #104281; stroke: #ffffff; stroke-linejoin: miter"/>
    </g>
    <g id="text_24">
-    <!-- 86.8%  gross · FQ4 2026 (to 2026-09-03) -->
-    <g style="fill: #0b0b0b" transform="translate(664.160256 95.623075) scale(0.086 -0.086)">
+    <!-- 86.7%  gross · FQ1 2027 (to 2026-12-03) -->
+    <g style="fill: #0b0b0b" transform="translate(663.669504 95.623075) scale(0.086 -0.086)">
      <use xlink:href="#DejaVuSans-1b"/>
      <use xlink:href="#DejaVuSans-19" transform="translate(63.625 0)"/>
      <use xlink:href="#DejaVuSans-11" transform="translate(127.25 0)"/>
-     <use xlink:href="#DejaVuSans-1b" transform="translate(159.03125 0)"/>
+     <use xlink:href="#DejaVuSans-1a" transform="translate(159.03125 0)"/>
      <use xlink:href="#DejaVuSans-8" transform="translate(222.65625 0)"/>
      <use xlink:href="#DejaVuSans-3" transform="translate(317.671875 0)"/>
      <use xlink:href="#DejaVuSans-3" transform="translate(349.453125 0)"/>
@@ -2203,12 +2203,12 @@ z
      <use xlink:href="#DejaVuSans-3" transform="translate(712.5625 0)"/>
      <use xlink:href="#DejaVuSans-29" transform="translate(744.34375 0)"/>
      <use xlink:href="#DejaVuSans-34" transform="translate(801.859375 0)"/>
-     <use xlink:href="#DejaVuSans-17" transform="translate(880.578125 0)"/>
+     <use xlink:href="#DejaVuSans-14" transform="translate(880.578125 0)"/>
      <use xlink:href="#DejaVuSans-3" transform="translate(944.203125 0)"/>
      <use xlink:href="#DejaVuSans-15" transform="translate(975.984375 0)"/>
      <use xlink:href="#DejaVuSans-13" transform="translate(1039.609375 0)"/>
      <use xlink:href="#DejaVuSans-15" transform="translate(1103.234375 0)"/>
-     <use xlink:href="#DejaVuSans-19" transform="translate(1166.859375 0)"/>
+     <use xlink:href="#DejaVuSans-1a" transform="translate(1166.859375 0)"/>
      <use xlink:href="#DejaVuSans-3" transform="translate(1230.484375 0)"/>
      <use xlink:href="#DejaVuSans-b" transform="translate(1262.265625 0)"/>
      <use xlink:href="#DejaVuSans-57" transform="translate(1301.28125 0)"/>
@@ -2219,8 +2219,8 @@ z
      <use xlink:href="#DejaVuSans-15" transform="translate(1560.703125 0)"/>
      <use xlink:href="#DejaVuSans-19" transform="translate(1624.328125 0)"/>
      <use xlink:href="#DejaVuSans-10" transform="translate(1687.953125 0)"/>
-     <use xlink:href="#DejaVuSans-13" transform="translate(1724.03125 0)"/>
-     <use xlink:href="#DejaVuSans-1c" transform="translate(1787.65625 0)"/>
+     <use xlink:href="#DejaVuSans-14" transform="translate(1724.03125 0)"/>
+     <use xlink:href="#DejaVuSans-15" transform="translate(1787.65625 0)"/>
      <use xlink:href="#DejaVuSans-10" transform="translate(1851.28125 0)"/>
      <use xlink:href="#DejaVuSans-13" transform="translate(1887.359375 0)"/>
      <use xlink:href="#DejaVuSans-16" transform="translate(1950.984375 0)"/>
@@ -2229,7 +2229,7 @@ z
    </g>
   </g>
   <g id="text_25">
-   <!-- Memory makers now out-earn NVIDIA: Micron's gross margin 86.8% vs NVIDIA's 74.8%; ODMs ~2% -->
+   <!-- Memory makers now out-earn NVIDIA: Micron's gross margin 86.7% vs NVIDIA's 74.8%; ODMs ~2% -->
    <g style="fill: #0b0b0b" transform="translate(10.368 17.497734) scale(0.145 -0.145)">
     <defs>
      <path id="DejaVuSans-Bold-30" d="M 588 4666 
@@ -2761,6 +2761,16 @@ L 653 0
 L 653 1209 
 z
 " transform="scale(0.015625)"/>
+     <path id="DejaVuSans-Bold-1a" d="M 428 4666 
+L 3944 4666 
+L 3944 3988 
+L 2125 0 
+L 953 0 
+L 2675 3781 
+L 428 3781 
+L 428 4666 
+z
+" transform="scale(0.015625)"/>
      <path id="DejaVuSans-Bold-8" d="M 4959 1925 
 Q 4738 1925 4616 1733 
 Q 4494 1541 4494 1184 
@@ -2816,16 +2826,6 @@ L 4078 3500
 L 2700 0 
 L 1472 0 
 L 97 3500 
-z
-" transform="scale(0.015625)"/>
-     <path id="DejaVuSans-Bold-1a" d="M 428 4666 
-L 3944 4666 
-L 3944 3988 
-L 2125 0 
-L 953 0 
-L 2675 3781 
-L 428 3781 
-L 428 4666 
 z
 " transform="scale(0.015625)"/>
      <path id="DejaVuSans-Bold-17" d="M 2356 3675 
@@ -2987,7 +2987,7 @@ z
     <use xlink:href="#DejaVuSans-Bold-1b" transform="translate(3479.5 0)"/>
     <use xlink:href="#DejaVuSans-Bold-19" transform="translate(3549.078125 0)"/>
     <use xlink:href="#DejaVuSans-Bold-11" transform="translate(3618.65625 0)"/>
-    <use xlink:href="#DejaVuSans-Bold-1b" transform="translate(3656.640625 0)"/>
+    <use xlink:href="#DejaVuSans-Bold-1a" transform="translate(3656.640625 0)"/>
     <use xlink:href="#DejaVuSans-Bold-8" transform="translate(3726.21875 0)"/>
     <use xlink:href="#DejaVuSans-Bold-3" transform="translate(3826.421875 0)"/>
     <use xlink:href="#DejaVuSans-Bold-59" transform="translate(3861.234375 0)"/>
@@ -3177,7 +3177,7 @@ z
    </g>
   </g>
   <g id="text_27">
-   <!-- Source: data from company results; ODM = Morgan Stanley Est. [S332] [S3522] [S3521] [S3538] [S3525] [S91001] …; chart by repo · As of 2026-12-03 -->
+   <!-- Source: data from company results; ODM = Morgan Stanley Est. [S332] [S3522] [S3521] [S3538] [S3525] [S91001] …; chart by repo · As of 2026-12-23 -->
    <g style="fill: #898781" transform="translate(10.368 424.846078) scale(0.082 -0.082)">
     <defs>
      <path id="DejaVuSans-1d" d="M 750 794 
@@ -3377,7 +3377,7 @@ z
     <use xlink:href="#DejaVuSans-14" transform="translate(7315.296875 0)"/>
     <use xlink:href="#DejaVuSans-15" transform="translate(7378.921875 0)"/>
     <use xlink:href="#DejaVuSans-10" transform="translate(7442.546875 0)"/>
-    <use xlink:href="#DejaVuSans-13" transform="translate(7478.625 0)"/>
+    <use xlink:href="#DejaVuSans-15" transform="translate(7478.625 0)"/>
     <use xlink:href="#DejaVuSans-16" transform="translate(7542.25 0)"/>
    </g>
   </g>

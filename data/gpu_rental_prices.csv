@@ -8,3 +8,14 @@ date,gpu,provider,provider_type,pricing_model,usd_per_gpu_hour,confidence,source
 2025-03,B200,CoreWeave (HGX B200),neocloud,on-demand list,8.6,reported,S394,$68.80/hr for 8 GPUs. QA: recheck (from prior knowledge; not re-verified 2026-11-05).
 2025-06,B200,Lambda (8x B200),neocloud,on-demand list,4.99,reported,S395,QA: recheck (from prior knowledge; not re-verified 2026-11-05).
 2025-06,GB200,CoreWeave (GB200 NVL72),neocloud,on-demand list,10.5,reported,S394,$42.00/hr per 4-GPU instance. QA: recheck (from prior knowledge; not re-verified 2026-11-05).
+2026-12,H100,AWS (P5),hyperscaler,capacity block (short term),5.97,confirmed,S92076,"EC2 Capacity Blocks price per accelerator, read 2026-12-23"
+2026-12,B200,AWS (P6-B200),hyperscaler,capacity block (short term),14.21,confirmed,S92076,"EC2 Capacity Blocks price per accelerator, read 2026-12-23"
+2026-12,GB200,AWS (P6e-GB200),hyperscaler,capacity block (short term),10.58,confirmed,S92076,"EC2 Capacity Blocks price per accelerator, read 2026-12-23"
+2026-12,B300,AWS (P6-B300),hyperscaler,capacity block (short term),16.15,confirmed,S92076,"EC2 Capacity Blocks price per accelerator, read 2026-12-23"
+2026-12,Rubin,AWS (P7-VeraRubin),hyperscaler,capacity block (short term),28.93,confirmed,S92076,"EC2 Capacity Blocks price per accelerator, read 2026-12-23"
+2026-12,H100,Median (Compute Census),market median,on-demand median,3.57,reported,S92079,Snapshot 2026-12-16.
+2026-12,B200,Median (Compute Census),market median,on-demand median,8.34,reported,S92079,Snapshot 2026-12-16.
+2026-12,GB200,Median (Compute Census),market median,on-demand median,13.25,reported,S92079,Snapshot 2026-12-16. Five providers.
+2026-12,B300,Median (Compute Census),market median,on-demand median,9.50,reported,S92079,Snapshot 2026-12-16.
+2026-12,GB300,Median (Compute Census),market median,on-demand median,18.00,reported,S92079,Snapshot 2026-12-16. Three providers; thin sample.
+2026-12,Rubin,Digi Power X-Modal (60 months),neocloud,long-term contract,6.80,estimate,S92074,"Repo calc: ~$171.6M / (576 GPUs x 43,800 h); target start June 2027"

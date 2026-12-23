@@ -1090,12 +1090,6 @@ Vendor capital offered per gigawatt of committed compute. AMD's OpenAI warrant i
 prices (the reported $600 final-tranche hurdle and an illustrative $200); NVIDIA's 2026 OpenAI equity has no GW tie and
 a blank `capital_per_gw_usd_b`.
 
-### l13_strat_deals_2026_additions.csv
-Same schema as `acquisitions_investments.csv`. 2026 deals missing from the shared file (xAI Series E, Lumentum,
-Coherent, Marvell, the August 2026 financing platforms); `ch_l13_strategy.py` concatenates both files for the
-deal-structure chart and maps each row to a structure (acquisition, licence + acquihire, stake in customer = layers
-12/13, stake in supplier/partner = other layers, capacity or financing commitment).
-
 ### l13_strat_gw_pipeline.csv (one row per buyer × supplier programme)
 `buyer,supplier,program,announce_date,deploy_window,gw,gw_basis,status,confidence,source_id,notes`
 
